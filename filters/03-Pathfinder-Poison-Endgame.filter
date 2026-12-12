@@ -1,0 +1,210 @@
+# ==============================================================================
+# PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 專屬過濾器
+# 階段 3：異界後期高速刷圖 (Endgame T11–T15+ Very Strict)
+# 適用版本：Patch 1.0.0 — Conquerors of Wraeclast (國際服繁中/英文通用)
+# 特色：只留中高價通貨、T11+換界石、石碑、珠寶、傳奇與 ilvl 80+ 頂級毒弓/箭袋/飾品胚子
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# [0] 頂級神裝、高價通貨與預兆
+# ------------------------------------------------------------------------------
+Show
+    Class "Currency"
+    BaseType "Mirror of Kalandra" "Divine Orb" "Perfect Jeweller's Orb" "Greater Jeweller's Orb" "Orb of Annulment" "Orb of Chance" "Fracturing" "Hinekora"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+Show
+    BaseType "Omen of "
+    SetFontSize 43
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 100 0 255
+    SetBackgroundColor 90 15 15 245
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+# 流派核心傳奇基底
+Show
+    Rarity Unique
+    BaseType "Zealot Bow" "Gauze Wraps" "Spined Bracers" "Amethyst Ring" "Iron Greaves" "Dualstring Bow"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 175 75 20 255
+    PlayAlertSound 6 300
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+
+Show
+    Rarity Unique
+    SetFontSize 39
+    SetTextColor 255 140 60 255
+    SetBorderColor 255 140 60 255
+    SetBackgroundColor 45 20 8 240
+    PlayAlertSound 3 260
+    PlayEffect Brown
+    MinimapIcon 1 Brown Star
+
+# ------------------------------------------------------------------------------
+# [1] 高階換界石 (僅留 T11+) & 先驅石碑 & 終局門票
+# ------------------------------------------------------------------------------
+Show
+    BaseType "Waystone"
+    WaystoneTier >= 14
+    SetFontSize 44
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 80 80 255
+    SetBackgroundColor 150 20 20 250
+    PlayAlertSound 5 300
+    PlayEffect Red
+    MinimapIcon 0 Red Square
+
+Show
+    BaseType "Waystone"
+    WaystoneTier >= 11
+    SetFontSize 40
+    SetTextColor 255 230 110 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 55 40 8 240
+    PlayAlertSound 4 240
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Square
+
+Hide
+    BaseType "Waystone"
+    WaystoneTier < 11
+
+Show
+    BaseType "Tablet" "Barya" "Inscribed Ultimatum" "Logbook" "Simulacrum" "Invitation" "Fragment" "Crisis Fragment" "Idol"
+    SetFontSize 42
+    SetTextColor 255 190 100 255
+    SetBorderColor 249 115 22 255
+    SetBackgroundColor 55 25 8 245
+    PlayAlertSound 4 280
+    PlayEffect Orange
+    MinimapIcon 0 Orange Cross
+
+# ------------------------------------------------------------------------------
+# [2] 中高價通貨、高階符文、靈魂核心、精髓、高階寶石與珠寶
+# ------------------------------------------------------------------------------
+Show
+    BaseType "Exalted Orb" "Chaos Orb" "Vaal Orb" "Gemcutter's Prism" "Glassblower's Bauble" "Arcanist's Etcher"
+    SetFontSize 41
+    SetTextColor 255 215 100 255
+    SetBorderColor 255 200 60 255
+    SetBackgroundColor 45 32 10 245
+    PlayAlertSound 1 280
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+
+Show
+    BaseType "Soul Core" "Greater Iron Rune" "Perfect Iron Rune" "Greater Essence" "Perfect Essence" "Catalyst" "Splinter" "Distilled" "Liquid"
+    SetFontSize 38
+    SetTextColor 225 205 255 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 35 15 50 240
+    PlayAlertSound 2 220
+    PlayEffect Purple
+    MinimapIcon 1 Purple Diamond
+
+Show
+    BaseType "Uncut Spirit Gem"
+    SetFontSize 42
+    SetTextColor 255 230 90 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 60 45 5 245
+    PlayAlertSound 2 280
+    PlayEffect Yellow
+    MinimapIcon 0 Yellow Triangle
+
+Show
+    BaseType "Uncut Skill Gem" "Uncut Support Gem"
+    ItemLevel >= 18
+    SetFontSize 38
+    SetTextColor 120 220 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 10 30 45 235
+    PlayAlertSound 2 220
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Triangle
+
+Show
+    Class == "Jewels"
+    SetFontSize 40
+    SetTextColor 120 255 210 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 42 38 240
+    PlayAlertSound 2 240
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Diamond
+
+Show
+    BaseType "Gold"
+    StackSize >= 500
+    SetFontSize 30
+    SetTextColor 235 200 100 230
+    SetBackgroundColor 0 0 0 160
+
+Hide
+    Class "Currency"
+    BaseType "Scroll of Wisdom" "Orb of Transmutation" "Orb of Augmentation" "Regal Orb" "Orb of Alchemy" "Lesser Jeweller's Orb" "Armourer's Scrap" "Blacksmith's Whetstone" "Shard" "Lesser "
+
+# ------------------------------------------------------------------------------
+# [3] 頂級做裝胚子與畢業潛力黃裝 (ilvl >= 80)
+# ------------------------------------------------------------------------------
+Show
+    Class == "Bows"
+    ItemLevel >= 80
+    BaseType "Gemini Bow" "Twin Bow" "Dualstring Bow" "Zealot Bow" "Warmonger Bow" "Obliterator Bow"
+    SetFontSize 42
+    SetTextColor 74 222 128 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 10 40 22 245
+    PlayAlertSound 2 220
+    PlayEffect Green
+    MinimapIcon 1 Green Hexagon
+
+Show
+    Class == "Quivers"
+    ItemLevel >= 80
+    BaseType "Toxic Quiver" "Broadhead Quiver" "Volant Quiver" "Penetrating Quiver" "Primed Quiver"
+    SetFontSize 40
+    SetTextColor 74 222 128 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 10 36 20 240
+    MinimapIcon 2 Green Hexagon
+
+Show
+    Class == "Amulets" "Rings"
+    ItemLevel >= 80
+    BaseType "Solar Amulet" "Amethyst Ring"
+    SetFontSize 41
+    SetTextColor 250 204 21 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 35 28 10 245
+    PlayEffect Yellow Temp
+    MinimapIcon 1 Yellow Circle
+
+Show
+    Class == "Boots" "Body Armours" "Helmets" "Gloves" "Amulets" "Rings"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 110 255
+    SetBorderColor 74 222 128 240
+    SetBackgroundColor 14 32 20 235
+
+# ------------------------------------------------------------------------------
+# [4] 隱藏其餘全部雜物
+# ------------------------------------------------------------------------------
+Hide
+    Rarity <= Rare
+    SetFontSize 20

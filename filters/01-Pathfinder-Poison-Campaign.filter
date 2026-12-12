@@ -1,0 +1,293 @@
+# ==============================================================================
+# PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 專屬過濾器
+# 階段 1：第 1–6 章劇情拓荒 (Campaign Lv 1–65)
+# 適用版本：Patch 1.0.0 — Conquerors of Wraeclast (國際服繁中/英文通用)
+# 特色：翡翠毒綠亮框 = 毒弓/箭袋/閃避裝/移速鞋/精魂項鍊；紅白 = 神裝高價通貨
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# [0] 頂級神裝與超高價通貨 (紅字白底 + 巨字 + 紅光柱 + 音效)
+# ------------------------------------------------------------------------------
+Show
+    Class "Currency"
+    BaseType "Mirror of Kalandra" "Divine Orb" "Perfect Jeweller's Orb" "Greater Jeweller's Orb" "Orb of Annulment" "Orb of Chance" "Fracturing" "Hinekora"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+Show
+    BaseType "Omen of "
+    SetFontSize 42
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 100 0 255
+    SetBackgroundColor 90 15 15 245
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+# 流派核心傳奇基底 (裂舌 Zealot Bow / 瘟疫之指 Gauze Wraps / 蝮吻 Spined Bracers / 明恩 Amethyst Ring / 鰥寡 Crude Bow / 驟雨 Shortbow)
+Show
+    Rarity Unique
+    BaseType "Zealot Bow" "Gauze Wraps" "Spined Bracers" "Amethyst Ring" "Crude Bow" "Shortbow" "Dualstring Bow" "Iron Greaves"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 175 75 20 255
+    PlayAlertSound 6 300
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+
+# 所有其他傳奇裝備
+Show
+    Rarity Unique
+    SetFontSize 40
+    SetTextColor 255 140 60 255
+    SetBorderColor 255 140 60 255
+    SetBackgroundColor 45 20 8 240
+    PlayAlertSound 3 300
+    PlayEffect Brown
+    MinimapIcon 1 Brown Star
+
+# ------------------------------------------------------------------------------
+# [1] 精魂寶石 & 技能／輔助寶石 (精魂寶石特大金框，絕對不漏！)
+# ------------------------------------------------------------------------------
+Show
+    BaseType "Uncut Spirit Gem"
+    SetFontSize 44
+    SetTextColor 255 230 90 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 60 45 5 245
+    PlayAlertSound 2 300
+    PlayEffect Yellow
+    MinimapIcon 0 Yellow Triangle
+
+Show
+    BaseType "Uncut Skill Gem" "Uncut Support Gem"
+    SetFontSize 38
+    SetTextColor 120 220 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 10 30 45 235
+    PlayAlertSound 2 220
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Triangle
+
+# ------------------------------------------------------------------------------
+# [2] 拓荒必撿通貨、鐵符文 (+20%武器物理傷)、抗性符文、精髓與靈魂核心
+# ------------------------------------------------------------------------------
+Show
+    BaseType "Exalted Orb" "Chaos Orb" "Regal Orb" "Orb of Alchemy" "Lesser Jeweller's Orb" "Vaal Orb" "Artificer's Orb" "Gemcutter's Prism" "Glassblower's Bauble" "Arcanist's Etcher"
+    SetFontSize 40
+    SetTextColor 255 215 100 255
+    SetBorderColor 255 200 60 255
+    SetBackgroundColor 45 32 10 240
+    PlayAlertSound 1 280
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+
+# 毒弓神級符文：鐵符文 (Iron Rune) 特別用毒綠金框標示！
+Show
+    BaseType "Iron Rune"
+    SetFontSize 40
+    SetTextColor 74 222 128 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 12 45 25 245
+    PlayAlertSound 2 250
+    PlayEffect Green
+    MinimapIcon 1 Green Diamond
+
+# 抗性／屬性符文、靈魂核心、精髓、催化劑、裂片
+Show
+    BaseType "Rune" "Soul Core" "Essence of" "Catalyst" "Splinter" "Tablet" "Barya" "Inscribed Ultimatum" "Logbook" "Idol"
+    SetFontSize 36
+    SetTextColor 220 200 255 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 30 15 45 235
+    PlayAlertSound 2 200
+    PlayEffect Purple
+    MinimapIcon 2 Purple Diamond
+
+# 基礎拓荒通貨 (蛻變/增幅/磨刀石/護甲片/碎片/金幣)
+Show
+    Class "Currency"
+    BaseType "Orb of Transmutation" "Orb of Augmentation" "Blacksmith's Whetstone" "Armourer's Scrap" "Shard" "Scroll of Wisdom"
+    SetFontSize 34
+    SetTextColor 235 215 170 255
+    SetBorderColor 160 135 90 220
+    SetBackgroundColor 25 20 12 220
+
+Show
+    BaseType "Gold"
+    SetFontSize 30
+    SetTextColor 235 200 100 230
+    SetBackgroundColor 0 0 0 160
+
+# 換界石 & 珠寶 (劇情末期開始會掉)
+Show
+    BaseType "Waystone"
+    SetFontSize 40
+    SetTextColor 136 240 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 10 30 45 240
+    PlayAlertSound 4 280
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Square
+
+Show
+    Class == "Jewels"
+    SetFontSize 38
+    SetTextColor 120 255 210 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 40 38 235
+    PlayAlertSound 2 220
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Diamond
+
+# ------------------------------------------------------------------------------
+# [3] 毒爆追獵者專屬核心裝備 (翡翠毒綠框 RGB 74 222 128 — 看到就撿！)
+# ------------------------------------------------------------------------------
+
+# 3A. 所有稀有弓 (黃弓一律大字毒綠框＋綠光柱，每 10-15 級必換弓！)
+Show
+    Class == "Bows"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 74 222 128 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 10 38 22 245
+    PlayAlertSound 2 220
+    PlayEffect Green Temp
+    MinimapIcon 1 Green Hexagon
+
+# 3B. 優質物理／雙弦弓基底 (白/藍也顯示，方便自己點蛻變→增幅→富豪做拓荒弓)
+Show
+    Class == "Bows"
+    Rarity <= Magic
+    BaseType "Dualstring Bow" "Twin Bow" "Gemini Bow" "Zealot Bow" "Warmonger Bow" "Obliterator Bow" "Artillery Bow" "Cavalry Bow" "Composite Bow" "Warden Bow" "Snakewood Shortbow" "Ironwood Shortbow" "Shortbow" "Recurve Bow" "Heavy Bow" "Warbow" "Greatbow"
+    SetFontSize 37
+    SetTextColor 165 243 190 255
+    SetBorderColor 74 222 128 230
+    SetBackgroundColor 10 30 18 225
+
+# 3C. 毒弓核心箭袋 (特別高亮 Toxic / Broadhead / Volant / Penetrating / Serrated)
+Show
+    Class == "Quivers"
+    Rarity Rare
+    SetFontSize 40
+    SetTextColor 74 222 128 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 10 35 20 240
+    PlayEffect Green Temp
+    MinimapIcon 2 Green Hexagon
+
+Show
+    Class == "Quivers"
+    Rarity <= Magic
+    BaseType "Toxic Quiver" "Broadhead Quiver" "Volant Quiver" "Penetrating Quiver" "Serrated Quiver" "Primed Quiver"
+    SetFontSize 35
+    SetTextColor 165 243 190 255
+    SetBorderColor 74 222 128 200
+    SetBackgroundColor 10 28 18 215
+
+# 3D. 鞋子 (藍/黃皆高亮！拓荒優先翻 20-35% 移動速度鞋)
+Show
+    Class == "Boots"
+    Rarity Rare
+    SetFontSize 39
+    SetTextColor 255 235 120 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 20 35 18 235
+
+Show
+    Class == "Boots"
+    Rarity Magic
+    BaseEvasion > 0
+    SetFontSize 34
+    SetTextColor 160 220 255 255
+    SetBorderColor 74 222 128 180
+    SetBackgroundColor 12 24 22 210
+
+# 3E. 純閃避 / 閃避+護盾 防具 (胸甲/頭/手，自動濾掉純護甲重裝)
+Show
+    Class == "Body Armours" "Helmets" "Gloves"
+    Rarity Rare
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 110 255
+    SetBorderColor 74 222 128 240
+    SetBackgroundColor 14 32 20 230
+
+Show
+    Class == "Body Armours" "Helmets" "Gloves"
+    Rarity Magic
+    BaseEvasion > 0
+    BaseArmour == 0
+    AreaLevel <= 45
+    SetFontSize 33
+    SetTextColor 150 215 255 255
+    SetBorderColor 74 222 128 160
+    SetBackgroundColor 10 22 18 200
+
+# 3F. 精魂項鍊 (Solar Amulet) & 混沌抗性戒指 (Amethyst Ring) & 所有黃飾品
+Show
+    Class == "Amulets" "Rings"
+    BaseType "Solar Amulet" "Amethyst Ring"
+    SetFontSize 39
+    SetTextColor 250 204 21 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 35 28 10 235
+    MinimapIcon 2 Yellow Circle
+
+Show
+    Class == "Amulets" "Rings" "Belts"
+    Rarity Rare
+    SetFontSize 37
+    SetTextColor 255 225 110 255
+    SetBorderColor 220 180 70 230
+    SetBackgroundColor 30 24 10 225
+
+# ------------------------------------------------------------------------------
+# [4] 拓荒輔助：可拆解裝備 (有品質或插槽 → 拆解台拿工匠石/磨刀石碎片)
+# ------------------------------------------------------------------------------
+Show
+    Sockets > 0
+    SetFontSize 32
+    SetTextColor 180 225 255 255
+    SetBorderColor 56 189 248 210
+    SetBackgroundColor 10 22 35 210
+
+Show
+    Quality > 0
+    SetFontSize 32
+    SetTextColor 180 225 255 255
+    SetBorderColor 56 189 248 180
+    SetBackgroundColor 10 22 35 200
+
+# 藥劑與護符 (Charms)
+Show
+    Class "Flasks" "Charms"
+    AreaLevel <= 65
+    SetFontSize 31
+    SetTextColor 210 210 210 235
+    SetBorderColor 120 120 120 180
+    SetBackgroundColor 15 15 18 200
+
+# 其他所有稀有黃裝 (賣金幣或拆富豪石碎片)
+Show
+    Rarity Rare
+    SetFontSize 32
+    SetTextColor 240 220 120 230
+    SetBorderColor 140 125 70 160
+    SetBackgroundColor 18 16 10 195
+
+# ------------------------------------------------------------------------------
+# [5] 隱藏無關的垃圾白／藍裝 (保持畫面乾淨)
+# ------------------------------------------------------------------------------
+Hide
+    Rarity <= Magic
+    AreaLevel >= 5
+    SetFontSize 24

@@ -1,0 +1,273 @@
+# ==============================================================================
+# PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 專屬過濾器
+# 階段 2：異界初期刷圖 (Early Maps T1–T10)
+# 適用版本：Patch 1.0.0 — Conquerors of Wraeclast (國際服繁中/英文通用)
+# 特色：隱藏低階白藍雜物與卷軸；換界石分階級光柱；保留高階毒弓/箭袋/閃避裝與做裝基底
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# [0] 頂級神裝、超高價通貨與預兆
+# ------------------------------------------------------------------------------
+Show
+    Class "Currency"
+    BaseType "Mirror of Kalandra" "Divine Orb" "Perfect Jeweller's Orb" "Greater Jeweller's Orb" "Orb of Annulment" "Orb of Chance" "Fracturing" "Hinekora"
+    SetFontSize 45
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+Show
+    BaseType "Omen of "
+    SetFontSize 42
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 100 0 255
+    SetBackgroundColor 90 15 15 245
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+# 流派核心傳奇基底 (裂舌 / 瘟疫之指 / 蝮吻 / 明恩 / 屍骨之靴)
+Show
+    Rarity Unique
+    BaseType "Zealot Bow" "Gauze Wraps" "Spined Bracers" "Amethyst Ring" "Iron Greaves" "Dualstring Bow"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 175 75 20 255
+    PlayAlertSound 6 300
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+
+Show
+    Rarity Unique
+    SetFontSize 40
+    SetTextColor 255 140 60 255
+    SetBorderColor 255 140 60 255
+    SetBackgroundColor 45 20 8 240
+    PlayAlertSound 3 280
+    PlayEffect Brown
+    MinimapIcon 1 Brown Star
+
+# ------------------------------------------------------------------------------
+# [1] 換界石 (Waystones) 分階級亮框 & 先驅石碑 & 試煉／終局門票
+# ------------------------------------------------------------------------------
+Show
+    BaseType "Waystone"
+    WaystoneTier >= 11
+    SetFontSize 44
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 80 80 255
+    SetBackgroundColor 140 20 20 245
+    PlayAlertSound 5 300
+    PlayEffect Red
+    MinimapIcon 0 Red Square
+
+Show
+    BaseType "Waystone"
+    WaystoneTier >= 6
+    SetFontSize 40
+    SetTextColor 255 230 110 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 55 40 8 240
+    PlayAlertSound 4 260
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Square
+
+Show
+    BaseType "Waystone"
+    SetFontSize 36
+    SetTextColor 136 240 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 12 32 48 230
+    PlayAlertSound 4 200
+    PlayEffect Cyan
+    MinimapIcon 2 Cyan Square
+
+Show
+    BaseType "Tablet" "Barya" "Inscribed Ultimatum" "Logbook" "Simulacrum" "Invitation" "Fragment" "Crisis Fragment" "Idol"
+    SetFontSize 42
+    SetTextColor 255 190 100 255
+    SetBorderColor 249 115 22 255
+    SetBackgroundColor 55 25 8 245
+    PlayAlertSound 4 280
+    PlayEffect Orange
+    MinimapIcon 0 Orange Cross
+
+# ------------------------------------------------------------------------------
+# [2] 通貨、符文、精髓、寶石與珠寶
+# ------------------------------------------------------------------------------
+Show
+    BaseType "Exalted Orb" "Chaos Orb" "Regal Orb" "Orb of Alchemy" "Lesser Jeweller's Orb" "Vaal Orb" "Artificer's Orb" "Gemcutter's Prism" "Glassblower's Bauble" "Arcanist's Etcher"
+    SetFontSize 40
+    SetTextColor 255 215 100 255
+    SetBorderColor 255 200 60 255
+    SetBackgroundColor 45 32 10 240
+    PlayAlertSound 1 280
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Circle
+
+Show
+    BaseType "Iron Rune" "Soul Core" "Greater " "Perfect "
+    Class "Currency"
+    SetFontSize 38
+    SetTextColor 74 222 128 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 12 42 22 240
+    PlayAlertSound 2 240
+    PlayEffect Green
+    MinimapIcon 1 Green Diamond
+
+Show
+    BaseType "Essence of" "Catalyst" "Splinter" "Rune" "Distilled" "Liquid"
+    SetFontSize 36
+    SetTextColor 220 200 255 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 30 15 45 235
+    PlayAlertSound 2 200
+    PlayEffect Purple
+    MinimapIcon 2 Purple Diamond
+
+Show
+    BaseType "Uncut Spirit Gem"
+    SetFontSize 42
+    SetTextColor 255 230 90 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 60 45 5 245
+    PlayAlertSound 2 280
+    PlayEffect Yellow
+    MinimapIcon 0 Yellow Triangle
+
+Show
+    BaseType "Uncut Skill Gem" "Uncut Support Gem"
+    SetFontSize 36
+    SetTextColor 120 220 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 10 30 45 230
+    MinimapIcon 2 Cyan Triangle
+
+Show
+    Class == "Jewels"
+    SetFontSize 39
+    SetTextColor 120 255 210 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 42 38 240
+    PlayAlertSound 2 240
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Diamond
+
+# 隱藏卷軸與低階蛻變／增幅
+Hide
+    Class "Currency"
+    BaseType "Scroll of Wisdom" "Orb of Transmutation" "Orb of Augmentation" "Shard"
+
+Show
+    Class "Currency"
+    SetFontSize 33
+    SetTextColor 220 200 160 240
+    SetBorderColor 150 130 90 200
+    SetBackgroundColor 25 20 12 220
+
+Show
+    BaseType "Gold"
+    StackSize >= 200
+    SetFontSize 30
+    SetTextColor 235 200 100 230
+    SetBackgroundColor 0 0 0 160
+
+# ------------------------------------------------------------------------------
+# [3] 毒爆追獵者專屬裝備 (聚焦高階基底與閃避/EV-ES 黃裝)
+# ------------------------------------------------------------------------------
+# 高階毒弓黃裝
+Show
+    Class == "Bows"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 74 222 128 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 10 38 22 245
+    PlayEffect Green Temp
+    MinimapIcon 1 Green Hexagon
+
+# 高物等頂級弓做裝胚子 (ilvl >= 75)
+Show
+    Class == "Bows"
+    ItemLevel >= 75
+    BaseType "Gemini Bow" "Twin Bow" "Dualstring Bow" "Zealot Bow" "Warmonger Bow" "Obliterator Bow" "Artillery Bow"
+    SetFontSize 38
+    SetTextColor 165 243 190 255
+    SetBorderColor 74 222 128 240
+    SetBackgroundColor 10 30 18 230
+
+# 高階箭袋 (黃裝＋頂級白藍基底)
+Show
+    Class == "Quivers"
+    Rarity Rare
+    SetFontSize 40
+    SetTextColor 74 222 128 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 10 35 20 240
+    MinimapIcon 2 Green Hexagon
+
+Show
+    Class == "Quivers"
+    ItemLevel >= 75
+    BaseType "Toxic Quiver" "Broadhead Quiver" "Volant Quiver" "Penetrating Quiver" "Primed Quiver"
+    SetFontSize 35
+    SetTextColor 165 243 190 255
+    SetBorderColor 74 222 128 210
+    SetBackgroundColor 10 28 18 215
+
+# 精魂項鍊 & 紫晶戒指 & 稀有飾品
+Show
+    Class == "Amulets" "Rings"
+    BaseType "Solar Amulet" "Amethyst Ring"
+    ItemLevel >= 72
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 35 28 10 240
+    MinimapIcon 2 Yellow Circle
+
+Show
+    Class == "Amulets" "Rings" "Belts"
+    Rarity Rare
+    SetFontSize 37
+    SetTextColor 255 225 110 255
+    SetBorderColor 220 180 70 230
+    SetBackgroundColor 30 24 10 225
+
+# 鞋子 & 純閃避 / EV-ES 稀有防具
+Show
+    Class == "Boots" "Body Armours" "Helmets" "Gloves"
+    Rarity Rare
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 110 255
+    SetBorderColor 74 222 128 240
+    SetBackgroundColor 14 32 20 230
+
+# 拆解品質/多孔裝備 (僅限高品質或雙孔)
+Show
+    Sockets >= 2
+    SetFontSize 32
+    SetTextColor 180 225 255 255
+    SetBorderColor 56 189 248 200
+    SetBackgroundColor 10 22 35 205
+
+Show
+    Quality >= 10
+    SetFontSize 32
+    SetTextColor 180 225 255 255
+    SetBorderColor 56 189 248 180
+    SetBackgroundColor 10 22 35 200
+
+# ------------------------------------------------------------------------------
+# [4] 隱藏其餘所有無關黃裝與白藍垃圾 (大幅提升刷圖效率)
+# ------------------------------------------------------------------------------
+Hide
+    Rarity <= Rare
+    SetFontSize 22
