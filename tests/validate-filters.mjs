@@ -1,25 +1,32 @@
 import fs from 'node:fs';
 
 const VALID = new Set([
-  'Show', 'Hide', 'Class', 'BaseType', 'Rarity', 'ItemLevel', 'AreaLevel',
-  'WaystoneTier', 'Quality', 'Sockets', 'StackSize', 'BaseEvasion',
-  'BaseArmour', 'BaseEnergyShield', 'SetFontSize', 'SetTextColor',
-  'SetBorderColor', 'SetBackgroundColor', 'PlayAlertSound', 'PlayEffect',
-  'MinimapIcon',
+  'Show', 'Hide', 'Minimal', 'Continue', 'Class', 'BaseType', 'Rarity',
+  'ItemLevel', 'AreaLevel', 'WaystoneTier', 'Quality', 'Sockets', 'StackSize',
+  'BaseEvasion', 'BaseArmour', 'BaseEnergyShield', 'SetFontSize',
+  'SetTextColor', 'SetBorderColor', 'SetBackgroundColor', 'PlayAlertSound',
+  'PlayEffect', 'MinimapIcon', 'DisableDropSound', 'CustomAlertSound',
+  'HasExplicitMod', 'Corrupted', 'Mirrored', 'Identified', 'UnidentifiedItemTier',
+  'DropLevel', 'Height', 'Width', 'GemLevel', 'TransfiguredGem', 'FracturedItem',
+  'BaseDefencePercentile', 'AnyEnchantment', 'HasImplicitMod', 'LinkedSockets',
 ]);
 
 let totalErrs = 0;
 for (const f of fs.readdirSync('filters').filter((x) => x.endsWith('.filter'))) {
-  const lines = fs.readFileSync(`filters/${f}`, 'utf8').split(/\r?\n/);
+  const full = fs.readFileSync(`filters/${f}`, 'utf8');
+  const [overlay, base = ''] = full.split('[BASE FILTER]');
   let errs = 0;
-  lines.forEach((l, i) => {
+  overlay.split(/\r?\n/).forEach((l, i) => {
     const t = l.trim();
     if (!t || t.startsWith('#')) return;
     const kw = t.split(/\s+/)[0];
     if (!VALID.has(kw)) { console.error(`${f}:${i + 1} unknown keyword: ${kw}`); errs++; }
     if ((t.split('"').length - 1) % 2 !== 0) { console.error(`${f}:${i + 1} unbalanced quotes`); errs++; }
   });
-  console.log(`${f}: ${errs === 0 ? 'SYNTAX OK' : `${errs} ERRORS`}`);
-  totalErrs += errs;
+  const hasBase = base.includes('NeverSink');
+  const checks = ['Class == "Bows"', 'Class == "Quivers"', 'BaseEvasion', 'Iron Rune', 'Solar Amulet', 'Amethyst Ring', 'Dualstring Bow'];
+  const missingInBase = checks.filter((c) => !base.includes(c));
+  console.log(`${f}: overlay ${errs === 0 ? 'OK' : errs + ' ERRS'} | NeverSink 1.0 base: ${hasBase ? 'YES' : 'NO'} | base cross-check missing: ${missingInBase.length ? missingInBase.join(', ') : 'none'}`);
+  totalErrs += errs + (hasBase ? 0 : 1);
 }
 process.exit(totalErrs ? 1 : 0);

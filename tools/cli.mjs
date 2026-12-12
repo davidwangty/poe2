@@ -32,6 +32,7 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
   gen-classes              Regenerate kb/02-classes from the synced passive tree
   render-tree --class <C> --targets "Notable1,Notable2" --out <file.svg> [--title "..."]
                            Render a real 1.0 passive tree route SVG image from official coordinates
+  build-filter             Download latest NeverSink PoE2 1.0 base filters & inject Pathfinder overlays
 `;
 
 async function main() {
@@ -127,6 +128,12 @@ async function main() {
       });
       const r = renderTreeSvg({ className: args.class || 'Ranger', targets, outFile: args.out || 'kb/06-builds/assets/tree.svg', title: args.title });
       console.log(`Rendered ${r.outFile} (${r.points} pts, ${r.edges} edges, ${r.targets} targets)`);
+      break;
+    }
+    case 'build-filter': {
+      const { buildFilters } = await import('./lib/build-filter.mjs');
+      const res = await buildFilters();
+      for (const b of res) console.log(`  Built ${b.out} (base: ${b.base} ${b.version}, ${b.lines} lines)`);
       break;
     }
     case 'web-fetch': {
