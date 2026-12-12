@@ -30,6 +30,8 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
                            Decode a PoB2 build, translate to 繁中, save to kb/06-builds/imported
   web-fetch <slug> [slug...] Save PoE2DB pages (繁中+EN text) to kb/90-reference/poe2db/<slug>.md
   gen-classes              Regenerate kb/02-classes from the synced passive tree
+  render-tree --class <C> --targets "Notable1,Notable2" --out <file.svg> [--title "..."]
+                           Render a real 1.0 passive tree route SVG image from official coordinates
 `;
 
 async function main() {
@@ -117,6 +119,16 @@ async function main() {
       break;
     }
     case 'gen-classes': { const r = (await import('./lib/gen-classes.mjs')).genClasses(); console.log('Generated: ' + r.join(', ')); break; }
+    case 'render-tree': {
+      const { renderTreeSvg } = await import('./lib/render-tree.mjs');
+      const targets = String(args.targets || '').split(',').map((s) => s.trim()).filter(Boolean).map((s) => {
+        const [name, label] = s.split('|').map((x) => x.trim());
+        return { name, label: label || name };
+      });
+      const r = renderTreeSvg({ className: args.class || 'Ranger', targets, outFile: args.out || 'kb/06-builds/assets/tree.svg', title: args.title });
+      console.log(`Rendered ${r.outFile} (${r.points} pts, ${r.targets} targets)`);
+      break;
+    }
     case 'web-fetch': {
       const { fetchPoe2dbPage } = await import('./lib/sync-db.mjs');
       for (const slug of rest) {

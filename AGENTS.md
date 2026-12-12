@@ -24,8 +24,13 @@ Run with `node tools/cli.mjs <command>` (on Windows PowerShell, prefer `node too
 | `node tools/cli.mjs pob-import <pobb.in\|code> [--name slug]` | Yes (if URL) | Decode PoB2 build, translate gems/uniques to `zh-TW`, save to `kb/06-builds/imported/` |
 | `node tools/cli.mjs web-fetch <slug> [...]` | Yes | Fetch bilingual PoE2DB pages into `kb/90-reference/poe2db/` |
 | `node tools/cli.mjs gen-classes` | Offline | Regenerate `kb/02-classes/*.md` from synced passive tree |
+| `node tools/cli.mjs render-tree --class <C> --targets "N1\|Label1,..." --out <svg>` | Offline | Render real PoE2 1.0 passive tree route SVG image from official coordinates |
 
 ## Conventions
 - Do **not** scrape `poe2wiki.net` programmatically (it is gated by an anti-bot proof-of-work challenge).
 - Keep large/ephemeral caches under `data/.cache/` (gitignored).
 - When adding new guides to `kb/`, write in Traditional Chinese and include English names in parentheses for items, gems, stats, and mechanics.
+- **Standard Build Guide Format (`kb/06-builds/`):** Every new build guide should include:
+  1. Both a **Markdown guide** (`<slug>.md`) and a self-contained dark-theme **interactive HTML guide** (`<slug>.html`) with stage tabs, persistent checkboxes, and copyable Trade CLI commands.
+  2. A **visual Passive Skill Tree SVG image** (`kb/06-builds/assets/<slug>-tree.svg`) rendered from the official passive tree coordinates via `node tools/cli.mjs render-tree` and embedded in both `.md` and `.html`.
+  3. A **Complete Skill & Spirit Gem Acquisition & Usage table** listing every skill/spirit gem's category tab (explicitly flagging cross-class tabs like `Occult / 神秘學`), Spirit cost, attribute/low-level (壓等) tips, and exact activation steps.

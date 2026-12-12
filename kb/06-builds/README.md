@@ -1,8 +1,10 @@
 # 流派管理與 PoB2 匯入指南 (Builds & Path of Building 2)
 
 ## 1. 完整流派攻略與目前 1.0 熱門統計
-- **開荒推薦完整攻略：** [PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1 級到異界完整教學](poisonburst-arrow-pathfinder-1.0.md)
+- **開荒推薦完整攻略：** [PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1 級到異界完整教學](poisonburst-arrow-pathfinder-1.0.md)（[互動 HTML 版](poisonburst-arrow-pathfinder-1.0.html) · [天賦樹 SVG 路線圖](assets/poisonburst-arrow-pathfinder-tree.svg)）
 - 即時統計請見：[Conquerors of Wraeclast 流派熱門度 (poe.ninja)](meta-conquerors-of-wraeclast.md)
+
+> **本知識庫流派攻略標準格式：** 每份完整流派攻略皆包含 ① Markdown + 互動暗黑 HTML 雙版本 ② 由官方 1.0 天賦樹座標自動產生的 **SVG 天賦樹路線圖**（`node tools/cli.mjs render-tree`）③ 全技能／精魂寶石取得分類、壓等與操作總表。
 - 更新最新統計：
   ```powershell
   node tools/cli.mjs meta

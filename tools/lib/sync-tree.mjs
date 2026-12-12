@@ -23,6 +23,16 @@ export async function syncTree() {
   writeJson(path.join(DATA, 'tree', 'keystones.json'), keystones);
   writeJson(path.join(DATA, 'tree', 'notables.json'), notables);
   writeJson(path.join(DATA, 'tree', 'ascendancy-nodes.json'), ascNodes);
-  console.log(`  -> ${classes.length} classes, ${keystones.length} keystones, ${notables.length} notables, ${ascNodes.length} ascendancy nodes`);
+  // Compact graph for offline SVG passive tree rendering (main tree only, no ascendancy islands)
+  const mainNodes = nodes.filter((n) => !n.ascendancyId && typeof n.x === 'number' && typeof n.y === 'number');
+  const mainSet = new Set(mainNodes.map((n) => n.key));
+  const graph = {};
+  for (const n of mainNodes) {
+    const kind = n.isKeystone ? 2 : n.isNotable ? 1 : n.isJewelSocket ? 4 : (/^(MARAUDER|RANGER|DUELIST|WITCH|TEMPLAR|SHADOW|MONK|SIX)$/i.test(n.name || '') ? 3 : 0);
+    const nb = [...new Set([...(n.out ?? []), ...(n.in ?? [])])].filter((id) => mainSet.has(id));
+    graph[n.key] = { x: Math.round(n.x), y: Math.round(n.y), k: kind, n: n.name || '', e: nb };
+  }
+  writeJson(path.join(DATA, 'tree', 'graph.json'), graph, false);
+  console.log(`  -> ${classes.length} classes, ${keystones.length} keystones, ${notables.length} notables, ${ascNodes.length} ascendancy nodes, ${mainNodes.length} graph nodes`);
   return { classes, keystones, notables, ascNodes };
 }
