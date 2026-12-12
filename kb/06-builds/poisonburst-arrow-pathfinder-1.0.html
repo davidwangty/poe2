@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 完整攻略</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #141820;
+      --panel-2: #1b212c;
+      --border: #2a3342;
+      --text: #e6ebf2;
+      --muted: #9aa7b8;
+      --gold: #dfb86b;
+      --poison: #4ade80;
+      --poison-dim: rgba(74, 222, 128, 0.14);
+      --support: #60a5fa;
+      --support-dim: rgba(96, 165, 250, 0.14);
+      --spirit: #facc15;
+      --spirit-dim: rgba(250, 204, 21, 0.14);
+      --danger: #f87171;
+      --danger-dim: rgba(248, 113, 113, 0.12);
+      --unique: #d97742;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, #13221a 0%, var(--bg) 42%);
+      color: var(--text);
+      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 18px 80px; }
+    header.hero {
+      background: linear-gradient(135deg, #16221c 0%, #151923 65%, #231b15 100%);
+      border: 1px solid #2e4a38;
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .badge {
+      font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--muted);
+    }
+    .badge.green { color: var(--poison); border-color: rgba(74,222,128,0.4); background: var(--poison-dim); }
+    .badge.gold { color: var(--gold); border-color: rgba(223,184,107,0.4); background: rgba(223,184,107,0.12); }
+    h1 { margin: 0 0 6px; font-size: 28px; color: var(--gold); letter-spacing: 0.5px; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 14px; }
+
+    nav.toc {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; flex-wrap: wrap; gap: 8px;
+      background: rgba(11, 13, 16, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0; margin-bottom: 22px;
+    }
+    nav.toc a {
+      color: var(--text); text-decoration: none; font-size: 13px; font-weight: 600;
+      padding: 6px 12px; border-radius: 8px; background: var(--panel); border: 1px solid var(--border);
+      transition: 0.15s;
+    }
+    nav.toc a:hover { border-color: var(--poison); color: var(--poison); }
+
+    section {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 22px 24px; margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 14px; font-size: 20px; color: var(--gold);
+      border-bottom: 1px solid var(--border); padding-bottom: 8px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    h3 { margin: 18px 0 8px; font-size: 16px; color: var(--poison); }
+    p { margin: 8px 0; }
+    ul, ol { margin: 8px 0; padding-left: 22px; }
+    li { margin: 5px 0; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .card {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+    }
+    .card.warn { border-color: rgba(248, 113, 113, 0.45); background: var(--danger-dim); }
+    .card.tip { border-color: rgba(74, 222, 128, 0.35); background: rgba(74, 222, 128, 0.06); }
+    .card-title { font-weight: 700; color: var(--gold); margin-bottom: 6px; font-size: 15px; }
+    .card.warn .card-title { color: var(--danger); }
+
+    .gem {
+      display: inline-block; font-size: 12.5px; font-weight: 600;
+      padding: 2px 8px; border-radius: 6px; margin: 2px 2px;
+      border: 1px solid transparent;
+    }
+    .gem.skill { color: var(--poison); background: var(--poison-dim); border-color: rgba(74,222,128,0.35); }
+    .gem.sup { color: var(--support); background: var(--support-dim); border-color: rgba(96,165,250,0.35); }
+    .gem.spirit { color: var(--spirit); background: var(--spirit-dim); border-color: rgba(250,204,21,0.35); }
+    .gem.unique { color: var(--unique); background: rgba(217,119,66,0.14); border-color: rgba(217,119,66,0.4); }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      cursor: pointer; background: var(--panel-2); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px;
+      font-size: 13.5px; font-weight: 700; font-family: inherit; transition: 0.15s;
+    }
+    .tab-btn.active, .tab-btn:hover { color: #0b0d10; background: var(--poison); border-color: var(--poison); }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
+    th, td { border: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: top; }
+    th { background: #1c222e; color: var(--gold); font-weight: 700; }
+    tr:nth-child(even) td { background: rgba(255,255,255,0.015); }
+
+    .check-item { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; user-select: none; }
+    .check-item input { margin-top: 4px; accent-color: var(--poison); width: 16px; height: 16px; cursor: pointer; }
+    .check-item.done { opacity: 0.58; text-decoration: line-through; }
+
+    .cmd-box {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #0a0c0f; border: 1px solid var(--border); border-radius: 8px;
+      padding: 8px 12px; margin: 8px 0; font-family: Consolas, monospace; font-size: 13px; color: #cbd5e1;
+      overflow-x: auto;
+    }
+    .copy-btn {
+      flex-shrink: 0; cursor: pointer; background: var(--panel-2); color: var(--gold);
+      border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px;
+      font-size: 12px; font-family: inherit; font-weight: 600;
+    }
+    .copy-btn:hover { border-color: var(--gold); }
+    .note-tag { font-size: 12px; color: var(--muted); }
+    .rotation {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      background: var(--panel-2); border: 1px dashed rgba(74,222,128,0.45);
+      border-radius: 10px; padding: 12px 14px; margin-top: 12px;
+    }
+    .arrow { color: var(--gold); font-weight: 900; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badges">
+        <span class="badge gold">Patch 1.0.0 — Conquerors of Wraeclast</span>
+        <span class="badge green">遊俠 Ranger → 追獵者 Pathfinder</span>
+        <span class="badge">國際服 International + 繁體中文</span>
+        <span class="badge">進度勾選自動儲存於瀏覽器</span>
+      </div>
+      <h1>毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder)</h1>
+      <p class="subtitle">從 1 級開荒到 T15+ 異界終局｜全階段技能連線、1.0 官方天賦大點、昇華順序、換弓節奏與國際服查價指令</p>
+    </header>
+
+    <nav class="toc">
+      <a href="#mechanics">1. 核心機制與避坑</a>
+      <a href="#ascendancy">2. 追獵者昇華順序</a>
+      <a href="#skills">3. 1 級→異界技能連線</a>
+      <a href="#passives">4. 天賦樹與關鍵大點</a>
+      <a href="#gear">5. 裝備詞綴與傳奇</a>
+      <a href="#faq">6. 常見問題 FAQ</a>
+    </nav>
+
+    <!-- 1. 核心機制 -->
+    <section id="mechanics">
+      <h2>一、核心機制與 1.0 必懂避坑指南</h2>
+      <div class="grid-2">
+        <div class="card tip">
+          <div class="card-title">為什麼 1.0 毒爆追獵者是頂級開荒？</div>
+          <ul>
+            <li><strong>一箭清屏：</strong><span class="gem skill">毒爆箭矢 (Poisonburst Arrow)</span> 配 <span class="gem spirit">瘟疫之捷 (Herald of Plague)</span> 與 <span class="gem sup">爆裂瘟疫 (Bursting Plague)</span>，中毒擴散＋死亡爆炸。</li>
+            <li><strong>極致走射：</strong>追獵者免疫緩速、衝刺免重暈、移動射擊減速降低，走位手感全職業頂尖。</li>
+            <li><strong>受惠 1.0 改動：</strong>1.0 移除大量天賦暴擊率，毒爆流<strong>完全不走暴擊</strong>，反而吃滿「中毒加速造成傷害」與高層數疊毒。</li>
+          </ul>
+        </div>
+        <div class="card warn">
+          <div class="card-title">新手最常踩的 3 個機制地雷</div>
+          <ol>
+            <li><strong>只吃物理＋混沌基礎傷：</strong>火／冰／電點傷預設<strong>不能中毒</strong>（除非後期穿 <span class="gem unique">瘟疫之指 (Plaguefinger)</span>）。拓荒挑弓只看<strong>物理 DPS</strong>！</li>
+            <li><strong>別無腦堆「增加混沌傷害」：</strong>它多半只加直擊混沌傷；正確增傷是<strong>物理點傷、投射物技能等級、弓／投射物傷害、中毒幅度 (Magnitude)、+1 中毒上限、中毒加速造成傷害</strong>。</li>
+            <li><strong>補回中毒持續時間：</strong>第 1 昇華讓上限翻倍但持續時間 -50%，務必點持續時間大點，打王才疊得滿 6–8 層。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 昇華順序 -->
+    <section id="ascendancy">
+      <h2>二、追獵者 (Pathfinder) 8 點昇華順序</h2>
+      <p class="note-tag">點選卡片可勾選你的目前進度（會自動記在瀏覽器）：</p>
+      <div class="grid-4">
+        <div class="card">
+          <label class="check-item" data-key="asc-1">
+            <input type="checkbox" />
+            <div>
+              <div class="card-title">1st (2點) 懾人劇毒</div>
+              <div class="note-tag">Overwhelming Toxicity</div>
+              <p>目標最大中毒層數<strong>變為雙倍</strong>（-50% 中毒持續時間）。打王傷害立刻起飛，必先點！</p>
+            </div>
+          </label>
+        </div>
+        <div class="card">
+          <label class="check-item" data-key="asc-2">
+            <input type="checkbox" />
+            <div>
+              <div class="card-title">2nd (4點) 無情追獵</div>
+              <div class="note-tag">Relentless Pursuit</div>
+              <p><strong>速度不受緩速影響</strong>。無視冰緩地面、時空鎖鍊與減速陷阱，推圖超順。</p>
+            </div>
+          </label>
+        </div>
+        <div class="card">
+          <label class="check-item" data-key="asc-3">
+            <input type="checkbox" />
+            <div>
+              <div class="card-title">3rd (6點) 衝刺突擊</div>
+              <div class="note-tag">Running Assault</div>
+              <p>衝刺無法被沉重暈眩，且<strong>移動施放技能移速懲罰 -40%</strong>。異界走射神技。</p>
+            </div>
+          </label>
+        </div>
+        <div class="card">
+          <label class="check-item" data-key="asc-4">
+            <input type="checkbox" />
+            <div>
+              <div class="card-title">4th (8點) 永續實踐</div>
+              <div class="note-tag">Sustainable Practices</div>
+              <p><strong>閃避值的 60% 提供元素傷害減免</strong>。終局核心防禦（備選：<span class="note-tag">耐久靈藥 Enduring Elixirs</span>）。</p>
+            </div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 分階段技能連線 -->
+    <section id="skills">
+      <h2>三、1 級到異界：分階段技能連線與實戰</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="s1">Act 1 (Lv 1–16)</button>
+        <button class="tab-btn" data-tab="s2">Act 2–3 (Lv 17–45)</button>
+        <button class="tab-btn" data-tab="s3">Act 4–6 (Lv 46–65)</button>
+        <button class="tab-btn" data-tab="s4">異界終局 (T1–T15+)</button>
+      </div>
+
+      <div class="tab-pane active" id="s1">
+        <h3>Act 1 起步期（Lv 1–16）</h3>
+        <ul>
+          <li><span class="gem skill">毒爆箭矢 (Poisonburst Arrow)</span> ＋ <span class="gem sup">穿透 I (Pierce I)</span> ＋ <span class="gem sup">疾速攻擊 I (Rapid Attacks I)</span>（3 孔補 <span class="gem sup">致命毒藥 I</span> 或 <span class="gem sup">爆裂瘟疫</span>）</li>
+          <li><span class="gem skill">藤蔓箭矢 (Vine Arrow)</span> ＋ <span class="gem sup">延長持續時間 I (Prolonged Duration I)</span> ＋ <span class="gem sup">增幅光環 I (Magnified Area I)</span> — 射頭目腳下緩速＋觸發額外毒傷。</li>
+          <li><strong>精魂 (30)：</strong>擊敗迷霧之王拿 +30 精魂後立刻開 <span class="gem spirit">瘟疫之捷 (Herald of Plague)</span>。</li>
+        </ul>
+      </div>
+
+      <div class="tab-pane" id="s2">
+        <h3>Act 2–3 成形期（Lv 17–45｜拿到第 1 昇華＋累計 60 精魂）</h3>
+        <ul>
+          <li><span class="gem skill">毒爆箭矢 (Poisonburst Arrow)</span> ＋ <span class="gem sup">多重射擊 I (Multishot I)</span> ＋ <span class="gem sup">穿透 I/II</span> ＋ <span class="gem sup">爆裂瘟疫 (Bursting Plague)</span>（打王可把多重換 <span class="gem sup">致命毒藥 II</span>）</li>
+          <li><span class="gem skill">毒素植栽 (Toxic Growth)</span> ＋ <span class="gem sup">集中範圍 (Concentrated Area)</span> ＋ <span class="gem sup">致命毒藥 I/II</span> ＋ <span class="gem sup">遞增之毒 (Escalating Poison)</span> — <strong>種毒莢再用毒爆箭矢灌滿引爆！</strong></li>
+          <li><span class="gem skill">毒氣箭矢 (Gas Arrow)</span> ＋ <span class="gem sup">衰敗 (Corrosion)</span>（中毒同時破甲）＋ <span class="gem sup">極速苦痛 I (Swift Affliction I)</span></li>
+          <li><span class="gem skill">絕望 (Despair)</span> ＋ <span class="gem sup">增強詛咒 (Heightened Curse)</span> ＋ <span class="gem sup">專注詛咒 (Focused Curse)</span>（降頭目混沌抗性）</li>
+          <li><strong>精魂 (60)：</strong><span class="gem spirit">瘟疫之捷 (30)</span> ＋ <span class="gem spirit">風魔舞者 (Wind Dancer, 30)</span>（缺傷害可暫改 <span class="gem spirit">病疫之難 Plague Bearer</span>）</li>
+        </ul>
+      </div>
+
+      <div class="tab-pane" id="s3">
+        <h3>Act 4–6 飛速推圖期（Lv 46–65｜劇情總計 100 精魂）</h3>
+        <p>Act 5 拿到 +40 永久精魂後湊滿 <strong>100 精魂</strong>，優先用高階工匠石把 <span class="gem skill">毒爆箭矢</span> 開到 4–5 連：</p>
+        <ul>
+          <li><span class="gem spirit">瘟疫之捷 (Herald of Plague, 30)</span> — 清圖中毒擴散</li>
+          <li><span class="gem spirit">凋零光環 (Withering Presence, 30)</span> — 讓附近敵人自動疊凋零，最多 <strong>+50% 混沌／中毒承傷</strong>！</li>
+          <li><span class="gem spirit">風魔舞者 (Wind Dancer, 30)</span> 或 <span class="gem spirit">鬼魂之舞 (Ghost Dance, 30)</span>（EV/ES 複合防禦用）</li>
+        </ul>
+      </div>
+
+      <div class="tab-pane" id="s4">
+        <h3>異界終局完整技能組（T1–T15+）</h3>
+        <table>
+          <thead>
+            <tr><th>技能（繁中 / English）</th><th>定位</th><th>推薦 5–6 連輔助寶石</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="gem skill">毒爆箭矢 (Poisonburst Arrow)</span></td>
+              <td>主力清圖</td>
+              <td><span class="gem sup">多重射擊 II</span> <span class="gem sup">爆裂瘟疫</span> <span class="gem sup">致命毒藥 II</span> <span class="gem sup">疾速攻擊 II</span> <span class="gem sup">穿透 II/III</span>（或 <span class="gem sup">分裂 Fork</span>）</td>
+            </tr>
+            <tr>
+              <td><span class="gem skill">毒素植栽 (Toxic Growth)</span></td>
+              <td>頭目爆發</td>
+              <td><span class="gem sup">集中範圍</span> <span class="gem sup">遞增之毒</span> <span class="gem sup">致命毒藥 II</span> <span class="gem sup">極速苦痛 II</span> <span class="gem sup">分量 (Heft)</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem skill">藤蔓箭矢 (Vine Arrow)</span></td>
+              <td>緩速＋增幅</td>
+              <td><span class="gem sup">延長持續時間 II</span> <span class="gem sup">增幅光環 II</span> <span class="gem sup">凋零之觸 (Withering Touch)</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem skill">毒氣箭矢 (Gas Arrow)</span></td>
+              <td>破甲毒雲</td>
+              <td><span class="gem sup">衰敗 (Corrosion)</span> <span class="gem sup">增幅光環 I/II</span> <span class="gem sup">極速苦痛 I/II</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem skill">絕望 (Despair)</span></td>
+              <td>降混抗詛咒</td>
+              <td><span class="gem sup">增強詛咒</span> <span class="gem sup">詛咒地面 (Cursed Ground)</span> <span class="gem sup">延長持續時間 I/II</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem spirit">常駐精魂光環</span></td>
+              <td>100–150 精魂</td>
+              <td><span class="gem spirit">瘟疫之捷 (30)</span> ＋ <span class="gem spirit">凋零光環 (30)</span> ＋ <span class="gem spirit">風魔舞者 / 鬼魂之舞 (30)</span>（高精魂加開 <span class="gem spirit">病疫之難</span>）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rotation">
+        <strong style="color:var(--gold)">頭目輸出循環：</strong>
+        <span class="gem spirit">靠凋零光環貼近</span> <span class="arrow">→</span>
+        <span class="gem skill">絕望</span> <span class="arrow">→</span>
+        <span class="gem skill">藤蔓箭矢</span> <span class="arrow">→</span>
+        <span class="gem skill">毒素植栽</span> <span class="arrow">→</span>
+        <span class="gem skill">毒爆箭矢引爆疊滿層數</span> <span class="arrow">→</span>
+        <span class="gem spirit">病疫之難收尾</span>
+      </div>
+    </section>
+
+    <!-- 4. 天賦樹 -->
+    <section id="passives">
+      <h2>四、天賦樹路線與 1.0 必點大點 (Official 1.0 Tree)</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">分級點法節奏</div>
+          <ol>
+            <li><strong>Lv 1–20：</strong>先拿遊俠出門右側的<strong>投射物傷、弓傷、攻速、移速</strong>，推進最快。</li>
+            <li><strong>Lv 21–45：</strong>往右下／中右補齊<strong>+1 中毒上限、中毒幅度、中毒持續時間</strong>。</li>
+            <li><strong>Lv 46–70：</strong>補<strong>閃避 (EV)</strong>、EV/ES、擊殺回血與珠寶孔。</li>
+            <li><strong>武器套裝天賦 (24點)：</strong>武器組 I 點刷圖範圍／<code>Low Tolerance</code>；武器組 II 點打王疊毒／詛咒效果。</li>
+          </ol>
+        </div>
+        <div class="card">
+          <div class="card-title">必點 1.0 官方大點清單</div>
+          <ul>
+            <li><strong>Low Tolerance：</strong>對未中毒敵人 +60% 中毒幅度（一箭清屏神點）</li>
+            <li><strong>First Sting：</strong>對未中毒敵人 +50% 中毒機率、+30% 幅度</li>
+            <li><strong>Leeching Toxins：</strong>+30% 中毒幅度、<strong>擊殺中毒敵人回 3% 生命</strong></li>
+            <li><strong>Building Toxins / Stacking Toxins：</strong>各提供 <strong>+1 最大中毒層數</strong></li>
+            <li><strong>Crippling Toxins：</strong>+25% 中毒幅度、對中毒目標 25% 癱瘓</li>
+            <li><strong>Lasting / Escalating Toxins / Toxic Sludge：</strong>大幅補回中毒持續時間</li>
+            <li><strong>Viridi's Boon：</strong>喝藥得猛攻 (Onslaught)、喝紅水解毒</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 裝備與傳奇 -->
+    <section id="gear">
+      <h2>五、裝備詞綴優先級、傳奇與國際服查價指令</h2>
+      <div class="card tip" style="margin-bottom:14px">
+        <div class="card-title">拓荒第一鐵律：每 10–15 級必換高物理底傷弓！</div>
+        <p>撿高等白／藍弓（優先雙弦弓 <code>Dualstring Bow</code> 或高物傷基底）用蛻變→增幅→富豪→崇高點出「物理點傷 + %物理傷」，<strong>打滿 2 孔塞鐵符文 (Iron Rune)</strong>，每次升級務必翻商店！</p>
+      </div>
+
+      <table>
+        <thead>
+          <tr><th>部位</th><th>優先詞綴（繁中 / English）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>弓 (Bow)</strong></td><td>高物理點傷 + 高 % 物理傷 ＞ 投射物技能等級 (<code>+Level Projectile Skills</code>) ＞ 攻速 ＞ 額外箭矢</td></tr>
+          <tr><td><strong>箭袋 (Quiver)</strong></td><td>弓技能傷害 + 物理點傷 + 投射物技能等級 + 攻擊速度 + 投射物速度</td></tr>
+          <tr><td><strong>胸甲 (Body)</strong></td><td>高閃避 (EV) 或 EV/ES ＋ 最大生命 ＋ <strong>精魂 (Spirit)</strong> ＋ 元素／混沌抗性</td></tr>
+          <tr><td><strong>鞋子 (Boots)</strong></td><td><strong>25–35% 移動速度 (Movement Speed)</strong> ＋ 最大生命 ＋ 抗性 ＋ 閃避</td></tr>
+          <tr><td><strong>項鍊 (Amulet)</strong></td><td><strong>投射物技能等級</strong> ＋ <strong>精魂 (Spirit)</strong> ＋ 生命 ＋ 抗性（塗油推薦 <code>Low Tolerance</code> 或 <code>Building Toxins</code>）</td></tr>
+          <tr><td><strong>戒指 / 手套</strong></td><td>物理點傷 ＋ 生命 ＋ 抗性 ＋ <strong>擊殺回魔 (Gain # Mana per Enemy Killed)</strong>（解魔神詞綴）</td></tr>
+        </tbody>
+      </table>
+
+      <h3>高 CP 值過渡／終局傳奇</h3>
+      <div class="grid-2">
+        <div class="card">
+          <span class="gem unique">裂舌 (Slivertongue)</span> <span class="note-tag">Zealot Bow</span>
+          <p>CP 值最高進異界神弓！穿透／分裂＋高底傷，可直接打穿 T15 再換頂級黃弓。</p>
+        </div>
+        <div class="card">
+          <span class="gem unique">瘟疫之指 (Plaguefinger)</span> <span class="note-tag">Gauze Wraps</span>
+          <p>讓<strong>火／冰／電所有傷害都能中毒</strong>！中後期轉高元素 DPS 弓的核心傳奇。</p>
+        </div>
+        <div class="card">
+          <span class="gem unique">蝮吻 (Snakebite)</span> / <span class="gem unique">明恩的慧心 (Ming's Heart)</span>
+          <p>高階增傷配件：蝮吻強化疊毒上限；明恩提供大量額外混沌傷（會扣血防）。</p>
+        </div>
+        <div class="card">
+          <span class="gem unique">鰥寡之托 (Widowhail)</span> / <span class="gem unique">驟雨之弦 (Quill Rain)</span>
+          <p>前期極佳過渡弓：鰥寡放大極品箭袋；驟雨超高攻速快速疊毒。</p>
+        </div>
+      </div>
+
+      <h3>一鍵查國際服即時價格（複製貼到 PowerShell 執行）</h3>
+      <div class="cmd-box">
+        <code>node tools/cli.mjs trade 裂舌 --live --limit 5</code>
+        <button class="copy-btn">複製</button>
+      </div>
+      <div class="cmd-box">
+        <code>node tools/cli.mjs trade 瘟疫之指 --live --limit 5</code>
+        <button class="copy-btn">複製</button>
+      </div>
+      <div class="cmd-box">
+        <code>node tools/cli.mjs trade --stat "移動速度>=25" --stat "最大生命>=70" --stat "火焰抗性>=25"</code>
+        <button class="copy-btn">複製</button>
+      </div>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section id="faq">
+      <h2>六、常見問題排解 (FAQ)</h2>
+      <ul>
+        <li><strong>缺魔怎麼辦？</strong> 戒指或手套找 1 條 <code>擊殺回復魔力 (Gain # Mana per Enemy Killed)</code>，推圖立刻無腦回魔；非主力輔助寶石別無腦升太高避免耗魔暴增。</li>
+        <li><strong>進異界容易暴斃？</strong> 確認火／冰／電三抗滿 75%、混抗 0–30%+，開 <code>風魔舞者</code> 並點出第 4 昇華 <code>永續實踐</code>，別站樁吃頭目紅光大招。</li>
+        <li><strong>何時轉瘟疫之指元素毒弓？</strong> 先用高物傷黃弓或 <code>裂舌</code> 存錢，買到 <code>瘟疫之指</code> 且能入手總元素 DPS 高於同價位物理弓的裝備時再轉。</li>
+      </ul>
+    </section>
+
+    <footer>PoE2 1.0 Knowledge Base · github.com/davidwangty/poe2 · 遊戲內按 Ctrl+Alt+C 複製裝備可直接貼給 AI 估價</footer>
+  </div>
+
+  <script>
+    // Stage tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Persistent checkboxes
+    document.querySelectorAll('.check-item').forEach(label => {
+      const key = 'poe2_pba_' + label.dataset.key;
+      const cb = label.querySelector('input');
+      if (localStorage.getItem(key) === '1') {
+        cb.checked = true;
+        label.classList.add('done');
+      }
+      cb.addEventListener('change', () => {
+        localStorage.setItem(key, cb.checked ? '1' : '0');
+        label.classList.toggle('done', cb.checked);
+      });
+    });
+
+    // Copy buttons
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const text = btn.previousElementSibling.textContent.trim();
+        await navigator.clipboard.writeText(text);
+        const orig = btn.textContent;
+        btn.textContent = '已複製!';
+        setTimeout(() => btn.textContent = orig, 1200);
+      });
+    });
+  </script>
+</body>
+</html>
