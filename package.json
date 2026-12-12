@@ -1,0 +1,23 @@
+{
+  "name": "poe2-kb-toolkit",
+  "version": "1.0.0",
+  "description": "Path of Exile 2 (1.0 Conquerors of Wraeclast) Bilingual (繁體中文 / English) Knowledge Base & Internet Data Toolkit for International Server",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "cli": "node tools/cli.mjs",
+    "sync:all": "node tools/cli.mjs sync-all",
+    "sync:trade": "node tools/cli.mjs sync-trade",
+    "sync:db": "node tools/cli.mjs sync-db",
+    "sync:tree": "node tools/cli.mjs sync-tree",
+    "economy": "node tools/cli.mjs economy",
+    "price": "node tools/cli.mjs price",
+    "trade": "node tools/cli.mjs trade",
+    "search": "node tools/cli.mjs search",
+    "pob": "node tools/cli.mjs pob-import",
+    "wiki": "node tools/cli.mjs web-fetch"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

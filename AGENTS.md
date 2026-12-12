@@ -1,0 +1,31 @@
+# AGENTS.md — PoE2 Knowledge Base Workspace Guide
+
+This repository is the user's personal **Path of Exile 2 (Patch 1.0.0 — Conquerors of Wraeclast)** knowledge base and CLI toolkit.
+
+## Player Profile
+- **Server:** International (`https://www.pathofexile.com`)
+- **In-game Language:** Traditional Chinese (`zh-TW` / 繁體中文)
+- **Active League:** `Conquerors of Wraeclast` (Softcore Trade) — configured in `config.json`
+- **Preferred Notes Style:** Traditional Chinese explanations with bilingual (`繁中 (English)`) item, skill, gem, stat, and ascendancy names for International Trade & PoB2 compatibility.
+
+## Available CLI Tools (Node.js >= 22, zero external deps)
+Run with `node tools/cli.mjs <command>` (on Windows PowerShell, prefer `node tools/cli.mjs` or `npm.cmd run ...` because `npm.ps1` may be blocked by execution policy).
+
+| Command | Network? | Purpose |
+| --- | --- | --- |
+| `node tools/cli.mjs sync-all` | Yes | Refresh Trade2 EN/TW data, Exiled-Exchange-2 bilingual dict, PoE2DB index, passive tree, poe.ninja economy & meta, glossaries, and `kb/02-classes/` |
+| `node tools/cli.mjs economy` | Yes | Update `data/economy/` and `kb/07-economy/prices-*.md` from poe.ninja |
+| `node tools/cli.mjs meta` | Yes | Update `kb/06-builds/meta-*.md` from poe.ninja build-index-state |
+| `node tools/cli.mjs search <q>` | Offline | Bilingual search across items, gems, currency, PoE2DB index, and Trade2 stats |
+| `node tools/cli.mjs price <q>` | Offline | Look up cached economy prices in `zh-TW` or `en` |
+| `node tools/cli.mjs stat <q>` | Offline | Find official Trade2 stat IDs (`explicit.stat_...`, `pseudo...`) from `zh-TW` or `en` |
+| `node tools/cli.mjs passive <q>` | Offline | Search Keystones, Notables, and Ascendancy nodes from the synced passive tree |
+| `node tools/cli.mjs trade [item] [--stat "詞綴>=N"] [--live]` | Optional (`--live`) | Build International Trade2 search URL from Traditional Chinese input; `--live` queries live listings |
+| `node tools/cli.mjs pob-import <pobb.in\|code> [--name slug]` | Yes (if URL) | Decode PoB2 build, translate gems/uniques to `zh-TW`, save to `kb/06-builds/imported/` |
+| `node tools/cli.mjs web-fetch <slug> [...]` | Yes | Fetch bilingual PoE2DB pages into `kb/90-reference/poe2db/` |
+| `node tools/cli.mjs gen-classes` | Offline | Regenerate `kb/02-classes/*.md` from synced passive tree |
+
+## Conventions
+- Do **not** scrape `poe2wiki.net` programmatically (it is gated by an anti-bot proof-of-work challenge).
+- Keep large/ephemeral caches under `data/.cache/` (gitignored).
+- When adding new guides to `kb/`, write in Traditional Chinese and include English names in parentheses for items, gems, stats, and mechanics.

@@ -1,0 +1,43 @@
+# 流派管理與 PoB2 匯入指南 (Builds & Path of Building 2)
+
+## 1. 目前 1.0 熱門流派統計
+- 即時資料請見：[Conquerors of Wraeclast 流派熱門度 (poe.ninja)](meta-conquerors-of-wraeclast.md)
+- 更新最新統計：
+  ```powershell
+  node tools/cli.mjs meta
+  ```
+
+## 2. 一鍵匯入 PoB2 流派 (`pobb.in` 或匯出碼)
+看到喜歡的英文攻略或 `pobb.in` 連結時，直接執行：
+
+```powershell
+node tools/cli.mjs pob-import https://pobb.in/你的代碼 --name 2026-starter-infiltrator
+```
+
+工具會自動：
+1. 下載並解壓縮 PoB2 XML 結構
+2. 擷取職業、昇華、角色數值（Life / ES / Spirit / 抗性 / DPS）、技能連線、裝備與重要天賦節點
+3. **自動把技能寶石、基底與傳奇名稱翻譯成繁體中文**
+4. 產生可閱讀的 Markdown 筆記到 `kb/06-builds/imported/<name>.md`
+
+## 3. 1.0 拓荒選角快速參考
+- **想玩 1.0 新職業:** [決鬥者 (Duelist)](../02-classes/duelist.md)（萬兵之主／斷罪驍騎）與 [暗影刺客 (Shadow)](../02-classes/shadow.md)（潛伏者／刺客）目前在 1.0 佔比名列前茅。
+- **穩健開荒:** [遊俠 (Ranger — 銳眼 Deadeye)](../02-classes/ranger.md)、[女巫 (Witch — 獄火師 Infernalist)](../02-classes/witch.md)、[傭兵 (Mercenary — 智勇軍師 Tactician)](../02-classes/mercenary.md)、[僧侶 (Monk — 夏烏拉侍僧／祈靈者)](../02-classes/monk.md)。
+- 全部 10 大職業與 27 昇華節點總覽：[職業與昇華目錄](../02-classes/README.md)。
+
+---
+
+## 我的流派紀錄模板 (可複製新增到 `kb/06-builds/`)
+
+```markdown
+# 流派名稱 (職業 / 昇華)
+
+- 來源連結 / PoB2:
+- 核心技能: 繁中名稱 (English Name)
+- 關鍵傳奇:
+- 精魂配置 (總計 XX):
+- 升級重點與待改善裝備:
+  - [ ] 武器:
+  - [ ] 防禦與抗性缺口:
+  - [ ] 下一個關鍵昇華／天賦:
+```

@@ -1,0 +1,137 @@
+#!/usr/bin/env node
+// PoE2 KB toolkit CLI — 流亡黯道2 知識庫工具
+import path from 'node:path';
+import { parseArgs, loadConfig, writeText, KB, mdTable } from './lib/core.mjs';
+
+const HELP = `
+PoE2 KB Toolkit  (league: ${loadConfig().league})
+
+用法 Usage:  npm run cli -- <command> [args]
+   or:       node tools/cli.mjs <command> [args]
+
+資料同步 Sync (需要網路):
+  sync-all                 Sync everything below + economy + meta
+  sync-trade               GGG Trade2 data EN + 繁中 (stats/items/static/leagues)
+  sync-db                  繁中<->EN item/gem dictionary (Exiled-Exchange-2) + PoE2DB gem/ascendancy index
+  sync-tree                Official passive tree export (classes, keystones, notables)
+  economy [--league L]     poe.ninja currency-exchange prices -> data/economy + kb/07-economy
+  meta [--league L]        poe.ninja class/ascendancy popularity -> kb/06-builds
+
+查詢 Query (離線, uses synced data):
+  search <text>            Search 繁中/English across items, gems, currency, stats
+  price <text>             Price lookup from latest economy snapshot
+  stat <text>              Find Trade2 stat IDs by 繁中 or English text
+  passive <text>           Search keystones / notables / ascendancy nodes
+
+工具 Tools:
+  trade [name] [--stat "最大生命>=80"]... [--max-price N] [--live]
+                           Build an international Trade2 search from 繁中 input; --live fetches cheapest listings
+  pob-import <pobb.in url | code> [--name slug]
+                           Decode a PoB2 build, translate to 繁中, save to kb/06-builds/imported
+  web-fetch <slug> [slug...] Save PoE2DB pages (繁中+EN text) to kb/90-reference/poe2db/<slug>.md
+  gen-classes              Regenerate kb/02-classes from the synced passive tree
+`;
+
+async function main() {
+  const args = parseArgs(process.argv.slice(2));
+  const [cmd, ...rest] = args._;
+  const q = rest.join(' ');
+  const league = args.league || loadConfig().league;
+
+  switch (cmd) {
+    case 'sync-all': {
+      const { syncTrade } = await import('./lib/sync-trade.mjs');
+      const { syncItems, syncPoe2db } = await import('./lib/sync-db.mjs');
+      const { syncTree } = await import('./lib/sync-tree.mjs');
+      console.log('== Trade2 data'); await syncTrade();
+      console.log('== Item dictionary'); await syncItems();
+      console.log('== PoE2DB index'); await syncPoe2db();
+      console.log('== Passive tree'); await syncTree();
+      const { syncEconomy, syncMeta } = await import('./lib/economy.mjs');
+      console.log('== Economy'); await syncEconomy(league);
+      console.log('== Build meta'); await syncMeta(league).catch((e) => console.log('  meta failed: ' + e.message));
+      const { writeGlossaries } = await import('./lib/glossary.mjs');
+      console.log('== Glossaries'); writeGlossaries();
+      console.log('== Class pages'); (await import('./lib/gen-classes.mjs')).genClasses();
+      console.log('Done.');
+      break;
+    }
+    case 'sync-trade': await (await import('./lib/sync-trade.mjs')).syncTrade(); break;
+    case 'sync-db': { const m = await import('./lib/sync-db.mjs'); await m.syncItems(); await m.syncPoe2db(); (await import('./lib/glossary.mjs')).writeGlossaries(); break; }
+    case 'sync-tree': await (await import('./lib/sync-tree.mjs')).syncTree(); break;
+    case 'glossary': (await import('./lib/glossary.mjs')).writeGlossaries(); break;
+    case 'economy': {
+      const s = await (await import('./lib/economy.mjs')).syncEconomy(league);
+      console.log(`Saved. 1 div = ${(1 / s.rates.divine).toFixed(1)} ex. See kb/07-economy/`);
+      break;
+    }
+    case 'meta': { const lg = await (await import('./lib/economy.mjs')).syncMeta(league); console.log(`Saved meta for ${lg.leagueName} (${lg.total} chars).`); break; }
+    case 'search': {
+      const { searchAll } = await import('./lib/dict.mjs');
+      const r = searchAll(q, Number(args.limit) || 30);
+      console.log(r.length ? mdTable(['類型', '繁中', 'English', '附註'], r.map((x) => [x.kind, x.zh, x.en, x.extra])) : '沒有結果 No results');
+      break;
+    }
+    case 'price': {
+      const { priceLookup } = await import('./lib/economy.mjs');
+      const { fetchedAt, hits } = priceLookup(q, league);
+      console.log(`(snapshot ${fetchedAt}; run "npm run economy" to refresh)`);
+      console.log(hits.length ? mdTable(['類別', '繁中', 'English', 'ex', 'div', '7d %'], hits.map((h) => [h.type, h.zh, h.en, h.value?.toFixed(3), h.div?.toFixed(4), h.change7d?.toFixed(1)])) : '沒有結果 No results (only exchange-tradable items are priced)');
+      break;
+    }
+    case 'stat': {
+      const { findStat } = await import('./lib/dict.mjs');
+      const r = findStat(q, { type: args.type });
+      console.log(mdTable(['type', '繁中', 'English', 'trade id'], r.map((s) => [s.type, s.zh, s.en, s.id])));
+      break;
+    }
+    case 'passive': {
+      const { readJson, DATA } = await import('./lib/core.mjs');
+      const n = q.toLowerCase();
+      const out = [];
+      for (const f of ['keystones', 'ascendancy-nodes', 'notables']) for (const x of readJson(path.join(DATA, 'tree', `${f}.json`))) {
+        if (x.name?.toLowerCase().includes(n) || x.stats.join(' ').toLowerCase().includes(n)) out.push([f, x.ascendancy ?? '', x.name, x.stats.join(' / ')]);
+      }
+      console.log(mdTable(['kind', 'ascendancy', 'name', 'stats'], out.slice(0, 40)));
+      break;
+    }
+    case 'trade': {
+      const { buildQuery, tradeUrl, liveSearch } = await import('./lib/trade.mjs');
+      const stats = [].concat(args.stat ?? []);
+      const allStats = process.argv.slice(2).reduce((a, v, i, arr) => (v === '--stat' && arr[i + 1] ? [...a, arr[i + 1]] : v.startsWith('--stat=') ? [...a, v.slice(7)] : a), []);
+      const { body, notes } = buildQuery(q, allStats.length ? allStats : stats, { maxPrice: args['max-price'], minPrice: args['min-price'], currency: args.currency, status: args.status });
+      notes.forEach((n) => console.log(n));
+      console.log('\n交易網址 Trade URL (International):\n' + tradeUrl(body, league));
+      if (args.live) {
+        const r = await liveSearch(body, league, Number(args.limit) || 10);
+        console.log(`\n共 ${r.total} 筆 listings. ${r.url}`);
+        for (const l of r.listings) console.log(`- ${l.price.padEnd(14)} ${l.name} (ilvl ${l.ilvl ?? '-'}) — ${l.seller}\n    ${l.mods.join(' | ')}`);
+      }
+      break;
+    }
+    case 'pob-import': {
+      const { importBuild } = await import('./lib/pob.mjs');
+      const r = await importBuild(rest[0], args.name);
+      console.log(r.md);
+      console.log(`\nSaved -> kb/06-builds/imported/${r.slug}.md`);
+      break;
+    }
+    case 'gen-classes': { const r = (await import('./lib/gen-classes.mjs')).genClasses(); console.log('Generated: ' + r.join(', ')); break; }
+    case 'web-fetch': {
+      const { fetchPoe2dbPage } = await import('./lib/sync-db.mjs');
+      for (const slug of rest) {
+      try {
+      const p = await fetchPoe2dbPage(slug);
+      const md = `# ${p.tw.title} / ${p.us.title}\n\n> 來源 https://poe2db.tw/tw/${slug} · 擷取 ${new Date().toISOString()}\n\n${p.tw.desc ? '**說明:** ' + p.tw.desc + '\n\n' : ''}${p.us.desc ? '**Description:** ' + p.us.desc + '\n\n' : ''}## 繁中內容\n\n\`\`\`text\n${p.tw.text}\n\`\`\`\n\n## English\n\n\`\`\`text\n${p.us.text}\n\`\`\`\n`;
+      writeText(path.join(KB, '90-reference', 'poe2db', `${slug}.md`), md);
+      console.log(`Saved kb/90-reference/poe2db/${slug}.md  (${p.tw.title} / ${p.us.title})`);
+      } catch (e) { console.log(`FAILED ${slug}: ${e.message}`); }
+      }
+      break;
+    }
+    default:
+      console.log(HELP);
+  }
+}
+
+main().catch((e) => { console.error('錯誤 Error:', e.message); process.exit(1); });

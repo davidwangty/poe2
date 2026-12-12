@@ -1,0 +1,2204 @@
+[
+  {
+    "id": "30",
+    "name": "Gathering Winds",
+    "stats": [
+      "Gain Tailwind on Skill use"
+    ],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "40",
+    "name": "Sustainable Practices",
+    "stats": [
+      "60% of Evasion Rating also grants Elemental Damage reduction"
+    ],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "59",
+    "name": "Incessant Cacophony",
+    "stats": [
+      "Curses you inflict have infinite Duration",
+      "You can apply an additional Curse"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "110",
+    "name": "Internal Layer",
+    "stats": [
+      "Body Armour grants Hits against you have 100% reduced Critical Damage Bonus"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "635",
+    "name": "Lessons in War",
+    "stats": [
+      "Select a Skill learned from your time with a Warband\nEnables a set of passives associated with the selected Skill"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "765",
+    "name": "The Mórrigan's Balance",
+    "stats": [
+      "Companions gain added Attack damage equal to 60% of your main hand Weapon's damage"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "1053",
+    "name": "Prospero's Blade",
+    "stats": [
+      "Unlocks: Soul Contracts\nUnique Bosses drop Prospero's Coins when slain\nYou can equip up to 2 Prospero's Coins"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "1226",
+    "name": "Perfect Crime",
+    "stats": [
+      "20% of Damage from Hits is taken from your nearest Shade's Life before you",
+      "Grants Skill: <underline>{Scapegoat}"
+    ],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "1739",
+    "name": "Hollow Form Technique",
+    "stats": [
+      "Grants Skill: <underline>{Hollow Form}"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "1988",
+    "name": "Unleash Hell!",
+    "stats": [
+      "Grants Skill: <underline>{Supporting Fire}"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "2349",
+    "name": "Deadly Current",
+    "stats": [
+      "Brinerot Arc Chains an additional time",
+      "Conduit of the Stormy Seas creates two Conduits"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "2516",
+    "name": "Price of Power",
+    "stats": [
+      "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "2714",
+    "name": "Warband: Training",
+    "stats": [
+      "Select a Warband to reveal new Passive Skills"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "2810",
+    "name": "Varashta's Intuition",
+    "stats": [
+      "100% of Elemental Damage is taken from Mana before Life"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "2857",
+    "name": "Strike Twice",
+    "stats": [
+      "Targets can be affected by two of your Shocks at the same time",
+      "25% less Magnitude of Shock you inflict"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "2877",
+    "name": "Blackened Heart",
+    "stats": [
+      "4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "3065",
+    "name": "Mystic Harvest",
+    "stats": [
+      "Life Leech recovers based on your Elemental damage as well as Physical damage"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "3605",
+    "name": "Unbound Encore",
+    "stats": [
+      "Grants Skill: <underline>{Time Snap}"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "3704",
+    "name": "Witchbane",
+    "stats": [
+      "Enemies have Maximum Concentration equal to 30% of their Maximum Life",
+      "Break enemy Concentration on Hit equal to 100% of Damage Dealt",
+      "Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "3762",
+    "name": "Ancestral Empowerment",
+    "stats": [
+      "Every second Slam Skill you use yourself is Ancestrally Boosted"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "3781",
+    "name": "Threads of Chaos",
+    "stats": [],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "4086",
+    "name": "Strategic Embankments",
+    "stats": [
+      "Totems you place grant Embankment Auras"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "4197",
+    "name": "Converging Paths",
+    "stats": [
+      "Grants Skill: <underline>{Moment of Vulnerability}"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "4367",
+    "name": "The Mhacha's Gift",
+    "stats": [
+      "Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more\nEmpowerment effect per additional Feather expended",
+      "Gain Owl Feathers 50% faster"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "4891",
+    "name": "Intricate Sigils",
+    "stats": [
+      "+1 Charm Slot",
+      "20% more Charm Charges gained"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "5252",
+    "name": "Lightning Strikes",
+    "stats": [
+      "Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "5571",
+    "name": "The Unseen Path",
+    "stats": [
+      "Walk the Paths Not Taken"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "5817",
+    "name": "Mirage Deadeye",
+    "stats": [
+      "Grants Skill: <underline>{Mirage Deadeye}"
+    ],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "6127",
+    "name": "Jade Heritage",
+    "stats": [
+      "Gain a stack of Jade every second",
+      "Grants Skill: <underline>{Encase in Jade}"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "6935",
+    "name": "Ceremonial Ablution",
+    "stats": [
+      "Sorcery Ward's Barrier can also take Physical and Chaos Damage from Hits"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "7040",
+    "name": "Glorious Entrance",
+    "stats": [
+      "Grants Skill: <underline>{Liberator's Chariot}"
+    ],
+    "ascendancy": "Knight"
+  },
+  {
+    "id": "7068",
+    "name": "Mystic Attunement",
+    "stats": [
+      "25% increased bonuses gained from Equipped Rings and Amulets"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "7621",
+    "name": "I am the Thunder...",
+    "stats": [
+      "Gain 15% of Damage as Extra Lightning Damage",
+      "25% chance on Shocking Enemies to created Shocked Ground"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "7979",
+    "name": "Elemental Surge",
+    "stats": [
+      "When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge",
+      "When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge",
+      "When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge",
+      "Grants Skill: <underline>{Elemental Surge}"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "8143",
+    "name": "Lead me through Grace...",
+    "stats": [
+      "+1 to Spirit for every 8 Item Energy Shield on Equipped Body Armour",
+      "+1 to Spirit for every 20 Evasion Rating on Equipped Body Armour",
+      "Cannot gain Spirit from Equipment"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "8272",
+    "name": "Weapon Master",
+    "stats": [
+      "100 Passive Skill Points become Weapon Set Skill Points"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "8415",
+    "name": "Sanguimancy",
+    "stats": [
+      "Skills gain a Base Life Cost equal to Base Mana Cost",
+      "Grants Skill: <underline>{Life Remnants}"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "8478",
+    "name": "Weapon Mastery: Malice",
+    "stats": [
+      "Hits with Empowered Attacks Impale",
+      "Ambushing Hits inflict Corrupted Blood equal to 30% of Damage",
+      "+5 to Maximum Darkness"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "8525",
+    "name": "Leather Bindings",
+    "stats": [
+      "Body Armour grants regenerate 3% of maximum Life per second"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "8867",
+    "name": "Constant Gale",
+    "stats": [
+      "You have Arcane Surge"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "9029",
+    "name": "The Storm Lord",
+    "stats": [
+      "Lightning damage from Hits does not Contribute to Shock Chance",
+      "Lightning damage from Hits Contributes to Electrocution Buildup",
+      "Targets you Electrocute are Shocked"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "9294",
+    "name": "Critical Strike",
+    "stats": [
+      "Chance to Hit with Attacks can exceed 100%\nGain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "9988",
+    "name": "Smith's Masterwork",
+    "stats": [
+      "Can only use a Normal Body Armour",
+      "+200 to Armour for each Connected Notable Passive Skill Allocated"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "9997",
+    "name": "Molten Symbol",
+    "stats": [
+      "Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "10371",
+    "name": "Whoever Pays Best",
+    "stats": [
+      "Banners gain 5 Glory per second",
+      "Skills can store up to double their maximum Glory"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "10561",
+    "name": "Navira's Fracturing",
+    "stats": [
+      "Grants Skill: <underline>{Navira's Fracturing}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "10694",
+    "name": "Loyal Pack",
+    "stats": [
+      "Summon 2 additional Infernal Hounds"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "10731",
+    "name": "Quicksand Hourglass",
+    "stats": [
+      "Grants Sands of Time"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "10987",
+    "name": "Now and Again",
+    "stats": [
+      "Cascadable Spells have 20% chance to Echo",
+      "Repeatable Spells have 20% chance to Repeat an additional time"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "11312",
+    "name": "Into the Shadows",
+    "stats": [
+      "Grants Skill: <underline>{Into The Shadows}"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "11641",
+    "name": "Essence of Virtue",
+    "stats": [
+      "Grants Skill: <underline>{Virtuous Barrier}"
+    ],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "12000",
+    "name": "Mysterious Lineage",
+    "stats": [
+      "15% more Maximum Life"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "12033",
+    "name": "Endless Munitions",
+    "stats": [
+      "Skills fire an additional Projectile"
+    ],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "12799",
+    "name": "Reaper's Touch",
+    "stats": [
+      "Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies",
+      "15% more Damage against Rare and Unique enemies"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "12876",
+    "name": "Faith is a Choice",
+    "stats": [
+      "Grants Skill: <underline>{Meditate}"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "12882",
+    "name": "Tempest Caller",
+    "stats": [
+      "Trigger Elemental Storm on Critical Hit with Spells",
+      "Grants Skill: <underline>{Elemental Storm}"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "13174",
+    "name": "Vassal of K'Tash",
+    "stats": [
+      "Grants Skill: <underline>{Demon Magus}"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "13289",
+    "name": "Barya of Kelari",
+    "stats": [
+      "Grants Skill: <underline>{Kelari, the Tainted Sands}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "13437",
+    "name": "Weapon Mastery: Conviction",
+    "stats": [
+      "20% of Blood Loss on enemies Leeched as Life on Killing Blow",
+      "Physical Damage with Hits is Lucky",
+      "Final Strikes can be performed twice in succession"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "13772",
+    "name": "Flowing Metal",
+    "stats": [
+      "Body Armour grants +50% of Armour also applies to Elemental Damage"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "14131",
+    "name": "Ruzhan's Fury",
+    "stats": [
+      "Grants Skill: <underline>{Ruzhan's Fury}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "14429",
+    "name": "Advanced Thaumaturgy",
+    "stats": [
+      "Gem Quality grants Socketed Skills an additional effect"
+    ],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "14460",
+    "name": "Oathsworn",
+    "stats": [
+      "When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds"
+    ],
+    "ascendancy": "Knight"
+  },
+  {
+    "id": "15044",
+    "name": "A Solid Plan",
+    "stats": [
+      "Persistent Buffs have 50% less Reservation"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "15234",
+    "name": "Molten Offering",
+    "stats": [
+      "Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "15479",
+    "name": "Heat Mirage",
+    "stats": [
+      "Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "15622",
+    "name": "Target: Cadigan's Forge",
+    "stats": [
+      "You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:",
+      "• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour",
+      "• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour",
+      "• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation"
+    ],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "16204",
+    "name": "Sacred Flow",
+    "stats": [
+      "+40 to Spirit for each of your empty Charm slots"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "16249",
+    "name": "Watch How I Do It",
+    "stats": [
+      "Allies in your Presence gain added Attack Damage equal\nto 25% of your main hand Weapon's damage"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "16276",
+    "name": "Kitavan Imprint",
+    "stats": [
+      "Body Armour grants 60% increased Glory generation"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "16433",
+    "name": "Path Seeker",
+    "stats": [],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "17356",
+    "name": "Hollow Resonance Technique",
+    "stats": [
+      "Grants Skill: <underline>{Hollow Resonance}"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "17646",
+    "name": "Judge, Jury, and Executioner",
+    "stats": [
+      "Decimating Strike"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "17754",
+    "name": "Loyal Hellhound",
+    "stats": [
+      "Grants Skill: <underline>{Summon Infernal Hound}"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "17788",
+    "name": "Crystalline Phylactery",
+    "stats": [
+      "Can Socket a non-Unique Basic Jewel into the Phylactery",
+      "100% increased Effect of bonuses gained from Socketed Jewel",
+      "50% more Mana Cost of Skills if you have no Energy Shield"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "18158",
+    "name": "Infernal Covenant",
+    "stats": [],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "18262",
+    "name": "Weapon Mastery: Consideration",
+    "stats": [
+      "+15% to Block chance",
+      "10% increased Spirit",
+      "Fissures Branch an additional time"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "18280",
+    "name": "Mind Phylacteries",
+    "stats": [
+      "Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "18348",
+    "name": "Altered Flesh",
+    "stats": [
+      "15% of Physical Damage taken as Fire Damage",
+      "20% of Lightning Damage taken as Fire Damage",
+      "20% of Cold Damage taken as Fire Damage"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "18378",
+    "name": "Weapon Mastery: Bombardment",
+    "stats": [
+      "Repeatable Attacks have 20% chance to Repeat an additional time",
+      "Projectiles have 50% additional chance to Chain",
+      "Targets can be affected by +1 of your Poisons at the same time"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "18826",
+    "name": "Order of the Keepers",
+    "stats": [
+      "Grants Skill: <underline>{Keeper of the Flame}"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "18849",
+    "name": "Shaper of Winter",
+    "stats": [
+      "All Damage from Hits Contributes to Chill Magnitude"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "19370",
+    "name": "Hollow Focus Technique",
+    "stats": [
+      "Grants Skill: <underline>{Hollow Focus}"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "19530",
+    "name": "First Blood",
+    "stats": [
+      "Grants Skill: <underline>{Bloodstalker}"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "20159",
+    "name": "Marked for Death",
+    "stats": [
+      "Grants Skill: <underline>{Assassin's Mark}"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "20195",
+    "name": "Spiked Plates",
+    "stats": [
+      "Body Armour grants 100% increased Thorns damage"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "20701",
+    "name": "Instruments of Power",
+    "stats": [
+      "You can equip a Focus while wielding a Staff",
+      "50% reduced bonuses gained from Equipped Focus"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "22050",
+    "name": "Lethal Venom",
+    "stats": [
+      "Poisons you inflict deal Damage 30% faster",
+      "Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison",
+      "Non-Necrotic Poison you inflict has 50% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 16 seconds"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "22541",
+    "name": "Heat of the Forge",
+    "stats": [
+      "Grants Skill: <underline>{Fire Spell on Hit}"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "22908",
+    "name": "Tribute to Utula",
+    "stats": [
+      "Body Armour grants 30% increased Spirit"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "23005",
+    "name": "Renly's Training",
+    "stats": [
+      "Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "23265",
+    "name": "Kelari's Deception",
+    "stats": [
+      "Grants Skill: <underline>{Kelari's Deception}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "23352",
+    "name": "Rupture the Soul",
+    "stats": [
+      "Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "23416",
+    "name": "Vitality Siphon",
+    "stats": [
+      "20% of Spell Damage Leeched as Life"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "23508",
+    "name": "Thrilling Chase",
+    "stats": [
+      "Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled"
+    ],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "23587",
+    "name": "I am the Blizzard...",
+    "stats": [
+      "Gain 15% of Damage as Extra Cold Damage",
+      "On Freezing Enemies create Chilled Ground"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "24039",
+    "name": "Beidat's Hand",
+    "stats": [
+      "Reserves 33% of Life",
+      "+1 to Maximum Energy Shield per 8 Maximum Life"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "24226",
+    "name": "Bullseye",
+    "stats": [
+      "Apply 10 Critical Weakness to Enemies when Consuming a Mark on them"
+    ],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "24807",
+    "name": "Stone Skin",
+    "stats": [
+      "50% more Armour from Equipped Body Armour"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "24868",
+    "name": "Relentless Pursuit",
+    "stats": [
+      "Your speed is unaffected by Slows"
+    ],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "25239",
+    "name": "Demonic Possession",
+    "stats": [
+      "Grants Skill: <underline>{Demon Form}"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "25438",
+    "name": "Heatproofing",
+    "stats": [
+      "Body Armour grants Unaffected by Damaging Ailments"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "25653",
+    "name": "Kelari's Judgement",
+    "stats": [
+      "Grants Skill: <underline>{Kelari's Judgement}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "25683",
+    "name": "Ruzhan's Reckoning",
+    "stats": [
+      "Grants Skill: <underline>{Ruzhan's Reckoning}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "25781",
+    "name": "Sap of Nightmares",
+    "stats": [
+      "Leech recovers based on Chaos Damage as well as Physical Damage"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "26085",
+    "name": "Necromantic Conduit",
+    "stats": [
+      "While you are not on Low Mana, you and Allies in your Presence have Unholy Might",
+      "Lose 5% of maximum Mana per Second"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "26282",
+    "name": "Blood Barbs",
+    "stats": [
+      "Grants Skill: <underline>{Exsanguinate}"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "26383",
+    "name": "Sunder the Flesh",
+    "stats": [
+      "Base Critical Hit Chance for Spells is 15%"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "26638",
+    "name": "Footprints in the Sand",
+    "stats": [
+      "Grants Skill: <underline>{Temporal Rift}"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "26959",
+    "name": "Avalanche",
+    "stats": [
+      "Tempests destroyed by Projectiles Trigger Icy Slam under enemies within their radius"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "27091",
+    "name": "Stolen Sight",
+    "stats": [
+      "Enemies Blinded by you have 30% reduced Critical Hit Chance",
+      "You have Stolen Sight while a Blinded enemy is in your Presence"
+    ],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "27667",
+    "name": "Whispers of the Flesh",
+    "stats": [
+      "Targets Cursed by you have 100% reduced Life Regeneration Rate",
+      "Targets Cursed by you have at least 15% of Life Reserved"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "27773",
+    "name": "The Catha's Guidance",
+    "stats": [
+      "Gain a Vivid Wisp when Vivid Stampede ends",
+      "Stags deal 20% more damage per leap",
+      "Stags have 20% more Shock Magnitude per leap"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "28153",
+    "name": "Phased Form",
+    "stats": [
+      "Take 30% less Damage",
+      "4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "28254",
+    "name": "Sacred Unity",
+    "stats": [
+      "Bear Spirit gains Embrace of the Wild",
+      "Vivid Stags leap towards enemies",
+      "Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "28431",
+    "name": "Eternal Life",
+    "stats": [
+      "Your Life cannot change while you have Energy Shield"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "28745",
+    "name": "Bringer of the Apocalypse",
+    "stats": [
+      "Grants Skill: <underline>{Apocalypse}"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "29066",
+    "name": "From the Ashes",
+    "stats": [
+      "Ignites you inflict spread to other Enemies that\nstay within 1.5 metres for 0.5 seconds"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "29074",
+    "name": "Overwhelming Toxicity",
+    "stats": [
+      "Double the number of your Poisons that targets can be affected by at the same time",
+      "50% less Poison Duration"
+    ],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "29307",
+    "name": "Soul Collector",
+    "stats": [
+      "Gain 1 Killstreak per Power of slain enemies"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "29322",
+    "name": "Target: Maligaro's Workshop",
+    "stats": [
+      "You discovered Maligaro's Workshop and stole the Black Venom, granting:",
+      "• Impales inflicted are Spectral",
+      "• Chaos area damage dealt when Extracting Impales inflicts Neurotoxin"
+    ],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "30115",
+    "name": "Hulking Form",
+    "stats": [
+      "50% increased effect of Small Passive Skills"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "30233",
+    "name": "As the Whispers Demand",
+    "stats": [
+      "Grants Skill: <underline>{Ritual Sacrifice}"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "30726",
+    "name": "Formative Years",
+    "stats": [
+      "Select a clever trick learned in your youth"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "30904",
+    "name": "Harmony Within",
+    "stats": [
+      "Hit damage is taken from Mana before Life if your current Mana is higher than your current Life",
+      "15% less maximum Life",
+      "15% less maximum Mana"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "30996",
+    "name": "Gem Studded",
+    "stats": [
+      "For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: Hits against you have no Critical Damage Bonus\n•Blue: Skills have 30% less cost\n•Green: 40% less Movement Speed Penalty from using Skills while Moving"
+    ],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "31116",
+    "name": "Grasp of the Void",
+    "stats": [
+      "Grants Skill: <underline>{Void Illusion}"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "31223",
+    "name": "Crimson Power",
+    "stats": [
+      "Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "32637",
+    "name": "Stay Light, Use Cover",
+    "stats": [
+      "Defend with 200% of Armour",
+      "Enemies have an Accuracy Penalty against you based on Distance",
+      "Maximum Chance to Evade is 50%",
+      "Maximum Physical Damage Reduction is 50%"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "32705",
+    "name": "Barya of Navira",
+    "stats": [
+      "Grants Skill: <underline>{Navira, the Last Mirage}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "32805",
+    "name": "Weapon Mastery: Ruin",
+    "stats": [
+      "Strikes deal Splash Damage",
+      "Generate 1 Glory when you kill an enemy",
+      "Warcries Empower an additional Attack"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "32905",
+    "name": "Entwined Realities",
+    "stats": [
+      "Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "33570",
+    "name": "Soulless Form",
+    "stats": [
+      "10% of Damage taken bypasses Energy Shield",
+      "No inherent Mana Regeneration",
+      "Regenerate Mana equal to 6% of maximum Life per second"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "34207",
+    "name": "Barya of Ruzhan",
+    "stats": [
+      "Grants Skill: <underline>{Ruzhan, the Blazing Sword}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "34313",
+    "name": "The Lesser Harm",
+    "stats": [
+      "Enemy Critical Hit Chance against you is Unlucky",
+      "Damage of Enemies Hitting you is Unlucky"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "34419",
+    "name": "Pyromantic Pact",
+    "stats": [
+      "Gain 5% of Damage as Extra Fire Damage",
+      "Grants Skill: <underline>{Pyromantic Pact}"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "34566",
+    "name": "Traditions of Combat",
+    "stats": [
+      "Choose a culture from which to learn and unlock passive benefits"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "34567",
+    "name": "Archon of Chayula",
+    "stats": [
+      "Grants Skill: <underline>{Archon of Chayula}"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "34785",
+    "name": "Unfurled Finger",
+    "stats": [
+      "+1 Ring Slot"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "34817",
+    "name": "Herald of the Dreamer",
+    "stats": [
+      "Grants Skill: <underline>{Herald of Chayula}"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "35187",
+    "name": "In for the Kill",
+    "stats": [
+      "20% increased Movement Speed while an enemy with an Open Weakness is in your Presence",
+      "40% increased Skill Speed while an enemy with an Open Weakness is in your Presence"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "35762",
+    "name": "Furious Wellspring",
+    "stats": [
+      "No Inherent loss of Rage",
+      "Regenerate 6% of your maximum Rage per second",
+      "Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate",
+      "Skills have +5 to Rage cost",
+      "+7 to Maximum Rage"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "36093",
+    "name": "Warband: Mastery",
+    "stats": [
+      "Select a Warband to reveal new Passive Skills"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "36109",
+    "name": "Kelari's Malediction",
+    "stats": [
+      "Grants Skill: <underline>{Kelari's Malediction}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "36189",
+    "name": "Bannerlord",
+    "stats": [],
+    "ascendancy": "Knight"
+  },
+  {
+    "id": "36564",
+    "name": "Beidat's Gaze",
+    "stats": [
+      "Reserves 33% of Life",
+      "+1 to Maximum Mana per 6 Maximum Life"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "36659",
+    "name": "Imploding Impacts",
+    "stats": [
+      "Fully Broken Armour you inflict increases all Damage Taken from Hits instead",
+      "You can Break Enemy Armour to below 0"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "36728",
+    "name": "Thaumaturgical Infusion",
+    "stats": [
+      "+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed",
+      "+1% to Maximum Fire Resistance per 3 Red Support Gems Socketed",
+      "+1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed"
+    ],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "36891",
+    "name": "Baryanic Leylines",
+    "stats": [
+      "Non-Unique Time-Lost Jewels have 40% increased radius"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "37046",
+    "name": "Corrupted Lifeforce",
+    "stats": [
+      "15% more Damage against Enemies affected by Blood Boils",
+      "Grants Skill: <underline>{Blood Boil}"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "37078",
+    "name": "Zealous Inquisition",
+    "stats": [
+      "10% chance for Enemies you Kill to Explode, dealing 100%\nof their maximum Life as Physical Damage\nChance is doubled against Undead and Demons"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "37336",
+    "name": "Avidity",
+    "stats": [
+      "50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+    ],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "37523",
+    "name": "Cannons, Ready!",
+    "stats": [
+      "+1 to maximum number of Summoned Totems",
+      "Skills used by Totems have 30% more Skill Speed",
+      "Totems only use Skills when you fire an Attack Projectile"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "37782",
+    "name": "Fateful Vision",
+    "stats": [
+      "Grants Skill: <underline>{Align Fate}"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "38214",
+    "name": "Mountain's Favour",
+    "stats": [
+      "Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "38263",
+    "name": "Target: The Lord's Labyrinth",
+    "stats": [
+      "You secretly entered the Lord's Labyrinth, taking its defences for your own:\n• Trigger Dart Traps when one of your Hazards detonate",
+      "Grants Skill: <underline>{Dart Traps}"
+    ],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "38578",
+    "name": "Multiplying Squalls",
+    "stats": [
+      "+2 to Limit for Elemental Skills"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "38601",
+    "name": "Obsessive Rituals",
+    "stats": [
+      "50% less Armour and Evasion Rating",
+      "Grants Skill: <underline>{Sorcery Ward}"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "38813",
+    "name": "Devotion to the King",
+    "stats": [
+      "Grants Skill: <underline>{Queen's Procession}"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "39204",
+    "name": "Force of Will",
+    "stats": [
+      "20% of Damage is taken from Mana before Life",
+      "20% increased Effect of Arcane Surge on you per ten percent missing Mana"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "39210",
+    "name": "Honourbound",
+    "stats": [
+      "Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence",
+      "Gain 4 Valour per 10 Glory consumed",
+      "Grants Skill: <underline>{Honourbound Blade}"
+    ],
+    "ascendancy": "Knight"
+  },
+  {
+    "id": "39411",
+    "name": "Answered Call",
+    "stats": [
+      "+1 to maximum number of Summoned Totems",
+      "Trigger Ancestral Spirits when you Summon a Totem",
+      "Grants Skill: <underline>{Ancestral Spirits}"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "39552",
+    "name": "Runic Meridians",
+    "stats": [
+      "Can tattoo Runes onto your body, gaining\nadditional Rune-only sockets:\n• 1 Helmet socket\n• 2 Body Armour sockets\n• 1 Gloves socket\n• 1 Boots socket"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "39595",
+    "name": "Way of the Stonefist",
+    "stats": [
+      "Gloves you equip have their Base Type transformed to Fists of Stone while equipped, and\ntheir Explicit Modifiers are transformed into more powerful related Modifiers",
+      "Ignore Attribute Requirements to equip Gloves"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "39640",
+    "name": "Shaper of Storms",
+    "stats": [
+      "All Damage from Hits Contributes to Shock Chance"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "39887",
+    "name": "The Natural Order",
+    "stats": [
+      "Tame Beast can capture Unique Beasts\nCan have up to one Unique Tamed Beast summoned",
+      "Unique Tamed Beasts have 30% increased movement speed",
+      "Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "40578",
+    "name": "Myriad Flurry",
+    "stats": [
+      "Create 3 Tempests with 40% less Durability\nTempests no longer copy Projectiles"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "40915",
+    "name": "Wooden Wall",
+    "stats": [
+      "30% of Damage from Hits is taken from your nearest Totem's Life before you"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "41008",
+    "name": "Penetrate",
+    "stats": [
+      "Attacks using your Weapons have Added Physical Damage equal\nto 25% of the Accuracy Rating on the Weapon"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "41076",
+    "name": "Shared Teachings",
+    "stats": [
+      "You and your Keeper of the Flame Melee Hits grant the other Flame Training",
+      "Grants Skill: <underline>{Dreamer's Path}"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "41401",
+    "name": "Vivid Stampede",
+    "stats": [
+      "Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3\nExpend all Vivid Wisps to trigger Vivid Stampede when you Attack",
+      "Grants Skill: <underline>{Vivid Stampede}"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "41619",
+    "name": "Enduring Elixirs",
+    "stats": [
+      "Life Flask Effects are not removed when Unreserved Life is Filled\nLife Flask Effects do not Queue"
+    ],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "41751",
+    "name": "Martial Adept",
+    "stats": [
+      "When you gain Combo, gain an additional Combo",
+      "-0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "42035",
+    "name": "Inevitability",
+    "stats": [
+      "Grants Skill: <underline>{Inevitable Agony}"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "42151",
+    "name": "The Grand Heist",
+    "stats": [],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "42253",
+    "name": "Wisdom of the Maji",
+    "stats": [
+      "Gain the benefits of Bonded modifiers on Runes and Idols"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "42275",
+    "name": "Earthbreaker",
+    "stats": [
+      "35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "42416",
+    "name": "Projectile Proximity Specialisation",
+    "stats": [],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "42441",
+    "name": "Surging Avatar",
+    "stats": [
+      "When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge",
+      "When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge",
+      "When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "42522",
+    "name": "Refracted Infusion",
+    "stats": [
+      "When collecting an Elemental Infusion, gain another different Elemental Infusion"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "43426",
+    "name": "Navira's Well",
+    "stats": [
+      "Grants Skill: <underline>{Navira's Well}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "44371",
+    "name": "Polish That Gear",
+    "stats": [
+      "Gain Deflection Rating equal to 20% of Armour",
+      "Gain 100% of Evasion Rating as extra Ailment Threshold"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "44746",
+    "name": "Suppressing Fire",
+    "stats": [
+      "40% more Immobilisation buildup"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "45602",
+    "name": "Navira's Oasis",
+    "stats": [
+      "Grants Skill: <underline>{Navira's Oasis}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "46070",
+    "name": "Primal Bounty",
+    "stats": [
+      "Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3\nExpend an Owl Feather when you Dodge to trigger Primal Bounty",
+      "Grants Skill: <underline>{Primal Bounty}"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "46091",
+    "name": "The Fourth Teaching",
+    "stats": [
+      "40% more Energy Shield Recharge Rate while on Low Energy Shield",
+      "-1 second to base Energy Shield Recharge delay"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "46444",
+    "name": "Weapon Mastery: Determination",
+    "stats": [
+      "Intimidate enemies in your Presence on kill",
+      "Parried Debuff lasts for an additional +1 second",
+      "Your Strikes are Vampirically Boosted once every 6 seconds"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "46454",
+    "name": "Traveller's Wisdom",
+    "stats": [
+      "Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield\nAttribute Passive Skills can instead grant 5% increased Cost Efficiency"
+    ],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "46535",
+    "name": "No Mercy",
+    "stats": [
+      "Deal up to 40% more Damage to Enemies based on their missing Concentration"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "46644",
+    "name": "Beidat's Will",
+    "stats": [
+      "Reserves 33% of Life",
+      "+1 to Maximum Spirit per 25 Maximum Life"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "47097",
+    "name": "Warcaller's Bellow",
+    "stats": [
+      "Warcries Explode Corpses dealing 25% of their Life as Physical Damage",
+      "Warcries do not expend their Cooldown when used"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "47184",
+    "name": "Living Weapon",
+    "stats": [
+      "Grants Skill: <underline>{Manifest Weapon}"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "47312",
+    "name": "Azmeri Brew",
+    "stats": [
+      "Life Flasks also recover Mana\nMana Flasks also recover Life"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "48537",
+    "name": "Forged in Flame",
+    "stats": [
+      "Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "49049",
+    "name": "Apex of the Moment",
+    "stats": [
+      "Enemies in your Presence are Slowed by 20%"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "49122",
+    "name": "Weapon Mastery: Pinpoint",
+    "stats": [
+      "20% more Ignite duration",
+      "20% increased Cooldown Recovery Rate",
+      "20% less Movement Speed Penalty from using Skills while moving"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "49189",
+    "name": "Storm's Recollection",
+    "stats": [
+      "Remnants can be collected from 50% further away",
+      "Remnants you create reappear once, 3 seconds after being collected"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "49340",
+    "name": "Support Straps",
+    "stats": [
+      "Body Armour grants 20% increased Strength"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "50042",
+    "name": "Manifold Master",
+    "stats": [
+      "Gain an additional Weapon Set\nSelect 1 free Weapon Mastery for each Weapon Set",
+      "Martial Weapons have 20% reduced Attribute Requirements",
+      "6 Passive Skill Points become Weapon Set Skill Points"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "50098",
+    "name": "Waking Dream",
+    "stats": [
+      "Grants Skill: <underline>{Into the Breach}"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "51546",
+    "name": "Way of the Mountain",
+    "stats": [
+      "100% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy, up to a maximum of 30\nLose a Mountain's Teaching when you are Hit, or when you use or Sustain an Attack that benefits from Mountain's Teachings"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "52001",
+    "name": "Leave No Trace",
+    "stats": [
+      "Non-Persistent Area Fire Skills are Detonators",
+      "Skills detonated by Detonators deal 20% more Damage"
+    ],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "52006",
+    "name": "Esteemed Mentor",
+    "stats": [
+      "Grants Skill: <underline>{Summon Squire}"
+    ],
+    "ascendancy": "Knight"
+  },
+  {
+    "id": "52068",
+    "name": "Turtle Charm",
+    "stats": [
+      "You take 15% of damage from Blocked Hits",
+      "Maximum Block chance is 75%"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "52121",
+    "name": "Lead the Crusade",
+    "stats": [
+      "Skills which require Glory generate 3 Glory every 2 seconds"
+    ],
+    "ascendancy": "Knight"
+  },
+  {
+    "id": "52374",
+    "name": "Unnamed Heartwood",
+    "stats": [
+      "+1 to maximum number of Summoned Totems",
+      "Totems die 6 seconds after their Life is reduced to 0",
+      "50% increased Cost Efficiency of Skills used by Totems"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "52395",
+    "name": "Lucid Dreaming",
+    "stats": [
+      "Remnants you create have 50% increased effect",
+      "Remnants can be collected from 50% further away"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "52448",
+    "name": "...and Scatter Them to the Winds",
+    "stats": [
+      "Trigger Elemental Expression on Melee Critical Hit",
+      "Grants Skill: <underline>{Elemental Expression}"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "52449",
+    "name": "Forged in Pain",
+    "stats": [
+      "Molten Eruptions grant Redblade-Forged on Hit"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "52703",
+    "name": "Sanguine Tides",
+    "stats": [
+      "Life Leech effects are not removed when Unreserved Life is Filled",
+      "Grants Skill: <underline>{Blood Reservoir}"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "53108",
+    "name": "Adaptive Capability",
+    "stats": [
+      "Attribute Requirements of Gems can be satisified by your highest Attribute"
+    ],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "54838",
+    "name": "Right Where We Want Them",
+    "stats": [
+      "Projectile Damage builds Pin",
+      "Pinned enemies cannot perform actions"
+    ],
+    "ascendancy": "Tactician"
+  },
+  {
+    "id": "54987",
+    "name": "One with Winter",
+    "stats": [
+      "Freeze you inflict can be Consumed +1 times before being removed"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "55135",
+    "name": "Forced Outcome",
+    "stats": [
+      "Inevitable Critical Hits"
+    ],
+    "ascendancy": "Oracle"
+  },
+  {
+    "id": "55796",
+    "name": "Predatory Instinct",
+    "stats": [
+      "Reveal Weaknesses against Rare and Unique enemies",
+      "25% more damage against enemies with an Open Weakness"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "56149",
+    "name": "Warband: Fighting",
+    "stats": [
+      "Select a Warband to reveal new Passive Skills"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "56162",
+    "name": "Grasping Wounds",
+    "stats": [
+      "25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead"
+    ],
+    "ascendancy": "Blood Mage"
+  },
+  {
+    "id": "56489",
+    "name": "Idolatry",
+    "stats": [
+      "Companions deal 10% increased damage per Idol in your Equipment",
+      "2% increased Reservation Efficiency of Skills per Idol in your Equipment",
+      "-4% to all Elemental Resistances per non-Idol Augment in your Equipment"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "56857",
+    "name": "Sacred Rituals",
+    "stats": [
+      "60% of your current Energy Shield is added to your Armour for\ndetermining your Physical Damage Reduction from Armour"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "56933",
+    "name": "Druidic Champion",
+    "stats": [
+      "Every 2 Rage also grants 1% more Spell damage"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "57008",
+    "name": "Defensive Styles",
+    "stats": [],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "57141",
+    "name": "Brew Concoction",
+    "stats": [],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "57819",
+    "name": "Integrated Efficiency",
+    "stats": [
+      "Skills deal 20% increased Damage per Connected Red Support Gem",
+      "Skills have 6% increased Skill Speed per Connected Green Support Gem",
+      "Skills have 20% increased Critical Hit Chance per Connected Blue Support Gem"
+    ],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "57959",
+    "name": "Coal Stoker",
+    "stats": [
+      "Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "58418",
+    "name": "Expert Planning",
+    "stats": [
+      "Non-Instant Skills with Cooldowns have +1 Cooldown Use",
+      "30% increased Cooldown Recovery Rate"
+    ],
+    "ascendancy": "Infiltrator"
+  },
+  {
+    "id": "58591",
+    "name": "Enhanced Effectiveness",
+    "stats": [
+      "20% less Attributes",
+      "Inherent bonuses gained from Attributes are doubled"
+    ],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "58646",
+    "name": "Reactive Growth",
+    "stats": [
+      "Adapt to the highest Elemental Damage Type of each Hit you take",
+      "10% less Elemental Damage taken",
+      "10% less Damage taken of each Elemental Damage Type per matching Adaptation"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "58704",
+    "name": "Anvil's Weight",
+    "stats": [
+      "Break Armour equal to 10% of Hit Damage dealt"
+    ],
+    "ascendancy": "Warbringer"
+  },
+  {
+    "id": "58747",
+    "name": "Ultimate Command",
+    "stats": [
+      "Grants Skill: <underline>{Time Freeze}"
+    ],
+    "ascendancy": "Chronomancer"
+  },
+  {
+    "id": "58932",
+    "name": "Eldritch Empowerment",
+    "stats": [
+      "Sacrificing Energy Shield does not interrupt Recharge",
+      "Sacrifice 5% of maximum Energy Shield when you Cast a Spell\nSpells for which this Sacrifice was fully made deal 30% more Damage"
+    ],
+    "ascendancy": "Lich"
+  },
+  {
+    "id": "59372",
+    "name": "Crushing Impacts",
+    "stats": [
+      "25% more Damage against Heavy Stunned Enemies",
+      "Your Hits are Crushing Blows"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "59540",
+    "name": "Mountain Splitter",
+    "stats": [
+      "Every Third Slam skill that doesn't create Fissures which you use yourself causes 3 additional Aftershocks ahead and to each side of the initial area"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "59759",
+    "name": "Chayula's Gift",
+    "stats": [
+      "+10% to Maximum Chaos Resistance",
+      "20% of Physical Damage taken as Chaos Damage",
+      "Chaos Resistance is doubled"
+    ],
+    "ascendancy": "Acolyte of Chayula"
+  },
+  {
+    "id": "59913",
+    "name": "Called Shots",
+    "stats": [
+      "Grants Skill: <underline>{Called Shots}"
+    ],
+    "ascendancy": "Deadeye"
+  },
+  {
+    "id": "60095",
+    "name": "Righteous Bastion",
+    "stats": [
+      "Gain Guard for 4 seconds equal to 25% of Damage Blocked"
+    ],
+    "ascendancy": "Knight"
+  },
+  {
+    "id": "60287",
+    "name": "Implanted Gems",
+    "stats": [],
+    "ascendancy": "Gemling Legionnaire"
+  },
+  {
+    "id": "60298",
+    "name": "Against the Anvil",
+    "stats": [
+      "Grants Skill: <underline>{Temper Weapon}"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "60634",
+    "name": "Colossal Capacity",
+    "stats": [
+      "Carry a Chest which adds 20 Inventory Slots"
+    ],
+    "ascendancy": "Titan"
+  },
+  {
+    "id": "60913",
+    "name": "Kitavan Engraving",
+    "stats": [
+      "Body Armour grants 15% increased maximum Life"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "61039",
+    "name": "Tantalum Alloy",
+    "stats": [
+      "Body Armour grants +75% to Fire Resistance"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "61267",
+    "name": "Mastered Darkness",
+    "stats": [
+      "Demonflame has no maximum"
+    ],
+    "ascendancy": "Infernalist"
+  },
+  {
+    "id": "61586",
+    "name": "Martial Master",
+    "stats": [
+      "Skills can build and retain Combo regardless of Weapon Set",
+      "Gain Combo from all Attack Hits"
+    ],
+    "ascendancy": "Martial Artist"
+  },
+  {
+    "id": "61973",
+    "name": "Pitiless Killer",
+    "stats": [
+      "Culling Strike"
+    ],
+    "ascendancy": "Witchhunter"
+  },
+  {
+    "id": "61983",
+    "name": "Avatar of Evolution",
+    "stats": [
+      "5% of Physical Damage taken as Fire Damage",
+      "5% of Physical Damage taken as Lightning Damage",
+      "5% of Physical Damage taken as Cold Damage",
+      "Adaptations have a duration of 5 seconds",
+      "Double Adaptation Effect"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "61985",
+    "name": "Heavy Snows",
+    "stats": [
+      "Targets can be affected by two of your Chills at the same time",
+      "Your Chills can Slow targets by up to a maximum of 35%",
+      "25% less Magnitude of Chill you inflict"
+    ],
+    "ascendancy": "Stormweaver"
+  },
+  {
+    "id": "61991",
+    "name": "Running Assault",
+    "stats": [
+      "Cannot be Heavy Stunned while Sprinting",
+      "40% less Movement Speed Penalty from using Skills while moving"
+    ],
+    "ascendancy": "Pathfinder"
+  },
+  {
+    "id": "62321",
+    "name": "Tsoatha's Blessing",
+    "stats": [
+      "Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "62523",
+    "name": "Turning of the Seasons",
+    "stats": [
+      "Gain 10% of Damage as Extra Damage of a random Element",
+      "Enemies in your Presence have Exposure"
+    ],
+    "ascendancy": "Shaman"
+  },
+  {
+    "id": "62743",
+    "name": "Wild Protector",
+    "stats": [
+      "Grants Skill: <underline>{Wild Protector}"
+    ],
+    "ascendancy": "Spirit Walker"
+  },
+  {
+    "id": "62804",
+    "name": "Wildwood Persistence",
+    "stats": [
+      "Elemental Damage also Contributes to Bleeding Magnitude",
+      "Immune to Corrupted Blood",
+      "10% increased Life Recovery rate per 5% missing Unreserved Life"
+    ],
+    "ascendancy": "Ritualist"
+  },
+  {
+    "id": "63236",
+    "name": "The Soul Springs Eternal",
+    "stats": [
+      "Meta Skills gain 35% more Energy",
+      "Meta Skills have 50% increased Reservation Efficiency"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "63254",
+    "name": "Stalking Panther",
+    "stats": [
+      "Evasion Rating from Equipped Helmet, Gloves and Boots is doubled",
+      "Evasion Rating from Equipped Body Armour is halved"
+    ],
+    "ascendancy": "Amazon"
+  },
+  {
+    "id": "63282",
+    "name": "Dark Fortune",
+    "stats": [
+      "Regenerate 3 Darkness per second",
+      "Darkness Remnants you create also grant 5 Shadowcloak"
+    ],
+    "ascendancy": "Assassin"
+  },
+  {
+    "id": "63713",
+    "name": "Sunder my Enemies...",
+    "stats": [
+      "Critical Hits ignore non-negative Enemy Monster Elemental Resistances"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "64031",
+    "name": "...and I Shall Rage",
+    "stats": [
+      "Grants Skill: <underline>{Unbound Avatar}"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "64591",
+    "name": "Ruzhan's Gambit",
+    "stats": [
+      "Grants Skill: <underline>{Ruzhan's Gambit}"
+    ],
+    "ascendancy": "Disciple of Varashta"
+  },
+  {
+    "id": "64962",
+    "name": "Dedication to Kitava",
+    "stats": [
+      "Body Armour grants +100% of Armour also applies to Chaos Damage"
+    ],
+    "ascendancy": "Smith of Kitava"
+  },
+  {
+    "id": "65173",
+    "name": "...and Protect me from Harm",
+    "stats": [
+      "Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating",
+      "25% less Evasion Rating"
+    ],
+    "ascendancy": "Invoker"
+  },
+  {
+    "id": "65349",
+    "name": "Warband: Introduction",
+    "stats": [
+      "Select a Warband to reveal new Passive Skills"
+    ],
+    "ascendancy": "Master at Arms"
+  },
+  {
+    "id": "65518",
+    "name": "Dominion of Blood",
+    "stats": [
+      "Grants Skill: <underline>{Dominate}"
+    ],
+    "ascendancy": "Blood Mage"
+  }
+]

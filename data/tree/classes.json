@@ -1,0 +1,204 @@
+[
+  {
+    "name": "Marauder",
+    "str": 15,
+    "dex": 7,
+    "int": 7,
+    "ascendancies": []
+  },
+  {
+    "name": "Witch",
+    "str": 7,
+    "dex": 7,
+    "int": 15,
+    "ascendancies": [
+      {
+        "id": "Witch1",
+        "name": "Infernalist"
+      },
+      {
+        "id": "Witch2",
+        "name": "Blood Mage"
+      },
+      {
+        "id": "Witch3",
+        "name": "Lich"
+      },
+      {
+        "id": "Witch3b",
+        "name": "Abyssal Lich"
+      }
+    ]
+  },
+  {
+    "name": "Ranger",
+    "str": 7,
+    "dex": 15,
+    "int": 7,
+    "ascendancies": [
+      {
+        "id": "Ranger1",
+        "name": "Deadeye"
+      },
+      {
+        "id": "Ranger3",
+        "name": "Pathfinder"
+      }
+    ]
+  },
+  {
+    "name": "Duelist",
+    "str": 11,
+    "dex": 11,
+    "int": 7,
+    "ascendancies": [
+      {
+        "id": "Duelist1",
+        "name": "Master at Arms"
+      },
+      {
+        "id": "Duelist2",
+        "name": "Knight"
+      }
+    ]
+  },
+  {
+    "name": "Shadow",
+    "str": 7,
+    "dex": 11,
+    "int": 11,
+    "ascendancies": [
+      {
+        "id": "Shadow1",
+        "name": "Assassin"
+      },
+      {
+        "id": "Shadow2",
+        "name": "Infiltrator"
+      }
+    ]
+  },
+  {
+    "name": "Templar",
+    "str": 11,
+    "dex": 7,
+    "int": 11,
+    "ascendancies": []
+  },
+  {
+    "name": "Warrior",
+    "str": 15,
+    "dex": 7,
+    "int": 7,
+    "ascendancies": [
+      {
+        "id": "Warrior1",
+        "name": "Titan"
+      },
+      {
+        "id": "Warrior2",
+        "name": "Warbringer"
+      },
+      {
+        "id": "Warrior3",
+        "name": "Smith of Kitava"
+      }
+    ]
+  },
+  {
+    "name": "Sorceress",
+    "str": 7,
+    "dex": 7,
+    "int": 15,
+    "ascendancies": [
+      {
+        "id": "Sorceress1",
+        "name": "Stormweaver"
+      },
+      {
+        "id": "Sorceress2",
+        "name": "Chronomancer"
+      },
+      {
+        "id": "Sorceress3",
+        "name": "Disciple of Varashta"
+      }
+    ]
+  },
+  {
+    "name": "Huntress",
+    "str": 7,
+    "dex": 15,
+    "int": 7,
+    "ascendancies": [
+      {
+        "id": "Huntress1",
+        "name": "Amazon"
+      },
+      {
+        "id": "Huntress2",
+        "name": "Spirit Walker"
+      },
+      {
+        "id": "Huntress3",
+        "name": "Ritualist"
+      }
+    ]
+  },
+  {
+    "name": "Mercenary",
+    "str": 11,
+    "dex": 11,
+    "int": 7,
+    "ascendancies": [
+      {
+        "id": "Mercenary1",
+        "name": "Tactician"
+      },
+      {
+        "id": "Mercenary2",
+        "name": "Witchhunter"
+      },
+      {
+        "id": "Mercenary3",
+        "name": "Gemling Legionnaire"
+      }
+    ]
+  },
+  {
+    "name": "Monk",
+    "str": 7,
+    "dex": 11,
+    "int": 11,
+    "ascendancies": [
+      {
+        "id": "Monk1",
+        "name": "Martial Artist"
+      },
+      {
+        "id": "Monk2",
+        "name": "Invoker"
+      },
+      {
+        "id": "Monk3",
+        "name": "Acolyte of Chayula"
+      }
+    ]
+  },
+  {
+    "name": "Druid",
+    "str": 11,
+    "dex": 7,
+    "int": 11,
+    "ascendancies": [
+      {
+        "id": "Druid1",
+        "name": "Oracle"
+      },
+      {
+        "id": "Druid2",
+        "name": "Shaman"
+      }
+    ]
+  }
+]
