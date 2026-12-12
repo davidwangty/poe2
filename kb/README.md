@@ -15,6 +15,7 @@
 5. **異界終局 (Endgame & Atlas)**
    - [異界輿圖、換界石與終局進度指南](05-endgame/atlas-and-waystones.md)
 6. **流派與 PoB2 管理**
+   - [毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1.0 1 級到異界完整攻略](06-builds/poisonburst-arrow-pathfinder-1.0.md)
    - [流派筆記與 PoB2 匯入教學](06-builds/README.md)
    - [1.0 熱門職業／昇華統計 (poe.ninja)](06-builds/meta-conquerors-of-wraeclast.md)
 7. **國際服交易與經濟行情**

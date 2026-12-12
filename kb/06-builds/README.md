@@ -1,7 +1,8 @@
 # 流派管理與 PoB2 匯入指南 (Builds & Path of Building 2)
 
-## 1. 目前 1.0 熱門流派統計
-- 即時資料請見：[Conquerors of Wraeclast 流派熱門度 (poe.ninja)](meta-conquerors-of-wraeclast.md)
+## 1. 完整流派攻略與目前 1.0 熱門統計
+- **開荒推薦完整攻略：** [PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1 級到異界完整教學](poisonburst-arrow-pathfinder-1.0.md)
+- 即時統計請見：[Conquerors of Wraeclast 流派熱門度 (poe.ninja)](meta-conquerors-of-wraeclast.md)
 - 更新最新統計：
   ```powershell
   node tools/cli.mjs meta
