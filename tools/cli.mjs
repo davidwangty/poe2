@@ -122,11 +122,11 @@ async function main() {
     case 'render-tree': {
       const { renderTreeSvg } = await import('./lib/render-tree.mjs');
       const targets = String(args.targets || '').split(',').map((s) => s.trim()).filter(Boolean).map((s) => {
-        const [name, label] = s.split('|').map((x) => x.trim());
-        return { name, label: label || name };
+        const parts = s.split('|').map((x) => x.trim());
+        return { name: parts[0], label: parts[1] || parts[0], stage: parts[2] ? Number(parts[2]) : undefined };
       });
       const r = renderTreeSvg({ className: args.class || 'Ranger', targets, outFile: args.out || 'kb/06-builds/assets/tree.svg', title: args.title });
-      console.log(`Rendered ${r.outFile} (${r.points} pts, ${r.targets} targets)`);
+      console.log(`Rendered ${r.outFile} (${r.points} pts, ${r.edges} edges, ${r.targets} targets)`);
       break;
     }
     case 'web-fetch': {

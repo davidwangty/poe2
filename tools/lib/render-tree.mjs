@@ -1,5 +1,5 @@
 // Render a real PoE2 1.0 passive skill tree route to a dark-theme SVG image
-// using official GGG node coordinates and shortest-path graph routing.
+// using official GGG node coordinates, ordered stage routing, and numbered badges.
 import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
 
@@ -12,12 +12,17 @@ const CLASS_START_ALIAS = {
   shadow: 'SHADOW', monk: 'SHADOW',
 };
 
+const STAGE_STYLE = {
+  1: { name: '早期 Lv1–25', color: '#38bdf8', glow: 'rgba(56,189,248,0.28)', fill: '#0c2436' },
+  2: { name: '中期 Lv26–45', color: '#4ade80', glow: 'rgba(74,222,128,0.28)', fill: '#0b2919' },
+  3: { name: '後期 Lv46–70+', color: '#f59e0b', glow: 'rgba(245,158,11,0.28)', fill: '#2e1d06' },
+};
+
 function findStartId(graph, className) {
   const want = CLASS_START_ALIAS[(className || 'ranger').toLowerCase()] || className.toUpperCase();
   for (const [id, n] of Object.entries(graph)) {
     if (n.n.toUpperCase() === want) return id;
   }
-  // Fallback for 6th corner (Shadow/Monk near x≈1250, y≈-730)
   if (want === 'SHADOW') {
     let best = null, bestD = Infinity;
     for (const [id, n] of Object.entries(graph)) {
@@ -58,7 +63,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 /**
  * @param {object} opts
  * @param {string} opts.className  e.g. "Ranger"
- * @param {Array<{name:string, label?:string}>} opts.targets  target notables/keystones
+ * @param {Array<{name:string, label?:string, stage?:number}>} opts.targets  ordered targets
  * @param {string} opts.outFile  output .svg path
  * @param {string} [opts.title]
  */
@@ -66,7 +71,6 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
   const graph = readJson(path.join(DATA, 'tree', 'graph.json'));
   const startId = findStartId(graph, className);
 
-  // Resolve target node names -> node ids
   const nameToIds = new Map();
   for (const [id, n] of Object.entries(graph)) {
     if (!n.n) continue;
@@ -76,37 +80,35 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
   }
 
   const resolvedTargets = [];
-  for (const t of targets) {
+  for (let idx = 0; idx < targets.length; idx++) {
+    const t = targets[idx];
     const ids = nameToIds.get(t.name.toLowerCase()) || [];
     if (!ids.length) { console.warn(`  ⚠ notable not found in tree: ${t.name}`); continue; }
-    // Pick the one closest to startId if multiple exist
     const s = graph[startId];
     ids.sort((a, b) => Math.hypot(graph[a].x - s.x, graph[a].y - s.y) - Math.hypot(graph[b].x - s.x, graph[b].y - s.y));
-    resolvedTargets.push({ id: ids[0], name: graph[ids[0]].n, label: t.label || graph[ids[0]].n });
+    const stage = t.stage || (idx < Math.ceil(targets.length / 3) ? 1 : idx < Math.ceil((targets.length * 2) / 3) ? 2 : 3);
+    resolvedTargets.push({ id: ids[0], order: resolvedTargets.length + 1, stage, name: graph[ids[0]].n, label: t.label || graph[ids[0]].n });
   }
 
-  // Greedy Steiner-like routing: repeatedly connect the closest unallocated target
+  // Ordered routing: connect targets in exact leveling sequence (① -> ② -> ③ ...)
   const allocated = new Set([startId]);
-  const allocEdges = new Set();
-  const remaining = [...resolvedTargets];
-  while (remaining.length) {
-    let bestIdx = -1, bestPath = null;
-    for (let i = 0; i < remaining.length; i++) {
-      const p = shortestPathFromSet(graph, allocated, remaining[i].id);
-      if (p && (!bestPath || p.length < bestPath.length)) { bestPath = p; bestIdx = i; }
-    }
-    if (bestIdx === -1) break;
-    remaining.splice(bestIdx, 1);
-    for (let i = 0; i < bestPath.length; i++) {
-      allocated.add(bestPath[i]);
+  const nodeStage = new Map([[startId, 0]]);
+  const allocEdges = new Map(); // edgeKey -> { a, b, stage }
+  for (const t of resolvedTargets) {
+    const p = shortestPathFromSet(graph, allocated, t.id);
+    if (!p) { console.warn(`  ⚠ unreachable notable: ${t.name}`); continue; }
+    for (let i = 0; i < p.length; i++) {
+      allocated.add(p[i]);
+      if (!nodeStage.has(p[i])) nodeStage.set(p[i], t.stage);
       if (i > 0) {
-        const a = bestPath[i - 1], b = bestPath[i];
-        allocEdges.add(a < b ? `${a}|${b}` : `${b}|${a}`);
+        const a = p[i - 1], b = p[i];
+        const k = a < b ? `${a}|${b}` : `${b}|${a}`;
+        if (!allocEdges.has(k)) allocEdges.set(k, { a, b, stage: t.stage });
       }
     }
   }
 
-  // Compute viewport bounds around allocated nodes + generous context padding
+  // Viewport bounds around allocated nodes
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
   for (const id of allocated) {
     const n = graph[id];
@@ -115,78 +117,111 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
     if (n.y < minY) minY = n.y;
     if (n.y > maxY) maxY = n.y;
   }
-  const padX = Math.max(1800, (maxX - minX) * 0.22);
-  const padY = Math.max(1600, (maxY - minY) * 0.25);
+  const padX = Math.max(2000, (maxX - minX) * 0.24);
+  const padY = Math.max(1600, (maxY - minY) * 0.22);
   minX -= padX; maxX += padX; minY -= padY; maxY += padY;
 
-  const W = 1200, H = 760, HEADER = 68;
-  const scale = Math.min((W - 40) / (maxX - minX), (H - HEADER - 40) / (maxY - minY));
+  const W = 1280, H = 820, HEADER = 88;
+  const scale = Math.min((W - 48) / (maxX - minX), (H - HEADER - 44) / (maxY - minY));
   const ox = (W - (maxX - minX) * scale) / 2 - minX * scale;
   const oy = HEADER + (H - HEADER - (maxY - minY) * scale) / 2 - minY * scale;
   const tx = (x) => +(x * scale + ox).toFixed(1);
   const ty = (y) => +(y * scale + oy).toFixed(1);
 
-  const inView = (n) => n.x >= minX - 400 && n.x <= maxX + 400 && n.y >= minY - 400 && n.y <= maxY + 400;
+  const inView = (n) => n.x >= minX - 500 && n.x <= maxX + 500 && n.y >= minY - 500 && n.y <= maxY + 500;
 
-  // Background edges & nodes
+  // 1. Background PoE2 tree edges (all non-allocated edges in view)
   const bgEdges = [];
-  const fgEdges = [];
-  const seenEdge = new Set();
+  const seenBg = new Set();
   for (const [id, n] of Object.entries(graph)) {
     if (!inView(n)) continue;
     for (const nb of n.e) {
       const k = id < nb ? `${id}|${nb}` : `${nb}|${id}`;
-      if (seenEdge.has(k)) continue;
-      seenEdge.add(k);
+      if (seenBg.has(k) || allocEdges.has(k)) continue;
+      seenBg.add(k);
       const m = graph[nb];
       if (!m || !inView(m)) continue;
-      const line = `<line x1="${tx(n.x)}" y1="${ty(n.y)}" x2="${tx(m.x)}" y2="${ty(m.y)}" />`;
-      if (allocEdges.has(k)) fgEdges.push(line);
-      else bgEdges.push(line);
+      bgEdges.push(`<line x1="${tx(n.x)}" y1="${ty(n.y)}" x2="${tx(m.x)}" y2="${ty(m.y)}" />`);
     }
   }
 
-  const targetIds = new Set(resolvedTargets.map((t) => t.id));
+  // 2. Allocated edges (two-layer stroke glow — NEVER uses SVG filter so horizontal/vertical lines NEVER disappear!)
+  const fgGlow = [];
+  const fgCore = [];
+  for (const { a, b, stage } of allocEdges.values()) {
+    const na = graph[a], nb = graph[b];
+    const st = STAGE_STYLE[stage] || STAGE_STYLE[2];
+    const x1 = tx(na.x), y1 = ty(na.y), x2 = tx(nb.x), y2 = ty(nb.y);
+    fgGlow.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${st.glow}" stroke-width="8" stroke-linecap="round" />`);
+    fgCore.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${st.color}" stroke-width="3" stroke-linecap="round" />`);
+  }
+
+  // 3. Background & allocated nodes
+  const targetMap = new Map(resolvedTargets.map((t) => [t.id, t]));
   const bgNodes = [];
-  const fgNodes = [];
+  const allocSmallNodes = [];
+  const targetNodesSvg = [];
+
   for (const [id, n] of Object.entries(graph)) {
     if (!inView(n)) continue;
     const cx = tx(n.x), cy = ty(n.y);
-    if (allocated.has(id)) {
-      const r = id === startId ? 9 : targetIds.has(id) ? 7.5 : n.k === 1 ? 5.5 : 3.6;
-      const cls = id === startId ? 'start' : targetIds.has(id) ? 'target' : 'alloc';
-      fgNodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" class="${cls}" />`);
-    } else {
-      const r = n.k === 2 ? 5.2 : n.k === 1 ? 3.5 : 1.7;
+    if (!allocated.has(id)) {
+      const r = n.k === 2 ? 5.2 : n.k === 1 ? 3.4 : 1.6;
       bgNodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" class="${n.k >= 1 ? 'bg-notable' : 'bg-small'}" />`);
+      continue;
+    }
+    if (id === startId) {
+      targetNodesSvg.push(
+        `<circle cx="${cx}" cy="${cy}" r="13" fill="rgba(223,184,107,0.28)" />` +
+        `<circle cx="${cx}" cy="${cy}" r="9" fill="#dfb86b" stroke="#ffffff" stroke-width="2.2" />` +
+        `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#0b0d10" font-size="11" font-weight="900">起</text>`
+      );
+    } else if (targetMap.has(id)) {
+      const t = targetMap.get(id);
+      const st = STAGE_STYLE[t.stage] || STAGE_STYLE[2];
+      targetNodesSvg.push(
+        `<circle cx="${cx}" cy="${cy}" r="14" fill="${st.glow}" />` +
+        `<circle cx="${cx}" cy="${cy}" r="10" fill="${st.color}" stroke="#0b0d10" stroke-width="2" />` +
+        `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#0b0d10" font-size="11.5" font-weight="900">${t.order}</text>`
+      );
+    } else {
+      const st = STAGE_STYLE[nodeStage.get(id)] || STAGE_STYLE[2];
+      const r = n.k === 1 ? 5.2 : 3.6;
+      allocSmallNodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${st.color}" stroke="#0b0d10" stroke-width="1.2" />`);
     }
   }
 
-  // Labels with simple vertical collision nudging
+  // 4. Numbered callout labels with collision avoidance
   const labelItems = [
-    { x: tx(graph[startId].x), y: ty(graph[startId].y), text: `${className} 起點`, isStart: true },
-    ...resolvedTargets.map((t) => ({ x: tx(graph[t.id].x), y: ty(graph[t.id].y), text: t.label, isStart: false })),
+    { x: tx(graph[startId].x), y: ty(graph[startId].y), text: `${className} 起點 (Lv 1)`, stage: 0, order: 0 },
+    ...resolvedTargets.map((t) => ({
+      x: tx(graph[t.id].x), y: ty(graph[t.id].y),
+      text: `${t.order}. ${t.label}`, stage: t.stage, order: t.order,
+    })),
   ].sort((a, b) => a.y - b.y);
 
   const placed = [];
   const labelSvgs = [];
   for (const it of labelItems) {
-    let lx = it.x + 12, ly = it.y - 10;
-    const bw = Math.max(96, it.text.length * 8.2 + 16);
-    const bh = 22;
-    if (lx + bw > W - 12) lx = it.x - bw - 12;
-    for (let tries = 0; tries < 10; tries++) {
-      const hit = placed.find((p) => !(lx + bw + 4 < p.x || lx > p.x + p.w + 4 || ly + bh + 3 < p.y || ly > p.y + p.h + 3));
+    const charW = [...it.text].reduce((acc, ch) => acc + (/[\u3400-\u9fff]/.test(ch) ? 12.2 : 7.2), 0);
+    const bw = Math.round(charW + 18);
+    const bh = 23;
+    let lx = it.x + 16, ly = it.y - bh / 2;
+    if (lx + bw > W - 14) lx = it.x - bw - 16;
+    if (lx < 14) lx = 14;
+    for (let tries = 0; tries < 14; tries++) {
+      const hit = placed.find((p) => !(lx + bw + 5 < p.x || lx > p.x + p.w + 5 || ly + bh + 4 < p.y || ly > p.y + p.h + 4));
       if (!hit) break;
-      ly += (tries % 2 === 0 ? 25 : -25 * (Math.floor(tries / 2) + 1));
+      ly += (tries % 2 === 0 ? 26 : -26 * (Math.floor(tries / 2) + 1));
     }
     ly = Math.max(HEADER + 8, Math.min(H - bh - 10, ly));
     placed.push({ x: lx, y: ly, w: bw, h: bh });
+    const st = it.stage === 0 ? { color: '#dfb86b', fill: '#2c220e' } : (STAGE_STYLE[it.stage] || STAGE_STYLE[2]);
     const anchorX = lx > it.x ? lx : lx + bw;
     labelSvgs.push(
-      `<line x1="${it.x}" y1="${it.y}" x2="${anchorX}" y2="${ly + bh / 2}" class="callout-line" />` +
-      `<rect x="${lx}" y="${ly}" width="${bw}" height="${bh}" rx="5" class="${it.isStart ? 'lbl-start' : 'lbl-target'}" />` +
-      `<text x="${lx + 8}" y="${ly + 15}" class="${it.isStart ? 'txt-start' : 'txt-target'}">${esc(it.text)}</text>`
+      `<line x1="${it.x}" y1="${it.y}" x2="${anchorX}" y2="${ly + bh / 2}" stroke="${st.color}" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="3,2" />` +
+      `<rect x="${lx}" y="${ly}" width="${bw}" height="${bh}" rx="5" fill="${st.fill}" fill-opacity="0.94" stroke="${st.color}" stroke-width="1.3" />` +
+      `<text x="${lx + 9}" y="${ly + 15.5}" fill="#f1f5f9" font-size="12" font-weight="700">${esc(it.text)}</text>`
     );
   }
 
@@ -194,48 +229,39 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <defs>
-    <radialGradient id="bgGrad" cx="65%" cy="35%" r="75%">
+    <radialGradient id="bgGrad" cx="62%" cy="40%" r="75%">
       <stop offset="0%" stop-color="#13221a" />
       <stop offset="100%" stop-color="#0b0d10" />
     </radialGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="b" />
-      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
   </defs>
   <style>
     text { font-family: "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif; }
     .bg-edge line { stroke: #1e2736; stroke-width: 1.1; }
-    .fg-edge line { stroke: #22c55e; stroke-width: 2.6; filter: url(#glow); }
     .bg-small { fill: #2a3444; }
     .bg-notable { fill: #3f4f66; }
-    .alloc { fill: #4ade80; stroke: #052e16; stroke-width: 1; }
-    .target { fill: #facc15; stroke: #4ade80; stroke-width: 2.2; filter: url(#glow); }
-    .start { fill: #dfb86b; stroke: #ffffff; stroke-width: 2.2; }
-    .callout-line { stroke: rgba(223,184,107,0.55); stroke-width: 1.1; stroke-dasharray: 3,2; }
-    .lbl-target { fill: rgba(15, 23, 32, 0.92); stroke: #4ade80; stroke-width: 1.1; }
-    .lbl-start { fill: rgba(45, 34, 14, 0.95); stroke: #dfb86b; stroke-width: 1.4; }
-    .txt-target { fill: #e6ebf2; font-size: 12px; font-weight: 600; }
-    .txt-start { fill: #fde68a; font-size: 12.5px; font-weight: 700; }
   </style>
   <rect width="${W}" height="${H}" fill="url(#bgGrad)" rx="10" />
   <rect x="0" y="0" width="${W}" height="${HEADER}" fill="#11161f" />
   <line x1="0" y1="${HEADER}" x2="${W}" y2="${HEADER}" stroke="#2a3342" stroke-width="1" />
-  <text x="22" y="30" fill="#dfb86b" font-size="18" font-weight="700">${esc(title || `${className} 天賦樹路線圖 (PoE2 1.0)`)}</text>
-  <text x="22" y="52" fill="#9aa7b8" font-size="12.5">資料來源：GGG 官方 1.0 天賦樹真實座標 · 最短路徑連接共 ${pts} 點（未含昇華與珠寶分支）</text>
-  <g transform="translate(${W - 315}, 24)">
-    <circle cx="0" cy="0" r="6" class="start" /><text x="12" y="4" fill="#cbd5e1" font-size="12">職業起點</text>
-    <circle cx="88" cy="0" r="6" class="target" /><text x="100" y="4" fill="#cbd5e1" font-size="12">核心大點</text>
-    <circle cx="176" cy="0" r="4" class="alloc" /><text x="188" y="4" fill="#cbd5e1" font-size="12">過路節點 (${pts}點)</text>
+  <text x="22" y="31" fill="#dfb86b" font-size="19" font-weight="700">${esc(title || `${className} 天賦樹路線圖 (PoE2 1.0)`)}</text>
+  <text x="22" y="54" fill="#9aa7b8" font-size="12.5">依點選順序連接：起點 → 1 → 2 → … → ${resolvedTargets.length}（共 ${pts} 點 · 資料來源：GGG 官方 1.0 天賦樹真實座標）</text>
+  <g transform="translate(22, 74)">
+    <circle cx="6" cy="-4" r="6" fill="#dfb86b" stroke="#fff" stroke-width="1.5" /><text x="17" y="0" fill="#fde68a" font-size="12" font-weight="700">職業起點</text>
+    <line x1="92" y1="-4" x2="116" y2="-4" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" /><text x="123" y="0" fill="#7dd3fc" font-size="12" font-weight="700">階段 1：早期 Lv1–25</text>
+    <line x1="268" y1="-4" x2="292" y2="-4" stroke="#4ade80" stroke-width="4" stroke-linecap="round" /><text x="299" y="0" fill="#86efac" font-size="12" font-weight="700">階段 2：中期 Lv26–45</text>
+    <line x1="450" y1="-4" x2="474" y2="-4" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" /><text x="481" y="0" fill="#fcd34d" font-size="12" font-weight="700">階段 3：後期 Lv46–70+</text>
+    <text x="646" y="0" fill="#94a3b8" font-size="12">（圓圈內數字 1–${resolvedTargets.length} 即建議點出順序）</text>
   </g>
   <g class="bg-edge">${bgEdges.join('')}</g>
   <g>${bgNodes.join('')}</g>
-  <g class="fg-edge">${fgEdges.join('')}</g>
-  <g>${fgNodes.join('')}</g>
+  <g>${fgGlow.join('')}</g>
+  <g>${fgCore.join('')}</g>
+  <g>${allocSmallNodes.join('')}</g>
+  <g>${targetNodesSvg.join('')}</g>
   <g>${labelSvgs.join('')}</g>
 </svg>
 `;
   const absOut = path.isAbsolute(outFile) ? outFile : path.join(ROOT, outFile);
   writeText(absOut, svg);
-  return { outFile: absOut, points: pts, targets: resolvedTargets.length };
+  return { outFile: absOut, points: pts, edges: allocEdges.size, targets: resolvedTargets.length };
 }
