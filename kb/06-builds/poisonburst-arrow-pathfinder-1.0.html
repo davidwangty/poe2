@@ -402,35 +402,53 @@
 
     <!-- 4. 天賦樹 -->
     <section id="passives">
-      <h2>四、天賦樹路線圖與 1.0 必點大點 (Official 1.0 Tree)</h2>
+      <h2>四、天賦樹路線圖與分階段點法 (Official 1.0 Tree)</h2>
       <div class="card" style="padding:10px; margin-bottom:16px; text-align:center;">
         <a href="assets/poisonburst-arrow-pathfinder-tree.svg" target="_blank" title="點我開啟新分頁放大檢視原圖">
-          <img src="assets/poisonburst-arrow-pathfinder-tree.svg" alt="毒爆箭矢追獵者 1.0 天賦樹核心路線" style="width:100%; height:auto; border-radius:8px; display:block;" />
+          <img src="assets/poisonburst-arrow-pathfinder-tree.svg" alt="毒爆箭矢追獵者 1.0 天賦樹順序路線圖" style="width:100%; height:auto; border-radius:8px; display:block;" />
         </a>
         <div class="note-tag" style="margin-top:8px;">
-          點擊圖片可開新分頁無損放大檢視 · 依據 GGG 官方 1.0 天賦樹真實座標繪製（核心 58 點，剩餘點數補防禦／珠寶；<code>First Sting</code> 在左上角，建議用塗油不直拉）
+          點擊圖片可開新分頁無損放大檢視 · 依據 GGG 官方 1.0 真實座標繪製（核心 58 點全連通 · 右側獨立圖例無遮擋）· 下方大點編號與圖上 <strong>1–9</strong> 完全對應且可勾選進度
         </div>
       </div>
+
       <div class="grid-2">
-        <div class="card">
-          <div class="card-title">分級點法節奏</div>
-          <ol>
-            <li><strong>Lv 1–20：</strong>先拿遊俠出門右側的<strong>投射物傷、弓傷、攻速、移速</strong>，推進最快。</li>
-            <li><strong>Lv 21–45：</strong>往右下／中右補齊<strong>+1 中毒上限、中毒幅度、中毒持續時間</strong>。</li>
-            <li><strong>Lv 46–70：</strong>補<strong>閃避 (EV)</strong>、EV/ES、擊殺回血與珠寶孔。</li>
-            <li><strong>武器套裝天賦 (24點)：</strong>武器組 I 點刷圖範圍／<code>Low Tolerance</code>；武器組 II 點打王疊毒／詛咒效果。</li>
-          </ol>
+        <div class="card" style="border-color:rgba(56,189,248,0.45)">
+          <div class="card-title" style="color:#38bdf8">階段 1：早期 Lv 1–25（天藍路線）</div>
+          <p class="note-tag">出門拿遊俠右側基礎弓傷／攻速／移速，直衝前兩大點：</p>
+          <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
+            <label class="check-item" data-key="node-1"><input type="checkbox" /><span><strong>1. Crippling Toxins</strong>：+25% 中毒幅度、攻擊對中毒敵人 25% 癱瘓 (Maim)</span></label>
+            <label class="check-item" data-key="node-2"><input type="checkbox" /><span><strong>2. Low Tolerance</strong>：對未中毒敵人 <strong>+60% 中毒幅度</strong>（一箭清屏神點）</span></label>
+          </div>
         </div>
-        <div class="card">
-          <div class="card-title">必點 1.0 官方大點清單</div>
+
+        <div class="card" style="border-color:rgba(74,222,128,0.45)">
+          <div class="card-title" style="color:#4ade80">階段 2：中期 Lv 26–45（翠綠路線）</div>
+          <p class="note-tag">第 1 昇華 (懾人劇毒) 前後補齊疊毒上限、續時與續航：</p>
+          <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
+            <label class="check-item" data-key="node-3"><input type="checkbox" /><span><strong>3. Stacking Toxins</strong>：最大中毒層數 <strong>+1</strong>（-20% 幅度，打王總傷正收益）</span></label>
+            <label class="check-item" data-key="node-4"><input type="checkbox" /><span><strong>4. Lasting Toxins</strong>：+10% 技能持續、<strong>+40% 中毒持續時間</strong>（抵銷昇華減時）</span></label>
+            <label class="check-item" data-key="node-5"><input type="checkbox" /><span><strong>5. Leeching Toxins</strong>：+30% 中毒幅度、<strong>擊殺中毒敵人回 3% 生命</strong></span></label>
+          </div>
+        </div>
+
+        <div class="card" style="border-color:rgba(245,158,11,0.45)">
+          <div class="card-title" style="color:#f59e0b">階段 3：後期 Lv 46–70+（金橘路線）</div>
+          <p class="note-tag">補滿第二個疊毒上限與猛攻，剩餘點數補閃避 / EV-ES / 珠寶孔：</p>
+          <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
+            <label class="check-item" data-key="node-6"><input type="checkbox" /><span><strong>6. Building Toxins</strong>：最大中毒層數 <strong>+1</strong>（-20% 持續時間）</span></label>
+            <label class="check-item" data-key="node-7"><input type="checkbox" /><span><strong>7. Escalating Toxins</strong>：近期每疊一次毒 +10% 持續（<strong>最高 +100%</strong>）</span></label>
+            <label class="check-item" data-key="node-8"><input type="checkbox" /><span><strong>8. Viridi's Boon</strong>：喝藥得<strong>猛攻 (Onslaught)</strong>、喝紅水解自身中毒</span></label>
+            <label class="check-item" data-key="node-9"><input type="checkbox" /><span><strong>9. Toxic Sludge</strong>：對緩速敵人中毒持續 <strong>+40%</strong>（搭藤蔓箭矢）</span></label>
+          </div>
+        </div>
+
+        <div class="card tip">
+          <div class="card-title">項鍊塗油 (Anoint) 與 24 點武器套裝天賦</div>
           <ul>
-            <li><strong>Low Tolerance：</strong>對未中毒敵人 +60% 中毒幅度（一箭清屏神點）</li>
-            <li><strong>First Sting：</strong>對未中毒敵人 +50% 中毒機率、+30% 幅度</li>
-            <li><strong>Leeching Toxins：</strong>+30% 中毒幅度、<strong>擊殺中毒敵人回 3% 生命</strong></li>
-            <li><strong>Building Toxins / Stacking Toxins：</strong>各提供 <strong>+1 最大中毒層數</strong></li>
-            <li><strong>Crippling Toxins：</strong>+25% 中毒幅度、對中毒目標 25% 癱瘓</li>
-            <li><strong>Lasting / Escalating Toxins / Toxic Sludge：</strong>大幅補回中毒持續時間</li>
-            <li><strong>Viridi's Boon：</strong>喝藥得猛攻 (Onslaught)、喝紅水解毒</li>
+            <li><strong>推薦塗油（不直拉）：</strong><code>First Sting</code>（天賦樹左上角，對未中毒敵人 +50% 中毒機率、+30% 幅度），或防禦向 <code>Tolerant Equipment</code>（+15% 護甲閃避、閃避頭免中毒）。</li>
+            <li><strong>武器組 I（清圖）：</strong>強化 <code>Low Tolerance</code>、範圍 (AoE) 與移速。</li>
+            <li><strong>武器組 II（打王）：</strong>強化 <code>Stacking Toxins</code>、詛咒效果與單體持續時間。</li>
           </ul>
         </div>
       </div>
