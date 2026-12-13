@@ -314,7 +314,7 @@
         <ul>
           <li><span class="gem skill">毒爆箭矢 (Poisonburst Arrow)</span> ＋ <span class="gem sup">穿透 I (Pierce I)</span> ＋ <span class="gem sup">疾速攻擊 I (Rapid Attacks I)</span>（3 孔補 <span class="gem sup">致命毒藥 I</span> 或 <span class="gem sup">爆裂瘟疫</span>）</li>
           <li><span class="gem skill">藤蔓箭矢 (Vine Arrow)</span> ＋ <span class="gem sup">延長持續時間 I (Prolonged Duration I)</span> ＋ <span class="gem sup">增幅光環 I (Magnified Area I)</span> — 射頭目腳下緩速＋觸發額外毒傷。</li>
-          <li><strong>精魂 (30)：</strong>擊敗迷霧之王拿 +30 精魂後，用 <strong>Lv 4 精魂寶石</strong> 先刻 <span class="gem spirit">病疫之難 (Plague Bearer)</span>（開啟常駐＋把釋放鍵拖到快捷列，蓄滿按一下秒菁英／頭目）。<em>註：<span class="gem spirit">瘟疫之捷</span> 要等 26 級／Lv 8+ 精魂寶石才解鎖！</em></li>
+          <li><strong>精魂 (30)：</strong>擊敗迷霧之王拿 +30 精魂後，用 <strong>Lv 4 精魂寶石</strong> 先刻 <span class="gem spirit">病疫之難 (Plague Bearer)</span>（開啟常駐＋把釋放鍵拖到快捷列，蓄滿按一下秒菁英／頭目）。<em>註：Act 1 先選病疫之難不選凋零光環（免撐 21 智、不用貼臉）；<span class="gem spirit">瘟疫之捷</span> 要等 <strong>26 級／Lv 8+ 精魂寶石</strong> 才解鎖！</em></li>
         </ul>
       </div>
 
@@ -325,7 +325,7 @@
           <li><span class="gem skill">毒素植栽 (Toxic Growth)</span> ＋ <span class="gem sup">集中範圍 (Concentrated Area)</span> ＋ <span class="gem sup">致命毒藥 I/II</span> ＋ <span class="gem sup">遞增之毒 (Escalating Poison)</span> — <strong>種毒莢再用毒爆箭矢灌滿引爆！</strong></li>
           <li><span class="gem skill">毒氣箭矢 (Gas Arrow)</span> ＋ <span class="gem sup">衰敗 (Corrosion)</span>（中毒同時破甲）＋ <span class="gem sup">極速苦痛 I (Swift Affliction I)</span></li>
           <li><span class="gem skill">絕望 (Despair)</span> ＋ <span class="gem sup">增強詛咒 (Heightened Curse)</span> ＋ <span class="gem sup">專注詛咒 (Focused Curse)</span>（降頭目混沌抗性）</li>
-          <li><strong>精魂 (60)：</strong><span class="gem spirit">瘟疫之捷 (30)</span> ＋ <span class="gem spirit">風魔舞者 (Wind Dancer, 30)</span>（缺傷害可暫改 <span class="gem spirit">病疫之難 Plague Bearer</span>）</li>
+          <li><strong>精魂銜接 (30 → 60)：</strong>Lv 17–25 續用 <span class="gem spirit">病疫之難 (30)</span> → <strong>Lv 26 拿到 Lv 8 精魂寶石</strong>立刻刻 <span class="gem spirit">瘟疫之捷 (30)</span> → Act 3 累計 60 精魂後開 <span class="gem spirit">瘟疫之捷 (30)</span> ＋ <span class="gem spirit">風魔舞者 (30)</span>（或配 <span class="gem spirit">病疫之難</span>／智慧滿 21 打王換 <span class="gem spirit">凋零光環</span>）。</li>
         </ul>
       </div>
 
@@ -458,8 +458,14 @@
     <section id="gear">
       <h2>五、裝備詞綴優先級、傳奇與國際服查價指令</h2>
       <div class="card tip" style="margin-bottom:14px">
-        <div class="card-title">拓荒第一鐵律：每 10–15 級必換高物理底傷弓！</div>
-        <p>撿高等白／藍弓（優先雙弦弓 <code>Dualstring Bow</code> 或高物傷基底）用蛻變→增幅→富豪→崇高點出「物理點傷 + %物理傷」，<strong>打滿 2 孔塞鐵符文 (Iron Rune)</strong>，每次升級務必翻商店！</p>
+        <div class="card-title">拓荒第一鐵律：每 10–15 級必換高物理底傷弓！＋ 全商店一鍵 Regex</div>
+        <p>撿高等白／藍弓（優先雙弦弓 <code>Dualstring Bow</code> 或高物傷基底）用蛻變→增幅→富豪→崇高點出「物理點傷 + %物理傷」，<strong>打滿 2 孔塞鐵符文 (Iron Rune)</strong>；挑弓看<strong>單發物理傷 × 攻速</strong>，箭袋優先<strong>寬頭箭袋＋物理點傷</strong>。有洞／品質裝一律丟<strong>拆解台</strong>換工匠石碎片，無用傳奇<strong>分解</strong>換機會石碎片。</p>
+        <p class="note-tag" style="margin-top:6px">每次升級貼進所有商店搜尋欄（繁中通用）：</p>
+        <div class="cmd-box">
+          <code>"移動速度|物理傷害|投射物技能|精魂|弓技能|攻擊速度|擊殺.*魔力|雙弦|雙子|品質|插槽"</code>
+          <button class="copy-btn">複製</button>
+        </div>
+        <p class="note-tag">專屬三階段 NeverSink 1.0 篩選器：<code>filters/01-Pathfinder-Poison-Campaign.filter</code> → <code>02-EarlyMaps</code> → <code>03-Endgame</code></p>
       </div>
 
       <table>
