@@ -1,6 +1,7 @@
 // Render a real PoE2 1.0 passive skill tree route to a dark-theme SVG image
 // using official GGG node coordinates, ordered stage routing, compact numbered nodes,
 // and an unobstructed right-hand legend panel (zero labels covering passive clusters!).
+import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
 
@@ -10,7 +11,7 @@ const CLASS_START_ALIAS = {
   duelist: 'DUELIST', mercenary: 'DUELIST',
   witch: 'WITCH', sorceress: 'WITCH',
   templar: 'TEMPLAR', druid: 'TEMPLAR',
-  shadow: 'SHADOW', monk: 'SHADOW',
+  shadow: 'SIX', monk: 'SIX',
 };
 
 const STAGE_STYLE = {
@@ -70,6 +71,8 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  */
 export function renderTreeSvg({ className, targets, outFile, title }) {
   const graph = readJson(path.join(DATA, 'tree', 'graph.json'));
+  const arcsPath = path.join(DATA, 'tree', 'arcs.json');
+  const arcs = fs.existsSync(arcsPath) ? readJson(arcsPath) : {};
   const startId = findStartId(graph, className);
 
   const nameToIds = new Map();
@@ -136,6 +139,25 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
     return sx >= -10 && sx <= MAP_W + 10 && sy >= HEADER - 10 && sy <= H + 10;
   };
 
+  const edgeSvg = (idA, idB, attrs = '') => {
+    const na = graph[idA], nb = graph[idB];
+    const x1 = tx(na.x), y1 = ty(na.y), x2 = tx(nb.x), y2 = ty(nb.y);
+    const k = idA < idB ? `${idA}|${idB}` : `${idB}|${idA}`;
+    const center = arcs[k];
+    if (center) {
+      const cx = tx(center[0]), cy = ty(center[1]);
+      const r1 = Math.hypot(x1 - cx, y1 - cy);
+      const r2 = Math.hypot(x2 - cx, y2 - cy);
+      const cross = (x1 - cx) * (y2 - cy) - (y1 - cy) * (x2 - cx);
+      if (r1 > 1.5 && Math.abs(r1 - r2) <= Math.max(2.5, r1 * 0.06) && Math.abs(cross) > 1e-2) {
+        const r = +((r1 + r2) / 2).toFixed(1);
+        const sweep = cross > 0 ? 1 : 0;
+        return `<path d="M ${x1} ${y1} A ${r} ${r} 0 0 ${sweep} ${x2} ${y2}" fill="none"${attrs} />`;
+      }
+    }
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"${attrs} />`;
+  };
+
   // 1. Background tree edges
   const bgEdges = [];
   const seenBg = new Set();
@@ -147,19 +169,17 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
       seenBg.add(k);
       const m = graph[nb];
       if (!m || !inView(m)) continue;
-      bgEdges.push(`<line x1="${tx(n.x)}" y1="${ty(n.y)}" x2="${tx(m.x)}" y2="${ty(m.y)}" />`);
+      bgEdges.push(edgeSvg(id, nb));
     }
   }
 
-  // 2. Allocated edges (two-layer crisp stroke, zero SVG filter so horizontal/vertical lines never disappear)
+  // 2. Allocated edges (two-layer crisp curved arcs / lines, zero SVG filter so edges never disappear)
   const fgGlow = [];
   const fgCore = [];
   for (const { a, b, stage } of allocEdges.values()) {
-    const na = graph[a], nb = graph[b];
     const st = STAGE_STYLE[stage] || STAGE_STYLE[2];
-    const x1 = tx(na.x), y1 = ty(na.y), x2 = tx(nb.x), y2 = ty(nb.y);
-    fgGlow.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${st.glow}" stroke-width="6.5" stroke-linecap="round" />`);
-    fgCore.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${st.color}" stroke-width="2.6" stroke-linecap="round" />`);
+    fgGlow.push(edgeSvg(a, b, ` stroke="${st.glow}" stroke-width="6.5" stroke-linecap="round"`));
+    fgCore.push(edgeSvg(a, b, ` stroke="${st.color}" stroke-width="2.6" stroke-linecap="round"`));
   }
 
   // 3. Nodes: compact circles so inner cluster wheels stay 100% clear!
@@ -259,7 +279,7 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
   </defs>
   <style>
     text { font-family: "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif; }
-    .bg-edge line { stroke: #202938; stroke-width: 1.1; }
+    .bg-edge line, .bg-edge path { stroke: #202938; stroke-width: 1.1; fill: none; }
     .bg-small { fill: #2c3748; }
     .bg-notable { fill: #465872; }
   </style>

@@ -1,5 +1,5 @@
 // Fetch official NeverSink PoE2 1.0 filters from GitHub and prepend
-// Poisonburst Arrow Pathfinder (毒爆箭矢追獵者) custom highlight overlays.
+// custom build highlight overlays (Poisonburst Arrow Pathfinder & Infernalist Minion Army).
 import path from 'node:path';
 import { ROOT, http, writeText } from './core.mjs';
 
@@ -302,6 +302,862 @@ Show
     SetTextColor 255 230 110 255
     SetBorderColor 74 222 128 240
     SetBackgroundColor 14 32 20 235
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  infCampaign: {
+    match: /2-semi-strict/i,
+    out: 'filters/04-Infernalist-Minion-Campaign.filter',
+    stageTitle: '階段 1：第 1–6 章劇情拓荒 (NeverSink 1.0 Semi-Strict + 獄火師召喚置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army)
+# 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
+# 熾焰橘框 = 本流派專屬裝備（權杖 / 召喚頭盔 / 紋章盾 / ES 防具 / 移速鞋 / 精魂項鍊 / 無鑲嵌戒 / 核心傳奇）
+# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# ==============================================================================
+
+# [INF-1] 流派核心傳奇基底 (橡誓者 / 晨曦之擁 / 鬧鬼 / 烏勒爾之骨 / 壕溝之音)
+Show
+    Rarity Unique
+    BaseType "Sigil Crest Shield" "Pilgrim Vestments" "Tattered Robe" "Lattice Sandals" "Spiked Club"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 175 55 15 255
+    PlayAlertSound 6 300
+    PlayEffect Orange
+    MinimapIcon 0 Orange Star
+
+# [INF-2] 稀有權杖 (召喚師本體！優先翻 +召喚物技能等級 與 高精魂)
+Show
+    Class == "Sceptres"
+    Rarity Rare
+    SetFontSize 43
+    SetTextColor 251 146 60 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 48 20 10 245
+    PlayAlertSound 2 220
+    PlayEffect Orange Temp
+    MinimapIcon 1 Orange Hexagon
+
+# [INF-3] 白藍權杖基底 (Rattling 送免費骷髏戰士，方便點蛻變/增幅/富豪做過渡權杖)
+Show
+    Class == "Sceptres"
+    Rarity <= Magic
+    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    SetFontSize 38
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 230
+    SetBackgroundColor 38 18 10 225
+
+# [INF-4] 能量護盾稀有頭盔 (必撿！頭盔可洗出 +1~2 全部召喚物技能等級)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 41
+    SetTextColor 251 146 60 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 42 18 12 240
+    PlayEffect Orange Temp
+    MinimapIcon 2 Orange Hexagon
+
+# [INF-5] 能量護盾紋章盾 (副手高格擋＋高護盾防禦核心)
+Show
+    Class == "Crest Shields"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 38 18 12 235
+    MinimapIcon 2 Orange Square
+
+# [INF-6] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
+Show
+    Class == "Boots"
+    Rarity Rare
+    SetFontSize 39
+    SetTextColor 255 235 120 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 40 22 12 235
+
+Show
+    Class == "Boots"
+    Rarity Magic
+    BaseEnergyShield > 0
+    AreaLevel <= 65
+    SetFontSize 34
+    SetTextColor 180 215 255 255
+    SetBorderColor 251 146 60 185
+    SetBackgroundColor 24 18 28 210
+
+# [INF-7] 能量護盾稀有防具 (胸甲/手套，搭配冷酷之宴 200% 溢滿護盾)
+Show
+    Class == "Body Armours" "Gloves"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 38
+    SetTextColor 255 225 130 255
+    SetBorderColor 251 146 60 235
+    SetBackgroundColor 34 18 14 230
+
+# [INF-8] 精魂項鍊 (Solar Amulet)、紫晶混抗戒 (Amethyst Ring)、無鑲嵌戒 (Unset Ring 多 1 技能孔)
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 42 26 10 240
+    MinimapIcon 2 Yellow Circle
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  infEarlyMaps: {
+    match: /3-strict/i,
+    out: 'filters/05-Infernalist-Minion-EarlyMaps.filter',
+    stageTitle: '階段 2：異界初期 T1–T10 (NeverSink 1.0 Strict + 獄火師召喚置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army)
+# 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# ==============================================================================
+
+# [INF-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨 / 晨曦之擁 / 壕溝之音)
+Show
+    Rarity Unique
+    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals" "Pilgrim Vestments" "Spiked Club"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 175 55 15 255
+    PlayAlertSound 6 300
+    PlayEffect Orange
+    MinimapIcon 0 Orange Star
+
+# [INF-2] 異界高階黃權杖 & ilvl 75+ 頂級權杖做裝胚子
+Show
+    Class == "Sceptres"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 251 146 60 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 48 20 10 245
+    PlayEffect Orange Temp
+    MinimapIcon 1 Orange Hexagon
+
+Show
+    Class == "Sceptres"
+    Rarity <= Magic
+    ItemLevel >= 75
+    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    SetFontSize 38
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 240
+    SetBackgroundColor 38 18 10 230
+
+# [INF-3] 能量護盾稀有頭盔 (+2 召喚物技能等級核心部位)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 251 146 60 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 42 18 12 240
+    MinimapIcon 2 Orange Hexagon
+
+# [INF-4] 能量護盾稀有防具與紋章盾 (ES 胸甲 / 手套 / 鞋子 / 紋章盾)
+Show
+    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 38
+    SetTextColor 255 225 130 255
+    SetBorderColor 251 146 60 235
+    SetBackgroundColor 34 18 14 230
+
+# [INF-5] ilvl 72+ 精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    ItemLevel >= 72
+    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 42 26 10 240
+    MinimapIcon 2 Yellow Circle
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  infEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/06-Infernalist-Minion-Endgame.filter',
+    stageTitle: '階段 3：異界後期 T11–T15+ (NeverSink 1.0 Very-Strict + 獄火師召喚置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army)
+# 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# ==============================================================================
+
+# [INF-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨)
+Show
+    Rarity Unique
+    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 175 55 15 255
+    PlayAlertSound 6 300
+    PlayEffect Orange
+    MinimapIcon 0 Orange Star
+
+# [INF-2] ilvl 80+ 頂級權杖做裝胚子 (洗 +4/+5 全部召喚物技能等級與高精魂！)
+Show
+    Class == "Sceptres"
+    Rarity <= Rare
+    ItemLevel >= 80
+    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    SetFontSize 43
+    SetTextColor 251 146 60 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 48 20 10 245
+    PlayAlertSound 2 220
+    PlayEffect Orange
+    MinimapIcon 1 Orange Hexagon
+
+# [INF-3] ilvl 80+ 頂級精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    ItemLevel >= 80
+    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 41
+    SetTextColor 250 204 21 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 42 26 10 245
+    PlayEffect Yellow Temp
+    MinimapIcon 1 Yellow Circle
+
+# [INF-4] ilvl 80+ 頂級能量護盾稀有頭盔 (+2 召喚等級做裝/直掉)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 251 146 60 255
+    SetBorderColor 251 146 60 255
+    SetBackgroundColor 42 18 12 240
+    MinimapIcon 2 Orange Hexagon
+
+# [INF-5] ilvl 80+ 頂級能量護盾防具與紋章盾
+Show
+    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEnergyShield > 0
+    SetFontSize 38
+    SetTextColor 255 225 130 255
+    SetBorderColor 251 146 60 235
+    SetBackgroundColor 34 18 14 235
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  shamanCampaign: {
+    match: /2-semi-strict/i,
+    out: 'filters/07-Shaman-Minion-Campaign.filter',
+    stageTitle: '階段 1：第 1–6 章劇情拓荒 (NeverSink 1.0 Semi-Strict + 薩滿精魂召喚置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army)
+# 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
+# 靈翠青金框 = 本流派專屬裝備（權杖 / 多護符欄位腰帶 / ES 召喚頭盔 / 紋章盾 / ES 防具 / 移速鞋 / 精魂項鍊 / 無鑲嵌戒 / 核心傳奇）
+# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# ==============================================================================
+
+# [SHM-1] 流派核心傳奇基底 (橡誓者 / 晨曦之擁 / 鬧鬼 / 烏勒爾之骨)
+Show
+    Rarity Unique
+    BaseType "Sigil Crest Shield" "Pilgrim Vestments" "Tattered Robe" "Lattice Sandals"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 15 110 100 255
+    PlayAlertSound 6 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+
+# [SHM-2] 稀有權杖 (召喚師本體！優先翻 +召喚物技能等級 與 高精魂)
+Show
+    Class == "Sceptres"
+    Rarity Rare
+    SetFontSize 43
+    SetTextColor 45 212 191 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 42 42 245
+    PlayAlertSound 2 220
+    PlayEffect Cyan Temp
+    MinimapIcon 1 Cyan Hexagon
+
+# [SHM-3] 白藍權杖基底 (Rattling 送免費骷髏戰士，方便點蛻變/增幅/富豪做過渡權杖)
+Show
+    Class == "Sceptres"
+    Rarity <= Magic
+    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    SetFontSize 38
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 230
+    SetBackgroundColor 10 34 34 225
+
+# [SHM-4] 薩滿關鍵：稀有腰帶 (必撿！優先翻多「護符欄位」解鎖 1.0 最高 6 空位 = +240 精魂！)
+Show
+    Class == "Belts"
+    Rarity Rare
+    SetFontSize 41
+    SetTextColor 250 204 21 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 16 44 38 240
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Diamond
+
+# [SHM-5] 能量護盾稀有頭盔 (必撿！頭盔可洗出 +1~2 全部召喚物技能等級)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 41
+    SetTextColor 45 212 191 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 38 40 240
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Hexagon
+
+# [SHM-6] 能量護盾紋章盾 (副手高格擋＋高護盾防禦核心)
+Show
+    Class == "Crest Shields"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Square
+
+# [SHM-7] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
+Show
+    Class == "Boots"
+    Rarity Rare
+    SetFontSize 39
+    SetTextColor 255 235 120 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 14 36 34 235
+
+Show
+    Class == "Boots"
+    Rarity Magic
+    BaseEnergyShield > 0
+    AreaLevel <= 65
+    SetFontSize 34
+    SetTextColor 180 235 245 255
+    SetBorderColor 45 212 191 185
+    SetBackgroundColor 12 26 30 210
+
+# [SHM-8] 能量護盾稀有防具 (胸甲/手套，搭配冷酷之宴 200% 溢滿護盾)
+Show
+    Class == "Body Armours" "Gloves"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 38
+    SetTextColor 255 225 130 255
+    SetBorderColor 45 212 191 235
+    SetBackgroundColor 12 32 34 230
+
+# [SHM-9] 精魂項鍊 (Solar Amulet)、紫晶混抗戒 (Amethyst Ring)、無鑲嵌戒 (Unset Ring 多 1 技能孔)
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 28 36 16 240
+    MinimapIcon 2 Yellow Circle
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  shamanEarlyMaps: {
+    match: /3-strict/i,
+    out: 'filters/08-Shaman-Minion-EarlyMaps.filter',
+    stageTitle: '階段 2：異界初期 T1–T10 (NeverSink 1.0 Strict + 薩滿精魂召喚置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army)
+# 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# ==============================================================================
+
+# [SHM-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨 / 晨曦之擁)
+Show
+    Rarity Unique
+    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals" "Pilgrim Vestments"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 15 110 100 255
+    PlayAlertSound 6 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+
+# [SHM-2] 異界高階黃權杖 & ilvl 75+ 頂級權杖做裝胚子
+Show
+    Class == "Sceptres"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 45 212 191 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 42 42 245
+    PlayEffect Cyan Temp
+    MinimapIcon 1 Cyan Hexagon
+
+Show
+    Class == "Sceptres"
+    Rarity <= Magic
+    ItemLevel >= 75
+    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    SetFontSize 38
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 240
+    SetBackgroundColor 10 34 34 230
+
+# [SHM-3] 薩滿關鍵：高階稀有腰帶 (翻多護符欄位＋高抗性/生命)
+Show
+    Class == "Belts"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 16 44 38 240
+    MinimapIcon 2 Cyan Diamond
+
+# [SHM-4] 能量護盾稀有頭盔 (+2 召喚物技能等級核心部位)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 45 212 191 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 38 40 240
+    MinimapIcon 2 Cyan Hexagon
+
+# [SHM-5] 能量護盾稀有防具與紋章盾 (ES 胸甲 / 手套 / 鞋子 / 紋章盾)
+Show
+    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 38
+    SetTextColor 255 225 130 255
+    SetBorderColor 45 212 191 235
+    SetBackgroundColor 12 32 34 230
+
+# [SHM-6] ilvl 72+ 精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    ItemLevel >= 72
+    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 28 36 16 240
+    MinimapIcon 2 Yellow Circle
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  shamanEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/09-Shaman-Minion-Endgame.filter',
+    stageTitle: '階段 3：異界後期 T11–T15+ (NeverSink 1.0 Very-Strict + 薩滿精魂召喚置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army)
+# 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# ==============================================================================
+
+# [SHM-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨)
+Show
+    Rarity Unique
+    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 15 110 100 255
+    PlayAlertSound 6 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+
+# [SHM-2] ilvl 80+ 頂級權杖做裝胚子 (洗 +4/+5 全部召喚物技能等級與高精魂！)
+Show
+    Class == "Sceptres"
+    Rarity <= Rare
+    ItemLevel >= 80
+    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    SetFontSize 43
+    SetTextColor 45 212 191 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 42 42 245
+    PlayAlertSound 2 220
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Hexagon
+
+# [SHM-3] ilvl 80+ 頂級腰帶 (薩滿多護符欄位＋雙抗高生命做裝/直掉)
+Show
+    Class == "Belts"
+    Rarity Rare
+    ItemLevel >= 80
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 16 44 38 245
+    MinimapIcon 2 Cyan Diamond
+
+# [SHM-4] ilvl 80+ 頂級精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    ItemLevel >= 80
+    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 41
+    SetTextColor 250 204 21 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 28 36 16 245
+    PlayEffect Yellow Temp
+    MinimapIcon 1 Yellow Circle
+
+# [SHM-5] ilvl 80+ 頂級能量護盾稀有頭盔 (+2 召喚等級做裝/直掉)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 45 212 191 255
+    SetBorderColor 45 212 191 255
+    SetBackgroundColor 10 38 40 240
+    MinimapIcon 2 Cyan Hexagon
+
+# [SHM-6] ilvl 80+ 頂級能量護盾防具與紋章盾
+Show
+    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEnergyShield > 0
+    SetFontSize 38
+    SetTextColor 255 225 130 255
+    SetBorderColor 45 212 191 235
+    SetBackgroundColor 12 32 34 235
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  // ============================================================================
+  // 暗影刺客・潛伏者破片穿刺飛鏢陷阱 (Shadow Infiltrator Shrapnel & Dart Trap)
+  // 幽影紫框 RGB 168 85 247 — 專門高亮陷阱武器、副手匕首、EV/ES 雙防、精魂項鍊、紫晶戒與核心傳奇
+  // ============================================================================
+  infiltratorCampaign: {
+    match: /2-semi-strict/i,
+    out: 'filters/10-Infiltrator-Trap-Campaign.filter',
+    stageTitle: '階段 1：第 1–6 章劇情拓荒 (NeverSink 1.0 Semi-Strict + 潛伏者陷阱置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)
+# 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
+# 幽影紫框 (RGB 168 85 247) = 本流派專屬裝備（陷阱武器 / 副手匕首 / EV-ES 雙防 / 移速鞋 / 核心傳奇）
+# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# ==============================================================================
+
+# [INF-1] 流派核心傳奇基底 (苦行之履 / 迴光之跡 / 鬧鬼 / 阿茲里的蔑視 / 阿茲里的金履 / 明恩的慧心)
+Show
+    Rarity Unique
+    BaseType "Wrapped Sandals" "Silk Slippers" "Tattered Robe" "Gold Circlet" "Cinched Boots" "Amethyst Ring"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 95 28 145 255
+    PlayAlertSound 6 300
+    PlayEffect Purple
+    MinimapIcon 0 Purple Star
+
+# [INF-2] 稀有陷阱武器 (主手核心！一律幽影紫亮框＋紫光柱，優先找 +全部陷阱技能等級 / 陷阱傷害 / 冷卻恢復)
+Show
+    Class == "Traps"
+    Rarity Rare
+    SetFontSize 43
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 32 14 52 245
+    PlayAlertSound 2 220
+    PlayEffect Purple Temp
+    MinimapIcon 1 Purple Hexagon
+
+# [INF-3] 白藍陷阱武器基底 (拓荒方便用蛻變→增幅→富豪點出 +陷阱等級武器)
+Show
+    Class == "Traps"
+    Rarity <= Magic
+    SetFontSize 37
+    SetTextColor 233 213 255 255
+    SetBorderColor 168 85 247 220
+    SetBackgroundColor 24 12 38 225
+
+# [INF-4] 稀有匕首 (武器組 II 副手開暗影斗篷 Shroud 用)
+Show
+    Class == "Daggers"
+    Rarity Rare
+    AreaLevel <= 65
+    SetFontSize 38
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 220
+    SetBackgroundColor 26 12 42 230
+    MinimapIcon 2 Purple Triangle
+
+# [INF-5] 高能量護盾稀有頭盔 (吃 Subterfuge Mask：每 1 ES 轉 +2 閃避！)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 30 14 48 240
+    PlayEffect Purple Temp
+    MinimapIcon 2 Purple Hexagon
+
+# [INF-6] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
+Show
+    Class == "Boots"
+    Rarity Rare
+    SetFontSize 39
+    SetTextColor 255 235 120 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 32 18 46 235
+
+Show
+    Class == "Boots"
+    Rarity Magic
+    BaseEvasion > 0
+    AreaLevel <= 65
+    SetFontSize 34
+    SetTextColor 190 220 255 255
+    SetBorderColor 168 85 247 180
+    SetBackgroundColor 22 14 36 210
+
+# [INF-7] 閃避 / EV-ES 稀有防具 (胸甲吃 Spectral Ward ＋ 卡迪根的熔爐符文保護！自動避開純護甲重裝)
+Show
+    Class == "Body Armours" "Gloves"
+    Rarity Rare
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 130 255
+    SetBorderColor 168 85 247 235
+    SetBackgroundColor 26 14 42 230
+
+# [INF-8] 精魂項鍊基底 (Solar Amulet) & 紫晶混抗戒 (Amethyst Ring)
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    BaseType "Solar Amulet" "Amethyst Ring"
+    SetFontSize 39
+    SetTextColor 250 204 21 255
+    SetBorderColor 168 85 247 245
+    SetBackgroundColor 38 22 48 235
+    MinimapIcon 2 Yellow Circle
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  infiltratorEarlyMaps: {
+    match: /3-strict/i,
+    out: 'filters/11-Infiltrator-Trap-EarlyMaps.filter',
+    stageTitle: '階段 2：異界初期 T1–T10 (NeverSink 1.0 Strict + 潛伏者陷阱置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)
+# 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# ==============================================================================
+
+# [INF-1] 流派核心傳奇基底 (鬧鬼 / 阿茲里的蔑視 / 阿茲里的金履 / 明恩的慧心 / 迴光之跡)
+Show
+    Rarity Unique
+    BaseType "Tattered Robe" "Gold Circlet" "Cinched Boots" "Amethyst Ring" "Silk Slippers"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 95 28 145 255
+    PlayAlertSound 6 300
+    PlayEffect Purple
+    MinimapIcon 0 Purple Star
+
+# [INF-2] 稀有陷阱武器 (一律高亮) 與 ilvl 75+ 白藍頂級陷阱做裝胚子
+Show
+    Class == "Traps"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 32 14 52 245
+    PlayAlertSound 2 210
+    PlayEffect Purple Temp
+    MinimapIcon 1 Purple Hexagon
+
+Show
+    Class == "Traps"
+    Rarity <= Magic
+    ItemLevel >= 75
+    SetFontSize 38
+    SetTextColor 233 213 255 255
+    SetBorderColor 168 85 247 235
+    SetBackgroundColor 24 12 38 235
+    MinimapIcon 2 Purple Hexagon
+
+# [INF-3] 高能量護盾稀有頭盔 (吃 Subterfuge Mask 轉閃避)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    ItemLevel >= 65
+    BaseEnergyShield > 0
+    SetFontSize 39
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 245
+    SetBackgroundColor 30 14 48 235
+    MinimapIcon 2 Purple Hexagon
+
+# [INF-4] 閃避 / EV-ES 稀有胸甲、手套、移速鞋 (避開純護甲重裝)
+Show
+    Class == "Body Armours" "Gloves" "Boots"
+    Rarity Rare
+    ItemLevel >= 65
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 130 255
+    SetBorderColor 168 85 247 230
+    SetBackgroundColor 26 14 42 230
+
+# [INF-5] ilvl 72+ 精魂項鍊 (Solar Amulet) & 紫晶混抗戒 (Amethyst Ring)
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    ItemLevel >= 72
+    BaseType "Solar Amulet" "Amethyst Ring"
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 168 85 247 245
+    SetBackgroundColor 38 22 48 240
+    PlayEffect Yellow Temp
+    MinimapIcon 2 Yellow Circle
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  infiltratorEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/12-Infiltrator-Trap-Endgame.filter',
+    stageTitle: '階段 3：異界後期 T11–T15+ 高速刷圖 (NeverSink 1.0 Very-Strict + 潛伏者陷阱置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)
+# 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 僅高亮流派核心傳奇與 ilvl 80+ 頂級陷阱武器／EV-ES 雙防／精魂項鍊與紫晶戒胚子
+# ==============================================================================
+
+# [INF-1] 終局核心傳奇基底 (阿茲里的蔑視 / 阿茲里的金履 / 鬧鬼 / 明恩的慧心)
+Show
+    Rarity Unique
+    BaseType "Gold Circlet" "Cinched Boots" "Tattered Robe" "Amethyst Ring"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 95 28 145 255
+    PlayAlertSound 6 300
+    PlayEffect Purple
+    MinimapIcon 0 Purple Star
+
+# [INF-2] ilvl 80+ 頂級陷阱武器做裝胚子與稀有直掉 (洗 +4/+5 陷阱技能等級 + 冷卻恢復)
+Show
+    Class == "Traps"
+    Rarity <= Rare
+    ItemLevel >= 80
+    SetFontSize 43
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 32 14 52 245
+    PlayAlertSound 2 220
+    PlayEffect Purple
+    MinimapIcon 1 Purple Hexagon
+
+# [INF-3] ilvl 80+ 頂級精魂項鍊 / 紫晶混抗戒
+Show
+    Class == "Amulets" "Rings"
+    Rarity <= Rare
+    ItemLevel >= 80
+    BaseType "Solar Amulet" "Amethyst Ring"
+    SetFontSize 41
+    SetTextColor 250 204 21 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 38 22 48 245
+    PlayEffect Yellow Temp
+    MinimapIcon 1 Yellow Circle
+
+# [INF-4] ilvl 80+ 頂級能量護盾稀有頭盔 (吃 Subterfuge Mask)
+Show
+    Class == "Helmets"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 255
+    SetBackgroundColor 30 14 48 240
+    MinimapIcon 2 Purple Hexagon
+
+# [INF-5] ilvl 80+ 頂級 EV / EV-ES 稀有防具 (胸甲 / 手套 / 鞋子)
+Show
+    Class == "Body Armours" "Gloves" "Boots"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 130 255
+    SetBorderColor 168 85 247 235
+    SetBackgroundColor 26 14 42 235
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

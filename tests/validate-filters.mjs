@@ -24,7 +24,13 @@ for (const f of fs.readdirSync('filters').filter((x) => x.endsWith('.filter'))) 
     if ((t.split('"').length - 1) % 2 !== 0) { console.error(`${f}:${i + 1} unbalanced quotes`); errs++; }
   });
   const hasBase = base.includes('NeverSink');
-  const checks = ['Class == "Bows"', 'Class == "Quivers"', 'BaseEvasion', 'Iron Rune', 'Solar Amulet', 'Amethyst Ring', 'Dualstring Bow'];
+  const checks = f.includes('Infiltrator')
+    ? ['Class == "Traps"', 'Class == "Daggers"', 'BaseEvasion', 'BaseEnergyShield', 'Solar Amulet', 'Amethyst Ring']
+    : f.includes('Shaman')
+      ? ['Class == "Sceptres"', '"Belts"', 'Crest Shields', 'BaseEnergyShield', 'Rattling Sceptre', 'Solar Amulet', 'Amethyst Ring', 'Unset Ring']
+      : f.includes('Infernalist')
+        ? ['Class == "Sceptres"', 'Crest Shields', 'BaseEnergyShield', 'Rattling Sceptre', 'Solar Amulet', 'Amethyst Ring', 'Unset Ring']
+        : ['Class == "Bows"', 'Class == "Quivers"', 'BaseEvasion', 'Iron Rune', 'Solar Amulet', 'Amethyst Ring', 'Dualstring Bow'];
   const missingInBase = checks.filter((c) => !base.includes(c));
   console.log(`${f}: overlay ${errs === 0 ? 'OK' : errs + ' ERRS'} | NeverSink 1.0 base: ${hasBase ? 'YES' : 'NO'} | base cross-check missing: ${missingInBase.length ? missingInBase.join(', ') : 'none'}`);
   totalErrs += errs + (hasBase ? 0 : 1);

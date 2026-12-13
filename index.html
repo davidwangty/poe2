@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE2 1.0《瓦爾克拉斯征服者》完整流派攻略與客製化篩選器入口</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #141820;
+      --panel-2: #1b212c;
+      --border: #2a3342;
+      --text: #e6ebf2;
+      --muted: #9aa7b8;
+      --gold: #dfb86b;
+      --fire: #fb923c;
+      --purple: #a855f7;
+      --green: #4ade80;
+      --teal: #2dd4bf;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top center, #1c1926 0%, var(--bg) 52%);
+      color: var(--text);
+      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 18px 72px; }
+    header.hero {
+      background: linear-gradient(135deg, #1b1824 0%, #141923 55%, #231914 100%);
+      border: 1px solid #3c3448;
+      border-radius: 16px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .badge {
+      font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--muted);
+    }
+    .badge.gold { color: var(--gold); border-color: rgba(223,184,107,0.45); background: rgba(223,184,107,0.12); }
+    h1 { margin: 0 0 8px; font-size: 28px; color: var(--gold); letter-spacing: 0.4px; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+    @media (max-width: 540px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-top-width: 3px;
+      border-radius: 14px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    }
+    .card.fire { border-top-color: var(--fire); }
+    .card.purple { border-top-color: var(--purple); }
+    .card.green { border-top-color: var(--green); }
+    .card.teal { border-top-color: var(--teal); }
+
+    .card-top { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+    .tag {
+      font-size: 11.5px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); color: var(--text);
+    }
+    .fire .tag.accent { color: var(--fire); background: rgba(251,146,60,0.16); }
+    .purple .tag.accent { color: #c084fc; background: rgba(168,85,247,0.18); }
+    .green .tag.accent { color: var(--green); background: rgba(74,222,128,0.16); }
+    .teal .tag.accent { color: var(--teal); background: rgba(45,212,191,0.16); }
+
+    .card h2 { margin: 0 0 6px; font-size: 20px; color: var(--gold); }
+    .card p { margin: 0 0 10px; font-size: 13.8px; color: var(--muted); }
+    .highlights { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--text); }
+    .highlights li { margin: 4px 0; }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      text-decoration: none; font-size: 13.5px; font-weight: 700;
+      padding: 8px 14px; border-radius: 8px; transition: 0.15s;
+    }
+    .btn.primary { color: #0b0d10; background: var(--gold); }
+    .btn.primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .fire .btn.primary { background: var(--fire); }
+    .purple .btn.primary { background: #c084fc; }
+    .green .btn.primary { background: var(--green); }
+    .teal .btn.primary { background: var(--teal); }
+
+    .filter-row {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+    .filter-row strong { display: block; color: var(--gold); margin-bottom: 6px; }
+    .filter-links { display: flex; flex-wrap: wrap; gap: 6px; }
+    .f-btn {
+      text-decoration: none; color: var(--text); font-size: 12px; font-weight: 600;
+      padding: 4px 10px; border-radius: 6px;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+      transition: 0.15s;
+    }
+    .f-btn:hover { border-color: var(--gold); color: var(--gold); }
+
+    .install-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+    }
+    .install-box h3 { margin: 0 0 10px; color: var(--gold); font-size: 17px; }
+    .install-box ol { margin: 0; padding-left: 20px; font-size: 13.8px; }
+    .install-box li { margin: 6px 0; }
+    code {
+      background: #0d1016; border: 1px solid var(--border);
+      padding: 2px 6px; border-radius: 5px; font-family: Consolas, monospace; font-size: 12.5px; color: #fde68a;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badges">
+        <span class="badge gold">Patch 1.0.0 — Conquerors of Wraeclast（瓦爾克拉斯征服者）</span>
+        <span class="badge">國際服 + 繁體中文對照</span>
+        <span class="badge">官方 1.0 天賦樹路線圖</span>
+        <span class="badge">NeverSink 1.0 客製化篩選器</span>
+      </div>
+      <h1>PoE2 1.0 流派攻略與篩選器總覽入口</h1>
+      <p class="subtitle">所有攻略皆為線上即時更新版本（直接收藏本頁，隨時按 F5 取得最新修正），內含分階段技能串接、官方座標天賦樹圖與專屬 3 階段物品篩選器下載。</p>
+    </header>
+
+    <div class="grid">
+      <!-- 1. Infernalist Minion -->
+      <article class="card fire">
+        <div>
+          <div class="card-top">
+            <span class="tag accent">女巫 → 獄火師 (Infernalist)</span>
+            <span class="tag">手殘黨首選</span>
+            <span class="tag">1.0 法召系 #1</span>
+          </div>
+          <h2>女巫獄火師召喚軍團 (Infernalist Minion Army)</h2>
+          <p>極低操作、超高容錯！3 隻免費坦克地獄犬 ＋ 惡魔瑪格思自動施法 ＋ 骷髏縱火者全場轟炸 ＋ 冷酷之宴 200% 雙倍護盾。</p>
+          <ul class="highlights">
+            <li>已嚴格對齊 PoE2 1.0 <strong>Tier 1–5 輔助寶石階級</strong>，前期絕不超前推薦</li>
+            <li>官方 <strong>71 點三階段天賦樹 (1–12 編號)</strong> ＋ 智/力/敏過路屬性指引</li>
+          </ul>
+        </div>
+        <div>
+          <div class="actions">
+            <a class="btn primary" href="kb/06-builds/infernalist-minion-army-1.0.html">開啟互動完整攻略 →</a>
+          </div>
+          <div class="filter-row" style="margin-top:12px;">
+            <strong>熾焰橘框專屬篩選器下載 (NeverSink 1.0 底座)：</strong>
+            <div class="filter-links">
+              <a class="f-btn" href="filters/04-Infernalist-Minion-Campaign.filter" download>階段 1：拓荒 (Semi-Strict)</a>
+              <a class="f-btn" href="filters/05-Infernalist-Minion-EarlyMaps.filter" download>階段 2：異界初期 (Strict)</a>
+              <a class="f-btn" href="filters/06-Infernalist-Minion-Endgame.filter" download>階段 3：終局高速 (Very-Strict)</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Infiltrator Trap -->
+      <article class="card purple">
+        <div>
+          <div class="card-top">
+            <span class="tag accent">暗影刺客 → 潛伏者 (Infiltrator)</span>
+            <span class="tag">1.0 新職業霸主</span>
+            <span class="tag">全服熱度 #2</span>
+          </div>
+          <h2>暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)</h2>
+          <p>前期急凍＋震盪碎冰核爆，中後期集束／破片陷阱自動觸發飛鏢全螢幕抽爆靈體穿刺，搭配副手匕首隱身保命與 EV/ES 雙防。</p>
+          <ul class="highlights">
+            <li>已與 Mobalytics / PoE2DB 1.0 交叉核對 <strong>1–4 階輔助寶石</strong>與武器組自動切換</li>
+            <li>官方 <strong>70 點三階段天賦樹</strong> ＋ 敏/智 1:1 屬性分配表</li>
+          </ul>
+        </div>
+        <div>
+          <div class="actions">
+            <a class="btn primary" href="kb/06-builds/infiltrator-trap-1.0.html">開啟互動完整攻略 →</a>
+          </div>
+          <div class="filter-row" style="margin-top:12px;">
+            <strong>幽影紫框專屬篩選器下載 (NeverSink 1.0 底座)：</strong>
+            <div class="filter-links">
+              <a class="f-btn" href="filters/10-Infiltrator-Trap-Campaign.filter" download>階段 1：拓荒 (Semi-Strict)</a>
+              <a class="f-btn" href="filters/11-Infiltrator-Trap-EarlyMaps.filter" download>階段 2：異界初期 (Strict)</a>
+              <a class="f-btn" href="filters/12-Infiltrator-Trap-Endgame.filter" download>階段 3：終局高速 (Very-Strict)</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Pathfinder Poisonburst -->
+      <article class="card green">
+        <div>
+          <div class="card-top">
+            <span class="tag accent">遊俠 → 追獵者 (Pathfinder)</span>
+            <span class="tag">極速刷圖</span>
+            <span class="tag">低造價拓荒</span>
+          </div>
+          <h2>毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder)</h2>
+          <p>一箭清屏＋瘟疫連鎖擴散！自帶免疫緩速與衝刺免重暈，邊走邊射完全不卡手，不吃暴擊、低造價一路打穿 T15+ 與終局王。</p>
+          <ul class="highlights">
+            <li>完整 1 級到異界技能連線、毒素植栽打王爆發循環與壓等提醒</li>
+            <li>官方座標天賦樹路線圖 ＋ 國際服市集查價指令</li>
+          </ul>
+        </div>
+        <div>
+          <div class="actions">
+            <a class="btn primary" href="kb/06-builds/poisonburst-arrow-pathfinder-1.0.html">開啟互動完整攻略 →</a>
+          </div>
+          <div class="filter-row" style="margin-top:12px;">
+            <strong>翡翠毒綠框專屬篩選器下載 (NeverSink 1.0 底座)：</strong>
+            <div class="filter-links">
+              <a class="f-btn" href="filters/01-Pathfinder-Poison-Campaign.filter" download>階段 1：拓荒 (Semi-Strict)</a>
+              <a class="f-btn" href="filters/02-Pathfinder-Poison-EarlyMaps.filter" download>階段 2：異界初期 (Strict)</a>
+              <a class="f-btn" href="filters/03-Pathfinder-Poison-Endgame.filter" download>階段 3：終局高速 (Very-Strict)</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Shaman Spirit Minion -->
+      <article class="card teal">
+        <div>
+          <div class="card-top">
+            <span class="tag accent">德魯伊 → 狂徒薩滿 (Shaman)</span>
+            <span class="tag">海量精魂</span>
+            <span class="tag">召喚大軍</span>
+          </div>
+          <h2>德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion)</h2>
+          <p>善用薩滿昇華 <code>Sacred Flow</code> 空護符欄換取巨量免費精魂，搭配元素適應減傷，打造超高人數與超硬坦度的另類召喚軍團。</p>
+          <ul class="highlights">
+            <li>完整 1 級到終局技能與精魂分配教學</li>
+            <li>官方 1.0 德魯伊起點天賦樹路線圖</li>
+          </ul>
+        </div>
+        <div>
+          <div class="actions">
+            <a class="btn primary" href="kb/06-builds/shaman-spirit-minion-army-1.0.html">開啟互動完整攻略 →</a>
+          </div>
+          <div class="filter-row" style="margin-top:12px;">
+            <strong>薩滿青框專屬篩選器下載 (NeverSink 1.0 底座)：</strong>
+            <div class="filter-links">
+              <a class="f-btn" href="filters/07-Shaman-Minion-Campaign.filter" download>階段 1：拓荒 (Semi-Strict)</a>
+              <a class="f-btn" href="filters/08-Shaman-Minion-EarlyMaps.filter" download>階段 2：異界初期 (Strict)</a>
+              <a class="f-btn" href="filters/09-Shaman-Minion-Endgame.filter" download>階段 3：終局高速 (Very-Strict)</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section class="install-box">
+      <h3>客製化物品篩選器安裝方式（3 步驟完成）</h3>
+      <ol>
+        <li>點上方對應流派的 <code>.filter</code> 按鈕下載檔案（請確認副檔名結尾是 <code>.filter</code>，不是 <code>.filter.txt</code>）。</li>
+        <li>將檔案放到 <code>Documents\My Games\Path of Exile 2\</code>（如果電腦有開 OneDrive 同步文件夾，請放到 <code>OneDrive\Documents\My Games\Path of Exile 2\</code>；也可在遊戲內點「開啟篩選器資料夾」直接確認路徑）。</li>
+        <li>進遊戲按 <code>ESC → 選項 (Options) → 遊戲 (Game) → 物品篩選器 (Item Filters)</code> 選擇對應階段並點載入即可！</li>
+      </ol>
+    </section>
+
+    <footer>PoE2 1.0 Knowledge Base · Powered by GitHub Pages · 持續同步更新中</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap) 完整攻略</title>
+  <style>
+    :root {
+      --bg: #0b0a12;
+      --panel: #141220;
+      --panel-2: #1c192c;
+      --border: #312a4a;
+      --text: #eeeaf8;
+      --muted: #a199be;
+      --gold: #e6c16c;
+      --accent: #a855f7;
+      --accent-dim: rgba(168, 85, 247, 0.16);
+      --cyan: #38bdf8;
+      --cyan-dim: rgba(56, 189, 248, 0.14);
+      --support: #60a5fa;
+      --support-dim: rgba(96, 165, 250, 0.14);
+      --spirit: #facc15;
+      --spirit-dim: rgba(250, 204, 21, 0.14);
+      --danger: #f87171;
+      --danger-dim: rgba(248, 113, 113, 0.12);
+      --unique: #d97742;
+      --green: #4ade80;
+      --green-dim: rgba(74, 222, 128, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, #23143c 0%, var(--bg) 50%);
+      color: var(--text);
+      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 24px 18px 80px; }
+    header.hero {
+      background: linear-gradient(135deg, #211238 0%, #161428 58%, #1e1826 100%);
+      border: 1px solid #4c2f7a;
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .badge {
+      font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--muted);
+    }
+    .badge.purple { color: #d8b4fe; border-color: rgba(168,85,247,0.5); background: var(--accent-dim); }
+    .badge.gold { color: var(--gold); border-color: rgba(230,193,108,0.42); background: rgba(230,193,108,0.12); }
+    .badge.cyan { color: var(--cyan); border-color: rgba(56,189,248,0.42); background: var(--cyan-dim); }
+    .badge.green { color: var(--green); border-color: rgba(74,222,128,0.42); background: var(--green-dim); }
+    h1 { margin: 0 0 6px; font-size: 28px; color: var(--gold); letter-spacing: 0.5px; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+    nav.toc {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; flex-wrap: wrap; gap: 8px;
+      background: rgba(11, 10, 18, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0; margin-bottom: 22px;
+    }
+    nav.toc a {
+      color: var(--text); text-decoration: none; font-size: 13px; font-weight: 600;
+      padding: 6px 12px; border-radius: 8px; background: var(--panel); border: 1px solid var(--border);
+      transition: 0.15s;
+    }
+    nav.toc a:hover { border-color: var(--accent); color: #d8b4fe; }
+
+    section {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 22px 24px; margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 14px; font-size: 20px; color: var(--gold);
+      border-bottom: 1px solid var(--border); padding-bottom: 8px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    h3 { margin: 18px 0 8px; font-size: 16px; color: #d8b4fe; }
+    p { margin: 8px 0; }
+    ul, ol { margin: 8px 0; padding-left: 22px; }
+    li { margin: 5px 0; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .card {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+    }
+    .card.warn { border-color: rgba(248, 113, 113, 0.45); background: var(--danger-dim); }
+    .card.tip { border-color: rgba(168, 85, 247, 0.45); background: rgba(168, 85, 247, 0.08); }
+    .card-title { font-weight: 700; color: var(--gold); margin-bottom: 6px; font-size: 15px; }
+    .card.warn .card-title { color: var(--danger); }
+
+    .gem {
+      display: inline-block; font-size: 12.5px; font-weight: 600;
+      padding: 2px 8px; border-radius: 6px; margin: 2px 2px;
+      border: 1px solid transparent;
+    }
+    .gem.skill { color: #d8b4fe; background: var(--accent-dim); border-color: rgba(168,85,247,0.45); }
+    .gem.sup { color: var(--support); background: var(--support-dim); border-color: rgba(96,165,250,0.35); }
+    .gem.spirit { color: var(--spirit); background: var(--spirit-dim); border-color: rgba(250,204,21,0.35); }
+    .gem.unique { color: var(--unique); background: rgba(217,119,66,0.14); border-color: rgba(217,119,66,0.4); }
+    .gem.cyan { color: var(--cyan); background: var(--cyan-dim); border-color: rgba(56,189,248,0.4); }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      cursor: pointer; background: var(--panel-2); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px;
+      font-size: 13.5px; font-weight: 700; transition: 0.15s;
+    }
+    .tab-btn:hover { color: var(--text); border-color: var(--accent); }
+    .tab-btn.active { background: var(--accent-dim); color: #e9d5ff; border-color: var(--accent); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+    th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top; }
+    th { background: var(--panel-2); color: var(--gold); font-weight: 700; }
+    tr:nth-child(even) td { background: rgba(255,255,255,0.015); }
+
+    .tree-box {
+      background: #07060d; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; text-align: center; overflow-x: auto;
+    }
+    .tree-box img { max-width: 100%; height: auto; border-radius: 6px; }
+
+    .checklist label {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 8px 10px; margin: 6px 0; border-radius: 8px;
+      background: var(--panel-2); border: 1px solid var(--border); cursor: pointer;
+      transition: 0.15s;
+    }
+    .checklist label:hover { border-color: var(--accent); }
+    .checklist input[type="checkbox"] { margin-top: 4px; accent-color: var(--accent); transform: scale(1.15); }
+    .checklist input:checked + span { text-decoration: line-through; color: var(--muted); }
+
+    .cmd-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #0d0c16; border: 1px solid var(--border); border-radius: 8px;
+      padding: 9px 12px; margin: 8px 0; font-family: Consolas, "Courier New", monospace; font-size: 13px;
+    }
+    .cmd-row code { color: #d8b4fe; word-break: break-all; }
+    .copy-btn {
+      flex-shrink: 0; cursor: pointer; background: var(--panel-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 6px; padding: 5px 10px; font-size: 12px; font-weight: 700;
+    }
+    .copy-btn:hover { border-color: var(--accent); color: #e9d5ff; }
+
+    details {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px;
+      padding: 10px 14px; margin: 8px 0;
+    }
+    summary { cursor: pointer; font-weight: 700; color: #e9d5ff; }
+    .muted { color: var(--muted); font-size: 13.5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badges">
+        <span class="badge purple">Patch 1.0.0 Conquerors of Wraeclast</span>
+        <span class="badge gold">暗影刺客 Shadow → 潛伏者 Infiltrator</span>
+        <span class="badge cyan">全服熱度第 2 名 (8.70%)</span>
+        <span class="badge green">國際服 + 繁體中文雙語</span>
+      </div>
+      <h1>暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)</h1>
+      <p class="subtitle">1 級到異界 T15+ 完整互動攻略（已與 Mobalytics 主流 1.0 陷阱攻略 Redviles / Allie 與 PoE2DB 標籤／輔助階級核對）：急凍震盪開荒 → 迷宮自動飛鏢連鎖清屏 → 馬雷葛蘿靈體穿刺混沌爆破秒王</p>
+    </header>
+
+    <nav class="toc">
+      <a href="#core">1. 核心機制與避坑</a>
+      <a href="#ascendancy">2. 昇華路線 (8點)</a>
+      <a href="#gems">3. 全寶石取得總表</a>
+      <a href="#stages">4. 1–100 分階段連線</a>
+      <a href="#tree">5. 官方天賦樹圖</a>
+      <a href="#gear">6. 裝備與國際服查價</a>
+      <a href="#filter">7. 專屬篩選器</a>
+      <a href="#checklist">8. 拓荒進度清單</a>
+      <a href="#faq">9. FAQ</a>
+    </nav>
+
+    <section id="core">
+      <h2>一、為什麼選「潛伏者陷阱流」？核心機制與避坑</h2>
+      <div class="grid-2">
+        <div class="card tip">
+          <div class="card-title">⚡ 1.0 版本兩階段神級爽感</div>
+          <ul>
+            <li><strong>Act 1–3 開荒無腦穩：</strong> <span class="gem cyan">急凍陷阱</span> 凍結控場 ＋ <span class="gem skill">震盪陷阱</span> 碎冰核爆，搭配 <span class="gem spirit">冰霜之捷</span> 滿地冰爆。</li>
+            <li><strong>Act 3–終局自動清屏：</strong> 昇華 <span class="gem skill">飛鏢陷阱</span> 隨每次陷阱引爆自動連射連鎖飛鏢；第 3 昇華 <span class="gem skill">馬雷葛蘿的工作坊</span> 將穿刺轉為<strong>靈體穿刺</strong>，抽取時觸發<strong>混沌範圍爆破＋神經毒素</strong>！</li>
+            <li><strong>超安全遠程＋三防：</strong> 遠距丟陷阱＋副手匕首隱身＋閃避／能量護盾／符文保護。</li>
+          </ul>
+        </div>
+        <div class="card warn">
+          <div class="card-title">⚠ 新手必避 3 大陷阱</div>
+          <ol>
+            <li><strong>主手必須拿「陷阱武器 (Traps)」：</strong> 1.0 專屬武器分類（如 <code>Clockwork Trap</code> / <code>Bladed Trap</code> / <code>Masterwork Trap</code>），優先找 <code>全部陷阱技能寶石等級 +#</code>。</li>
+            <li><strong>雙武器組一定要設自動切換：</strong> 武器組 I 裝陷阱武器、武器組 II 裝任意<strong>匕首 (Dagger)</strong>；按 <code>G</code> 把 <span class="gem skill">暗影斗篷 (Shroud)</span> 限定武器組 II、陷阱技能限定武器組 I，按鍵全自動秒切！</li>
+            <li><strong>飛鏢陷阱串「連鎖＋多重射擊」：</strong> 它負責自動抽穿刺與覆蓋全螢幕，不要只塞純單體輔助。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="ascendancy">
+      <h2>二、昇華天賦順序 (Infiltrator — 8 點完整路線)</h2>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-title">① 專業規劃 (Expert Planning)</div>
+          <p class="muted">Act 2 第 1 次昇華 (2點)</p>
+          <p>非瞬發冷卻技能 <strong>+1 次冷卻使用次數</strong>、<strong>+30% 冷卻時間恢復率</strong>。徹底解決陷阱冷卻空窗期！</p>
+        </div>
+        <div class="card">
+          <div class="card-title">② 目標：帝王試煉迷宮</div>
+          <p class="muted">Target: The Lord's Labyrinth (4點)</p>
+          <p>賦予 <span class="gem skill">飛鏢陷阱 (Dart Traps)</span>；每當你的危險／陷阱引爆時<strong>自動觸發飛鏢陷阱</strong>，清圖速度起飛！</p>
+        </div>
+        <div class="card">
+          <div class="card-title">③ 目標：馬雷葛蘿的工作坊</div>
+          <p class="muted">Target: Maligaro's Workshop (6點)</p>
+          <p>施加的穿刺轉為<strong>靈體穿刺</strong>；抽取穿刺造成的<strong>混沌範圍傷害施加神經毒素</strong>，秒王核心成型！</p>
+        </div>
+        <div class="card">
+          <div class="card-title">④ 目標：卡迪根的熔爐</div>
+          <p class="muted">Target: Cadigan's Forge (8點)</p>
+          <p>胸甲每 5 閃避/護甲 +1、每 5 ES +2 <strong>最大符文保護 (Runic Ward)</strong>，並免費送無保留符文技！（純攻可改選 <em>偷取視覺 Stolen Sight</em>）</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gems">
+      <h2>三、全技能與精魂寶石取得來源、精魂與操作總表</h2>
+      <p class="muted">暗影刺客預設可直接刻印所有陷阱與匕首寶石；標註 <span class="gem skill">神秘學 Occult</span> 者請在刻印介面切換頁籤。</p>
+      <table>
+        <thead>
+          <tr>
+            <th>技能（繁中 / English）</th>
+            <th>刻印分類頁籤 / 取得</th>
+            <th>精魂 / 屬性注意</th>
+            <th>實戰操作與開啟方式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="gem skill">破片陷阱 (Shrapnel Trap)</span></td>
+            <td>陷阱 (Trap) · Lv 5+</td>
+            <td>0 精魂 · <strong>優先升滿</strong></td>
+            <td>核心打王與疊穿刺主力，瞬間疊滿 20+ 層靈體穿刺</td>
+          </tr>
+          <tr>
+            <td><span class="gem skill">集束陷阱 (Cluster Trap)</span></td>
+            <td>陷阱 (Trap) · Lv 11+ (約 Lv 52)</td>
+            <td>0 精魂 · <strong>優先升滿</strong></td>
+            <td>異界核心清圖引擎，連環引爆狂觸發自動飛鏢</td>
+          </tr>
+          <tr>
+            <td><span class="gem cyan">急凍陷阱 (Freezing Trap)</span></td>
+            <td>陷阱 (Trap) · Lv 1+</td>
+            <td>0 精魂 · 敏/智</td>
+            <td>Act 1–3 主力控場、後期打王安全凍結工具</td>
+          </tr>
+          <tr>
+            <td><span class="gem skill">震盪陷阱 (Concussive Trap)</span></td>
+            <td>陷阱 (Trap) · Lv 1+</td>
+            <td>0 精魂 · 劇情期升滿</td>
+            <td>Act 1–3 碎冰核爆主力，Lv 52 後可由集束陷阱接棒</td>
+          </tr>
+          <tr>
+            <td><span class="gem skill">飛鏢陷阱 (Dart Traps)</span></td>
+            <td><strong>第 2 昇華自動賦予</strong></td>
+            <td>0 精魂 · 自動觸發</td>
+            <td>不必放快捷列！直接串 <code>連鎖 + 多重射擊</code> 自動全屏抽穿刺</td>
+          </tr>
+          <tr>
+            <td><span class="gem skill">暗影斗篷 (Shroud)</span></td>
+            <td>匕首 (Dagger) · Lv 3+</td>
+            <td>0 精魂 · <strong>限定武器組 II (匕首)</strong></td>
+            <td>一鍵隱身躲王大招，順便觸發破隱重裝填紅利</td>
+          </tr>
+          <tr>
+            <td><span class="gem skill">絕望 (Despair)</span></td>
+            <td><strong>神秘學 (Occult)</strong> · Lv 7+</td>
+            <td>0 精魂 · 可壓等省智慧</td>
+            <td>打頭目前丟一發大幅降低敵人混沌抗性</td>
+          </tr>
+          <tr>
+            <td><span class="gem spirit">冰霜之捷 (Herald of Ice)</span></td>
+            <td>弓/匕首 · 精魂寶石 Lv 4+</td>
+            <td><strong>30 精魂</strong> · 敏/智</td>
+            <td>按 <code>G</code> 開啟常駐；開荒期碎冰連鎖清圖神技</td>
+          </tr>
+          <tr>
+            <td><span class="gem spirit">風魔舞者 (Wind Dancer)</span></td>
+            <td>弓 · 精魂寶石 Lv 4+</td>
+            <td><strong>30 精魂</strong> · 敏捷</td>
+            <td>按 <code>G</code> 開啟常駐；疊層給巨量更多閃避＋被擊中自動擊退</td>
+          </tr>
+          <tr>
+            <td><span class="gem spirit">鬼魂之舞 (Ghost Dance)</span></td>
+            <td>細杖 · 精魂寶石 Lv 8+</td>
+            <td><strong>30 精魂</strong> · 敏/智</td>
+            <td>按 <code>G</code> 開啟常駐；受擊自動依閃避值瞬間回復大量 ES</td>
+          </tr>
+          <tr>
+            <td><span class="gem spirit">凋零光環 (Withering Presence)</span></td>
+            <td><strong>神秘學 (Occult)</strong> · 精魂寶石 Lv 8+</td>
+            <td><strong>30 精魂</strong> · 智慧</td>
+            <td>終局取代冰霜之捷（或 120 精魂全開），自動疊凋零放大混沌爆破</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="stages">
+      <h2>四、1 級到異界：分階段技能連線與實戰循環</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="st1">階段 1：Act 1–2 (Lv 1–28)</button>
+        <button class="tab-btn" data-tab="st2">階段 2：Act 3–5 (Lv 29–51)</button>
+        <button class="tab-btn" data-tab="st3">階段 3：Act 6 & 初期異界 (Lv 52–75)</button>
+        <button class="tab-btn" data-tab="st4">階段 4：異界終局 T1–T15+</button>
+      </div>
+
+      <div id="st1" class="tab-panel active">
+        <h3>Act 1–2：急凍＋震盪碎冰核爆開荒（全 1 階輔助寶石）</h3>
+        <p class="muted">本階段僅列出「1 階未切割輔助寶石」就能直接刻出的輔助，且已避開同名輔助衝突：</p>
+        <ul>
+          <li><span class="gem skill">震盪陷阱 (Concussive Trap)</span>（主力傷害）：<span class="gem sup">集中範圍 (1階)</span> + <span class="gem sup">重新佈署 I (1階)</span>（純物傷武器可搭 <span class="gem sup">野性殘暴 I (1階)</span>；若武器帶火/冰/電點傷請改用 <span class="gem sup">元素武裝 I (1階)</span>！）</li>
+          <li><span class="gem cyan">急凍陷阱 (Freezing Trap)</span>（凍結起手）：<span class="gem sup">冰冷同調 (1階)</span> + <span class="gem sup">深度冰凍 (1階)</span>（第 3 孔補 <span class="gem sup">元素武裝 I (1階)</span> 或 <span class="gem sup">增幅光環 I (1階)</span>）</li>
+          <li><span class="gem skill">破片陷阱 (Shrapnel Trap)</span>（武器內建，屬範圍/危險不吃投射物）：<span class="gem sup">野性殘暴 I (1階)</span> + <span class="gem sup">重新佈署 I (1階)</span>（重複時改 <span class="gem sup">集中範圍</span>）</li>
+          <li><span class="gem spirit">冰霜之捷 (Herald of Ice，30 精魂)</span>：<span class="gem sup">增幅光環 I (1階)</span> + <span class="gem sup">元素武裝 I (1階)</span>（或 <span class="gem sup">冰冷同調</span>；不吃霜咬）</li>
+        </ul>
+      </div>
+
+      <div id="st2" class="tab-panel">
+        <h3>Act 3–5：第 2 昇華解鎖「飛鏢陷阱」（陸續解鎖 2–3 階輔助）</h3>
+        <ul>
+          <li><span class="gem skill">飛鏢陷阱 (Dart Traps，昇華內建)</span>：<span class="gem sup">連鎖 I (1階)</span> + <span class="gem sup">多重射擊 I (1階)</span> + <span class="gem sup">投射物加速</span></li>
+          <li><span class="gem skill">破片陷阱 (Shrapnel Trap)</span>：<span class="gem sup">重新佈署 I (1階)</span> + <span class="gem sup">野性殘暴 I (1階)</span> + <span class="gem sup">冷卻時間恢復 I (3階)</span> + <span class="gem sup">集中範圍 (1階)</span></li>
+          <li><span class="gem cyan">急凍陷阱</span> 拿到 <strong>2 階</strong> 寶石補 <span class="gem sup">冰凍 (Freeze · 2階)</span>；<span class="gem skill">震盪陷阱</span> 拿到 <strong>3 階</strong> 可搭 <span class="gem sup">連鎖反應 (3階)</span></li>
+          <li><span class="gem spirit">精魂光環 (90 精魂)</span>：<span class="gem spirit">冰霜之捷 (30)</span> + <span class="gem spirit">風魔舞者 (30)</span> + <span class="gem spirit">鬼魂之舞 (30)</span></li>
+        </ul>
+      </div>
+
+      <div id="st3" class="tab-panel">
+        <h3>Act 6 & 初期異界：集束陷阱＋馬雷葛蘿爆破（解鎖 4 階輔助）</h3>
+        <p>Lv 52 換上 <span class="gem skill">集束陷阱 (Cluster Trap)</span>、點出第 3 昇華 <strong>馬雷葛蘿的工作坊</strong>，並正式把 <strong>4 階輔助</strong>（<span class="gem sup">多重陷阱 Multitrap</span>、<span class="gem sup">穿刺 Impale</span>、<span class="gem sup">精心設陷</span>、<span class="gem sup">冷卻時間恢復 II</span>）換上主力陷阱！</p>
+        <ul>
+          <li><strong>高階工匠石優先順序：</strong> ① <strong>破片陷阱</strong> 4→5 孔 ＞ ② <strong>集束陷阱</strong> 4→5 孔 ＞ ③ <strong>飛鏢陷阱</strong> 4 孔。</li>
+          <li>切到 <strong>神秘學 (Occult)</strong> 刻 <span class="gem skill">絕望 (Despair)</span> 降王混抗，並補開 <span class="gem spirit">凋零光環 (Withering Presence)</span>。</li>
+        </ul>
+      </div>
+
+      <div id="st4" class="tab-panel">
+        <h3>異界終局 T1–T15+ 滿配 5–6 連</h3>
+        <table>
+          <thead>
+            <tr><th>技能</th><th>用途</th><th>推薦 5–6 連輔助寶石</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="gem skill">破片陷阱 (Shrapnel Trap)</span></td>
+              <td>疊滿 20+ 層靈體穿刺秒王</td>
+              <td><span class="gem sup">多重陷阱</span> <span class="gem sup">野性殘暴 II</span> <span class="gem sup">穿刺</span> <span class="gem sup">精心設陷</span> <span class="gem sup">冷卻時間恢復 II</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem skill">集束陷阱 (Cluster Trap)</span></td>
+              <td>全螢幕清圖＋狂觸發飛鏢</td>
+              <td><span class="gem sup">連鎖反應</span> <span class="gem sup">多重陷阱</span> <span class="gem sup">冷卻時間恢復 II</span> <span class="gem sup">增幅光環 II</span> <span class="gem sup">重新佈署 II</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem skill">飛鏢陷阱 (Dart Traps)</span></td>
+              <td>自動全屏抽穿刺＋疊凋零</td>
+              <td><span class="gem sup">連鎖 II/III</span> <span class="gem sup">多重射擊 II</span> <span class="gem sup">凋零之觸</span> <span class="gem sup">投射物加速</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem cyan">急凍陷阱</span> / <span class="gem skill">絕望</span> / <span class="gem skill">暗影斗篷</span></td>
+              <td>王戰凍結 / 降混抗 / 隱身躲招</td>
+              <td><span class="gem sup">冰凍</span> <span class="gem sup">深度冰凍</span> ｜ <span class="gem sup">增強詛咒</span> ｜ <span class="gem sup">冷卻時間恢復</span></td>
+            </tr>
+            <tr>
+              <td><span class="gem spirit">鬼魂之舞</span> + <span class="gem spirit">風魔舞者</span> + <span class="gem spirit">凋零光環</span></td>
+              <td>90 精魂常駐攻防三本柱</td>
+              <td><span class="gem sup">快速前進</span> ｜ <span class="gem sup">偷襲 (致盲)</span> ｜ <span class="gem sup">混沌專精</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tree">
+      <h2>五、官方天賦樹路線圖與關鍵大點 (Passive Tree · 70 點核心)</h2>
+      <div class="tree-box">
+        <img src="assets/infiltrator-trap-1.0-tree.svg" alt="暗影刺客潛伏者破片穿刺飛鏢陷阱 1.0 天賦樹核心路線" />
+      </div>
+      <div class="grid-2" style="margin-top:14px;">
+        <div class="card">
+          <div class="card-title">📍 分段點法順序（已套用暗影 1.0 起點替換節點）</div>
+          <ol>
+            <li><strong>早期 Lv 1–25 (藍線)：</strong> <code>Nimble Hands</code> (+8% 技能速度) → <code>Careful Planning</code> (<strong>+15% 冷卻恢復率</strong>) → <code>Paralysed in Fear</code> (<strong>+20% 癱瘓累積〔含冰凍/釘身〕＋威嚇增傷</strong>) → <code>Vile Wounds</code> (對異常敵人 +33% 傷) → <code>Engineering Enigma</code> (+1 陷阱冷卻) → <code>Specialty Sapper</code> → <code>Catalytic Trigger</code>。</li>
+            <li><strong>中期 Lv 26–45 (綠線)：</strong> <code>Subterfuge Mask</code> (頭盔 ES 轉閃避) → <code>Lasting Anguish</code> (額外抽取穿刺) → <code>Mechanical Genius</code> (回血回魔) → <code>Spectral Ward</code> (胸甲閃避轉 ES)。</li>
+            <li><strong>後期 Lv 46–70+ (橘線)：</strong> <code>Clever Construction</code> (+1 陷阱等級與上限) → <code>Devastating Devices</code> → <code>Torturer's Thrill</code> → <code>Vivisection</code> (+5 最大穿刺上限)。</li>
+          </ol>
+        </div>
+        <div class="card tip">
+          <div class="card-title">⚖️ 過路屬性點分配指引 (敏 / 智 / 力)</div>
+          <ul>
+            <li><strong>黃金比例：</strong> 過路點 <strong>敏捷 (Dex) 與 智慧 (Int) 約 1 : 1 同步點</strong>（終局穿高階 ES 頭盔可略偏智），<strong>力量 (Str) 原則上不點</strong>！</li>
+            <li><strong>裝備／技能門檻：</strong> 陷阱武器、匕首、主力陷阱皆為 <strong>敏+智雙需求</strong>；純 ES 頭盔與 <code>凋零光環 / 絕望</code> 吃高智慧；僅插紅色輔助（如 <code>野性殘暴</code>）時靠裝備或臨時切 1–2 點力量即可。</li>
+            <li><strong>各階段參考：</strong> Act 1–2 敏/智各 <code>25–45</code> → Act 3–5 各 <code>65–95</code> → 異界終局 敏 <code>120–145+</code> / 智 <code>135–165+</code>。</li>
+          </ul>
+          <div class="card-title" style="margin-top:12px;">💎 項鍊塗油 (Anoint) 與剩餘點數</div>
+          <ul>
+            <li><strong>首選塗油：</strong> <code>Efficient Contraptions</code> (+15% 重新裝填機率)、<code>Escalating Mayhem</code> (最高 +50% 傷) 或 <code>Shuriken</code> (+2 穿刺上限＋額外抽取)。</li>
+            <li><strong>Lv 70+ 剩餘 40–50 點：</strong> 投資周邊的 <strong>閃避 / 能量護盾 (%)</strong>、<strong>暴擊率與暴擊傷害</strong>、<strong>混沌傷害</strong> 與 <strong>珠寶插槽</strong>。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="gear">
+      <h2>六、裝備詞綴優先級、核心傳奇與國際服一鍵查價</h2>
+      <table>
+        <thead>
+          <tr><th>部位</th><th>優先詞綴 (繁中 / English)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>主手陷阱武器 (Traps) ★</strong></td><td><strong>全部陷阱技能寶石等級 +#</strong> ＞ 陷阱傷害 / 物理傷 / 暴擊率 ＞ <strong>冷卻時間恢復率</strong> ＞ 陷阱上限</td></tr>
+          <tr><td><strong>副手武器組 II (Dagger)</strong></td><td>任意匕首（開啟 <code>暗影斗篷</code>），後期找冷卻恢復／抗性</td></tr>
+          <tr><td><strong>胸甲 (Body Armour)</strong></td><td><strong>高閃避 + 高 ES</strong>（吃 <code>Spectral Ward</code>＋<code>卡迪根的熔爐</code> 符文保護！）＋ 生命 ＋ 三抗</td></tr>
+          <tr><td><strong>頭盔 (Helmet)</strong></td><td><strong>高能量護盾 (ES)</strong>（吃 <code>Subterfuge Mask</code> 每 1 ES 換 +2 閃避！）＋ 生命 ＋ 抗性</td></tr>
+          <tr><td><strong>項鍊 / 戒指 / 鞋 / 腰帶</strong></td><td><code>Solar Amulet</code>（補精魂＋陷阱等級）、<code>Amethyst Ring</code>（混抗）、25–35% 移速鞋、冷卻恢復腰帶</td></tr>
+        </tbody>
+      </table>
+
+      <h3>高 CP 值推薦傳奇</h3>
+      <p>
+        <span class="gem unique">苦行之履 (Wanderlust)</span> 劇情跑速神鞋 ·
+        <span class="gem unique">迴光之跡 (Wondertrap)</span> 低血打寶鞋 ·
+        <span class="gem unique">鬧鬼 (Ghostwrithe)</span> 巨量 ES＋符文保護 ·
+        <span class="gem unique">阿茲里的蔑視 (Atziri's Disdain)</span> 頂級 ES 頭 ·
+        <span class="gem unique">阿茲里的金履 (Atziri's Step)</span> 閃避跑速鞋 ·
+        <span class="gem unique">明恩的慧心 (Ming's Heart)</span> 終局額外混沌爆破戒
+      </p>
+
+      <h3>一鍵複製國際服查價 CLI 指令</h3>
+      <div class="cmd-row">
+        <code>node tools/cli.mjs trade 阿茲里的蔑視 --live --limit 5</code>
+        <button class="copy-btn" data-copy="node tools/cli.mjs trade 阿茲里的蔑視 --live --limit 5">複製</button>
+      </div>
+      <div class="cmd-row">
+        <code>node tools/cli.mjs trade 鬧鬼 --live --limit 5</code>
+        <button class="copy-btn" data-copy="node tools/cli.mjs trade 鬧鬼 --live --limit 5">複製</button>
+      </div>
+      <div class="cmd-row">
+        <code>node tools/cli.mjs trade 明恩的慧心 --live --limit 5</code>
+        <button class="copy-btn" data-copy="node tools/cli.mjs trade 明恩的慧心 --live --limit 5">複製</button>
+      </div>
+      <div class="cmd-row">
+        <code>node tools/cli.mjs trade --stat "全部陷阱技能寶石的等級>=3" --stat "冷卻時間恢復率>=10"</code>
+        <button class="copy-btn" data-copy='node tools/cli.mjs trade --stat "全部陷阱技能寶石的等級>=3" --stat "冷卻時間恢復率>=10"'>複製</button>
+      </div>
+    </section>
+
+    <section id="filter">
+      <h2>七、專屬客製化物品篩選器 (幽影紫框 RGB 168 85 247)</h2>
+      <p>採用 <strong>NeverSink PoE2 1.0 完整底座 ＋ 潛伏者陷阱置頂客製層</strong>，高亮全部陷阱武器、副手匕首、高 ES 頭盔、高 EV/ES 胸甲、移速鞋、精魂項鍊、紫晶戒與核心傳奇：</p>
+      <table>
+        <thead>
+          <tr><th>篩選器檔案</th><th>NeverSink 底座</th><th>適用階段</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>filters/10-Infiltrator-Trap-Campaign.filter</code></td><td>Semi-Strict</td><td>Act 1–6 劇情拓荒</td></tr>
+          <tr><td><code>filters/11-Infiltrator-Trap-EarlyMaps.filter</code></td><td>Strict</td><td>異界初期 T1–T10</td></tr>
+          <tr><td><code>filters/12-Infiltrator-Trap-Endgame.filter</code></td><td>Very-Strict</td><td>異界後期 T11–T15+ 高速刷圖</td></tr>
+        </tbody>
+      </table>
+      <div class="cmd-row">
+        <code>Copy-Item filters\1*-Infiltrator-Trap-*.filter "$env:USERPROFILE\Documents\My Games\Path of Exile 2\" -Force</code>
+        <button class="copy-btn" data-copy='Copy-Item filters\1*-Infiltrator-Trap-*.filter "$env:USERPROFILE\Documents\My Games\Path of Exile 2\" -Force'>複製安裝指令</button>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>八、拓荒里程碑進度清單（自動儲存於瀏覽器）</h2>
+      <div class="checklist">
+        <label><input type="checkbox" data-key="m1" /><span>Act 1：裝備陷阱武器，串好 <strong>急凍陷阱 + 震盪陷阱</strong>，拿到 +30 精魂開啟 <strong>冰霜之捷</strong></span></label>
+        <label><input type="checkbox" data-key="m2" /><span>武器組 II 裝備任意匕首，按 G 設定 <strong>暗影斗篷 (Shroud)</strong> 限定武器組 II 自動秒切</span></label>
+        <label><input type="checkbox" data-key="m3" /><span>Act 2 第 1 昇華點出 <strong>專業規劃 (Expert Planning)</strong>，天賦點出 <code>Engineering Enigma</code> 與 <code>Catalytic Trigger</code></span></label>
+        <label><input type="checkbox" data-key="m4" /><span>Act 3–4 第 2 昇華點出 <strong>目標：帝王試煉迷宮</strong>，將 <strong>飛鏢陷阱</strong> 串上 <code>連鎖 + 多重射擊</code></span></label>
+        <label><input type="checkbox" data-key="m5" /><span>Lv 52 換上 <strong>集束陷阱</strong>，完成第 3 昇華 <strong>馬雷葛蘿的工作坊</strong>，切到 Occult 補上 <strong>絕望</strong> 與 <strong>凋零光環</strong></span></label>
+        <label><input type="checkbox" data-key="m6" /><span>異界階段：開啟 <strong>風魔舞者 + 鬼魂之舞 + 凋零光環</strong>，完成第 4 昇華 <strong>卡迪根的熔爐</strong>，天賦補滿 <code>Clever Construction</code> 與 <code>Vivisection</code></span></label>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>九、常見問題排解 (FAQ)</h2>
+      <details>
+        <summary>Q1：按暗影斗篷 (Shroud) 不能放，或丟不出陷阱？</summary>
+        <p>暗影斗篷限定 <strong>匕首 (Dagger)</strong>，陷阱技能限定 <strong>陷阱武器 (Traps)</strong>。請在 <code>G</code> 技能面板將暗影斗篷勾選限定武器組 II、陷阱限定武器組 I，遊戲就會自動秒切。</p>
+      </details>
+      <details>
+        <summary>Q2：陷阱冷卻用完會卡手怎麼辦？</summary>
+        <p>靠第 1 昇華 <strong>專業規劃</strong> (+1 次數 +30% 冷卻恢復) ＋ 天賦 <code>Engineering Enigma</code> (+1 次數) ＋ <code>Catalytic Trigger</code> (殺怪回冷卻)，並交替丟 <code>集束陷阱</code> 與 <code>破片陷阱</code> 即可完全不斷招。</p>
+      </details>
+      <details>
+        <summary>Q3：潛伏者 (Infiltrator) 跟刺客 (Assassin) 怎麼選？</summary>
+        <p>潛伏者遠程丟陷阱＋自動飛鏢＋符文保護，開荒最穩、吃裝最少（1.0 全服第 2 熱門）；刺客偏向近戰匕首高暴擊劇毒暗殺，較吃武器與走位。建議先用潛伏者穩推到異界 T15！</p>
+      </details>
+    </section>
+  </div>
+
+  <script>
+    // Stage tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Copy CLI commands
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          const old = btn.textContent;
+          btn.textContent = '已複製 ✓';
+          setTimeout(() => btn.textContent = old, 1400);
+        } catch {}
+      });
+    });
+
+    // Persistent checklist
+    const STORE = 'poe2-infiltrator-trap-1.0-checklist';
+    const saved = JSON.parse(localStorage.getItem(STORE) || '{}');
+    document.querySelectorAll('.checklist input[type="checkbox"]').forEach(cb => {
+      if (saved[cb.dataset.key]) cb.checked = true;
+      cb.addEventListener('change', () => {
+        saved[cb.dataset.key] = cb.checked;
+        localStorage.setItem(STORE, JSON.stringify(saved));
+      });
+    });
+  </script>
+</body>
+</html>

@@ -32,7 +32,32 @@ export async function syncTree() {
     const nb = [...new Set([...(n.out ?? []), ...(n.in ?? [])])].filter((id) => mainSet.has(id));
     graph[n.key] = { x: Math.round(n.x), y: Math.round(n.y), k: kind, n: n.name || '', e: nb };
   }
+  // Curved arc centers for edges that follow circular orbits on the passive tree
+  const straightSet = new Set();
+  const arcs = {};
+  for (const n of mainNodes) {
+    for (const c of n.connections ?? []) {
+      if (!mainSet.has(c.to)) continue;
+      const k = n.key < c.to ? `${n.key}|${c.to}` : `${c.to}|${n.key}`;
+      if (c.orbit === 0) { straightSet.add(k); continue; }
+      if (c.orbit > 0 && typeof c.orbitX === 'number' && typeof c.orbitY === 'number') {
+        arcs[k] = [Math.round(c.orbitX), Math.round(c.orbitY)];
+      }
+    }
+  }
+  for (const n of mainNodes) {
+    if (!n.group || !n.orbit || n.orbit <= 0) continue;
+    const g = tree.groups?.[String(n.group)];
+    if (!g || typeof g.x !== 'number' || typeof g.y !== 'number') continue;
+    for (const to of n.out ?? []) {
+      const m = tree.nodes[to];
+      if (!m || !mainSet.has(to) || m.group !== n.group || m.orbit !== n.orbit) continue;
+      const k = n.key < to ? `${n.key}|${to}` : `${to}|${n.key}`;
+      if (!arcs[k] && !straightSet.has(k)) arcs[k] = [Math.round(g.x), Math.round(g.y)];
+    }
+  }
   writeJson(path.join(DATA, 'tree', 'graph.json'), graph, false);
-  console.log(`  -> ${classes.length} classes, ${keystones.length} keystones, ${notables.length} notables, ${ascNodes.length} ascendancy nodes, ${mainNodes.length} graph nodes`);
+  writeJson(path.join(DATA, 'tree', 'arcs.json'), arcs, false);
+  console.log(`  -> ${classes.length} classes, ${keystones.length} keystones, ${notables.length} notables, ${ascNodes.length} ascendancy nodes, ${mainNodes.length} graph nodes, ${Object.keys(arcs).length} curved arcs`);
   return { classes, keystones, notables, ascNodes };
 }
