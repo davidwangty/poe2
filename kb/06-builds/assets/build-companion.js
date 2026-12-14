@@ -511,5 +511,36 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
   window.addEventListener('resize', resizeCanvas);
 
   setProgress(curMaxStep, curAct);
+
+  // Force clean .filter file downloads (prevents browsers opening raw text in tab)
+  if (!window.__poe2FilterDownloadBound) {
+    window.__poe2FilterDownloadBound = true;
+    document.addEventListener('click', async (e) => {
+      const a = e.target.closest && e.target.closest('a[href$=".filter"]');
+      if (!a || location.protocol === 'file:') return;
+      e.preventDefault();
+      const origText = a.textContent;
+      try {
+        a.textContent = '下載中...';
+        const resp = await fetch(a.href);
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const blob = await resp.blob();
+        const url = URL.createObjectURL(blob);
+        const tmp = document.createElement('a');
+        tmp.href = url;
+        tmp.download = a.getAttribute('download') || a.href.split('/').pop();
+        document.body.appendChild(tmp);
+        tmp.click();
+        tmp.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        a.textContent = '已下載!';
+        setTimeout(() => a.textContent = origText, 1200);
+      } catch {
+        a.textContent = origText;
+        window.open(a.href, '_blank');
+      }
+    });
+  }
+
   return { open: openDrawer, setProgress, setMode: setDrawerMode };
 };

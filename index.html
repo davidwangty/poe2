@@ -278,5 +278,32 @@
 
     <footer>PoE2 1.0 Knowledge Base · Powered by GitHub Pages · 持續同步更新中</footer>
   </div>
+  <script>
+    document.addEventListener('click', async (e) => {
+      const a = e.target.closest && e.target.closest('a[href$=".filter"]');
+      if (!a || location.protocol === 'file:') return;
+      e.preventDefault();
+      const orig = a.textContent;
+      try {
+        a.textContent = '下載中...';
+        const resp = await fetch(a.href);
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const blob = await resp.blob();
+        const url = URL.createObjectURL(blob);
+        const tmp = document.createElement('a');
+        tmp.href = url;
+        tmp.download = a.getAttribute('download') || a.href.split('/').pop();
+        document.body.appendChild(tmp);
+        tmp.click();
+        tmp.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        a.textContent = '已下載!';
+        setTimeout(() => a.textContent = orig, 1200);
+      } catch {
+        a.textContent = orig;
+        window.open(a.href, '_blank');
+      }
+    });
+  </script>
 </body>
 </html>
