@@ -36,6 +36,8 @@ function findStartId(graph, className) {
   throw new Error(`Unknown starting class: ${className}`);
 }
 
+const isUnallocatableMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
+
 /** BFS shortest path from ANY node currently in `allocated` to `targetId`. */
 function shortestPathFromSet(graph, allocated, targetId) {
   if (allocated.has(targetId)) return [targetId];
@@ -46,7 +48,7 @@ function shortestPathFromSet(graph, allocated, targetId) {
   while (head < queue.length) {
     const cur = queue[head++];
     for (const nb of graph[cur]?.e ?? []) {
-      if (prev.has(nb)) continue;
+      if (prev.has(nb) || isUnallocatableMastery(graph[nb])) continue;
       prev.set(nb, cur);
       if (nb === targetId) {
         const pathIds = [];
@@ -162,13 +164,13 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
   const bgEdges = [];
   const seenBg = new Set();
   for (const [id, n] of Object.entries(graph)) {
-    if (!inView(n)) continue;
+    if (isUnallocatableMastery(n) || !inView(n)) continue;
     for (const nb of n.e) {
       const k = id < nb ? `${id}|${nb}` : `${nb}|${id}`;
       if (seenBg.has(k) || allocEdges.has(k)) continue;
       seenBg.add(k);
       const m = graph[nb];
-      if (!m || !inView(m)) continue;
+      if (!m || isUnallocatableMastery(m) || !inView(m)) continue;
       bgEdges.push(edgeSvg(id, nb));
     }
   }
@@ -189,7 +191,7 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
   const targetNodesSvg = [];
 
   for (const [id, n] of Object.entries(graph)) {
-    if (!inView(n)) continue;
+    if (isUnallocatableMastery(n) || !inView(n)) continue;
     const cx = tx(n.x), cy = ty(n.y);
     if (!allocated.has(id)) {
       const r = n.k === 2 ? 5 : n.k === 1 ? 3.4 : 1.7;

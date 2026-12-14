@@ -55,6 +55,13 @@ for (const b of BUILDS) {
     if (!officialStart || !OFFICIAL_STARTS.has(officialStart)) {
       errs.push(`Invalid start node ID ${startNode?.id} (${officialStart || 'missing'}) — not an official GGG class start!`);
     }
+    // Check no unallocatable PoE1-style Mastery center-emblem nodes in allocated path
+    for (const n of tree.allocNodes) {
+      const gn = graph[n.id];
+      if (gn && gn.k === 0 && /Mastery$/i.test(gn.n || '')) {
+        errs.push(`Allocated path routes through unallocatable Mastery center emblem: ${n.id} (${gn.n})!`);
+      }
+    }
     // Check Act 1 offense-first & enabler synergy
     for (const n of tree.allocNodes.filter((x) => x.ord > 0)) {
       const text = `${n.n} ${(n.s || []).join(' ')}`;

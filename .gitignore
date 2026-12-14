@@ -4,3 +4,5 @@ data/.cache/
 .DS_Store
 Thumbs.db
 .env
+docs/poe2-trade-advisor-spec.md
+docs/mobile-copy.html

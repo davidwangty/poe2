@@ -191,6 +191,8 @@ for (const [id, n] of Object.entries(graph)) {
   nameToIds.get(k).push(id);
 }
 
+const isUnallocatableMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
+
 function shortestPathFromSet(allocated, targetId) {
   if (allocated.has(targetId)) return [targetId];
   const prev = new Map();
@@ -200,7 +202,7 @@ function shortestPathFromSet(allocated, targetId) {
   while (head < q.length) {
     const cur = q[head++];
     for (const nb of graph[cur]?.e ?? []) {
-      if (prev.has(nb)) continue;
+      if (prev.has(nb) || isUnallocatableMastery(graph[nb])) continue;
       prev.set(nb, cur);
       if (nb === targetId) {
         const res = [];
@@ -262,6 +264,7 @@ for (const cfg of BUILDS) {
   const bgNodes = [];
   const bgSet = new Set();
   for (const [id, n] of Object.entries(graph)) {
+    if (isUnallocatableMastery(n)) continue;
     if (n.x >= minX && n.x <= maxX && n.y >= minY && n.y <= maxY) {
       bgSet.add(id);
       if (!allocated.has(id)) {
