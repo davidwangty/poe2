@@ -142,10 +142,122 @@
     }
     .copy-btn:hover { border-color: var(--fire); color: var(--fire); }
     footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px; }
+
+    /* Back link & Trade buttons */
+    .back-link {
+      display: inline-flex; align-items: center; gap: 6px; margin-bottom: 12px;
+      color: var(--gold); text-decoration: none; font-size: 13px; font-weight: 700;
+      padding: 4px 10px; border-radius: 7px; background: rgba(223,184,107,0.1);
+      border: 1px solid rgba(223,184,107,0.35);
+    }
+    .back-link:hover { background: rgba(223,184,107,0.2); }
+    .trade-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+    .trade-btn {
+      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+      font-size: 13px; font-weight: 700; padding: 7px 13px; border-radius: 8px;
+      color: #0b0d10; background: var(--gold); transition: 0.15s;
+    }
+    .trade-btn:hover { filter: brightness(1.1); transform: translateY(-1px); }
+    .trade-btn.fire { background: var(--fire); }
+
+    /* Level Comparator */
+    .lvl-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px 14px; margin-bottom: 12px;
+    }
+    .lvl-badge {
+      font-size: 18px; font-weight: 800; color: var(--fire); min-width: 82px;
+    }
+    .lvl-slider { flex: 1; min-width: 180px; accent-color: var(--fire); cursor: pointer; }
+    .lvl-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .lvl-pill {
+      cursor: pointer; background: var(--panel-2); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 999px; padding: 5px 11px;
+      font-size: 12.5px; font-weight: 700; font-family: inherit; transition: 0.15s;
+    }
+    .lvl-pill.active, .lvl-pill:hover { color: #0b0d10; background: var(--fire); border-color: var(--fire); }
+    .open-tree-btn {
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #fb923c, #f59e0b); color: #0b0d10;
+      border: none; border-radius: 8px; padding: 8px 14px; font-size: 13px;
+      font-weight: 800; font-family: inherit; margin-top: 8px;
+    }
+    .open-tree-btn:hover { filter: brightness(1.08); }
+
+    /* Right-side Floating Interactive Passive Tree Drawer */
+    #tree-fab {
+      position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 90;
+      cursor: pointer; writing-mode: vertical-rl; text-orientation: mixed;
+      background: linear-gradient(180deg, #2b1810, #1a1420);
+      color: var(--gold); border: 1px solid var(--fire); border-right: none;
+      border-radius: 12px 0 0 12px; padding: 14px 10px;
+      font-size: 13.5px; font-weight: 800; font-family: inherit; letter-spacing: 1px;
+      box-shadow: -4px 0 22px rgba(251, 146, 60, 0.28); transition: 0.2s;
+    }
+    #tree-fab:hover { padding-right: 15px; color: #fff; background: #3b1f14; }
+    #tree-drawer {
+      position: fixed; top: 0; right: -100%; width: 580px; max-width: 96vw; height: 100vh;
+      z-index: 100; background: #0c0f15; border-left: 2px solid #523624;
+      box-shadow: -12px 0 42px rgba(0,0,0,0.75);
+      display: flex; flex-direction: column; transition: right 0.25s ease, width 0.2s ease;
+    }
+    #tree-drawer.open { right: 0; }
+    #tree-drawer.wide { width: 88vw; }
+    .td-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 12px 14px; background: #141923; border-bottom: 1px solid var(--border);
+    }
+    .td-title { font-size: 15px; font-weight: 800; color: var(--gold); }
+    .td-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 14px; background: #10141c; border-bottom: 1px solid var(--border); }
+    .td-btn {
+      cursor: pointer; background: var(--panel-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 6px; padding: 4px 9px;
+      font-size: 12px; font-weight: 700; font-family: inherit;
+    }
+    .td-btn.active, .td-btn:hover { background: var(--fire); color: #0b0d10; border-color: var(--fire); }
+    .td-canvas-wrap { position: relative; flex: 1; overflow: hidden; background: radial-gradient(circle at center, #131c24 0%, #090b10 80%); cursor: grab; }
+    .td-canvas-wrap:active { cursor: grabbing; }
+    #poe-tree-canvas { width: 100%; height: 100%; display: block; }
+    .td-hint {
+      position: absolute; left: 10px; bottom: 10px; font-size: 11.5px; color: #94a3b8;
+      background: rgba(11,13,16,0.82); border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px;
+      pointer-events: none;
+    }
+    .td-footer {
+      padding: 8px 12px; background: #11161f; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; gap: 5px; max-height: 92px; overflow-y: auto;
+    }
+    .td-chip {
+      cursor: pointer; font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      background: #1a202c; color: var(--muted); border: 1px solid var(--border);
+    }
+    .td-chip.lit { color: #e6ebf2; border-color: rgba(251,146,60,0.55); background: rgba(251,146,60,0.14); }
+    .td-chip:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* PoE2 In-Game Style Passive Tooltip */
+    #tree-tooltip {
+      position: fixed; z-index: 120; pointer-events: none; display: none;
+      min-width: 240px; max-width: 340px;
+      background: rgba(10, 12, 16, 0.96);
+      border: 1.5px solid #c8a253; border-radius: 6px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.85), inset 0 0 12px rgba(200,162,83,0.15);
+      overflow: hidden;
+    }
+    .tt-head {
+      background: linear-gradient(90deg, rgba(160,115,40,0.35), rgba(45,35,20,0.85), rgba(160,115,40,0.35));
+      border-bottom: 1px solid #8a6d36; padding: 7px 11px; text-align: center;
+    }
+    .tt-name { font-size: 14.5px; font-weight: 800; color: #f6d786; }
+    .tt-sub { font-size: 11.5px; color: #cbd5e1; margin-top: 2px; }
+    .tt-body { padding: 8px 11px; font-size: 12.5px; color: #93c5fd; line-height: 1.5; }
+    .tt-zh { color: #fdba74; font-weight: 700; margin-bottom: 5px; }
+    .tt-meta { margin-top: 6px; padding-top: 5px; border-top: 1px solid #262f3f; font-size: 11.5px; color: #94a3b8; }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <a class="back-link" href="../../index.html">← 回 PoE2 1.0 流派總覽首頁</a>
     <header class="hero">
       <div class="badges">
         <span class="badge fire">Patch 1.0.0 — Conquerors of Wraeclast</span>
@@ -158,6 +270,7 @@
     </header>
 
     <nav class="toc">
+      <a href="#level-guide">★ 等級機體比照</a>
       <a href="#core">一、核心機制與避坑</a>
       <a href="#ascendancy">二、昇華順序</a>
       <a href="#gems-all">三、全技能與精魂總表</a>
@@ -167,6 +280,29 @@
       <a href="#filters">七、專屬篩選器</a>
       <a href="#faq">八、常見問題排解</a>
     </nav>
+
+    <!-- 0. 拓荒等級比照・機體即時調整導航器 -->
+    <section id="level-guide">
+      <h2>★ 拓荒等級比照：你現在幾級？該怎麼調整機體？</h2>
+      <p style="margin-top:0;color:var(--muted);font-size:13.5px;">拉動下方等級滑桿或點選里程碑，立刻對照當下該換的<strong>技能／輔助階級、智/力/敏屬性目標、昇華與精魂進度</strong>，並會<strong>自動同步右側懸浮「類遊戲內互動天賦樹」</strong>！</p>
+      <div class="lvl-bar">
+        <div class="lvl-badge" id="lvl-display">Lv 16</div>
+        <input type="range" id="lvl-slider" class="lvl-slider" min="1" max="70" value="16" />
+        <span id="lvl-act-tag" class="badge fire">Act 1 尾聲 · 輔助寶石 T1</span>
+      </div>
+      <div class="lvl-pills" id="lvl-pills">
+        <button class="lvl-pill" data-lvl="1">Lv 1 起步</button>
+        <button class="lvl-pill" data-lvl="6">Lv 6 縱火者</button>
+        <button class="lvl-pill" data-lvl="10">Lv 10 狂靈</button>
+        <button class="lvl-pill active" data-lvl="16">Lv 16 T2輔助</button>
+        <button class="lvl-pill" data-lvl="22">Lv 22 1昇華</button>
+        <button class="lvl-pill" data-lvl="33">Lv 33 T3輔助</button>
+        <button class="lvl-pill" data-lvl="45">Lv 45 T4+2昇華</button>
+        <button class="lvl-pill" data-lvl="55">Lv 55 T5+3昇華</button>
+        <button class="lvl-pill" data-lvl="68">Lv 68+ 異界</button>
+      </div>
+      <div class="grid-2" id="lvl-cards"></div>
+    </section>
 
     <!-- 1. 核心機制 -->
     <section id="core">
@@ -484,7 +620,23 @@
         </div>
       </div>
 
-      <h3>一鍵查國際服即時價格（複製貼到 PowerShell 執行）</h3>
+      <h3>每次升級逛商人：全商店繁中一鍵複製 Regex</h3>
+      <p style="font-size:13px;color:var(--muted);margin-top:0;">複製後直接貼到城鎮 NPC 商人搜尋框，會立刻高亮 <strong>+召喚物等級權杖／頭盔、高精魂裝、移速鞋、能量護盾、抗性與插槽裝</strong>：</p>
+      <div class="cmd-box">
+        <code>"召喚物技能|精魂|盟友|移動速度|能量護盾|元素抗性|震響權杖|太陽項鍊|品質|插槽"</code>
+        <button class="copy-btn">複製</button>
+      </div>
+
+      <h3>國際服官方市集一鍵直達（點開直接買裝）</h3>
+      <div class="trade-links">
+        <a class="trade-btn fire" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Oaksworn%22%2C%22type%22%3A%22Sigil%20Crest%20Shield%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">🔍 橡誓者 (+50精魂盾)</a>
+        <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Enfolding%20Dawn%22%2C%22type%22%3A%22Pilgrim%20Vestments%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">🔍 晨曦之擁 (+100精魂衣)</a>
+        <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ghostwrithe%22%2C%22type%22%3A%22Tattered%20Robe%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">🔍 鬧鬼 (高護盾衣)</a>
+        <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Bones%20of%20Ullr%22%2C%22type%22%3A%22Lattice%20Sandals%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">🔍 烏勒爾之骨 (省精魂鞋)</a>
+        <a class="trade-btn fire" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A40%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">🔍 +3召喚等級 + 40精魂裝</a>
+      </div>
+
+      <h3>一鍵查國際服即時價格（本機 PowerShell CLI 用）</h3>
       <div class="cmd-box">
         <code>node tools/cli.mjs trade 橡誓者 --live --limit 5</code>
         <button class="copy-btn">複製</button>
@@ -533,6 +685,51 @@
     <footer>PoE2 1.0 Knowledge Base · 遊戲內按 Ctrl+Alt+C 複製裝備可直接貼給 AI 估價</footer>
   </div>
 
+  <!-- 右側懸浮天賦進度按鈕 -->
+  <button id="tree-fab" title="開啟類遊戲內互動天賦樹">🌳 天賦進度 · Act 1 (19/71)</button>
+
+  <!-- 右側彈出：類遊戲內互動天賦樹面板 -->
+  <aside id="tree-drawer" aria-label="互動天賦樹檢視器">
+    <div class="td-header">
+      <div class="td-title">🌳 互動天賦樹進度（類遊戲內檢視 · 官方 1.0 座標）</div>
+      <div style="display:flex;gap:6px;">
+        <button class="td-btn" id="td-wide">⤢ 寬屏</button>
+        <button class="td-btn" id="td-reset">◎ 置中</button>
+        <button class="td-btn" id="td-close">✕ 關閉</button>
+      </div>
+    </div>
+    <div class="td-controls">
+      <button class="td-btn td-act active" data-act="1">Act 1 (19點)</button>
+      <button class="td-btn td-act" data-act="2">Act 2 (40點)</button>
+      <button class="td-btn td-act" data-act="3">Act 3 (52點)</button>
+      <button class="td-btn td-act" data-act="4">Act 4 (68點)</button>
+      <button class="td-btn td-act" data-act="5">Act 5+ (71點)</button>
+      <div style="display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--gold);">
+        <span id="td-pts-label">19 / 71 點</span>
+        <input type="range" id="td-pts-slider" min="0" max="71" value="19" style="width:110px;accent-color:var(--fire);cursor:pointer;" />
+      </div>
+    </div>
+    <div class="td-canvas-wrap" id="td-canvas-wrap">
+      <canvas id="poe-tree-canvas"></canvas>
+      <div class="td-hint">拖曳平移 · 滾輪縮放 · 滑鼠移到或點擊任一節點查看官方詞綴（亮色＝已點、暗虛線＝後續目標）</div>
+    </div>
+    <div class="td-footer" id="td-chips"></div>
+  </aside>
+
+  <!-- 類遊戲內金框 Tooltip -->
+  <div id="tree-tooltip">
+    <div class="tt-head">
+      <div class="tt-name" id="tt-name"></div>
+      <div class="tt-sub" id="tt-sub"></div>
+    </div>
+    <div class="tt-body">
+      <div class="tt-zh" id="tt-zh"></div>
+      <div id="tt-stats"></div>
+      <div class="tt-meta" id="tt-meta"></div>
+    </div>
+  </div>
+
+  <script src="assets/infernalist-tree-data.js"></script>
   <script>
     // Stage tabs
     document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -568,6 +765,487 @@
         setTimeout(() => btn.textContent = orig, 1200);
       });
     });
+
+    // =========================================================================
+    // 1. 拓荒等級比照・機體調整導航器 (Level Comparator)
+    // =========================================================================
+    const MILESTONES = [
+      {
+        min: 1, max: 5, act: 1, pts: 5, tag: 'Act 1 起步 · 輔助寶石 T1',
+        skills: '主手拿權杖免費帶 <strong>2 隻骷髏戰士</strong>（串 <code>肉盾 I</code>），搭配 <code>屍術矢 (Unearth)</code> 或 <code>瘟疫</code> 清小怪；切到「元素」頁籤先刻 <code>烈焰之牆 (壓 Lv 1–3)</code>。',
+        stats: '智 <strong>15–25</strong> ／ 力 <strong>7–12</strong> ／ 敏 <strong>7–12</strong>。過路點先補智慧＋少許力量穿權杖。',
+        gear: '每次回城用上方 Regex 掃商人：優先找 <strong>移速鞋 (10–15%)</strong>、帶 <code>+1 召喚物技能等級</code> 或 <code>Rattling Sceptre</code> 權杖。',
+        tree: '女巫出門正上方直奔 <strong>1. Pure Energy (+30% ES)</strong>，先站穩護盾！',
+      },
+      {
+        min: 6, max: 9, act: 1, pts: 10, tag: 'Act 1 縱火者解鎖 · 輔助寶石 T1',
+        skills: '拿到 Lv 3 未切割技能寶石立刻刻 <strong>骷髏縱火者 (Skeletal Arsonist)</strong>！按 <code>G</code> 用 <code>+</code> 把權杖 100 精魂全招縱火者，串 <code>多重射擊 I [T1]</code> + <code>疾速攻擊 I [T1]</code>。',
+        stats: '智 <strong>25–35</strong> ／ 力 <strong>12–17</strong> ／ 敏 <strong>12</strong>（夠插多重射擊 I + 疾速攻擊 I）。',
+        gear: '把 <code>烈焰之牆</code> 串 <code>堡壘 I [T1]</code>（圓形火牆），讓縱火者火彈穿牆大幅增傷！',
+        tree: '點出 <strong>1. Pure Energy</strong> 後往 <strong>2. Dampening Shield</strong>（ES 轉防暈與抗異常門檻）前進。',
+      },
+      {
+        min: 10, max: 15, act: 1, pts: 16, tag: 'Act 1 迷霧之王 (+30精魂) · 輔助 T1',
+        skills: '打完 Act 1 迷霧之王拿 <strong>+30 永久精魂</strong>，立刻切「元素」頁籤刻 <strong>憤怒狂靈 (Raging Spirits)</strong> 並在 <code>G</code> 面板開啟！串 <code>疾速攻擊 I [T1]</code> + <code>元素武裝 I [T1]</code>。',
+        stats: '智 <strong>35–42</strong> ／ 力 <strong>17–22</strong> ／ 敏 <strong>12–17</strong>。冰抗先補到 30%+ 打第一章尾王更穩。',
+        gear: '權杖 100 + 劇情 30 = <strong>130 精魂</strong>（開狂靈 30 後剩 100 招縱火者）；副手配紋章盾提升格擋。',
+        tree: '點齊 <strong>2. Dampening Shield</strong>，並往 <strong>3. Deadly Swarm</strong>（召喚物 +15% 傷害）拉線。',
+      },
+      {
+        min: 16, max: 21, act: 2, pts: 24, tag: 'Act 2 初段 · 解鎖 T2 輔助寶石',
+        skills: '開始掉落 <strong>T2 輔助寶石</strong>！幫 <code>憤怒狂靈</code> 補上 <code>煉獄軍團 I [T2]</code>；拿到 Lv 5 技能寶石刻 <strong>骷髏牧師 (招 1 隻)</strong> 與 <strong>劇痛獻祭</strong>（串 <code>延長持續時間 I [T1]</code>）。',
+        stats: '智 <strong>45–58</strong> ／ 力 <strong>22–27</strong> ／ 敏 <strong>17</strong>。火／電抗拉到 40%+。',
+        gear: '看到便宜的 <strong>晨曦之擁 (+100精魂衣)</strong> 或 <strong>橡誓者 (+50精魂盾)</strong> 可直接換上，多招 2–3 隻縱火者！',
+        tree: '點出 <strong>3. Deadly Swarm</strong> → <strong>4. Emboldening Lead</strong>（放火牆命中就給召喚物 +30% 傷害！）。',
+      },
+      {
+        min: 22, max: 32, act: 2, pts: 38, tag: 'Act 2 第一次昇華 · T1–T2 輔助',
+        skills: '過完絲克瑪試煉拿 <strong>第 1 昇華：忠誠獄犬 (0精魂坦克！)</strong>，串 <code>肉盾 I [T1]</code> + <code>元素軍隊 [T1]</code> + <code>煉獄軍團 I [T2]</code>。Lv 22+ 刻 <strong>易燃</strong> 串 <code>專注詛咒 [T2]</code>。',
+        stats: '智 <strong>60–85</strong> ／ 力 <strong>27–40</strong> ／ 敏 <strong>17–22</strong>。Act 2 尾王注意補閃電抗性。',
+        gear: '頭盔開始翻 <code>+1 全部召喚物技能等級</code>；權杖升級換高精魂 (120–150+)。',
+        tree: '完成 <strong>5. Restless Dead</strong>（快復活 25%）→ <strong>6. Vile Mending</strong>（召喚物回血＋混抗）。',
+      },
+      {
+        min: 33, max: 44, act: 3, pts: 50, tag: 'Act 3 · 解鎖 T3 輔助 ＋ 第二個 +30 精魂',
+        skills: '解鎖 <strong>T3 輔助寶石</strong>！<code>骷髏縱火者</code> 換上 <code>豢養狂熱 I [T3]</code>，<code>易燃</code> 補 <code>詛咒地面 [T3]</code>。打完 Act 3 支線拿 <strong>+30 永久精魂（累計 60）</strong>。',
+        stats: '智 <strong>90–118</strong> ／ 力 <strong>40–50</strong> ／ 敏 <strong>22–27</strong>。三抗盡量拉到 60%+。',
+        gear: '有 <code>高階工匠石</code> 優先幫 <strong>骷髏縱火者</strong> 開第 4 孔！',
+        tree: '直取 <strong>7. Growing Swarm</strong>（炸彈範圍 +20%，清圖質變！）→ <strong>8. Silent Guardian</strong>（召喚 +20% 全抗）。',
+      },
+      {
+        min: 45, max: 54, act: 4, pts: 64, tag: 'Act 4 · 解鎖 T4 輔助 ＋ 第 2 昇華全自動',
+        skills: '解鎖 <strong>T4 輔助寶石</strong>！幫 <code>召喚獄炎獵犬</code> 換上 <code>火焰曝曬 [T4]</code>（咬怪自動降火抗）。完成 <strong>第 2 昇華：惡魔瑪格思</strong>，把 <code>易燃 / 火牆</code> 交給牠自動施放！',
+        stats: '智 <strong>120–150</strong> ／ 力 <strong>50–60</strong> ／ 敏 <strong>25–30</strong>。',
+        gear: '開啟第二個精魂光環 <strong>冷酷之宴 (30 精魂)</strong> 撿藍球常駐 200% 護盾；換高 ES 頭盔/胸甲。',
+        tree: '拉上頂部點出 <strong>9. Fleshcrafting</strong>（護盾雙重強化）→ <strong>10. Left Hand of Darkness</strong>（20% 物減＋23% 混抗）。',
+      },
+      {
+        min: 55, max: 64, act: 5, pts: 71, tag: 'Act 5–6 · 解鎖 T5 輔助 ＋ 3 隻地獄犬',
+        skills: '解鎖 <strong>T5 輔助寶石</strong>！補上 <code>增強詛咒 [T5]</code>、<code>召喚物專精 [T5]</code> 與縱火者 II 階輔助。拿滿 Act 5 <strong>+40 精魂（劇情總計 100）</strong> 並點出 <strong>第 3 昇華：忠誠獸群 (3 隻地獄犬)</strong>！',
+        stats: '智 <strong>155–185</strong> ／ 力 <strong>55–70</strong> ／ 敏 <strong>25–35</strong>。進異界前把火／冰／電三抗撐滿 75%！',
+        gear: '總精魂目標 <strong>260–350+</strong>（權杖 + 橡誓者/項鍊/胸甲），準備進異界刷圖！',
+        tree: '完成最後兩大核心：<strong>11. Expendable Army</strong>（狂靈上限 +2）→ <strong>12. Lord of Horrors</strong>（精魂保留減耗 12%）。',
+      },
+      {
+        min: 65, max: 99, act: 5, pts: 71, tag: '異界終局 (T1–T15+) · 滿配 5–6 連',
+        skills: '縱火者 5–6 連全 II 階（<code>多重射擊 II</code> + <code>疾速攻擊 II</code> + <code>豢養狂熱 II</code> + <code>元素武裝 II</code> + <code>火焰穿透 II</code>），第 4 昇華補 <strong>變形肉體</strong> 轉傷減傷。',
+        stats: '智 <strong>180–205+</strong> ／ 力 <strong>60–75+</strong> ／ 敏 <strong>25–35</strong>。火／冰／電 75%＋混抗 30%+。',
+        gear: '換 <code>+4~5 召喚物等級</code> 頂級權杖、<code>+2 召喚等級</code> 頭盔、<code>+2~3 召喚等級</code> 精魂項鍊，項鍊塗油 <code>Self Sacrificing</code>！',
+        tree: '71 點核心已全數點齊！剩餘點數自由補 <code>Melding</code>、高 % ES、格擋與召喚珠寶插槽。',
+      },
+    ];
+
+    const lvlSlider = document.getElementById('lvl-slider');
+    const lvlDisplay = document.getElementById('lvl-display');
+    const lvlActTag = document.getElementById('lvl-act-tag');
+    const lvlCards = document.getElementById('lvl-cards');
+    const lvlPills = document.querySelectorAll('.lvl-pill');
+
+    function getMilestone(lvl) {
+      return MILESTONES.find(m => lvl >= m.min && lvl <= m.max) || MILESTONES[MILESTONES.length - 1];
+    }
+
+    function renderLevelGuide(lvl, syncTree = true) {
+      const m = getMilestone(lvl);
+      lvlSlider.value = Math.min(70, Math.max(1, lvl));
+      lvlDisplay.textContent = lvl >= 68 ? 'Lv 68+' : 'Lv ' + lvl;
+      lvlActTag.textContent = m.tag;
+      lvlPills.forEach(p => {
+        const pl = Number(p.dataset.lvl);
+        p.classList.toggle('active', pl >= m.min && pl <= m.max);
+      });
+      lvlCards.innerHTML = `
+        <div class="card">
+          <div class="card-title">① 當下技能與輔助寶石調整</div>
+          <p>${m.skills}</p>
+        </div>
+        <div class="card">
+          <div class="card-title">② 屬性與抗性檢查點</div>
+          <p>${m.stats}</p>
+        </div>
+        <div class="card">
+          <div class="card-title">③ 裝備、精魂與昇華進度</div>
+          <p>${m.gear}</p>
+        </div>
+        <div class="card tip">
+          <div class="card-title">④ 對應天賦進度（約 ${m.pts} / 71 點）</div>
+          <p>${m.tree}</p>
+          <button class="open-tree-btn" id="lvl-open-tree">🌳 開啟右側互動天賦樹（查看第 ${m.pts} 點）</button>
+        </div>
+      `;
+      document.getElementById('lvl-open-tree').addEventListener('click', () => {
+        setTreeProgress(m.pts, m.act);
+        openTreeDrawer();
+      });
+      localStorage.setItem('poe2_inf_lvl', String(lvl));
+      if (syncTree) setTreeProgress(m.pts, m.act);
+    }
+
+    lvlSlider.addEventListener('input', () => renderLevelGuide(Number(lvlSlider.value)));
+    lvlPills.forEach(p => p.addEventListener('click', () => renderLevelGuide(Number(p.dataset.lvl))));
+
+    // =========================================================================
+    // 2. 右側懸浮「類遊戲內互動天賦樹檢視器」(60 FPS Canvas + Pan/Zoom + Tooltip)
+    // =========================================================================
+    const TREE = window.INFERNALIST_TREE_DATA;
+    const fab = document.getElementById('tree-fab');
+    const drawer = document.getElementById('tree-drawer');
+    const canvas = document.getElementById('poe-tree-canvas');
+    const wrap = document.getElementById('td-canvas-wrap');
+    const tooltip = document.getElementById('tree-tooltip');
+    const ptsSlider = document.getElementById('td-pts-slider');
+    const ptsLabel = document.getElementById('td-pts-label');
+    const chipsBox = document.getElementById('td-chips');
+    const actBtns = document.querySelectorAll('.td-act');
+
+    const STAGE_COLORS = { 0: '#fbbf24', 1: '#38bdf8', 2: '#4ade80', 3: '#f59e0b' };
+    let curMaxStep = 19;
+    let curAct = 1;
+    let camX = 0, camY = 0, camScale = 0.08;
+    let dragging = false, dragStartX = 0, dragStartY = 0, camStartX = 0, camStartY = 0;
+    let hoveredNode = null;
+    let selectedNode = null;
+    let nodeById = new Map();
+
+    if (TREE) {
+      TREE.allocNodes.forEach(n => nodeById.set(n.id, n));
+      TREE.bgNodes.forEach(n => { if (!nodeById.has(n.id)) nodeById.set(n.id, n); });
+      buildChips();
+    }
+
+    function buildChips() {
+      if (!TREE) return;
+      const notables = TREE.allocNodes.filter(n => n.ord > 0).sort((a, b) => a.ord - b.ord);
+      chipsBox.innerHTML = notables.map(n =>
+        `<button class="td-chip" data-id="${n.id}" data-step="${n.step}">${n.ord}. ${n.n}</button>`
+      ).join('');
+      chipsBox.querySelectorAll('.td-chip').forEach(ch => {
+        ch.addEventListener('click', () => {
+          const nd = nodeById.get(ch.dataset.id);
+          if (!nd) return;
+          camX = nd.x; camY = nd.y;
+          camScale = Math.max(camScale, 0.14);
+          selectedNode = nd;
+          drawTree();
+          const rect = canvas.getBoundingClientRect();
+          showTooltip(nd, rect.left + rect.width / 2, rect.top + rect.height / 2 - 20);
+        });
+      });
+    }
+
+    function setTreeProgress(pts, act) {
+      curMaxStep = Math.max(0, Math.min(TREE ? TREE.totalPoints : 71, pts));
+      if (act) curAct = act;
+      ptsSlider.value = curMaxStep;
+      ptsLabel.textContent = `${curMaxStep} / ${TREE ? TREE.totalPoints : 71} 點`;
+      fab.textContent = `🌳 天賦進度 · Act ${curAct} (${curMaxStep}/71)`;
+      actBtns.forEach(b => b.classList.toggle('active', Number(b.dataset.act) === curAct));
+      chipsBox.querySelectorAll('.td-chip').forEach(ch => {
+        ch.classList.toggle('lit', Number(ch.dataset.step) <= curMaxStep);
+      });
+      drawTree();
+    }
+
+    function resetCamera() {
+      if (!TREE) return;
+      const b = TREE.bounds;
+      const w = wrap.clientWidth || 560;
+      const h = wrap.clientHeight || 600;
+      camX = (b.minX + b.maxX) / 2;
+      camY = (b.minY + b.maxY) / 2;
+      camScale = Math.min(w / (b.maxX - b.minX), h / (b.maxY - b.minY)) * 0.92;
+      drawTree();
+    }
+
+    function resizeCanvas() {
+      const dpr = window.devicePixelRatio || 1;
+      const w = wrap.clientWidth || 560;
+      const h = wrap.clientHeight || 600;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      canvas.style.width = w + 'px';
+      canvas.style.height = h + 'px';
+      drawTree();
+    }
+
+    function openTreeDrawer() {
+      drawer.classList.add('open');
+      setTimeout(() => { resizeCanvas(); resetCamera(); }, 60);
+    }
+
+    fab.addEventListener('click', () => {
+      if (drawer.classList.contains('open')) drawer.classList.remove('open');
+      else openTreeDrawer();
+    });
+    document.getElementById('td-close').addEventListener('click', () => {
+      drawer.classList.remove('open');
+      tooltip.style.display = 'none';
+    });
+    document.getElementById('td-wide').addEventListener('click', (e) => {
+      drawer.classList.toggle('wide');
+      e.target.textContent = drawer.classList.contains('wide') ? '⤡ 窄欄' : '⤢ 寬屏';
+      setTimeout(() => { resizeCanvas(); resetCamera(); }, 220);
+    });
+    document.getElementById('td-reset').addEventListener('click', () => {
+      selectedNode = null;
+      tooltip.style.display = 'none';
+      resetCamera();
+    });
+    actBtns.forEach(b => {
+      b.addEventListener('click', () => {
+        const a = Number(b.dataset.act);
+        const pts = TREE?.actMaxStep?.[String(a)] ?? 71;
+        setTreeProgress(pts, a);
+      });
+    });
+    ptsSlider.addEventListener('input', () => {
+      const pts = Number(ptsSlider.value);
+      let a = 1;
+      if (TREE?.actMaxStep) {
+        for (const k of [1, 2, 3, 4, 5]) { if (pts > (TREE.actMaxStep[String(k - 1)] || 0)) a = k; }
+      }
+      setTreeProgress(pts, a);
+    });
+
+    function worldToScreen(wx, wy) {
+      const w = wrap.clientWidth || 560;
+      const h = wrap.clientHeight || 600;
+      return [(wx - camX) * camScale + w / 2, (wy - camY) * camScale + h / 2];
+    }
+
+    function screenToWorld(sx, sy) {
+      const w = wrap.clientWidth || 560;
+      const h = wrap.clientHeight || 600;
+      return [(sx - w / 2) / camScale + camX, (sy - h / 2) / camScale + camY];
+    }
+
+    function drawEdge(ctx, n1, n2, arc) {
+      const [x1, y1] = worldToScreen(n1.x, n1.y);
+      const [x2, y2] = worldToScreen(n2.x, n2.y);
+      ctx.beginPath();
+      if (arc && arc.r) {
+        const [cx, cy] = worldToScreen(arc.cx, arc.cy);
+        const r = arc.r * camScale;
+        const a1 = Math.atan2(y1 - cy, x1 - cx);
+        const a2 = Math.atan2(y2 - cy, x2 - cx);
+        let diff = a2 - a1;
+        while (diff > Math.PI) diff -= 2 * Math.PI;
+        while (diff < -Math.PI) diff += 2 * Math.PI;
+        ctx.arc(cx, cy, r, a1, a2, diff < 0);
+      } else {
+        ctx.moveTo(x1, y1);
+        ctx.lineTo(x2, y2);
+      }
+      ctx.stroke();
+    }
+
+    function drawTree() {
+      if (!TREE || !drawer.classList.contains('open')) return;
+      const dpr = window.devicePixelRatio || 1;
+      const w = wrap.clientWidth || 560;
+      const h = wrap.clientHeight || 600;
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+
+      // 1. Background edges
+      ctx.lineWidth = Math.max(0.8, 14 * camScale);
+      ctx.strokeStyle = '#1f2937';
+      for (const [a, b, arc] of TREE.bgEdges) {
+        const n1 = nodeById.get(a), n2 = nodeById.get(b);
+        if (n1 && n2) drawEdge(ctx, n1, n2, arc);
+      }
+
+      // 2. Background nodes
+      for (const n of TREE.bgNodes) {
+        const [sx, sy] = worldToScreen(n.x, n.y);
+        if (sx < -20 || sx > w + 20 || sy < -20 || sy > h + 20) continue;
+        const rad = Math.max(1.8, (n.k === 1 ? 58 : n.k === 2 ? 75 : 32) * camScale);
+        ctx.beginPath();
+        ctx.arc(sx, sy, rad, 0, Math.PI * 2);
+        ctx.fillStyle = n.k === 1 ? '#334155' : n.k === 2 ? '#475569' : '#1e293b';
+        ctx.fill();
+      }
+
+      // 3. Allocated edges (dimmed future vs glowing active)
+      for (const [a, b, st, act, step, arc] of TREE.allocEdges) {
+        const n1 = nodeById.get(a), n2 = nodeById.get(b);
+        if (!n1 || !n2) continue;
+        const active = step <= curMaxStep;
+        const col = STAGE_COLORS[st] || '#fb923c';
+        if (active) {
+          ctx.save();
+          ctx.strokeStyle = col;
+          ctx.globalAlpha = 0.25;
+          ctx.lineWidth = Math.max(5, 78 * camScale);
+          drawEdge(ctx, n1, n2, arc);
+          ctx.globalAlpha = 1;
+          ctx.lineWidth = Math.max(2.2, 32 * camScale);
+          drawEdge(ctx, n1, n2, arc);
+          ctx.restore();
+        } else {
+          ctx.save();
+          ctx.setLineDash([4, 4]);
+          ctx.strokeStyle = col;
+          ctx.globalAlpha = 0.35;
+          ctx.lineWidth = Math.max(1.5, 22 * camScale);
+          drawEdge(ctx, n1, n2, arc);
+          ctx.restore();
+        }
+      }
+
+      // 4. Allocated nodes
+      for (const n of TREE.allocNodes) {
+        const [sx, sy] = worldToScreen(n.x, n.y);
+        if (sx < -40 || sx > w + 40 || sy < -40 || sy > h + 40) continue;
+        const active = n.step <= curMaxStep;
+        const col = STAGE_COLORS[n.st] || '#fbbf24';
+        const isStart = n.k === 3;
+        const isNotable = n.ord > 0 || n.k === 1;
+        const baseR = isStart ? 135 : isNotable ? 115 : 52;
+        const rad = Math.max(isStart ? 11 : isNotable ? 9.5 : 4.2, baseR * camScale);
+        const isFocus = (hoveredNode && hoveredNode.id === n.id) || (selectedNode && selectedNode.id === n.id);
+
+        ctx.save();
+        if (active || isFocus) {
+          ctx.beginPath();
+          ctx.arc(sx, sy, rad + (isFocus ? 6 : 3.5), 0, Math.PI * 2);
+          ctx.fillStyle = isFocus ? 'rgba(255,255,255,0.28)' : 'rgba(251,146,60,0.22)';
+          ctx.fill();
+        }
+        ctx.beginPath();
+        ctx.arc(sx, sy, rad, 0, Math.PI * 2);
+        ctx.fillStyle = active ? (isStart ? '#3b1d06' : isNotable ? '#131d29' : '#0f172a') : '#0b0e14';
+        ctx.fill();
+        ctx.lineWidth = isFocus ? 2.6 : isNotable || isStart ? 2.2 : 1.4;
+        ctx.strokeStyle = isFocus ? '#ffffff' : col;
+        ctx.globalAlpha = active || isFocus ? 1 : 0.42;
+        ctx.stroke();
+
+        // Number inside Notable / Start
+        if (isStart || n.ord > 0) {
+          ctx.fillStyle = active ? '#ffffff' : '#94a3b8';
+          ctx.font = `800 ${Math.max(10, Math.min(15, rad * 1.05))}px "Microsoft JhengHei", sans-serif`;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(isStart ? '起' : String(n.ord), sx, sy + 0.5);
+        }
+        ctx.restore();
+      }
+    }
+
+    function hitTest(clientX, clientY) {
+      if (!TREE) return null;
+      const rect = canvas.getBoundingClientRect();
+      const sx = clientX - rect.left;
+      const sy = clientY - rect.top;
+      let best = null, bestD = 18;
+      // Check allocated nodes first
+      for (const n of TREE.allocNodes) {
+        const [nx, ny] = worldToScreen(n.x, n.y);
+        const d = Math.hypot(nx - sx, ny - sy);
+        const hitR = (n.ord > 0 || n.k === 3) ? 18 : 11;
+        if (d < hitR && d < bestD) { bestD = d; best = n; }
+      }
+      if (best) return best;
+      // Check background notables/smalls
+      for (const n of TREE.bgNodes) {
+        if (!n.n) continue;
+        const [nx, ny] = worldToScreen(n.x, n.y);
+        const d = Math.hypot(nx - sx, ny - sy);
+        if (d < 9 && d < bestD) { bestD = d; best = n; }
+      }
+      return best;
+    }
+
+    function showTooltip(n, cx, cy) {
+      if (!n) { tooltip.style.display = 'none'; return; }
+      const isAlloc = typeof n.step === 'number';
+      const isStart = n.k === 3;
+      const isNotable = n.ord > 0 || n.k === 1;
+      document.getElementById('tt-name').textContent = isStart ? '女巫起點 (Witch Start)' : n.n;
+      document.getElementById('tt-sub').textContent = isStart
+        ? '起始節點 · 力量 7 / 敏捷 7 / 智慧 15'
+        : isNotable
+          ? (n.ord ? `核心大點 Notable #${n.ord} · Act ${n.act}` : '天賦大點 Notable（背景參考）')
+          : (isAlloc ? `過路小點 Small · 第 ${n.step} 點` : '過路小點（未配置）');
+      const zhEl = document.getElementById('tt-zh');
+      zhEl.textContent = n.zh || '';
+      zhEl.style.display = n.zh ? 'block' : 'none';
+      const statsEl = document.getElementById('tt-stats');
+      if (n.s && n.s.length) {
+        statsEl.innerHTML = n.s.map(s => `<div>• ${s}</div>`).join('');
+      } else if (isStart) {
+        statsEl.innerHTML = '<div>• 從此處向上往 Pure Energy 與召喚核心區延伸</div>';
+      } else {
+        statsEl.innerHTML = `<div>• ${n.n === 'Attribute' ? '自選 +5 智慧 / 力量 / 敏捷（建議 70% 智 / 25% 力 / 5% 敏）' : n.n}</div>`;
+      }
+      const metaEl = document.getElementById('tt-meta');
+      if (isAlloc) {
+        const done = n.step <= curMaxStep;
+        metaEl.innerHTML = done
+          ? `<span style="color:#4ade80;">✓ 目前進度已點出（第 ${n.step} / 71 點）</span>`
+          : `<span style="color:#f59e0b;">○ 後續預定點出（第 ${n.step} / 71 點 · Act ${n.act}）</span>`;
+      } else {
+        metaEl.textContent = '非本流派核心路線節點（可依終局缺口自行擴充）';
+      }
+      tooltip.style.display = 'block';
+      const tw = tooltip.offsetWidth || 280;
+      const th = tooltip.offsetHeight || 120;
+      const left = Math.min(window.innerWidth - tw - 12, Math.max(12, cx + 16));
+      const top = Math.min(window.innerHeight - th - 12, Math.max(12, cy - th / 2));
+      tooltip.style.left = left + 'px';
+      tooltip.style.top = top + 'px';
+    }
+
+    canvas.addEventListener('mousedown', (e) => {
+      dragging = true;
+      dragStartX = e.clientX; dragStartY = e.clientY;
+      camStartX = camX; camStartY = camY;
+    });
+    window.addEventListener('mousemove', (e) => {
+      if (dragging) {
+        camX = camStartX - (e.clientX - dragStartX) / camScale;
+        camY = camStartY - (e.clientY - dragStartY) / camScale;
+        drawTree();
+        tooltip.style.display = 'none';
+        return;
+      }
+      if (!drawer.classList.contains('open')) return;
+      const rect = canvas.getBoundingClientRect();
+      if (e.clientX >= rect.left && e.clientX <= rect.right && e.clientY >= rect.top && e.clientY <= rect.bottom) {
+        const hit = hitTest(e.clientX, e.clientY);
+        if (hit !== hoveredNode) { hoveredNode = hit; drawTree(); }
+        if (hit) showTooltip(hit, e.clientX, e.clientY);
+        else if (!selectedNode) tooltip.style.display = 'none';
+      }
+    });
+    window.addEventListener('mouseup', (e) => {
+      if (dragging && Math.hypot(e.clientX - dragStartX, e.clientY - dragStartY) < 4) {
+        const hit = hitTest(e.clientX, e.clientY);
+        selectedNode = hit;
+        drawTree();
+        showTooltip(hit, e.clientX, e.clientY);
+      }
+      dragging = false;
+    });
+    canvas.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const rect = canvas.getBoundingClientRect();
+      const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
+      const [wx, wy] = screenToWorld(sx, sy);
+      const factor = e.deltaY < 0 ? 1.18 : 0.85;
+      camScale = Math.max(0.03, Math.min(0.45, camScale * factor));
+      const [nx, ny] = screenToWorld(sx, sy);
+      camX += wx - nx;
+      camY += wy - ny;
+      drawTree();
+    }, { passive: false });
+    window.addEventListener('resize', resizeCanvas);
+
+    // Initialize saved level
+    const savedLvl = Number(localStorage.getItem('poe2_inf_lvl')) || 16;
+    renderLevelGuide(savedLvl, true);
   </script>
 </body>
 </html>
