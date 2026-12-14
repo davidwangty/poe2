@@ -158,6 +158,7 @@
     summary { cursor: pointer; font-weight: 700; color: #e9d5ff; }
     .muted { color: var(--muted); font-size: 13.5px; }
   </style>
+  <link rel="stylesheet" href="assets/build-companion.css" />
 </head>
 <body>
   <div class="wrap">
@@ -547,5 +548,9 @@
       });
     });
   </script>
+  <script src="assets/infiltrator-tree-data.js"></script>
+  <script src="assets/companion-data-infiltrator.js"></script>
+  <script src="assets/build-companion.js"></script>
+  <script>window.initBuildCompanion({ ...window.COMPANION_INFILTRATOR, treeData: window.INFILTRATOR_TREE_DATA });</script>
 </body>
 </html>

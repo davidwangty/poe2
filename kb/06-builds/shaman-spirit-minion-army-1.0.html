@@ -144,6 +144,7 @@
     .copy-btn:hover { border-color: var(--teal); color: var(--teal); }
     footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px; }
   </style>
+  <link rel="stylesheet" href="assets/build-companion.css" />
 </head>
 <body>
   <div class="wrap">
@@ -590,5 +591,9 @@
       });
     });
   </script>
+  <script src="assets/shaman-tree-data.js"></script>
+  <script src="assets/companion-data-shaman.js"></script>
+  <script src="assets/build-companion.js"></script>
+  <script>window.initBuildCompanion({ ...window.COMPANION_SHAMAN, treeData: window.SHAMAN_TREE_DATA });</script>
 </body>
 </html>

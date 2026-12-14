@@ -140,6 +140,7 @@
     .arrow { color: var(--gold); font-weight: 900; }
     footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 24px; }
   </style>
+  <link rel="stylesheet" href="assets/build-companion.css" />
 </head>
 <body>
   <div class="wrap">
@@ -566,5 +567,9 @@
       });
     });
   </script>
+  <script src="assets/pathfinder-tree-data.js"></script>
+  <script src="assets/companion-data-pathfinder.js"></script>
+  <script src="assets/build-companion.js"></script>
+  <script>window.initBuildCompanion({ ...window.COMPANION_PATHFINDER, treeData: window.PATHFINDER_TREE_DATA });</script>
 </body>
 </html>
