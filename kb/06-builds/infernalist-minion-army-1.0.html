@@ -751,9 +751,12 @@
   <aside id="tree-drawer" aria-label="互動天賦樹檢視器">
     <div class="td-header">
       <div class="td-title">🌳 互動天賦樹進度（類遊戲內檢視 · 官方 1.0 座標）</div>
-      <div style="display:flex;gap:6px;">
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button class="td-btn" id="td-zoom-in" title="放大天賦樹">🔍＋ 放大</button>
+        <button class="td-btn" id="td-zoom-out" title="縮小天賦樹">🔍－ 縮小</button>
+        <button class="td-btn" id="td-focus" title="縮放聚焦到目前章節進度">🎯 聚焦進度</button>
+        <button class="td-btn" id="td-reset" title="檢視整條 71 點路線">⊞ 全圖</button>
         <button class="td-btn" id="td-wide">⤢ 寬屏</button>
-        <button class="td-btn" id="td-reset">◎ 置中</button>
         <button class="td-btn" id="td-close">✕ 關閉</button>
       </div>
     </div>
@@ -764,8 +767,10 @@
       <button class="td-btn td-act" data-act="4">Act 4 (68點)</button>
       <button class="td-btn td-act" data-act="5">Act 5+ (71點)</button>
       <div style="display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--gold);">
+        <span id="td-zoom-label" style="color:#94a3b8;">縮放 100%</span>
+        <input type="range" id="td-zoom-slider" min="40" max="800" value="150" style="width:82px;accent-color:#38bdf8;cursor:pointer;" title="拖動自由縮放天賦樹" />
         <span id="td-pts-label">19 / 71 點</span>
-        <input type="range" id="td-pts-slider" min="0" max="71" value="19" style="width:110px;accent-color:var(--fire);cursor:pointer;" />
+        <input type="range" id="td-pts-slider" min="0" max="71" value="19" style="width:96px;accent-color:var(--fire);cursor:pointer;" />
       </div>
     </div>
     <div class="td-canvas-wrap" id="td-canvas-wrap">
@@ -954,17 +959,40 @@
     const tooltip = document.getElementById('tree-tooltip');
     const ptsSlider = document.getElementById('td-pts-slider');
     const ptsLabel = document.getElementById('td-pts-label');
+    const zoomSlider = document.getElementById('td-zoom-slider');
+    const zoomLabel = document.getElementById('td-zoom-label');
     const chipsBox = document.getElementById('td-chips');
     const actBtns = document.querySelectorAll('.td-act');
 
     const STAGE_COLORS = { 0: '#fbbf24', 1: '#38bdf8', 2: '#4ade80', 3: '#f59e0b' };
     let curMaxStep = 19;
     let curAct = 1;
-    let camX = 0, camY = 0, camScale = 0.08;
+    let camX = 0, camY = 0, camScale = 0.12;
+    const MIN_SCALE = 0.035, MAX_SCALE = 0.85;
     let dragging = false, dragStartX = 0, dragStartY = 0, camStartX = 0, camStartY = 0;
     let hoveredNode = null;
     let selectedNode = null;
     let nodeById = new Map();
+
+    function syncZoomUI() {
+      const pct = Math.round((camScale / 0.08) * 100);
+      zoomLabel.textContent = `縮放 ${pct}%`;
+      zoomSlider.value = Math.min(800, Math.max(40, pct));
+    }
+
+    function zoomBy(factor, anchorSx, anchorSy) {
+      const w = wrap.clientWidth || 560;
+      const h = wrap.clientHeight || 600;
+      const sx = anchorSx ?? w / 2;
+      const sy = anchorSy ?? h / 2;
+      const [wx, wy] = screenToWorld(sx, sy);
+      camScale = Math.max(MIN_SCALE, Math.min(MAX_SCALE, camScale * factor));
+      const [nx, ny] = screenToWorld(sx, sy);
+      camX += wx - nx;
+      camY += wy - ny;
+      syncZoomUI();
+      drawTree();
+    }
 
     if (TREE) {
       TREE.allocNodes.forEach(n => nodeById.set(n.id, n));
@@ -983,8 +1011,9 @@
           const nd = nodeById.get(ch.dataset.id);
           if (!nd) return;
           camX = nd.x; camY = nd.y;
-          camScale = Math.max(camScale, 0.14);
+          camScale = Math.max(camScale, 0.2);
           selectedNode = nd;
+          syncZoomUI();
           drawTree();
           const rect = canvas.getBoundingClientRect();
           showTooltip(nd, rect.left + rect.width / 2, rect.top + rect.height / 2 - 20);
@@ -1005,15 +1034,34 @@
       drawTree();
     }
 
-    function resetCamera() {
-      if (!TREE) return;
-      const b = TREE.bounds;
+    function fitNodes(nodes, padWorld = 520) {
+      if (!TREE || !nodes.length) return;
+      let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      for (const n of nodes) {
+        if (n.x < minX) minX = n.x;
+        if (n.x > maxX) maxX = n.x;
+        if (n.y < minY) minY = n.y;
+        if (n.y > maxY) maxY = n.y;
+      }
+      minX -= padWorld; maxX += padWorld; minY -= padWorld; maxY += padWorld;
       const w = wrap.clientWidth || 560;
       const h = wrap.clientHeight || 600;
-      camX = (b.minX + b.maxX) / 2;
-      camY = (b.minY + b.maxY) / 2;
-      camScale = Math.min(w / (b.maxX - b.minX), h / (b.maxY - b.minY)) * 0.92;
+      camX = (minX + maxX) / 2;
+      camY = (minY + maxY) / 2;
+      camScale = Math.max(MIN_SCALE, Math.min(0.28, Math.min(w / (maxX - minX), h / (maxY - minY)) * 0.94));
+      syncZoomUI();
       drawTree();
+    }
+
+    function resetCamera() {
+      if (!TREE) return;
+      fitNodes(TREE.allocNodes, 420);
+    }
+
+    function focusActiveProgress() {
+      if (!TREE) return;
+      const active = TREE.allocNodes.filter(n => n.step <= Math.max(5, curMaxStep));
+      fitNodes(active.length ? active : TREE.allocNodes, 450);
     }
 
     function resizeCanvas() {
@@ -1029,7 +1077,7 @@
 
     function openTreeDrawer() {
       drawer.classList.add('open');
-      setTimeout(() => { resizeCanvas(); resetCamera(); }, 60);
+      setTimeout(() => { resizeCanvas(); focusActiveProgress(); }, 60);
     }
 
     fab.addEventListener('click', () => {
@@ -1040,10 +1088,22 @@
       drawer.classList.remove('open');
       tooltip.style.display = 'none';
     });
+    document.getElementById('td-zoom-in').addEventListener('click', () => zoomBy(1.32));
+    document.getElementById('td-zoom-out').addEventListener('click', () => zoomBy(0.75));
+    zoomSlider.addEventListener('input', () => {
+      camScale = Math.max(MIN_SCALE, Math.min(MAX_SCALE, (Number(zoomSlider.value) / 100) * 0.08));
+      zoomLabel.textContent = `縮放 ${zoomSlider.value}%`;
+      drawTree();
+    });
+    document.getElementById('td-focus').addEventListener('click', () => {
+      selectedNode = null;
+      tooltip.style.display = 'none';
+      focusActiveProgress();
+    });
     document.getElementById('td-wide').addEventListener('click', (e) => {
       drawer.classList.toggle('wide');
       e.target.textContent = drawer.classList.contains('wide') ? '⤡ 窄欄' : '⤢ 寬屏';
-      setTimeout(() => { resizeCanvas(); resetCamera(); }, 220);
+      setTimeout(() => { resizeCanvas(); focusActiveProgress(); }, 220);
     });
     document.getElementById('td-reset').addEventListener('click', () => {
       selectedNode = null;
@@ -1055,6 +1115,7 @@
         const a = Number(b.dataset.act);
         const pts = TREE?.actMaxStep?.[String(a)] ?? 71;
         setTreeProgress(pts, a);
+        focusActiveProgress();
       });
     });
     ptsSlider.addEventListener('input', () => {
@@ -1181,13 +1242,22 @@
         ctx.globalAlpha = active || isFocus ? 1 : 0.42;
         ctx.stroke();
 
-        // Number inside Notable / Start
+        // Number inside Notable / Start + Name label when zoomed in
         if (isStart || n.ord > 0) {
           ctx.fillStyle = active ? '#ffffff' : '#94a3b8';
-          ctx.font = `800 ${Math.max(10, Math.min(15, rad * 1.05))}px "Microsoft JhengHei", sans-serif`;
+          ctx.font = `800 ${Math.max(11, Math.min(18, rad * 1.05))}px "Microsoft JhengHei", sans-serif`;
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
           ctx.fillText(isStart ? '起' : String(n.ord), sx, sy + 0.5);
+          if (camScale >= 0.085) {
+            ctx.font = `700 ${Math.max(10.5, Math.min(13.5, rad * 0.72))}px "Microsoft JhengHei", sans-serif`;
+            const lbl = isStart ? '女巫起點' : n.n;
+            ctx.fillStyle = 'rgba(10,12,16,0.78)';
+            const tw = ctx.measureText(lbl).width + 10;
+            ctx.fillRect(sx - tw / 2, sy + rad + 4, tw, 18);
+            ctx.fillStyle = active ? '#fde68a' : '#94a3b8';
+            ctx.fillText(lbl, sx, sy + rad + 13);
+          }
         }
         ctx.restore();
       }
@@ -1291,15 +1361,39 @@
     canvas.addEventListener('wheel', (e) => {
       e.preventDefault();
       const rect = canvas.getBoundingClientRect();
-      const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
-      const [wx, wy] = screenToWorld(sx, sy);
-      const factor = e.deltaY < 0 ? 1.18 : 0.85;
-      camScale = Math.max(0.03, Math.min(0.45, camScale * factor));
-      const [nx, ny] = screenToWorld(sx, sy);
-      camX += wx - nx;
-      camY += wy - ny;
-      drawTree();
+      zoomBy(e.deltaY < 0 ? 1.2 : 0.83, e.clientX - rect.left, e.clientY - rect.top);
     }, { passive: false });
+    // Touch drag & pinch-to-zoom for mobile/trackpad
+    let lastTouchDist = 0;
+    canvas.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 1) {
+        dragging = true;
+        dragStartX = e.touches[0].clientX; dragStartY = e.touches[0].clientY;
+        camStartX = camX; camStartY = camY;
+      } else if (e.touches.length === 2) {
+        dragging = false;
+        lastTouchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+      }
+    }, { passive: true });
+    canvas.addEventListener('touchmove', (e) => {
+      if (e.touches.length === 1 && dragging) {
+        e.preventDefault();
+        camX = camStartX - (e.touches[0].clientX - dragStartX) / camScale;
+        camY = camStartY - (e.touches[0].clientY - dragStartY) / camScale;
+        drawTree();
+      } else if (e.touches.length === 2) {
+        e.preventDefault();
+        const dist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        if (lastTouchDist > 0) {
+          const rect = canvas.getBoundingClientRect();
+          const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+          const my = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+          zoomBy(dist / lastTouchDist, mx, my);
+        }
+        lastTouchDist = dist;
+      }
+    }, { passive: false });
+    canvas.addEventListener('touchend', () => { dragging = false; lastTouchDist = 0; });
     window.addEventListener('resize', resizeCanvas);
 
     // Initialize saved level
