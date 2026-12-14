@@ -26,24 +26,24 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
   // Inject floating button, drawer, and tooltip DOM
   const host = document.createElement('div');
   host.innerHTML = `
-    <button id="tree-fab" title="開啟天賦樹、當下技能輔助與裝備詞條速查">📌 拓荒速查 · Act 1 (${initAct1Pts}/${totalPts})</button>
+    <button id="tree-fab" title="開啟天賦樹、當下技能輔助與裝備詞條速查">◆ 拓荒法典 · Act 1 (${initAct1Pts}/${totalPts})</button>
     <aside id="tree-drawer" aria-label="拓荒天賦、技能與裝備速查面板">
       <div class="td-header">
-        <div class="td-title">📌 拓荒速查（天賦 · 技能 · 裝備）</div>
+        <div class="td-title">◆ 拓荒速查法典</div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
-          <button class="td-btn td-tree-only" id="td-zoom-in" title="放大天賦樹">🔍＋</button>
-          <button class="td-btn td-tree-only" id="td-zoom-out" title="縮小天賦樹">🔍－</button>
-          <button class="td-btn td-tree-only" id="td-focus" title="聚焦到目前章節進度">🎯 聚焦</button>
-          <button class="td-btn td-tree-only" id="td-reset" title="檢視整條路線">⊞ 全圖</button>
-          <button class="td-btn td-tree-only" id="td-labels" title="切換是否常駐顯示大點名稱">Aa 名稱</button>
-          <button class="td-btn" id="td-wide">⤢ 寬屏</button>
-          <button class="td-btn" id="td-close">✕ 關閉</button>
+          <button class="td-btn td-tree-only" id="td-zoom-in" title="放大天賦樹">＋ 放大</button>
+          <button class="td-btn td-tree-only" id="td-zoom-out" title="縮小天賦樹">－ 縮小</button>
+          <button class="td-btn td-tree-only" id="td-focus" title="聚焦到目前章節進度">聚焦</button>
+          <button class="td-btn td-tree-only" id="td-reset" title="檢視整條路線">全圖</button>
+          <button class="td-btn td-tree-only" id="td-labels" title="切換是否常駐顯示大點名稱">名稱</button>
+          <button class="td-btn" id="td-wide">寬屏</button>
+          <button class="td-btn" id="td-close">關閉</button>
         </div>
       </div>
       <div class="td-mode-tabs">
-        <button class="td-mode-btn active" data-mode="tree">🌳 天賦樹</button>
-        <button class="td-mode-btn" data-mode="skills">💎 技能與輔助</button>
-        <button class="td-mode-btn" data-mode="gear">🛡️ 裝備詞條</button>
+        <button class="td-mode-btn active" data-mode="tree">I. 天賦樹</button>
+        <button class="td-mode-btn" data-mode="skills">II. 技能與輔助</button>
+        <button class="td-mode-btn" data-mode="gear">III. 裝備詞條</button>
       </div>
       <div class="td-controls">
         <button class="td-btn td-act active" data-act="1">Act 1 (T1)</button>
@@ -207,7 +207,7 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
     const data = ACT_SKILLS[curAct] || ACT_SKILLS[5];
     if (!data) return;
     skillsPane.innerHTML =
-      `<div class="td-spirit-bar">⚡ ${data.spirit}</div>` +
+      `<div class="td-spirit-bar">◆ ${data.spirit}</div>` +
       `<div class="td-prio-legend"><strong>輔助插孔順位（由左到右重要性遞減）：</strong> <span class="td-gem core">①② 基礎 2 孔必插</span> <span class="td-gem extra">③ 低階工匠石</span> <span class="td-gem extra">④ 高階工匠石</span> <span class="td-gem extra">⑤ 完美工匠石</span></div>` +
       data.items.map(it => `
         <div class="td-skill-card">
@@ -225,7 +225,7 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
     const data = ACT_GEAR[curAct] || ACT_GEAR[5];
     if (!data) return;
     gearPane.innerHTML =
-      `<div class="td-spirit-bar">🛡️ ${data.summary}</div>` +
+      `<div class="td-spirit-bar">◆ ${data.summary}</div>` +
       `<div class="td-regex-box"><code>${data.regex}</code><button class="td-btn" id="td-copy-regex">複製商店 Regex</button></div>` +
       data.slots.map(s => `
         <div class="td-skill-card">
@@ -246,7 +246,7 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
     if (act) { curAct = act; localStorage.setItem('poe2_comp_act_' + buildId, String(act)); }
     ptsSlider.value = curMaxStep;
     ptsLabel.textContent = `${curMaxStep} / ${totalPts} 點`;
-    fab.textContent = `📌 拓荒速查 · Act ${curAct} (${curMaxStep}/${totalPts})`;
+    fab.textContent = `◆ 拓荒法典 · Act ${curAct} (${curMaxStep}/${totalPts})`;
     actBtns.forEach(b => b.classList.toggle('active', Number(b.dataset.act) === curAct));
     chipsBox.querySelectorAll('.td-chip').forEach(ch => ch.classList.toggle('lit', Number(ch.dataset.step) <= curMaxStep));
     if (drawerMode === 'skills') renderSkills();

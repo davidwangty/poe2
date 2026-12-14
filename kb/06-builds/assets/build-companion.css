@@ -1,3 +1,5 @@
+@import url('./poe2-theme.css');
+
 /* Shared PoE2 1.0 Build Companion Drawer (Passive Tree + Priority Skills + Act Gear Affixes) */
 :root {
   --comp-accent: #fb923c;
