@@ -18,7 +18,9 @@
    - [毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1.0 1 級到異界完整攻略](06-builds/poisonburst-arrow-pathfinder-1.0.md)
    - [流派筆記與 PoB2 匯入教學](06-builds/README.md)
    - [1.0 熱門職業／昇華統計 (poe.ninja)](06-builds/meta-conquerors-of-wraeclast.md)
-7. **國際服交易與經濟行情**
+7. **國際服交易、插件與經濟行情**
+   - [PoE2 1.0 國際服繁中必備插件與工具懶人包](07-economy/plugins-and-tools-1.0.md)（遊戲內查價 ＋ 市集中文化）
+   - [PoE2 1.0 國際服市集交易與非同步直購完整指南](07-economy/trade-guide-1.0.md)
    - [國際服繁中玩家交易與查價完全指南](07-economy/international-trade-guide.md)
    - [Conquerors of Wraeclast 最新物價表](07-economy/prices-conquerors-of-wraeclast.md)
 8. **繁中 ↔ 英文雙語對照表（自動同步）**

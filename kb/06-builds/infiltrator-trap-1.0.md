@@ -51,7 +51,7 @@
 
 | 技能（繁中 / English） | 取得方式 · 需求等級 | 精魂 / 魔力 | 實戰用法 |
 | --- | --- | --- | --- |
-| **破片陷阱 (Shrapnel Trap)** | **陷阱武器自帶**（Lv 1 即有） | 0 魔力 · 冷卻 3 秒 · 4 次 | 每次擊中施加 3–5 層穿刺。全程使用的疊穿刺技能。 |
+| **破片陷阱 (Shrapnel Trap)** | **陷阱武器自帶**（Lv 1 即有） | 0 魔力 · 冷卻 3 秒 · 4 次 | 每次擊中施加 3–5 層穿刺。全程使用的疊穿刺技能。**開孔方式：**武器自帶技能隨武器上的技能等級自動增加（預設 2 孔、Lv 10 → 3 孔、Lv 15 → 4 孔、Lv 20 → 5 孔），也可直接用工匠石點「陷阱武器本身」開孔（拓荒常換武器不建議砸在過渡武上）。 |
 | **急凍陷阱 (Freezing Trap)** | 技能寶石 Lv 1 · 城鎮 NPC | 7–47 魔力 · 冷卻 6 秒 · 2 次 | 物理全轉冰冷、300% 更多冰凍累積，擊中時額外抽取穿刺。Act 1–3 主力。 |
 | **震盪陷阱 (Concussive Trap)** | 技能寶石 Lv 3（角色 Lv 6）· 鐵鏽之王 | 11–57 魔力 · 冷卻 6 秒 · 3 次 | 擊中冰凍敵人時消耗冰凍造成冰爆。**首次冰凍前留 3 發**連續碎冰（惡魔貓）。 |
 | **寒霜爆 (Frost Bomb)** | 技能寶石 Lv 1 · 皆伐補給箱（元素頁籤） | 9–99 魔力 | 施加曝曬降抗。**寶石等級要跟上區域等級**，否則對高等怪無效（Conquest Capped）。 |
@@ -81,7 +81,7 @@
 - **工匠石：** 第一顆給 `急凍陷阱` 開第 3 孔。
 
 - **急凍陷阱 (Freezing Trap)：** `霜咬 I (Ice Bite I)` + `元素武裝 I (Elemental Armament I)` → 第 3 孔 `重新佈署 I (Rearm I)`；Act 2 解鎖 T2 後換上 `冰凍 (Freeze)`
-- **震盪陷阱 (Concussive Trap)：** `集中範圍 (Concentrated Area)` + `元素武裝 I (Elemental Armament I)`
+- **震盪陷阱 (Concussive Trap)：** `集中範圍 (Concentrated Area)`（清怪可換 `增幅光環 I (Magnified Area I)`）+ `元素武裝 I (Elemental Armament I)` → 第 3 孔補 `重新佈署 I (Rearm I)`（平常別串會砍元素傷的 `野性殘暴`，`連鎖反應` 也只在離開潛行打王時才用）
 - **破片陷阱 (Shrapnel Trap)：** `野性殘暴 I (Brutality I)` + `重新佈署 I (Rearm I)`（野性殘暴 I 讓元素傷害減半，只放在純物理的破片陷阱上）
 - **寒霜爆 (Frost Bomb)：** Act 2 解鎖 T2 後串 `強力曝曬 (Potent Exposure)`
 - **暗影斗篷 (Shroud)：** `隱藏 (Conceal)`（獵場樹靈祭祀取得）
@@ -94,7 +94,7 @@ Act 2 拿第 1 昇華 `專業規劃`，Act 3 拿第 2 昇華 `目標：帝王試
 - **飛鏢陷阱 (Dart Traps)：** `連鎖 I (Chain I)` + `多重射擊 I (Multishot I)`；解鎖 T3 後加 `割除 (Excision)`
 - **破片陷阱 (Shrapnel Trap)：** `野性殘暴 I (Brutality I)` + `重新佈署 I (Rearm I)` + `冷卻時間恢復 I (Cooldown Recovery I)`
 - **急凍陷阱 (Freezing Trap)：** `冰凍 (Freeze)` + `霜咬 I (Ice Bite I)` + `深度冰凍 (Deep Freeze)`
-- **震盪陷阱 (Concussive Trap)：** `集中範圍 (Concentrated Area)` + `元素武裝 I (Elemental Armament I)`；只在潛行引爆打王時，才考慮把一孔換成 `連鎖反應 (Chain Reaction)`（離開潛行依序觸發才有加成）
+- **震盪陷阱 (Concussive Trap)：** `集中範圍 (Concentrated Area)`（清圖用 `增幅光環 II`）+ `元素武裝 I (Elemental Armament I)` + `重新佈署 I (Rearm I)` + `冷卻時間恢復 I (Cooldown Recovery I)`；只在潛行引爆打王時，才考慮把一孔換成 `連鎖反應 (Chain Reaction)`（離開潛行依序觸發才有加成，平常丟會 -25% 傷害）
 - **精魂 60–90：** `冰霜之捷` + `風魔舞者 (Wind Dancer)` + `鬼魂之舞 (Ghost Dance)`
 
 ### 階段 3：Act 5–6 與異界初期（Lv 52+）集束陷阱＋靈體穿刺
@@ -104,7 +104,7 @@ Lv 52 取得 `集束陷阱 (Cluster Trap)`，第 3 昇華點 `目標：馬雷葛
   1. 集束陷阱串 `效率 II (Efficiency II)`（T4）
   2. 天賦路線外可選 `深度恍惚 (Deep Trance)`（成本效率 +15%）或 `靈魂經脈 (The Soul Meridian)`（魔力成本效率 +10%）
   3. 魔力不夠時先用 `破片陷阱` 清圖（0 魔力），集束陷阱只用在稀有怪與頭目（PoE Source）。
-- **工匠石優先順序：** 破片陷阱 → 集束陷阱。
+- **工匠石優先順序：** `集束陷阱` → 終局高階陷阱武器（`破片陷阱` 是武器自帶技能，前期靠換高等武器自動開到 3–4 孔，工匠石直接點在畢業／長期用的陷阱武器上再升孔）。
 
 ### 階段 4：異界終局配置
 
