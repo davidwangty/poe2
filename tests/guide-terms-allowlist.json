@@ -1,0 +1,15 @@
+{
+  "_doc": "English terms that may appear as `繁中 (English)` in guides but are NOT item/gem/notable names (mechanics, UI, slots, section titles). Only add a term after confirming the in-game wording on PoE2DB. Gem / support / notable / unique names must NEVER be added here — fix the guide instead.",
+  "terms": [
+    "Spectral Impale", "Impale", "Neurotoxin", "Runic Ward", "Hazard", "Hazards", "Trap", "Traps", "Dagger", "Daggers",
+    "Occult", "Elemental", "Rearm", "Stealth", "Ambush", "Darkness", "Detonator", "Exposure", "Withered", "Onslaught",
+    "Spirit", "Total Spirit", "Presence AoE", "Allies in your Presence", "Physical", "Chaos", "Magnitude", "Magnitude of Poison",
+    "Increased Chaos Damage", "AoE", "Mana", "Movement Speed", "Unaffected by Slows", "Bonded", "Runes", "Idols",
+    "Attack", "Conquest Capped", "PoE Source", "Raiddex", "Maxroll", "Mobalytics", "Goratha", "poe-vault", "Gamerch", "Ludens",
+    "Str", "Dex", "Int", "Strength", "Dexterity", "Intelligence",
+    "Sceptre", "Sceptres", "Wand", "Bow", "Quiver", "Shield", "Crest Shields", "Body Armour", "Body", "Helmet", "Amulet", "Boots", "Belt", "Rings",
+    "Passive Tree", "Must-Have Notables", "Anoint", "Instant Buyout", "Custom Loot Filters", "FAQ", "Boss Rotation", "Level Comparator",
+    "Weapon Set Passives", "Salvage Bench", "Disenchant", "Semi-Strict", "Strict", "Very-Strict", "The Hooded One",
+    "Infiltrator Trap", "Infernalist Minion Army", "Poisonburst Arrow Pathfinder", "Shaman Spirit Minion Army", "Shaman Spirit Minion"
+  ]
+}

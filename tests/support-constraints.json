@@ -1,0 +1,35 @@
+{
+  "_doc": "Support / skill mechanic constraints verified against PoE2DB 1.0 gem text (see kb/04-mechanics/support-constraints-1.0.md). Used by tests/validate-guides.mjs. Add a rule here whenever a support has a hidden precondition or a downside.",
+  "rules": [
+    {
+      "id": "calculated-traps-needs-detonator",
+      "support": { "zh": "精心設陷", "en": "Calculated Traps" },
+      "requiresGuideMention": ["引爆 (Detonate)"],
+      "requiresSameActCompanionSkill": "引爆",
+      "reason": "精心設陷 (Calculated Traps)：被輔助的陷阱「不會被敵人觸發」，只能被引爆器引爆。沒有 引爆 (Detonate) 時陷阱永遠不會爆。"
+    },
+    {
+      "id": "chain-reaction-needs-stealth",
+      "support": { "zh": "連鎖反應", "en": "Chain Reaction" },
+      "requiresContext": "潛行|破隱|Stealth|引爆",
+      "reason": "連鎖反應 (Chain Reaction)：先 25% 更少陷阱傷害，只有「離開潛行時依序觸發」才每個 +10% 更多傷害；一般跑圖是純扣傷。同一列/同一技能必須寫明潛行用法。"
+    },
+    {
+      "id": "impale-support-blocks-extraction",
+      "support": { "zh": "穿刺", "en": "Impale" },
+      "forbiddenOnSkills": ["飛鏢陷阱", "Dart Traps", "急凍陷阱", "Freezing Trap", "活體閃電"],
+      "reason": "穿刺 (Impale) 輔助：被輔助技能「無法抽取穿刺」。不可插在負責抽取的技能（飛鏢陷阱、急凍陷阱）上。"
+    },
+    {
+      "id": "multitrap-costs-cooldown",
+      "support": { "zh": "多重陷阱", "en": "Multitrap" },
+      "requiresContext": "冷卻|次數|更少|-30%|30%",
+      "severity": "warn",
+      "reason": "多重陷阱 (Multitrap)：多丟 1 個陷阱但 30% 更少傷害，且每個陷阱都消耗 1 次冷卻使用次數。請寫明代價。"
+    }
+  ],
+  "skillFacts": [
+    { "zh": "集束陷阱", "en": "Cluster Trap", "mustMention": "魔力|Mana|耗魔", "reason": "集束陷阱每次 60–107 魔力、冷卻 8 秒，攻略必須寫出耗魔與解法。" },
+    { "zh": "破片陷阱", "en": "Shrapnel Trap", "forbidPattern": "破片陷阱[^|\\n]{0,40}技能寶石 Lv ?\\d", "reason": "破片陷阱是陷阱武器自帶技能（Lv 1 即有），不是技能寶石。" }
+  ]
+}

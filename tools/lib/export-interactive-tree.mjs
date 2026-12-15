@@ -1,13 +1,19 @@
-// Export pure Traditional Chinese interactive passive tree JS data for ALL 4 PoE2 1.0 builds
+// Export pure Traditional Chinese interactive passive tree JS data for every build in build-specs.mjs
+// Run: node tools/lib/export-interactive-tree.mjs [slug]   (prefer: node tools/cli.mjs regen-trees [slug])
 // using real GGG 1.0 coordinates and curved arcs.
 import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
+import { BUILDS } from './build-specs.mjs';
+import { isUnallocatableMastery, weightedPathFromSet } from './tree-route.mjs';
+
+const onlySlug = process.argv[2];
 
 const graph = readJson(path.join(DATA, 'tree', 'graph.json'));
 const notables = readJson(path.join(DATA, 'tree', 'notables.json'));
 const keystones = fs.existsSync(path.join(DATA, 'tree', 'keystones.json')) ? readJson(path.join(DATA, 'tree', 'keystones.json')) : [];
 const arcs = fs.existsSync(path.join(DATA, 'tree', 'arcs.json')) ? readJson(path.join(DATA, 'tree', 'arcs.json')) : {};
+const classOverrides = fs.existsSync(path.join(DATA, 'tree', 'class-overrides.json')) ? readJson(path.join(DATA, 'tree', 'class-overrides.json')) : {};
 const rawStatMap = new Map([...notables, ...keystones].map((x) => [x.name.toLowerCase(), x.stats || []]));
 const tradeStats = fs.existsSync(path.join(DATA, 'dict', 'trade-stats.json')) ? readJson(path.join(DATA, 'dict', 'trade-stats.json')) : [];
 const allocZhName = new Map();
@@ -102,86 +108,6 @@ function translateSmall(name) {
   return { zhName: zh, zhStats: [`過路小點：${zh}`] };
 }
 
-const BUILDS = [
-  {
-    slug: 'infernalist',
-    globalVar: 'INFERNALIST_TREE_DATA',
-    className: 'Witch',
-    startZh: '女巫起點',
-    targets: [
-      { name: 'Deadly Swarm', zhName: '致命蜂群', zhStats: ['召喚物增加 15% 傷害', '暴擊後召喚物 +20% 移速（出門直衝召喚傷害！）'], stage: 1, act: 1 },
-      { name: 'Emboldening Lead', zhName: '鼓舞領袖', zhStats: ['近期擊中敵人時召喚物 +30% 傷害（放烈焰之牆就常駐觸發！）'], stage: 1, act: 1 },
-      { name: 'Relentless Fallen', zhName: '無情亡者', zhStats: ['召喚物 +20% 移速、+8% 攻速與施法速度', '自身 +3% 移動速度（前期刷圖手感起飛！）'], stage: 1, act: 1 },
-      { name: 'Restless Dead', zhName: '不息亡靈', zhStats: ['召喚物復甦速度加快 25%'], stage: 1, act: 2 },
-      { name: 'Growing Swarm', zhName: '人海戰術', zhStats: ['召喚物範圍 +20%、冷卻恢復 +20%（縱火者炸彈清圖質變！）'], stage: 2, act: 2 },
-      { name: 'Comradery', zhName: '並肩作戰', zhStats: ['召喚物增加 30% 傷害', '自身增加 30% 傷害'], stage: 2, act: 2 },
-      { name: 'Vile Mending', zhName: '惡毒療癒', zhStats: ['召喚物 +20% 生命、每秒回 3% 血、+13% 混抗'], stage: 2, act: 3 },
-      { name: 'Crystalline Flesh', zhName: '結晶血肉', zhStats: ['召喚物 +20% 全部元素抗性', '召喚物 +5% 最大元素抗性上限（防小弟暴斃神點！）'], stage: 2, act: 3 },
-      { name: 'Pure Energy', zhName: '純粹能量', zhStats: ['增加 30% 最大能量護盾、+10 智慧（Act 4 開冷酷之宴後補防禦！）'], stage: 3, act: 4 },
-      { name: 'Left Hand of Darkness', zhName: '黑暗左手', zhStats: ['召喚物額外 20% 物理減傷、+23% 混沌抗性'], stage: 3, act: 4 },
-      { name: 'Expendable Army', zhName: '消耗軍團', zhStats: ['暫時召喚物上限 +2（憤怒狂靈爆發）、持續 +20%'], stage: 3, act: 5 },
-      { name: 'Lord of Horrors', zhName: '恐懼領主', zhStats: ['召喚物精魂保留效用 +12%（同等精魂多招縱火者！）'], stage: 3, act: 5 },
-    ],
-  },
-  {
-    slug: 'infiltrator',
-    globalVar: 'INFILTRATOR_TREE_DATA',
-    className: 'Shadow',
-    startZh: '暗影刺客起點',
-    targets: [
-      { name: 'Flow Like Water', zhName: '靈巧雙手', zhStats: ['暗影內圈專屬替換：技能速度 +8%、敏捷與智慧 +5'], stage: 1, act: 1 },
-      { name: 'Crashing Wave', zhName: '恐懼癱瘓', zhStats: ['暗影內圈專屬替換：癱瘓累積 +20%（含冰凍與釘身）', '癱瘓敵人施加威嚇（承受 10% 更多攻擊傷）'], stage: 1, act: 1 },
-      { name: 'Vile Wounds', zhName: '惡毒傷口', zhStats: ['對冰緩／冰凍／釘身／中毒敵人 +33% 擊中傷害（絕配急凍陷阱！）'], stage: 1, act: 1 },
-      { name: 'Catalytic Trigger', zhName: '催化觸發', zhStats: ['擊殺帶異常敵人回滿陷阱冷卻（Act 2 冰凍碎冰刷圖不斷招！）'], stage: 1, act: 2 },
-      { name: 'Engineering Enigma', zhName: '工程謎團', zhStats: ['陷阱技能 +1 次冷卻使用次數（搭 1 昇華直接 +2 次！）'], stage: 1, act: 2 },
-      { name: 'Specialty Sapper', zhName: '特種工兵', zhStats: ['額外消耗一次冰凍（放大急凍＋震盪核爆！）', '陷阱 +10% 重新裝填機率'], stage: 2, act: 2 },
-      { name: 'Subterfuge Mask', zhName: '詭計面具', zhStats: ['頭盔每 1 點能量護盾賦予 +2 閃避值（EV/ES 雙防起飛！）'], stage: 2, act: 2 },
-      { name: 'Lasting Anguish', zhName: '持久劇痛', zhStats: ['+25% 機率額外抽取 1 層穿刺（剛好對齊 Act 3 第 2 昇華飛鏢陷阱！）'], stage: 2, act: 3 },
-      { name: 'Careful Planning', zhName: '謹慎規劃', zhStats: ['技能速度 +5%', '冷卻時間恢復率 +15%'], stage: 2, act: 3 },
-      { name: 'Spectral Ward', zhName: '幽靈結界', zhStats: ['胸甲閃避值轉換為額外最大能量護盾（搭鬼魂之舞超硬！）'], stage: 2, act: 3 },
-      { name: 'Mechanical Genius', zhName: '機械天才', zhStats: ['觸發陷阱大幅提高生命與魔力回復速率'], stage: 2, act: 4 },
-      { name: "Torturer's Thrill", zhName: '拷問快感', zhStats: ['近期每抽取 1 次穿刺 +4% 穿刺幅度（對齊第 3 昇華靈體穿刺！）'], stage: 3, act: 4 },
-      { name: 'Devastating Devices', zhName: '毀滅裝置', zhStats: ['破隱觸發陷阱享最高 +40% 重新裝填機率'], stage: 3, act: 5 },
-      { name: 'Clever Construction', zhName: '巧妙構造', zhStats: ['全部陷阱技能 +1 等級、+1 陷阱上限'], stage: 3, act: 5 },
-      { name: 'Vivisection', zhName: '活體解剖', zhStats: ['目標最大穿刺上限 +5（單體秒王天花板！）'], stage: 3, act: 5 },
-    ],
-  },
-  {
-    slug: 'pathfinder',
-    globalVar: 'PATHFINDER_TREE_DATA',
-    className: 'Ranger',
-    startZh: '遊俠起點',
-    targets: [
-      { name: 'Crippling Toxins', zhName: '致殘毒素', zhStats: ['+25% 中毒幅度', '對中毒敵人 25% 機率造成癱瘓'], stage: 1, act: 1 },
-      { name: 'Low Tolerance', zhName: '低耐受度', zhStats: ['對未中毒目標 +60% 中毒幅度（一箭秒殺整群小怪！）'], stage: 1, act: 1 },
-      { name: 'Leeching Toxins', zhName: '汲取毒素', zhStats: ['+30% 中毒幅度', '擊殺中毒敵人回復 3% 最大生命（推圖神續航）'], stage: 1, act: 2 },
-      { name: 'Lasting Toxins', zhName: '持久毒素', zhStats: ['+10% 技能持續時間', '+40% 中毒持續時間（抵銷昇華減時）'], stage: 2, act: 2 },
-      { name: 'Building Toxins', zhName: '疊加劇毒', zhStats: ['目標最大中毒層數 +1（-20% 持續時間）'], stage: 2, act: 3 },
-      { name: 'Stacking Toxins', zhName: '堆疊劇毒', zhStats: ['目標最大中毒層數 +1（打王疊滿 6–8 層核心！）'], stage: 2, act: 3 },
-      { name: 'Escalating Toxins', zhName: '遞增劇毒', zhStats: ['近期每施加一次中毒 +10% 持續時間（最高 +100%！）'], stage: 3, act: 4 },
-      { name: "Viridi's Boon", zhName: '維里迪之賜', zhStats: ['喝藥獲得猛攻 (Onslaught)', '喝生命藥劑移除自身中毒'], stage: 3, act: 4 },
-      { name: 'Toxic Sludge', zhName: '劇毒污泥', zhStats: ['對被緩速敵人的中毒持續時間 +40%（絕配藤蔓箭矢）'], stage: 3, act: 5 },
-    ],
-  },
-  {
-    slug: 'shaman',
-    globalVar: 'SHAMAN_TREE_DATA',
-    className: 'Druid',
-    startZh: '德魯伊起點',
-    targets: [
-      { name: 'Profane Commander', zhName: '褻瀆指揮官', zhStats: ['存在範圍 +30%', '最大精魂 +4%（起步直接多精魂！）'], stage: 1, act: 1 },
-      { name: 'Lord of Horrors', zhName: '恐懼領主', zhStats: ['召喚物精魂保留效用 +12%（直接多招召喚物！）'], stage: 1, act: 1 },
-      { name: 'Growing Swarm', zhName: '人海戰術', zhStats: ['召喚物範圍 +20%、冷卻恢復 +20%（清圖範圍質變！）'], stage: 1, act: 2 },
-      { name: 'Expendable Army', zhName: '消耗軍團', zhStats: ['暫時召喚物上限 +2、持續時間 +20%（狂靈爆發！）'], stage: 2, act: 2 },
-      { name: 'Holy Protector', zhName: '神聖守護者', zhStats: ['召喚物 +25% 最大生命', '自身 +10% 格擋機率（Act 3 補小弟與自身坦度！）'], stage: 2, act: 3 },
-      { name: 'Silent Guardian', zhName: '沉默守衛', zhStats: ['召喚物 +20% 全部元素抗性'], stage: 2, act: 3 },
-      { name: 'Vile Mending', zhName: '惡毒療癒', zhStats: ['召喚物 +20% 生命、每秒回 3% 血、+13% 混抗'], stage: 2, act: 4 },
-      { name: 'Left Hand of Darkness', zhName: '黑暗左手', zhStats: ['召喚物額外 20% 物理減傷、+23% 混沌抗性'], stage: 3, act: 4 },
-      { name: 'Fleshcrafting', zhName: '血肉塑形', zhStats: ['召喚物 +15% 生命轉額外 ES、自身 4% 生命轉 ES'], stage: 3, act: 5 },
-      { name: 'Restless Dead', zhName: '不息亡靈', zhStats: ['召喚物復甦速度加快 25%'], stage: 3, act: 5 },
-    ],
-  },
-];
 
 const nameToIds = new Map();
 for (const [id, n] of Object.entries(graph)) {
@@ -191,36 +117,16 @@ for (const [id, n] of Object.entries(graph)) {
   nameToIds.get(k).push(id);
 }
 
-const isUnallocatableMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
-
-function shortestPathFromSet(allocated, targetId) {
-  if (allocated.has(targetId)) return [targetId];
-  const prev = new Map();
-  const q = [];
-  for (const id of allocated) { prev.set(id, null); q.push(id); }
-  let head = 0;
-  while (head < q.length) {
-    const cur = q[head++];
-    for (const nb of graph[cur]?.e ?? []) {
-      if (prev.has(nb) || isUnallocatableMastery(graph[nb])) continue;
-      prev.set(nb, cur);
-      if (nb === targetId) {
-        const res = [];
-        let p = targetId;
-        while (p !== null) { res.push(p); p = prev.get(p); }
-        return res.reverse();
-      }
-      q.push(nb);
-    }
-  }
-  return null;
-}
-
-for (const cfg of BUILDS) {
+for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
   const startId = findStartId(cfg.className);
+  const ovMap = classOverrides[cfg.className] || {};
   const s = graph[startId];
   const resolved = cfg.targets.map((t, i) => {
-    const ids = (nameToIds.get(t.name.toLowerCase()) || []).slice();
+    const wantLow = t.name.toLowerCase();
+    const ids = (nameToIds.get(wantLow) || []).slice();
+    for (const [ovNodeId, ov] of Object.entries(ovMap)) {
+      if ((ov?.name || '').toLowerCase() === wantLow && !ids.includes(ovNodeId)) ids.push(ovNodeId);
+    }
     if (!ids.length) { console.warn(`  ⚠ [${cfg.slug}] notable not found: ${t.name}`); return null; }
     ids.sort((a, b) => Math.hypot(graph[a].x - s.x, graph[a].y - s.y) - Math.hypot(graph[b].x - s.x, graph[b].y - s.y));
     return { ...t, id: ids[0], order: i + 1 };
@@ -232,7 +138,7 @@ for (const cfg of BUILDS) {
   const seenEdges = new Set();
 
   for (const t of resolved) {
-    const p = shortestPathFromSet(allocated, t.id);
+    const p = weightedPathFromSet(graph, allocated, t.id, cfg.synergyRe, ovMap);
     if (!p) continue;
     for (let i = 0; i < p.length; i++) {
       const id = p[i];
@@ -268,10 +174,13 @@ for (const cfg of BUILDS) {
     if (n.x >= minX && n.x <= maxX && n.y >= minY && n.y <= maxY) {
       bgSet.add(id);
       if (!allocated.has(id)) {
-        const key = (n.n || '').toLowerCase();
-        const zhN = allocZhName.get(key) || (n.k === 0 ? translateSmall(n.n).zhName : n.n || '天賦節點');
-        const st = n.k > 0 ? (rawStatMap.get(key) || []) : translateSmall(n.n).zhStats;
-        bgNodes.push({ id, x: Math.round(n.x), y: Math.round(n.y), k: n.k, n: zhN, s: st });
+        const ov = ovMap[id];
+        const effName = ov?.name || n.n || '';
+        const key = effName.toLowerCase();
+        const isNot = ov ? ov.isNotable : n.k > 0;
+        const zhN = allocZhName.get(key) || (!isNot ? translateSmall(effName).zhName : effName || '天賦節點');
+        const st = ov?.stats?.length ? ov.stats : (n.k > 0 ? (rawStatMap.get(key) || []) : translateSmall(effName).zhStats);
+        bgNodes.push({ id, x: Math.round(n.x), y: Math.round(n.y), k: isNot ? 1 : n.k, n: zhN, s: st });
       }
     }
   }
@@ -293,11 +202,12 @@ for (const cfg of BUILDS) {
     if (a.id === startId) {
       return { id: a.id, x: Math.round(n.x), y: Math.round(n.y), k: 3, n: cfg.startZh, s: SMALL_MAP[n.n?.toUpperCase()]?.zhStats || ['職業起始節點'], st: 0, act: 1, step: 0, ord: 0 };
     }
-    const sm = translateSmall(n.n);
+    const ov = ovMap[a.id];
+    const sm = translateSmall(ov?.name || n.n);
     return {
-      id: a.id, x: Math.round(n.x), y: Math.round(n.y), k: n.k,
+      id: a.id, x: Math.round(n.x), y: Math.round(n.y), k: ov ? (ov.isNotable ? 1 : 0) : n.k,
       n: t?.zhName || sm.zhName,
-      s: t?.zhStats || sm.zhStats,
+      s: t?.zhStats || (ov?.stats?.length ? ov.stats : sm.zhStats),
       st: a.stage, act: a.act, step: a.step, ord: t?.order || 0,
     };
   });

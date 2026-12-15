@@ -170,14 +170,14 @@
         <span class="badge green">國際服 + 繁體中文雙語</span>
       </div>
       <h1>暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)</h1>
-      <p class="subtitle">1 級到異界 T15+ 完整互動攻略（已與 Mobalytics 主流 1.0 陷阱攻略 Redviles / Allie 與 PoE2DB 標籤／輔助階級核對）：急凍震盪開荒 → 迷宮自動飛鏢連鎖清屏 → 馬雷葛蘿靈體穿刺混沌爆破秒王</p>
+      <p class="subtitle">1 級到異界完整互動攻略：前期冰凍＋碎冰推圖 → Act 3 飛鏢陷阱自動抽穿刺＋潛行引爆打王 → 馬雷葛蘿靈體穿刺混沌爆炸。研究來源：Conquest Capped、Goratha/Maxroll（經 PoE Source）、poe-vault、Raiddex、惡魔貓、Gamerch、Ludens，並逐條對照 PoE2DB 1.0 原文（<a href="research/infiltrator-sources.md" style="color:var(--gold);">來源與差異表</a>）。</p>
     </header>
 
     <nav class="toc">
       <a href="#core">1. 核心機制與避坑</a>
       <a href="#ascendancy">2. 昇華路線 (8點)</a>
       <a href="#gems">3. 全寶石取得總表</a>
-      <a href="#stages">4. 1–100 分階段連線</a>
+      <a href="#stages">4. 分階段連線</a>
       <a href="#tree">5. 官方天賦樹圖</a>
       <a href="#gear">6. 裝備與國際服查價</a>
       <a href="#filter">7. 專屬篩選器</a>
@@ -186,132 +186,84 @@
     </nav>
 
     <section id="core">
-      <h2>一、為什麼選「潛伏者陷阱流」？核心機制與避坑</h2>
+      <h2>一、核心機制：這個流派怎麼打傷害？</h2>
       <div class="grid-2">
         <div class="card tip">
-          <div class="card-title">⚡ 1.0 版本兩階段神級爽感</div>
+          <div class="card-title">⚡ 三個一定要懂的規則</div>
           <ul>
-            <li><strong>Act 1–3 開荒無腦穩：</strong> <span class="gem cyan">急凍陷阱</span> 凍結控場 ＋ <span class="gem skill">震盪陷阱</span> 碎冰核爆，搭配 <span class="gem spirit">冰霜之捷</span> 滿地冰爆。</li>
-            <li><strong>Act 3–終局自動清屏：</strong> 昇華 <span class="gem skill">飛鏢陷阱</span> 隨每次陷阱引爆自動連射連鎖飛鏢；第 3 昇華 <span class="gem skill">馬雷葛蘿的工作坊</span> 將穿刺轉為<strong>靈體穿刺</strong>，抽取時觸發<strong>混沌範圍爆破＋神經毒素</strong>！</li>
-            <li><strong>超安全遠程＋三防：</strong> 遠距丟陷阱＋副手匕首隱身＋閃避／能量護盾／符文保護。</li>
+            <li><strong>陷阱與飛鏢陷阱都是「攻擊 (Attack)」技能</strong>，天賦上的攻擊傷害節點全部有效。</li>
+            <li><strong>施加穿刺的那一擊不能抽取穿刺：</strong> <span class="gem skill">破片陷阱</span> 每次擊中施加 3–5 層穿刺，靠 <span class="gem cyan">急凍陷阱</span>（Act 1–2）與昇華 <span class="gem skill">飛鏢陷阱</span>（Act 3 起）來抽取。</li>
+            <li><strong>飛鏢陷阱必定施加中毒，抽取「中毒敵人」的穿刺才會爆炸</strong>；第 3 昇華 <span class="gem skill">馬雷葛蘿的工作坊</span> 讓穿刺變成靈體穿刺，抽取時的混沌範圍傷害施加神經毒素。</li>
+            <li><strong>打王循環：</strong> <span class="gem skill">暗影斗篷</span> 進潛行 → 放陷阱（潛行中不會觸發）→ Lv 31 起按 <span class="gem skill">引爆 (Detonate)</span> 依放置順序觸發，潛行中引爆全部算伏擊。</li>
           </ul>
         </div>
         <div class="card warn">
-          <div class="card-title">⚠ 新手必避 3 大陷阱</div>
+          <div class="card-title">⚠ 新手必避 4 個坑</div>
           <ol>
-            <li><strong>主手必須拿「陷阱武器 (Traps)」：</strong> 1.0 專屬武器分類（如 <code>Clockwork Trap</code> / <code>Bladed Trap</code> / <code>Masterwork Trap</code>），優先找 <code>全部陷阱技能寶石等級 +#</code>。</li>
-            <li><strong>雙武器組一定要設自動切換：</strong> 武器組 I 裝陷阱武器、武器組 II 裝任意<strong>匕首 (Dagger)</strong>；按 <code>G</code> 把 <span class="gem skill">暗影斗篷 (Shroud)</span> 限定武器組 II、陷阱技能限定武器組 I，按鍵全自動秒切！</li>
-            <li><strong>飛鏢陷阱串「連鎖＋多重射擊」：</strong> 它負責自動抽穿刺與覆蓋全螢幕，不要只塞純單體輔助。</li>
+            <li><strong>主手必須拿陷阱武器 (Traps)：</strong> 武器自帶 <span class="gem skill">破片陷阱</span>。前期看物理點傷，之後找 <code>全部陷阱技能寶石等級 +#</code>。</li>
+            <li><strong>雙武器組自動切換：</strong> 武器組 I 陷阱武器、武器組 II 任意匕首；按 <code>G</code> 把 <span class="gem skill">暗影斗篷 (Shroud)</span> 限定武器組 II。潛行中斗篷冷卻不會轉，趕路記得主動破隱。</li>
+            <li><strong><span class="gem sup">精心設陷 (Calculated Traps)</span> 不能亂插：</strong> 陷阱不會被敵人觸發，只能被引爆器引爆；沒帶 <span class="gem skill">引爆</span> 陷阱永遠不會爆。</li>
+            <li><strong><span class="gem sup">連鎖反應 (Chain Reaction)</span> 只適合潛行打王：</strong> 先 25% 更少陷阱傷害，離開潛行依序觸發時每個陷阱才 +10%。</li>
           </ol>
         </div>
       </div>
     </section>
 
     <section id="ascendancy">
-      <h2>二、昇華天賦順序 (Infiltrator — 8 點完整路線)</h2>
+      <h2>二、昇華天賦順序 (Infiltrator — 8 點)</h2>
       <div class="grid-4">
         <div class="card">
           <div class="card-title">① 專業規劃 (Expert Planning)</div>
-          <p class="muted">Act 2 第 1 次昇華 (2點)</p>
-          <p>非瞬發冷卻技能 <strong>+1 次冷卻使用次數</strong>、<strong>+30% 冷卻時間恢復率</strong>。徹底解決陷阱冷卻空窗期！</p>
+          <p class="muted">Act 2 第 1 次昇華 (2 點)</p>
+          <p>有冷卻時間的非瞬發技能 <strong>+1 次冷卻使用次數</strong>、<strong>增加 30% 冷卻時間恢復率</strong>。Act 1–3 的急凍／震盪陷阱收益最大。</p>
         </div>
         <div class="card">
           <div class="card-title">② 目標：帝王試煉迷宮</div>
-          <p class="muted">Target: The Lord's Labyrinth (4點)</p>
-          <p>賦予 <span class="gem skill">飛鏢陷阱 (Dart Traps)</span>；每當你的危險／陷阱引爆時<strong>自動觸發飛鏢陷阱</strong>，清圖速度起飛！</p>
+          <p class="muted">Target: The Lord's Labyrinth (4 點 · Act 3)</p>
+          <p>賦予 <span class="gem skill">飛鏢陷阱 (Dart Traps)</span>：你的危險觸發時向十字方向發射會癱瘓 (Maim)、必定中毒的飛鏢，負責抽取穿刺。</p>
         </div>
         <div class="card">
           <div class="card-title">③ 目標：馬雷葛蘿的工作坊</div>
-          <p class="muted">Target: Maligaro's Workshop (6點)</p>
-          <p>施加的穿刺轉為<strong>靈體穿刺</strong>；抽取穿刺造成的<strong>混沌範圍傷害施加神經毒素</strong>，秒王核心成型！</p>
+          <p class="muted">Target: Maligaro's Workshop (6 點)</p>
+          <p>施加的穿刺變成<strong>靈體穿刺</strong>；抽取穿刺造成的<strong>混沌範圍傷害施加神經毒素</strong>。整個流派的傷害來源。</p>
         </div>
         <div class="card">
-          <div class="card-title">④ 目標：卡迪根的熔爐</div>
-          <p class="muted">Target: Cadigan's Forge (8點)</p>
-          <p>胸甲每 5 閃避/護甲 +1、每 5 ES +2 <strong>最大符文保護 (Runic Ward)</strong>，並免費送無保留符文技！（純攻可改選 <em>偷取視覺 Stolen Sight</em>）</p>
+          <div class="card-title">④ 偷取視覺 (Stolen Sight)</div>
+          <p class="muted">8 點 · 或 宏偉劫盜 (The Grand Heist)</p>
+          <p>被你致盲的敵人減少 30% 暴擊率；存在範圍內有被致盲的敵人時獲得偷取視覺。<em>宏偉劫盜</em>（伊澤洛的原型／卡迪根的巨作）適合集束陷阱打王 ⚠️待遊戲內驗證。<code>目標：卡迪根的熔爐</code> 為選用。</p>
         </div>
       </div>
+      <p class="muted">替代順序（破片流，Goratha／Conquest Capped）：迷宮 → 馬雷葛蘿 → 專業規劃，提早拿飛鏢陷阱。</p>
     </section>
 
     <section id="gems">
       <h2>三、全技能與精魂寶石取得來源、精魂與操作總表</h2>
-      <p class="muted">暗影刺客預設可直接刻印所有陷阱與匕首寶石；標註 <span class="gem skill">神秘學 Occult</span> 者請在刻印介面切換頁籤。</p>
+      <p class="muted">寶石等級＝未切割寶石等級，數值取自 PoE2DB 1.0。標註 <span class="gem skill">神秘學 Occult</span> 者請在刻印介面切換頁籤。</p>
       <table>
         <thead>
           <tr>
             <th>技能（繁中 / English）</th>
-            <th>刻印分類頁籤 / 取得</th>
-            <th>精魂 / 屬性注意</th>
-            <th>實戰操作與開啟方式</th>
+            <th>取得方式 · 需求等級</th>
+            <th>精魂 / 魔力</th>
+            <th>實戰用法</th>
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td><span class="gem skill">破片陷阱 (Shrapnel Trap)</span></td>
-            <td>陷阱 (Trap) · Lv 5+</td>
-            <td>0 精魂 · <strong>優先升滿</strong></td>
-            <td>核心打王與疊穿刺主力，瞬間疊滿 20+ 層靈體穿刺</td>
-          </tr>
-          <tr>
-            <td><span class="gem skill">集束陷阱 (Cluster Trap)</span></td>
-            <td>陷阱 (Trap) · Lv 11+ (約 Lv 52)</td>
-            <td>0 精魂 · <strong>優先升滿</strong></td>
-            <td>異界核心清圖引擎，連環引爆狂觸發自動飛鏢</td>
-          </tr>
-          <tr>
-            <td><span class="gem cyan">急凍陷阱 (Freezing Trap)</span></td>
-            <td>陷阱 (Trap) · Lv 1+</td>
-            <td>0 精魂 · 敏/智</td>
-            <td>Act 1–3 主力控場、後期打王安全凍結工具</td>
-          </tr>
-          <tr>
-            <td><span class="gem skill">震盪陷阱 (Concussive Trap)</span></td>
-            <td>陷阱 (Trap) · Lv 1+</td>
-            <td>0 精魂 · 劇情期升滿</td>
-            <td>Act 1–3 碎冰核爆主力，Lv 52 後可由集束陷阱接棒</td>
-          </tr>
-          <tr>
-            <td><span class="gem skill">飛鏢陷阱 (Dart Traps)</span></td>
-            <td><strong>第 2 昇華自動賦予</strong></td>
-            <td>0 精魂 · 自動觸發</td>
-            <td>不必放快捷列！直接串 <code>連鎖 + 多重射擊</code> 自動全屏抽穿刺</td>
-          </tr>
-          <tr>
-            <td><span class="gem skill">暗影斗篷 (Shroud)</span></td>
-            <td>匕首 (Dagger) · Lv 3+</td>
-            <td>0 精魂 · <strong>限定武器組 II (匕首)</strong></td>
-            <td>一鍵隱身躲王大招，順便觸發破隱重裝填紅利</td>
-          </tr>
-          <tr>
-            <td><span class="gem skill">絕望 (Despair)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · Lv 7+</td>
-            <td>0 精魂 · 可壓等省智慧</td>
-            <td>打頭目前丟一發大幅降低敵人混沌抗性</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">冰霜之捷 (Herald of Ice)</span></td>
-            <td>弓/匕首 · 精魂寶石 Lv 4+</td>
-            <td><strong>30 精魂</strong> · 敏/智</td>
-            <td>按 <code>G</code> 開啟常駐；開荒期碎冰連鎖清圖神技</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">風魔舞者 (Wind Dancer)</span></td>
-            <td>弓 · 精魂寶石 Lv 4+</td>
-            <td><strong>30 精魂</strong> · 敏捷</td>
-            <td>按 <code>G</code> 開啟常駐；疊層給巨量更多閃避＋被擊中自動擊退</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">鬼魂之舞 (Ghost Dance)</span></td>
-            <td>細杖 · 精魂寶石 Lv 8+</td>
-            <td><strong>30 精魂</strong> · 敏/智</td>
-            <td>按 <code>G</code> 開啟常駐；受擊自動依閃避值瞬間回復大量 ES</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">凋零光環 (Withering Presence)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · 精魂寶石 Lv 8+</td>
-            <td><strong>30 精魂</strong> · 智慧</td>
-            <td>終局取代冰霜之捷（或 120 精魂全開），自動疊凋零放大混沌爆破</td>
-          </tr>
+          <tr><td><span class="gem skill">破片陷阱 (Shrapnel Trap)</span></td><td><strong>陷阱武器自帶</strong>（Lv 1 即有）</td><td>0 魔力 · 冷卻 3 秒 · 4 次</td><td>每次擊中施加 3–5 層穿刺，全程使用</td></tr>
+          <tr><td><span class="gem cyan">急凍陷阱 (Freezing Trap)</span></td><td>技能寶石 Lv 1 · 城鎮 NPC</td><td>7–47 魔力 · 冷卻 6 秒 · 2 次</td><td>物理全轉冰冷、300% 更多冰凍累積，擊中時額外抽取穿刺。<strong>第一顆工匠石給它開第 3 孔</strong></td></tr>
+          <tr><td><span class="gem skill">震盪陷阱 (Concussive Trap)</span></td><td>技能寶石 Lv 3（角色 Lv 6）· 鐵鏽之王</td><td>11–57 魔力 · 冷卻 6 秒 · 3 次</td><td>擊中冰凍敵人時消耗冰凍造成冰爆；<strong>首次冰凍前留 3 發</strong></td></tr>
+          <tr><td><span class="gem cyan">寒霜爆 (Frost Bomb)</span></td><td>技能寶石 Lv 1 · 皆伐補給箱（元素頁籤）</td><td>9–99 魔力</td><td>施加曝曬降抗；<strong>寶石等級要跟上區域等級</strong>。Act 2 串 <code>強力曝曬 (Potent Exposure)</code></td></tr>
+          <tr><td><span class="gem cyan">冰凍印記 (Freezing Mark)</span></td><td>技能寶石 Lv 7（角色 Lv 22）</td><td>33–79 魔力</td><td>打王輔助冰凍</td></tr>
+          <tr><td><span class="gem skill">引爆 (Detonate)</span></td><td>技能寶石 Lv 9（角色 Lv 31）</td><td>9–19 魔力 · 無插槽</td><td>依順序觸發所有陷阱，潛行中使用全部算伏擊。<strong>Act 3 起打王必帶</strong></td></tr>
+          <tr><td><span class="gem skill">觸電陷阱 (Electrocution Trap)</span> / <span class="gem skill">空無陷阱 (Null Trap)</span></td><td>技能寶石 Lv 9（角色 Lv 31）／ Lv 11（角色 Lv 41）</td><td>25–64 / 25–53 魔力</td><td>選用：觸電陷阱提供閃電傷害給 <code>活體閃電 II</code>；空無陷阱提供黑暗</td></tr>
+          <tr><td><span class="gem skill">集束陷阱 (Cluster Trap)</span></td><td>技能寶石 Lv 13（角色 Lv 52）</td><td><strong>60–107 魔力</strong> · 冷卻 8 秒</td><td>本體與 15 顆小炸彈都施加穿刺；<strong>非常耗魔</strong>，串 <code>效率 II</code>，跑圖主力仍用破片陷阱</td></tr>
+          <tr><td><span class="gem skill">飛鏢陷阱 (Dart Traps)</span></td><td><strong>第 2 昇華賦予</strong></td><td>冷卻 0.3 秒 · 6 次</td><td>自動觸發，不用放快捷列。⚠️能否用工匠石加孔待遊戲內驗證</td></tr>
+          <tr><td><span class="gem skill">暗影斗篷 (Shroud)</span></td><td>開場取得 · 需要匕首</td><td>12–81 魔力 · 冷卻 9 秒</td><td>衝刺進潛行並致盲附近敵人；沒有剩餘次數且不在潛行中時，擊殺會重置冷卻。串 <code>隱藏 (Conceal)</code></td></tr>
+          <tr><td><span class="gem skill">絕望 (Despair)</span></td><td><strong>神秘學 (Occult)</strong> · 技能寶石 Lv 9（角色 Lv 31，57+ 智）</td><td>89–178 魔力</td><td>詛咒降混沌抗性；寶石等級決定可生效的怪物等級，要隨等級升級</td></tr>
+          <tr><td><span class="gem spirit">冰霜之捷 (Herald of Ice)</span> / <span class="gem spirit">碎屑回收 (Scrap Collector)</span></td><td>精魂寶石 Lv 4（角色 Lv 10）</td><td><strong>30 精魂</strong></td><td>第一個 30 精魂二選一：碎冰清圖，或撿 4 個碎片獲得額外一次陷阱使用</td></tr>
+          <tr><td><span class="gem spirit">風魔舞者 (Wind Dancer)</span></td><td>精魂寶石 Lv 4（角色 Lv 10）</td><td><strong>30 精魂</strong></td><td>疊層增加閃避值</td></tr>
+          <tr><td><span class="gem spirit">鬼魂之舞 (Ghost Dance)</span></td><td>精魂寶石 Lv 4（角色 Lv 10）</td><td><strong>30 精魂</strong></td><td>每 10–12 秒 1 層帷幕（最多 3 層），被擊中消耗 1 層後每秒依閃避值 2% 回復 ES</td></tr>
+          <tr><td><span class="gem spirit">凋零光環 (Withering Presence)</span></td><td><strong>神秘學 (Occult)</strong> · 精魂寶石 Lv 4（角色 Lv 10）</td><td><strong>30 精魂</strong></td><td>終局選用，凋零放大混沌傷害</td></tr>
         </tbody>
       </table>
     </section>
@@ -319,73 +271,86 @@
     <section id="stages">
       <h2>四、1 級到異界：分階段技能連線與實戰循環</h2>
       <div class="tabs">
-        <button class="tab-btn active" data-tab="st1">階段 1：Act 1–2 (Lv 1–28)</button>
-        <button class="tab-btn" data-tab="st2">階段 2：Act 3–5 (Lv 29–51)</button>
-        <button class="tab-btn" data-tab="st3">階段 3：Act 6 & 初期異界 (Lv 52–75)</button>
-        <button class="tab-btn" data-tab="st4">階段 4：異界終局 T1–T15+</button>
+        <button class="tab-btn active" data-tab="st1">階段 1：Act 1–2 (Lv 1–30)</button>
+        <button class="tab-btn" data-tab="st2">階段 2：Act 3–4 (Lv 31–51)</button>
+        <button class="tab-btn" data-tab="st3">階段 3：Act 5–6 & 初期異界 (Lv 52+)</button>
+        <button class="tab-btn" data-tab="st4">階段 4：異界終局</button>
       </div>
 
       <div id="st1" class="tab-panel active">
-        <h3>Act 1–2：急凍＋震盪碎冰核爆開荒（全 1 階輔助寶石）</h3>
-        <p class="muted">本階段僅列出「1 階未切割輔助寶石」就能直接刻出的輔助，且已避開同名輔助衝突：</p>
+        <h3>Act 1–2：冰凍＋碎冰推圖</h3>
+        <div class="card tip" style="margin-bottom:10px;">
+          <div class="card-title">實戰打法</div>
+          <p style="margin:0;font-size:13.5px;"><strong>清怪：</strong> <code>破片陷阱</code> 疊穿刺 → <code>急凍陷阱</code> 凍住並抽穿刺 → <code>震盪陷阱</code> 碎冰。<br/>
+          <strong>打王：</strong> <code>寒霜爆</code> 上曝曬 → 輪流丟 <code>破片／急凍</code> → <strong>首次冰凍前留 3 發 <code>震盪陷阱</code></strong>。王的開場動畫期間無敵，陷阱先放好。<br/>
+          <strong>工匠石：</strong> 第一顆給 <code>急凍陷阱</code> 開第 3 孔。</p>
+        </div>
         <ul>
-          <li><span class="gem skill">震盪陷阱 (Concussive Trap)</span>（主力傷害）：<span class="gem sup">集中範圍 (1階)</span> + <span class="gem sup">重新佈署 I (1階)</span>（純物傷武器可搭 <span class="gem sup">野性殘暴 I (1階)</span>；若武器帶火/冰/電點傷請改用 <span class="gem sup">元素武裝 I (1階)</span>！）</li>
-          <li><span class="gem cyan">急凍陷阱 (Freezing Trap)</span>（凍結起手）：<span class="gem sup">冰冷同調 (1階)</span> + <span class="gem sup">深度冰凍 (1階)</span>（第 3 孔補 <span class="gem sup">元素武裝 I (1階)</span> 或 <span class="gem sup">增幅光環 I (1階)</span>）</li>
-          <li><span class="gem skill">破片陷阱 (Shrapnel Trap)</span>（武器內建，屬範圍/危險不吃投射物）：<span class="gem sup">野性殘暴 I (1階)</span> + <span class="gem sup">重新佈署 I (1階)</span>（重複時改 <span class="gem sup">集中範圍</span>）</li>
-          <li><span class="gem spirit">冰霜之捷 (Herald of Ice，30 精魂)</span>：<span class="gem sup">增幅光環 I (1階)</span> + <span class="gem sup">元素武裝 I (1階)</span>（或 <span class="gem sup">冰冷同調</span>；不吃霜咬）</li>
+          <li><span class="gem cyan">急凍陷阱 (Freezing Trap)</span>：<span class="gem sup">霜咬 I (1階)</span> + <span class="gem sup">元素武裝 I (1階)</span> + <span class="gem sup">重新佈署 I (1階)</span>；Act 2 換上 <span class="gem sup">冰凍 (2階)</span></li>
+          <li><span class="gem skill">震盪陷阱 (Concussive Trap)</span>：<span class="gem sup">集中範圍 (1階)</span> + <span class="gem sup">元素武裝 I (1階)</span></li>
+          <li><span class="gem skill">破片陷阱 (Shrapnel Trap)</span>（武器自帶）：<span class="gem sup">野性殘暴 I (1階)</span> + <span class="gem sup">重新佈署 I (1階)</span>（野性殘暴 I 讓元素傷害減半，只放在純物理的破片陷阱）</li>
+          <li><span class="gem cyan">寒霜爆 (Frost Bomb)</span>：Act 2 串 <span class="gem sup">強力曝曬 (Potent Exposure · 2階)</span></li>
+          <li><span class="gem skill">暗影斗篷 (Shroud)</span>（武器組 II 匕首）：<span class="gem sup">隱藏 (Conceal · 1階)</span></li>
+          <li><span class="gem spirit">精魂 30</span>：<span class="gem spirit">冰霜之捷 (Herald of Ice)</span> 或 <span class="gem spirit">碎屑回收 (Scrap Collector)</span></li>
         </ul>
       </div>
 
       <div id="st2" class="tab-panel">
-        <h3>Act 3–5：第 2 昇華解鎖「飛鏢陷阱」（陸續解鎖 2–3 階輔助）</h3>
+        <h3>Act 3–4：飛鏢陷阱＋潛行引爆</h3>
+        <p>Act 2 第 1 昇華 <strong>專業規劃</strong>；Act 3 第 2 昇華 <strong>目標：帝王試煉迷宮</strong>。Lv 31 刻 <span class="gem skill">引爆 (Detonate)</span> 與 <span class="gem skill">絕望 (Despair)</span>。</p>
+        <div class="card tip" style="margin-bottom:10px;">
+          <div class="card-title">打王循環</div>
+          <p style="margin:0;font-size:13.5px;">暗影斗篷進潛行 → 放 2–3 個 <code>破片陷阱</code> → <code>急凍陷阱</code> → <code>震盪陷阱</code> → 按 <code>引爆</code>。依放置順序觸發：先疊穿刺、再冰凍抽取、最後碎冰。</p>
+        </div>
         <ul>
-          <li><span class="gem skill">飛鏢陷阱 (Dart Traps，昇華內建)</span>：<span class="gem sup">連鎖 I (1階)</span> + <span class="gem sup">多重射擊 I (1階)</span> + <span class="gem sup">投射物加速</span></li>
-          <li><span class="gem skill">破片陷阱 (Shrapnel Trap)</span>：<span class="gem sup">重新佈署 I (1階)</span> + <span class="gem sup">野性殘暴 I (1階)</span> + <span class="gem sup">冷卻時間恢復 I (3階)</span> + <span class="gem sup">集中範圍 (1階)</span></li>
-          <li><span class="gem cyan">急凍陷阱</span> 拿到 <strong>2 階</strong> 寶石補 <span class="gem sup">冰凍 (Freeze · 2階)</span>；<span class="gem skill">震盪陷阱</span> 拿到 <strong>3 階</strong> 可搭 <span class="gem sup">連鎖反應 (3階)</span></li>
-          <li><span class="gem spirit">精魂光環 (90 精魂)</span>：<span class="gem spirit">冰霜之捷 (30)</span> + <span class="gem spirit">風魔舞者 (30)</span> + <span class="gem spirit">鬼魂之舞 (30)</span></li>
+          <li><span class="gem skill">飛鏢陷阱 (Dart Traps)</span>：<span class="gem sup">連鎖 I (1階)</span> + <span class="gem sup">多重射擊 I (1階)</span>；T3 加 <span class="gem sup">割除 (Excision · 3階)</span></li>
+          <li><span class="gem skill">破片陷阱 (Shrapnel Trap)</span>：<span class="gem sup">野性殘暴 I (1階)</span> + <span class="gem sup">重新佈署 I (1階)</span> + <span class="gem sup">冷卻時間恢復 I (3階)</span></li>
+          <li><span class="gem cyan">急凍陷阱</span>：<span class="gem sup">冰凍 (2階)</span> + <span class="gem sup">霜咬 I (1階)</span> + <span class="gem sup">深度冰凍 (1階)</span></li>
+          <li><span class="gem skill">震盪陷阱</span>：<span class="gem sup">集中範圍</span> + <span class="gem sup">元素武裝 I</span>；只在潛行引爆打王時才把一孔換成 <span class="gem sup">連鎖反應 (3階)</span></li>
+          <li><span class="gem spirit">精魂 60–90</span>：<span class="gem spirit">冰霜之捷</span> + <span class="gem spirit">風魔舞者</span> + <span class="gem spirit">鬼魂之舞</span></li>
         </ul>
       </div>
 
       <div id="st3" class="tab-panel">
-        <h3>Act 6 & 初期異界：集束陷阱＋馬雷葛蘿爆破（解鎖 4 階輔助）</h3>
-        <p>Lv 52 換上 <span class="gem skill">集束陷阱 (Cluster Trap)</span>、點出第 3 昇華 <strong>馬雷葛蘿的工作坊</strong>，並正式把 <strong>4 階輔助</strong>（<span class="gem sup">多重陷阱 Multitrap</span>、<span class="gem sup">穿刺 Impale</span>、<span class="gem sup">精心設陷</span>、<span class="gem sup">冷卻時間恢復 II</span>）換上主力陷阱！</p>
+        <h3>Act 5–6 & 初期異界：集束陷阱＋靈體穿刺</h3>
+        <p>Lv 52 取得 <span class="gem skill">集束陷阱 (Cluster Trap)</span>，第 3 昇華點 <strong>馬雷葛蘿的工作坊</strong>。</p>
         <ul>
-          <li><strong>高階工匠石優先順序：</strong> ① <strong>破片陷阱</strong> 4→5 孔 ＞ ② <strong>集束陷阱</strong> 4→5 孔 ＞ ③ <strong>飛鏢陷阱</strong> 4 孔。</li>
-          <li>切到 <strong>神秘學 (Occult)</strong> 刻 <span class="gem skill">絕望 (Despair)</span> 降王混抗，並補開 <span class="gem spirit">凋零光環 (Withering Presence)</span>。</li>
+          <li><strong>集束陷阱每發 60–107 魔力：</strong> 串 <span class="gem sup">效率 II (4階)</span>；缺魔時路線外可選 <code>深度恍惚 (Deep Trance)</code>／<code>靈魂經脈 (The Soul Meridian)</code>；跑圖主力仍用 0 魔力的破片陷阱。</li>
+          <li><strong>工匠石優先順序：</strong> 破片陷阱 → 集束陷阱。</li>
         </ul>
       </div>
 
       <div id="st4" class="tab-panel">
-        <h3>異界終局 T1–T15+ 滿配 5–6 連</h3>
+        <h3>異界終局配置</h3>
         <table>
           <thead>
-            <tr><th>技能</th><th>用途</th><th>推薦 5–6 連輔助寶石</th></tr>
+            <tr><th>技能</th><th>用途</th><th>推薦輔助寶石</th></tr>
           </thead>
           <tbody>
             <tr>
               <td><span class="gem skill">破片陷阱 (Shrapnel Trap)</span></td>
-              <td>疊滿 20+ 層靈體穿刺秒王</td>
-              <td><span class="gem sup">多重陷阱</span> <span class="gem sup">野性殘暴 II</span> <span class="gem sup">穿刺</span> <span class="gem sup">精心設陷</span> <span class="gem sup">冷卻時間恢復 II</span></td>
+              <td>疊穿刺</td>
+              <td><span class="gem sup">野性殘暴 II</span> <span class="gem sup">增幅光環 II</span> <span class="gem sup">重新佈署 II</span> <span class="gem sup">分量 (Heft)</span> <span class="gem sup">多重陷阱</span>（多丟 1 個但傷害少 30%，每個陷阱消耗 1 次冷卻）</td>
             </tr>
             <tr>
               <td><span class="gem skill">集束陷阱 (Cluster Trap)</span></td>
-              <td>全螢幕清圖＋狂觸發飛鏢</td>
-              <td><span class="gem sup">連鎖反應</span> <span class="gem sup">多重陷阱</span> <span class="gem sup">冷卻時間恢復 II</span> <span class="gem sup">增幅光環 II</span> <span class="gem sup">重新佈署 II</span></td>
+              <td>打王疊穿刺</td>
+              <td><span class="gem sup">效率 II</span> <span class="gem sup">集中範圍</span>（打王）／<span class="gem sup">增幅光環 II</span>（跑圖） <span class="gem sup">冷卻時間恢復 II</span> <span class="gem sup">易怒 I</span></td>
             </tr>
             <tr>
               <td><span class="gem skill">飛鏢陷阱 (Dart Traps)</span></td>
-              <td>自動全屏抽穿刺＋疊凋零</td>
-              <td><span class="gem sup">連鎖 II/III</span> <span class="gem sup">多重射擊 II</span> <span class="gem sup">凋零之觸</span> <span class="gem sup">投射物加速</span></td>
+              <td>自動抽穿刺</td>
+              <td><span class="gem sup">連鎖 III</span> <span class="gem sup">彈射 II</span> <span class="gem sup">割除</span> <span class="gem sup">活體閃電 II</span>（需要閃電點傷）</td>
             </tr>
             <tr>
-              <td><span class="gem cyan">急凍陷阱</span> / <span class="gem skill">絕望</span> / <span class="gem skill">暗影斗篷</span></td>
-              <td>王戰凍結 / 降混抗 / 隱身躲招</td>
-              <td><span class="gem sup">冰凍</span> <span class="gem sup">深度冰凍</span> ｜ <span class="gem sup">增強詛咒</span> ｜ <span class="gem sup">冷卻時間恢復</span></td>
+              <td><span class="gem cyan">急凍陷阱</span> / <span class="gem skill">絕望</span> / <span class="gem skill">引爆</span></td>
+              <td>控場 / 降混抗 / 潛行打王</td>
+              <td><span class="gem sup">冰凍</span> <span class="gem sup">深度冰凍</span> ｜ <span class="gem sup">增強詛咒</span> <span class="gem sup">增幅光環 II</span> ｜ 無插槽</td>
             </tr>
             <tr>
               <td><span class="gem spirit">鬼魂之舞</span> + <span class="gem spirit">風魔舞者</span> + <span class="gem spirit">凋零光環</span></td>
-              <td>90 精魂常駐攻防三本柱</td>
-              <td><span class="gem sup">快速前進</span> ｜ <span class="gem sup">偷襲 (致盲)</span> ｜ <span class="gem sup">混沌專精</span></td>
+              <td>90 精魂</td>
+              <td><span class="gem sup">冷卻時間恢復 I</span>（加快帷幕生成） ｜ <span class="gem sup">偷襲</span> ｜ <span class="gem sup">混沌專精</span></td>
             </tr>
           </tbody>
         </table>
@@ -393,30 +358,64 @@
     </section>
 
     <section id="tree">
-      <h2>五、官方天賦樹路線圖與關鍵大點 (Passive Tree · 70 點核心)</h2>
+      <h2>五、官方天賦樹路線圖與關鍵大點 (Passive Tree · 共 84 點路線)</h2>
       <div class="tree-box">
         <img src="assets/infiltrator-trap-1.0-tree.svg" alt="暗影刺客潛伏者破片穿刺飛鏢陷阱 1.0 天賦樹核心路線" />
       </div>
+      <p class="muted">由 <code>node tools/cli.mjs regen-trees infiltrator</code> 從 <code>tools/lib/build-specs.mjs</code> 產生，與互動天賦樹共用同一份路線。大點中文名稱取自 PoE2DB 官方繁中。</p>
       <div class="grid-2" style="margin-top:14px;">
         <div class="card">
-          <div class="card-title">📍 分段點法順序（已套用暗影 1.0 起點替換節點）</div>
+          <div class="card-title">📍 分段點法順序（編號對應上圖）</div>
+          <p><strong>階段 1：Act 1–2（輸出與陷阱冷卻）</strong></p>
           <ol>
-            <li><strong>早期 Lv 1–25 (藍線)：</strong> <code>Nimble Hands</code> (+8% 技能速度) → <code>Careful Planning</code> (<strong>+15% 冷卻恢復率</strong>) → <code>Paralysed in Fear</code> (<strong>+20% 癱瘓累積〔含冰凍/釘身〕＋威嚇增傷</strong>) → <code>Vile Wounds</code> (對異常敵人 +33% 傷) → <code>Engineering Enigma</code> (+1 陷阱冷卻) → <code>Specialty Sapper</code> → <code>Catalytic Trigger</code>。</li>
-            <li><strong>中期 Lv 26–45 (綠線)：</strong> <code>Subterfuge Mask</code> (頭盔 ES 轉閃避) → <code>Lasting Anguish</code> (額外抽取穿刺) → <code>Mechanical Genius</code> (回血回魔) → <code>Spectral Ward</code> (胸甲閃避轉 ES)。</li>
-            <li><strong>後期 Lv 46–70+ (橘線)：</strong> <code>Clever Construction</code> (+1 陷阱等級與上限) → <code>Devastating Devices</code> → <code>Torturer's Thrill</code> → <code>Vivisection</code> (+5 最大穿刺上限)。</li>
+            <li><strong>靈巧雙手 (Nimble Hands)</strong>：增加 8% 技能速度、+5 敏捷與智慧</li>
+            <li><strong>弱點 (Weak Points)</strong>：近 8 秒抽取過穿刺 +16% 傷害、造成過傷害型異常 +16% 傷害</li>
+            <li><strong>連續攻擊 (Concussive Attack)</strong>：增加 25% 攻擊傷害，沿途 4 個攻擊傷害小點</li>
+            <li><strong>審慎計畫 (Careful Planning)</strong>：增加 5% 技能速度、15% 冷卻時間恢復率</li>
+            <li><strong>恐懼癱瘓 (Paralysed in Fear)</strong>：增加 20% 定身累積，定身敵人時使其被威嚇</li>
+            <li><strong>殺手本能 (Killer Instinct)</strong>：滿血時增加 40% 攻擊傷害</li>
+            <li><strong>工程謎團 (Engineering Enigma)</strong>：投擲陷阱的技能 +1 次冷卻使用次數</li>
+            <li><strong>專業工兵 (Specialty Sapper)</strong>：危險施加的冰凍可額外被消耗 1 次、10% 超越機率重新裝填</li>
+            <li><strong>催化觸發 (Catalytic Trigger)</strong>：擊殺時敵人每個異常 10% 機率回 1 次陷阱冷卻</li>
+          </ol>
+          <p><strong>階段 2：Act 3–4（潛行引爆、抽穿刺、雙防）</strong></p>
+          <ol start="10">
+            <li><strong>影行 (Shadewalk)</strong>：增加 4% 移動速度、15% 魔力回復率</li>
+            <li><strong>正念覺察 (Mindful Awareness)</strong>：增加 24% 閃避值與最大能量護盾</li>
+            <li><strong>破壞裝置 (Devastating Devices)</strong>：破隱觸發的第 1／2／3 個陷阱 10%／20%／40% 超越機率重新裝填</li>
+            <li><strong>普洛斯彼羅的協議 (Prospero's Pact)</strong>：破隱觸發的第 1／2／3 個陷阱 11%／33%／66% 機率擊中傷害幸運</li>
+            <li><strong>巧妙構築 (Clever Construction)</strong>：+1 全部陷阱技能等級、+1 陷阱數量上限</li>
+            <li><strong>無盡苦痛 (Lasting Anguish)</strong>：25% 超越機率額外抽取 1 層穿刺</li>
+            <li><strong>欺詐面具 (Subterfuge Mask)</strong>：頭盔每 1 點物品 ES +1 閃避值</li>
+            <li><strong>光譜守護 (Spectral Ward)</strong>：胸甲每 12 點物品閃避 +1 最大 ES</li>
+          </ol>
+          <p><strong>階段 3：Act 5 與異界初期</strong></p>
+          <ol start="18">
+            <li><strong>拷問者的快感 (Torturer's Thrill)</strong>：近 8 秒每抽取 1 層穿刺 +4% 穿刺幅度，最多 40%</li>
+            <li><strong>活體解剖 (Vivisection)</strong>：穿刺上限 +5</li>
+            <li><strong>凋落尖刺 (Blighted Barbs)</strong>：只多 1 點；每層穿刺詛咒效果 +2%，最多 20%</li>
+            <li><strong>如履薄冰 (Thin Ice)</strong>：增加 20% 冰凍累積、對冰凍敵人增加 50% 擊中傷害</li>
+            <li><strong>厚重冰霜 (Heavy Frost)</strong>：只多 1 點；擊中無視冰凍敵人的非負元素抗性</li>
+            <li><strong>閃閃發光 (Shimmering)</strong>：有 ES 時 +3% 移速、近期未被擊中 +20% 閃避值</li>
           </ol>
         </div>
         <div class="card tip">
-          <div class="card-title">⚖️ 過路屬性點分配指引 (敏 / 智 / 力)</div>
+          <div class="card-title">⚖️ 過路屬性點分配 (敏 / 智 / 力)</div>
           <ul>
-            <li><strong>黃金比例：</strong> 過路點 <strong>敏捷 (Dex) 與 智慧 (Int) 約 1 : 1 同步點</strong>（終局穿高階 ES 頭盔可略偏智），<strong>力量 (Str) 原則上不點</strong>！</li>
-            <li><strong>裝備／技能門檻：</strong> 陷阱武器、匕首、主力陷阱皆為 <strong>敏+智雙需求</strong>；純 ES 頭盔與 <code>凋零光環 / 絕望</code> 吃高智慧；僅插紅色輔助（如 <code>野性殘暴</code>）時靠裝備或臨時切 1–2 點力量即可。</li>
-            <li><strong>各階段參考：</strong> Act 1–2 敏/智各 <code>25–45</code> → Act 3–5 各 <code>65–95</code> → 異界終局 敏 <code>120–145+</code> / 智 <code>135–165+</code>。</li>
+            <li><strong>敏捷 (Dex) 與智慧 (Int) 約 1 : 1，力量 (Str) 原則上不點。</strong></li>
+            <li>陷阱武器與陷阱寶石都是敏＋智雙需求；<code>絕望</code> 需要 57+ 智慧；紅色輔助（如 <code>野性殘暴 I</code>）用飾品補力量。</li>
+            <li><strong>各階段參考：</strong> Act 1–2 敏/智各 <code>25–45</code> → Act 3–4 各 <code>65–95</code> → 異界 敏 <code>120–145+</code> / 智 <code>135–165+</code>。</li>
           </ul>
-          <div class="card-title" style="margin-top:12px;">💎 項鍊塗油 (Anoint) 與剩餘點數</div>
+          <div class="card-title" style="margin-top:12px;">🔧 為什麼這樣點</div>
           <ul>
-            <li><strong>首選塗油：</strong> <code>Efficient Contraptions</code> (+15% 重新裝填機率)、<code>Escalating Mayhem</code> (最高 +50% 傷) 或 <code>Shuriken</code> (+2 穿刺上限＋額外抽取)。</li>
-            <li><strong>Lv 70+ 剩餘 40–50 點：</strong> 投資周邊的 <strong>閃避 / 能量護盾 (%)</strong>、<strong>暴擊率與暴擊傷害</strong>、<strong>混沌傷害</strong> 與 <strong>珠寶插槽</strong>。</li>
+            <li>陷阱是攻擊技能：<code>連續攻擊</code> 7 點、<code>殺手本能</code> 5 點，提前到 Act 1–2。</li>
+            <li><code>凋落尖刺</code>、<code>厚重冰霜</code> 都只多 1 點。</li>
+            <li><code>如履薄冰</code> 在 Act 2 要繞 6 個屬性點，延到第 3 階段只要 +4 點。</li>
+          </ul>
+          <div class="card-title" style="margin-top:12px;">💎 路線外可選與塗油 (Anoint)</div>
+          <ul>
+            <li><strong>魔力（路線外可選）：</strong> <code>Deep Trance</code>、<code>The Soul Meridian</code>、<code>Mechanical Genius</code>。</li>
+            <li><strong>塗油：</strong> <code>Efficient Contraptions</code>（危險 15% 超越機率重新裝填）或 <code>Escalating Mayhem</code>（近 8 秒每觸發 1 個危險 +10% 傷害，最多 50%）。</li>
           </ul>
         </div>
       </div>
@@ -425,43 +424,43 @@
     <section id="gear">
       <h2>六、拓荒崇高石採購清單、裝備詞綴與國際服一鍵查價</h2>
 
-      <h3>拓荒崇高石採購清單（花 1–6 顆崇高直接 +40% 移速、+2 陷阱武器無腦速推！）</h3>
-      <p style="font-size:13px;color:var(--muted);margin-top:0;">拓荒期撿到崇高石（1.0 行情：<code>1 混沌 ≈ 2.3 崇高</code>、<code>3 點金 ≈ 1 崇高</code>）別亂點藍黃裝！點右側按鈕用 <strong>非同步即時直購 (Instant Buyout)</strong> 買齊核心裝，第 1–6 章體感直接起飛：<br/>第一次用市集買裝？看 → <a href="../07-economy/trade-guide-1.0.html" style="color:var(--gold);font-weight:700;">PoE2 1.0 免組隊即時直購與崇高換點金教學 →</a></p>
+      <h3>拓荒崇高石採購清單（1–6 顆崇高：+40% 移速、+2 陷阱武器）</h3>
+      <p style="font-size:13px;color:var(--muted);margin-top:0;">拓荒期撿到崇高石（1.0 行情：<code>1 混沌 ≈ 2.3 崇高</code>、<code>3 點金 ≈ 1 崇高</code>）別亂點藍黃裝！點右側按鈕用 <strong>非同步即時直購 (Instant Buyout)</strong> 買齊核心裝，第 1–6 章推圖更順：<br/>第一次用市集買裝？看 → <a href="../07-economy/trade-guide-1.0.html" style="color:var(--gold);font-weight:700;">PoE2 1.0 免組隊即時直購與崇高換點金教學 →</a></p>
       <table>
         <thead>
           <tr><th>順位 / 章節</th><th>推薦裝備（繁中 / English）</th><th>預估預算</th><th>實際效益與選購重點</th><th>國際服市集</th></tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>① 40% 移速組合</strong><br><span style="color:var(--muted);font-size:12px;">Act 1–3 · Lv 1+</span></td>
+            <td><strong>① 40% 移速組合</strong><br><span style="color:var(--muted);font-size:12px;">Act 1–3 · 狐毛鎧 Lv 4、苦行之履 Lv 11</span></td>
             <td><span class="gem unique">苦行之履 (Wanderlust)</span>（鞋）<br><span class="gem unique">狐毛鎧 (Foxshade)</span>（胸）</td>
             <td><strong>各 1 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1 點金起)</span></td>
-            <td><code>苦行之履</code>：<strong>+20% 移速 ＋ 免疫緩速</strong>；<code>狐毛鎧</code>：滿血 <strong>+20% 移速 ＋ 100% 閃避</strong>！Lv 1 就能穿，2 崇高直接 +40% 移速邊跑邊灑陷阱！</td>
+            <td><code>苦行之履</code>：<strong>+20% 移速 ＋ 免疫緩速</strong>；<code>狐毛鎧</code>：滿血時 <strong>+20% 移速 ＋ 100% 閃避值</strong>。PoE2DB：狐毛鎧需 Lv 4、苦行之履需 Lv 11。</td>
             <td>
-              <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Wanderlust%22%2C%22type%22%3A%22Wrapped%20Sandals%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 8px;font-size:12px;text-decoration:none;white-space:nowrap;display:inline-block;margin-bottom:4px;">苦行之履</a>
-              <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Foxshade%22%2C%22type%22%3A%22Quilted%20Vest%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 8px;font-size:12px;text-decoration:none;white-space:nowrap;display:inline-block;">狐毛鎧</a>
+              <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Wanderlust%22%2C%22type%22%3A%22Wrapped%20Sandals%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 8px;font-size:12px;text-decoration:none;white-space:nowrap;display:inline-block;margin-bottom:4px;">苦行之履</a>
+              <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Foxshade%22%2C%22type%22%3A%22Quilted%20Vest%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 8px;font-size:12px;text-decoration:none;white-space:nowrap;display:inline-block;">狐毛鎧</a>
             </td>
           </tr>
           <tr>
-            <td><strong>② 傷害翻倍核心</strong><br><span style="color:var(--muted);font-size:12px;">Act 2–3 · Lv 19–35</span></td>
+            <td><strong>② 傷害核心</strong><br><span style="color:var(--muted);font-size:12px;">Act 2–3 · Lv 19–35</span></td>
             <td><strong>黃色陷阱武器</strong><br><code>+2 全部陷阱技能寶石等級</code></td>
             <td><strong>約 1 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1 點金起)</span></td>
-            <td>每 +1 陷阱等級約提升 <strong>12–15% 傷害</strong>！花 1 崇高買一把 +2 陷阱武器（優先帶物傷／冷卻恢復），賈曼拉與 Act 3 頭目直接被凍到融化。</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_239953100%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
+            <td>每 +1 陷阱等級約提升 <strong>12–15% 傷害</strong>！花 1 崇高買一把 +2 陷阱武器（優先帶物傷／冷卻恢復），Act 2–3 頭目戰明顯變快。</td>
+            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_239953100%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
           </tr>
           <tr>
-            <td><strong>③ 中後期神坦胸</strong><br><span style="color:var(--muted);font-size:12px;">Act 4–6 · 進異界</span></td>
+            <td><strong>③ 中後期防禦胸甲</strong><br><span style="color:var(--muted);font-size:12px;">Act 4–6 · 進異界</span></td>
             <td><span class="gem unique">鬧鬼 (Ghostwrithe)</span><br><code>Tattered Robe</code></td>
             <td><strong>約 1–2 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1 機會石起)</span></td>
-            <td>+100 ES ＋ +30% 混抗 ＋ <strong>35% 最大生命轉 ES</strong>，完美聯動 <code>鬼魂之舞</code> 與 4 昇華 <code>卡迪根的熔爐</code>（ES 轉雙倍符文保護！）。</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ghostwrithe%22%2C%22type%22%3A%22Tattered%20Robe%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
+            <td>+100 ES ＋ 29–37% 混抗 ＋ <strong>35% 最大生命轉換為 ES</strong>（Lv 1 可穿），搭配 <code>鬼魂之舞</code> 的 ES 回復。</td>
+            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ghostwrithe%22%2C%22type%22%3A%22Tattered%20Robe%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
           </tr>
           <tr>
-            <td><strong>④ 頂級 ES 神頭</strong><br><span style="color:var(--muted);font-size:12px;">Act 5 / 異界 · Lv 50+</span></td>
+            <td><strong>④ ES 頭盔</strong><br><span style="color:var(--muted);font-size:12px;">Act 4–5 / 異界 · Lv 40+</span></td>
             <td><span class="gem unique">阿茲里的蔑視 (Atziri's Disdain)</span><br><code>Gold Circlet</code></td>
             <td><strong>約 1–2 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1 機會石起)</span></td>
-            <td><strong>12% 最大生命轉額外 ES</strong> ＋ 魔力與打寶率，吃滿天賦 <code>詭計面具</code>（頭盔每 1 ES 換 +2 閃避！），進異界 CP 值第一頭盔！</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Atziri's%20Disdain%22%2C%22type%22%3A%22Gold%20Circlet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
+            <td>需 Lv 40／58 智：<strong>獲得 10–15% 最大生命作為額外最大 ES</strong> ＋ 魔力與物品稀有度；注意 <strong>10% 承受傷害繞過 ES</strong>。頭盔 ES 高，吃 <code>欺詐面具</code>（每 1 點 ES +1 閃避）。</td>
+            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Atziri's%20Disdain%22%2C%22type%22%3A%22Gold%20Circlet%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
           </tr>
         </tbody>
       </table>
@@ -474,9 +473,9 @@
         <tbody>
           <tr><td><strong>主手陷阱武器 (Traps) ★</strong></td><td><strong>全部陷阱技能寶石等級 +#</strong> ＞ 陷阱傷害 / 物理傷 / 暴擊率 ＞ <strong>冷卻時間恢復率</strong> ＞ 陷阱上限</td></tr>
           <tr><td><strong>副手武器組 II (Dagger)</strong></td><td>任意匕首（開啟 <code>暗影斗篷</code>），後期找冷卻恢復／抗性</td></tr>
-          <tr><td><strong>胸甲 (Body Armour)</strong></td><td>前期 <span class="gem unique">狐毛鎧</span>，後期 <span class="gem unique">鬧鬼</span> 或 <strong>高閃避 + 高 ES</strong>（吃 <code>Spectral Ward</code>＋<code>卡迪根的熔爐</code> 符文保護！）＋ 生命 ＋ 三抗</td></tr>
-          <tr><td><strong>頭盔 (Helmet)</strong></td><td><span class="gem unique">阿茲里的蔑視</span> 或 <strong>高能量護盾 (ES)</strong>（吃 <code>Subterfuge Mask</code> 每 1 ES 換 +2 閃避！）＋ 生命 ＋ 抗性</td></tr>
-          <tr><td><strong>項鍊 / 戒指 / 鞋 / 腰帶</strong></td><td><code>日耀項鍊 Solar Amulet</code>（精魂＋陷阱等級）、<code>紫晶戒指</code>（終局極致核爆可換 <span class="gem unique">明恩的慧心</span>）、25–35% 移速鞋（或 <span class="gem unique">阿茲里的金履</span>）、冷卻恢復腰帶</td></tr>
+          <tr><td><strong>胸甲 (Body Armour)</strong></td><td>前期 <span class="gem unique">狐毛鎧</span>，後期 <span class="gem unique">鬧鬼</span> 或 <strong>高閃避 + 高 ES</strong>（吃 <code>Spectral Ward</code>：胸甲每 12 點閃避 +1 ES）＋ 生命 ＋ 三抗</td></tr>
+          <tr><td><strong>頭盔 (Helmet)</strong></td><td><span class="gem unique">阿茲里的蔑視</span> 或 <strong>高能量護盾 (ES)</strong>（吃 <code>Subterfuge Mask</code>：每 1 點 ES +1 閃避）＋ 生命 ＋ 抗性</td></tr>
+          <tr><td><strong>項鍊 / 戒指 / 鞋 / 腰帶</strong></td><td><code>日耀項鍊 Solar Amulet</code>（精魂＋陷阱等級）、<code>紫晶戒指</code>（終局可選 <span class="gem unique">明恩的慧心</span>）、25–35% 移速鞋（或 <span class="gem unique">阿茲里的金履</span>）、冷卻恢復腰帶</td></tr>
         </tbody>
       </table>
 
@@ -501,7 +500,7 @@
 
     <section id="filter">
       <h2>七、專屬客製化物品篩選器 (幽影紫框 RGB 168 85 247)</h2>
-      <p>採用 <strong>NeverSink PoE2 1.0 完整底座 ＋ 潛伏者陷阱置頂客製層</strong>，高亮全部陷阱武器、副手匕首、高 ES 頭盔、高 EV/ES 胸甲、移速鞋、精魂項鍊、紫晶戒與核心傳奇：</p>
+      <p>採用 <strong>NeverSink PoE2 1.0 完整底座 ＋ 潛伏者陷阱置頂客製層</strong>，高亮全部陷阱武器、副手匕首、高 ES 頭盔、高 EV/ES 胸甲、移速鞋、日耀項鍊、紫晶戒指與核心傳奇：</p>
       <table>
         <thead>
           <tr><th>篩選器檔案</th><th>NeverSink 底座</th><th>適用階段</th><th>直接下載</th></tr>
@@ -521,12 +520,12 @@
     <section id="checklist">
       <h2>八、拓荒里程碑進度清單（自動儲存於瀏覽器）</h2>
       <div class="checklist">
-        <label><input type="checkbox" data-key="m1" /><span>Act 1：裝備陷阱武器，串好 <strong>急凍陷阱 + 震盪陷阱</strong>，拿到 +30 精魂開啟 <strong>冰霜之捷</strong></span></label>
+        <label><input type="checkbox" data-key="m1" /><span>Act 1：裝備陷阱武器，串好 <strong>急凍陷阱 + 震盪陷阱</strong>，Lv 10 後用 30 精魂開 <strong>冰霜之捷</strong> 或 <strong>碎屑回收</strong></span></label>
         <label><input type="checkbox" data-key="m2" /><span>武器組 II 裝備任意匕首，按 G 設定 <strong>暗影斗篷 (Shroud)</strong> 限定武器組 II 自動秒切</span></label>
-        <label><input type="checkbox" data-key="m3" /><span>Act 2 第 1 昇華點出 <strong>專業規劃 (Expert Planning)</strong>，天賦點出 <code>Engineering Enigma</code> 與 <code>Catalytic Trigger</code></span></label>
-        <label><input type="checkbox" data-key="m4" /><span>Act 3–4 第 2 昇華點出 <strong>目標：帝王試煉迷宮</strong>，將 <strong>飛鏢陷阱</strong> 串上 <code>連鎖 + 多重射擊</code></span></label>
-        <label><input type="checkbox" data-key="m5" /><span>Lv 52 換上 <strong>集束陷阱</strong>，完成第 3 昇華 <strong>馬雷葛蘿的工作坊</strong>，切到 Occult 補上 <strong>絕望</strong> 與 <strong>凋零光環</strong></span></label>
-        <label><input type="checkbox" data-key="m6" /><span>異界階段：開啟 <strong>風魔舞者 + 鬼魂之舞 + 凋零光環</strong>，完成第 4 昇華 <strong>卡迪根的熔爐</strong>，天賦補滿 <code>Clever Construction</code> 與 <code>Vivisection</code></span></label>
+        <label><input type="checkbox" data-key="m3" /><span>Act 2 第 1 昇華點出 <strong>專業規劃 (Expert Planning)</strong>，天賦點到 <code>Catalytic Trigger</code>（編號 9）</span></label>
+        <label><input type="checkbox" data-key="m4" /><span>Act 3–4 第 2 昇華點出 <strong>目標：帝王試煉迷宮</strong>，將 <strong>飛鏢陷阱</strong> 串上 <code>連鎖 I + 多重射擊 I</code>；Lv 31 刻 <strong>引爆</strong> 改用潛行引爆打王</span></label>
+        <label><input type="checkbox" data-key="m5" /><span>Lv 52 加入 <strong>集束陷阱</strong>（串效率 II 解耗魔），完成第 3 昇華 <strong>馬雷葛蘿的工作坊</strong>，切到 Occult 補上 <strong>絕望</strong></span></label>
+        <label><input type="checkbox" data-key="m6" /><span>異界階段：開啟 <strong>風魔舞者 + 鬼魂之舞 + 凋零光環</strong>，完成第 4 昇華 <strong>偷取視覺</strong>（或宏偉劫盜），天賦點到 <code>Shimmering</code>（編號 23）</span></label>
       </div>
     </section>
 
@@ -538,11 +537,11 @@
       </details>
       <details>
         <summary>Q2：陷阱冷卻用完會卡手怎麼辦？</summary>
-        <p>靠第 1 昇華 <strong>專業規劃</strong> (+1 次數 +30% 冷卻恢復) ＋ 天賦 <code>Engineering Enigma</code> (+1 次數) ＋ <code>Catalytic Trigger</code> (殺怪回冷卻)，並交替丟 <code>集束陷阱</code> 與 <code>破片陷阱</code> 即可完全不斷招。</p>
+        <p>靠第 1 昇華 <strong>專業規劃</strong> (+1 次數 +30% 冷卻恢復) ＋ 天賦 <code>Engineering Enigma</code> (+1 次數) ＋ <code>Catalytic Trigger</code>（擊殺時每個異常 10% 機率回 1 次）；暗影斗篷進潛行可重新佈置陷阱；跑圖用 0 魔力的 <code>破片陷阱</code>，<code>集束陷阱</code> 留給稀有怪與頭目。</p>
       </details>
       <details>
         <summary>Q3：潛伏者 (Infiltrator) 跟刺客 (Assassin) 怎麼選？</summary>
-        <p>潛伏者遠程丟陷阱＋自動飛鏢＋符文保護，開荒最穩、吃裝最少（1.0 全服第 2 熱門）；刺客偏向近戰匕首高暴擊劇毒暗殺，較吃武器與走位。建議先用潛伏者穩推到異界 T15！</p>
+        <p>潛伏者遠程丟陷阱＋自動飛鏢＋靈體穿刺，裝備需求低（1.0 熱度第 2 名）；刺客偏向近戰匕首高暴擊劇毒，較吃武器與走位。兩者共用天賦樹，之後可洗點轉換。</p>
       </details>
     </section>
   </div>

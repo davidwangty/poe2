@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
+import { weightedPathFromSet } from './tree-route.mjs';
 
 const CLASS_START_ALIAS = {
   warrior: 'MARAUDER', marauder: 'MARAUDER',
@@ -38,30 +39,6 @@ function findStartId(graph, className) {
 
 const isUnallocatableMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
 
-/** BFS shortest path from ANY node currently in `allocated` to `targetId`. */
-function shortestPathFromSet(graph, allocated, targetId) {
-  if (allocated.has(targetId)) return [targetId];
-  const prev = new Map();
-  const queue = [];
-  for (const id of allocated) { prev.set(id, null); queue.push(id); }
-  let head = 0;
-  while (head < queue.length) {
-    const cur = queue[head++];
-    for (const nb of graph[cur]?.e ?? []) {
-      if (prev.has(nb) || isUnallocatableMastery(graph[nb])) continue;
-      prev.set(nb, cur);
-      if (nb === targetId) {
-        const pathIds = [];
-        let p = targetId;
-        while (p !== null) { pathIds.push(p); p = prev.get(p); }
-        return pathIds.reverse();
-      }
-      queue.push(nb);
-    }
-  }
-  return null;
-}
-
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /**
@@ -70,11 +47,15 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  * @param {Array<{name:string, label?:string, stage?:number}>} opts.targets  ordered targets
  * @param {string} opts.outFile  output .svg path
  * @param {string} [opts.title]
+ * @param {RegExp} [opts.synergyRe]  build synergy regex (same as build-specs.mjs)
  */
-export function renderTreeSvg({ className, targets, outFile, title }) {
+export function renderTreeSvg({ className, targets, outFile, title, synergyRe = null }) {
   const graph = readJson(path.join(DATA, 'tree', 'graph.json'));
   const arcsPath = path.join(DATA, 'tree', 'arcs.json');
   const arcs = fs.existsSync(arcsPath) ? readJson(arcsPath) : {};
+  const ovPath = path.join(DATA, 'tree', 'class-overrides.json');
+  const allOv = fs.existsSync(ovPath) ? readJson(ovPath) : {};
+  const ovMap = allOv[className] || {};
   const startId = findStartId(graph, className);
 
   const nameToIds = new Map();
@@ -83,6 +64,12 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
     const key = n.n.toLowerCase();
     if (!nameToIds.has(key)) nameToIds.set(key, []);
     nameToIds.get(key).push(id);
+  }
+  for (const [id, ov] of Object.entries(ovMap)) {
+    if (!ov?.name) continue;
+    const key = ov.name.toLowerCase();
+    if (!nameToIds.has(key)) nameToIds.set(key, []);
+    if (!nameToIds.get(key).includes(id)) nameToIds.get(key).push(id);
   }
 
   const resolvedTargets = [];
@@ -101,7 +88,8 @@ export function renderTreeSvg({ className, targets, outFile, title }) {
   const nodeStage = new Map([[startId, 0]]);
   const allocEdges = new Map();
   for (const t of resolvedTargets) {
-    const p = shortestPathFromSet(graph, allocated, t.id);
+    // Same weighted router as the interactive tree data → SVG and interactive tree always match.
+    const p = weightedPathFromSet(graph, allocated, t.id, synergyRe, ovMap);
     if (!p) { console.warn(`  ⚠ unreachable notable: ${t.name}`); continue; }
     for (let i = 0; i < p.length; i++) {
       allocated.add(p[i]);

@@ -9,6 +9,7 @@ const VALID = new Set([
   'HasExplicitMod', 'Corrupted', 'Mirrored', 'Identified', 'UnidentifiedItemTier',
   'DropLevel', 'Height', 'Width', 'GemLevel', 'TransfiguredGem', 'FracturedItem',
   'BaseDefencePercentile', 'AnyEnchantment', 'HasImplicitMod', 'LinkedSockets',
+  'TwiceCorrupted', 'AlwaysShow', 'HasVaalUniqueMod', 'IsVaalUnique',
 ]);
 
 let totalErrs = 0;
@@ -16,7 +17,7 @@ for (const f of fs.readdirSync('filters').filter((x) => x.endsWith('.filter'))) 
   const full = fs.readFileSync(`filters/${f}`, 'utf8');
   const [overlay, base = ''] = full.split('[BASE FILTER]');
   let errs = 0;
-  overlay.split(/\r?\n/).forEach((l, i) => {
+  full.split(/\r?\n/).forEach((l, i) => {
     const t = l.trim();
     if (!t || t.startsWith('#')) return;
     const kw = t.split(/\s+/)[0];

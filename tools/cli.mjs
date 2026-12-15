@@ -30,6 +30,7 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
                            Decode a PoB2 build, translate to 繁中, save to kb/06-builds/imported
   web-fetch <slug> [slug...] Save PoE2DB pages (繁中+EN text) to kb/90-reference/poe2db/<slug>.md
   gen-classes              Regenerate kb/02-classes from the synced passive tree
+  regen-trees [slug]   Regenerate interactive tree data + SVG for build(s) from tools/lib/build-specs.mjs
   render-tree --class <C> --targets "Notable1,Notable2" --out <file.svg> [--title "..."]
                            Render a real 1.0 passive tree route SVG image from official coordinates
   build-filter             Download latest NeverSink PoE2 1.0 base filters & inject Pathfinder overlays
@@ -128,6 +129,11 @@ async function main() {
       });
       const r = renderTreeSvg({ className: args.class || 'Ranger', targets, outFile: args.out || 'kb/06-builds/assets/tree.svg', title: args.title });
       console.log(`Rendered ${r.outFile} (${r.points} pts, ${r.edges} edges, ${r.targets} targets)`);
+      break;
+    }
+    case 'regen-trees': {
+      const { regenTrees } = await import('./lib/regen-trees.mjs');
+      for (const line of regenTrees(rest[0])) console.log('Rendered ' + line);
       break;
     }
     case 'build-filter': {
