@@ -32,7 +32,7 @@ window.COMPANION_PATHFINDER = {
         { name: '毒氣箭矢 (Gas Arrow)', type: 'skill', tag: '破甲＋毒雲', sups: ['衰敗 [T1]', '增幅光環 I [T1]', '致命毒藥 I [T2]'], note: '維持頭目破甲與持續毒雲。' },
         { name: '絕望 (Despair)', type: 'skill', tag: '神秘學 · Lv 31 / 57+ 智', sups: ['專注詛咒 [T2]', '詛咒地面 [T3]', '延長持續時間 I [T1]'], note: 'Lv 31 切「神秘學」刻印降混沌抗性；增強詛咒是 T5 (ilvl 55 / Act 5) 才解鎖。' },
         { name: '瘟疫之捷 (Herald of Plague)', type: 'spirit', tag: '常駐 30 精魂', sups: ['清晰 I [T1]', '食人 I [T3]'], note: '擊殺中毒怪擴散清圖；無 AoE 標籤不可插增幅光環，精魂緊時可免插輔助。' },
-        { name: '風魔舞者 (Wind Dancer)', type: 'spirit', tag: '常駐 30 精魂 · 閃避', sups: ['偷襲'], note: '第 2 個 30 精魂開啟疊高閃避（或智慧達 21 打王改開凋零光環）。' },
+        { name: '風魔舞者 (Wind Dancer)', type: 'spirit', tag: '常駐 30 精魂 · 閃避', sups: ['偷襲'], note: '第 2 個 30 精魂開啟疊閃避；若想打王改開凋零光環 (需 21 智)，把天賦 3 顆過路點選 +5 智慧 (7+15=22 智) 即可達標。' },
       ],
     },
     4: {
