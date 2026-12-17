@@ -90,7 +90,7 @@ Act 2 取得第 1 次昇華 (`懾人劇毒`) 並拿到 **T2 輔助寶石**（ilv
 - **地面破甲 — 毒氣箭矢 (Gas Arrow)**（Lv 22 解鎖）
   - 連線：`衰敗 (Corrosion)` [T1，中毒傷害的 30% 破壞護甲，110% 耗魔] + `極速苦痛 I (Swift Affliction I)` [T1] + `增幅光環 I (Magnified Area I)` [T1]
 - **詛咒 — 絕望 (Despair)**（Lv 31 / 神秘學分類，需 57+ 智慧）
-  - 連線：`增強詛咒 (Heightened Curse)` + `專注詛咒 (Focused Curse)`（或 `詛咒地面 (Cursed Ground)`）
+  - 連線：`專注詛咒 (Focused Curse)` [T2] + `詛咒地面 (Cursed Ground)` [T3] + `延長持續時間 I (Prolonged Duration I)` [T1]（`增強詛咒 (Heightened Curse)` 為 **T5 / ilvl 55** 才解鎖，Act 5 後再補）
 - **精魂銜接 (30 → 60 精魂)：**
   - **Lv 17–25（30 精魂）：** 續用 `病疫之難 (Plague Bearer)` (30)。
   - **Lv 26+ 拿到 Lv 8 精魂寶石：** 立刻刻出 **`瘟疫之捷 (Herald of Plague)` (30)**，串 `增幅光環 I (Magnified Area I)` 擴大擴散半徑。
