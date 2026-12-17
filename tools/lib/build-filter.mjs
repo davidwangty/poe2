@@ -5,6 +5,27 @@ import { ROOT, http, writeText } from './core.mjs';
 
 const REPO_API = 'https://api.github.com/repos/NeverSinkDev/NeverSink-Filter-for-PoE2/contents';
 
+const CLEAN_CAMPAIGN_WHITES = `
+# [CLEAN-WHITES] 拓荒隱藏無用白裝 (僅保留：藥水/護符、有洞或有品質拆解裝、高價機會石白底、以及 Lv 1–3 開局裝)
+Show
+    Rarity == Normal
+    Class == "Amulets" "Rings" "Belts"
+    BaseType == "Heavy Belt" "Stellar Amulet" "Sapphire Ring" "Gold Ring" "Breach Ring" "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 38
+    SetTextColor 255 255 255 255
+    SetBorderColor 250 204 21 240
+    SetBackgroundColor 45 35 12 235
+    MinimapIcon 2 Yellow Circle
+
+Hide
+    Rarity == Normal
+    Quality == 0
+    Sockets == 0
+    AreaLevel >= 4
+    AreaLevel <= 64
+    Class == "Bows" "Quivers" "Body Armours" "Boots" "Gloves" "Helmets" "Wands" "Foci" "Tower Shields" "Targes" "Crest Shields" "Sceptres" "Staves" "Crossbows" "Spears" "Bucklers" "One Hand Maces" "Two Hand Maces" "Talismans" "Quarterstaves" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "Amulets" "Rings" "Belts"
+`;
+
 const OVERLAYS = {
   campaign: {
     match: /2-semi-strict/i,
@@ -52,10 +73,10 @@ Show
     PlayEffect Green Temp
     MinimapIcon 1 Green Hexagon
 
-# [PF-4] 高物理／雙弦白藍弓基底 (方便用蛻變→增幅→富豪點出拓荒弓)
+# [PF-4] 高物理／雙弦藍弓基底 (拓荒隱藏一般白弓，保留藍弓檢視詞綴)
 Show
     Class == "Bows"
-    Rarity <= Magic
+    Rarity Magic
     BaseType "Dualstring Bow" "Twin Bow" "Gemini Bow" "Zealot Bow" "Warmonger Bow" "Obliterator Bow" "Artillery Bow" "Cavalry Bow" "Composite Bow" "Warden Bow" "Snakewood Shortbow" "Ironwood Shortbow" "Shortbow" "Recurve Bow" "Heavy Bow" "Warbow" "Greatbow"
     SetFontSize 37
     SetTextColor 165 243 190 255
@@ -75,7 +96,7 @@ Show
 
 Show
     Class == "Quivers"
-    Rarity <= Magic
+    Rarity Magic
     BaseType "Toxic Quiver" "Broadhead Quiver" "Volant Quiver" "Penetrating Quiver" "Serrated Quiver" "Primed Quiver"
     SetFontSize 35
     SetTextColor 165 243 190 255
@@ -122,7 +143,7 @@ Show
     SetBorderColor 74 222 128 255
     SetBackgroundColor 35 28 10 235
     MinimapIcon 2 Yellow Circle
-
+${CLEAN_CAMPAIGN_WHITES}
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================
@@ -347,7 +368,7 @@ Show
 # [INF-3] 白藍權杖基底 (Rattling 送免費骷髏戰士，方便點蛻變/增幅/富豪做過渡權杖)
 Show
     Class == "Sceptres"
-    Rarity <= Magic
+    Rarity Magic
     BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
     SetFontSize 38
     SetTextColor 253 186 116 255
@@ -417,6 +438,7 @@ Show
     SetBackgroundColor 42 26 10 240
     MinimapIcon 2 Yellow Circle
 
+${CLEAN_CAMPAIGN_WHITES}
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================
@@ -619,7 +641,7 @@ Show
 # [SHM-3] 白藍權杖基底 (Rattling 送免費骷髏戰士，方便點蛻變/增幅/富豪做過渡權杖)
 Show
     Class == "Sceptres"
-    Rarity <= Magic
+    Rarity Magic
     BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
     SetFontSize 38
     SetTextColor 153 246 228 255
@@ -700,6 +722,7 @@ Show
     SetBackgroundColor 28 36 16 240
     MinimapIcon 2 Yellow Circle
 
+${CLEAN_CAMPAIGN_WHITES}
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================
@@ -926,9 +949,10 @@ Show
     MinimapIcon 1 Purple Hexagon
 
 # [INF-3] 白藍陷阱武器基底 (拓荒方便用蛻變→增幅→富豪點出 +陷阱等級武器)
+# [INF-TRAP-4] 藍陷阱武器基底 (拓荒隱藏一般白裝)
 Show
     Class == "Traps"
-    Rarity <= Magic
+    Rarity Magic
     SetFontSize 37
     SetTextColor 233 213 255 255
     SetBorderColor 168 85 247 220
@@ -997,6 +1021,7 @@ Show
     SetBackgroundColor 38 22 48 235
     MinimapIcon 2 Yellow Circle
 
+${CLEAN_CAMPAIGN_WHITES}
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================

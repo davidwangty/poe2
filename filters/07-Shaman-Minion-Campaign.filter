@@ -32,7 +32,7 @@ Show
 # [SHM-3] 白藍權杖基底 (Rattling 送免費骷髏戰士，方便點蛻變/增幅/富豪做過渡權杖)
 Show
     Class == "Sceptres"
-    Rarity <= Magic
+    Rarity Magic
     BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
     SetFontSize 38
     SetTextColor 153 246 228 255
@@ -112,6 +112,26 @@ Show
     SetBorderColor 45 212 191 255
     SetBackgroundColor 28 36 16 240
     MinimapIcon 2 Yellow Circle
+
+
+# [CLEAN-WHITES] 拓荒隱藏無用白裝 (僅保留：藥水/護符、有洞或有品質拆解裝、高價機會石白底、以及 Lv 1–3 開局裝)
+Show
+    Rarity == Normal
+    Class == "Amulets" "Rings" "Belts"
+    BaseType == "Heavy Belt" "Stellar Amulet" "Sapphire Ring" "Gold Ring" "Breach Ring" "Solar Amulet" "Amethyst Ring" "Unset Ring"
+    SetFontSize 38
+    SetTextColor 255 255 255 255
+    SetBorderColor 250 204 21 240
+    SetBackgroundColor 45 35 12 235
+    MinimapIcon 2 Yellow Circle
+
+Hide
+    Rarity == Normal
+    Quality == 0
+    Sockets == 0
+    AreaLevel >= 4
+    AreaLevel <= 64
+    Class == "Bows" "Quivers" "Body Armours" "Boots" "Gloves" "Helmets" "Wands" "Foci" "Tower Shields" "Targes" "Crest Shields" "Sceptres" "Staves" "Crossbows" "Spears" "Bucklers" "One Hand Maces" "Two Hand Maces" "Talismans" "Quarterstaves" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "Amulets" "Rings" "Belts"
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
