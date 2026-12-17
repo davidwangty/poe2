@@ -93,7 +93,7 @@ Act 2 取得第 1 次昇華 (`懾人劇毒`) 並拿到 **T2 輔助寶石**（ilv
   - 連線：`專注詛咒 (Focused Curse)` [T2] + `詛咒地面 (Cursed Ground)` [T3] + `延長持續時間 I (Prolonged Duration I)` [T1]（`增強詛咒 (Heightened Curse)` 為 **T5 / ilvl 55** 才解鎖，Act 5 後再補）
 - **精魂銜接 (30 → 60 精魂)：**
   - **Lv 17–25（30 精魂）：** 續用 `病疫之難 (Plague Bearer)` (30)。
-  - **Lv 26+ 拿到 Lv 8 精魂寶石：** 立刻刻出 **`瘟疫之捷 (Herald of Plague)` (30)**，串 `增幅光環 I (Magnified Area I)` 擴大擴散半徑。
+  - **Lv 26+ 拿到 Lv 8 精魂寶石：** 立刻刻出 **`瘟疫之捷 (Herald of Plague)` (30)**（無 AoE 標籤**無法插增幅光環**；精魂夠可串 `清晰 I (Clarity I)` 回魔或 `食人 I (Cannibalism I)` 殺回血，精魂緊時免插輔助即可）。
   - **Act 3 累計 60 精魂：** 推薦 **`瘟疫之捷 (30)` + `風魔舞者 (Wind Dancer, 30)`**（穩健閃避）或 **`瘟疫之捷 (30)` + `病疫之難 (30)`**（爆發推圖）；若智慧已達 21，打王可改開 `凋零光環 (30)`。
 
 ### 階段 3：Act 4–6（Lv 46–65）推圖加速期
@@ -119,7 +119,7 @@ Act 5 拿到 +40 永久精魂（劇情總計 **100 精魂**），同時補齊第
 | **毒氣箭矢 (Gas Arrow)** | 破甲＋毒雲 | `衰敗 (Corrosion)` + `增幅光環 I/II` + `極速苦痛 I/II` |
 | **絕望 (Despair)** | 降混沌抗性 | `增強詛咒 (Heightened Curse)` + `詛咒地面 (Cursed Ground)` + `延長持續時間 I/II` |
 | **病疫之難 (Plague Bearer)** | 爆發收尾（選用） | `增幅光環 II (Magnified Area II)` + `混沌專精 (Chaos Mastery)` |
-| **瘟疫之捷 (Herald of Plague)** | 常駐精魂 (30) | `增幅光環 I/II` + `混沌專精 (Chaos Mastery)`（本身不造成傷害，勿串傷害輔助） |
+| **瘟疫之捷 (Herald of Plague)** | 常駐精魂 (30) | `混沌專精 (Chaos Mastery)` [T5，+1 等不加保留]；精魂充裕可選 `清晰 I (Clarity I)` / `食人 I (Cannibalism I)`（無 AoE 標籤不可插增幅光環，本身無傷害勿串傷輔） |
 | **凋零光環 (Withering Presence)** | 常駐精魂 (30) | `延長持續時間 I/II` |
 | **風魔舞者 / 鬼魂之舞** | 防禦精魂 (30) | 依純閃避或 EV/ES 配置擇一，或精魂 120+ 雙開 |
 

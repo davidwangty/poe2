@@ -26,6 +26,12 @@
       "requiresContext": "冷卻|次數|更少|-30%|30%",
       "severity": "warn",
       "reason": "多重陷阱 (Multitrap)：多丟 1 個陷阱但 30% 更少傷害，且每個陷阱都消耗 1 次冷卻使用次數。請寫明代價。"
+    },
+    {
+      "id": "magnified-area-not-on-herald-of-plague",
+      "support": { "zh": "增幅光環", "en": "Magnified Area" },
+      "forbiddenOnSkills": ["瘟疫之捷", "Herald of Plague"],
+      "reason": "瘟疫之捷 (Herald of Plague) 沒有 AoE 標籤，無法插 增幅光環 (Magnified Area)；僅支援持續增益輔助（清晰/活力/食人/精準）或 混沌專精。"
     }
   ],
   "skillFacts": [
