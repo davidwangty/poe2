@@ -13,7 +13,7 @@ export function regenTrees(onlySlug) {
   for (const b of BUILDS.filter((x) => !onlySlug || x.slug === onlySlug)) {
     const r = renderTreeSvg({
       className: b.className,
-      targets: b.targets.map((t) => ({ name: t.name, label: t.label || t.zhName, stage: t.stage })),
+      targets: b.targets.map((t) => ({ nodeId: t.nodeId, name: t.name, label: t.label || t.zhName, stage: t.stage })),
       outFile: b.svg.out,
       title: b.svg.title,
       synergyRe: b.synergyRe,

@@ -122,6 +122,7 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
   const ovMap = classOverrides[cfg.className] || {};
   const s = graph[startId];
   const resolved = cfg.targets.map((t, i) => {
+    if (t.nodeId && graph[String(t.nodeId)]) return { ...t, id: String(t.nodeId), order: i + 1 };
     const wantLow = t.name.toLowerCase();
     const ids = (nameToIds.get(wantLow) || []).slice();
     for (const [ovNodeId, ov] of Object.entries(ovMap)) {
@@ -214,8 +215,8 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
 
   const actMaxStep = {};
   for (const a of allocList) actMaxStep[a.act] = Math.max(actMaxStep[a.act] || 0, a.step);
-  // Ensure monotonic actMaxStep for acts 1..5
-  for (let act = 1; act <= 5; act++) {
+  // Ensure monotonic actMaxStep for acts 1..6 (act 5 = Lv 80 T1-T15, act 6 = Lv 100 Endgame)
+  for (let act = 1; act <= 6; act++) {
     actMaxStep[act] = Math.max(actMaxStep[act] || 0, actMaxStep[act - 1] || 0);
   }
 

@@ -1,61 +1,61 @@
 {
   "leagueName": "Conquerors of Wraeclast",
   "leagueUrl": "conquerorsofwraeclast",
-  "total": 74915,
+  "total": 124073,
   "status": 0,
   "category": 0,
   "hardcore": false,
   "frozen": false,
   "statistics": [
     {
-      "class": "Duelist",
-      "percentage": 9.257249185920298,
-      "trend": 0
-    },
-    {
-      "class": "Infiltrator",
-      "percentage": 8.699023104357265,
-      "trend": 0
-    },
-    {
       "class": "Master at Arms",
-      "percentage": 7.768646301752209,
-      "trend": 0
-    },
-    {
-      "class": "Shadow",
-      "percentage": 6.559156458365638,
-      "trend": 0
-    },
-    {
-      "class": "Deadeye",
-      "percentage": 5.721817336021089,
-      "trend": 0
+      "percentage": 23.352328139986618,
+      "trend": 1
     },
     {
       "class": "Acolyte of Chayula",
-      "percentage": 5.6442859358040005,
-      "trend": 0
+      "percentage": 13.870507540159105,
+      "trend": 1
+    },
+    {
+      "class": "Infiltrator",
+      "percentage": 9.638185203394885,
+      "trend": -1
+    },
+    {
+      "class": "Deadeye",
+      "percentage": 6.134489679130162,
+      "trend": -1
+    },
+    {
+      "class": "Gemling Legionnaire",
+      "percentage": 5.799998387993777,
+      "trend": 1
     },
     {
       "class": "Infernalist",
-      "percentage": 5.365172895022484,
-      "trend": 0
+      "percentage": 5.785490331992682,
+      "trend": -1
     },
     {
-      "class": "Tactician",
-      "percentage": 4.993022173980463,
-      "trend": 0
+      "class": "Titan",
+      "percentage": 4.387880937220418,
+      "trend": 1
     },
     {
-      "class": "Monk",
-      "percentage": 4.729415413242363,
-      "trend": 0
+      "class": "Assassin",
+      "percentage": 4.20814224342906,
+      "trend": -1
     },
     {
-      "class": "Witch",
-      "percentage": 4.2177081718095835,
-      "trend": 0
+      "class": "Blood Mage",
+      "percentage": 3.014451635783314,
+      "trend": 1
+    },
+    {
+      "class": "Knight",
+      "percentage": 2.9830175144476057,
+      "trend": 1
     }
   ]
 }

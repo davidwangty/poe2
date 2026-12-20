@@ -26,6 +26,57 @@
    - 基礎目標只能同時承受 **1 層中毒**；點出昇華 `懾人劇毒 (Overwhelming Toxicity)`（上限變為 2 倍，代價 50% 更少中毒持續時間）＋天賦 `蓄積毒素 (Building Toxins)` (+1，代價持續 -20%) ＋ `疊加毒素 (Stacking Toxins)` (+1，代價幅度 -20%) ＋輔助 `遞增之毒 (Escalating Poison)` (+1，代價持續 -20%) 後，打王可同時疊到 **6–8 層**。
    - 因為昇華與疊層天賦都會縮短持續時間，天賦務必補齊 `持久毒素 (Lasting Toxins)`、`遞增毒素 (Escalating Toxins)` 與 `劇毒泥漿 (Toxic Sludge)`，確保在持續時間內疊滿層數。
 
+
+### 三價位 Endgame 強度評測與 PoB2 實測（對照 1.0 全流派平均）
+
+> **採購策略：** 手上有神聖石時**優先搶買「看漲的畢業傳奇、傳奇珠寶與血脈輔助」**，金裝可晚點等跌價再補。跨流派完整搶購表（含全部 12 種 1.0 傳奇珠寶與市集直連）見 → [PoE2 1.0 畢業傳奇提前採購清單](../07-economy/endgame-uniques-buying-guide-1.0.md)
+> **PoB2 實跑驗證基準：** 以下三價位皆由 **Path of Building 2 (v0.26.0 · PoE2 1.0)** 載入完整天賦（含 8 昇華＋2/3/4 珠寶洞）、5–6 連技能與裝備實跑驗證（設定：巔峰頭目 Pinnacle Boss、10 層凋零＋緩速＋目標中毒啟用，僅計 `毒爆箭矢` 單技 FullDPS（未計入打王 `毒素植栽`＋`毒氣箭矢`＋`病疫之難` 額外爆發）。）。
+> **評分標準：** **以 1.0 全流派 Endgame 平均水準（★★★☆☆）為基準橫向比較**，不因造價提高就盲目加星，誠實呈現流派本身短板與代價。
+
+三價位 PoB2 實測數據與跨流派真實評分
+
+| 指標 / 橫向評分（★★★☆☆ = 1.0 全流派平均） | 🟢 T1–T15 異界起步（≤5D · Lv 90 · 非完全體） | 🟠 T16／巔峰王畢業（~100D · Lv 95） | 🟣 最終完全體（上不封頂 · Lv 100） |
+| --- | --- | --- | --- |
+| **PoB2 巔峰頭目 FullDPS** | **26,813**（2 珠寶洞） | **79,456**（3 珠寶洞） | **211,678**（4 珠寶洞） |
+| **PoB2 生命 / ES / 總 EHP** | 2,016 / 0 / **8,594** | 2,291 / 0 / **12,600** | 2,541 / 0 / **18,783** |
+| **PoB2 精魂 / 格擋 / 閃避 / 移速** | 180 精魂 · 格擋 0% · 閃避 40% · +29% | 220 精魂 · 格擋 0% · 閃避 51% · +33% | 220 精魂 · 格擋 0% · 閃避 63% · +33% |
+| **傷害輸出強度** | ★★★☆☆（26.8k，裂舌＋2 綠寶石略高於平均） | ★★★★☆（79.5k，瑞佛的狂暴＋箭袋綠寶石大幅領先平均） | ★★★★★（211.7k 單技巔峰 DPS，全遊戲 T0 輸出） |
+| **生存坦度強度** | ★★☆☆☆（2,016 血／0 ES／8.6k EHP，一擊線偏低） | ★★★☆☆（2,291 血／12.6k EHP，中規中矩靠風箏） | ★★★☆☆（2,541 血／18.8k EHP，純血閃避依然遜於 ES 格擋流） |
+| **清怪速度** | ★★★★☆（裂舌分裂穿透＋瘟疫之捷，低造價即高於平均） | ★★★★★（額外箭矢雙弦弓一箭清群，T0 清怪） | ★★★★★（雙額外箭矢鏡子弓＋獵首，頂級清圖） |
+| **打王表現** | ★★★☆☆（需打毒莢完整循環且容錯偏低，約平均） | ★★★★☆（79.5k 持續毒傷＋10 層凋零，高於平均） | ★★★★★（21.1 萬單技＋毒素植栽極速壓血） |
+| **刷圖速度** | ★★★★☆（+29% 移速＋追獵者衝刺防重暈，高於平均） | ★★★★★（+33% 移速；換森林之后可達 +75%，T0 速刷） | ★★★★★（獵首 60 秒偷詞，全遊戲最頂尖速刷） |
+| **續航能力** | ★★★★☆（裂舌自帶 7% 血偷＋6% 魔偷，反而最省心） | ★★★☆☆（換黃弓後微降，須靠飾品擊殺回魔補魔） | ★★★★☆（高速擊殺回魔＋無限藥劑充能） |
+| **操作難度** | ★★☆☆☆（偏簡單：刷圖單鍵、打王丟毒莢） | ★★☆☆☆（偏簡單：留意武器套裝 II 綁定） | ★★☆☆☆（偏簡單：高機動風箏） |
+
+### 完全體 PoB2 匯入碼（PoB2 v0.26.0 實跑驗證）
+
+> 直接複製代碼貼進 PoB2「Import/Export Build → Import from code」，全部 12 套總集亦收錄於 [pob-codes-1.0.md](pob-codes-1.0.md)。
+
+<details><summary>🟢 低價位（≤5D · Lv 90 · FullDPS 26,813 / EHP 8,594）PoB2 匯入碼</summary>
+
+```text
+eJzVWVtv2zgWftevIAQU-2DuhneRRdJBkqZNBsk0jdsZYF8GjEU73FKkR6KSyb9fUJLvTut2Bxjsi0EensNzvnMjKR__9GflwKOpGxv8SY7_hXJg_CSU1s9O8s-f3v1T5j-9yY5vdXz4MD1rrUsr5E0GwHE3A848GneSK5SDqOuZib8uNkO_4xxMnG6aX3RlTvI77WemzoFuJsaX56uFtPnU-jItVtr6cZh8MfF9Hdr5SY5z8GjN000ozUl-fnp9Ps6POvWfamOAnkT7aMZzM0mciQ7AcZqCaKMzJ_mFL2e6Mr-78JSDWBuzNA__jgbzrsqTnGzYNVB8KE1zknPEuIJcCI4h5YQySLkQCGLJmYREKkUgFkwgKIqCQIE44lBwhFRiZAwyjhWFDEkKGRVFAYniuICUFAhDIriSEDPBJSQk0bnqhIjiChKJOIKCSikh5QphKAgTDOJCcgYxIZxCSnDaWSklIKVMUMg4RQwKVEgoMMYKCsoohkJxDAkVKJELhiHDCBcQMyIIxFwUuBsXCVMhIKG0YJBwhKBAFEHMlRSQMJasoAVXUGDKBcSEKQkpogxDohiXkFOuOKRSEAk5JwWHmEiFICMYS4hRQSmkEhEOsVIIEkkKAknBcfeLEMRYEg45U5JByhDmEDMpCeQoeVykOAglIEYEQc4ExZAiTAkkuGAiOVlhmPxUQC4Q48kLSkAuKVGQYsURlFwoyApcFBBjURBIFaIF5EWBEWSMi6Q3QVG0EJAJmsaIEQq54KyAmGCpICWSK4g5xgxyhCWDTCChoEApXlRJBZliMuHHBYNYSsEgKZJFpPOopBAzjiQkChUMqkKl2CiFIaUFTd6WQkKqiCKQoSHDU453NdIs5ktKl7MpfTvlObDRVGmKcSqbbaZkxBoP6Uur2-5oQ8PxUSqqru6OUuF1o_EX61yzqME0GZu4XocDCdhyRV3QgfH63pnyJI91a_rCP13t1BW-9RPXlubKv2ude3s7XvA6fZ96zm2wTfD3bd1EcFrX4Sl_kx2_NxXwuhp6wi4LmPVgb0zUpY766Cqaqjl6n346ze9N1UudJalBaOhyBOXgj1Y7G5_7ySaIox39b40u3TPoNwRXVwep74V6mXE7n4c6fnoKP27E-MlOIzidTp2dRHu4HZ3cSuyvMKXzqfUzcOv0LIXyEDN6vQvRheSPmnBppvEgvYlx0P3j2u703JbgNEY9-dIc6vhOaJD5Ma_3W6WC__Fam2rXrIrtrWnm2ta7JbZYOCyzB96_E8mlqbUrQZguknBPimxxHJYuSejD9Pvz86-H-JuND6bu6qw2jfGTPSD38BwCcym2khqQyr8FqC_BW-0nZk9mri8eBs2XC_bvj95wTA5nXn9U9idkN-70DWdlGm8elYmyPCbvdG3j82vw-Zerj58vsrGzj6aOwc9ak_3baBciOAtP2cferteAoOy0LBvAJIgBFATcPjw3dqIdeKsrPTPZSLxKK-e1jR350kZw_pCQZtfGTB5A8apL9oVY33oGaaAbcG2nC1bxDdYb7XXWnZoNeBfqL4vxrTX1xADtHPjUvRMaoKfR1B2T9bPsuAvJm2zlC7Lmi7vTu4tsuMyDszro8sHoEnxsk2-yHcJVNXd2YmPzGuDeOTR5QGy7JhGHRtuzYZZI5KuMlL9KiVkb3Zhysf5k40MKC-hjno1wErlOaZQclnDf1uE_ZhKtMwsmjNZ3Gnw5nhtTZiOB0gaV_tNWbdVHYNdF9CUXXfwKLo2rTMwuW5_cfBlCuZEyIyo7DRePOj2IwJ1Op2s2knxH74jKLoHe2dqAO9PYJnbJs6CfB1du0Anv6Q86NOsLuwDYVwCchfI5G1ftbOZMDc6DjpsAMOZ7EWC0D0JHG89tbWM2Ymg_oIF-bWcP0afeuIFKHoqK76lir7-YextNNp5bb0pwVuuJqZstSEnBzWB4fwNsQPDgwpvKmiZLJky6yk2Mw7Uy-FTR2QiL_faNxK4_dm0WL0Wif7eDsxBik13rSbK9G69bTjcy-SY8msr4uMjlvTlF9gaPka9EgPK9-bYLpvgGmNOqdSZm4-D0crLRM0Z4I1_IAcU8omhdZB_moS6S_IXrPKTdGpDlHlc-GufszOxHJ19Cl5oWuEtew9lpZeLDcxO7-Q64_Zmy3gLZ11rgSO52p-_tEru41Ldxkf8BVxdEsnM8HorrhabADwgYRrsN4e65cTo-6H804DxYl32ovY4GnBkXs5HaTR62ceq8c7r50i2AOzMJj6Z-BrWOJksdrAq1WXWRvUd1V7DONA24sf5rfHvA4BfD1Peji6q_P-NsGGWYbHQHPfM2tqXpbhK9zHNogfXdU3OL-4XzdfPovA--bUwDZrrrrdM6VODij9bO52Z5J8BsXWKr7-yB-eL1Ywsm-T-Eubx07vs8ky6Yvvsy-5vR8-ABXvtG1H9G2mEhKxayzdJfRFYMdJshHfTgtK5CW6-42DbXexceTbNi4LvbhLi2LrbX-z6_Yii2GfrOuWKQexnWoKodE4xbU4DR9vrP5sk48MK3uW22l77O9UFcPjK6l0U3PA9-amfDI6OfbD4zlrTtmF_5ebtQbrypnq-as9A0OWhi3f0VcGu91xPXP3nWuavWRTt31tT9y9CU49Q-zkPrYw58W92beumJdcFJ8KVN35XS3eZ57MKTKXNwH4Iz2q-9r16W6Wtqr1TvpiXc3lH9ND3Ztv_O-C82Ps_I
+```
+
+</details>
+
+<details><summary>🟠 中價位（~100D · Lv 95 · FullDPS 79,456 / EHP 12,600）PoB2 匯入碼</summary>
+
+```text
+eJzVWVlv3DgSftevIAQE--CaNW-RgZ2Br9geOBnHncw8DugWu80NJfVIlB3_-wUltfv2dLIDDPalwaOKVV-dpPro52-FR4-2blxVHqfk3zhFthxXuSunx-mXz-9_UunP75KjWxMefp2cts7HHfouQeiomyFvH60_TrVIUTD11Ibf5ofhP0iKxt40zUdT2OP0zpRTW6fINGNb5meLjXj4xJV53CyMK0fV-KsNl3XVzo5TkqJHZ58-VLk9Ts9Obs5G6WEn_nNtLTLj4B7taGbHkTKuI3QUpyi44O1xelHmU1PYPwqXpyjU1r6oR_7Ag3rX-XFKV_QaVsoqt81xKjAXGoSUggATlHFgQkoMRAmugCqtKRDJJQaZZRQkFliAFBjrSMg5cEE0A44VA85klgHVgmTAaIYJUCm0AsKlUEBpXBe6Y6JaaKAKCwySKaWACY0JSMolB5IpwYFQKhgwSuLJWmsJjHHJgAuGOUicKZCEEA2ScUZAakGAMonjcsYJcIJJBoRTSYEImZFunEVMmQTKWMaBCoxBYoaBCK0kUM6jFiwTGiRhQgKhXCtgmHECVHOhQDChBTAlqQIhaCaAUKUxcEqIAoIzxoApTAUQrTFQRTMKNBOk-8UYCFFUgOBacWAcEwGEK0VB4GhxGf0gtQSCKQbBJSPAMGEUKMm4jEbWBKKdMhAScxGtoCUIxagGRrTAoITUwDOSZUCIzCgwjVkGIssIBs6FjHIjFM0yCVyyOMacMhBS8AwIJUoDo0poIIIQDgITxYFLLDVIrBRwRYgEyYimICnWEqjihAPPlIiRgGUExzMFjGmlgWuuoqVIxoEoJTnQLOpOGQYuMkKBsYxq4Jzi6HtJCDAiFQMi4g8XWAHVOOOgMx19rDWJPCx6TUkFTFNNgeMhU2KudLnWzOcvK13sxzToVEuRC7aIU0Ji-q0TRRWXaOg2mk7TJSLW53En83BFjaPDmMFdkh_GLO9Go6_O-2ae8HEysmE56Ycl5PLF6nwd2dLce5sfp6FubV9lThYndVXGlWPf5va6fN96f347mtN6cx8L3G3lmqq8b-smoJO6rp7Sd8nRpS1QaYqhAG2SoGkP9oMNJjfBHF4HWzSHl_Gnk3xpi57rNHINTENJpThFf7bGu_DcT1ZBHG7IP7cm98-oPxBdX-8lvmfqeUbtbFbV4fNT9eNKjJ7cJKCTycS7cXD769HxLdj-DlU6m7pyim69mUZX7qNGL3fOOuf8URWu7CTsJTcSDrJ_XNqdmz4Zn_-rQe9tXY1deN5L9sDWzJl-QI_-rJj0P55uE-ObRb6d22ZmXL2ZZfON_YJ7oP0nkVzZ2vgcVZN5HG6JkjWK_SImMv06-f4Q_fsh_u7Cg627VKttY8vxFpBbaPaB-cK24BqQqn8EaJmjc1OO7ZbIXN7cD1qZz8m_33tDpxzaXt8t-ybZjTt5Q7uM49VuGVdeOuWdqV14fovuTu4ukuHCjM5b45vQ-eu0ekrWpp96Hd8iipPrYubd2IXmLSLJafWETkIw468NmrjaIlMik-cu1nTj-7aYECneRFPX1jQ2R7cPz40bG4_OTWGmNjnJ8wZxikKFMrWxe8Dixk20V8wY4z26rav_2HFw3qLeAglRywJ6hdBoZm2eHFARDzi334KNuJOjzjfvkoVR6C6jnNaVyR-sydGn1j3aOtlYWDFGB6RTV67DiIuDnXoy2uHl-DVCQZdRDftPLjxEn8yhH9B97MN320d39inMN1e0BbpxE7vFRGyXiS5-Q1fWFzYkV20ZbI2uqipfiZcDoXCUcPFo4ksM3ZnYaZMDQvCG4AOm3sTF9zGU7mzjmhAT5mX9rPL5yjoV_fqDqZrljU0E_BUEp1X-nIyKdjr1tkZnlQmrCEgmtkNgm7Y7EN3aaOZqF5IDjrcDGtZv3PQhlDHNVlCpfVGJXaiGW-Glrx5tk4xmrrQ5Oq3N2NbNCrguGomK8hh9LRpfiyGCt_iSbvf7DlduYpO7sPVfFtBpVYUmuTHjiKwbL-NiKzXnQ_VoC1uGF4XpFoUF3aowp6-4iok90WR_geakaL0Nyajy5mWyUl0OyEpg7VMWD_qwnbNsBT1kUDzgwnc2Mn4JSZMcsI7rugzWeze12-GpnYH48Nygu2g2kpwUNjw8N6Gbb6DbHvNL1ZJtdIfl-DwgZEs2fmdB2QSm_xoY_R-AdbZlr_aLVyvljgIi9nAZwUvQvny8_vTlIrkup7ZsY5v8ElzMJXRqfUiuTGxsZw-mLtDIx1Sj-E2Mu_feNF_RnR1Xj7Z-RmY2887m6LqMmgT_nNCVznxflW1jGzQ1XT2a1FWBLv5s3Wxmc3RjJ4MBv4PpLuLvubYgJJsIT-IxTUDhwaJzU38tbdMkn11hf7qpmoDOnSmqMk9uXOGCzVGoohPvTO7a5i0aFcb75GMV4i0N3ZqmcY_zbEMuloxIh4xvKjStTRnQpXEl4p2tBs-aBl18C7UZImK45nzPmbsL8RYT7LzcDB3iouhfIzQZRglZrZxmWrrQ5rZ7r_Q8z1WLXNm93deod1xSVnvHqw4dLlYxvhYcayV5C8ydF5Q1mOz_EObLFX7b9y5fhe5Ncpz-bs2sKhFZ-ujWf5jbIKELErpO0t_mFgRsnSBeltBJXVRtvaDi61T9xWNBIDaPqcLSvlzf71vggiBbJ-h7yoJAbSVYgqo3VLB-SQDB6_u_2Cfr0Y4voutk27-Jbhy266to7-uXl133nOuGZ1U5cdPhZddPVt92L2vroXFdztq5dFva4vm6Oa2aJkX9w-44vXVlaca-f2cuUxetDy5W8rp_jtt8FIvMWdWWIUVlW9zb-sVgy4zjquzffhdR3shXTzZP0X1VeWvKpUftbp4-9bZy9WZ6gdsbqp_Gd_L6f1b_BRFMZuQ=
+```
+
+</details>
+
+<details><summary>🟣 最終完全體（Lv 100 · FullDPS 211,678 / EHP 18,783）PoB2 匯入碼</summary>
+
+```text
+eJzVWetv3DYS_66_ghBQ9IOnZ75FBnYKv5L4zmldb9p-LJgVd5cXSdyKXDv-7w-UtN6XnHNyBYr7siCHM5z5DedBak9-_FxX6N62wfnmNCf_wDmyzdSXrpmf5r9-ePODyn98nZ3cmrj4eXa-clVaoa8zhE66Garsva1Oc4JxjqJp5zb-tt4N_0FyNK1MCD-Z2p7md6aZ2zZHJkxtU15sFtLuM9eUabE2rpn46Scb37Z-tTzNSY7unX1470t7ml-c3VxM8uNO_4fWWmSm0d3bydJOE2eiI3SSpii6WNnT_Kop56a2f9Tmc45ia-2TeeQPPJh3XZ7mdMeugdL40obTXGAuNAgpBQEmKOPAhJQYiBJcAVVaUyCSSwyyKChILLAAKTDWiZFz4IJoBhwrBpzJogCqBSmA0QIToFJoBYRLoYDSRBe6E6JaaKAKCwySKaWACY0JSMolB1IowYFQKhgwStLOWmsJjHHJgAuGOUhcKJCEEA2ScUZAakGAMokTueAEOMGkAMKppECELEg3LhKmQgJlrOBABcYgMcNAhFYSKOfJClYIDZIwIYFQrhUwzDgBqrlQIJjQApiSVIEQtBBAqNIYOCVEAcEFY8AUpgKI1hioogUFWgjS_WIMhCgqQHCtODCOiQDClaIgcPK4TOcgtQSCKQbBJSPAMGEUKCm4TE7WBJKfChASc5G8oCUIxagGRrTAoITUwAtSFECILCgwjVkBoigIBs6FTHoTFM0KCVyyNMacMhBS8AIIJUoDo0poIIIQDgITxYFLLDVIrBRwRYgEyYimICnWEqjihAMvlEiRgGUCxwsFnKbTlymsEp1zKASVIEk6BqI0ZUCK5DqmFOHANNUKKKEFB4KJBi6S7bpgSYaRFJScAWNaaeCaq-R_kpiVkhxokTxCGQYuCkKBsYJq4JziFFGSEGBEKgaUkLSqtGZASDKISck4EKEYEC6wAqpxwUEXOkWU1iTtxVKMKKk6MylwPORlyswus8N6_kTpMi0lXWdyjly0dZoSkpJ9nymZvsVDx3g6BFtMbJQpwdli4n1p6Qw73rH15DgVla7uHKfC040mn1xVhXUNSpOJjdt1aCAhV26oazqyjflY2fI0j-3K9oXvbLNTV_hcM61Wpb1u3qyq6vJ2suatzMdUdG-9C775uGpDRGdt6x_y19nJW1ujxtRDTTxkQfMe7HsbTWmiOb6Otg7Hb9NPp_mtrXup8yQ1CA1lnpIc_bkylYuPpzntmsU2iOMD_ZfWlNUj6jdE19cvUt8L9TKT1XLp2_jhwW-MwF9pxOTBzSI6m80qN43u5XZ0chuxv8KUzqeumaPbyszTUb7EjF7vWnQt-a0mvLOz-CK9iXHQ_e3a7tz8wVTl9wG9sa2fuvj4It2DWFgLfYMd_V4p6b893WamCpt8u7RhaVx7mGXrhZcF98D7dyJ5Z1tTlcjP1nE4EiV7HC-LmCT08-zrQ_Svh_i7iwvbdqnW2mCb6QjIEZ6XwHwS20gNSNXfArQp0aVppnYkMrcXXwatKdfsX396Q6cc2l7fLfsm2Y07fUO7TOPdbpkoT53yzrQuPr5Cd2d3V9l717a-RZcrU4XYHde5f8j2pr_0Jr5CFGfX9bJyUxfDK0Syc_-AzmI0008BzVxrkWmQKUuXSrqp-q6YUSq-S55urQm2RLeLx-CmpkKXpjZzm52VZUCSougRIfRg-UiklZvkr5QxpqrQbev_bafRVRb1Hsgo39bQW4QmS2vLQxPpgYUhO-nO63W2cRTdd9Tw2EHnrTflwpoS_bJy97bNDgg7HurQsQRB7kNLxMGyga1zgvgio1TbSIf1BxcX6aDW7jiiL_AZUc_67Eh3Tq_NZ1evanTjZnbERew5F139ht7ZqrYxe7dqom3RO-_LnSA6KhROGq7uTXowojuTum92RNih4iOmvkvEN-nw7mxwIaYkeqJf-KrcoadwS_SF8WF74RAB_wKCc18-ZpN6NZ9XtkUX3sRdBJTjcQhyBILoaJOla13MjjgeBzTQb9x8EZuUezuo1EtRiedQDTfFt5W_tyGbLF1jS3Temqltww64LhqpTPr4F6PxSzFE6IgjOB112jNHeYhNPoet_wCCzr2PIbsx04SsG2_jYjuF6L2_t7Vt4sZgPHJy4wZz-oWjYuKFaIr_guasXlU2ZhNfmafJTnU5IjuBxV6Q9kcCb4uMgh4yKG1wVXU-MtUWkpAdsU7quom2qtzcjsNTzwbi4jGgu-Q2kp3VNi4eQ-zmB-jGY76vlp0J4qBjbMfnESH_e0E5BKa3gP360_Uvv15l_zKVacrWfB_QB7-aLrIOzp2dVXYaA_LLpQ8u2h7l4Y4EH275zppy0RXQNLx_ROe2iutasouIqO5MY2ubeVys55f2c7Rpy-z3hW3Qo1-h7mJk0J1pLap9E6JtoVuYG9cgFwN670s3c7YNaOZbJDEKduqbcqxHEnJo9G3rQp2i79xWzs6yS2dq35TZjatdtCWKvjvZkUjdf02vA_bCt-1qGW05ZgE9tOAsQQkRxYVFl6b91NgQsg-utj_c-BDRuEF3pnSr8ApNalNV2U8-pmsYujUhuPt16iCX8j_xIVMFj-ataSJ6mxzHv0swhvgzAV19jq0Z4na4x3zNns_fZkZc8GwbHsr9Vd0_N1g2jDKyWwbNvHFxVdruQdLLpIhwTfc436vxz9w4drf86JtVsKELKluiWetrdPXnyi2X9umWRPG2xF59HYH5bK_eg8n_D2E-3dHHPmhVPnaPjtP8d2uWvkFk66ta_-XtgIVuWOg-S3812zCwfYZ080Fnbe1X7YaL73P1t4gNgzjcxsetdbm_3vezDUOxz9A3iA2DGmXYgqoPTLDVlgKC99f_aR9shZ75LrrPNv5l9GCz8W-jB2zPfR3tQ-Lphdc967rhhW9mbj688PrJ7hvvibYfQdfNcrXWbhtbP16Hcx9CjvoX3ml-65rGTKv-vbnNXa-q6JaVs23_LLflJNWiC79qYo6aVf3Rtk9-3RZMHaN7Yl0lfZPKP9gyRx-9r6xpth63z8v0GToq1bvpCW7vqH6a3sv7_6f9BwUiiEU=
+```
+
+</details>
+
+> **代價提醒：** `瘟疫之指` 無法施加元素異常且手套無血抗；`森林之后` 扣 10–15% 火抗且其他移速詞無效；`瑞佛的狂暴` 務必綁定**武器套裝 II** 才能吃到 +30% 更多傷害。
 ---
 
 ## 二、昇華天賦順序 (Pathfinder — 8 點完整路線)
@@ -63,7 +114,7 @@
 
 ---
 
-## 四、1 級到異界：分階段技能連線與實戰教學
+## 四、技能連線完整路線（Act 1–6 拓荒 → Endgame 完全體）
 
 > 輔助寶石均依插槽優先度排序（`①②` 基礎 2 孔 → `③④⑤` 工匠石解鎖），並標註實際取得階級（`T1`–`T5`）與代價。
 
@@ -109,19 +160,17 @@ Act 5 拿到 +40 永久精魂（劇情總計 **100 精魂**），同時補齊第
 > - **去哪裡刻：** 屬於**神秘學 (Occult)** 精魂寶石，使用 **Lv 4+ 未切割精魂寶石** 時請切到「神秘學」或勾選「顯示全部寶石」。
 > - **務必壓等：** 它是純智慧寶石——**Lv 4 僅需 21 智慧**，升到 Lv 20 則需 **157 智慧**。遊俠壓在現有智慧穿得上的等級（Lv 4–8）並串 `延長持續時間 I (Prolonged Duration I)` 即可穩定疊滿 10 層，不要盲目升級。
 
-### 階段 4：異界終局（Endgame T1–T15+）完整技能連線
+### 階段 4：Endgame 完全體技能與精魂連線總表（含昇華／武器自帶技能・確定版）
 
-| 技能（繁中 / English） | 用途 | 推薦 5–6 連輔助寶石（含主要代價提醒） |
+| 技能（繁中 / English） | 來源與精魂定位 | 確定版 5–6 連輔助寶石（≤5D → 100D+ 血脈升級） |
 | --- | --- | --- |
-| **毒爆箭矢 (Poisonburst Arrow)** | 主力清圖 | `多重射擊 II (Multishot II)` + `爆裂瘟疫 (Bursting Plague)` + `致命毒藥 II (Deadly Poison II)`（T4，-30% 擊中傷／+100% 中毒幅度）+ `疾速攻擊 II (Rapid Attacks II)` + `穿透 II/III`（或 `分裂 (Fork)`，T3，分裂後 -30% 傷害） |
-| **毒素植栽 (Toxic Growth)** | 頭目爆發核心 | `集中範圍 (Concentrated Area)` + `遞增之毒 (Escalating Poison)`（-20% 持續）+ `致命毒藥 II (Deadly Poison II)` + `極速苦痛 II (Swift Affliction II)` + `分量 (Heft)`（T5，+30% 最大物理擊中傷，120% 耗魔） |
-| **藤蔓箭矢 (Vine Arrow)** | 緩速＋增幅 | `延長持續時間 II (Prolonged Duration II)` + `增幅光環 II (Magnified Area II)` + `凋零之觸 (Withering Touch)` |
-| **毒氣箭矢 (Gas Arrow)** | 破甲＋毒雲 | `衰敗 (Corrosion)` + `增幅光環 I/II` + `極速苦痛 I/II` |
-| **絕望 (Despair)** | 降混沌抗性 | `增強詛咒 (Heightened Curse)` + `詛咒地面 (Cursed Ground)` + `延長持續時間 I/II` |
-| **病疫之難 (Plague Bearer)** | 爆發收尾（選用） | `增幅光環 II (Magnified Area II)` + `混沌專精 (Chaos Mastery)` |
-| **瘟疫之捷 (Herald of Plague)** | 常駐精魂 (30) | `混沌專精 (Chaos Mastery)` [T5，0 額外精魂]；剩 10 精魂可插 `清晰 I (Clarity I)`（+10 精魂，+30% 魔回）、剩 15+ 精魂可插 `食人 I (Cannibalism I)`（+15 精魂，殺回 2% 血）；無 AoE 標籤不可插增幅光環 |
-| **凋零光環 (Withering Presence)** | 常駐精魂 (30) | `延長持續時間 I/II` |
-| **風魔舞者 / 鬼魂之舞** | 防禦精魂 (30) | 依純閃避或 EV/ES 配置擇一，或精魂 120+ 雙開 |
+| **毒爆箭矢 (Poisonburst Arrow)** | 主動 · 主力清圖（100D+ 綁定**武器套裝 II**） | `致命毒藥 II` + `極速苦痛 II` + `爆裂瘟疫` + `分量` + **`疾速攻擊 II`（≤5D）→ `瑞佛的狂暴 (Rigwald's Ferocity)`（100D+）** |
+| **毒素植栽 (Toxic Growth)** | 主動 · 頭目毒莢爆發（武器套裝 I） | `集中範圍` + `遞增之毒` + `致命毒藥 II` + `極速苦痛 II` + `分量` |
+| **藤蔓箭矢 (Vine Arrow)** | 主動 · 緩速觸發劇毒泥漿＋疊凋零 | `延長持續時間 II` + `增幅光環 II` + `凋零之觸` |
+| **毒氣箭矢 (Gas Arrow)** | 主動 · 破甲毒雲 | `衰敗` + `增幅光環 II` + `極速苦痛 II` |
+| **絕望 (Despair)** | 主動 · 降混沌抗性 | `增強詛咒` + `詛咒地面` + `延長持續時間 II` |
+| **病疫之難 (Plague Bearer)** | 精魂 · 30 精魂（拖到快捷欄手動引爆） | `增幅光環 II` + `混沌專精` |
+| **常駐精魂光環（90 精魂）** | 合計 120 精魂常駐 | `瘟疫之捷` (30：`混沌專精`) + `凋零光環` (壓 Lv 8，30：`延長持續時間 II`) + `風魔舞者` (30：`偷襲`) |
 
 #### 頭目實戰輸出循環 (Boss Rotation)
 1. 靠近頭目讓 `凋零光環 (Withering Presence)` 開始疊層 → 丟 **絕望 (Despair)** 降混沌抗性
@@ -132,11 +181,11 @@ Act 5 拿到 +40 永久精魂（劇情總計 **100 精魂**），同時補齊第
 
 ---
 
-## 五、天賦樹路線圖與分階段點法 (Official 1.0 Tree)
+## 五、天賦樹與珠寶完整路線（Lv 1–80 主幹 → Lv 80–100 Endgame）
 
 ![毒爆箭矢追獵者 1.0 天賦樹順序路線圖](assets/poisonburst-arrow-pathfinder-tree.svg)
 
-> 上圖由 `node tools/cli.mjs regen-trees pathfinder` 從 `tools/lib/build-specs.mjs` 產生，與互動天賦樹共用同一份路線（**核心路線共 72 點、13 大點**；分章節進度：`Act 1 = 20 點`、`Act 2 = 36 點`、`Act 3 = 50 點`、`Act 4 = 61 點`、`Act 5+ = 72 點`）。請對照圖上編號 **`起` → `1` → … → `13`** 依序點出。
+> 上圖由 `node tools/cli.mjs regen-trees pathfinder` 從 `tools/lib/build-specs.mjs` 產生，與互動天賦樹共用同一份路線（**核心路線共 109 點、19 目標（含 4 珠寶洞）**；分章節進度：`Act 1 = 20 點`、`Act 2 = 36 點`、`Act 3 = 50 點`、`Act 4 = 61 點`、`Act 5+ = 109 點`）。請對照圖上編號 **`起` → `1` → … → `13`** 依序點出。
 
 ### 階段 1：Act 1–2（天藍路線 · 進攻、攻速與跑速優先）
 1. **`1. 敏銳本能 (Honed Instincts)`**：增加 10% 投射物速度、增加 6% 攻擊速度、+10 敏捷（遊俠起點內圈順路只多 1 點）
@@ -156,6 +205,12 @@ Act 5 拿到 +40 永久精魂（劇情總計 **100 精魂**），同時補齊第
 11. **`11. 維里迪之賜 (Viridi's Boon)`**：使用藥劑時獲得猛攻 (Onslaught)；使用生命藥劑時移除自身中毒
 12. **`12. 劇毒泥漿 (Toxic Sludge)`**：對被緩速敵人施加的中毒持續時間增加 40%（搭配 `藤蔓箭矢` 40% 緩速）
 13. **`13. 纏繞箭袋 (Wrapped Quiver)`**：從裝備的箭袋獲得的加成增加 20%（與 `箭矢大師` 合計 +40% 箭袋詞綴效果）
+14. **毒蛇之羈絆 (Bond of the Viper)** — 增加 16% 技能效果持續時間、增加 16% 中毒幅度（Lv 80+ Endgame 延伸）。
+15. **容錯裝置 (Tolerant Equipment)** — 增加 15% 護甲與閃避值、高閃避頭盔免疫中毒。
+16. **珠寶插槽 ① ([Jewel] Socket)**（主幹旁僅 1 點 ★必開）— ≤5D 插箭袋加成＋中毒幅度綠寶石；最終完全體插 `信仰棱鏡 (+3 毒爆箭矢)`。
+17. **珠寶插槽 ② ([Jewel] Socket)** — 100D+ 插 `力抗黑暗 (4% 額外混沌傷＋4% 攻速)`；≤5D 插箭袋加成綠寶石。
+18. **珠寶插槽 ③ ([Jewel] Socket)** — 插 15% 裝備箭袋加成 / 15% 中毒幅度 / 18% 弓傷 / 20% 閃避綠寶石。
+19. **珠寶插槽 ④ ([Jewel] Socket)** — Lv 95–100 插滿 15% 箭袋加成鏡子綠寶石或 `從無到有`。
 
 ### 過路屬性點分配與智慧達標指引 (Dex / Int / Str)
 > 遊俠起始屬性為 **力量 7 ／ 敏捷 15 ／ 智慧 7**；天賦樹上的過路屬性點可自由選 **+5 力量 / +5 敏捷 / +5 智慧**（城鎮 NPC 也可隨時用金幣單點改屬性）：
@@ -166,15 +221,20 @@ Act 5 拿到 +40 永久精魂（劇情總計 **100 精魂**），同時補齊第
 | **Act 3–4 (Lv 26–55)** | 敏 **80–115** ／ 智 **57+** ／ 力 **17–22** | 維持主點 **敏捷**；想在 Lv 31 立刻用 `絕望 (Despair)`（需 57 智）就從項鍊／戒指找 1–2 條 `+智慧／+全屬性` 並搭配過路智慧點（不想硬撐可先開 21 智 `凋零光環`，等 Act 4 裝備帶智再用 `絕望`）。 |
 | **Act 5+ / 異界 (Lv 56+)** | 敏 **130–157+** ／ 智 **70–100+** ／ 力 **20–25+** | 敏捷拉滿 157 穿終局弓與 Lv 20 技能；智慧跟上高階 `絕望` 與藍色輔助（每顆 +5 智）；力量夠插 `延長持續時間 II`、`分量` 即可。 |
 
-### 項鍊塗油 (Anoint) 與武器套裝天賦 (24 點)
-- **路線外／項鍊塗油推薦：** 優先塗跨區太遠不直拉的高價值點——**`First Sting`**（路線外／塗油：對未中毒敵人 50% 中毒機率、+30% 幅度），或防禦向 **`容錯裝置 (Tolerant Equipment)`**（路線外／塗油：+15% 護甲與閃避；頭盔閃避高於護甲時免疫中毒），或輸出向 **`速效毒素 (Fast Acting Toxins)`**（路線外／塗油：傷害型異常狀態造成傷害加快 12%）。
-- **武器套裝天賦 (Weapon Set Passives，24 點)：**
-  - **武器組 I（清圖）：** 強化 `低容忍 (Low Tolerance)`、範圍 (AoE) 與移速。
-  - **武器組 II（打王）：** 強化 `疊加毒素 (Stacking Toxins)`、詛咒效果與單體持續時間。
+### Endgame 完全體天賦樹與珠寶洞配置（Lv 80 → 100）
+
+| 階段 | 點數進度 | 延伸大點、珠寶洞與稀有／傳奇珠寶配置 |
+| --- | --- | --- |
+| **Lv 1–80 核心幹道** | 109 點（第五節路線） | 沿用第五節 19 目標（含 4 珠寶洞）官方路線（必含 `箭矢大師`＋`纏繞箭袋` 放大箭袋 40%、中毒上限＋持續）。 |
+| **Lv 80–90（≤5D）** | +30 點（總 102 點） | 延伸 `First Sting`（路線外／可選）＋ **必開 2 個珠寶洞**（主幹旁 1pt＋5pt）插 **2 顆綠寶石**（`% 裝備箭袋加成 / % 中毒幅度 / % 弓傷 / % 閃避`），PoB2 DPS 直接 +40.8%！ |
+| **Lv 90–95（~100D）** | +12 點（總 114 點） | 延伸 `毒蛇之羈絆 (Bond of the Viper)`（路線外／可選）＋ 開第 **3 珠寶洞**（5pt）：① `力抗黑暗 (Against the Darkness)`（4% 額外混沌傷＋4% 攻速）＋ ②③ 2 顆 14–15% 箭袋加成綠寶石（DPS 暴漲 +54.6%！）。 |
+| **Lv 95–100（上不封頂）** | 含省點珠寶 4 洞 | 補 `容錯裝置 (Tolerant Equipment)`（路線外／可選）並以 `從無到有 (From Nothing)`（路線外／可選）省點，開滿 **4 珠寶洞**：① `信仰棱鏡 (Prism of Belief)`（`+3 毒爆箭矢`）＋ ② 極品 `力抗黑暗` ＋ ③④ 2 顆滿 15% 箭袋加成鏡子綠寶石。 |
+| **項鍊塗油 (Anoint)** | — | 缺續航塗 `Infused Edge`，拚上限塗 `Instilled Venom`（皆路線外／塗油）。 |
+
 
 ---
 
-## 六、裝備詞綴優先級與過渡／畢業傳奇
+## 六、裝備與市集採購完整路線（Act 1–6 拓荒 → Endgame 三價位畢業）
 
 ### 1. 拓荒第一原則：每 10–15 級必換高物理底傷弓！
 中毒流約八成傷害取決於**弓的物理傷害**與**箭袋詞綴**：
@@ -229,7 +289,33 @@ node tools/cli.mjs trade --stat "移動速度>=25" --stat "最大生命>=70" --s
 
 ---
 
-## 七、常見問題排解 (FAQ)
+
+### 5. 三價位裝備重點與國際服即時直購市集連結
+
+- **🟢 T1–T15 異界起步（≤5D · 過渡農圖）：** 先收 `裂舌 (Slivertongue)`（1–2 崇高，分裂穿透＋物理雙偷）、`蝮吻 (Snakebite)`（或元素毒換 `瘟疫之指 (Plaguefinger)`）、40% 高 roll `瑞斯拉薩之纏 (Ryslatha's Coil)`、`奧爾羅斯的決心 (Olroth's Resolve)`；金裝補物理點傷＋弓傷 `寬頭箭袋`。
+- **🟠 T16／巔峰王畢業（~100D · 核心畢業）：** 第一順位搶買 **`瑞佛的狂暴 (Rigwald's Ferocity)`**（33.41D）、高 roll `獨創 (Ingenuity)`（28–30%）、`力抗黑暗`；速刷選配 `森林之后 (Queen of the Forest)`＋`亡者呼喚 (Death Rush)`；金裝延後換 `+3` `雙弦弓`、`+2` `寬頭箭袋` 與 `+3` 精魂項鍊。
+- **🟣 最終完全體（上不封頂 · 鏡子極限）：** `獵首 (Headhunter)`（425D 速刷；打王切 30% `獨創`）、`信仰棱鏡 (Prism of Belief)`（`+3 毒爆箭矢`）、`達拉的渴望 (Dialla's Desire)`（66.05D）、`卡蘭德之觸 (Kalandra's Touch)` 複製極品物點戒、鏡子級雙額外箭矢 `+5` `雙弦弓`。
+
+| 價位階段 | 一鍵開啟國際服 Trade2 即時直購 (Instant Buyout) |
+| --- | --- |
+| **🟢 T1–T15 起步 (≤5D)** | [裂舌 (Slivertongue)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Slivertongue%22%2C%22type%22%3A%22Zealot%20Bow%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [蝮吻 (Snakebite)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Snakebite%22%2C%22type%22%3A%22Spined%20Bracers%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [瘟疫之指 (Plaguefinger)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Plaguefinger%22%2C%22type%22%3A%22Gauze%20Wraps%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [瑞斯拉薩之纏 (Ryslatha's Coil)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ryslatha's%20Coil%22%2C%22type%22%3A%22Ornate%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [奧爾羅斯的決心 (Olroth's Resolve)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Olroth's%20Resolve%22%2C%22type%22%3A%22Ultimate%20Life%20Flask%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [毒箭綠寶石 (箭袋加成+中毒幅度)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1200678966%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_4012215578%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Emerald%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
+| **🟠 T16/巔峰王 (~100D)** | [瑞佛的狂暴 (Rigwald's Ferocity)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Rigwald's%20Ferocity%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [獨創 (Ingenuity)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ingenuity%22%2C%22type%22%3A%22Utility%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [力抗黑暗 (Against the Darkness)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Against%20the%20Darkness%22%2C%22type%22%3A%22Time-Lost%20Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [森林之后 (Queen of the Forest)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Queen%20of%20the%20Forest%22%2C%22type%22%3A%22Smuggler%20Coat%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [亡者呼喚 (Death Rush)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Death%20Rush%22%2C%22type%22%3A%22Emerald%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [+3 投射物等級雙弦弓](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1202301673%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Dualstring%20Bow%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [+2 投射物等級＋弓傷箭袋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1202301673%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_1241625305%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Broadhead%20Quiver%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
+| **🟣 最終完全體** | [獵首 (Headhunter)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Headhunter%22%2C%22type%22%3A%22Heavy%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [達拉的渴望 (Dialla's Desire)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Dialla's%20Desire%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [信仰棱鏡 (Prism of Belief)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Prism%20of%20Belief%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [卡蘭德之觸 (Kalandra's Touch)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Kalandra's%20Touch%22%2C%22type%22%3A%22Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [從無到有 (From Nothing)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22From%20Nothing%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
+---
+
+## 七、專屬客製化物品篩選器 (Custom Loot Filters)
+
+本流派已內建 3 階段客製化篩選器（採用 **NeverSink PoE2 1.0 完整底座 ＋ 毒爆追獵者「劇毒翠綠框」置頂客製層**），詳見 [filters/README.md](../../filters/README.md)：
+
+| 檔案 | 底座版本 | 適用階段 |
+| --- | --- | --- |
+| `filters/01-Pathfinder-Poison-Campaign.filter` | NeverSink 1.0 Semi-Strict | 第 1–6 章劇情拓荒 |
+| `filters/02-Pathfinder-Poison-EarlyMaps.filter` | NeverSink 1.0 Strict | 異界初期 T1–T10 |
+| `filters/03-Pathfinder-Poison-Endgame.filter` | NeverSink 1.0 Very-Strict | 異界後期 T11–T15+ 高速刷圖 |
+
+---
+
+## 八、常見問題排解 (FAQ)
 
 - **Q1：拓荒一直缺魔力 (Mana) 怎麼辦？**
   - 優先在戒指或手套找一條 **擊殺回復魔力 (`Gain # Mana per Enemy Killed`)**，Lv 39 換上 `裂舌 (Slivertongue)` 後也有 4–7% 物理魔力偷取；打王時留意輔助寶石的耗魔倍率（如 `爆裂瘟疫`、`分量`、`延長持續時間` 皆為 120% 耗魔）。

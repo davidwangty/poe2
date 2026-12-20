@@ -75,6 +75,11 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   const resolvedTargets = [];
   for (let idx = 0; idx < targets.length; idx++) {
     const t = targets[idx];
+    if (t.nodeId && graph[String(t.nodeId)]) {
+      const stage = t.stage || 3;
+      resolvedTargets.push({ id: String(t.nodeId), order: resolvedTargets.length + 1, stage, name: graph[String(t.nodeId)].n, label: t.label || t.zhName || graph[String(t.nodeId)].n });
+      continue;
+    }
     const ids = nameToIds.get(t.name.toLowerCase()) || [];
     if (!ids.length) { console.warn(`  ⚠ notable not found in tree: ${t.name}`); continue; }
     const s = graph[startId];

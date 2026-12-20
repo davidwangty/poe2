@@ -50,7 +50,8 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
         <button class="td-btn td-act" data-act="2">Act 2 (T1–T2)</button>
         <button class="td-btn td-act" data-act="3">Act 3 (T1–T3)</button>
         <button class="td-btn td-act" data-act="4">Act 4 (T1–T4)</button>
-        <button class="td-btn td-act" data-act="5">Act 5+ / 異界</button>
+        <button class="td-btn td-act" data-act="5">Act 5–6 / T1–T15 (≤5D)</button>
+        <button class="td-btn td-act" data-act="6" style="border-color:#f59e0b;color:#fde68a;">★ 最終完全體 (T16/巔峰王 100D+)</button>
         <div class="td-tree-only" style="display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--comp-gold);">
           <span id="td-zoom-label" style="color:#94a3b8;">縮放 100%</span>
           <input type="range" id="td-zoom-slider" min="40" max="800" value="150" style="width:78px;accent-color:#38bdf8;cursor:pointer;" />
@@ -246,7 +247,11 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
     if (act) { curAct = act; localStorage.setItem('poe2_comp_act_' + buildId, String(act)); }
     ptsSlider.value = curMaxStep;
     ptsLabel.textContent = `${curMaxStep} / ${totalPts} 點`;
-    fab.textContent = `◆ 拓荒法典 · Act ${curAct} (${curMaxStep}/${totalPts})`;
+    fab.textContent = curAct === 6
+      ? `◆ 拓荒法典 · 最終完全體 (${curMaxStep}/${totalPts})`
+      : curAct === 5
+      ? `◆ 拓荒法典 · T1–T15 (${curMaxStep}/${totalPts})`
+      : `◆ 拓荒法典 · Act ${curAct} (${curMaxStep}/${totalPts})`;
     actBtns.forEach(b => b.classList.toggle('active', Number(b.dataset.act) === curAct));
     chipsBox.querySelectorAll('.td-chip').forEach(ch => ch.classList.toggle('lit', Number(ch.dataset.step) <= curMaxStep));
     if (drawerMode === 'skills') renderSkills();

@@ -28,6 +28,57 @@
 3. **`精心設陷 (Calculated Traps)` 不能亂插。** 它讓陷阱「不會被敵人觸發」，只能被引爆器引爆；沒帶 `引爆` 時陷阱永遠不會爆。
 4. **`連鎖反應 (Chain Reaction)` 只適合潛行打王。** 它先給 25% 更少陷阱傷害，只有離開潛行時依序觸發，每個陷阱才 +10% 更多傷害；一般跑圖是純扣傷。
 
+
+### 三價位 Endgame 強度評測與 PoB2 實測（對照 1.0 全流派平均）
+
+> **採購策略：** 手上有神聖石時**優先搶買「看漲的畢業傳奇、傳奇珠寶與血脈輔助」**，金裝可晚點等跌價再補。跨流派完整搶購表（含全部 12 種 1.0 傳奇珠寶與市集直連）見 → [PoE2 1.0 畢業傳奇提前採購清單](../07-economy/endgame-uniques-buying-guide-1.0.md)
+> **PoB2 實跑驗證基準：** 以下三價位皆由 **Path of Building 2 (v0.26.0 · PoE2 1.0)** 載入完整天賦（含 8 昇華＋2/3/4 珠寶洞）、5–6 連技能與裝備實跑驗證（設定：巔峰頭目 Pinnacle Boss、滿血＋目標中毒啟用。註：PoB2 v0.26.0 未自動加總 `飛鏢陷阱` 抽穿刺與 `引爆` 破隱伏擊，下表為 `破片`＋`集束` 直傷基準，實戰頭目爆發顯著高於此值。）。
+> **評分標準：** **以 1.0 全流派 Endgame 平均水準（★★★☆☆）為基準橫向比較**，不因造價提高就盲目加星，誠實呈現流派本身短板與代價。
+
+三價位 PoB2 實測數據與跨流派真實評分
+
+| 指標 / 橫向評分（★★★☆☆ = 1.0 全流派平均） | 🟢 T1–T15 異界起步（≤5D · Lv 90 · 非完全體） | 🟠 T16／巔峰王畢業（~100D · Lv 95） | 🟣 最終完全體（上不封頂 · Lv 100） |
+| --- | --- | --- | --- |
+| **PoB2 巔峰頭目 FullDPS** | **7,947**（2 珠寶洞） | **23,490**（3 珠寶洞） | **50,994**（4 珠寶洞） |
+| **PoB2 生命 / ES / 總 EHP** | 1,106 / 3,082 / **10,962** | 1,556 / 3,150 / **18,985** | 1,726 / 4,135 / **27,041** |
+| **PoB2 精魂 / 格擋 / 閃避 / 移速** | 145 精魂 · 格擋 0% · 閃避 18% · +30% | 236 精魂 · 格擋 0% · 閃避 47% · +34% | 224 精魂 · 格擋 0% · 閃避 53% · +34% |
+| **傷害輸出強度** | ★★★☆☆（7.9k 直傷基準＋飛鏢抽穿刺，約平均水準） | ★★★★☆（23.5k 直傷基準＋明恩／達拉，高於平均） | ★★★★★（51.0k 直傷基準＋伏擊穿刺，頂級爆發） |
+| **生存坦度強度** | ★★☆☆☆（11.0k EHP 且阿茲里的蔑視 10% 繞過 ES，偏脆） | ★★★☆☆（19.0k EHP，明恩的慧心扣 20% 血／30% 防，僅平均） | ★★★★☆（27.0k EHP＋53% 閃避，高於平均） |
+| **清怪速度** | ★★★☆☆（陷阱投擲與觸發有延遲，約平均） | ★★★☆☆（100D 仍有觸發延遲，不如即時弓／法術） | ★★★★☆（換上獵首加速後才高於平均） |
+| **打王表現** | ★★★★☆（預鋪陷阱＋潛行引爆，先天打王強項） | ★★★★★（4 連段穿刺爆發，T0 打王梯隊） | ★★★★★（全遊戲頂級預鋪一波爆發） |
+| **刷圖速度** | ★★★☆☆（+30% 移速＋暗影斗篷，約平均） | ★★★★☆（+34% 移速＋高冷卻銜接） | ★★★★★（獵首 60 秒偷詞＋34% 移速） |
+| **續航能力** | ★★☆☆☆（集束陷阱每發 60–107 魔力，明顯低於平均） | ★★★☆☆（達拉的渴望 90% 耗魔＋Mechanical Genius（路線外）回到平均） | ★★★☆☆（仍需管理魔力與冷卻循環，非無憂續航） |
+| **操作難度** | ★★★★☆（偏高：需切武器組 II 匕首潛行＋預鋪＋引爆） | ★★★★☆（偏高：造價提升不會簡化連段操作） | ★★★★☆（偏高：高上限仰賴準確破隱時機） |
+
+### 完全體 PoB2 匯入碼（PoB2 v0.26.0 實跑驗證）
+
+> 直接複製代碼貼進 PoB2「Import/Export Build → Import from code」，全部 12 套總集亦收錄於 [pob-codes-1.0.md](pob-codes-1.0.md)。
+
+<details><summary>🟢 低價位（≤5D · Lv 90 · FullDPS 7,947 / EHP 10,962）PoB2 匯入碼</summary>
+
+```text
+eJzVWdty2zgSfedXoFiV2gdh17gTTFmZ8i0ebSWzHsuZeUwhZFvChgI0JGTH8_VTIHWhLvYqmVTNzouLaJxG92l0N1v06Q9fZhV6gLqx3g1T-i-SInCFL62bDNMPd2__qdMf3iSnNyZM_3N_vrBV3GFvEoRO2xWq4AGqYZqTFAVTTyD8sjqMfKQpKirTND-ZGQzT8dSU_jFFpinAlRebjZG7t1WoTfB1imbGurEvPkO4rv1iPkxpih4sPL73JQzTi7N3F-P0pLV_VwMgUwT7AOM5FBEZ5QidxiUKNlQwTK9cOTEz-FhF06EGWPtHP5Klf6NymIotx6KEpcj5EpphKoTSHFPClcCCaZlhRggTWAjGOBY5YwRzlWUacyWyHFOWM4kVpbnCUhEhMdcqU5hlOSVY8pxHZM4ppiJjEnPBOMdMKJFhyanIMWetRaqIwDQjWmPBMkkwz1ROsVRCckwV1xlmIpcai1xJhhnhmmBOlOBYchZ3c5EJLCWlAnPJicAsz5jCghClsdA015hRzhVWLNcCS5oJimWmGcWcZkpimcvorcgpw0LFAHTuZ0prrJjIFdZKCMwyQTPMhRA5ZpnmAiuuZI4Fjx5zyrTGlPFcY8W5kpjRTCjMWUYoZkrmGnPOlcKU5KL1OOeYKcLbiBOJpdKtHzzGPcuzqCtEjAIlOaYZEwpLzXWOueKSYaq5zLAkXOaYaqZV5CMlllnkQ4WIeEIZxYxllGOaZ4xhkcscK6ZjEHguKI5CKrNMYk400ZhTkVHMM50TTAXhWNHIleWi3dS69ZGQeIMZxUIKojBXSmkstaAaCy5lzAemOOaZVByznEcjOo9BJPkqi2Met3XQrNZrSZuXMUVb4ymyAWZxSUksjV1Q60kPRLv6ac872TJxehIrpy2uk1hd7dP4s62qZlVocTGG0C-2pQjZciNdyRE486mCcpiGegFddZ9tTmqr27qiWpQwcm8XVXV5M15hK_MpdpaLatEEqNFdbebo3DdN-iY5vYYZcma2LPw-JEWTjud7CKY0wZyMAsyak-v4pzV6DbOlQodfdjBGUvTbwlQ2PHWLbddP9qye14vQwtFodJTVtcJ4MZ_7Otw9-m-3fuFdAS52TSjRWQ3mOOI9rai09OTb3bi6v7eFBVccHYWNxvcIw49wH44yG4F_mu2F91XpHx26hcI_QH006ZXiSu_bqHfHxQr_TrU1ntZm7qDqKmeP7vb2MTxXGn_nyroFU8-OtdyC_w6J_D1y595UzSZ5rqe-CejSuAL2U6e_eQyrFr-E_5WkfrWu7Nyu90n1N48hFfEr-F9J6hKaubEHCK02jiGzxn49k-VssRwUuvmiGyva59bYcsCIz9vzRZSsZ4tbU9vw9Brdnt1eJcvRvpsMfgUz9y55D8XUONtA2YqTnzsPXyNGktFsXtnChuY1Ysl1bVxoUOvGa7TV6ZLlyPM4tcUU3U1r_9jKGzQ1D4AGFK3fAx8aSAYcBY_exaggf49M1Z3SHd0kuXwVL6gGE526mT41tjAVujQzM4HkrCwbxGQ8Qci9Xbqlu__2uTUBkgEjr6L-RW1DTxmde7doktP2Lt8kmziyXhw__DT6-cNVchZ-t7X9R4MubVMa65JrX5XowtZFBWErhtfGOkTFq8j0vfliZ4sZemfvAZkGXX0JtVlLrxzUkyc0nlqoyoSSVmXpWjCfwaFPT3PTNNDsQAeUkchndvCgfT58n0_bTR5rG6aQ3JkQoIYS3fpPsMVlQMkLhgZcdmGdGt-gW2hsE2ItJ1G-y_7Cuweo4ygW_P90WLyYyNeVf4AmGblQ28IEWAn6nrdZQ1vnqd7Nmig9C8EUn5tkkMk-w-hrMqC61bx6MPGHcEwi6yYbvvHqe3RX8nd2Mg3Oukl_c5-cfI7c1S_oaozOvQ9N8s4UUC6f-7w46ef7e_8AM3ABjecA5WEujB3kkh9xsW9tDYeI_skAqBdv92y2iCU19pWpV4teX6LJgLYsx3Nb25AM2F5vuan9f6EItoJVhxlw0lfR5ECY5AstYrUbT7-q2pCbqkfyUBPJnmMZkxHdxks4m0GYPjWhW-2SPFxbXWK3pBl7MbEPsfzKi91npZ9jFQP3fViRr2eln2Gln0_LAdNxb-QCVJWdwGG6-bN0L2_ROVQheWsddE-7zbL17bj309fWG3smjPsEKHmx2P4Nj1AhmozNfD61NSTxxbXx93B7oOyl9_X2CYfrafuEndZ0gMTLg01Hgv1fklgPaIe-_1Q-tKPmMO1mM9T_CNV9qNpAfoRqBmEDYLuAc18-obN65hf1BsV3Ud27cgMQ-8f40NuXu_tdS94A1C4gln2fSXYQwDYAvecCVD0D-e52d9_PfNnbhT37ba-7ofW03Y7Y7eOFd_d2spy2u8X2vL2W7V7oyM0XK-vgYPY0atrPcagJdfvvghvrnCmqbvbvowvvShusb3-fxMaRok_eV2Bc78fCQYWraOfG28Y7KA9odVTXLndku2X8_bH7b4s_AOFwyqg=
+```
+
+</details>
+
+<details><summary>🟠 中價位（~100D · Lv 95 · FullDPS 23,490 / EHP 18,985）PoB2 匯入碼</summary>
+
+```text
+eJzVWdty2zgSfedXoFiVmgdj1rgTTNmZ8kVxNOtkPZYz85iCRUjCGgQ0BGTHf78FUrKoi71ONlWz86IigNPoPo3uZoM6-uVrbcG9boLx7jjH_0A50G7sK-Omx_nnm_c_y_yXd9nRlYqzf01OF8amFfIuA-CoHQGr77U9zkueg6iaqY6_rzZDX3AOxlaF8EnV-jgfzVTlH3Kgwli76my9MHQTY2Ojom9yUCvjRn58p-NF4xfz4xzn4N7oh4--0sf52cnl2Sg_bPXfNFoDNY7mXo_mepyQaR6AozQE0USrj_OBq6aq1l9qU-UgNlo_2Ye_oKV9w-o4ZxuGpRmSA-crHY5zxoSkECMqGGRE8gIShAiDjBFCISsJQZCKopCQClaUEJOScCgwLgXkAjEOqRSFgKQoMYKcljQhS4ohZgXhkDJCKSRMsAJyilkJKWk1YoEYxAWSEjJScARpIUoMuWCcQiyoLCBhJZeQlYITSBCVCFIkGIWckrRasoJBzjFmkHKKGCRlQQRkCAkJmcSlhARTKqAgpWSQ44JhyAtJMKS4EBzykidrWYkJZCI5oDO_EFJCQVgpoBSMQVIwXEDKGCshKSRlUFDBS8hosphiIiXEhJYSCkoFhwQXTEBKCoQhEbyUkFIqBMSoZK3FJYVEINp6HHHIhWztoMnvRVkkWcaSFzAqIS4IE5BLKktIBeUEYkl5ATmivIRYEikSH84hLxIfzFjCI0wwJKTAFOKyIASykpdQEJmcQEuGYZrEvCg4pEgiCSlmBYa0kCWCmCEKMSOigJiLAkMmi4JCUhSIQ8IlSQ7GAmIpCIO0FEhCRkmigRiSEBc8hQ9BlECBk8tIyVodUrZUEUqBUGBIKErOEqREkGBCCshJmeaJwBQyzlBaFUJCLhlOWjhPQUcEhbTggkJS0sRElumkULlKlZQsbbKF1fhppg3-lAetaTkwUddpiFHKv21Qa2cPhPeBWnN7INJlcqv0cMOOo8OUw22aH6Y8b59Gd8basEr5NBjp2E_75RQw1Xp2NQ-0U7dWV8d5bBa6qzMn653aOmPc2C4qPXTvF9aeX41WWKtuU407s4sQdQNuGjUHpz6E_F12dKFr4FS9LEF9SA6mHc-POqpKRXU4jLoOhxfpp1V6oeulQIdf1lKCcvDnQlkTH7vBpumHO1pPm0Vs4WA4fJXWJ4HRYj73Tbx58N-v_cy7sXapfusKnDRavY54TyoJLS35fjMGk4kZG-3Gr_bCWuJHuOGDnsRXqU3A_5ntuVHWqp8CONfBNPpVijuZ0El8hwXdRimtf1BCjWaNmjttu3TZ4bi5_BqGK4m_czpda9XUr9Xcgv8O0fsjYmeibFgHz8XMhwjOlRvr3dDpL76GVYtfwv9KUn8YV3VmN7uk-ouvIZXwK_hfSepch7kyewitFl5VvFbYb2eybCiW3UHXVHS9RPvcKlt2Fel5s6lIM08NxbVqTHx8C65PrgfZ8mbRtQN_aDX3LvuoxzPlTNBVO5391ln4FhCUDeu5NWMTw1tAsotGuRhAa8ZbsFHpsmWf8zAz4xm4mTX-oZ0PYKbuNTjA4Mx7W_kHBz4HnR0wED24TF4BfgKU7Xbptg4ZZvxNOqFGq2TV1ewxmLGy4FzVaqqzk6oKgKG0RUF2VsmG7JPaaz3297p5BNcq6uyA8jdJ_qwxsScMTr1bhOyoPcx32dqR5DlHjha3UTeTxVSDM9OMrY7ZP1WtgnLgxqhGbXjzgMrW6lp9NfWiBgOnm-kjGM2MtlV2UG4sXprJ2s73ptHgWgcTYkqOtf3eVhvzW-xX9D6YCM5mLWSXHH2O3OB3MBiBX1VqcrOR1fpuNdhghRlvLR_cq3RLTR42bpodUPISW4z4Ll2GWlqjuWlMTP5qh5dmOovOuOkO1eSCmfKhv7BLkL2YBhfW3-uQDV1szFhFvZroc2xDDoukj8jtkEuzJzGq8V14htbSEzsOeuYQl_N7ae-y4y8f36n3MWSXaqyr5XOfGN2Il4_-XtfaRTCaa53OCO8LSbmXDH4xtr81jr_NBeLFAz6pFykvR96qZjXoFTacHWC-EXU7xemq8f_W42isXpWoA7YhgvG-YCYv1JhV-KbtB7b1urI9lvuqUNGj-fnT8LfPg-yjcdOfAvigVROzk1rH2WOI4DqdyDbF_dlyoYwDKe38ZGWgCmDwNTZqCV7VVfQGNLpapDja4El7CxfW3yoLTpraLxr4FCPKVVsBsUtOPneGyX8do-_h12WuTGt052Wxmbn7znBZgXbj9sXK1KobuqitNVO9P2bL3cMcuql2CxMfs8_RtM38qbYx-6ACoIlZU4ORTRlMuvN6b1W4W7_Z1Hxuja7A0CVDon3MiOxn920KPB3AVBmnKzBpfA0Gfy7MfK4rcKknS79-g9B1ot9J7RLEaJfhSdomRBBnGpyr5s7pELIbU-ufL9vm16jauyq7NLVJN_Po09leq8oswlswqpW12ScfU9MErlQI5n6VkMCkSpRwQNngwTT1KqAL7v8e29-y5wEmvczfQ_vlputX_aAtINlIzecz0-gMb7h7f_nE4qV-aHOH_eVmE7NVu_eQeLbh6ZGg_5cknjrgfV_VrI9tL3-cd80v6H__6z7_rSEftK11XAPINuDUV4_LWrdG0W1U106sAWx3Gx9763x7vXtlrQFiG5ASsM-k2Asga4DcMUHbnoJye7k772c-qm7Dnvmsug179sNqd5BPt572qtM-nnk3MdPlracbbN57nua2z33o5ouVdu10_TgM7bdQEGLT_mt0ZZxTY9vdwfrosXeVica398T0SsjBrfdWK9e7tO0VGCQ9V94E73S1R6qj-mRyR7Ybpnvg9r9X_wEfqmY6
+```
+
+</details>
+
+<details><summary>🟣 最終完全體（Lv 100 · FullDPS 50,994 / EHP 27,041）PoB2 匯入碼</summary>
+
+```text
+eJzVWVtz2zYWfuevwHCm0weja9wBZux0fKvjrtN1Lad97CDikYQNSagEZMf_fgekZFEXe51sZrp98RDAB5zznZsO4KMfP9cVuoc2ON8c5_QfJEfQjH3pmulx_uHupx9M_uPb7OjGxtm_JqcLV6UV9jZD6KgboQruoTrOKSE5iradQvxtdRr5g-ZoXNkQfrE1HOejmS39Q45sGENTnq0XrpqJq2Jro29zVFvXjPz4E8TL1i_mxznN0b2Dh_e-hOP87OT6bJQfdgrctQDIjqO7h9EcxgmZ5hE6SkMUXazgOL9oyqmt4Y_afs5RbAGe9KN_kKV-V-VxLjYUSzMsR40vIRznQijDMSVcCSyYkRozQpjAQjDGsSgYI5grrQ3mSugCU1YwiRWlhcJSESExN0orzHRBCZa84AlZcIqp0ExiLhjnmAklNJacigJz1kmkighMNTEGC6YlwVyrgmKphOSYKm40ZqKQBotCSYYZ4YZgTpTgWHKWVguhBZaSUoG55ERgVmimsCBEGSwMLQxmlHOFFSuMwJJqQbHUhlHMqVYSy0ImbUVBGRYqGaBXXytjsGKiUNgoITDTgmrMhRAFZtpwgRVXssCCJ405ZcZgynhhsOJcScyoFgpzpgnFTMnCYM65UpiSQnQaFxwzRXhncSKxVKbTgye760KnvUIkK1BSYKqZUFgabgrMFZcMU8OlxpJwWWBqmFGJj5RY6sSHCpHwhDKKGdOUY1poxrAoZIEVM8kIvBAUp0kqtZaYE0MM5lRoirk2BcFUEI6pYEpjKpWmWBitOWZaE4mZNCwZmCpMjWIC80IRgwVniQYRxGCqZQofRjjrjmFYUEI1FkkvbBIjrrVgWNFkT1aITgFjOjsQkqJEU8w4SUjFCoIZZUxjyYo0z1TiJQRWNJ2lBEtjpmjyR4ovIQVJO5UyWBpBk3pSpmhlimOupeKYFTyZwBTJxaRY5VjKsi5Lw2r8NNNlTUqgTu0cuQh1GlKSEncb1HEYgOg-UEdlAGJ7T0qcBiDe14lOs8MNZY8OU4XoishhqiLd1-iTq6qwKihpMII4LCrLKeTK9exqHkFjP1ZQHuexXUBfxU7WJ3VVzDXjalHCVfPToqrOb0YrbGU_phJ6Vi1ChBbdtXaOTn0I-dvs6BJq1Nh6WeCGkBxNe57vIdrSRnt4FaEOh5fpTyf0Eurlhh6_LNWM5ujPha1cfDzOWVfwh6of7kg9bRexg6Orq1dJfdowWsznvo13D34tnXyh9DPfjKFJvw5QopMW7OuID3alTUtNvl6Ni8nEjR0041dbYb3jW5jhHUziq8Qm4P_M9tzZqrLfB3QOwbXwKsH9ntDv-AoN-oNSWn-jhBrNWjtvoOrTZYfj5vJrGK52_J3T6RZsW79Wcgf-O0Tvt4idia3COnguZz5EdG6bMeyGznDxNaw6_BL-V5L63TVlr3a7S2q4-BpSCb-C_5WkziHMrdtDaLXwquK1wn45k2VDsewO-qai7yW6707YsqtI35tNRZp5aihubevi4xt0e3J7kS3vLX078DvYuW-y9zCe2cYFKLvp7NdewzeIkeyqnldu7GJ4g1h22domBtSp8QZtVLps2ec8zNx4hu5mrX_o5gOa2XtABxSdeV-V_qFBHwJkBxJFj66TVZCfIFv1p_RHh4wW8rvkoRZs0upm9hjc2Fbo3NZ2CtlJWQYkTTqCErazzDc2P8m9hbG_h_YR3doI2YEw36UDzloXB5vRqW8WITvqvPk2W1uSPWfJ0eJjhHaymAI6c-24gpj909Y22AbdOdvaDXMeSEaS1Np-dvWiRhcNtNNHNJo5qMrsgFI5XL12E8gOEp3o0U-uBXQLwYWY0uNp_sxX5c78gP6K3zsX0dmsg-yy48-xu_gNXYzQzza1udmoAvi0GmzQYpR0vC7ubboFJxO7ZpqM_CJdTnbpCtLRGs1d62J2wHs3XbvpLDaumW5QZUsTzKwPw4VdguLFRLis_D2E7KqJrRvbCKuJIccu6BhL8rjZjrk0exKjHX8K2QEl-7zI9hroJSc-R3uXnXzZfafex5Bd2zGUy-8hsc14ee_voYYmotEcoAvJPT7iZi8Z-qK3vyaOX28C9aKDT-pFSsyRr2y7GgxKG80O-sx7irqd8nTT-n_DOLoKVkXqQGxs2Zu7gr1QZFbhm46_qDqr22rAcl8Z0gOaH365-vXDRfbeNdPvA3oHto3ZSQ1x9hgiuk0e2aa4P1surWtQSjs_WSloA7r4HFu7BC8LKyPfoRbKRYqjDZ58sHBZ-Y-2Qidt7RctfooR25RbAbFLzjznw2S_ntHX8Oszt_OOEC9n7t76a56J2xcrU_frdNVEqCo3hf0xW-w68x3YcrZoIrTp8_4RnUIVswO5Ry_aiRjFFpppnK3G5_A5Qjoy-30GDXr0C9S1RBbd2hZQ7Zt0dcfdwjQ53sWA3vvSTRy0AU18ixRBAca-KfcFICW7St-0LtQpek6hcjDJzp2tfVNm16526X4dfeef3aTaeJxYptWZb9vFPMK-AKF0V_hJYhEiijNA57b91EAI2Z2r4Yfrrp3eq8utLd0ivEGj2lZV9ouPqQ1DNzYEd79KcORSZUs4ZKvg0TR1P6hPlv-eK19y5gFlg0qyh_azzUdnuJ_hASrEs5Gdz2eu7fN0XdH3l-NNzHYLxdjeHmKjfFEzxGz9Fuwh8WyPMSAh_i9JPPXU-97pKh-728Fx3rfTaPjs2D8oriHvoKohrgFsG3Dqy8dl7Vyj-Daqb0_WALF7jI-Ddbm93v8ErgFqG5DK65CJ3gtga4DZUQGqgYBie7n39zNvuduwZ15zt2HPvOfunPbci27v76frVnfH6j7PfDNx0-V1qx9sXrie5rbD46qZL1bSoYH68Sp0j7AoxLb7b9iNaxo7rvrL3xCdCrCLzncX1FTxc_TR-wpsM7gt7t1wkeTceBd8A-WeXT3VJ5V7sv0wXUC3_yv3H68Pnn8=
+```
+
+</details>
+
+> **代價提醒：** `明恩的慧心` 降 20% 生命與 30% 全域防禦，建議 100D 價位 EV/ES 成形後再戴；`阿茲里的蔑視` 有 10% 傷害繞過 ES。
 ---
 
 ## 二、昇華天賦順序 (Infiltrator — 8 點)
@@ -71,7 +122,7 @@
 
 ---
 
-## 四、1 級到異界：分階段技能連線
+## 四、技能連線完整路線（Act 1–6 拓荒 → Endgame 完全體）
 
 > 輔助寶石階級：Act 1 只有 T1，Act 2 解鎖 T2，依此類推。輔助名稱全部對照 PoE2DB 1.0。
 
@@ -106,19 +157,17 @@ Lv 52 取得 `集束陷阱 (Cluster Trap)`，第 3 昇華點 `目標：馬雷葛
   3. 魔力不夠時先用 `破片陷阱` 清圖（0 魔力），集束陷阱只用在稀有怪與頭目（PoE Source）。
 - **工匠石優先順序：** `集束陷阱` → 終局高階陷阱武器（`破片陷阱` 是武器自帶技能，前期靠換高等武器自動開到 3–4 孔，工匠石直接點在畢業／長期用的陷阱武器上再升孔）。
 
-### 階段 4：異界終局配置
+### 階段 4：Endgame 完全體技能與精魂連線總表（含昇華／武器自帶技能・確定版）
 
-| 技能（繁中 / English） | 用途 | 推薦輔助 |
+| 技能（繁中 / English） | 來源與精魂定位 | 確定版 5–6 連輔助寶石（≤5D → 100D+ 血脈升級） |
 | --- | --- | --- |
-| **破片陷阱 (Shrapnel Trap)** | 疊穿刺 | `野性殘暴 II (Brutality II)` + `增幅光環 II (Magnified Area II)` + `重新佈署 II (Rearm II)` + `分量 (Heft)` + `多重陷阱 (Multitrap)`（多丟 1 個但傷害少 30%，且每個陷阱都消耗 1 次冷卻） |
-| **集束陷阱 (Cluster Trap)** | 打王疊穿刺 | `效率 II (Efficiency II)` + `集中範圍 (Concentrated Area)`（打王）／`增幅光環 II (Magnified Area II)`（跑圖）+ `冷卻時間恢復 II (Cooldown Recovery II)` + `易怒 I (Short Fuse I)` |
-| **飛鏢陷阱 (Dart Traps)** | 自動抽穿刺 | `連鎖 III (Chain III)` + `彈射 II (Ricochet II)` + `割除 (Excision)` + `活體閃電 II (Living Lightning II)`（需要閃電點傷） |
-| **急凍陷阱 (Freezing Trap)** | 打王控場 | `冰凍 (Freeze)` + `深度冰凍 (Deep Freeze)` + `增幅光環 II (Magnified Area II)` |
-| **引爆 (Detonate)** | 潛行打王 | 無插槽 |
-| **絕望 (Despair)** | 降混沌抗性 | `增強詛咒 (Heightened Curse)` + `增幅光環 II (Magnified Area II)` |
-| **鬼魂之舞 (Ghost Dance)** | 30 精魂 | `冷卻時間恢復 I (Cooldown Recovery I)`（冷卻恢復也加快帷幕生成） |
-| **風魔舞者 (Wind Dancer)** | 30 精魂 | `偷襲 (Blindside)` |
-| **凋零光環 (Withering Presence)** | 30 精魂（選用） | `混沌專精 (Chaos Mastery)` |
+| **集束陷阱 (Cluster Trap)** | 主動 · 主力打王（武器組 I 機械陷阱） | `野性殘暴 II` + `集中範圍` + `效率 II` + `分量` + **`冷卻時間恢復 II`（≤5D）→ `達拉的渴望 (Dialla's Desire)`（100D+）** |
+| **破片陷阱 (Shrapnel Trap)** | **機械陷阱武器自帶** · 0 魔力刷圖疊穿刺 | `野性殘暴 II` + `重新佈署 II` + `分量` + `增幅光環 II` |
+| **飛鏢陷阱 (Dart Traps)** | **昇華「迷宮」自帶** · 危險觸發自動抽穿刺 | `連鎖 III` + `彈射 II` + `割除` + `疾速攻擊 II`（固定純物理中毒抽取） |
+| **暗影斗篷 (Shroud)** | **武器組 II 匕首施放** · 進潛行觸發伏擊 | `冷卻時間恢復 I` + `延長持續時間 II` |
+| **急凍陷阱 ＋ 引爆** | 主動 · 控場與潛行破隱一波爆發 | `急凍陷阱`：`冰凍` + `深度冰凍` + `增幅光環 II`<br>`引爆 (Detonate)`：固定無插槽 |
+| **絕望 (Despair)** | 主動 · 降混沌抗性（放大明恩與中毒） | `增強詛咒` + `詛咒地面` + `延長持續時間 II` |
+| **精魂光環（固定 90 精魂）** | 常駐 3 光環 | `鬼魂之舞` (30：`冷卻時間恢復 I`) + `風魔舞者` (30：`偷襲`) + `凋零光環` (壓 Lv 8，30：`延長持續時間 II`) |
 
 #### 異界實戰循環
 1. **刷圖：** 邊跑邊往怪群丟 `破片陷阱`，陷阱觸發時自動發射 `飛鏢陷阱` 抽取穿刺；稀有怪補一發 `集束陷阱`。
@@ -127,11 +176,11 @@ Lv 52 取得 `集束陷阱 (Cluster Trap)`，第 3 昇華點 `目標：馬雷葛
 
 ---
 
-## 五、天賦樹路線圖與關鍵大點 (Passive Tree)
+## 五、天賦樹與珠寶完整路線（Lv 1–80 主幹 → Lv 80–100 Endgame）
 
 ![暗影刺客潛伏者破片穿刺飛鏢陷阱 1.0 天賦樹核心路線](assets/infiltrator-trap-1.0-tree.svg)
 
-> 上圖由 `node tools/cli.mjs regen-trees infiltrator` 從 `tools/lib/build-specs.mjs` 產生（與互動天賦樹共用同一份路線與加權路徑演算法）。從暗影刺客起點出發，已套用暗影刺客內圈替換節點，**核心路線共 84 點**、23 個編號大點。大點中文名稱取自 PoE2DB 官方繁中。
+> 上圖由 `node tools/cli.mjs regen-trees infiltrator` 從 `tools/lib/build-specs.mjs` 產生（與互動天賦樹共用同一份路線與加權路徑演算法）。從暗影刺客起點出發，已套用暗影刺客內圈替換節點，**核心路線共 117 點**、23 個編號大點。大點中文名稱取自 PoE2DB 官方繁中。
 
 ### 分段點法順序（編號對應上圖）
 **階段 1：Act 1–2（輸出與陷阱冷卻）**
@@ -162,6 +211,13 @@ Lv 52 取得 `集束陷阱 (Cluster Trap)`，第 3 昇華點 `目標：馬雷葛
 21. **如履薄冰 (Thin Ice)**：增加 20% 冰凍累積、對冰凍敵人增加 50% 擊中傷害
 22. **厚重冰霜 (Heavy Frost)**：只多 1 點。擊中無視冰凍敵人的非負元素抗性
 23. **閃閃發光 (Shimmering)**：有能量護盾時 +3% 移動速度、近期未被擊中 +20% 閃避值
+24. **機械天才 (Mechanical Genius)** — 近 8 秒每觸發 1 個危險增加 10% 生命與魔力回復率，最多 30%（Lv 85+ Endgame 延伸，緩解集束耗魔）。
+25. **效率裝置 (Efficient Contraptions)** — 危險有 15% 超越機率重新裝填。
+26. **升溫混亂 (Escalating Mayhem)** — 近 8 秒每觸發 1 個危險增加 10% 傷害，最多 50%。
+27. **珠寶插槽 ① ([Jewel] Socket)**（主幹旁僅 1 點）— ≤5D 插 4 詞藍玉；最終完全體插 `信仰棱鏡 (+3 集束/飛鏢陷阱)`。
+28. **珠寶插槽 ② ([Jewel] Socket)** — 100D+ 插 `力抗黑暗 (4% 額外混沌傷＋12 精魂)`；≤5D 插 4 詞藍玉。
+29. **珠寶插槽 ③ ([Jewel] Socket)** — 插 18–20% ES / 物傷 / 暴傷 / 閃避 4 詞藍玉。
+30. **珠寶插槽 ④ ([Jewel] Socket)** — Lv 95–100 插鏡子級 4 詞藍玉或 `從無到有`。
 
 ### 為什麼這樣點（每點效益）
 - **攻擊傷害大點提前：** 連續攻擊 (Concussive Attack) 7 點拿到 25% 攻擊傷害＋4 個攻擊傷害小點；殺手本能 (Killer Instinct) 5 點拿到滿血 40% 攻擊傷害。舊版完全沒點這兩個。
@@ -181,12 +237,18 @@ Lv 52 取得 `集束陷阱 (Cluster Trap)`，第 3 昇華點 `目標：馬雷葛
 | **Act 3–4 (Lv 31–51)** | 敏 **65–95** ／ 智 **65–95** | `絕望` 需要 57+ 智慧 |
 | **Act 5 & 異界 (Lv 52+)** | 敏 **120–145+** ／ 智 **135–165+** | 高等陷阱寶石與 ES 頭盔 |
 
-### 路線外的可選大點與塗油 (Anoint)
-- **魔力：** `深度恍惚 (Deep Trance)`、`靈魂經脈 (The Soul Meridian)`、`Mechanical Genius` 都是路線外可選，集束陷阱缺魔時再拿。
-- **範圍：** `眩旋橫掃 (Dizzying Sweep)` 路線外可選，攻擊範圍傷害與攻擊範圍。
-- **項鍊塗油：** `效率裝置 (Efficient Contraptions)`（塗油：危險有 15% 超越機率重新裝填）或 `升溫混亂 (Escalating Mayhem)`（塗油：近 8 秒每觸發 1 個危險 +10% 傷害，最多 50%）。
+### Endgame 完全體天賦樹與珠寶洞配置（Lv 80 → 100）
 
-## 六、裝備詞綴優先級、拓荒崇高石採購清單與國際服查價
+| 階段 | 點數進度 | 延伸大點、珠寶洞與稀有／傳奇珠寶配置 |
+| --- | --- | --- |
+| **Lv 1–85 核心幹道** | 117 點（第五節路線） | 沿用第五節 30 目標（含 4 珠寶洞）官方路線（含攻擊傷、陷阱冷卻、破隱、穿刺、欺詐面具＋光譜守護）。 |
+| **Lv 85–90（≤5D）** | +11 點（總 95 點） | 補 `Mechanical Genius`（路線外／可選：最多 +30% 血魔回復率緩解耗魔）＋ 開 **2 珠寶洞**（1pt＋4pt）插 2 顆 4 詞藍玉（`% ES / % 物傷 / % 暴傷 / % 閃避`）。 |
+| **Lv 90–95（~100D）** | +17 點（總 112 點） | 延伸 `效率裝置 (Efficient Contraptions)`、`升溫混亂 (Escalating Mayhem)`（路線外／可選）＋ 開第 **3 珠寶洞**（5pt）：① `力抗黑暗 (Against the Darkness)`（4% 額外混沌傷＋12 精魂）＋ ②③ 2 顆頂級 4 詞藍玉。 |
+| **Lv 95–100（上不封頂）** | +10 點（總 122 點） | 補 `Shuriken`（路線外／可選：+2 穿刺上限＋額外抽穿刺）＋ 開第 **4 珠寶洞**（5pt）：① `信仰棱鏡 (Prism of Belief)`（`+3 集束／飛鏢陷阱`）＋ ② 極品 `力抗黑暗` ＋ ③④ 2 顆鏡子藍玉（可選 `從無到有 (From Nothing)` 路線外／可選）。 |
+| **項鍊塗油 (Anoint)** | — | ≤5D 塗油 `效率裝置 (Efficient Contraptions)`；100D+ 改塗 `Festering Wounds` 或 `延遲危險 (Delayed Danger)`（路線外／塗油）。 |
+
+
+## 六、裝備與市集採購完整路線（Act 1–6 拓荒 → Endgame 三價位畢業）
 
 ### 1. 拓荒崇高石花費指南（打到 1–8 顆崇高這樣花，第 1–6 章推圖更順）
 
@@ -228,6 +290,20 @@ node tools/cli.mjs trade 明恩的慧心 --live --limit 5
 node tools/cli.mjs trade --stat "全部陷阱技能寶石的等級>=3" --stat "冷卻時間恢復率>=10"
 ```
 
+---
+
+
+### 5. 三價位裝備重點與國際服即時直購市集連結
+
+- **🟢 T1–T15 異界起步（≤5D · 過渡農圖）：** 先收 `阿茲里的蔑視 (Atziri's Disdain)`（配 `欺詐面具`）、`鬧鬼`、高 roll `夜惡降臨 (Darkness Enthroned)`、`奧爾羅斯的決心 (Olroth's Resolve)`；金裝補 `+3` 機械陷阱 (`Mechanised Trap`，自帶 +1 冷卻次數)、30% 移速鞋與擊殺回魔戒。
+- **🟠 T16／巔峰王畢業（~100D · 核心畢業）：** 優先搶買 `達拉的渴望 (Dialla's Desire)`（66.05D）、40% 高 roll `明恩的慧心 (Ming's Heart)`、高 roll `獨創 (Ingenuity)`（28–30% 放大明恩）、`力抗黑暗`（生存選配 `拒絕命運 (Defiance of Destiny)`）；金裝延後補 `+4` 機械陷阱、380+ ES 頭、1,450+ EV/ES 胸。
+- **🟣 最終完全體（上不封頂 · 鏡子極限）：** `獵首 (Headhunter)`（425D 刷圖；打王切 30% `獨創`）、`信仰棱鏡 (Prism of Belief)`（`+3 集束／飛鏢陷阱`）、`卡蘭德之觸 (Kalandra's Touch)` 複製極品物點暴傷戒、鏡子級 `+5` 機械陷阱。
+
+| 價位階段 | 一鍵開啟國際服 Trade2 即時直購 (Instant Buyout) |
+| --- | --- |
+| **🟢 T1–T15 起步 (≤5D)** | [阿茲里的蔑視 (Atziri's Disdain)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Atziri's%20Disdain%22%2C%22type%22%3A%22Gold%20Circlet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [夜惡降臨 (Darkness Enthroned)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Darkness%20Enthroned%22%2C%22type%22%3A%22Fine%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [奧爾羅斯的決心 (Olroth's Resolve)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Olroth's%20Resolve%22%2C%22type%22%3A%22Ultimate%20Life%20Flask%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [陷阱藍玉珠寶 (ES+暴傷)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2482852589%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2694482655%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Sapphire%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
+| **🟠 T16/巔峰王 (~100D)** | [達拉的渴望 (Dialla's Desire)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Dialla's%20Desire%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [明恩的慧心 (Ming's Heart)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ming's%20Heart%22%2C%22type%22%3A%22Amethyst%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [獨創 (Ingenuity)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ingenuity%22%2C%22type%22%3A%22Utility%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [力抗黑暗 (Against the Darkness)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Against%20the%20Darkness%22%2C%22type%22%3A%22Time-Lost%20Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [拒絕命運 (Defiance of Destiny)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Defiance%20of%20Destiny%22%2C%22type%22%3A%22Jade%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [+4 陷阱等級＋冷卻恢復](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_239953100%22%2C%22value%22%3A%7B%22min%22%3A4%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_1004011302%22%2C%22value%22%3A%7B%22min%22%3A15%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
+| **🟣 最終完全體** | [獵首 (Headhunter)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Headhunter%22%2C%22type%22%3A%22Heavy%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [信仰棱鏡 (Prism of Belief)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Prism%20of%20Belief%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [卡蘭德之觸 (Kalandra's Touch)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Kalandra's%20Touch%22%2C%22type%22%3A%22Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) · [從無到有 (From Nothing)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22From%20Nothing%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
 ---
 
 ## 七、專屬客製化物品篩選器 (Custom Loot Filters)
