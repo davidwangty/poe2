@@ -32,6 +32,12 @@
       "support": { "zh": "增幅光環", "en": "Magnified Area" },
       "forbiddenOnSkills": ["瘟疫之捷", "Herald of Plague"],
       "reason": "瘟疫之捷 (Herald of Plague) 沒有 AoE 標籤，無法插 增幅光環 (Magnified Area)；僅支援持續增益輔助（清晰/活力/食人/精準）或 混沌專精。"
+    },
+    {
+      "id": "loyalty-only-on-companions",
+      "support": { "zh": "忠誠", "en": "Loyalty" },
+      "forbiddenOnSkills": ["召喚獄炎獵犬", "Summon Infernal Hound", "骷髏縱火者", "骷髏戰士", "骷髏牧師", "憤怒狂靈"],
+      "reason": "忠誠 (Loyalty) 僅支援具 盟友 (Companion) 標籤的技能（如 召喚惡狼 Wolf Pack、恐喙鳥坐騎）；1.0 召喚獄炎獵犬無 Companion 標籤，不可插忠誠。"
     }
   ],
   "skillFacts": [

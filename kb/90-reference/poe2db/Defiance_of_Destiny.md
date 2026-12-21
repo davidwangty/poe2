@@ -1,6 +1,6 @@
 # 拒絕命運 翠玉護身符 / Defiance of Destiny Jade Amulet
 
-> 來源 https://poe2db.tw/tw/Defiance_of_Destiny · 擷取 2026-12-20T01:35:34.849Z
+> 來源 https://poe2db.tw/tw/Defiance_of_Destiny · 擷取 2026-12-21T01:09:23.953Z
 
 **說明:** 增加(6—10)%最大生命
 +(10—20)點力量

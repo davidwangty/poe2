@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE2 1.0 Ky 酸性靈藥 → 毒 BV 飛刃風暴追獵者 1 級到終局完整攻略</title>
+  <link rel="stylesheet" href="assets/poe2-theme.css" />
+  <link rel="stylesheet" href="assets/build-companion.css" />
+  <style>
+    :root { --accent: #10b981; --gold: #dfb86b; }
+    body { background: #0b0d10; color: #e6ebf2; font-family: "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif; line-height: 1.68; margin: 0; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 24px 18px 80px; }
+    .hero { background: linear-gradient(135deg, #10201b 0%, #141820 60%, #1d1826 100%); border: 1px solid #284137; border-radius: 14px; padding: 24px 26px; margin-bottom: 20px; }
+    .hero h1 { margin: 8px 0 8px; color: var(--gold); font-size: 26px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(16,185,129,0.35); }
+    .badge.gold { color: var(--gold); background: rgba(223,184,107,0.12); border-color: rgba(223,184,107,0.4); }
+    .card { background: #141820; border: 1px solid #263040; border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; }
+    h2 { color: var(--gold); border-bottom: 1px solid #263040; padding-bottom: 8px; margin-top: 0; font-size: 20px; }
+    h3 { color: #34d399; font-size: 16px; margin: 16px 0 8px; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13.5px; }
+    th, td { border: 1px solid #263040; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #1a212e; color: var(--gold); }
+    tr.s1 td:first-child { border-left: 3px solid #22c55e; }
+    tr.s2 td:first-child { border-left: 3px solid #eab308; }
+    tr.s3 td:first-child { border-left: 3px solid #a855f7; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .tab-btn { background: #1a212e; color: #cbd5e1; border: 1px solid #2a3648; border-radius: 8px; padding: 7px 13px; cursor: pointer; font-weight: 700; font-size: 13px; }
+    .tab-btn.active { background: #10b981; color: #0b0d10; border-color: #10b981; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .warn-box { background: rgba(239,68,68,0.1); border-left: 4px solid #ef4444; padding: 12px 14px; border-radius: 6px; margin: 10px 0; font-size: 13.8px; }
+    .tip-box { background: rgba(16,185,129,0.1); border-left: 4px solid #10b981; padding: 12px 14px; border-radius: 6px; margin: 10px 0; font-size: 13.8px; }
+    .copy-box { display: flex; gap: 8px; align-items: center; background: #0d1016; border: 1px solid #263040; border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+    .copy-box code { flex: 1; color: #fde68a; font-family: Consolas, monospace; font-size: 12.5px; word-break: break-all; }
+    .copy-btn { background: #dfb86b; color: #0b0d10; border: 0; border-radius: 6px; padding: 5px 10px; font-weight: 700; cursor: pointer; font-size: 12px; white-space: nowrap; }
+    .tree-img { width: 100%; border-radius: 10px; border: 1px solid #263040; margin: 10px 0; background: #0c0f14; }
+    a { color: #34d399; }
+    code { background: #0d1016; padding: 1px 5px; border-radius: 4px; color: #fde68a; font-size: 12.5px; }
+    details summary { cursor: pointer; color: var(--gold); font-weight: 700; padding: 6px 0; }
+    .checklist li { list-style: none; margin: 6px 0; }
+    .checklist { padding-left: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badges">
+        <span class="badge gold">Patch 1.0.0《瓦爾克拉斯征服者》</span>
+        <span class="badge">遊俠 → 追獵者 (Pathfinder)</span>
+        <span class="badge">Mobalytics Ky 12 分頁完整對齊</span>
+        <span class="badge">雙五指短劍・毒 BV 飛刃風暴＋符文保護</span>
+      </div>
+      <h1>PoE2 1.0 Ky 酸性靈藥 → 毒 BV 飛刃風暴追獵者</h1>
+      <p style="margin:0;color:#9aa7b8;">主線雙匕首 <code>毒蛇打擊</code>＋<code>暗影斗篷</code>＋<code>酸性靈藥</code> 開荒，進異界湊齊 6 大門檻後洗昇華轉型 <strong><code>飛刃風暴 (Blade Vortex)</code>＋<code>毒蛇噬咬 (Viper's Bite)</code>＋符文保護自動鋪穿刺</strong> 終局完全體！</p>
+      <p style="margin:8px 0 0;font-size:13px;"><a href="../../index.html">← 回總攻略入口</a> · <a href="https://mobalytics.gg/poe-2/builds/acidic-concoction-pathfinder" target="_blank" rel="noopener">Mobalytics 原文（Ky 12 分頁）</a> · <a href="research/acidic-concoction-sources.md">研究與差異紀錄</a></p>
+    </header>
+
+    <!-- 一 -->
+    <section class="card">
+      <h2>一、流派定位、核心運作機制與三階終局強度總評</h2>
+      <ul>
+        <li><strong>無限疊層壞死劇毒循環</strong>：主線 Act 2–6 用 <code>毒蛇打擊 (Viper Strike)</code> 上普通毒、再靠空手武器組 II <code>酸性靈藥 (Acidic Concoction)</code> 轉成無限疊層壞死劇毒；終局轉毒 BV 後改由 <strong><code>毒蛇噬咬 (Viper's Bite)</code></strong> 貼王連砍，把繞身 <strong><code>飛刃風暴 (Blade Vortex)</code></strong> 上的普通毒全數轉為壞死劇毒並召喚巨蛇兩段啃咬！</li>
+        <li><strong>1.0 毒 BV 抽穿刺核心公式</strong>：<code>飛刃風暴</code> 從中毒目標抽取穿刺時，刀刃擊中施加中毒擁有 <strong>500% 更多幅度</strong>，每層抽取穿刺再給 <strong>+100% 更多傷害</strong>（20% 品質再 +30%）。雙持 <strong><code>五指短劍 (Cinquedea)</code></strong>（擊中額外抽 1 層穿刺）＋<code>割除 (Excision)</code>＋天賦 <code>手裏劍／Shuriken </code> 吃滿倍率！</li>
+        <li><strong>符文保護全自動鋪穿刺引擎</strong>：用 <strong>維里西姆鐵砧</strong> 符文鑄造堆出 600+ 符文保護，啟動 <code>瀆神 (Blasphemy)</code>＋市集買來的 <code>排斥 (Repulsion)</code>＋<code>穿刺 (Impale)</code>，搭配 <code>維里西姆顯化 (Verisium Manifestations)</code>＋<code>卡爾葛之痕 (Remnants of Kalguur)</code> 溢出護衛，讓敵人身上永遠有穿刺供 BV 抽取！</li>
+      </ul>
+
+      <h3>三階終局造價比較（跨流派評分 · ★★★☆☆ = 1.0 全服平均）</h3>
+      <div class="tip-box"><strong>PoB2 v0.26.0 實測註記：</strong>下方數值由本機 PoB2 載入 114 點官方天賦與雙五指短劍實測產出；因 PoB2 v0.26.0 尚未實裝 1.0 <code>飛刃風暴</code>（500% 毒幅與穿刺倍率）、無限壞死劇毒及 <code>符文保護</code>／<code>拒絕命運</code> 打前補血模型，FullDPS 為雙匕首基礎 <code>毒蛇打擊</code> 基準值，EHP 為原生純血盾面板，實際遊戲內輸出與防猝死能力顯著高於基準值。</div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>評估維度</th><th>🟢 BV Swap 起步（≤5D）</th><th>🟠 BV Step 2–3（~100D）</th><th>🟣 Medium Budget+（上不封頂）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>對應分頁</strong></td><td><code>BV Swap</code>（Lv 90 · 2 珠寶）</td><td><code>BV Step 2–3</code>（Lv 95 · 2 傳奇珠寶）</td><td><code>BV Medium Budget</code> 頂配（Lv 100 · 3 珠寶）</td></tr>
+            <tr><td><strong>PoB2 實測基準輸出</strong></td><td>FullDPS <strong>64,362</strong>（毒 61,715）</td><td>FullDPS <strong>205,251</strong>（毒 195,694）</td><td>FullDPS <strong>464,470</strong>（毒 444,897）</td></tr>
+            <tr><td><strong>PoB2 實測原生面板</strong></td><td>血 1,937 / ES 357 / EHP <strong>5,856</strong> / +26% 移速 / 75 全抗</td><td>血 2,468 / ES 389 / EHP <strong>7,447</strong> / +35% 移速 / 75 全抗</td><td>血 2,668 / ES 430 / EHP <strong>8,300</strong> / +35% 移速 / 75 全抗</td></tr>
+            <tr><td><strong>傷害輸出強度</strong></td><td>★★★☆☆（穩刷 T15）</td><td>★★★★☆（塗油灌注劇毒＋瑞斯拉薩＋血瓶毒膿／分解）</td><td>★★★★★（卡特拉雙孔手套＋雙 350+ pDPS 五指短劍）</td></tr>
+            <tr><td><strong>生存容錯度</strong></td><td>★★★☆☆（薛朗背包＋600 護衛＋擊中回血）</td><td>★★★★☆（拒絕命運打前補血＋1,000+ 護衛）</td><td>★★★★☆（頂 roll 拒絕命運＋雙增援胸甲，仍怕超高單發秒殺）</td></tr>
+            <tr><td><strong>清怪 / 刷圖速度</strong></td><td>★★★★☆（衝刺突擊＋無情追獵邊走邊轉 BV）</td><td>★★★★★（蒼白君主換回瘟疫之捷＋毒膿＋分解）</td><td>★★★★★（高移速＋雙觸發連鎖清圖）</td></tr>
+            <tr><td><strong>打王能力</strong></td><td>★★★☆☆（貼王連砍毒蛇噬咬疊壞死毒）</td><td>★★★★☆（凋零＋瑞斯拉薩＋艾爾卡莉之慾）</td><td>★★★★★（無限壞死劇毒＋高穿刺倍率）</td></tr>
+            <tr><td><strong>續航 / 操作難度</strong></td><td>續航 ★★★★☆ · 操作 ★★☆☆☆（需顧轉型門檻）</td><td>續航 ★★★★★ · 操作 ★★★☆☆（蒼白君主後大幅簡化）</td><td>續航 ★★★★★ · 操作 ★★★☆☆（循環順暢永動）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details>
+        <summary>📋 點此展開複製：三階實測 PoB2 匯入碼</summary>
+        <div class="copy-box"><strong>🟢 ≤5D</strong><code id="pob-low">eJzNWFtv2zoSftevIAQUu4twN-JVVJHkILemPmhOc-I2fTxgrLFDlCJ9JCpt_v0BJTu-yMl6u11gX2yRnOF833BmeDn65Xtl0SPUjfHuOCX_ylIEbuJL42bH6edP7_6p0l9OkqMbHR4-Ts9aY-MIPUkQOupayMIj2OO0yFIUdD2DcLecLPuDpGhiddP8pis4Tm-1m0GdIt1MwJXnq4E4-dS4Mg5W2rixn3yFcFX7dn6ckhQ9Gvh27Us4Ts9PP5yP08PO_KcaAOlJMI8wnsMkSsZ-hI5iEwUTbJzbm8a7s7s_rP-WolADPOMjf2QLfKPyOKUbwBY9zpfQHKci46LAQkpBMBOUccyElBkmSnCFqSoKignLFcMsk4XApFCZwjITmcBUZSLDkimlMBNFRrAsBMGUyUxhynnsYLkosCQ5J1iKLCvi9JxjLkjBMM8Uw5zJPMe0ECTHRCmiMC-4JFhkBaGY5iLLMCGKCix4oThmUuQSU5EJgTkRKmKN35Jy1uHIMVU0p5hxqigmouBxljiX5IxiQlWRYU5Jb0kJTCjJebQtoyTvppIck1wJjhnNM4KpFIXChEuhMKURqig6HrQQBSaUCoY5yUiOucgIxYpyiVkefRi9IbDkXFIsGBEZZnnOKSacyghP5qT7jrCLyIyxnEd-GZYZyyIBJTEtuFBYMFEIzJSkChd5xjAlccWyuCZE5LnAOaWYkVwKLArBFOZ5nJNwziUWKqMUC6IklirLMOs8JgThBaYylxQzwVSGOWc5w4wVqsA8j74lQjFMuIjrWmQ5x0VexCVWUmHGciaxJEVBMJGYE0mKRbjGgO0Cvlm2n3u6-Iuh2JlJkQlQxSZhMQe2hToUa0K8T5RuvsMNE0eHMUW6LDqMadR9jb8aa5tlRsXGGEKXVUfLFjLlWgcCp-8tlMdpqFvoU_d0pd2lrnET25Ywcu9aay9uxktZq-9j1bgzc6jRONTmK6C_X7TaonPj_myhBI3O7tBN7b8__SM9SY6uoEJOV4tUX9dL0awnfA1Blzrow1GAqjm8ij8dkiuoOoWl_KJk0SxFf7bamvDUNzb5HA6sXoAu7RPqSwoajfay3Cv1OuN2Pvd1-PTN_ziIs7oNnfi-AJ4Vfob1Wz03JToNQU--Nvsi6JQWOj8DxLl3E3Ch1gFKdFqD3gvFulZUWiD5L2BY3wA699W9Dvu6otPpVX7ME_1MMfl3peAirS6gmWtTpyeDAO7794vbhey-2PaD9h5qbUvkp-jG6lkLA4wDgX3A9kofp0uV_xTz4n8MYfnZVcqjztSiJMbvZUXsq2jsWZbE5FbXJjy9Rbent5fJ2R0aB10HqFf1LFl9_d5jeotoloyquTUTE5q3iCSX30OtJ6FB2iFdliYY77RFo2quLSDv0HsTkly8iXW1Bt1AiW4enhoz0RZd6ErPIDktywYRioJHlA5GiVrX7XMSjecAZXJVaxcaxNEHMwUU6-ulg-qpM3nUOf0kWVGmr1D-OJ0-aFf-D6hLtS_1bEid_iTqbJv6betg6usZlOiqNs4ZN0PXuvmabLbWqR8QnkWclf5uqrbqDCdsY2EvH3U8p6LoyUsH9ewJjR8M2DI5YOpNVH5nakC30JgmaDeB5IDTrv_c23JX_wczewgdnrXBIT_-Cr-xBfiKftXxMJFsNDbZySG7A96tzHhuahOSYm-uYjenRf9OTgd0ofSgffM6WfEaWZi0NZToS63nTbLZ2qRLhnS7YJSxmwzSMPYu9sPk5YQ8YHT3MjP5CnWW7fTXkLl8hfmFns2gnnof0PjBQ5MMOtb50421vPaPUIELSxbFjlBgJPZdwPcAEcAzpZeoDlc_23eB8zWa16dXo_Pksw2m0gH6bH9nt3MzzzaWpPKtC-gWJv4Raih3mFADE59q7brLZPTDtXZ6hxlO1s0s5n9C8Xyyw0bxSr09s96XTfAO0GnVWgjJsOeA0F3roNZS8uV4211WhiBJtgNljP3e1bcxVklyU5um0sFMuo7kgPTJqq1Fl7YLHW3X7DTJQSF-OL2WtW9Aav8SQda398-_jX7_fJmMJjDVboY-1vcmJKPau55MByvvYJFXYVG-mQFsY3e61jNnQltCdw7q7xtPvkXGTa2Z7NqUCB2CHD_ox9o7B39r0FiHyQPY5J1xgM7AhoTSN6iGsp1A2UfnYpE2AvGAdj4euQDWmhlED9GNktWrnj_Et58GzbRxUCabM01rX_VyDdK28UjP59ZAE2ferPY7eA1227M7dFn1h8Rf4RvYeHbo21tb_L9z4qb0QuCirXU8eiTi5brcHzFWa7cD9WAPHaCm_y-on4-yaxf854cJ60N3Nj9Ov4Cee4fI2gND_wgxEKErEbot8h5sBWElwLYFznz5hE7ryrf1SopvS11Z_wjNSkAMp_FhbVxuj_dRu0Ym3y2xxkVtS_SVdSVQbAv09W7NYdlOiTUbZODTmKpr4wOH9sH0wvvQttiLL0R9LMTrT7Js9Begc--mZra4AfWN51eh5-ZG1ByN3LxdmoV4jB41Z75pUtSEuntVvjHO6YmFZ-PrGlVrg4nVof5iwkPccMcxiM_jJpwi11b3UC89OVCeeNdfHLrje58bUKbo3nsL2q2u0ZHkM_yT5Xe8Xm8_dP8F2jsytg==</code><button class="copy-btn" data-copy="pob-low">複製</button></div>
+        <div class="copy-box"><strong>🟠 ~100D</strong><code id="pob-mid">eJy1WW1v2zgS_q5fQQgo7g7hXfguqkiyyFtTF802a7fpxwVjjR0iFOWV6LT-9wdKtmNbTuDd2_sSi-QM53mGM8OXnPzys3ToGerGVv40pf8hKQI_rgrrp6fpt68f_q3TX86SkzsTHr9MLubWxRF2liB00raQg2dwp2kuUxRMPYVwv5qM_E5TNHamaX41JZymQ-OnUKfINGPwxeXLQJx8Yn0RB0tj_agaP0G4qav57DSlKXq28OO2KuA0vTz_fDlKj1vzX2sAZMbBPsNoBuMoGfsROolNFGxwce7KNpW_uP-9tEWKQg2wxkd_J0t8g-I0ZVvAlj2-KqA5TSURMsdSKUkxl4wLzKVSBFMthcZM5znDlGeaY05ULjHNNdFYEUkkZppIghXXWmMuc0KxyiXFjCuiMRMidvBM5ljRTFCsJCF5nF4ILCTNORZEcyy4yjLMckkzTLWmGotcKIolySnDLJOEYEo1k1iKXAvMlcwUZpJIiQWVOmKN34oJ3uLIMNMsY5gLphmmMhdxljiXEpxhynROsGC0s6QlpoxmItpWUVK0UymBaaalwJxlhGKmZK4xFUpqzFiEKvOWB8tljiljkmNBCc2wkIQyrJlQmGfRh9EbEishFMOSU0kwzzLBMBVMRXgqo-13hJ1HZpxnIvIjWBFOIgGtMMuF1FhymUvMtWIa5xnhmNG4YiSuCZVZJnHGGOY0UxLLXHKNRRbnpEIIhaUmjGFJtcJKE4J56zEpqcgxU5limEuuCRaCZzyOCo6poiTHNGOtPtc55opLhqnmMsMy04xi2S6vVDK6kvEMc0HjvLlmWAmlsjijIlhQRWKUqVxhSiVpkfM2JDKKOaVx0XiucyyyuKJUao6pkDGacpIJnGd5DCytNOY84wormucUUxWnpvkySWKatGnWrNrrnjbqYwK0ZlJkA5SxSXnMvF2hFsWGkOjSs53veMvEyXFMzDZ3j2Pytl-jJ-tcs8rj2BhBaHP5ZNVCttjoQODNg4PiNA31HLqCcf6i3RYM68duXsDAf5g7d3U3Wsk68xBr1b2dQY1GobZPgP55NTcOXVr_xxwKMOjiHt3V1c_Fv9Kz5OQGSuRNuSwwm3opmnaEbyGYwgRzPAhQNsc38U-L5AbKVmElvyyUjKToj7lxNiy6xjaf457VKzCFW6CukKHB4CDLnVKnM5rPZlUdvv6o_jqIi3oeWvFDAawV_g7rQzOzBToPwYyfmkMRtEpLnb8DxGXlx-BDbQIU6LwGcxCKTa2otETyP8BwVQPosiofTDjUFa1Op_LXPNHNFJN_Xwou0-oKmpmxdXrWC-Cu_7C4Xcoeiu0waB-hNq5A1QTdOTOdQw9jT-AQsJ3Sl8lK5c9iXv6OIKw-20p50ppalsT4vaqIXRWNPauSmAxNbcPiPRqeD6-Ti3s0CjDj6NZY_1LSkpev3zpY7xEjyaCcOTu2oXmPaHL9M9RmHBpkPDJFYYOtvHFoUM6MA1R59NGGhAr5LtbWGkwDBbp7XDR2bBy6MqWZQnJeFA2iGoUKcdYbvYmYGH0Xfdx1IdOg1m5PlopNO10Oo9EMoEhO2oU4S17cwF51w5fJ5NH44v_gCcYO8IRqPUF6o5xt6t6aqbdhXsDaMdZP0bl1JfjQoEU1R9ZPnB2H5KY2sUuiz3YCKO5F1x7KRYuo7xe-65fh3MOkqqdQoJvaeh_t3JrmKdlubXrmiGYksijNT1vOy9ZwIre4Xz-beJxG0dHXHurpAo0eLbgiOeL6XVT-YGtAQ2hsE4wfQ3IkWNt_WbliX_9nO30MLZ6NwT4_8Qa_kQN4Qp9MPH0kW41tdnmf3ZEUsW80s3UMeXowWbmf1LJ_L6kjtlR6NFXzNlv5FlsYz2so0PfazJpku7XNl_f5trGax26a7YZq7F3uoAmlr-bkEWf7F5qrN7hzstdhferqDepXZjqFelJVAY0eK2iSXsemA_jWYt5WzxCTbMWCsj3RwGnsu4KfASKCNafXuPbXnxy6xNkGz9vzm8Fl8s0FW5oAXcJ_cLvpmZGtNSmruQ9oCOPqGeq9tVL3THytjW-vvdERt8abPWbE1tIv51-geKbZYyPfsPHt18Fv366TK5jYSLotcdAE6xfJJ1MAOi_nDsJ2AT6iYtvl-ab17dXpauwo1OCn4XF3fSObIUzBQ21iGUfDiHiJHzHd7kW3tmliaLYufohxFX9iz0cb0MMi7gNtmU3OnavGJkCDBr4J1jko0D34qtzjBEr27Eoxuzo7wzg_Te5q25Qm2HHbkRzRrhwY59C1a2PTuI2YaWKMyrcyWL2Vwav62gvdw6sQ3Xfm2KHFkuH8YbFitCenDsa73D_eLh8HgGb9iBwuGmfCo_lHgy4r65IvtY95dgEuJEda9zALtRlZbYosKW9lQywCZYyglfKa3rJgro4A5B1y0DSotP4tuT1ketv6xT26Lrvj6yf4AS6eYbp2QtWrJ43ldXLzeLEtvRS4mne5k2Svl3_KthN2D-reZv0RTB0ikPAI6Ds4192619Db4yJle4-L3ZqvzopbOd9dAq4nExiHF-yMvMWMyj_jpRW59Vl844Vi_bLiqtBeLk7T72BmlUd044Wke0XpibAXEbYr8hFcCeFFgO8KXFTFAp3XZTWvX6TErtSNq56heRGQ_WmqsDGudse7wN8gk-2X2OCidyW6mv8ikO8KdMVxw2Fkr8SGDdrzaUzkjfGeQ7tMeeWBa1fs1SeuLhbi_S1ZNbob3GXlJ3a6vMJ1jfWz1rq5FTUnAz-br8xC3G8GzUXVNClqQt0-xt9Z783Ywdr4pkY5d8HOnIX6uw2PcfcfxQy9jCeCFPl5-QD1ypM95XHlu3tOu891MQ9Fih6qyoHxL-8AkeQa_tnqO74P7P5_4L-LJYkA</code><button class="copy-btn" data-copy="pob-mid">複製</button></div>
+        <div class="copy-box"><strong>🟣 完全體</strong><code id="pob-max">eJzNWdtu3DgSfddXEAKC3YW5a_EqKrAz8C2OB-OJx504jwHdqm4Toageie2k_35BSn1V29szOwvsiy2SVaxzilXFS5_89KOy6Bma1tTuNCX_ylIEblyXxk1P08-f3v9TpT-9S07utH_6ODmfGxtG6LsEoZPYQhaewZ6mJMtS5HUzBf-wnC37SlI0trptf9UVnKb32k2hSZFux-DKi_VAmH1iXBkGK23cqB5_A3_d1PPZaUpS9Gzg-21dwml6cfbLxSg9jvY_NQBIj715htEMxkEy9CN0EprIG2_D3LVpa3f-8LXSP1LkG4AVPvI16_HdlKcp3QLW97i6hPY0FRkXBRZSCoKZoIxjJqTMMFGCK0xVUVBMWK4YZpksBCaFyhSWmcgEpioTGZZMKYWZKDKCZSEIpkxmClPOQwfLRYElyTnBUmRZEabnHHNBCoZ5phjmTOY5poUgOSZKEYV5wSXBIisIxTQXWYYJUVRgwQvFMZMil5iKTAjMiVABa_iWlLOII8dU0ZxixqmimIiCh1nCXJIziglVRYY5JZ0lJTChJOfBtgySPE4lOSa5EhwzmmcEUykKhQmXQmFKA1RRRB60EAUmlAqGOclIjrnICMWKcolZHnwYvCGw5FxSLBgRGWZ5zikmnMoAT-YkfgfYRWDGWM4DvwzLjGWBgJKYFlwoLJgoBGZKUoWLPGOYkrBiWVgTIvJc4JxSzEguBRaFYArzPMxJOOcSC5VRigVREkuVZZhFjwlBeIGpzCXFTDCVYc5ZzsIoZ5hIkhWY5DTqM1VgJpmgmCgmcixyRQkWcXmFFMGVlOWYcRLmLRTFkkuZhxllhjmRWYgyWUhMiMgichZDIieYERIWjRWqwDzvVjTSVwwTLkJIFVnOcZEXIbqUVJixnEksSVEQTGSYnxR9poRcibnWLturnhj6IQuirRQZD1VoEhbSb1coQtkQ4vuEAtINGdHlcbR5vAXj5DhkcEzy45Dl8Wv0zVjbLhM-NEbgY9KfLFvIlBsdCJx-tFCepr6ZQ1dZztbasbIYN7bzEm7c-7m1l3ejpazVj6GqPZgZNGjkG_MN0N8v59qiC-N-n0MJGp0_oLum_rH4R_ouObmGCjld9ZVoUy9F047wLXhdaq-PbzxU7fF1-BORXEMVFZbyfUmlJEW_z7U1fnGa0liYN_kcD6xegi7tAnUVD93cHGS5U-p0RvPZrG78p-_1GkT2B0GcN3MfxQ8FsFL4K6zf65kp0Zn3evytPRRBVOp1_goQF7Ubg_ON9lCiswb0QSg2tYJSj-S_gGHrFtBFXT1qf6grok6n8uc80c0Ucn9fCvZpdQntTJsmfTcI4K7_sLjtZQ_Fdhi0D9BoW6J6gu6sns5hgHEgcAjYTunjZKnyRzH3_0fgl5-xUp5EU31JDN_LithV0dCzLInJvW6MX7xF92f3V8n5A7o1TVM36FYbt65pyfrrtw7XW0Sz5KaaWTM2vn2LSHL1wzd67FukHdJlabypnbboppppC6h26IPxCSnEm1BcG9AtlOjuadGasbboUld6CslZWbaIcuRrxOVg9DpgouJNcHLXhXSLot2BLFGbdrokRqMZQJmwLQi3euqMn5ewmtW4KToztgLnW7So58i4iTVjn5zEJXyXrB1IX3bgx8nkSbvyf-BDKg7wIY0-5INRTv8keSJfdOh1o4O0QL-YCaCww105qBYR7NBnbNdn93MHk7qZQomuG-NcgHCr22_JdmvTaUekEIFgpX-Yal5Fw0m-5ZarZx1O8yiswZWDZrpAoycDtkyOmHoTlN-bBtA9tKb12o0hOQq-8TW6qG25r_8XM33yEc_G4JAff4XfyAJ8Qz_rcKZJthpb7CjNBuyOZFzS0cw0IY_4wWTFflJ9_15SR7RXetJ1-zpb8RpbGM8bKNGXRs_aZLu1vZp8yDeGMYmlgA7COPT2G3NCxMuZrl4M9v4wtBnhNHtRem9GHDH5igtZttfvQw_KVzx4qadTaCZ17dHoqYY2GXRs-nGnsNXPEED3vtjr5CNGQt8l_PAQEKw4DXKj7x-GUXZopOQbPG_Prm8uks_Wm0p76OrGe7ub5fnWgpxV9dx5dA_j-hkaKPeYUAMTnxrt4uU9OOJWO73HDCebZvr5FygcuPbYKDZsfP715rfPV8klTEwgHYsotN64RfKzLgGdVXMLfrvEH3UxvXY52WK5vTxExpz3DbipfxrsXE6je5iCg0aHnQLdB8g9ARRWpp6gW9O2ITajjx9DYIV_oeeD8ehxEbaaWK6TM2vrsfbQohvXemMtlOgBXF3t8QLJ9ux8IUk7O_dhfpLcNaattDfj2JEcka6saGvRlY3Bqe1G0LTJEaHDun5wJVgW6kHwHl7OyL4j0Q4vmtzPHxdLSntK9eGA-53o9QpyAGo6DMr7RWu1f9J_a9FFbWzysXEh1c7B-uSoUAPQfGt_j1nSc95KCJ69QVWIoaXyil5feftzRgBvoW1RZdxrcnvIDA4I5w_oquqO1z_Dd7DhoNS1d04l_6nCb0v3ApfzLnuS_MV95IjQ7Zzdg3qw7X8A3fgAxD8B-gLWdq8CK-jxNEv2n2a7NV8eZbeyvrukXE0mMPZr7Nt71y4z8vKJd4-X9pAb7PKDJWH_L0uyuuFsvPus3rRs7eOV7TT9AnpWO0Q23p26p6mBCF2L0F2RD2Ar8GsBtitwXpcLdNZU9bxZS_FdqWtbP0O7FhDDaWq_MS53x7t03SCT75fY4KJ2JbrNai1Q7Ap0RX3DYdleiQ0bZODTUH42xgcO7YNp_9PirtgLj4u7Yi89L3YRE-7OybLR3Z4vajcx0_763DVWT4qr5lZsndy42XxpFcJuetOe122botY38SeTO-OcHltYGd_UqObWm5k10Hwx_ikcbkYh1C_CgSdFbl49QrP090B5XLvuohh38S6DoEzRY11b0G79BhNIruC_W36Ht5ndX3H-DQnJE8s=</code><button class="copy-btn" data-copy="pob-max">複製</button></div>
+      </details>
+    </section>
+
+    <!-- 二 -->
+    <section class="card">
+      <h2>二、開局洗雙匕首與 1.0 必避雷區</h2>
+      <div class="tip-box"><strong>★ Act 1 暗影開局洗雙匕首（3 分鐘必做）：</strong>先創一隻暗影刺客殺第 1 隻殭屍掉匕首 → <strong>先開背包再撿（勿裝備）</strong> → ESC 選「在存檔點重生」再撿第 2 把 → 進城切 <code>毒蛇打擊</code>／<code>虛空匕首</code>／<code>暗影斗篷</code> 全部塞倉庫，再開遊俠領出來直接雙匕首起飛！</div>
+      <div class="warn-box">
+        <strong>⛔ 4 大致命避坑提醒（Ky 原文強調）：</strong>
+        <ul style="margin:6px 0 0;padding-left:18px;">
+          <li><strong>絕對不要用 <code>月之匕首 (Moon Dagger)</code></strong>：會直接搞壞中毒機制！</li>
+          <li><strong>Act 3 拿到 <code>迷惑幽影 (Beguiling Shades)</code> 前</strong>，勿用 <code>暗影斗篷</code> 直衝怪堆破隱（不習慣可先用弓＋毒爆箭矢過渡至 Act 3）。</li>
+          <li><strong>主手血瓶匕首絕對避開 <code>Engulf in Darkness</code></strong>：用 <code>科馬凱的血瓶 (Bloodvial of Komaki)</code> 抽到 <code>Engulf in Darkness</code> 會把盛怒吸光直接廢掉 DPS（賣給暗影刺客玩家再重做）！目標是 <strong>毒膿／Toxic Pustule</strong>。</li>
+          <li><strong>做 <code>分解 (Decompose)</code> 鞋子順序不可顛倒</strong>：務必<strong>先在維里西姆鐵砧符文鑄造，再用血瓶抽 <code>分解</code></strong>；反做會觸發 Bug 導致技能清單看不到 <code>分解</code>！</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 三 -->
+    <section class="card">
+      <h2>三、昇華順序（前期酸性靈藥 → 轉毒 BV 洗昇華！）</h2>
+      <h3>階段 A：主線 Act 2–6（轉毒 BV 前）</h3>
+      <ul class="checklist">
+        <li><label><input type="checkbox" data-key="ac-a1"> <strong>1. 釀造靈藥 (Brew Concoction)</strong> — Act 2 絲克瑪試煉，解鎖空手武器組 II <code>酸性靈藥 (Acidic Concoction)</code> 轉壞死劇毒</label></li>
+        <li><label><input type="checkbox" data-key="ac-a2"> <strong>2. 懾人劇毒 (Overwhelming Toxicity)</strong> — Act 3 混沌試煉，中毒上限 2 倍（代價：50% 更少中毒持續時間）</label></li>
+        <li><label><input type="checkbox" data-key="ac-a3"> <strong>3. 耐久靈藥 (Enduring Elixirs)</strong> — Act 5 / 3 階試煉，血水滿血不停</label></li>
+        <li><label><input type="checkbox" data-key="ac-a4"> <strong>4. 永續實踐 (Sustainable Practices)</strong> — 轉 BV 前暫點，60% 閃避提供元素減傷</label></li>
+      </ul>
+      <h3>階段 B：終局轉毒 BV（<code>BV Swap</code> 起 — 洗掉 <code>釀造靈藥</code> 與 <code>永續實踐</code>！）</h3>
+      <ul class="checklist">
+        <li><label><input type="checkbox" data-key="ac-b1"> <strong>1. 懾人劇毒 (Overwhelming Toxicity)</strong> — 目標中毒上限 2 倍</label></li>
+        <li><label><input type="checkbox" data-key="ac-b2"> <strong>2. 無情追獵 (Relentless Pursuit)</strong> — 免疫所有緩速</label></li>
+        <li><label><input type="checkbox" data-key="ac-b3"> <strong>3. 衝刺突擊 (Running Assault)</strong> — 衝刺免重暈＋移動施法／引導 40% 更少移速懲罰（BV 邊走邊轉核心！）</label></li>
+        <li><label><input type="checkbox" data-key="ac-b4"> <strong>4. 耐久靈藥 (Enduring Elixirs)</strong> — 血水滿血不停，搭 <code>拒絕命運</code>／<code>薛朗的背包</code> 超強續航</label></li>
+      </ul>
+    </section>
+
+    <!-- 四 -->
+    <section class="card">
+      <h2>四、完整技能與精魂取得對照表（PoE2DB 1.0 實查）</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>技能 / 精魂</th><th>解鎖條件</th><th>精魂 / 消耗</th><th>本流派核心用途</th></tr></thead>
+          <tbody>
+            <tr><td><strong>毒蛇打擊 (Viper Strike)</strong></td><td>技能 Lv 1（角 Lv 1）</td><td>5–40 魔</td><td>Act 1–6 主力上毒（伏擊劇毒炸裂 +200% 毒幅、雙持 +1 毒層）</td></tr>
+            <tr><td><strong>暗影斗篷 (Shroud)</strong></td><td>技能 Lv 1（角 Lv 1）</td><td>冷卻 9 秒</td><td>潛行伏擊；Act 3 必插 <code>迷惑幽影</code>；終局改帶 <code>盛怒 III</code></td></tr>
+            <tr><td><strong>虛空匕首 (Ethereal Knives)</strong></td><td>技能 Lv 1（角 Lv 1）</td><td>雙持 +35% 投射物</td><td>Act 1–6 鋪穿刺＋清怪（擊中上 1 層穿刺）</td></tr>
+            <tr><td><strong>染疫齊射 (Pestilent Volley)</strong></td><td>技能 Lv 3（角 Lv 6）</td><td>13–68 魔</td><td>Act 1 毒霧擴散壞死劇毒；Act 2 由 <code>酸性靈藥</code> 替換</td></tr>
+            <tr><td><strong>詛亡低語 (Whispers of the Damned)</strong></td><td>技能 Lv 5（角 Lv 14）</td><td>30–85 魔</td><td>不破潛行！連結 6m 敵人 25% 混沌傷害傳導＋賦能攻擊</td></tr>
+            <tr><td><strong>酸性靈藥 (Acidic Concoction)</strong></td><td>第 1 昇華自帶</td><td>0 魔（5 魔藥充能）</td><td>Act 2–6 空手武器組 II 轉無限壞死劇毒；轉 BV 後洗掉</td></tr>
+            <tr><td><strong>凋零光環 / 貪婪蟲群</strong></td><td>精魂 Lv 4（角 Lv 10）</td><td>各 30 精魂</td><td>主線開凋零光環；<code>BV Swap</code> 開 <code>貪婪蟲群 (Ravenous Swarm)</code>＋<code>穿刺</code> 自動啟動毒與穿刺</td></tr>
+            <tr><td><strong>瘟疫之捷 / 瀆神</strong></td><td>精魂 Lv 8（角 Lv 26）</td><td>30+ 精魂</td><td><code>瘟疫之捷 (Herald of Plague)</code> 不可插增幅光環；<code>瀆神 (Blasphemy)</code> 塞市集 <code>排斥</code>＋<code>穿刺</code></td></tr>
+            <tr><td><strong>毒蛇噬咬 (Viper's Bite)</strong></td><td>技能 Lv 9（角 Lv 31）</td><td>24–63 魔</td><td>終局武器組 II 核心！轉普通毒為無限壞死劇毒＋召巨蛇啃咬</td></tr>
+            <tr><td><strong>絕望 (Despair)</strong></td><td>技能 Lv 9（角 Lv 31）</td><td>需高智慧</td><td><code>BV Step 3+</code> 降王混抗（寶石等級決定生效怪等上限）</td></tr>
+            <tr><td><strong>飛刃風暴 (Blade Vortex)</strong></td><td>技能 Lv 11（角 Lv 41）</td><td>12.8–27.2 魔/秒</td><td><strong>終局主攻（必 20% 品質）</strong>！抽中毒敵穿刺＝500% 更多毒幅＋每刺 +100% 更多傷</td></tr>
+            <tr><td><strong>排斥 (Repulsion)</strong></td><td><strong>限市集購買</strong></td><td>6–32 保護</td><td>塞進 <code>瀆神</code>，敵人被擊中觸發物理攻擊爆炸自動掛穿刺</td></tr>
+            <tr><td><strong>維里西姆顯化 / 卡爾葛之痕</strong></td><td>護衛精魂體系</td><td>各 30 精魂</td><td><code>維里西姆顯化</code> 召喚 10 投射物狂鋪穿刺；<code>卡爾葛之痕</code> 掉落可溢出保護痕跡</td></tr>
+            <tr><td><strong>分解 (Decompose)</strong></td><td>血瓶鞋子自帶</td><td>0 魔力</td><td><code>BV Step 3+</code> 消耗屍體生成 10% 屍體生命混沌傷毒霧（施加壞死劇毒）</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 五 -->
+    <section class="card">
+      <h2>五、1 級到終局毒 BV：分階段技能連線與實戰（切換檢視）</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="st1">Act 1 雙匕首開荒</button>
+        <button class="tab-btn" data-tab="st2">Act 2–4 酸性靈藥＋迷惑幽影</button>
+        <button class="tab-btn" data-tab="st3">Act 5–6 過渡與轉 BV 門檻</button>
+        <button class="tab-btn" data-tab="st4">★ 終局毒 BV 完全體（確定連線）</button>
+      </div>
+
+      <div id="st1" class="tab-pane active">
+        <ul>
+          <li><strong>毒蛇打擊 (Viper Strike)</strong>：<code>遞增之毒</code> + <code>集中範圍</code></li>
+          <li><strong>虛空匕首 (Ethereal Knives)</strong>：<code>野性殘暴 I</code> + <code>撤退 I</code></li>
+          <li><strong>暗影斗篷 (Shroud)</strong>：<code>恢復 I</code>（勿撞怪破隱！）</li>
+          <li><strong>染疫齊射 (Pestilent Volley)</strong>：<code>撤退 I</code> + <code>增幅光環 I</code></li>
+          <li><strong>凋零光環 (Withering Presence)</strong>（30 精魂）：<code>延長持續時間 I</code></li>
+        </ul>
+        <p class="tip-box"><strong>Act 1 循環：</strong><code>暗影斗篷</code> → <code>毒蛇打擊</code> ×1 → <code>染疫齊射</code> ×1 擴散壞死毒 → <code>毒蛇打擊</code> 收尾。</p>
+      </div>
+
+      <div id="st2" class="tab-pane">
+        <ul>
+          <li><strong>毒蛇打擊</strong>：<code>遞增之毒</code> + <code>混沌同調</code>（Act 2 先用 <code>野性殘暴 II</code>）+ <code>致命毒藥 I</code> +（Act 4 高階工匠石補 <code>增幅光環 II</code>）</li>
+          <li><strong>酸性靈藥（空手武器組 II）</strong>：<code>多重射擊 I</code> + <code>疾速攻擊 I</code> +（Act 4 補 <code>爆裂瘟疫</code>）</li>
+          <li><strong>暗影斗篷</strong>：<code>恢復 I</code> + <strong><code>迷惑幽影 (Beguiling Shades)</code> [Act 3 第 1 顆 T3 必切！]</strong></li>
+          <li><strong>虛空匕首</strong>：<code>野性殘暴 II</code> + <code>彈射 I</code> + <code>審慎</code>（Act 3 沙掃沼澤工匠石開 4 孔）</li>
+          <li><strong>詛亡低語</strong>（Act 4 補 <code>迴響戰吼</code>）＋ 常駐 60 精魂：<code>瘟疫之捷 (30)</code> + <code>凋零光環 (30)</code></li>
+        </ul>
+        <p class="tip-box"><strong>打王循環：</strong>潛行 <code>暗影斗篷</code> → <code>虛空匕首</code> ×2 → <code>詛亡低語</code> → <code>毒蛇打擊</code> 疊滿普通毒 → 丟 1 瓶 <code>酸性靈藥</code> 轉壞死劇毒。</p>
+      </div>
+
+      <div id="st3" class="tab-pane">
+        <ul>
+          <li><strong>過渡主力</strong>：<code>毒蛇打擊</code>（<code>遞增之毒</code>+<code>混沌同調</code>+<code>致命毒藥 II</code>+<code>增幅光環 II</code>）、<code>酸性靈藥</code>（<code>多重射擊 I</code>+<code>疾速攻擊 II</code>+<code>爆裂瘟疫</code>）、<code>虛空匕首</code>（<code>彈射 II</code>+<code>連鎖 III</code>+<code>穿刺</code>）。</li>
+          <li><strong>常駐精魂</strong>：<code>瘟疫之捷</code> + <code>裂碎刺刃 (Jagged Edge)</code> + <code>煉金師恩惠 (Alchemist's Boon)</code> + <code>日蝕 (Eclipse)</code>。</li>
+        </ul>
+        <div class="tip-box">
+          <strong>★ 轉型毒 BV 的 6 大必備門檻（湊齊立刻洗昇華！）：</strong>
+          <ol style="margin:6px 0 0;padding-left:20px;">
+            <li><code>飛刃風暴 (Blade Vortex)</code> 至少 <strong>4 孔＋20% 品質</strong>。</li>
+            <li>2 把 <strong>170–180+ pDPS <code>五指短劍 (Cinquedea)</code></strong>。</li>
+            <li>任一 <strong>擊中回血</strong> 來源（匕首/手套後綴或 <code>崇敬積累符文 (Rune of Accumulation)</code>）。</li>
+            <li>市集購買 <strong><code>排斥 (Repulsion)</code></strong> 串進 <code>瀆神</code>＋<code>穿刺</code> 自動上刺。</li>
+            <li>透過維里西姆鐵砧符文鑄造堆出 <strong>600+ 符文保護</strong>。</li>
+            <li>帶 <strong><code>貪婪蟲群 (Ravenous Swarm)</code>＋<code>穿刺</code></strong> 啟動進圖第一波毒與穿刺。</li>
+          </ol>
+        </div>
+      </div>
+
+      <div id="st4" class="tab-pane">
+        <ul>
+          <li><strong>飛刃風暴 (Blade Vortex) [武器組 I · 主力 6 連]</strong>：<code>割除</code> + <code>耐久 II</code> + <code>致命毒藥 II</code> + <code>特卡蒂的憤怒</code> + <code>野性殘暴 II</code></li>
+          <li><strong>毒蛇噬咬 (Viper's Bite) [武器組 II · 轉壞死劇毒]</strong>：<code>疾速攻擊 II</code> + <code>艾爾卡莉之慾</code> + <code>致命毒藥 II</code> + <code>野性殘暴 II</code> + <code>穿刺</code>（<code>BV Swap</code> 初期串 <code>盛怒 III</code>＋<code>近身戰 II</code>；<code>BV Step 3</code> 刷圖可用 <code>先祖怒嚎 II</code>）</li>
+          <li><strong>瀆神 (Blasphemy) [護衛自動穿刺]</strong>：<code>排斥</code> + <code>冷卻時間恢復 II</code> + <code>穿刺</code>（專職上刺不抽刺）+ <code>增幅光環 II</code> + <code>撲殺 II</code></li>
+          <li><strong>維里西姆顯化 (Verisium Manifestations) [30 精魂]</strong>：<code>疾速攻擊 II</code> + <code>連鎖 II</code> + <code>多重射擊 II</code> + <code>穿刺</code> + <code>神主的掌握</code></li>
+          <li><strong>卡爾葛之痕 (Remnants of Kalguur) [30 精魂]</strong>：<code>豐沛痕跡 II</code> + <code>和諧痕跡 II</code> + <code>痕跡強度</code> + <code>精準 I</code></li>
+          <li><strong>貪婪蟲群 → 瘟疫之捷 [30 精魂]</strong>：<code>BV Swap/Step 2</code> 開 <code>貪婪蟲群</code>（<code>穿刺</code>+<code>遞增之毒</code>+<code>疾速攻擊 II</code>+<code>衰敗</code>）；<code>BV Step 3+</code> 戴 <code>蒼白君主的號令</code> 後換 <code>瘟疫之捷</code>（<code>混沌專精</code>）</li>
+          <li><strong>暗影斗篷 [武器組 I]</strong>：<code>恢復 I</code> + <code>迷惑幽影</code> + <code>冷卻時間恢復 II</code> + <code>盛怒 III</code></li>
+          <li><strong>詛亡低語</strong>：<code>迴響戰吼</code> + <code>機動性</code> + <code>增幅光環 II</code> + <code>憤怒戰吼</code></li>
+          <li><strong>絕望 [BV Step 3+]</strong>：<code>阿茲里的魅惑</code> + <code>德瑞的毀滅</code> + <code>法術迴響</code> + <code>擴展</code> + <code>增強詛咒</code></li>
+          <li><strong>血瓶雙觸發 [BV Step 3+]</strong>：主手 <strong>毒膿</strong>（<code>冷卻時間恢復 II</code>+<code>爆裂瘟疫</code>+<code>劇毒孢子</code>+<code>穿刺</code>+<code>增幅光環 II</code>）＋ 鞋子 <strong><code>分解 (Decompose)</code></strong>（<code>致命毒藥 II</code>+<code>增幅光環 II</code>+<code>持續地面 II</code>+<code>毒蛇之霧</code>+<code>爆裂瘟疫</code>）</li>
+        </ul>
+        <p class="tip-box"><strong>毒 BV 實戰循環：</strong>刷圖進圖自動上毒 → 引導 <code>飛刃風暴</code> 抽刺起轉 → 用 <code>毒蛇噬咬</code> 高速位移並靠 <code>瀆神+排斥</code>＋<code>維里西姆顯化</code> 自動補刺；打王貼臉狂砍 <code>毒蛇噬咬</code> 把 BV 的普通毒不斷轉成無限壞死劇毒，刀刃用完等穿刺疊滿約 22 層再引導一次 BV 抽滿！</p>
+      </div>
+    </section>
+
+    <!-- 六 -->
+    <section class="card">
+      <h2>六、官方天賦樹路線（Lv 80 76 點 → Lv 100 114 點＋武器組 9 點）</h2>
+      <p>主樹總計 <strong>114 點</strong>（Act 1=17 → Act 2=32 → Act 3=46 → Act 4=62 → Act 5=<strong>76 點</strong> → Act 6 終局毒 BV=<strong>114 點</strong>），另保留 <strong>9 點武器組切換（總計 123 點上限 · 路線外／武器組專用）</strong>：武器組 I 點 <code>眩旋橫掃 (Dizzying Sweep)</code>，武器組 II 點 <code>迅捷打擊 (Rapid Strike)</code>＋<code>延伸打擊 (Reaching Strike)</code>＋<code>普蘭德斯傳家寶 (Perandus Heirloom)</code>；項鍊必塗油 <code>灌注劇毒 (Instilled Venom)</code>（路線外／塗油）。</p>
+      <img class="tree-img" src="assets/acidic-concoction-pathfinder-1.0-tree.svg" alt="Ky 酸性靈藥→毒 BV 飛刃風暴追獵者天賦樹路線圖" />
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th style="width:68px;">順序</th><th style="width:105px;">階段</th><th style="width:240px;">天賦大點 / 珠寶洞</th><th>官方核心效果</th></tr></thead>
+          <tbody>
+          <tr class="s1"><td><label><input type="checkbox" data-key="ac-p1"> 1</label></td><td>Act 1</td><td><strong>敏銳本能 (Honed Instincts)</strong></td><td>增加 10% 投射物速度、增加 6% 攻擊速度、+10 敏捷</td></tr>
+          <tr class="s1"><td><label><input type="checkbox" data-key="ac-p2"> 2</label></td><td>Act 1</td><td><strong>惡性創傷 (Vile Wounds)</strong></td><td>對受異常狀態影響的敵人增加 33% 擊中傷害</td></tr>
+          <tr class="s1"><td><label><input type="checkbox" data-key="ac-p3"> 3</label></td><td>Act 1</td><td><strong>疊加毒素 (Stacking Toxins)</strong></td><td>目標可同時受你的中毒影響 +1 層；代價：中毒幅度減少 20%</td></tr>
+          <tr class="s1"><td><label><input type="checkbox" data-key="ac-p4"> 4</label></td><td>Act 1</td><td><strong>持久毒素 (Lasting Toxins)</strong></td><td>增加 10% 技能效果持續時間、增加 40% 中毒持續時間</td></tr>
+          <tr class="s1"><td><label><input type="checkbox" data-key="ac-p5"> 5</label></td><td>Act 2</td><td><strong>致殘毒素 (Crippling Toxins)</strong></td><td>增加 25% 中毒幅度；對中毒敵人的攻擊擊中有 25% 機率癱瘓</td></tr>
+          <tr class="s1"><td><label><input type="checkbox" data-key="ac-p6"> 6</label></td><td>Act 2</td><td><strong>吸收之力 (Imbibed Power)</strong></td><td>過去 8 秒喝藥增加 6% 攻擊速度；過去 8 秒喝生命藥劑增加 25% 傷害</td></tr>
+          <tr class="s1"><td><label><input type="checkbox" data-key="ac-p7"> 7</label></td><td>Act 2</td><td><strong>癱瘓打擊 (Maiming Strike)</strong></td><td>增加 25% 攻擊傷害、攻擊擊中有 25% 機率癱瘓</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p8"> 8</label></td><td>Act 3</td><td><strong>深秋密林 (Autumn Forest)</strong></td><td>生命藥劑每秒獲得 0.25 充能、增加 20% 物理傷害</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p9"> 9</label></td><td>Act 3</td><td><strong>暖秋密林 (Spring Forest)</strong></td><td>魔力藥劑每秒獲得 0.25 充能（維持前期酸性靈藥充能）</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p10"> 10</label></td><td>Act 3</td><td><strong>維里迪的恩賜 (Viridi's Boon)</strong></td><td>★ 隱藏雙前置點：需同時點出「深秋密林＋暖秋密林」才會在中間解鎖顯現！；使用藥劑時獲得猛攻、使用生命藥劑時移除自身中毒</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p11"> 11</label></td><td>Act 3</td><td><strong>高貴之狼 (The Noble Wolf)</strong></td><td>增加 5% 技能精魂保留效用、+10 敏捷</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p12"> 12</label></td><td>Act 4</td><td><strong>逃逸速度 (Escape Velocity)</strong></td><td>增加 3% 移動速度、增加 30% 閃避值</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p13"> 13</label></td><td>Act 4</td><td><strong>低容忍 (Low Tolerance)</strong></td><td>對未中毒目標施加的中毒幅度增加 60%</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p14"> 14</label></td><td>Act 4</td><td><strong>灌注之刃 (Infused Edge)</strong></td><td>增加 15% 中毒持續時間；擊殺受壞死劇毒敵人回復 2% 最大魔力</td></tr>
+          <tr class="s2"><td><label><input type="checkbox" data-key="ac-p15"> 15</label></td><td>Act 4</td><td><strong>砥礪之刃 (Honed Blade)</strong></td><td>增加 15% 命中值；對稀有和傳奇敵人增加 50% 擊中傷害</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p16"> 16</label></td><td>Act 5</td><td><strong>手裏劍／Shuriken </strong></td><td>目標可承受 +2 最大穿刺層數；25% 超越機率額外抽取一層穿刺（毒 BV 核心）</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p17"> 17</label></td><td>Act 5</td><td><strong>蓄積毒素 (Building Toxins)</strong></td><td>目標可同時受你的中毒影響 +1 層；代價：中毒持續時間減少 20%</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p18"> 18</label></td><td>Act 5</td><td><strong>遞增毒素 (Escalating Toxins)</strong></td><td>近期每施加 1 次中毒增加 10% 中毒持續時間，最高 100%</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p19"> 19</label></td><td>Act 5</td><td><strong>劇毒耐性 (Toxic Tolerance)</strong></td><td>免疫中毒</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p20"> 20</label></td><td>Act 6 (終局)</td><td><strong>全然混沌 (Pure Chaos)</strong></td><td>獲得等同於 11% 傷害的額外混沌傷害</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p21"> 21</label></td><td>Act 6 (終局)</td><td><strong>枯萎 (Wither Away)</strong></td><td>未凋零敵人進入存在範圍時施加 8 秒凋零、增加 20% 凋零幅度</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p22"> 22</label></td><td>Act 6 (終局)</td><td><strong>拷問者的快感 (Torturer's Thrill)</strong></td><td>過去 8 秒每抽取 1 層穿刺增加 4% 穿刺幅度，最高 40%</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p23"> 23</label></td><td>Act 6 (終局)</td><td><strong>組織切除 (Necrosectomy)</strong></td><td>目標每層壞死劇毒增加 15% 穿刺幅度，最高 45%</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p24"> 24</label></td><td>Act 6 (終局)</td><td><strong>潰爛傷口 (Festering Wounds)</strong></td><td>增加 20% 中毒持續時間、目標每層穿刺增加 1% 中毒幅度</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p25"> 25</label></td><td>Act 6 (終局)</td><td><strong>獵鷹技法 (Falcon Technique)</strong></td><td>每 20 敏捷增加 1% 攻擊速度，最高 12%</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p26"> 26</label></td><td>Act 6 (終局)</td><td><strong>珠寶插槽 ① ([Jewel] Socket · 節點 33989)</strong></td><td>Ky 指定洞位：BV Swap 先插綠寶石；BV Step 3 插 蒼白君主的號令 (Moderate Virulence 全域擊中中毒)</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p27"> 27</label></td><td>Act 6 (終局)</td><td><strong>珠寶插槽 ② ([Jewel] Socket · 節點 47055)</strong></td><td>Ky 指定洞位：BV Swap 插綠寶石；BV Step 2+ 插 水井之心 (額外混沌傷＞技持＞毒持＞毒幅)</td></tr>
+          <tr class="s3"><td><label><input type="checkbox" data-key="ac-p28"> 28</label></td><td>Act 6 (終局)</td><td><strong>珠寶插槽 ③ ([Jewel] Socket · 節點 6230)</strong></td><td>終局補洞：插 4 詞中毒幅度／持續／攻速／生命綠寶石</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 七 -->
+    <section class="card">
+      <h2>七、分階段裝備、符文鑄造與三階畢業配裝（含市集直購）</h2>
+      <ul>
+        <li><strong>高符文保護 4 大基底（Verisium Anvil 符文鑄造）</strong>：<code>光滑外衣 (Sleek Jacket)</code>（插雙 <code>增援保護符文</code>）、<code>獰笑之面 (Grinning Mask)</code>、<code>牢固裹手 (Secured Wraps)</code>（預算可用 <code>亮澤護腕 (Polished Bracers)</code>）、<code>捷足輕鞋 (Daggerfoot Shoes)</code>。</li>
+        <li><strong>🟢 BV Swap 起步 (≤5D)</strong>：雙 180 pDPS <code>五指短劍</code>（擊中回血）＋ <code>冰風軌跡 (Icefang Orbit)</code> ＋ <code>薛朗的背包 (Shavronne's Satchel)</code> ＋ 600+ 符文保護 ＋ 2 顆綠寶石（洞 33989、47055）。</li>
+        <li><strong>🟠 BV Step 2–3 (~100D)</strong>：直購 <code>拒絕命運 (Defiance of Destiny)</code>（必塗油 <code>灌注劇毒</code>）＋ <code>瑞斯拉薩之纏 (Ryslatha's Coil)</code>（或續穿 <code>薛朗的背包</code> 求最坦）＋ <code>蒼白君主的號令 (Pale Sovereign's Demand)</code>（<code>Moderate Virulence</code> 全域擊中中毒，需裝備帶 1 條異常詞綴啟動）＋ <code>水井之心 (Heart of the Well)</code>（額外混傷＞技持＞毒持＞毒幅）＋ 主手血瓶 <code>毒膿</code> 匕首（插 <code>阿斯垂德的創造</code>）＋ 副手插 <code>特盧達納魔偶</code> ＋ 先符文鑄造再血瓶抽 <code>分解</code> 鞋子（插 <code>瑟雷的凱旋</code>＋<code>烏爾摩堤的消減靈魂核心</code>）。</li>
+        <li><strong>🟣 Medium Budget+ (上不封頂)</strong>：雙孔 ilvl 75+ <code>牢固裹手</code> 立刻插 <code>卡特拉的愁悵 (Katla's Gloom)</code>＋<code>席里斯魔偶 (Idol of Sirrius)</code> 洗出超高毒幅與異常幅度 ＋ 雙 350–450+ pDPS 鏡級 <code>五指短劍</code> ＋ 頂 roll <code>拒絕命運</code>／<code>瑞斯拉薩之纏</code> ＋ 第 3 珠寶洞（6230）補 4 詞頂級綠寶石。</li>
+      </ul>
+      <h3>國際服市集即時直購連結（<code>status: securable</code>）</h3>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>關鍵裝備 / 工藝 / 符文 / 寶石</th><th>用途與快取市價</th><th style="width:100px;">直購</th></tr></thead>
+          <tbody>
+            <tr><td><strong>拒絕命運 (Defiance of Destiny)</strong></td><td>BV Step 2+ 核心防猝死項鍊（被打前回復 20–30% 失血，必塗油灌注劇毒）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Defiance+of+Destiny%22%2C%22type%22%3A%22Jade+Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>瑞斯拉薩之纏 (Ryslatha's Coil)</strong></td><td>BV Step 2–3 高傷害腰帶（30–40% 更多最大物傷＋藥劑生命回復率）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ryslatha%27s+Coil%22%2C%22type%22%3A%22Ornate+Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>薛朗的背包 (Shavronne's Satchel)</strong></td><td>BV Swap 起步與最坦防禦腰帶（血水回復同時套用至 ES＋20–30% 藥劑充能）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Shavronne%27s+Satchel%22%2C%22type%22%3A%22Fine+Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>冰風軌跡 (Icefang Orbit)</strong></td><td>BV Swap 起步戒指（物理點傷＋25–35% 中毒幅度＋全傷冰緩中毒敵）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Icefang+Orbit%22%2C%22type%22%3A%22Iron+Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>蒼白君主的號令 (Pale Sovereign's Demand)</strong></td><td>BV Step 3 核心傳奇珠寶（鎖定 Moderate Virulence 親和提供全域擊中中毒）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Pale%20Sovereign's%20Demand%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>水井之心 (Heart of the Well)</strong></td><td>BV Step 2+ 核心傳奇珠寶（額外混沌傷＞技能持續＞中毒持續＞中毒幅度）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Heart+of+the+Well%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>排斥 (Repulsion)</strong></td><td>轉毒 BV 必買技能寶石（無法用未切割寶石切出！串進瀆神＋穿刺自動鋪刺）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Repulsion%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>科馬凱的血瓶 (Bloodvial of Komaki)</strong></td><td>0.57D · 血瓶工藝核心（主手五指短劍抽毒膿、捷足輕鞋抽分解）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Bloodvial%20of%20Komaki%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>卡特拉的愁悵 (Katla's Gloom)</strong></td><td>0.44D · Medium Budget 雙孔牢固裹手必插符文（解鎖高階異常詞綴池）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Katla%27s+Gloom%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>席里斯魔偶 (Idol of Sirrius)</strong></td><td>1.80D · Medium Budget 手套第 2 孔鑲嵌魔偶</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Idol+of+Sirrius%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>阿斯垂德的創造 (Astrid's Creativity)</strong></td><td>3.42D · 主手五指短劍進階鑲嵌符文</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Astrid%27s+Creativity%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>瑟雷的凱旋 (Serle's Triumph)</strong></td><td>0.69D · 分解鞋子第 1 孔鑲嵌符文</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Serle%27s+Triumph%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>特盧達納魔偶 (Idol of Thruldana)</strong></td><td>0.08D · 副手五指短劍鑲嵌魔偶</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Idol+of+Thruldana%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>烏爾摩堤的消減靈魂核心 (Uromoti's Soul Core of Attenuation)</strong></td><td>0.04D · 鞋子鑲嵌靈魂核心（拉長中毒持續時間）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Uromoti%27s+Soul+Core+of+Attenuation%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>特卡蒂的憤怒 (Tacati's Ire)</strong></td><td>0.01D · 飛刃風暴核心血脈輔助（盛怒越高、中毒跳傷越快）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Tacati%27s+Ire%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>艾爾卡莉之慾 (Arakaali's Lust)</strong></td><td>0.01D · 毒蛇噬咬核心血脈輔助（目標越多中毒造成越高傷害）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Arakaali%27s+Lust%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>阿茲里的魅惑 (Atziri's Allure)</strong></td><td>絕望詛咒核心血脈輔助</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Atziri%27s+Allure%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>德瑞的毀滅 (Doedre's Undoing)</strong></td><td>0.38D · 絕望詛咒核心血脈輔助</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Doedre%27s+Undoing%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>神主的掌握 (Dominus' Grasp)</strong></td><td>維里西姆顯化進階血脈輔助</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Dominus%27+Grasp%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+            <tr><td><strong>五指短劍 (Cinquedea)</strong></td><td>轉毒 BV 必用雙持匕首基底（自帶「擊中時額外抽取一層穿刺」）</td><td><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Cinquedea%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener">直購搜尋 →</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 八 -->
+    <section class="card">
+      <h2>八、零雜訊繁中商店 Regex、CLI 查價與篩選器</h2>
+      <h3>1. 商店搜尋 Regex</h3>
+      <div class="copy-box"><strong>主線雙匕首</strong><code id="rx1">"移動速度|物理傷害|近戰技能|攻擊速度|匕首"</code><button class="copy-btn" data-copy="rx1">複製</button></div>
+      <div class="copy-box"><strong>終局毒 BV 基底</strong><code id="rx2">"五指短劍|光滑外衣|獰笑之面|牢固裹手|捷足輕鞋|移動速度|精魂"</code><button class="copy-btn" data-copy="rx2">複製</button></div>
+      <h3>2. CLI 查價指令與專屬篩選器</h3>
+      <div class="copy-box"><code id="cli1">node tools/cli.mjs trade "Defiance of Destiny" --live</code><button class="copy-btn" data-copy="cli1">複製</button></div>
+      <p>篩選器下載（與毒系追獵共用翡翠毒綠框 NeverSink 1.0 底座）：
+        <a href="../../filters/01-Pathfinder-Poison-Campaign.filter" download>階段 1：拓荒</a> ·
+        <a href="../../filters/02-Pathfinder-Poison-EarlyMaps.filter" download>階段 2：異界初期</a> ·
+        <a href="../../filters/03-Pathfinder-Poison-Endgame.filter" download>階段 3：終局高速</a>
+      </p>
+    </section>
+    <footer style="text-align:center;color:#9aa7b8;font-size:12.5px;">PoE2 1.0 Knowledge Base · Ky Acidic Concoction → Poison Blade Vortex Pathfinder</footer>
+  </div>
+
+  <script src="assets/acidic-concoction-tree-data.js"></script>
+  <script src="assets/companion-data-acidic-concoction.js"></script>
+  <script src="assets/build-companion.js"></script>
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const el = document.getElementById(btn.dataset.copy);
+        if (!el) return;
+        navigator.clipboard.writeText(el.textContent.trim()).then(() => {
+          const orig = btn.textContent;
+          btn.textContent = '已複製!';
+          setTimeout(() => btn.textContent = orig, 1200);
+        });
+      });
+    });
+    const STORAGE_KEY = 'poe2_acidic_bv_checks_v2';
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    document.querySelectorAll('input[type="checkbox"][data-key]').forEach(cb => {
+      cb.checked = Boolean(saved[cb.dataset.key]);
+      cb.addEventListener('change', () => {
+        saved[cb.dataset.key] = cb.checked;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+      });
+    });
+    if (window.initBuildCompanion && window.ACIDIC_CONCOCTION_TREE_DATA && window.COMPANION_ACIDIC) {
+      window.initBuildCompanion({ treeData: window.ACIDIC_CONCOCTION_TREE_DATA, companion: window.COMPANION_ACIDIC });
+    }
+  </script>
+</body>
+</html>

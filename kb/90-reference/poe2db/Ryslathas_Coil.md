@@ -1,6 +1,6 @@
 # 瑞斯拉薩之纏 華麗腰帶 / Ryslatha's Coil Ornate Belt
 
-> 來源 https://poe2db.tw/tw/Ryslathas_Coil · 擷取 2026-12-20T01:35:36.046Z
+> 來源 https://poe2db.tw/tw/Ryslathas_Coil · 擷取 2026-12-21T01:09:25.154Z
 
 **說明:** +(80—100)最大生命
 增加(30—50)%藥劑生命恢復率

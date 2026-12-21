@@ -15,10 +15,10 @@ window.COMPANION_INFERNALIST = {
       ],
     },
     2: {
-      spirit: 'Act 2 精魂配置：權杖 100–140 ＋ 劇情 30 ＝ <strong>130–170+ 精魂</strong> → <code>憤怒狂靈 (30 · 全程保留!)</code> ＋ 剩餘全招縱火者（解鎖 <strong>T2 輔助</strong>：元素武裝 II / 忠誠 / 煉獄軍團 I）',
+      spirit: 'Act 2 精魂配置：權杖 100–140 ＋ 劇情 30 ＝ <strong>130–170+ 精魂</strong> → <code>憤怒狂靈 (30 · 全程保留!)</code> ＋ 剩餘全招縱火者（解鎖 <strong>T2 輔助</strong>：元素武裝 II / 強力曝曬 / 煉獄軍團 I）',
       items: [
         { name: '骷髏縱火者 (Skeletal Arsonist)', type: 'minion', tag: '神秘學 · 主力輸出', sups: ['多重射擊 I [T1]', '元素武裝 II [T2]', '疾速攻擊 I [T1]', '集中範圍 [T1]'], note: 'T2 直接換上元素武裝 II！等 Act 3 拿到 T3 再補豢養狂熱 I 與召集。' },
-        { name: '召喚獄炎獵犬 (第 1 昇華)', type: 'minion', tag: '0 精魂坦克＋分傷 10%', sups: ['忠誠 [T2]', '肉盾 I [T1]', '元素軍隊 [T1]', '煉獄軍團 I [T2]'], note: '① 忠誠 [T2] 把你承受的 10% 擊中傷轉給獵犬坦。' },
+        { name: '召喚獄炎獵犬 (第 1 昇華)', type: 'minion', tag: '0 精魂前排坦克＋點燃光環', sups: ['肉盾 I [T1]', '元素軍隊 [T1]', '煉獄軍團 I [T2]', '臨終恐息 [T1]'], note: '前排坦怪＋點燃光環（注意：忠誠輔助僅限盟友類技能，無法插在獄炎獵犬上）。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 常駐 30 精魂 · 全程保留', sups: ['煉獄軍團 I [T2]', '元素武裝 II [T2]', '疾速攻擊 I [T1]'], note: '拿到 T2 優先把 ① 煉獄軍團 I 放第一順位，貼臉灼燒傷害大增。' },
         { name: '烈焰之牆 (Flame Wall)', type: 'skill', tag: '元素 · 觸發狂靈（壓 Lv 1–3）', sups: ['堡壘 I [T1]', '效率 I [T1]'], note: '持續觸發憤怒狂靈與鼓舞領導 (+30% 召傷)。' },
         { name: '寒霜爆 (Frost Bomb)', type: 'skill', tag: '元素 · 全元素曝曬', sups: ['強力曝曬 [T2]'], note: 'T2 解鎖後補強力曝曬，打王大幅降抗。' },
@@ -31,7 +31,7 @@ window.COMPANION_INFERNALIST = {
       spirit: 'Act 3 精魂配置：權杖 120–160 ＋ 劇情 60（沼澤女巫+30）＝ <strong>180–220+ 精魂</strong> → 解鎖 <strong>T3 輔助</strong>（豢養狂熱 I / 召集 Muster / 詛咒地面）',
       items: [
         { name: '骷髏縱火者 (Skeletal Arsonist)', type: 'minion', tag: '優先開 4 孔', sups: ['多重射擊 I [T1]', '豢養狂熱 I [T3]', '召集 [T3]', '元素武裝 II [T2]'], note: 'T3 雙核心：豢養狂熱 I ＋ 召集（每種不同不死召喚物 +7% 更多傷）。' },
-        { name: '召喚獄炎獵犬 (第 1 昇華)', type: 'minion', tag: '0 精魂前排＋分傷 10%', sups: ['忠誠 [T2]', '肉盾 I [T1]', '元素軍隊 [T1]', '煉獄軍團 I [T2]'], note: '穩定吸怪＋分擔傷害，Act 4 拿 T4 再補火焰曝曬。' },
+        { name: '召喚獄炎獵犬 (第 1 昇華)', type: 'minion', tag: '0 精魂前排坦克＋點燃光環', sups: ['肉盾 I [T1]', '元素軍隊 [T1]', '煉獄軍團 I [T2]', '臨終恐息 [T1]'], note: '穩定吸怪＋灼燒點燃，Act 4 拿 T4 再補火焰曝曬。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 常駐 30 精魂 · 全程保留', sups: ['豢養狂熱 I [T3]', '煉獄軍團 I [T2]', '元素武裝 II [T2]', '疾速攻擊 I [T1]'], note: '搭配壓等烈焰之牆持續召喚。' },
         { name: '惡魔瑪格思 (第 2 昇華)', type: 'minion', tag: '0 精魂 · 自動施法（注意魔耗）', sups: ['延長持續時間 I [T1]'], note: '可塞壓等烈焰之牆 (Lv 1–3) 或寒霜爆；瑪格思施法扣玩家魔力，勿塞高耗魔無 CD 詛咒。' },
         { name: '烈焰之牆 (Flame Wall)', type: 'skill', tag: '元素 · 觸發狂靈（壓等）', sups: ['堡壘 I [T1]', '效率 I [T1]'], note: '手放或交給惡魔瑪格思自動放。' },
@@ -45,7 +45,7 @@ window.COMPANION_INFERNALIST = {
       spirit: 'Act 4 精魂配置：<strong>220–280+ 精魂</strong> → 開啟防禦精魂 <code>恢復期 (Convalescence · 30)</code> 強制護盾充能！（解鎖 <strong>T4 輔助</strong>：火焰曝曬 / 豢養狂熱 II）',
       items: [
         { name: '骷髏縱火者 (Skeletal Arsonist)', type: 'minion', tag: '主力輸出（或轉幽魂瓦爾衛兵）', sups: ['多重射擊 I [T1]', '豢養狂熱 II [T4]', '召集 [T3]', '元素武裝 II [T2]'], note: 'Act 3 尾起也可用束縛幽魂抓「瓦爾衛兵」或一路玩縱火者。' },
-        { name: '召喚獄炎獵犬 (Summon Infernal Hound)', type: 'minion', tag: '0 精魂 · 分傷＋降火抗', sups: ['忠誠 [T2]', '火焰曝曬 [T4]', '肉盾 I [T1]', '元素軍隊 [T1]'], note: '忠誠分傷 10% ＋ 火焰曝曬 [T4] 自動降火抗。' },
+        { name: '召喚獄炎獵犬 (Summon Infernal Hound)', type: 'minion', tag: '0 精魂 · 坦克＋自動降火抗', sups: ['肉盾 I [T1]', '火焰曝曬 [T4]', '元素軍隊 [T1]', '臨終恐息 [T1]'], note: '肉盾＋元素軍隊扛傷，火焰曝曬 [T4] 自動幫全隊降火抗。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 常駐 30 精魂', sups: ['豢養狂熱 II [T4]', '煉獄軍團 I [T2]', '元素武裝 II [T2]', '疾速攻擊 I [T1]'], note: '常駐 30 精魂一路保留。' },
         { name: '恢復期 (Convalescence)', type: 'spirit', tag: '神秘學 · 30 精魂 · 強制 ES 充能', sups: ['不需佔用輔助孔（雙武器組皆勾啟用）'], note: '1.0 護盾救急核心，按鍵啟動 3 秒不被打斷的強制 ES 充能。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'minion', tag: '神秘學 · Lv 52 解鎖 · 1–2 隻', sups: ['肉盾 I [T1]', '臨終恐息 [T1]'], note: 'Lv 52（技能寶石 Lv 13 · 92 智）解鎖後分配 1–2 隻補血＋拉復活。' },
@@ -60,7 +60,7 @@ window.COMPANION_INFERNALIST = {
       items: [
         { name: '骷髏縱火者 (Skeletal Arsonist)', type: 'minion', tag: '5–6 連畢業主力', sups: ['多重射擊 II', '豢養狂熱 II [T4]', '召集 [T3]', '元素武裝 II [T2]', '火焰穿透 II（或 火焰專精 [T5]）'], note: '優先砸高階／完美工匠石，依 ①→⑤ 順序插滿。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 常駐 30 精魂', sups: ['豢養狂熱 II [T4]', '元素武裝 II [T2]', '疾速攻擊 II', '煉獄軍團 II/III'], note: '配合消耗軍團 (+2 上限) 12 隻狂靈爆發極高。' },
-        { name: '召喚獄炎獵犬 (3 隻免費)', type: 'minion', tag: '0 精魂前排＋分傷 10%', sups: ['忠誠 [T2]', '火焰曝曬 [T4]', '肉盾 II', '元素軍隊'], note: '第 3 昇華忠誠獸群給 3 隻免費前排＋全域降火抗。' },
+        { name: '召喚獄炎獵犬 (3 隻免費)', type: 'minion', tag: '0 精魂前排＋全域降火抗', sups: ['肉盾 II', '元素軍隊', '火焰曝曬 [T4]', '臨終恐息 [T1]'], note: '第 3 昇華忠誠獸群給 3 隻免費前排＋火焰曝曬降火抗。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'minion', tag: '神秘學 · 1–2 隻補血復活', sups: ['肉盾 II', '臨終恐息 [T1]', '元素軍隊'], note: '維持軍團血線與快速復活。' },
         { name: '恢復期 (Convalescence)', type: 'spirit', tag: '神秘學 · 常駐 30 精魂', sups: ['不需佔用輔助孔'], note: 'ES 被打穿立刻按鍵強制不斷充能。' },
         { name: '惡魔瑪格思 (第 2 昇華)', type: 'minion', tag: '0 精魂 · 自動施法', sups: ['延長持續時間 II'], note: '串壓等烈焰之牆／寒霜爆自動循環施放。' },

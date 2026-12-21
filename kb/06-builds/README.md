@@ -2,6 +2,7 @@
 
 ## 1. 完整流派攻略與目前 1.0 熱門統計
 - **開荒推薦完整攻略（遊俠）：** [PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1 級到異界完整教學](poisonburst-arrow-pathfinder-1.0.md)（[互動 HTML 版](poisonburst-arrow-pathfinder-1.0.html) · [天賦樹 SVG 路線圖](assets/poisonburst-arrow-pathfinder-tree.svg)）
+- **高機動毒 BV 終局上限（遊俠 · Mobalytics Ky 12 分頁）：** [PoE2 1.0 Ky 酸性靈藥 → 毒 BV 飛刃風暴追獵者 1 級到終局完整攻略](acidic-concoction-pathfinder-1.0.md)（[互動 HTML 版](acidic-concoction-pathfinder-1.0.html) · [天賦樹 SVG 路線圖](assets/acidic-concoction-pathfinder-1.0-tree.svg)）
 - **手殘黨召喚推薦（女巫）：** [PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army) 1 級到異界完整教學](infernalist-minion-army-1.0.md)（[互動 HTML 版](infernalist-minion-army-1.0.html) · [天賦樹 SVG 路線圖](assets/infernalist-minion-army-1.0-tree.svg)）
 - **1.0 強度首選召喚（德魯伊）：** [PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) 1 級到異界完整攻略](shaman-spirit-minion-army-1.0.md)（[互動 HTML 版](shaman-spirit-minion-army-1.0.html) · [天賦樹 SVG 路線圖](assets/shaman-spirit-minion-army-1.0-tree.svg)）
 - **1.0 新職業開荒霸主（暗影刺客）：** [PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Shrapnel & Dart Trap) 1 級到異界完整攻略](infiltrator-trap-1.0.md)（[互動 HTML 版](infiltrator-trap-1.0.html) · [天賦樹 SVG 路線圖](assets/infiltrator-trap-1.0-tree.svg)）
