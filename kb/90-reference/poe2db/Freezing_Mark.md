@@ -1,6 +1,6 @@
 # 冰凍印記 / Freezing Mark
 
-> 來源 https://poe2db.tw/tw/Freezing_Mark · 擷取 2026-12-15T08:39:57.839Z
+> 來源 https://poe2db.tw/tw/Freezing_Mark · 擷取 2026-12-21T17:18:02.776Z
 
 **說明:** 對一個目標施加印記，使其更容易被冰凍。當帶有印記的目標被冰凍時，印記會啟動並獲得一個給予額外冰冷傷害的增益效果。當你有增益效果時，對其他目標施加印記會移除該增益效果。
 
@@ -107,69 +107,104 @@ SkillGemFreezingMark ">
  Supported By /35 
  效率 I 階級: 1
  輔助任何擁有消耗的技能，使其使用所需的消耗減少。無法輔助保留 精魂 的技能。
+ 冰凍印記 
  效率 II 階級: 4 (物品等級 45)
  輔助任何技能，使其使用消耗減少。無法輔助保留 精魂 的技能。
+ 冰凍印記 
  活栓 階級: 2 (物品等級 16)
  輔助任何技能，使其的魔力消耗轉換為消耗生命。無法輔助保留 精魂 的技能。
+ 冰凍印記 
  阿特路伊的出血 輔助任何技能，使其一部分的魔力消耗轉換為消耗生命。被輔助的技能會 獲得 相當於部分生命消耗的額外 物理 傷害。無法輔助保留 精魂 的技能。
+ 冰凍印記 
  縮短持續時間 I 階級: 1
  輔助任何具持續時間的技能，縮短其持續時間。
+ 冰凍印記 
  縮短持續時間 II 階級: 3 (物品等級 33)
  輔助任何具持續時間的技能，縮短其持續時間。
+ 冰凍印記 
  延長持續時間 I 階級: 1
  輔助任何具持續時間的技能，延長其持續時間。
+ 冰凍印記 
  延長持續時間 II 階級: 3 (物品等級 33)
  輔助任何具持續時間的技能，延長其持續時間。
+ 冰凍印記 
  死亡標記 I 階級: 2 (物品等級 16)
  輔助 印記 技能。增強施加於被輔助 印記 影響之目標身上的 護甲破裂 效果。
+ 冰凍印記 
  死亡標記 II 階級: 4 (物品等級 45)
  輔助 印記 技能。增強施加於被輔助 印記 影響之目標身上的 護甲破裂 效果。
+ 冰凍印記 
  烏特雷的出走 輔助擁有等級的技能，若被輔助的技能沒有搭配其他輔助寶石，則賦予其許多額外等級。
+ 冰凍印記 
  烏特雷的徵兆 輔助可升級的技能，若被輔助的技能恰好搭配一顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+ 冰凍印記 
  烏特雷的占卜術 輔助可升級的技能，若被輔助的技能恰好搭配兩顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+ 冰凍印記 
  恢復 I 階級: 2 (物品等級 16)
  輔助由你自身使用、非立即、且擁有冷卻時間的技能，給予其在冷卻時間內的使用次數。
+ 冰凍印記 
  恢復 II 階級: 4 (物品等級 45)
  輔助由你自身使用、非立即、且擁有冷卻時間的技能，給予其在冷卻時間內的使用次數。
+ 冰凍印記 
  恢復 III 階級: 5 (物品等級 55)
  輔助會由你自己使用、非即時且具有冷卻時間的技能，賦予該冷卻時間額外的使用次數，並使該技能在使用且進入冷卻時恢復你的生命。
+ 冰凍印記 
  過剩 I 階級: 1
  輔助那些同時只能擁有 有限 數量效果的技能，增加該 上限 ，但會縮短效果持續時間。僅適用於使用「 上限 」一詞的限制。
+ 冰凍印記 
  過剩 II 階級: 4 (物品等級 45)
  輔助那些同時只能擁有 有限 數量效果的技能，增加該 上限 ，但會縮短效果持續時間。僅適用於使用「 上限 」一詞的限制。
+ 冰凍印記 
  過剩 III 輔助同時只能擁有 有限 數量效果的技能，將 上限 增加至兩倍，但使用時會 詛咒 你自己。僅適用於使用「 上限 」一詞的限制。無法輔助 持續 技能。
+ 冰凍印記 
  機動性 階級: 3 (物品等級 33)
  輔助移動時可使用的技能，讓你在使用時移動得更快。
+ 冰凍印記 
  冷卻時間恢復 I 階級: 3 (物品等級 33)
  輔助具冷卻時間的技能，增加其 冷卻時間恢復率 速度。無法輔助由 召喚物 使用的技能。
+ 冰凍印記 
  冷卻時間恢復 II 階級: 4 (物品等級 45)
  輔助具冷卻時間的技能，增加其 冷卻時間恢復率 速度。無法輔助由 召喚物 使用的技能。
+ 冰凍印記 
  審慎 階級: 3 (物品等級 33)
  輔助可在移動期間使用的技能，使你在使用時移動較慢，但賦予更多傷害作為交換。
+ 冰凍印記 
  阿茲里的不耐 輔助由自身使用、且具有冷卻時間的技能，大幅增加其 冷卻時間恢復率 速度，但使用時會使你失去生命、魔力和能量護盾。無法輔助 主要 、 持續 、或是由 召喚物 使用的技能。
+ 冰凍印記 
  蓄電印記 階級: 5 (物品等級 55)
  輔助 印記 技能，使其 啟動 時 觸發 蓄電印記。 蓄電印記會在目標位置創造 感電地面 。
+ 冰凍印記 
  冰冷專精 階級: 5 (物品等級 55)
  輔助 冰冷 技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+ 冰凍印記 
  瀆神 階級: 1
  輔助由自身的技能。被輔助的技能在使用時會消耗一具 屍體 ，以造成更多 混沌 傷害。
+ 冰凍印記 
  全境瀆神 階級: 5 (物品等級 55)
  輔助由自身的技能。被輔助的技能在使用時會消耗一具 屍體 ，以造成更多 混沌 傷害。
+ 冰凍印記 
  宣洩 已禁用，什麼都不會做。
+ 冰凍印記 
  汲取印記 I 階級: 1
  輔助 印記 技能，使你的 攻擊 擊中 被該技能標記的目標時偷取 魔力 。
+ 冰凍印記 
  汲取印記 II 階級: 4 (物品等級 45)
  輔助 印記 技能，使你的 攻擊 擊中 被該技能標記的目標時偷取 生命 和 魔力 。
+ 冰凍印記 
  永恆印記 階級: 3 (物品等級 33)
  輔助 印記 技能，使其在 啟動 時不會被 消耗 。
+ 冰凍印記 
  緩行 階級: 3 (物品等級 33)
  輔助由你自身使用的技能，使周遭目標在使用技能時被略為 緩速 。
+ 冰凍印記 
  烏特雷的儀式 輔助具有冷卻時間的技能，使其使用時獲得 滿溢聖杯 。被輔助的技能在你的生命藥劑效果期間造成更多傷害，並在你的魔力藥劑效果期間獲得更高的魔力消耗 效用 。
+ 冰凍印記 
  烏特雷的星座 輔助由自身使用、具有冷卻時間的非即時技能，為其額外賦予兩次冷卻用量，並根據你最近使用過的不同冷卻時間技能數量獲得更多傷害。
+ 冰凍印記 
  商城物品 /1 
  冰凍印記．譫妄 
  冰凍印記外觀 , 譫妄異域 
- Cost: 60 
+ Cost: 75 
  將技能「冰凍印記」的特效替換為譫妄。
  冰凍印記 
  freezing_mark
@@ -186,7 +221,7 @@ SkillGemFreezingMark ">
  Buff Related /1 
  tbl code mod 
  MarkTypes FreezingMark 
- Code hit damage freeze multiplier +% final on self from freezing mark IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
+ Code hit damage freeze multiplier +% final on self from freezing mark IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
  冰凍印記 
  獲得額外的 冰冷 傷害
  non_skill_base_all_damage_%_to_gain_as_cold
@@ -197,7 +232,7 @@ SkillGemFreezingMark ">
  1
  BuffMergeModesID
  3
- Code non skill base all damage % to gain as cold IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
+ Code non skill base all damage % to gain as cold IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -317,69 +352,104 @@ SkillGemFreezingMark ">
  Supported By /35 
  Efficiency I Tier: 1
  Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit .
+ Freezing Mark 
  Efficiency II Tier: 4 (Item Level 45)
  Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit .
+ Freezing Mark 
  Lifetap Tier: 2 (Item Level 16)
  Supports any Skill, turning its Mana cost into a Life cost. Cannot Support Skills which reserve Spirit .
+ Freezing Mark 
  Atalui's Bloodletting Supports any Skill, turning a portion of its Mana cost into a Life cost. Supported Skills also Gain a portion of their Life cost as extra Physical damage. Cannot Support Skills which reserve Spirit .
+ Freezing Mark 
  Compressed Duration I Tier: 1
  Supports any Skill with a duration, making that duration shorter.
+ Freezing Mark 
  Compressed Duration II Tier: 3 (Item Level 33)
  Supports any Skill with a duration, making that duration shorter.
+ Freezing Mark 
  Prolonged Duration I Tier: 1
  Supports any Skill with a duration, making that duration longer.
+ Freezing Mark 
  Prolonged Duration II Tier: 3 (Item Level 33)
  Supports any Skill with a duration, making that duration longer.
+ Freezing Mark 
  Mark for Death I Tier: 2 (Item Level 16)
  Supports Mark Skills. Armour Break applied to targets affected by Supported Marks is more effective.
+ Freezing Mark 
  Mark for Death II Tier: 4 (Item Level 45)
  Supports Mark Skills. Armour Break applied to targets affected by Supported Marks is more effective.
+ Freezing Mark 
  Uhtred's Exodus Supports Skills which have levels, granting them many additional levels as long as no other Support Gems are Supporting the Skill.
+ Freezing Mark 
  Uhtred's Omen Supports Skills which have levels, granting them many additional levels as long as exactly one other Support Gem is Supporting the Skill.
+ Freezing Mark 
  Uhtred's Augury Supports Skills which have levels, granting them many additional levels as long as exactly two other Support Gems are Supporting the Skill.
+ Freezing Mark 
  Second Wind I Tier: 2 (Item Level 16)
  Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown.
+ Freezing Mark 
  Second Wind II Tier: 4 (Item Level 45)
  Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown.
+ Freezing Mark 
  Second Wind III Tier: 5 (Item Level 55)
  Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown and causing them to recover your Life when a Skill is used and goes on Cooldown. 
+ Freezing Mark 
  Overabundance I Tier: 1
  Supports Skills which have a Limit , increasing that Limit at the cost of their duration..
+ Freezing Mark 
  Overabundance II Tier: 4 (Item Level 45)
  Supports Skills which have a Limit , increasing that Limit at the cost of their duration..
+ Freezing Mark 
  Overabundance III Supports Skills which have a Limit , doubling that Limit but Cursing yourself on use. Cannot Support Persistent Skills.
+ Freezing Mark 
  Mobility Tier: 3 (Item Level 33)
  Supports Skills that can be used while moving, allowing you to move faster while using them.
+ Freezing Mark 
  Cooldown Recovery I Tier: 3 (Item Level 33)
  Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover . Cannot Support the Skills of Minions .
+ Freezing Mark 
  Cooldown Recovery II Tier: 4 (Item Level 45)
  Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover . Cannot Support the Skills of Minions .
+ Freezing Mark 
  Deliberation Tier: 3 (Item Level 33)
  Supports Skills that can be used while moving, causing you to move slower while using them, but granting more damage in exchange.
+ Freezing Mark 
  Atziri's Impatience Supports Skills you use yourself that have Cooldowns, dramatically increasing the rate at which those Cooldowns Recover , but causing you to lose Life, Mana, and Energy Shield when they are used. Cannot Support Meta Skills or Persistent Skills, or Skills used by Minions .
+ Freezing Mark 
  Charged Mark Tier: 5 (Item Level 55)
  Supports Mark Skills, causing them to Trigger Charged Mark when they are Activated . Charged Mark creates Shocked Ground at the target's location.
+ Freezing Mark 
  Cold Mastery Tier: 5 (Item Level 55)
  Supports Cold Skills, granting them an additional level. Cannot Support Skills which do not have levels.
+ Freezing Mark 
  Profanity Tier: 1
  Supports Skills you use yourself. Supported Skills consume a Corpse on use, dealing more Chaos damage if they do.
+ Freezing Mark 
  Pervasive Profanity Tier: 5 (Item Level 55)
  Supports Skills you use yourself. Supported Skills consume a Corpse on use, dealing more Chaos damage if they do.
+ Freezing Mark 
  Catharsis Disabled, does nothing.
+ Freezing Mark 
  Mark of Siphoning I Tier: 1
  Supports Mark Skills, causing targets they Mark to Leech Mana to you when you Hit them with Attacks .
+ Freezing Mark 
  Mark of Siphoning II Tier: 4 (Item Level 45)
  Supports Mark Skills, causing targets they Mark to Leech Life and Mana to you when you Hit them with Attacks .
+ Freezing Mark 
  Eternal Mark Tier: 3 (Item Level 33)
  Supports Mark Skills, causing them to not be Consumed the first time they are Activated .
+ Freezing Mark 
  Reprieve Tier: 3 (Item Level 33)
  Supports Skills you use yourself, causing nearby targets to be briefly Slowed on Skill use.
+ Freezing Mark 
  Uhtred's Rite Supports Skills with Cooldowns, causing them to grant Overflowing Chalice when used. Supported Skills deal more damage during the effect of your Life Flask and have increased Mana Cost Efficiency during the effect of your Mana Flask.
+ Freezing Mark 
  Uhtred's Constellation Supports non-instant Skills you use yourself which have a Cooldown, granting them two additional Cooldown uses and more damage per different Skill with a Cooldown you have used recently.
+ Freezing Mark 
  Microtransactions /1 
  Delirium Freezing Mark Effect 
  Freezing Mark Skin , Delirium 
- Cost: 60 
+ Cost: 75 
  Your Freezing Mark becomes a Delirium Effect.
  Freezing Mark 
  freezing_mark
@@ -395,7 +465,7 @@ SkillGemFreezingMark ">
  Buff Related /1 
  tbl code mod 
  MarkTypes FreezingMark 
- Code hit damage freeze multiplier +% final on self from freezing mark IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
+ Code hit damage freeze multiplier +% final on self from freezing mark IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
  Freezing Mark 
  Gaining extra damage as Cold damage.
  non_skill_base_all_damage_%_to_gain_as_cold
@@ -405,7 +475,7 @@ SkillGemFreezingMark ">
  1
  BuffMergeModesID
  3
- Code non skill base all damage % to gain as cold IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
+ Code non skill base all damage % to gain as cold IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

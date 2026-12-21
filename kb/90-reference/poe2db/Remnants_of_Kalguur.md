@@ -1,6 +1,6 @@
 # 卡爾葛之痕 / Remnants of Kalguur
 
-> 來源 https://poe2db.tw/tw/Remnants_of_Kalguur · 擷取 2026-12-21T01:09:45.777Z
+> 來源 https://poe2db.tw/tw/Remnants_of_Kalguur · 擷取 2026-12-21T17:18:20.004Z
 
 **說明:** 啟動時，你禁錮或擊殺的敵人有機率生成符文保護痕跡。這些痕跡可以溢出你的符文保護。
 

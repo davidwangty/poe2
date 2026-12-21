@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
-import { weightedPathFromSet } from './tree-route.mjs';
+import { routeTargets } from './tree-route.mjs';
 
 const CLASS_START_ALIAS = {
   warrior: 'MARAUDER', marauder: 'MARAUDER',
@@ -49,7 +49,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  * @param {string} [opts.title]
  * @param {RegExp} [opts.synergyRe]  build synergy regex (same as build-specs.mjs)
  */
-export function renderTreeSvg({ className, targets, outFile, title, synergyRe = null }) {
+export function renderTreeSvg({ className, targets, outFile, title, synergyRe = null, stageNames = null }) {
   const graph = readJson(path.join(DATA, 'tree', 'graph.json'));
   const arcsPath = path.join(DATA, 'tree', 'arcs.json');
   const arcs = fs.existsSync(arcsPath) ? readJson(arcsPath) : {};
@@ -77,7 +77,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     const t = targets[idx];
     if (t.nodeId && graph[String(t.nodeId)]) {
       const stage = t.stage || 3;
-      resolvedTargets.push({ id: String(t.nodeId), order: resolvedTargets.length + 1, stage, name: graph[String(t.nodeId)].n, label: t.label || t.zhName || graph[String(t.nodeId)].n });
+      resolvedTargets.push({ id: String(t.nodeId), ws: t.ws, order: resolvedTargets.length + 1, stage, name: graph[String(t.nodeId)].n, label: t.label || t.zhName || graph[String(t.nodeId)].n });
       continue;
     }
     const ids = nameToIds.get(t.name.toLowerCase()) || [];
@@ -85,26 +85,20 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     const s = graph[startId];
     ids.sort((a, b) => Math.hypot(graph[a].x - s.x, graph[a].y - s.y) - Math.hypot(graph[b].x - s.x, graph[b].y - s.y));
     const stage = t.stage || (idx < Math.ceil(targets.length / 3) ? 1 : idx < Math.ceil((targets.length * 2) / 3) ? 2 : 3);
-    resolvedTargets.push({ id: ids[0], order: resolvedTargets.length + 1, stage, name: graph[ids[0]].n, label: t.label || graph[ids[0]].n });
+    resolvedTargets.push({ id: ids[0], ws: t.ws, order: resolvedTargets.length + 1, stage, name: graph[ids[0]].n, label: t.label || graph[ids[0]].n });
   }
 
   // Ordered routing: connect targets in exact leveling sequence (1 -> 2 -> 3 ...)
   const allocated = new Set([startId]);
   const nodeStage = new Map([[startId, 0]]);
   const allocEdges = new Map();
-  for (const t of resolvedTargets) {
-    // Same weighted router as the interactive tree data → SVG and interactive tree always match.
-    const p = weightedPathFromSet(graph, allocated, t.id, synergyRe, ovMap);
-    if (!p) { console.warn(`  ⚠ unreachable notable: ${t.name}`); continue; }
-    for (let i = 0; i < p.length; i++) {
-      allocated.add(p[i]);
-      if (!nodeStage.has(p[i])) nodeStage.set(p[i], t.stage);
-      if (i > 0) {
-        const a = p[i - 1], b = p[i];
-        const k = a < b ? `${a}|${b}` : `${b}|${a}`;
-        if (!allocEdges.has(k)) allocEdges.set(k, { a, b, stage: t.stage });
-      }
-    }
+  // Same shared router as the interactive tree data → SVG and interactive tree always match
+  // (main tree + optional weapon-set targets via t.ws).
+  const R = routeTargets(graph, startId, resolvedTargets, synergyRe, ovMap);
+  for (const { id, t } of R.order) { allocated.add(id); if (!nodeStage.has(id)) nodeStage.set(id, t.stage); }
+  for (const e of R.edges) {
+    const k = e.a < e.b ? `${e.a}|${e.b}` : `${e.b}|${e.a}`;
+    if (!allocEdges.has(k)) allocEdges.set(k, { a: e.a, b: e.b, stage: e.t.stage });
   }
 
   // Layout: left map canvas (unobstructed) + right side legend panel
@@ -234,7 +228,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     panelItems.push(
       `<rect x="${panelX + 14}" y="${py - 14}" width="${PANEL_W - 28}" height="24" rx="5" fill="${st.fill}" stroke="${st.color}" stroke-width="1" />` +
       `<line x1="${panelX + 22}" y1="${py - 2}" x2="${panelX + 40}" y2="${py - 2}" stroke="${st.color}" stroke-width="3.5" stroke-linecap="round" />` +
-      `<text x="${panelX + 48}" y="${py + 2}" fill="${st.color}" font-size="12.5" font-weight="700">${esc(st.name)}</text>`
+      `<text x="${panelX + 48}" y="${py + 2}" fill="${st.color}" font-size="12.5" font-weight="700">${esc(stageNames?.[stNum] || st.name)}</text>`
     );
     py += 30;
     for (const t of group) {
@@ -262,7 +256,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     `<text x="${panelX + 18}" y="${H - 22}" fill="#94a3b8" font-size="11.5">編號 1–${resolvedTargets.length}＝核心大點（完全無框遮擋圈內節點）</text>`
   );
 
-  const pts = allocated.size - 1;
+  const pts = R.points;
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <defs>

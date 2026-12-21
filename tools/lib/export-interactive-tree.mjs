@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
 import { BUILDS } from './build-specs.mjs';
-import { isUnallocatableMastery, weightedPathFromSet } from './tree-route.mjs';
+import { isUnallocatableMastery, routeTargets } from './tree-route.mjs';
 
 const onlySlug = process.argv[2];
 
@@ -138,24 +138,17 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
   const allocEdges = [];
   const seenEdges = new Set();
 
-  for (const t of resolved) {
-    const p = weightedPathFromSet(graph, allocated, t.id, cfg.synergyRe, ovMap);
-    if (!p) continue;
-    for (let i = 0; i < p.length; i++) {
-      const id = p[i];
-      if (!allocated.has(id)) {
-        allocated.add(id);
-        allocList.push({ id, step: allocList.length, stage: t.stage, act: t.act });
-      }
-      if (i > 0) {
-        const a = p[i - 1], b = p[i];
-        const ek = a < b ? `${a}|${b}` : `${b}|${a}`;
-        if (!seenEdges.has(ek)) {
-          seenEdges.add(ek);
-          allocEdges.push({ a, b, stage: t.stage, act: t.act, step: allocList.length - 1, arc: arcs[ek] || null });
-        }
-      }
-    }
+  // Shared router (main tree + optional weapon-set targets via t.ws)
+  const R = routeTargets(graph, startId, resolved, cfg.synergyRe, ovMap);
+  for (const { id, t } of R.order) {
+    allocated.add(id);
+    allocList.push({ id, step: allocList.length, stage: t.stage, act: t.act, ws: R.scope.get(id) });
+  }
+  for (const e of R.edges) {
+    const ek = e.a < e.b ? `${e.a}|${e.b}` : `${e.b}|${e.a}`;
+    if (seenEdges.has(ek)) continue;
+    seenEdges.add(ek);
+    allocEdges.push({ a: e.a, b: e.b, stage: e.t.stage, act: e.t.act, step: e.step, arc: arcs[ek] || null });
   }
 
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
@@ -210,6 +203,7 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
       n: t?.zhName || sm.zhName,
       s: t?.zhStats || (ov?.stats?.length ? ov.stats : sm.zhStats),
       st: a.stage, act: a.act, step: a.step, ord: t?.order || 0,
+      ...(a.ws ? { ws: a.ws } : {}),
     };
   });
 
@@ -222,7 +216,8 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
 
   const payload = {
     bounds: { minX: Math.round(minX), maxX: Math.round(maxX), minY: Math.round(minY), maxY: Math.round(maxY) },
-    totalPoints: allocList.length - 1,
+    totalPoints: R.points,
+    ...(R.wsPoints.ws1 || R.wsPoints.ws2 ? { wsPoints: R.wsPoints } : {}),
     actMaxStep,
     allocNodes,
     allocEdges: allocEdges.map((e) => [e.a, e.b, e.stage, e.act, e.step, e.arc]),

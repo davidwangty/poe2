@@ -1,11 +1,11 @@
 # 潛伏者 / Infiltrator
 
-> 來源 https://poe2db.tw/tw/Infiltrator · 擷取 2026-12-12T08:42:02.036Z
+> 來源 https://poe2db.tw/tw/Infiltrator · 擷取 2026-12-21T17:19:10.990Z
 
 ## 繁中內容
 
 ```text
-潛伏者 昇華試煉 /23 
+潛伏者 昇華試煉 /19 
  潛伏者 
  角色: 暗影刺客 
  瓦爾克拉斯藏有許多祕密，正等著你去竊取。
@@ -25,6 +25,10 @@
  昇華: 潛伏者 
  角色: 暗影刺客 
  增加 5 %最大 符文保護 
+ 穿刺效果 
+ 昇華: 潛伏者 
+ 角色: 暗影刺客 
+ 增加 15 % 穿刺 幅度 
  冷卻時間恢復率 
  昇華: 潛伏者 
  角色: 暗影刺客 
@@ -41,6 +45,14 @@
  昇華: 潛伏者 
  角色: 暗影刺客 
  引爆器 技能增加 10 %範圍效果
+ 符文保護 
+ 昇華: 潛伏者 
+ 角色: 暗影刺客 
+ 增加 5 %最大 符文保護 
+ 危險傷害 
+ 昇華: 潛伏者 
+ 角色: 暗影刺客 
+ 增加 20 % 危險 的傷害
  目標：馬雷葛蘿的工作坊 
  昇華: 潛伏者 
  角色: 暗影刺客 
@@ -80,49 +92,10 @@
  infilitrator stolen kalguuran skill ward cost efficiency +% [100] 
  ward + per armour and evasion rating on body armour [1] 
  ward + per maximum energy shield on body armour [2] 
- 目標：卡迪根的熔爐 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 賦予技能: 地脈 
- • 你 裝備 的胸甲每有5 護甲值 和 閃避值 ，即 +1 最大 符文保護 
- • 你 裝備 的胸甲每有5 能量護盾 ，即 +2 最大 符文保護 
- • 選中的技能會增加 100 % 符文保護 消耗 效用 ，且沒有保留
- 目標：卡迪根的熔爐 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 賦予技能: 卡爾葛之痕 
- • 你 裝備 的胸甲每有5 護甲值 和 閃避值 ，即 +1 最大 符文保護 
- • 你 裝備 的胸甲每有5 能量護盾 ，即 +2 最大 符文保護 
- • 選中的技能會增加 100 % 符文保護 消耗 效用 ，且沒有保留
- 目標：卡迪根的熔爐 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 賦予技能: 傳導符文 
- • 你 裝備 的胸甲每有5 護甲值 和 閃避值 ，即 +1 最大 符文保護 
- • 你 裝備 的胸甲每有5 能量護盾 ，即 +2 最大 符文保護 
- • 選中的技能會增加 100 % 符文保護 消耗 效用 ，且沒有保留
- 目標：卡迪根的熔爐 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 賦予技能: 往昔碎片 
- • 你 裝備 的胸甲每有5 護甲值 和 閃避值 ，即 +1 最大 符文保護 
- • 你 裝備 的胸甲每有5 能量護盾 ，即 +2 最大 符文保護 
- • 選中的技能會增加 100 % 符文保護 消耗 效用 ，且沒有保留
  宏偉劫盜 
  昇華: 潛伏者 
  角色: 暗影刺客 
  賦予技能: 伊澤洛的原型 
- 賦予技能: 卡迪根的巨作 
- 馬雷葛蘿的完美 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 伊澤洛的原型 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 賦予技能: 伊澤洛的原型 
- 卡迪根的巨作 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
  賦予技能: 卡迪根的巨作 
  偷取視覺 
  昇華: 潛伏者 
@@ -182,7 +155,7 @@
 ## English
 
 ```text
-Infiltrator Ascendancy /26 
+Infiltrator Ascendancy /18 
  Infiltrator 
  Character: Shadow 
  Wraeclast holds many secrets, begging to be stolen.
@@ -221,10 +194,6 @@ Infiltrator Ascendancy /26
  Ascendancy: Infiltrator 
  Character: Shadow 
  Detonator skills have 10 % increased Area of Effect
- Runic Ward 
- Ascendancy: Infiltrator 
- Character: Shadow 
- 5 % increased maximum Runic Ward 
  Hazard Damage 
  Ascendancy: Infiltrator 
  Character: Shadow 
@@ -268,49 +237,10 @@ Infiltrator Ascendancy /26
  infilitrator stolen kalguuran skill ward cost efficiency +% [100] 
  ward + per armour and evasion rating on body armour [1] 
  ward + per maximum energy shield on body armour [2] 
- Target: Cadigan's Forge 
- Ascendancy: Infiltrator 
- Character: Shadow 
- Grants Skill: Leylines 
- • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
- • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
- • Chosen Skill has 100 % increased Runic Ward Cost Efficiency and no Reservation
- Target: Cadigan's Forge 
- Ascendancy: Infiltrator 
- Character: Shadow 
- Grants Skill: Remnants of Kalguur 
- • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
- • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
- • Chosen Skill has 100 % increased Runic Ward Cost Efficiency and no Reservation
- Target: Cadigan's Forge 
- Ascendancy: Infiltrator 
- Character: Shadow 
- Grants Skill: Conductive Runes 
- • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
- • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
- • Chosen Skill has 100 % increased Runic Ward Cost Efficiency and no Reservation
- Target: Cadigan's Forge 
- Ascendancy: Infiltrator 
- Character: Shadow 
- Grants Skill: Fragments Of The Past 
- • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
- • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
- • Chosen Skill has 100 % increased Runic Ward Cost Efficiency and no Reservation
  The Grand Heist 
  Ascendancy: Infiltrator 
  Character: Shadow 
  Grants Skill: Izaro's Prototype 
- Grants Skill: Cadigan's Masterwork 
- Maligaro's Perfection 
- Ascendancy: Infiltrator 
- Character: Shadow 
- Izaro's Prototype 
- Ascendancy: Infiltrator 
- Character: Shadow 
- Grants Skill: Izaro's Prototype 
- Cadigan's Masterwork 
- Ascendancy: Infiltrator 
- Character: Shadow 
  Grants Skill: Cadigan's Masterwork 
  Stolen Sight 
  Ascendancy: Infiltrator 

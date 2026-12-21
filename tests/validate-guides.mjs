@@ -40,6 +40,7 @@ const BUILDS = [
   { slug: 'pathfinder', html: 'kb/06-builds/poisonburst-arrow-pathfinder-1.0.html', treeVar: 'PATHFINDER_TREE_DATA', compVar: 'COMPANION_PATHFINDER', mustKeepInActs: [] },
   { slug: 'acidic-concoction', html: 'kb/06-builds/acidic-concoction-pathfinder-1.0.html', treeVar: 'ACIDIC_CONCOCTION_TREE_DATA', compVar: 'COMPANION_ACIDIC', mustKeepInActs: [] },
   { slug: 'shaman', html: 'kb/06-builds/shaman-spirit-minion-army-1.0.html', treeVar: 'SHAMAN_TREE_DATA', compVar: 'COMPANION_SHAMAN', mustKeepInActs: ['憤怒狂靈'] },
+  { slug: 'doomfletch-spiral-volley', html: 'kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html', treeVar: 'DOOMFLETCH_SV_TREE_DATA', compVar: 'COMPANION_DOOMFLETCH_SV', mustKeepInActs: [] },
 ];
 
 // research file kb/06-builds/research/<slug>-sources.md is mandatory; builds below predate the rule (warning only)

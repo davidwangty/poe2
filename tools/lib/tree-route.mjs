@@ -47,3 +47,38 @@ export function weightedPathFromSet(graph, allocated, targetId, synergyRe, ovMap
   }
   return null;
 }
+
+// Ordered routing with optional weapon-set targets (PoE2 weapon set passive points).
+// t.ws = 1 | 2 routes from (main ∪ that weapon set) and allocates new nodes into that set only;
+// t.ws unset = main tree. A node allocated in both weapon sets costs 1 point in each (scope 3).
+// Builds without ws targets produce exactly the same result as plain sequential weightedPathFromSet.
+export function routeTargets(graph, startId, targets, synergyRe, ovMap) {
+  const main = new Set([startId]);
+  const wsSet = { 1: new Set(), 2: new Set() };
+  const scope = new Map([[startId, 0]]);
+  const order = []; // { id, t } — first allocation of each node, in routing order
+  const edges = []; // { a, b, t, step }
+  const seenEdges = new Set();
+  let points = 0;
+  for (const t of targets) {
+    const ws = t.ws === 1 || t.ws === 2 ? t.ws : 0;
+    const from = ws ? new Set([...main, ...wsSet[ws]]) : main;
+    const p = weightedPathFromSet(graph, from, t.id, synergyRe, ovMap);
+    if (!p) { console.warn(`  ⚠ unreachable notable: ${t.name || t.id}`); continue; }
+    for (let i = 0; i < p.length; i++) {
+      const id = p[i];
+      if (!from.has(id)) {
+        (ws ? wsSet[ws] : main).add(id);
+        points++;
+        if (!scope.has(id)) { scope.set(id, ws); order.push({ id, t }); }
+        else scope.set(id, 3);
+      }
+      if (i > 0) {
+        const a = p[i - 1], b = p[i];
+        const ek = `${a < b ? `${a}|${b}` : `${b}|${a}`}|${ws}`;
+        if (!seenEdges.has(ek)) { seenEdges.add(ek); edges.push({ a, b, t, ws, step: order.length }); }
+      }
+    }
+  }
+  return { order, edges, scope, points, wsPoints: { main: main.size - 1, ws1: wsSet[1].size, ws2: wsSet[2].size } };
+}
