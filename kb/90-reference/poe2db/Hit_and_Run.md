@@ -1,0 +1,460 @@
+# 打帶跑 / Hit and Run
+
+> 來源 https://poe2db.tw/tw/Hit_and_Run · 擷取 2026-12-21T19:08:16.247Z
+
+**說明:** 輔助由自身使用的攻擊技能。被輔助的技能只能在你移動一定距離後使用，但大幅增加技能速度。無法輔助具有冷卻時間或已擁有使用條件的技能。
+
+**Description:** Supports Attack Skills you use yourself. Supported Skills can only be used after you have moved a certain distance, but have massively increased Skill Speed. Cannot Support Skills which have a Cooldown or an existing Usage Condition.
+
+## 繁中內容
+
+```text
+SupportGemHitAndRun "> 
+ 打帶跑 
+ 輔助 
+ 攻擊 , 條件 
+ 階級: 4 (物品等級 45) 
+ 類別 : 打帶跑 
+ 輔助需求 ： +5 敏捷 
+ 輔助由自身使用的 攻擊 技能。被輔助的技能只能在你移動一定距離後使用，但大幅增加 技能速度 。無法輔助具有冷卻時間或已擁有 使用條件 的技能。
+ 在你移動 10 公尺後，可使用被輔助技能
+被輔助技能在使用後再度成為無法使用的狀態
+ 被輔助的技能有 40 %更多 技能速度 
+ 將此寶石放入技能面板中的輔助寶石插槽，以將其效果套用至該技能。你無法在一個技能中同時插入多個同一類別的輔助寶石。
+ Hit and Run
+ Show hidden stats 
+ 技能寶石 /6 
+ 階級 寶石 
+ 1 翻騰重擊 , 摧命之掌 , 冰川之刺 
+ 3 風暴呼喚箭矢 , 凍結齊射 , 高速彈藥 , 撲殺弱者 , 染疫齊射 
+ 5 熔火爆破 , 電極箭矢 
+ 7 寒冰波 , 冰川弩箭 , 鮮血狩獵 
+ 11 元素崩裂 , 暴怒 , 滅世天切 , 飛刃風暴 
+ 13 螺旋之弦 , 電磁齊射 
+ 來自 /1
+ 未切割的輔助寶石（等級 4） 
+ Level Effect /1 
+ 關鍵字
+ 冷卻 
+ Id
+ HitAndRunSupport
+ BaseType 
+ 打帶跑
+ Class 
+ 輔助寶石 
+ ItemType
+ Metadata/Items/Gem/SupportGemHitAndRun
+ Supported Gem /194 
+ 躍擊 朝著目標區域躍起，並在落地時以你的武器重擊並 擊退 範圍內的敵人。被踩到的敵人將會
+被推出去。
+ 重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
+ 護甲碎擊 對目標進行一次強而有力的 打擊 ，擊退敵人並削弱他們的 護甲 。
+ 震地 猛擊地面，對一片區域造成傷害並留下會緩速敵人的 碎裂地面 。在其 引爆時間 結束後， 碎裂地面 將爆發強力的 餘震 。若生效中的地面已達到數量上限，則無法創造 碎裂地面 。
+ 大地震擊 重擊 地面，造成一波翻騰的裂縫，對你前方一連串區域內的敵人造成傷害。被波浪擊中的敵人中的一些將釋放一道震波，對其他敵人造成傷害。擊中 完全破甲 的敵人時，會施加 破碎護甲 ，使其承受額外 物理 傷害增加。
+ 碎地重擊 重擊 地面，製造出裂縫對其上方敵人造成傷害，並在結束時從地面刺出 大地 尖刺。在 大地 尖刺附近使用 戰吼 會使其粉碎，對附近敵人造成傷害。
+ 碎骨 使用近戰 打擊 攻擊敵人。該 打擊 會對處於 可暈眩 狀態的敵人造成 沉重暈眩 。對敵人造成 沉重暈眩 時會產生一道衝擊波，對範圍內造成大量傷害並獲得一顆 耐力球 ，稀有度越高的怪物會提供額外的 球 。
+ 炎火脈動 重擊 地面，製造一道分支的 熔岩裂縫 ，在向外蔓延時造成傷害，並持續存在一段時間。對 熔岩裂縫 使用不同的 重擊 會產生擴散的 餘震 。
+ 翻騰重擊 重擊 地面，將敵人 擊暈 並 擊退 ，接著繼續前進，施展第二次的毀滅性 重擊 。
+ 超載重擊 透過 引導 蓄力施展沉重揮擊，從地面汲取土石使你的錘變大。放開以 重擊 地面，對撞擊點周圍區域造成傷害，隨後由 餘震 在更大範圍造成傷害。此技能有自己的 攻擊 時間，不受你武器的攻擊速度影響，且無法被調整。
+ 完美打擊 引導 來為你的武器充入 火焰 。在 完美時機 施放會產生一道會造成傷害的熾烈 火焰 波動。
+ 共鳴之盾 以武器反覆錘打自己所持的 盾牌 ，在自身周圍產生傷害性震波。遭震波擊中的敵人會在一段時間內損失 護甲 。 引導 共鳴之盾時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
+ 熔火爆破 刺穿地上的熔融岩石並投向目標。該 投射物 會在撞擊時爆炸，對敵人造成傷害，對其後方扇形範圍發散出破片。
+ 踐踏 向前衝鋒劃開地面，每一步都會留下一塊 碎裂地面 。衝鋒結束後，一次巨大的跳躍 重擊 會對敵人造成傷害，並使附近所有 碎裂地面 爆炸，對站在上方的敵人造成傷害。此技能的速度會受到移動速度而不是 攻擊 速度影響。
+ 盾牆 以你的 盾牌 猛擊地面，揚起一道由 大地 之牆。敵人可以攻擊你的牆壁區段，而你的 重擊 、 戰吼 和重盾衝鋒會立即將所有區段擊碎。區段碎裂時會爆炸，對前方及周圍的敵人造成傷害。
+ 箭雨 將一道箭雨射向空中，使其從天上落下。 消耗 你的 狂怒球 可增加射出的箭矢數量。
+ 閃電箭矢 對目標射出一發充滿閃電能量的箭矢，擊中敵人或牆壁時，箭矢會向附近的敵人發射 連鎖 的 閃電 光束。
+ 極速進攻 施展六次快速刺擊。最後一下刺擊會造成 流血 ，並會把利鋒留在目標身上， 癱瘓 他們一段時間。 引爆器 技能會使利鋒爆炸，對目標和附近的其他敵人進一步造成傷害。
+ 鮮血狩獵 朝一個目標突進，並施展穿刺。擊中一名承受 失血 的敵人會引發血爆，也會將 流血 消耗 。這個技能無法受到 先祖強化 。
+ 迴旋斬 施展環形斬並在你周圍引起一陣 旋風 ， 緩速 和 致盲 效果範圍內的敵人。離開區域會使風暴消散，造成傷害和 擊退 。
+ 長矛之錐 刺擊地面，使長矛在自身前方大範圍內從地表刺出。這些長矛會持續一段時間，或在接觸敵人時爆炸，造成傷害並使其 癱瘓 。
+ 骨矛陣 重踏地面，使前方地面竄出一片骨矛。骨矛會持續一段時間，或在敵人接觸時爆炸，造成傷害，並使其受到 癱瘓 與 穿刺 。
+ 閃電長矛 投出所持長矛的一個複製品。它會在擊中敵人時爆發，對大範圍內多個其他敵人射出第二發閃電箭 投射物 。在可能的情況下會消耗一個 狂怒球 ，使主要長矛在衝擊時分裂成多個複製品，隨後每個複製品都會爆炸。
+ 冰川之槍 投擲一把 穿透 長槍，在其路徑上留下寒冰碎片。碎片會 冰緩 附近的敵人。在可能的情況下會消耗一個 狂怒球 ，使第一個 投射物 產生的冰霜碎片在短時間後向外爆發，以彈片擊打敵人。
+ 逃脫之矢 向後躍起並射出一支冰寒箭矢，可使你脫離位置周圍的敵人 冰緩 或 冰凍 。此箭矢在撞擊時會 觸發 寒冰碎片 。
+ 逃脫之矢
+ 寒冰碎片
+ 螺旋之弦 為你的 弓 裝填 大量的附魔箭矢，並在你向前方旋轉前進時以環形射出，在可能的情況下會直接朝著目標射擊。消耗 狂怒球 可使箭矢造成更多傷害，並且 連鎖 攻擊其他目標。每一目標只能 擊中 一次。
+ 爆破箭矢 經過 引導 充能後，射出一發燃燒箭矢。在最大階段下，箭矢會在抵達飛行終點時 引爆 。
+ 毒爆箭矢 發射一支劇毒弩箭，擊中時會產生 毒 爆，影響區域內的所有敵人。
+ 毒素植栽 朝空中發射劇毒膿包之雨。毒囊在衝擊時造成傷害，接著在一段延遲後 引爆 。它們可以被施加 中毒 ，使其 引爆 效果加快和加劇。
+ 風暴呼喚箭矢 發射一支箭矢嵌入擊中處，持續短暫時間。時間結束後， 閃電 彈會擊中箭矢，將其摧毀並對敵人造成傷害，且有極高的機率使其 感電 。由此閃電彈對任何敵人造成的 感電 時， 感電 會擴散至衝擊點附近的所有敵人。
+ 雷霆之杖 發射一支從上方落下的箭矢，引起 閃電 爆發。箭矢會嵌入地面，任何 連鎖 閃電 光束可與其 連鎖 。受到 連鎖 時，箭矢會先進行短暫充能，接著釋出另一次的 閃電 爆發。閃電箭矢技能會降低這個延遲，使爆發來臨的更加迅速。
+ 狙擊 引導 來為你的弓充能，接著放出一發強力射擊。在 完美時機 釋放會使箭矢在撞擊時爆炸，並在直接 擊中 時 消耗 冰凍 。 消耗 冰凍 會進一步強化爆炸。
+ 毒氣箭矢 向地面發射一支毒性箭矢，創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。被任何 引爆 技能擊中時都會引爆毒霧，造成猛烈的火焰爆炸。
+ 電極箭矢 發射一支帶電箭矢， 擊中 時會爆炸並影響一定範圍。 擊中 敵人時會在其身上附加一支電極棒，使其承受所有 閃電 傷害時累積 觸電 。敵人下次遭 觸電 時，會移除電極棒。
+ 藤蔓箭矢 朝空中發射一支箭矢，在短時間後落地，對敵人造成傷害，並在著地點生長出一株植物。該植物會生長出藤蔓並纏繞附近的敵人， 緩速 其移動速度並造成 混沌 持續傷害。植物可以被施加 中毒 ，使其造成更多傷害。
+ 恐喙鳥坐騎 使用 弓 或 長矛 時，駕馭一隻可騎乘的恐喙鳥 盟友 。騎乘時，你可以使用 弓 、投擲 長矛 和 印記 技能，且使用技能時的減速程度降低，但你遭 擊中 時會累積 沉重暈眩 。未騎乘時，恐喙鳥會用其嘴喙來攻擊敵人，但能夠受到傷害。
+ 旋風 揮動 長矛 來掀起一道龍捲風。龍捲風會不規則地向前移動，使其中的敵人遭到 致盲 ，並重複 擊中 他們。如果龍捲風接觸到你其他技能生成的 旋風 ，它會消耗 旋風 並生成造成更多傷害的額外龍捲風。越過 元素地面 或消耗元素 旋風 時，會賦予龍捲風該元素的額外傷害。
+ 爆炸長矛 投出一把彈頭 長矛 ，穿透敵人並刺入其落地的地形。 長矛 會在 引爆時間 結束或被 引爆 時爆炸。擁有 狂怒球 時會將其消耗以立即產生爆炸，在 X 型範圍內造成更多傷害，並製造 點燃地面 。
+ 雷霆跳躍 躍向空中，並把 長矛 刺入目標地面，釋放一道 閃電 衝擊波。
+ 電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
+ 冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
+ 電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
+ 凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
+ 旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
+ 原始打擊 使出一次 閃電 充能刺擊，最多可以透過三次攻擊連鎖成組合技。前兩次攻擊若 擊中 感電 敵人，便會召喚一個衝鋒荒林魂靈並重置 感電 持續時間。第三次攻擊是一次大範圍的掃擊，可造成 元素 曝曬 ，且會 消耗 感電 以召喚一波魂靈的踐踏。
+ 撲殺弱者 衝向一名敵人並將其貫穿，若目標生命值夠低則將其 撲殺 ；若成功 撲殺 目標，則會對範圍內其他可 撲殺 的目標發動額外的衝刺 打擊 。此打擊每擊殺一名敵人便會賦予一個 狂怒球 ，擊殺高 稀有度 的怪物則會賦予額外 能量球 。你周圍可被 撲殺 的敵人將會被高亮標示。
+ 刺骨寒冰 施展一次寒冰刺擊，對已經失衡的敵人造成額外效果。擊中 受招架 的目標時會 消耗 減益效果 ，引發寒冰爆炸並留下 冰緩地面 。
+ 陰爪 向前衝向一名敵人，並施展撕裂斬擊，對所有擊中的敵人施加 流血 。
+ 風暴之槍 投擲一支帶電的 長矛 ，其會插在地面上並週期性釋放 閃電 電流擊中附近的敵人。若此 長矛 被其他技能 引爆 ，則會立刻釋放一連串電流並隨即消散。在可能的情況下會消耗一個 狂怒球 ，使其在較短時間內更頻繁地射出電流，並在持續時間結束時自動引爆，於引爆時創造 感電地面 。
+ 元素崩裂 將你的 長矛 刺入地面來造成一道會 消耗 附近數名敵人、 友方 和 屍體 所附帶的 冰凍 、 感電 和 點燃 效果的脈衝。該脈衝不會造成傷害，但每 消耗 一個 異常狀態 ，便會造成一次對應元素傷害類型的爆炸。
+ 毒素領域 在你的周圍的地面產生一片劇毒之花。身處其中會增加你的技能消耗、回復生命，並使你的 投射物 攻擊 擊中 時 觸發 劇毒膿包。
+ 毒素領域
+ 劇毒膿包
+ 殭屍復甦 消耗一具 屍體 或一顆 暴擊球 來創造一個短暫存在的殭屍。透過 暴擊球 創造的殭屍會被 賦能 ，同時創造兩名未強化的殭屍。
+ 喚醒軀殼 喚醒一具 不死 軀殼 召喚物 ，其在死亡時會留下中毒地面。軀殼每秒會失去生命，且存在時間越長，衰敗速度越快。
+ 骷髏戰士 啟動以召喚 復甦 的骷髏戰士。
+ 骷髏掠奪者 啟動以召喚積極攻擊的 復甦 骷髏掠奪者，可經由 號令 將其激怒。骷髏掠奪者會根據他們的 盛怒 造成更多 攻擊 傷害並增加 攻擊 速度。
+ 骷髏掠奪者召喚物
+ 號令：{0} 
+ 暴怒
+ 骷髏巨獸 啟動以召喚力量超群的 復甦 骷髏蠻兵，其可以 暈眩 可暈眩 的敵人，可經由 號令 施放 戰吼 。該 戰吼 會 威嚇 附近敵人，並 消耗 敵人身上的 冰凍 來對其周圍區域造成傷害。
+ 骷髏巨獸召喚物
+ 號令：{0} 
+ 裂骨者
+ 骷髏狙擊手 啟動以召喚遠距離攻擊的 復甦 骷髏狙擊手，可經由 號令 命其發射毒氣箭矢。
+ 骷髏狙擊手召喚物
+ 號令：{0} 
+ 毒氣箭矢
+ 骷髏縱火者 啟動以召喚投擲炸彈的 復甦 骷髏縱火者，可經由 號令 命其引爆其他 召喚物 。
+ 骷髏縱火者召喚物
+ 號令：{0} 
+ 爆炸之亡
+ 屍術矢 從你前方的大地升起骨刺，對敵人造成傷害。範圍內的 屍體 與死亡的 復甦 召喚物 會被扯出並重新組合成存在時間短暫的骨骼構裝體 不死族 召喚物 為你而戰。較大的 屍體 會產生多個骨骼構裝體。
+ 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 貪婪蟲群 啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的 召喚物 ，會 攻擊 敵人，使其 中毒 並 破壞 其 護甲 。
+ 熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
+ 閃現打擊 傳送到敵人身邊並對其進行 打擊 。消耗 暴擊球 來對附近敵人進行額外次數的傳送 打擊 。
+ 崩雷鳴 為你的 細杖 浸染電能，接著 重擊 地面，對前方大片扇形範圍內的敵人造成傷害。消耗你現有的 暴擊球 從撞擊中向前方發射 閃電 投射物 。
+ 熔岩翻騰 變形 成 飛龍型態 並拋投出撞擊地面時會爆炸的岩漿球。此技能會 連鎖 ，向前彈跳並造成多次傷害。若其撞擊到 熔岩裂縫 或火山，則會視同 被重擊 一樣觸發它們。
+ 阿茲莫里巨狼 召喚一隻遠古的 復甦 阿茲莫里巨狼，被 號令 時將會嚎叫並呼喚魂靈開始永恆狩獵。其攻擊時將會 癱瘓 目標，且可以猛撲撕咬以施加 流血 ，或嚎叫並啟發周遭友方。
+ 阿茲莫里巨狼
+ 號令：{0} 
+ 迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
+ 迷霧渡鴉
+ 號令：{0} 
+ 迴旋擊 向前旋轉 打擊 ，揮掃周圍的敵人。
+ 破風爆裂 揮擊時產生一道強風，打擊範圍內的敵人，依據與敵人之間的距離使其 目眩 並 擊退 。
+ 寒冰波 向後翻並朝你前方釋放一道 冰凍 波，將 可冰凍 的敵人立即 冰凍 。
+ 霜星連擊 施展一次快速的寒冰 打擊 。短時間內使用此 攻擊 三次時，最後一下攻擊的施展速度較慢但傷害較高。
+ 冰川之刺 向上方揮掃你的 細杖 ，釋放出寒冰波動造成多次傷害，以及最後一下的高爆發傷害。最後一段高爆發傷害會對 冰凍 敵人造成極高傷害，但也會 消耗 冰凍 效果。被最後的爆發傷害擊中的 冰晶 會爆炸。
+ 毒蛇打擊 向前衝刺並施展一次充滿毒性的刺擊，使敵人 中毒 。如果目標距離你較遠，你則會衝刺至目標位置並在刺擊之外額外 觸發 劇毒炸裂。 伏擊 目標時會 賦能 後續數次的 近戰 攻擊 ，使其在第一次 擊中 目標時也會 觸發 劇毒炸裂。
+ 毒蛇打擊
+ 劇毒炸裂
+ 摧命之掌 衝向一名敵人並對其進行 打擊 ，若敵人的生命夠低則將其 撲殺 。如果你的目標被 撲殺 ，則額外衝刺並 打擊 至周遭範圍內 可撲殺 的敵人。打擊每擊殺一名敵人即賦予一個 暴擊球 ， 稀有度 越高的怪物會賦予額外的 能量球 。你周圍的可 撲殺 敵人會被重點標示。
+ 死懼碎擊 衝向一名敵人並對其進行 打擊 ，若敵人的生命夠低則將其 撲殺 。當此技能擊殺敵人時，你將會抽取他們臨終的恐懼，將其粉碎並釋放一道震波。你周圍的可 撲殺 的敵人會被重點標示。
+ 粉碎之掌 衝向一名敵人，以 攻擊 對其進行 打擊 ，並釋放一股寒冰震波，將周圍的敵人覆蓋在寒冰碎片中。對這些敵人造成足夠的傷害會粉碎寒冰碎片並觸發爆炸，造成 攻擊 傷害。
+ 粉碎之掌
+ 冷凍爆炸
+ 召喚惡狼 啟動以召喚一 群 惡狼 盟友 。
+ 奸笑鬣狗群 啟動以召喚一 群 鬣狗 盟友 。鬣狗們在初次現身時會叫喊， 阻礙 周遭的敵人，且有機率 癱瘓 牠們 擊中 的敵人。
+ 爪擊 變形 成 巨熊型態 並以尖爪揮掃攻擊敵人，並在 擊中 時會產生 盛怒 。
+ 撕扯 變形 成 飛龍型態 並以翼爪施展一次寬廣的斬擊。如果可以，則會消耗一顆 暴擊球 並給予自身一個會造成額外 閃電 傷害的 增益 。在你有該 增益 時，撕扯的範圍會更加擴大，但速度更慢。
+ 裂地斬 以你的劍猛擊地面，創造一道傷害性的裂隙，並於其尾端使一把利刃穿刺而出。若在 準備姿態 下使用，則會隨著裂隙的長度創造數把刀刃。
+ 裂地斬
+ 埋藏之刃
+ 裂地刃落 將你的刀刃插入地面，對周遭敵人造成傷害並釋放出多道裂隙，裂隙的尾端會 觸發 埋藏之刃。 引導 結束後，所有埋藏之刃會爆炸。額外 引導 一次攻擊時間會使埋藏之刃進入蓄能狀態，使其爆炸造成更高傷害並擁有更大範圍。從 血腥姿態 或 沙戮姿態 下使用此技能時，會在埋藏之刃周遭創造多個 血池 或是沙盤，在直到你結束 引導 前持續對周遭敵人造成傷害。
+ 裂地刃落
+ 埋藏之刃
+ 暴怒 變形成 巨熊型態 並向前猛襲，在奔跑過程中 重擊 地面。 引導 會在短暫時間後結束，但可以透過消耗 盛怒 延長。
+ 狂暴重擊 變形成 巨熊型態 並猛力 重擊 地面，造成一組成對的震波。可以消耗 盛怒 以創造出一道會留下 碎裂地面 的巨大震波。
+ 暴風亂舞 施展猛烈的 打擊 。快速連續施展時，第三次 打擊 為三段攻擊，第四次則會使出一下 最終打擊 ，並召出強勁的 感電 打擊。
+ 撼敵之掌 衝向一名敵人並對其進行 打擊 ，立即使 可暈眩 的敵人遭到 沉重暈眩 。如果你的目標被 沉重暈眩 ，則額外衝刺並 打擊 至周遭範圍內 可暈眩 的敵人。以此技能使敵人 沉重暈眩 會賦予你一個 增益效果 ，使你的 細杖 攻擊 在短時間內也會發射 投射物 。對額外敵人造成 沉重暈眩 會延長 增益效果 的持續時間。
+ 充能長杖 消耗所有 暴擊球 為你的 細杖 充入電能，使 細杖 攻擊 附加 閃電 傷害和一道 閃電 震波。在 增益效果 作用期間再次使用此技能會提升 增益效果 的持續時間以及傷害。
+ 充能長杖
+ 充能震波
+ 虹吸打擊 衝向一名目標，以你的 細杖 進行 打擊 。目標帶有 感電 時， 消耗 其 感電 效果向周圍釋放 閃電 震波，並賦予你一個 暴擊球 。這個技能無法受到 先祖強化 。
+ 寒冰軌跡 向後方跳躍並以你的長杖擊碎地面以呼喚 冰晶 ，在周圍創造出可由你和敵人傷害的 冰緩地面 。 冰晶 遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
+ 幻影箭矢 發射一支箭矢嵌入擊中處，並持續一小段時間。持續時間結束後，箭矢會以靈體烈焰的形式爆炸，化為灰燼並對敵人造成傷害，且有高機率使其 點燃 。若該爆炸 點燃 任何敵人，則也會對範圍內的敵人施加 點燃 。
+ 舉盾 舉起你的 盾牌 來 格擋 所有來襲的 可格擋 擊中。當附近有敵人時，在 格擋 後立即釋放以使出一次盾牌重擊，對敵人造成傷害並使其 暈眩 。當你舉起 盾牌 且成功 格擋 擊中時，不會因其 被輕微暈眩 ，但 格擋 過多傷害可能會導致你被 沉重暈眩 。當你舉起 盾牌 時無法 閃避 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
+ 高速彈藥 以 穿透 弩箭 裝填你的十字弓 ，其會對 完全破甲 的敵人施加 碎甲 ，使任何對該敵人的 擊中 造成額外傷害。
+ 分裂彈藥 使用分裂彈藥 裝填 你的十字弓 。其會發射飛行時分裂的 穿透 弩箭。弩箭擊中 冰凍 的敵人時會 消耗 冰凍 效果，並引發寒冰碎片爆炸。這些碎片可 融合 。
+ 圍城爆發 使用圍城爆發 裝填你的十字弓 ，其會在目標範圍內所有敵人附近掉落一支追蹤弩箭。這些弩箭會停留在地面，並在短暫延遲後爆炸。
+ 穿甲彈藥 使用穿甲彈藥 裝填 你的十字弓 。 其可以迅速射出多發能 破壞敵人護甲 的弩箭。再次使用此技能以重新 裝填 彈匣。
+ 爆炸箭矢 使用擊中時引發爆炸的燃燒弩箭 裝填你的十字弓 。爆炸也會引爆其效果範圍內的任何 擲彈 。
+ 烈焰射擊 使用烈焰射擊 裝填 你的十字弓 。其會在飛行時分裂，對被擊中的敵人及最終目標後方小型扇形區域造成傷害並 點燃 。這些碎片可 融合 。
+ 疾射 為你的十字弓裝填 一個裝有高熱矢的大容量彈匣。發射時會在你的 十字弓 上累積 熱能 ，其他技能可消耗 熱能 以獲得額外加成。再次使用此技能會 重新裝填 彈匣。
+ 冰川弩箭 使用寒冰弩箭 裝填你的十字弓 ，抵達飛行終點時會豎立起兩道 冰晶 之牆。
+ 永凍弩箭 使用永凍弩箭 裝填 你的十字弓 。其會對被擊中的敵人及最終目標後方小型扇形區域造成傷害。弩箭上的冰冷塗層在對敵人造成 冰凍 上極其有效。這些碎片可 融合 。
+ 冰雹彈藥 被動生成冰雹彈藥，生成頻率等同於 裝填 時間，最高可達上限。啟動此技能可將累積的彈藥 裝填入 你的 十字弓 。所有裝填的彈藥會一次全數發射，如冰雹般傾瀉在目標區域上。
+ 寒冰碎片 使用寒冰碎片 裝填 你的十字弓 。 其會迅速向地面射出冰冷的弩箭，在擊中處留下一段時間後會武裝的寒冰碎片。在碎片武裝後，當敵人踩到寒冰碎片時會使其爆炸，武裝時間越長則造成更多傷害，直到達最大值。再次使用此技能以重新 裝填 彈匣。
+ 電漿強擊矢 使用電漿強擊矢 裝填你的十字弓 ，其需要較長的發射時間，但會造成毀滅性的傷害並在擊中地形時爆炸，但只有在完全充能時才能擊發。與其他 十字弓 技能不同的是，額外的投射物會以擴散狀射出。
+ 震爆碎片 使用震爆碎片 裝填 你的十字弓 。其會在 擊中 受到 閃電異常狀態 影響的敵人時會釋放出傷害脈衝。這些碎片可 融合 。
+ 雷暴彈藥 為你的十字弓裝填 雷暴彈藥，這些弩箭會落在目標地點周圍，並在被 引爆 技能擊中或有 閃電 光束連鎖至其上時發生爆炸。再次使用此技能會 重新裝填 彈匣。
+ 電能彈藥 使用電能彈藥 裝填 你的十字弓 。其會在 擊中 敵人時會釋放出 連鎖 閃電 光束。再次使用此技能以重新 裝填 彈匣。
+ 正拳 施展 空手 打擊 。
+ 細杖打擊 以你的細杖施展 打擊 。
+ 鏈錘打擊 以你的鏈錘施展 打擊 。
+ 劍刃斬 使用你的劍進行 打擊 。在 準備姿態 下時使用會改為釋放一道劍波、 鮮血姿態 下會發射一道血浪、 沙戮姿態 則是一個沙盤。
+ 劍刃斬 快速交替使用雙劍進行 打擊 。在 準備姿態 下時使用會改為釋放數道劍波、 鮮血姿態 下會發射數道血浪、 沙戮姿態 則是數個沙盤。
+ 劍刃斬 使用你的劍進行 打擊 。在 準備姿態 下時使用會改為釋放一道劍波、 鮮血姿態 下會發射一道血浪、 沙戮姿態 則是一個沙盤。
+ 斧鉞斬 以你的斧施展 打擊 。
+ 斧鉞斬 以你的雙斧交替施展 打擊 。
+ 斧鉞斬 以你的斧施展 打擊 。
+ 錘之打擊 以你的錘施展 打擊 。
+ 錘之打擊 以你的雙錘交替施展 打擊 。
+ 錘之打擊 以你的錘施展 打擊 。
+ 利爪刺擊 以你的爪施展 打擊 。
+ 利爪刺擊 以你的雙爪交替施展 打擊 。
+ 匕首刺擊 以你的匕首施展 打擊 。 伏擊 時，則會衝刺至目標並 打擊 。
+ 潛影突襲 快速進行三次 打擊 ，其 最終打擊 會創造一個衝刺過敵人的 幽影 ，並使任意其他你的 幽影 傳送至目標處並重複該衝刺。處於 伏擊 狀態時，會衝刺至目標並立即施展 最終打擊 。
+ 匕首刺擊 以你的雙匕首交替施展 打擊 。 伏擊 時，則會衝刺至目標並 打擊 。
+ 長矛刺擊 以你的 長矛 施展 打擊 。
+ 長矛刺擊 以你的 長矛 施展 打擊 。
+ 長矛投擲 猛力投出你的 長矛 。若你有 狂怒球 便會將其消耗，使 長矛 在抵達飛行終點時爆炸。
+ 弓箭射擊 以你的弓射出一支箭矢。
+ 十字弓射擊 使用十字弓發射一支弩箭。
+ 爆裂物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 火焰 攻擊 傷害。對附近受 點燃 敵人投擲額外的小型藥劑。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 烈性混合物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 閃電 攻擊 傷害，有高機率造成 感電 。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 粉碎混合物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 冰冷 攻擊 傷害，並造成 曝曬 。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 流血混合物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 物理 攻擊 傷害，並使受擊中敵人的 流血加劇 。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 跳躍衝擊 跳向前方 重擊 地面，發出一道震波。震波會對受 目眩 的敵人施加 卸防姿態 ，對這些敵人的任何 擊中 會造成額外傷害。
+ 風暴浪湧 以 細杖 進行橫掃，在你前方的地面上投射出一道長條裂縫狀的 閃電 。
+ 夏烏拉之手 衝向一名敵人並對其進行 打擊 ，觸發插槽中的 印記 且強化其效果，並施加插槽中的 詛咒 ，且其持續時間增加。
+ 召喚獄炎獵犬 啟動以召喚一頭 復甦 獄炎獵犬， 點燃 其附近的敵人。可被 號令 在目標身上引爆。
+ 召喚獄炎獵犬
+ 號令：{0} 
+ 先祖之魂 此技能會於你召喚 圖騰 時[Triggered|觸發]，召喚一個先祖之靈 召喚物 為你作戰。若召喚出召喚物的圖騰死亡，由其觸發的先祖之靈也會死亡。
+ 夏烏拉之捷 使你的非 捷 類 攻擊 擊中 會施加 衰敗 ，且當你的 攻擊 對目標造成 致命一擊 時，會 消耗 該目標身上的 衰敗 並引發 混沌 傷害爆炸，此傷害不取決於你的武器。使用「幻夢者之怒」亦可在目標被擊殺前引發此類爆炸。
+ 夏烏拉之捷
+ 幻夢者之怒
+ 風暴凝聚 向後翻身並 引導 ，為你的 細杖 注入 閃電 。釋放時會朝目標位置衝刺，對沿途敵人造成傷害。在 完美時機 釋放時，會施展由 閃電 輔助的衝刺，並從你衝刺穿過的敵人身上釋放震波。 完美時機 的衝刺也會在擊中時引爆風暴之鐘，產生造成更多傷害且範圍更大的震波，並在其後方留下 感電地面 。此技能無法受到 先祖強化 。
+ 憎惡碎綻 猛擊你的長矛，破壞你 存在 中的每一名敵人身上的血石之槍以在該敵人周遭造成傷害性的爆炸。每一次爆炸都會根據從敵人身上移除的血石之槍數量而獲得效果，並在達到不同門檻時賦予更多傷害、增加範圍、對受爆炸影響的敵人 偷取 生命等。
+ 空無型態 引導 以在目標位置創造短暫持續的奔竄靈體分身。此分身會施展一次插槽中的 近戰 攻擊 並於隨後消失，若允許則會以最近的敵人為目標。分身無法施展 引導 或 條件 技能。可以消耗 暴擊球 以創造額外分身。
+ 招架 備妥你的 輕盾 或 圓盾 來招架即將承受的下一次 擊中 ， 格擋 該次 擊中 ，並還以一次會使敵人失衡的快速揮掃反擊，在短時間內大幅增加其承受的 攻擊 傷害。招架會使你獲得 沉重暈眩 累積。你無法 閃避 可招架的 擊中 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。在 準備姿態 下使用此技能時，你會先衝向目標，再進行招架。
+ 招架 備妥你的 劍 來招架即將承受的下一次 擊中 ， 格擋 該次 擊中 ，並還以一次會使敵人失衡的快速揮掃，在短時間內大幅增加其承受的 攻擊 傷害。招架會使你獲得 沉重暈眩 累積。你無法 閃避 可招架的 擊中 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
+ 招架 備妥你的 劍 來招架即將承受的下一次 擊中 ， 格擋 該次 擊中 ，並還以一次會使敵人失衡的快速揮掃，在短時間內大幅增加其承受的 攻擊 傷害。招架會使你獲得 沉重暈眩 累積。你無法 閃避 可招架的 擊中 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
+ 招架 備妥你的 劍 來招架即將承受的下一次 擊中 ， 格擋 該次 擊中 ，並還以一次會使敵人失衡的快速揮掃，在短時間內大幅增加其承受的 攻擊 傷害。招架會使你獲得 沉重暈眩 累積。你無法 閃避 可招架的 擊中 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
+ 幻化武器 幻化出一個你主手 近戰 軍用武器 的複製體，讓它成為不朽 盟友 與你並肩作戰。除了標準的 打擊 之外，幻化武器會根據其武器類型獲得一種額外的 攻擊 。
+ 翅翼猛襲 變形 成 飛龍型態 並煽動雙翼向後移動，發射強大的氣流 擊退 敵人。 可 沉重暈眩 的敵人會被暈眩並發出一道衝擊波，並且有機率給予你一顆 暴擊球 .。此技能可以在其他技能施放期間使用來中斷它們。
+ 黏油轟擊 變形 成 飛龍型態 並對敵人噴吐 油 ，在 投射物 著地的位置造成 油滑地面 。 如果可以，則會消耗一顆 暴擊球 來改為 引導 連續但不會造成的 油滑地面 通電 油 。 投射物 會以一連串的形式發射，使複數 投射物 能 擊中 同一目標。
+ 裂碎 變形 為 狼人 並揮出一連串狂暴爪擊。第一下 攻擊 可衝向遠處的敵人，而最後一下 攻擊 會 打擊 兩次。 攻擊 處於 冰凍 狀態的敵人會 觸發 寒冰碎片 。
+ 裂碎
+ 寒冰碎片
+ 山嶺之怒 變形 成 巨熊型態 並猛擊地面數次，創造會在你面前以弧形大幅隨機穿梭的 熔岩裂縫 。
+ 安魂曲 你武器中罪魂會被動累積悲痛。充能完成時，使用此技能會譜成安魂曲，將你的 十字弓 射擊轉換為一道無盡悲痛，持續一小段固定時間。不會使用 彈藥 。
+ 安魂之奏
+ 安魂曲
+ 月光突襲 變形 成 狼人型態 並揮舞雙爪，發射一枚新月型彈道的冰晶弦月投射物。
+ 吞噬 變形 成 飛龍型態 並吞噬一具 屍體 或 可撲殺 的敵人，以及額外的周遭 屍體 。根據每一吞噬的敵人或屍體數量回復自身生命並獲得一顆 暴擊球 。如果目標距離夠遠，則會跳躍至目標並對著地位置周遭敵人造成傷害。當以周遭敵人或屍體做為目標時並不會跳躍或 重擊 。
+ 浴血之刃 向前旋身並進行兩次劈斬 打擊 。 擊中 一名 受招架 的目標會 消耗 該 減益 以造成一陣會施加 流血 的血肉爆炸；若使用此技能時消耗一顆 狂怒球 ，則每個被 擊中 的目標都會觸發爆炸。按住技能會使你進入 準備姿態 ；若技能 消耗 了 受招架 或消耗了一顆 狂怒球 ，則會改為進入 血腥姿態 。
+ 浴血之刃
+ 準備姿態
+ 沙塵斬 後撤並向前斬擊和射出沙塵，使敵人 致盲 、並 沉重暈眩 可暈眩 的敵人。若允許，會 消耗 一顆 狂怒球 ，以額外發射沙盤。此技能可以在使用其他技能時施放以中斷該技能；且可在使用後按住以進入 準備姿態 ，若敵人受到 沉重暈眩 或消耗了 狂怒球 ，則改為進入 沙戮姿態 。
+ 沙塵斬
+ 準備姿態
+ 角鬥士之威 在周身旋轉，同時以你的兩把 劍 進行 打擊 。 擊中 一名 受招架 的目標會 消耗 該 減益 以引發一陣會施加 流血 的血肉爆炸，而 擊中 一名處於 可暈眩 狀態的敵人會對其造成 沉重暈眩 。按住技能會使你進入 準備姿態 。此技能可使你同時進入 血腥與沙戮姿態 。若你以此技能引發了血肉爆炸則獲得 血腥姿態 ，若以此技能使敵人陷入 沉重暈眩 則獲得 沙戮姿態 。若可行，使用時會消耗一顆 狂怒球 ，使 擊中 時引發血肉爆炸、在使用時射出沙盤，並自動進入 血腥與沙戮姿態 。
+ 角鬥士之威
+ 準備姿態
+ 旋風斬 引導 以高速旋轉，對周圍目標造成傷害並向前移動。經過 元素地表 時會吸收該 元素 屬性，對 擊中 的敵人施加該 元素地面 的 減益效果 。在 血腥或沙戮姿態 下使用此技能時， 引導 的最初幾秒會向外飛出鮮血波浪或沙盤；而在 鮮血地面 上旋轉，則會使其轉化為 鮮血強化 狀態。
+ 極地冰旋 引導 並快速旋轉，對你周遭的目標造成傷害並向前移動。和 元素地面 重疊時會汲取該 元素 ，向被 擊中 的敵人施加該 元素地面 對應的 減益效果 。從 血腥或沙戮姿態 下使用此技能會在 引導 的前幾秒向外發射血浪或沙盤。
+ 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。此技能無法被 先祖強化 。
+ 裂地刺穿 快速連續向前刺擊三次。連擊的 最終打擊 會向前鑽刺，快速造成額外 擊中 並施加 流血 。在 準備姿態 下使用此技能時，會立即施放 最終打擊 ；此外，若你處於 血腥姿態 ，鑽刺第一次 擊中 每個敵人時會釋放鮮血新星；若你處於 沙戮姿態 ，則會釋放沙盤。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 弒血連斬 施展一連串的三次連續斬擊，撕裂目標身上的傷口。被 擊中 的 流血 目標會使其 流血 撕裂 ，使該 流血 傷害被更快地造成。 最終打擊 的攻擊距離更長，會 撕裂 更多 流血 ，且若你在 準備姿態 下使用此技能，將會立即施放。 擊中 一名 流血 的目標時會使其鮮血爆裂，形成一場血肉飛濺的爆炸。
+ 阿茲莫里群落 啟動時，在擊殺受 元素異常狀態 影響的敵人、或擊中受 元素異常狀態 影響的稀有和傳奇敵人時，會召喚短暫存活的阿茲莫里群落。這些群集為無法被指定的 召喚物 ，且會追捕並 攻擊 周遭的敵人，在 擊中 時施加 仙靈之火 。
+ 午夜飛掠 將你的 盾牌 當作 投射物 擲出，其會於飛行至最大距離時 迴旋 。此技能在 盾牌 飛行途中會被夜殞之擁取代。以夜殞之擁破壞 冰晶 或接住 迴旋 的 盾牌 會無視此技能的冷卻時間。
+ 午夜飛掠
+ 夜殞之擁
+ 靈魂容器 召喚一個 變形 魂靈容器 盟友 ，會使用插槽中 巨熊 、 狼人 、和 飛龍 技能的複製。
+ 滅世天切 引導 以力量包覆你的劍刃，釋放時將天地一分為二。在 血腥或沙戮姿態 下使用此技能，會製造 鮮血地面 或一道具傷害性的風牆。每層 階段 都會增加 打擊 的範圍與傷害。此技能擁有獨立的 攻擊 時間。
+ 艾格納之牙 向左右各揮動一次你的 劍 ，在前方形成兩道由尖牙般的 冰晶 構成的冰牆。接著讓你的劍刃覆上冰霜，再將其 重擊 向地面，造成傷害並摧毀範圍內的 冰晶 。
+ 風切居合 消耗所有 狂怒球 以疾風包覆你的 劍 ，附加 物理 傷害，使你的 劍 攻擊 施加 疾風刀刃 ，並為你的 劍 攻擊 附加一道 物理 風浪。在該 增益效果 作用期間再次使用此技能會增加該 增益效果 的持續時間與傷害。
+ 風切居合
+ 疾風之波
+ 天墜 透過消耗 符文保護 以累積 榮耀 。當你達到最大 榮耀 時，你可以從天穹之上呼喚一團質量巨大的維里西姆，在目標位置造成高額傷害並召喚一名 暫時召喚物 。以距離你較近的位置為目標時，則會使你施法時向後跳躍。若允許，則會 消耗 一個 維里西姆灌注 以增加召喚的 召喚物 數量。
+ 維里西姆顯化 啟動時，以 攻擊 擊中 會消耗 符文保護 以召喚一個維里西姆顯化，一個會迅速 攻擊 周遭敵人、無視號令的短暫 暫時召喚物 。敵人不會主動與這些 召喚物 交戰，並可穿越它們。
+ 往昔碎片 消耗 符文保護 以創造一座維里西姆火山，在初始噴發時造成傷害並 觸發 寒冰碎片 。
+ 往昔碎片
+ 寒冰碎片
+ 往昔碎片 消耗 符文保護 以創造一座維里西姆火山，在初始噴發時造成傷害並 觸發 寒冰碎片 。
+ 往昔碎片
+ 寒冰碎片
+ 傳導符文 消耗 符文保護 以在你正前方的錐形區域內創造數個 危險 符文，這些符文需要一段時間才能武裝。武裝後，當敵人踩上這些符文時會使其啟動並爆炸，造成不基於你 武器 傷害的 攻擊 傷害並施加 觸電 累積。
+ 傳導符文 消耗 符文保護 以在你正前方的錐形區域內創造數個 危險 符文，這些符文需要一段時間才能武裝。武裝後，當敵人踩上這些符文時會使其啟動並爆炸，造成不基於你 武器 傷害的 攻擊 傷害並施加 觸電 累積。
+ 伏打電盾 消耗 符文保護 使一組電塔在你面前升起，在電塔之間架起一座雷電之牆，對其中的敵人造成傷害並使其 觸電 。你發射的 投射物 在穿透牆體時會被充能，並在 擊中 敵人時以 觸發 伏打光束。
+ 伏打電盾
+ 伏打光束
+ 塔薩里奧的衝鋒 朝一名敵人突進並以長矛刺穿目標。 擊中 處於 冰凍 狀態的敵人會 消耗 該 冰凍 效果，引發內爆將附近敵人拉向中心，緊接著造成二次 冰冷 傷害爆炸。此技能無法獲得 先祖強化 。
+ 完美颮風 引導 為你的弓充能，隨後釋放出強力的射擊。若在 完美時機 釋放，箭矢將轉化為咆哮的狂颮 投射物 。在命中或到達持續時間結束時，狂颮 投射物 會爆裂成一組較小且軌跡不定的小狂颮。若小狂颮觸及來自你其他技能的 旋風 ，將會消耗該 旋風 以創造額外且造成更多傷害的小狂颮。穿過 元素地面 或消耗元素 旋風 會賦予狂颮該對應元素的額外傷害。
+ 煉獄步伐 穿越煉獄領域，在承受承受火焰傷害的同時傳送至敵人身旁進行 打擊 。你使用此技能的次數越多，受到的獻祭之火標記也越多，進而提高使用此技能時所承受的傷害、造成的傷害，以及額外進行的 打擊 次數。
+ 群沙狂襲 引導 將遠古之砂聚於你的 劍 中，隨後突襲穿過一名敵人或目標地點，並在移動過程中造成傷害。抵達後，根據達成的層數，將會出現沙之幻象並使用沙影突襲技能斬擊你的目標。被 擊中 敵人身上的 疾風刀刃 會立即啟動並造成更高的傷害。
+ 群沙狂襲
+ 沙影突襲
+ 狼人群 啟用以召喚一 群 狼人 盟友 。狼人死亡時會引發爆炸，造成 冰冷 傷害。狼人可以受到月光賜福 增益 。
+ 虛空匕首 向後空翻並扇形投擲一排匕首，可多次 擊中 同一目標並對其造成 穿刺 。在 潛行 狀態下使用此技能不會打破 潛行 或進行後空翻，且會以更緊密的散射範圍投擲幽影飛刀。幽影飛刀不會 擊中 或造成傷害，但會施加強力的 靈體穿刺 。
+ 染疫齊射 向後跳躍並投擲多把飛刀，飛刀會刺入目標或地形並在短暫延遲後引爆。嵌入 中毒 敵人的飛刀會在同一區域創造毒霧，將該敵人身上效果最強的 中毒 以 壞死劇毒 的形式 擴散 。若毒霧被 引爆 技能擊中則將會引爆，產生火焰爆炸。
+ 夜刃 用你的匕首揮砍，對 擊中 的敵人 觸發 黑暗之握。處於 伏擊 狀態時，會衝刺至你的目標並 擊中 大範圍內的所有敵人。
+ 夜刃
+ 黑暗抓握
+ 潛影撤離 向前旋轉，對周圍的目標造成兩次 擊中 。 擊中 處於 沒於影中 狀態的敵人時會 消耗 該 減益 ，顯化一道 幽影 背刺該敵人。
+ 迴旋之刃 向前旋轉並朝周圍以螺旋軌跡投擲出一排飛刀，對 擊中 的目標造成 穿刺 。多把飛刀可擊中同一名目標。處於 伏擊 狀態時，會根據消耗的 黑暗 量投擲額外飛刀。
+ 飛刃風暴 引導 以週期性地從你周圍大範圍內的目標身上抽取 穿刺 ，並創造出被拉向你身邊繞行旋轉的刀刃。這些刀刃在 擊中 敵人達固定次數後會碎裂消散，但若你停止 引導 則會繼續繞行。你的武器在 引導 期間也會化為一把刀刃繞行旋轉，但在你停止時會返回手中。
+ 毒蛇噬咬 向前猛衝並使用塗毒利刃刺擊目標。若目標處於 中毒 狀態，該目標身上所有的普通 中毒 都會轉化為 壞死劇毒 ，並刷新其持續時間。處於重度 中毒 狀態的目標將被標記，刺擊這些目標時會引誘巨蛇攻擊牠們，施加更多 壞死劇毒 。巨蛇在現身時會造成傷害，並在巨顎猛然閉合時再次造成傷害。
+ 毒蛇鞭笞 投擲一枚在 潛行 狀態下使用時會 連鎖 並吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會根據毒蛇鞭笞的傷害，將其身上的普通 中毒 替換為 壞死劇毒 。
+ 招架 [DNT] Ready your Quarterstaff to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.
+ 複影瞬身 準備誘使敵人發動攻擊並藉此佔據優勢。下一次當附近的敵人即將 擊中 你時，將該敵人及周圍的其他敵人[EngulfInDarkness|吞沒於黑暗]，並在 潛行 狀態下傳送至其身後，同時在原位留下一具 幽影 代為承受該次 擊中 並發動反擊。以此方式迴避傷害會使你累積 沉重暈眩 值；若該次 擊中 使你遭受 沉重暈眩 ，則此技能的其他效果皆不會發生。
+ 複影瞬身
+ 黑暗抓握
+ 馬雷葛蘿的抽取 引導 馬雷葛蘿之力，伸出手臂將前方目標身上的 穿刺 強行扯出，把碎片吸入手中。釋放技能時會將這些碎片發射出去。
+ 無情刺穿 衝刺至目標身邊並將其開膛破肚以 施加弱點 ，處於 重度暈眩 狀態的目標會有更多生命受到影響。以此方式被施加 弱點 的敵人，在受到 重度暈眩 前對額外 施加的弱點 免疫。若在 雙持武器 時使用，則額外施加一層 弱點 。
+ 編織者陷阱 一次投擲所有插槽中的 陷阱 ，並消耗其冷卻時間。在啟動時立即 觸發 的 陷阱 ，會依照其鑲嵌的順序從左至右依序觸發。若某個鑲嵌的技能沒有可用的冷卻次數，或此技能投擲的 陷阱 數量多於鑲嵌的技能數量，則會依序投擲下一個 陷阱 。
+ Edit 
+ Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
+ Sites
+ poedb.tw 
+ tlidb.com 
+ poe2db.tw 
+ paldb.cc 
+ News
+ GGG Tracker 
+ Concurrent Players 
+ About Site
+ Privacy 
+ Patreon 
+ Community
+ 編年史 Discord 
+ /u/chuanhsing 
+ Copyright &copy; 2014-2026 流亡2編年史.
+```
+
+## English
+
+```text
+SupportGemHitAndRun "> 
+ Hit and Run 
+ Support 
+ Attack , Conditional 
+ Tier: 4 (Item Level 45) 
+ Category : Hit and Run 
+ Support Requirements : +5 Dex 
+ Supports Attack Skills you use yourself. Supported Skills can only be used after you have moved a certain distance, but have massively increased Skill Speed . Cannot Support Skills which have a Cooldown or an existing Usage Condition .
+ Supported Skills become usable after you have moved 10 metres
+Supported Skills become unusable again after use
+ Supported Skills have 40 % more Skill Speed 
+ Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.
+ Show hidden stats 
+ Skill Gems /6 
+ Tier Gems 
+ 1 Rolling Slam , Killing Palm , Glacial Cascade 
+ 3 Stormcaller Arrow , Freezing Salvo , High Velocity Rounds , Cull The Weak , Pestilent Volley 
+ 5 Molten Blast , Electrocuting Arrow 
+ 7 Wave of Frost , Glacial Bolt , Blood Hunt 
+ 11 Elemental Sundering , Rampage , Worldcutter , Blade Vortex 
+ 13 Spiral Volley , Magnetic Salvo 
+ From /1
+ Uncut Support Gem (Level 4) 
+ Level Effect /1 
+ Acronym
+ Cooldown 
+ Id
+ HitAndRunSupport
+ BaseType 
+ Hit and Run
+ Class 
+ Support Gems 
+ ItemType
+ Metadata/Items/Gem/SupportGemHitAndRun
+ Supported Gem /195 
+ Leap Slam Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are
+pushed out of the way.
+ Shield Charge Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.
+ Armour Breaker Strike with a forceful blow, knocking enemies back and weakening their Armour .
+ Earthquake Smash the ground, dealing damage in an area and leaving behind Jagged Ground that slows enemies. The Jagged Ground erupts in a powerful Aftershock after its Detonation Time . Cannot create Jagged Ground if you already have the maximum number of active patches.
+ Sunder Slam the ground, creating a roiling fissure that damages enemies in a sequence of areas in front of you. A number of enemies hit by the wave will release a shockwave, damaging other enemies. Hitting an enemy with Fully Broken Armour applies Sundered Armour , making it take additional increased Physical damage.
+ Earthshatter Slam the ground, sending out a fissure that deals area damage to enemies it passes under and thrusts an Earthen pillar from the ground when it ends. Warcries performed near the Earthen pillar will cause it to shatter, damaging surrounding enemies.
+ Boneshatter Attack enemies with a melee Strike . The Strike will cause a Heavy Stun on enemies that are Primed for Stun . Heavy Stunning enemies creates a Shockwave, dealing a large amount of damage in an area and granting an Endurance Charge , with higher Rarity monsters granting additional Charges .
+ Volcanic Fissure Slam the ground, creating a branching Molten Fissure that deals damage as it travels and remains for a duration. Using a different Slam on a Molten Fissure creates a spreading Aftershock .
+ Rolling Slam Slam the ground to Stun enemies and knock them away , then continue forward and perform a devastating second Slam .
+ Supercharged Slam Channel to charge up a heavy swing, drawing earth from the ground to enlarge your mace. Release to Slam the ground, dealing damage in an area around the impact, followed by Aftershocks dealing damage in a larger area. This Skill has its own Attack time, which is not affected by your weapon's attack speed and cannot be modified.
+ Perfect Strike Channel to charge up your weapon with Fire . Releasing with Perfect Timing will create a damaging wave of intense Fire .
+ Resonating Shield Repeatedly hammer your Shield with your weapon causing damaging shockwaves in an area around you. Enemies hit by the shockwave lose Armour for a duration. While Channelling Resonating Shield, your Shield is raised and you will Block all incoming Blockable hits.
+ Molten Blast Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.
+ Stampede Charge forward, cracking the earth and leaving a patch of Jagged Ground with every footstep. At the end of your charge, a massive leaping Slam damages enemies and causes all nearby patches of Jagged Ground to explode, damaging enemies standing on them. The speed of this Skill is affected by movement speed instead of Attack speed.
+ Shield Wall Ram your Shield into the ground, throwing up an Earthen wall. Enemies can attack your wall segments, and your Slams , Warcries , and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them.
+ Rain of Arrows Fire a hail of arrows into the air, causing them to rain from above. Consumes a Frenzy Charge to fire more arrows.
+ Lightning Arrow Fire a charged arrow at the target. On hitting an enemy or wall, the arrow will fire Chaining Lightning beams at nearby enemies.
+ Rapid Assault Perform a series of six rapid stabs. The final stab inflicts Bleeding and leaves a spearhead stuck in the target, Maiming them for a duration. Detonator Skills will cause the stuck spearheads to explode, dealing further damage to the target and other nearby enemies.
+ Blood Hunt Lunge at a target and skewer them. Hitting an enemy that has suffered Blood Loss will cause a blood explosion and also Consume Bleeding . This skill cannot be Ancestrally Boosted .
+ Whirling Slash Perform a circular slash that kicks up a Whirlwind around you, Slowing enemies and Blinding them in its area of effect. Leaving the area collapses the storm, dealing damage and causing Knockback .
+ Spearfield Stab the ground causing multiple spears to burst out of the ground in front of you in a large area. The spears remain for a duration, or explode when enemies touch them, damaging and Maiming them.
+ Bonespear Field Stomp the ground causing a field of bone spears to burst out of the ground in front of you. The spears remain for a duration, or explode when enemies touch them, damaging, Maiming and Impaling them.
+ Lightning Spear Throw a single copy of your spear. When it hits an enemy it bursts, firing secondary lightning bolt Projectiles at multiple other enemies within a large area around it. Consumes a Frenzy Charge if possible to cause the main spear to split into multiple copies on impact, each of which then bursts.
+ Glacial Lance Throw a single Piercing lance that leaves icy fragments in its wake. The fragments Chill nearby enemies. Consumes a Frenzy Charge if possible to cause the glacial fragments created by the first Projectile to explode outwards after a short duration, peppering enemies with shrapnel.
+ Escape Shot Leap backwards, firing an icy arrow which can Chill or Freeze enemies around the location from which you escaped. This arrow will Trigger Ice Fragments on impact.
+ Escape Shot
+ Ice Fragments
+ Spiral Volley Load your Bow with a volley of enchanted arrows and fire them in a circle as you spin forward, firing directly at targets if possible. Consumes Frenzy Charges to cause the arrows to deal more damage and Chain to other targets. Each target can only be Hit once.
+ Detonating Arrow Channel to charge up before firing off a burning arrow. At maximum stages, the arrow will create a Detonating explosion at the end of its flight.
+ Poisonburst Arrow Fire a virulent arrow that creates a burst of Poison on hit, affecting all enemies in an area.
+ Toxic Growth Fire a rain of Toxic Pustules into the air. The Pustules deal damage on impact, then Detonate after a delay. They can also be Poisoned , causing them to Detonate faster and more violently.
+ Stormcaller Arrow Fire an arrow that embeds where it lands for a short duration. At the end of the duration, a Lightning Bolt strikes the arrow, disintegrating it and damaging enemies, with a high chance to Shock . Shocking any enemy with the Bolt also applies Shock to all enemies near the impact.
+ Lightning Rod Fire an arrow that drops from above, creating a Lightning burst. The arrow remains in the ground, and any Chaining Lightning beams can Chain to it. When Chained to, the arrows charge up for a brief period before releasing another Lightning burst. The Lightning Arrow Skill reduces this delay, causing bursts to happen more quickly.
+ Snipe Channel to charge up your bow before releasing a powerful shot. Releasing with Perfect Timing causes the arrow to explode on impact and Consume Freeze on directly Hitting . Consuming Freeze enhances the explosion.
+ Gas Arrow Fire a noxious arrow at the ground, creating a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. The cloud will detonate if hit by a Detonator Skill, creating a fiery blast.
+ Electrocuting Arrow Fire an electrifying arrow that explodes in an Area on Hit . Hitting an enemy will attach an Electrocuting Rod to them, causing all incoming Lightning damage to build up Electrocution . This rod is removed when the enemy is next Electrocuted .
+ Vine Arrow Fire an arrow into the air that lands after a short delay, damaging enemies and causing a plant to spring up at the impact location. The plant sprouts vines that latch onto nearby enemies, Slowing their movement speed and dealing Chaos damage over time. The plant can be Poisoned , causing it to deal more damage.
+ Rhoa Mount Harnesses a Companion Rhoa you can mount while you're wielding a Bow or Spear . While mounted you can use Bow , thrown Spear , and Mark Skills, and are much less slowed while using Skills, but being Hit will cause Heavy Stun buildup. While you aren't mounted, the Rhoa will attack your enemies alongside you with its beak, but can be damaged.
+ Twister Whip up a twister with a flick of your Spear . The twister moves forward erratically, Blinding and repeatedly Hitting enemies within. If a twister touches a Whirlwind from your other skills, it Consumes the Whirlwind to create additional twisters that deal more damage. Passing over Elemental Ground Surfaces or Consuming an elemental Whirlwind will grant twisters extra damage of that element.
+ Explosive Spear Hurl a single payload Spear that pierces through enemies and lodges in terrain where it lands. The Spear will explode at the end of its Detonation Time or if Detonated . Consumes a Frenzy Charge if you have one to explode immediately, dealing more damage in a cross-shaped area and creating Ignited Ground .
+ Thunderous Leap Leap into the air and plunge your Spear into the ground at the target location, emitting a Lightning -charged shockwave.
+ Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
+ Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.
+ Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
+ Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
+ Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
+ Primal Strikes Perform a Lightning -charged stab that can be chained into a combination of up to three attacks. The first two attacks conjure a charging Wildwood spirit if they Hit a Shocked enemy and refresh Shock duration. The third attack is a large swipe that inflicts Elemental Exposure , and can Consume Shock to conjure a stampede of spirits.
+ Cull The Weak Dash to an enemy and run them through, Culling enemies if their life is low enough and performing additional dashing Strikes to other Cullable targets in range if your target was Culled . Each enemy killed by this strike grants a Frenzy Charge , with higher Rarity monsters granting additional Charges . Enemies around you that can be Culled will be highlighted.
+ Fangs of Frost Perform an icy stab that exploits enemies who are already off balance. Hitting a Parried target Consumes the Debuff to cause an explosion of frost and leave Chilled Ground .
+ Rake Dash towards an enemy and perform a lacerating slash, inflicting Bleeding on all enemies struck.
+ Storm Lance Throw an electrified Spear that lodges in the ground and periodically zaps nearby enemies with Lightning bolts. If the Spear is Detonated by another Skill, it immediately unleashes a volley of bolts and expires. Consumes a Frenzy Charge if possible to fire bolts more frequently for a shorter duration, automatically Detonate at the end of its duration, and create Shocked Ground on Detonation.
+ Elemental Sundering Plunge your Spear into the ground to emit a pulse that Consumes Freeze , Shock and Ignite on a number of nearby enemies, Allies and Corpses . The pulse itself deals no damage, but each Ailment Consumed causes an explosion of the corresponding elemental damage type.
+ Toxic Domain Create an area of Toxic Bloom on the ground around you. While in the Bloom, you have increased Skill costs, Regenerate Life, and your Projectile Attacks Trigger Toxic Pustule on Hit .
+ Toxic Domain
+ Toxic Pustule
+ Raise Zombie Consume a Corpse or Power Charge to create a short-lived Zombie. Zombies created from Power Charges are Empowered and also create two additional non-empowered Zombies.
+ Raise Husk Raise an Undead Husk Minion which leaves Poisoned Ground when it dies. Husks lose life every second and decay more rapidly as they persist.
+ Skeletal Warrior Activate to summon Reviving Skeletal Warriors.
+ Skeletal Reaver Activate to summon aggressive, Reviving Skeletal Reavers that can enrage on Command . Skeletal Reavers do more Attack Damage and gain increased Attack speed based on their Rage 
+ Skeletal Reaver Minion
+ Command: {0} 
+ Enrage
+ Skeletal Brute Activate to summon hard-hitting, Reviving Skeletal Brutes that can Stun Primed enemies and Warcry on Command . This Warcry Intimidates nearby enemies and Consumes Freeze on enemies and allies to deal damage in an Area around them.
+ Skeletal Brute Minion
+ Command: {0} 
+ Bonebreaker
+ Skeletal Sniper Activate to summon long-ranged, Reviving Skeletal Snipers that can fire a gas arrow on Command .
+ Skeletal Sniper Minion
+ Command: {0} 
+ Gas Arrow
+ Skeletal Arsonist Activate to summon bomb-throwing, Reviving Skeletal Arsonists that can detonate other Minions on Command .
+ Skeletal Arsonist Minion
+ Command: {0} 
+ Explosive Demise
+ Unearth Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Undead Minions that fight for you. Larger Corpses create more than one Bone Construct.
+ Raging Spirits While active, Fire Spells you or your Meta Minions use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions , and can pass through them.
+ Ravenous Swarm While active and enemies are present, swarms of insects emerge from your body to pursue nearby enemies. The swarms are untargetable Minions that Attack enemies poisoning them and Breaking their Armour .
+ Molten Crash Shapeshift into a burning monstrosity and leap through the air to crash down upon the earth, Slamming twice and creating Molten Fissures . Consumes Rage to create additional Molten Fissures .
+ Flicker Strike Teleport to an enemy and Strike them. Consumes Power Charges to perform additional teleporting Strikes on nearby enemies.
+ Falling Thunder Suffuse your Quarterstaff with electrical energy, then Slam the ground to deal damage in a large cone in front of you. Consumes your Power Charges to fire Lightning Projectiles forwards from the impact.
+ Rolling Magma Shapeshift into a Wyvern and lob a ball of magma that deals area damage as it hits the ground. The skill Chains , bouncing forward to deal damage multiple times. Impacts on Molten Fissures or Volcanos will activate them as though they were Slammed .
+ Azmerian Wolf Summons an ancient Reviving Azmerian Wolf that can howl, calling to spirits convening an Eternal Hunt on Command . It Maims when attacking foes, and can lunge to bite and inflict Bleeding , or howl to inspire nearby allies. Azmerian Wolf can be Buffed by Lunar Blessing.
+ Azmerian Wolf
+ Command: {0} 
+ Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
+ Mist Raven
+ Command: {0} 
+ Whirling Assault Advance while hitting enemies around you with a series of spinning Strikes .
+ Wind Blast Batter enemies at range by generating a gust of wind as you swing. Enemies will be Dazed and Knocked Back based on how close they are to you.
+ Wave of Frost Flip backwards and send forth a Freezing wave in front of you, immediately Freezing enemies which are Primed for Freeze .
+ Ice Strike Perform a fast icy Strike . Using this Attack three times in quick succession causes a final strike that is slower and more powerful.
+ Glacial Cascade Sweep your Quarterstaff upwards, releasing an icy fissure which deals damage in a series of bursts culminating in a large spike. Frozen enemies hit by the final spike are dealt heavy damage but the Freeze is Consumed . Ice Crystals hit by the final spike explode.
+ Viper Strike Perform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target.
+ Viper Strike
+ Virulent Burst
+ Killing Palm Dash to an enemy and Strike them, Culling enemies if their life is low enough and performing additional dashing Strikes to other Cullable targets in range if your target was Culled . Each enemy killed by this strike grants a Power Charge , with higher Rarity monsters granting additional Charges . Enemies around you that can be Culled will be highlighted.
+ Crushing Fear Dash to an enemy and Strike them, Culling enemies if their life is low enough. When this skill kills an enemy you draw out their final fears, crushing them to create a shockwave. Enemies around you that can be Culled will be highlighted.
+ Shattering Palm Dash to an enemy and Strike them with an Attack that manifests a wave of cold, coating nearby enemies in shards
+```

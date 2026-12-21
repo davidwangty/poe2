@@ -86,6 +86,24 @@
         "Engage"
       ],
       "reason": "無畏突刺 (Engage) 寶石文字寫明「此技能無法被先祖強化」，先祖怒嚎 (Ancestral Call) 插在無畏突刺上沒有效果（PoE2DB 1.0；poe.ninja 上 5/8 滅世螺旋弓角色仍有插，⚠️待遊戲內驗證）。"
+    },
+    {
+      "id": "elemental-focus-no-ailments",
+      "support": {
+        "zh": "元素專注",
+        "en": "Elemental Focus"
+      },
+      "requiresContext": "無法施加元素異常|不能施加元素異常|cannot inflict",
+      "reason": "元素專注 (Elemental Focus)：25% 更多元素傷害，但被輔助技能無法施加元素異常狀態；依賴冰緩／感電／點燃的天賦與裝備會失效，同一行必須寫明。"
+    },
+    {
+      "id": "hit-and-run-movement",
+      "support": {
+        "zh": "打帶跑",
+        "en": "Hit and Run"
+      },
+      "requiresContext": "移動",
+      "reason": "打帶跑 (Hit and Run)：40% 更多技能速度，但被輔助技能只能在你移動一段距離後才能再次使用，同一行必須寫明。"
     }
   ],
   "skillFacts": [
