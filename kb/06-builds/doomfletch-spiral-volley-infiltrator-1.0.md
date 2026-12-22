@@ -198,6 +198,7 @@
 - **魔力**：螺旋之弦每次 31–64 魔力、風切突刺 23–92 魔力。謹慎施法 和 清晰 II 是為了這點。
 - **能力值**：螺旋之弦 19 級需要 147 敏捷（20 級 157）；新路線在 Vicevergil 裝備下為 150 敏捷。綠獠牙需要 11 力量、15 敏捷。
 - **生存**：8 隻參考角色的 EHP 約 14k–65k；預算版靠閃避／偏斜和 完美犯罪 的幽影分擔，比參考角色脆。
+- **等級**：第五節點數以 Lv 96 計；Lv 100 時主樹大約多 4 點。
 - **來源分歧**：惡魔貓說造價 1D；Mobalytics 刺客版約 5D（一半是練功裝）。輿圖洗點版不需要練功裝。
 
 ---
@@ -211,3 +212,50 @@
 - 戒指 攻擊附加物理傷害 ≥15：<https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1VO2wqDMAz9lzyLuInD-StDpKuZBLq2tKlMpP--FB_m8nRyci7Z4UWGMUQYduDN43TaT1ArxsWFrWDnmZyFAZTWGKOwdSC7QJapILJisTyOuKKyM1S_LDnQLDR-vCFNXBfD1Dbttbs3t74X7apMwtL0Jqm5dDmPeTySU_z7IKJOQT0NSvkXpo5NS8sAAAA>
 
 商人過濾 Regex（貼在商人搜尋框）：`"攻擊附加|最大生命|移動速度|攻擊速度"`
+
+---
+
+## 十二、練功中的角色怎麼調整（Lv 65 實際角色 PoB 試算，2026-12-22）
+
+> 方法：一隻 Lv 65 的實際角色（滅世、雙綠獠牙、致命抽取、契機、腰閥都已到位，沒有頭盔），用第六節同一組實戰設定跑 PoB，每次只改一項。
+
+| 調整 | 螺旋之弦 DPS | EHP | 代價／說明 |
+| --- | --- | --- | --- |
+| 目前 | 134,969 | 2,201 | 火焰抗性 -9%、閃電抗性 2%、冰冷抗性 75%（溢出至少 18%） |
+| 螺旋之弦 13 → 15 級 | 148,997 | 2,201 | 15 級需要角色等級 64、113 敏捷 |
+| 加第 5 個輔助 沉重投射物 II (Heavy Projectiles II) | 155,381 | 2,201 | 魔力消耗 61 → 75 |
+| 上面兩項一起 | 171,510 | 2,201 | — |
+| 天賦換成下面的練功期版 | 191,434 | 2,009 | 比現在少 2 點；EHP -9%（洗掉路線外的 `Mindful Awareness`） |
+| 胸甲 1 顆 高階冰川符文 (Greater Glacial Rune) 換成 高階沙漠符文 (Greater Desert Rune) | 134,969 | 2,293 | 火焰抗性 -9% → 9%，冰冷抗性仍是 75% |
+| 再加一頂頭盔（示意：+80 生命、+35% 火焰抗性、+35% 閃電抗性） | 134,969 | 3,156 | 頭盔欄目前是空的 |
+| **全部一起** | **243,146** | **2,798** | — |
+| 全部＋升 1 級補 敏捷演替 (Agile Succession) | 265,419 | 2,941 | 共 59 點 |
+
+**練功期天賦**（主樹 44＋武器組 I 12＋武器組 II 12）：
+- 主樹：靈巧雙手 (Nimble Hands)、審慎計畫 (Careful Planning)、駕馭元素 (Harness the Elements)、迴盪寒霜 (Echoing Frost)、迴盪雷電 (Echoing Thunder)、迴盪餘焰 (Echoing Flames)、自然之力 (Forces of Nature)。
+- 武器組 I（弓）：狂熱 (Frenetic)、砥礪之刃 (Honed Blade)、狂暴熊 (The Frenzied Bear)。
+- 武器組 II（雙綠獠牙）：反擊 (Reprisal)、回響招架 (Reverberating Parry)。
+- 洗掉（路線外，PoB 每點價值最低）：`Tenfold Attacks`、`Paralysed in Fear`、殺手本能 (Killer Instinct)、`Mindful Awareness`。
+- 致盲打擊 (Blinding Strike)、連續攻擊 (Concussive Attack) 要從主樹改成武器組 I 點數，狂熱 也一樣。
+- PoB 的點數算法：武器組點數只算點最多的那一組，另一組可以點同樣數量。⚠️待遊戲內驗證你目前實際有幾點武器組點數。
+
+**升級後的加點順序**（PoB 從第五節完整路線一個一個拿掉、每點損失最小的先拿掉，反過來就是加點順序；括號是該步點數）：
+1. 敏捷演替 (Agile Succession)（3）
+2. 攔路搶劫 (Stand and Deliver)（4）
+3. 激情 (Fervour)（9，+1 狂怒球，+24% DPS）
+4. 催化 (Catalysis)（1）
+5. 野貓 (The Wild Cat)（3）、野獸皮膚 (Beastial Skin)（4）
+6. 弱點針對 (Exploit)（武器組 I，3）
+7. 強化反應 (Enhanced Reflexes)（3）、迅捷飛狐 (The Quick Fox)（4）、恆久偏斜 (Enduring Deflection)（3）
+8. 持續承受 (Consistent Intake)（武器組 II，2）、惡性創傷 (Vile Wounds)（3）
+9. 敏銳本能 (Honed Instincts)（武器組 I，2）、連續攻擊（武器組 I，4）
+10. 受訓偏斜 (Trained Deflection)（5）、致盲打擊（武器組 I，3）、自然之噬 (Nature's Bite)（3）
+11. 珠寶插槽 ×2（5，有珠寶才點）、健壯旅人 (Hale Traveller)（3）
+
+注意：
+- **健壯旅人**：PoB 不算藥劑充能續航，所以排在最後。打王時致命抽取常斷檔，就提早點。
+- **致盲打擊**：它是昇華 偷取視覺 (Stolen Sight) 的致盲來源，PoB 不算偷取視覺。想保留這個效果，就先點 致盲打擊（武器組 I，3 點）。
+- **藥劑**：契機 不會被喝（見第七節），第 2 欄若放魔力藥劑，你就沒有能手動喝的生命藥劑。魔力夠用就換成生命藥劑。
+- **精魂**：PoB 顯示精魂超出 80，卡爾葛之痕 那一組佔 120；這組配法和 Vicevergil 相同。⚠️待遊戲內驗證昇華 目標：卡迪根的熔爐 選中的是哪個技能（選中的技能沒有保留）。
+- **技能等級**：無畏突刺 2 級、風切突刺 5 級、冰凍印記 7 級太低。PoB 的螺旋之弦 DPS 不受影響，但會影響這些技能本身的數值（見 PoE2DB 頁面）。
+- **戒指**：藍玉戒指的冰冷抗性是溢出的。換戒指時優先找火焰抗性、閃電抗性加攻擊附加物理傷害。

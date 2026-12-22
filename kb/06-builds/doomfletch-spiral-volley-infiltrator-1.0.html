@@ -250,6 +250,7 @@
         <li><strong>藥劑充能</strong>：致命抽取 佔 67% 傷害，每次攻擊吃 10% 生命藥劑充能，長時間打王約 12 秒後傷害會掉（見第七節）。</li>
         <li><strong>魔力</strong>：螺旋之弦每次 31–64 魔力、風切突刺 23–92 魔力。</li>
         <li><strong>能力值</strong>：螺旋之弦 19 級需要 147 敏捷（20 級 157）；新路線在 Vicevergil 裝備下為 150 敏捷。綠獠牙需要 11 力量、15 敏捷。</li>
+        <li><strong>等級</strong>：第五節點數以 Lv 96 計；Lv 100 時主樹大約多 4 點。</li>
         <li><strong>生存</strong>：參考角色 EHP 約 14k–65k；預算版靠閃避／偏斜和幽影分擔，比參考角色脆。</li>
       </ul>
     </section>
@@ -258,6 +259,56 @@
       <h2>十一、商人 Regex 與 CLI 查價</h2>
       <div class="copy-box"><strong>稀有裝</strong><code id="rx1">"攻擊附加|最大生命|移動速度|攻擊速度"</code><button class="copy-btn" data-copy="rx1">複製</button></div>
       <div class="copy-box"><code id="cli1">node tools/cli.mjs trade "致命抽取" --live</code><button class="copy-btn" data-copy="cli1">複製</button></div>
+    </section>
+    <section class="card">
+      <h2>十二、練功中的角色怎麼調整（Lv 65 實際角色 PoB 試算，2026-12-22）</h2>
+      <div class="tip-box">方法：一隻 Lv 65 的實際角色（滅世、雙綠獠牙、致命抽取、契機、腰閥都已到位，沒有頭盔），用第六節同一組實戰設定跑 PoB，每次只改一項。</div>
+      <table>
+        <thead><tr><th>調整</th><th>螺旋之弦 DPS</th><th>EHP</th><th>代價／說明</th></tr></thead>
+        <tbody>
+          <tr><td>目前</td><td>134,969</td><td>2,201</td><td>火焰抗性 -9%、閃電抗性 2%、冰冷抗性 75%（溢出至少 18%）</td></tr>
+          <tr><td>螺旋之弦 13 → 15 級</td><td>148,997</td><td>2,201</td><td>15 級需要角色等級 64、113 敏捷</td></tr>
+          <tr><td>加第 5 個輔助 沉重投射物 II (Heavy Projectiles II)</td><td>155,381</td><td>2,201</td><td>魔力消耗 61 → 75</td></tr>
+          <tr><td>上面兩項一起</td><td>171,510</td><td>2,201</td><td>—</td></tr>
+          <tr><td>天賦換成下面的練功期版</td><td>191,434</td><td>2,009</td><td>比現在少 2 點；EHP -9%（洗掉路線外的 <code>Mindful Awareness</code>）</td></tr>
+          <tr><td>胸甲 1 顆 高階冰川符文 (Greater Glacial Rune) 換成 高階沙漠符文 (Greater Desert Rune)</td><td>134,969</td><td>2,293</td><td>火焰抗性 -9% → 9%，冰冷抗性仍是 75%</td></tr>
+          <tr><td>再加一頂頭盔（示意：+80 生命、+35% 火焰抗性、+35% 閃電抗性）</td><td>134,969</td><td>3,156</td><td>頭盔欄目前是空的</td></tr>
+          <tr><td><strong>全部一起</strong></td><td><strong>243,146</strong></td><td><strong>2,798</strong></td><td>—</td></tr>
+          <tr><td>全部＋升 1 級補 敏捷演替 (Agile Succession)</td><td>265,419</td><td>2,941</td><td>共 59 點</td></tr>
+        </tbody>
+      </table>
+      <p><strong>練功期天賦</strong>（主樹 44＋武器組 I 12＋武器組 II 12）：</p>
+      <ul>
+        <li>主樹：靈巧雙手 (Nimble Hands)、審慎計畫 (Careful Planning)、駕馭元素 (Harness the Elements)、迴盪寒霜 (Echoing Frost)、迴盪雷電 (Echoing Thunder)、迴盪餘焰 (Echoing Flames)、自然之力 (Forces of Nature)。</li>
+        <li>武器組 I（弓）：狂熱 (Frenetic)、砥礪之刃 (Honed Blade)、狂暴熊 (The Frenzied Bear)。</li>
+        <li>武器組 II（雙綠獠牙）：反擊 (Reprisal)、回響招架 (Reverberating Parry)。</li>
+        <li>洗掉（路線外，PoB 每點價值最低）：<code>Tenfold Attacks</code>、<code>Paralysed in Fear</code>、殺手本能 (Killer Instinct)、<code>Mindful Awareness</code>。</li>
+        <li>致盲打擊 (Blinding Strike)、連續攻擊 (Concussive Attack) 要從主樹改成武器組 I 點數，狂熱 也一樣。</li>
+        <li>PoB 的點數算法：武器組點數只算點最多的那一組，另一組可以點同樣數量。⚠️待遊戲內驗證你目前實際有幾點武器組點數。</li>
+      </ul>
+      <p><strong>升級後的加點順序</strong>（PoB 從第五節完整路線一個一個拿掉、每點損失最小的先拿掉，反過來就是加點順序；括號是該步點數）：</p>
+      <ol>
+        <li>敏捷演替 (Agile Succession)（3）</li>
+        <li>攔路搶劫 (Stand and Deliver)（4）</li>
+        <li>激情 (Fervour)（9，+1 狂怒球，+24% DPS）</li>
+        <li>催化 (Catalysis)（1）</li>
+        <li>野貓 (The Wild Cat)（3）、野獸皮膚 (Beastial Skin)（4）</li>
+        <li>弱點針對 (Exploit)（武器組 I，3）</li>
+        <li>強化反應 (Enhanced Reflexes)（3）、迅捷飛狐 (The Quick Fox)（4）、恆久偏斜 (Enduring Deflection)（3）</li>
+        <li>持續承受 (Consistent Intake)（武器組 II，2）、惡性創傷 (Vile Wounds)（3）</li>
+        <li>敏銳本能 (Honed Instincts)（武器組 I，2）、連續攻擊（武器組 I，4）</li>
+        <li>受訓偏斜 (Trained Deflection)（5）、致盲打擊（武器組 I，3）、自然之噬 (Nature's Bite)（3）</li>
+        <li>珠寶插槽 ×2（5，有珠寶才點）、健壯旅人 (Hale Traveller)（3）</li>
+      </ol>
+      <p>注意：</p>
+      <ul>
+        <li><strong>健壯旅人</strong>：PoB 不算藥劑充能續航，所以排在最後。打王時致命抽取常斷檔，就提早點。</li>
+        <li><strong>致盲打擊</strong>：它是昇華 偷取視覺 (Stolen Sight) 的致盲來源，PoB 不算偷取視覺。想保留這個效果，就先點 致盲打擊（武器組 I，3 點）。</li>
+        <li><strong>藥劑</strong>：契機 不會被喝（見第七節），第 2 欄若放魔力藥劑，你就沒有能手動喝的生命藥劑。魔力夠用就換成生命藥劑。</li>
+        <li><strong>精魂</strong>：PoB 顯示精魂超出 80，卡爾葛之痕 那一組佔 120；這組配法和 Vicevergil 相同。⚠️待遊戲內驗證昇華 目標：卡迪根的熔爐 選中的是哪個技能（選中的技能沒有保留）。</li>
+        <li><strong>技能等級</strong>：無畏突刺 2 級、風切突刺 5 級、冰凍印記 7 級太低。PoB 的螺旋之弦 DPS 不受影響，但會影響這些技能本身的數值（見 PoE2DB 頁面）。</li>
+        <li><strong>戒指</strong>：藍玉戒指的冰冷抗性是溢出的。換戒指時優先找火焰抗性、閃電抗性加攻擊附加物理傷害。</li>
+      </ul>
     </section>
     <footer style="text-align:center;color:#9aa7b8;font-size:12.5px;">PoE2 1.0 Knowledge Base · Doomfletch Spiral Volley Infiltrator</footer>
   </div>
