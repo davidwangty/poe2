@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
+<defs>
+  <radialGradient id="bgGrad" cx="38%" cy="52%" r="65%">
+    <stop offset="0%" stop-color="#1a181f"/>
+    <stop offset="100%" stop-color="#0b0d11"/>
+  </radialGradient>
+  <clipPath id="mapClip"><rect x="0" y="78" width="995" height="882"/></clipPath>
+</defs>
+<rect width="1440" height="960" fill="url(#bgGrad)"/>
+<rect x="0" y="0" width="1440" height="78" fill="#12141a"/>
+<line x1="0" y1="78" x2="1440" y2="78" stroke="#2c3342" stroke-width="1.2"/>
+<text x="24" y="33" fill="#e2c27d" font-size="20" font-weight="700" font-family="Microsoft JhengHei, PingFang TC, sans-serif">祭祀 (Ritual) 機制小樹 — A 級不吃打寶裝・高價徵兆樂透</text>
+<text x="24" y="57" fill="#9aa7b8" font-size="13" font-family="Microsoft JhengHei, PingFang TC, sans-serif">核心目標：多一次重骰＋王后的祭祀 (+10 預兆)＋無名之儀（混沌數量之兆 30.5D / 光明之兆 12.89D）</text>
+<g clip-path="url(#mapClip)">
+<path d="M 783.1 592.4 L 874.9 548.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 201.2 288.5 L 320.1 229.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 820 494.8 L 866.3 387.6" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 820 494.8 L 685.5 546.6" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 247.3 475.9 L 226.8 380.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 735.7 441.7 L 728.6 344" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 309.9 447.1 L 309.9 380.5" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 219.8 592.4 L 120.1 548.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 157 380.9 L 201.2 288.5" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 589.2 430.2 L 589.4 345.2" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 590.3 517.5 L 589.2 430.2" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 685.5 546.6 L 783.1 592.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 685.5 546.6 L 735.7 441.7" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 318.6 546.6 L 247.3 475.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 318.6 546.6 L 181.8 494.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 318.6 546.6 L 219.8 592.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 318.6 546.6 L 309.9 447.1" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 181.8 494.8 L 157 380.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 502.1 808.6 L 395.2 655.9" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 502.1 808.6 L 395.2 655.9" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 395.2 655.9 L 318.6 546.6" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 395.2 655.9 L 318.6 546.6" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 502.1 808.6 L 502.1 714.8" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 502.1 808.6 L 502.1 714.8" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 502.1 714.8 L 501.5 640.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 502.1 714.8 L 501.5 640.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 501.5 640.7 L 432.7 601" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 501.5 640.7 L 432.7 601" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 432.7 601 L 413 517.1" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 432.7 601 L 413 517.1" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 501.5 640.7 L 570.3 601" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 501.5 640.7 L 570.3 601" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 570.3 601 L 590.3 517.5" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 570.3 601 L 590.3 517.5" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 590.3 517.5 L 654.6 453.3" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 590.3 517.5 L 654.6 453.3" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 654.6 453.3 L 654.6 386.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 654.6 453.3 L 654.6 386.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 502.1 808.6 L 609 655.9" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 502.1 808.6 L 609 655.9" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 609 655.9 L 685.5 546.6" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 609 655.9 L 685.5 546.6" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 501.5 640.7 L 501.5 545.6" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 501.5 640.7 L 501.5 545.6" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 501.5 545.6 L 501.5 451.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 501.5 545.6 L 501.5 451.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 413 517.1 L 413 429.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 413 517.1 L 413 429.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 413 429.7 L 413 344.4" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 413 429.7 L 413 344.4" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 685.5 546.6 L 802.5 397" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 685.5 546.6 L 802.5 397" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<path d="M 802.5 397 L 732.8 247.5" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 802.5 397 L 732.8 247.5" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+<circle cx="247.3" cy="475.9" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="181.8" cy="494.8" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="219.8" cy="592.4" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="309.9" cy="447.1" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="820" cy="494.8" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="783.1" cy="592.4" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="735.7" cy="441.7" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="226.8" cy="380.9" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="157" cy="380.9" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="120.1" cy="548.8" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="309.9" cy="380.5" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="866.3" cy="387.6" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="874.9" cy="548.8" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="728.6" cy="344" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="201.2" cy="288.5" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="589.2" cy="430.2" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="320.1" cy="229.4" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="589.4" cy="345.2" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="395.2" cy="655.9" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="502.1" cy="714.8" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="432.7" cy="601" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="570.3" cy="601" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<polygon points="590.3,506 601.8,517.5 590.3,529 578.8,517.5" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="654.6" cy="453.3" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="609" cy="655.9" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="501.5" cy="545.6" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="413" cy="429.7" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="802.5" cy="397" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
+<circle cx="502.1" cy="808.6" r="18" fill="rgba(226,194,125,0.22)"/>
+<circle cx="502.1" cy="808.6" r="13.5" fill="#2a2112" stroke="#e2c27d" stroke-width="2.5"/>
+<text x="502.1" y="813.1" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700" font-family="Microsoft JhengHei, sans-serif">起</text>
+<circle cx="318.6" cy="546.6" r="18.5" fill="#c084fc40"/>
+<circle cx="318.6" cy="546.6" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="318.6" y="551.1" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">1</text>
+<rect x="291.6" y="516.1" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="318.6" y="527.1" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">誘人提案</text>
+<circle cx="501.5" cy="640.7" r="18.5" fill="#c084fc40"/>
+<circle cx="501.5" cy="640.7" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="501.5" y="645.2" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">2</text>
+<rect x="474.5" y="610.2" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="501.5" y="621.2" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">生於影中</text>
+<circle cx="413" cy="517.1" r="18.5" fill="#c084fc40"/>
+<circle cx="413" cy="517.1" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="413" y="521.6" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">3</text>
+<rect x="386.0" y="486.6" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="413" y="497.6" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">來自迷霧</text>
+<circle cx="654.6" cy="386.7" r="18.5" fill="#c084fc40"/>
+<circle cx="654.6" cy="386.7" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="654.6" y="391.2" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">4</text>
+<rect x="627.6" y="356.2" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="654.6" y="367.2" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">神祕儀式</text>
+<circle cx="685.5" cy="546.6" r="18.5" fill="#c084fc40"/>
+<circle cx="685.5" cy="546.6" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="685.5" y="551.1" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">5</text>
+<rect x="653.0" y="516.1" width="65" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="685.5" y="527.1" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">皇家什一稅</text>
+<circle cx="501.5" cy="451.7" r="18.5" fill="#c084fc40"/>
+<circle cx="501.5" cy="451.7" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="501.5" y="456.2" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">6</text>
+<rect x="463.5" y="421.2" width="76" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="501.5" y="432.2" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">喚出隱匿之物</text>
+<circle cx="413" cy="344.4" r="20.5" fill="#c084fc40"/>
+<polygon points="413,328.9 428.5,344.4 413,359.9 397.5,344.4" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="413" y="348.9" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">7</text>
+<rect x="369.5" y="311.9" width="87" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="413" y="322.9" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">重振活力的獻祭</text>
+<circle cx="732.8" cy="247.5" r="18.5" fill="#c084fc40"/>
+<circle cx="732.8" cy="247.5" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
+<text x="732.8" y="252" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">8</text>
+<rect x="705.8" y="217.0" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="732.8" y="228" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">無名時刻</text>
+</g>
+<rect x="995" y="78" width="445" height="882" fill="#11141c"/>
+<line x1="995" y1="78" x2="995" y2="960" stroke="#2c3342" stroke-width="1.4"/>
+<text x="1013" y="106" fill="#e2c27d" font-size="15" font-weight="700" font-family="Microsoft JhengHei, sans-serif">推薦優先點法順序（已標路線 18 點 / 本樹共 36 點）</text>
+<line x1="1013" y1="116" x2="1422" y2="116" stroke="#262e3d" stroke-width="1"/>
+<circle cx="1024" cy="138" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="142" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">1</text>
+<text x="1042" y="137" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">誘人提案 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Tempting Offers)</tspan></text>
+<text x="1042" y="152" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 祭祀神壇可額外重骰恩惠之物 1 次（必點核心）</text>
+<circle cx="1024" cy="182" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="186" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">2</text>
+<text x="1042" y="181" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">生於影中 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Reborn in Shadow)</tspan></text>
+<text x="1042" y="196" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">+40% 復活魔法/稀有怪（大幅拉高每張圖貢禮總量）</text>
+<circle cx="1024" cy="226" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="230" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">3</text>
+<text x="1042" y="225" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">來自迷霧 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(From the Mists)</tspan></text>
+<text x="1042" y="240" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">祭祀額外荒林怪物群（再疊貢禮）</text>
+<circle cx="1024" cy="270" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="274" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">4</text>
+<text x="1042" y="269" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">神祕儀式 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Mysterious Rites)</tspan></text>
+<text x="1042" y="284" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 8% 王后的祭祀：第一組恩惠直接給 10 個額外預兆！</text>
+<circle cx="1024" cy="314" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="318" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">5</text>
+<text x="1042" y="313" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">皇家什一稅 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Royal Tithe)</tspan></text>
+<text x="1042" y="328" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">+15% 覲見國王進度（加快開王與無名之儀）</text>
+<circle cx="1024" cy="358" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="362" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">6</text>
+<text x="1042" y="357" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">喚出隱匿之物 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Bring Forth the Unseen)</tspan></text>
+<text x="1042" y="372" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">15% 神壇建在召喚法陣上，額外生頭目給海量貢禮</text>
+<circle cx="1024" cy="402" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="406" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">7</text>
+<text x="1042" y="401" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">重振活力的獻祭 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Invigorated Sacrifices) [多選一]</tspan></text>
+<text x="1042" y="416" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">調整祭祀難度與獎勵倍率 [多選一]</text>
+<circle cx="1024" cy="446" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
+<text x="1024" y="450" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">8</text>
+<text x="1042" y="445" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">無名時刻 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Hour of the Nameless)</tspan></text>
+<text x="1042" y="460" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">無名之儀有機會直接出高價追夢傳奇</text>
+<text x="1013" y="948" fill="#64748b" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">座標與雙語名稱 100% 來自 PoE2 1.0 官方輿圖天賦樹資料（菱形 = 關鍵天賦 / 圓形 = 顯著天賦）</text>
+</svg>

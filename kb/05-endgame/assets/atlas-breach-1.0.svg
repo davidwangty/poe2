@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
+<defs>
+  <radialGradient id="bgGrad" cx="38%" cy="52%" r="65%">
+    <stop offset="0%" stop-color="#1a181f"/>
+    <stop offset="100%" stop-color="#0b0d11"/>
+  </radialGradient>
+  <clipPath id="mapClip"><rect x="0" y="78" width="995" height="882"/></clipPath>
+</defs>
+<rect width="1440" height="960" fill="url(#bgGrad)"/>
+<rect x="0" y="0" width="1440" height="78" fill="#12141a"/>
+<line x1="0" y1="78" x2="1440" y2="78" stroke="#2c3342" stroke-width="1.2"/>
+<text x="24" y="33" fill="#e2c27d" font-size="20" font-weight="700" font-family="Microsoft JhengHei, PingFang TC, sans-serif">裂痕 (Breach) 機制小樹 — A 級高速清圖＋催化劑與海量金幣</text>
+<text x="24" y="57" fill="#9aa7b8" font-size="13" font-family="Microsoft JhengHei, PingFang TC, sans-serif">核心目標：胎贈升階＋裂痕延時 10 秒＋弗倫族裔輔助（避開會打斷節奏的「反應性巢種」）</text>
+<g clip-path="url(#mapClip)">
+<path d="M 452.9 276.6 L 483.5 175.6" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 492.6 492.9 L 523.2 358.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 271.5 669 L 180.2 640.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 706.8 664.2 L 750.2 560.3" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 728.3 387.7 L 697.2 229.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 435.1 457.1 L 405.6 351.1" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 756.5 755.3 L 706.8 664.2" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 523.2 358.8 L 452.9 276.6" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 180.2 640.9 L 132.5 565" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 605.2 591.5 L 728.3 387.7" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 282.2 348.1 L 334.9 228.3" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 486.5 601.7 L 435.1 457.1" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 486.5 601.7 L 492.6 492.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 305.7 461.9 L 282.2 348.1" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 292.1 803.5" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 292.1 803.5" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 292.1 803.5 L 271.5 669" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 292.1 803.5 L 271.5 669" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 271.5 669 L 248.7 573.1" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 271.5 669 L 248.7 573.1" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 248.7 573.1 L 182.5 478.3" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 248.7 573.1 L 182.5 478.3" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 271.5 669 L 335.1 559.6" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 271.5 669 L 335.1 559.6" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 335.1 559.6 L 305.7 461.9" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 335.1 559.6 L 305.7 461.9" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 182.5 478.3 L 167.9 376.4" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 182.5 478.3 L 167.9 376.4" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 167.9 376.4 L 211.6 274.8" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 167.9 376.4 L 211.6 274.8" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 437.7 726.7" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 437.7 726.7" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 437.7 726.7 L 486.5 601.7" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 437.7 726.7 L 486.5 601.7" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 618.9 716.9" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 618.9 716.9" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 618.9 716.9 L 605.2 591.5" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 618.9 716.9 L 605.2 591.5" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 605.2 591.5 L 584.4 469.4" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 605.2 591.5 L 584.4 469.4" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 584.4 469.4 L 633.1 361.5" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 584.4 469.4 L 633.1 361.5" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 625.1 832.1" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 466.8 862.4 L 625.1 832.1" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 625.1 832.1 L 756.5 755.3" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 625.1 832.1 L 756.5 755.3" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 756.5 755.3 L 862.5 596" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 756.5 755.3 L 862.5 596" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<path d="M 862.5 596 L 857.6 461.4" fill="none" stroke="#fb923c40" stroke-width="9" stroke-linecap="round"/>
+<path d="M 862.5 596 L 857.6 461.4" fill="none" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="728.3" cy="387.7" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="180.2" cy="640.9" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="435.1" cy="457.1" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="492.6" cy="492.9" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="706.8" cy="664.2" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="697.2" cy="229.9" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="132.5" cy="565" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="405.6" cy="351.1" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="523.2" cy="358.8" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="750.2" cy="560.3" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="282.2" cy="348.1" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="452.9" cy="276.6" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<polygon points="334.9,217.8 345.4,228.3 334.9,238.8 324.4,228.3" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<polygon points="483.5,165.1 494,175.6 483.5,186.1 473,175.6" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="292.1" cy="803.5" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="248.7" cy="573.1" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="335.1" cy="559.6" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="167.9" cy="376.4" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="437.7" cy="726.7" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="618.9" cy="716.9" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="584.4" cy="469.4" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="625.1" cy="832.1" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="756.5" cy="755.3" r="9.5" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="862.5" cy="596" r="6" fill="#1b1712" stroke="#fb923c" stroke-width="2"/>
+<circle cx="466.8" cy="862.4" r="18" fill="rgba(226,194,125,0.22)"/>
+<circle cx="466.8" cy="862.4" r="13.5" fill="#2a2112" stroke="#e2c27d" stroke-width="2.5"/>
+<text x="466.8" y="866.9" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700" font-family="Microsoft JhengHei, sans-serif">起</text>
+<circle cx="271.5" cy="669" r="20.5" fill="#fb923c40"/>
+<polygon points="271.5,653.5 287,669 271.5,684.5 256,669" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="271.5" y="673.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">1</text>
+<rect x="244.5" y="636.5" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="271.5" y="647.5" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">育種計畫</text>
+<circle cx="182.5" cy="478.3" r="18.5" fill="#fb923c40"/>
+<circle cx="182.5" cy="478.3" r="13.5" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="182.5" y="482.8" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">2</text>
+<rect x="155.5" y="447.8" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="182.5" y="458.8" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">風險時刻</text>
+<circle cx="305.7" cy="461.9" r="18.5" fill="#fb923c40"/>
+<circle cx="305.7" cy="461.9" r="13.5" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="305.7" y="466.4" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">3</text>
+<rect x="278.7" y="431.4" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="305.7" y="442.4" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">現實之殤</text>
+<circle cx="211.6" cy="274.8" r="20.5" fill="#fb923c40"/>
+<polygon points="211.6,259.3 227.1,274.8 211.6,290.3 196.1,274.8" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="211.6" y="279.3" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">4</text>
+<rect x="184.6" y="242.3" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="211.6" y="253.3" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">鎖鏈塑形</text>
+<circle cx="486.5" cy="601.7" r="18.5" fill="#fb923c40"/>
+<circle cx="486.5" cy="601.7" r="13.5" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="486.5" y="606.2" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">5</text>
+<rect x="459.5" y="571.2" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="486.5" y="582.2" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">腫脹巢穴</text>
+<circle cx="605.2" cy="591.5" r="18.5" fill="#fb923c40"/>
+<circle cx="605.2" cy="591.5" r="13.5" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="605.2" y="596" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">6</text>
+<rect x="578.2" y="561.0" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="605.2" y="572" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">瘋狂入侵</text>
+<circle cx="633.1" cy="361.5" r="18.5" fill="#fb923c40"/>
+<circle cx="633.1" cy="361.5" r="13.5" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="633.1" y="366" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">7</text>
+<rect x="606.1" y="331.0" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="633.1" y="342" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">枷鎖研習</text>
+<circle cx="857.6" cy="461.4" r="18.5" fill="#fb923c40"/>
+<circle cx="857.6" cy="461.4" r="13.5" fill="#1b1712" stroke="#fb923c" stroke-width="2.4"/>
+<text x="857.6" y="465.9" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">8</text>
+<rect x="830.6" y="430.9" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="857.6" y="441.9" text-anchor="middle" fill="#fb923c" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">增長財富</text>
+</g>
+<rect x="995" y="78" width="445" height="882" fill="#11141c"/>
+<line x1="995" y1="78" x2="995" y2="960" stroke="#2c3342" stroke-width="1.4"/>
+<text x="1013" y="106" fill="#e2c27d" font-size="15" font-weight="700" font-family="Microsoft JhengHei, sans-serif">推薦優先點法順序（已標路線 18 點 / 本樹共 32 點）</text>
+<line x1="1013" y1="116" x2="1422" y2="116" stroke="#262e3d" stroke-width="1"/>
+<circle cx="1024" cy="138" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="142" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">1</text>
+<text x="1042" y="137" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">育種計畫 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Breeding Program) [多選一]</tspan></text>
+<text x="1042" y="152" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">指定胎贈機率 +100% [多選一]</text>
+<circle cx="1024" cy="182" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="186" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">2</text>
+<text x="1042" y="181" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">風險時刻 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Moment of Risk)</tspan></text>
+<text x="1042" y="196" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 每條詞綴 5% 胎贈升階 ＋ 不穩定裂痕多 2 隻稀有怪</text>
+<circle cx="1024" cy="226" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="230" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">3</text>
+<text x="1042" y="225" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">現實之殤 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Reality Wound)</tspan></text>
+<text x="1042" y="240" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 不穩定裂痕延遲 10 秒崩塌（清怪吃滿獎勵）</text>
+<circle cx="1024" cy="270" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="274" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">4</text>
+<text x="1042" y="269" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">鎖鏈塑形 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Shape the Chains) [多選一]</tspan></text>
+<text x="1042" y="284" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">選擇裂痕怪物強化加成 [多選一]</text>
+<circle cx="1024" cy="314" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="318" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">5</text>
+<text x="1042" y="313" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">腫脹巢穴 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Swelling Hives)</tspan></text>
+<text x="1042" y="328" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">裂痕巢穴多 1 波巢裔怪（催化劑與金幣暴增）</text>
+<circle cx="1024" cy="358" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="362" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">6</text>
+<text x="1042" y="357" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">瘋狂入侵 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Frantic Invasion)</tspan></text>
+<text x="1042" y="372" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">+100% 不穩定裂痕出現烈許統領・弗倫機率</text>
+<circle cx="1024" cy="402" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="406" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">7</text>
+<text x="1042" y="401" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">枷鎖研習 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Study the Chains)</tspan></text>
+<text x="1042" y="416" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ +50% 弗倫掉落族裔輔助機率</text>
+<circle cx="1024" cy="446" r="10.5" fill="#1b1712" stroke="#fb923c" stroke-width="1.8"/>
+<text x="1024" y="450" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">8</text>
+<text x="1042" y="445" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">增長財富 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Growing Wealth)</tspan></text>
+<text x="1042" y="460" fill="#fb923c" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">創生之樹通貨母胎 +5 額外天賦點</text>
+<text x="1013" y="948" fill="#64748b" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">座標與雙語名稱 100% 來自 PoE2 1.0 官方輿圖天賦樹資料（菱形 = 關鍵天賦 / 圓形 = 顯著天賦）</text>
+</svg>

@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
+<defs>
+  <radialGradient id="bgGrad" cx="38%" cy="52%" r="65%">
+    <stop offset="0%" stop-color="#1a181f"/>
+    <stop offset="100%" stop-color="#0b0d11"/>
+  </radialGradient>
+  <clipPath id="mapClip"><rect x="0" y="78" width="995" height="882"/></clipPath>
+</defs>
+<rect width="1440" height="960" fill="url(#bgGrad)"/>
+<rect x="0" y="0" width="1440" height="78" fill="#12141a"/>
+<line x1="0" y1="78" x2="1440" y2="78" stroke="#2c3342" stroke-width="1.2"/>
+<text x="24" y="33" fill="#e2c27d" font-size="20" font-weight="700" font-family="Microsoft JhengHei, PingFang TC, sans-serif">深淵 (Abyss) 機制小樹 — S 級最穩高收益推薦點法</text>
+<text x="24" y="57" fill="#9aa7b8" font-size="13" font-family="Microsoft JhengHei, PingFang TC, sans-serif">核心目標：堆滿坑洞數＋深淵稀有怪詞綴＋遠古褻瀆通貨（特克羅德的邪眼 20.7D / 古老顎骨 3.94D）</text>
+<g clip-path="url(#mapClip)">
+<path d="M 497.8 412.5 L 497.8 316.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 801.4 391 L 708.8 298.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 801.4 481.4 L 801.4 391" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 213.9 405.9 L 320.9 298.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 801.4 594.4 L 801.4 481.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 120.1 405.9 L 213.9 405.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 874.9 667.9 L 801.4 594.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 497.6 853 L 593.7 853" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 497.6 853 L 593.7 853" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 593.7 853 L 689.7 853" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 593.7 853 L 689.7 853" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 689.7 853 L 782.3 760.5" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 689.7 853 L 782.3 760.5" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 782.3 760.5 L 874.9 667.9" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 782.3 760.5 L 874.9 667.9" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 497.6 853 L 497.8 711.8" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 497.6 853 L 497.8 711.8" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 497.8 711.8 A 149.7 149.7 0 0 0 603.7 668" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 497.8 711.8 A 149.7 149.7 0 0 0 603.7 668" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 603.7 668 A 149.7 149.7 0 0 0 647.5 562.2" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 603.7 668 A 149.7 149.7 0 0 0 647.5 562.2" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 647.5 562.2 A 149.7 149.7 0 0 0 603.7 456.3" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 647.5 562.2 A 149.7 149.7 0 0 0 603.7 456.3" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 603.7 456.3 A 149.7 149.7 0 0 0 497.8 412.5" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 603.7 456.3 A 149.7 149.7 0 0 0 497.8 412.5" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 497.8 412.5 A 149.7 149.7 0 0 0 392 456.3" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 497.8 412.5 A 149.7 149.7 0 0 0 392 456.3" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 392 456.3 A 149.7 149.7 0 0 0 348.2 562.2" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 392 456.3 A 149.7 149.7 0 0 0 348.2 562.2" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 348.2 562.2 A 149.7 149.7 0 0 0 392 668" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 348.2 562.2 A 149.7 149.7 0 0 0 392 668" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 603.7 456.3 L 549 511" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 603.7 456.3 L 549 511" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 549 511 L 497.8 562.2" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 549 511 L 497.8 562.2" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 497.6 853 L 401.5 853" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 497.6 853 L 401.5 853" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 401.5 853 L 304.8 852.1" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 401.5 853 L 304.8 852.1" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 304.8 852.1 L 212.7 760.3" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 304.8 852.1 L 212.7 760.3" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 212.7 760.3 L 120.1 667.7" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 212.7 760.3 L 120.1 667.7" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 120.1 667.7 L 120.1 536.8" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 120.1 667.7 L 120.1 536.8" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 120.1 536.8 L 120.1 405.9" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 120.1 536.8 L 120.1 405.9" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 120.1 405.9 L 212.7 313.3" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 120.1 405.9 L 212.7 313.3" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 212.7 313.3 L 341 185" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 212.7 313.3 L 341 185" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 341 185 L 446 185" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 341 185 L 446 185" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 446 185 L 551 185" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 446 185 L 551 185" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 874.9 667.9 L 874.9 537" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 874.9 667.9 L 874.9 537" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 874.9 537 L 874.9 370.1" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 874.9 537 L 874.9 370.1" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 874.9 370.1 L 782.3 277.5" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 874.9 370.1 L 782.3 277.5" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<path d="M 782.3 277.5 L 689.7 185" fill="none" stroke="#4ade8040" stroke-width="9" stroke-linecap="round"/>
+<path d="M 782.3 277.5 L 689.7 185" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+<circle cx="801.4" cy="594.4" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<polygon points="497.8,306.3 508.3,316.8 497.8,327.3 487.3,316.8" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="801.4" cy="481.4" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="801.4" cy="391" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="213.9" cy="405.9" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
+<circle cx="708.8" cy="298.4" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="320.9" cy="298.4" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
+<circle cx="593.7" cy="853" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="782.3" cy="760.5" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="497.8" cy="711.8" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="603.7" cy="668" r="9.5" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="647.5" cy="562.2" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="497.8" cy="412.5" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="348.2" cy="562.2" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="549" cy="511" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="401.5" cy="853" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="304.8" cy="852.1" r="9.5" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="212.7" cy="760.3" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<polygon points="120.1,656.2 131.6,667.7 120.1,679.2 108.6,667.7" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="120.1" cy="536.8" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="212.7" cy="313.3" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="446" cy="185" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="874.9" cy="537" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="874.9" cy="370.1" r="9.5" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="782.3" cy="277.5" r="6" fill="#1b1712" stroke="#4ade80" stroke-width="2"/>
+<circle cx="497.6" cy="853" r="18" fill="rgba(226,194,125,0.22)"/>
+<circle cx="497.6" cy="853" r="13.5" fill="#2a2112" stroke="#e2c27d" stroke-width="2.5"/>
+<text x="497.6" y="857.5" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700" font-family="Microsoft JhengHei, sans-serif">起</text>
+<circle cx="689.7" cy="853" r="18.5" fill="#4ade8040"/>
+<circle cx="689.7" cy="853" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="689.7" y="857.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">1</text>
+<rect x="662.7" y="822.5" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="689.7" y="833.5" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">來自地底</text>
+<circle cx="874.9" cy="667.9" r="18.5" fill="#4ade8040"/>
+<circle cx="874.9" cy="667.9" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="874.9" y="672.4" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">2</text>
+<rect x="847.9" y="637.4" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="874.9" y="648.4" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">黑暗深淵</text>
+<circle cx="392" cy="668" r="18.5" fill="#4ade8040"/>
+<circle cx="392" cy="668" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="392" y="672.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">3</text>
+<rect x="365.0" y="637.5" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="392" y="648.5" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">接近地表</text>
+<circle cx="497.8" cy="562.2" r="20.5" fill="#4ade8040"/>
+<polygon points="497.8,546.7 513.3,562.2 497.8,577.7 482.3,562.2" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="497.8" y="566.7" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">4</text>
+<rect x="470.8" y="529.7" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="497.8" y="540.7" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">卑劣珍寶</text>
+<circle cx="603.7" cy="456.3" r="18.5" fill="#4ade8040"/>
+<circle cx="603.7" cy="456.3" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="603.7" y="460.8" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">5</text>
+<rect x="576.7" y="425.8" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="603.7" y="436.8" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">腐敗枯骨</text>
+<circle cx="392" cy="456.3" r="18.5" fill="#4ade8040"/>
+<circle cx="392" cy="456.3" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="392" y="460.8" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">6</text>
+<rect x="365.0" y="425.8" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="392" y="436.8" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">深淵之怒</text>
+<circle cx="120.1" cy="405.9" r="18.5" fill="#4ade8040"/>
+<circle cx="120.1" cy="405.9" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="120.1" y="410.4" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">7</text>
+<rect x="93.1" y="375.4" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="120.1" y="386.4" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">蔓延裂縫</text>
+<circle cx="341" cy="185" r="18.5" fill="#4ade8040"/>
+<circle cx="341" cy="185" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="341" y="189.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">8</text>
+<rect x="314.0" y="154.5" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="341" y="165.5" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">邪穢影響</text>
+<circle cx="551" cy="185" r="18.5" fill="#4ade8040"/>
+<circle cx="551" cy="185" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="551" y="189.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">9</text>
+<rect x="524.0" y="154.5" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="551" y="165.5" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">邪惡軍備</text>
+<circle cx="689.7" cy="185" r="18.5" fill="#4ade8040"/>
+<circle cx="689.7" cy="185" r="13.5" fill="#1b1712" stroke="#4ade80" stroke-width="2.4"/>
+<text x="689.7" y="189.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">10</text>
+<rect x="662.7" y="154.5" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
+<text x="689.7" y="165.5" text-anchor="middle" fill="#4ade80" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">根源祝福</text>
+</g>
+<rect x="995" y="78" width="445" height="882" fill="#11141c"/>
+<line x1="995" y1="78" x2="995" y2="960" stroke="#2c3342" stroke-width="1.4"/>
+<text x="1013" y="106" fill="#e2c27d" font-size="15" font-weight="700" font-family="Microsoft JhengHei, sans-serif">推薦優先點法順序（已標路線 28 點 / 本樹共 35 點）</text>
+<line x1="1013" y1="116" x2="1422" y2="116" stroke="#262e3d" stroke-width="1"/>
+<circle cx="1024" cy="138" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="142" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">1</text>
+<text x="1042" y="137" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">來自地底 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(From Below)</tspan></text>
+<text x="1042" y="152" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">深淵含有額外 1 個坑洞（必點起手）</text>
+<circle cx="1024" cy="182" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="186" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">2</text>
+<text x="1042" y="181" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">黑暗深淵 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Dark Depths)</tspan></text>
+<text x="1042" y="196" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">30%/20%/10% 機率再多 2–4 個坑洞（怪海暴增）</text>
+<circle cx="1024" cy="226" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="230" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">3</text>
+<text x="1042" y="225" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">接近地表 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Close to the Surface)</tspan></text>
+<text x="1042" y="240" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">換界石詞綴套用至無盡深淵 · 碑牌 +25% 巫妖/深淵詞綴</text>
+<circle cx="1024" cy="270" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="274" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">4</text>
+<text x="1042" y="269" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">卑劣珍寶 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Vile Treasures) [多選一]</tspan></text>
+<text x="1042" y="284" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 增加 50% 找到深淵物品（邪眼／骨頭）機率</text>
+<circle cx="1024" cy="314" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="318" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">5</text>
+<text x="1042" y="313" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">腐敗枯骨 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Rotting Bones)</tspan></text>
+<text x="1042" y="328" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 增加 25% 找到遠古褻瀆通貨機率（顎骨/鎖骨 2–4D）</text>
+<circle cx="1024" cy="358" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="362" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">6</text>
+<text x="1042" y="357" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">深淵之怒 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Abyssal Ire)</tspan></text>
+<text x="1042" y="372" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">Lv 78+ 無盡深淵 25% 含頭目 · 王房旁出烏拉曼坑洞</text>
+<circle cx="1024" cy="402" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="406" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">7</text>
+<text x="1042" y="401" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">蔓延裂縫 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Sprawling Rupture)</tspan></text>
+<text x="1042" y="416" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">增加 25% 深淵生成的怪物數量</text>
+<circle cx="1024" cy="446" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="450" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">8</text>
+<text x="1042" y="445" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">邪穢影響 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Unholy Influence)</tspan></text>
+<text x="1042" y="460" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ +100% 深淵詞綴與巫妖詞綴機率（掉寶核心）</text>
+<circle cx="1024" cy="490" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="494" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">9</text>
+<text x="1042" y="489" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">邪惡軍備 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Armaments of Evil)</tspan></text>
+<text x="1042" y="504" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">深淵掉落 T5 稀有裝必帶一條褻瀆詞綴</text>
+<circle cx="1024" cy="534" r="10.5" fill="#1b1712" stroke="#4ade80" stroke-width="1.8"/>
+<text x="1024" y="538" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">10</text>
+<text x="1042" y="533" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">根源祝福 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Blessing of the Source)</tspan></text>
+<text x="1042" y="548" fill="#4ade80" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">水井之心珠寶 5% 機率多 1 條褻瀆詞綴</text>
+<text x="1013" y="948" fill="#64748b" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">座標與雙語名稱 100% 來自 PoE2 1.0 官方輿圖天賦樹資料（菱形 = 關鍵天賦 / 圓形 = 顯著天賦）</text>
+</svg>
