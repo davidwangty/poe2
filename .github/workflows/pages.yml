@@ -6,6 +6,7 @@ on:
     paths:
       - "index.html"
       - ".nojekyll"
+      - "kb/05-endgame/**"
       - "kb/06-builds/**"
       - "kb/07-economy/*.html"
       - "filters/*.filter"
@@ -36,9 +37,11 @@ jobs:
 
       - name: Assemble slim static site (_site)
         run: |
-          mkdir -p _site/kb/06-builds/assets _site/kb/07-economy _site/filters
+          mkdir -p _site/kb/05-endgame/assets _site/kb/06-builds/assets _site/kb/07-economy _site/filters
           cp index.html _site/
           touch _site/.nojekyll
+          cp kb/05-endgame/*.html _site/kb/05-endgame/ 2>/dev/null || true
+          cp kb/05-endgame/assets/*.svg _site/kb/05-endgame/assets/ 2>/dev/null || true
           cp kb/06-builds/*.html _site/kb/06-builds/
           cp kb/07-economy/*.html _site/kb/07-economy/ 2>/dev/null || true
           cp kb/06-builds/assets/*.svg _site/kb/06-builds/assets/
