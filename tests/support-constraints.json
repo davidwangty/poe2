@@ -104,6 +104,42 @@
       },
       "requiresContext": "移動",
       "reason": "打帶跑 (Hit and Run)：40% 更多技能速度，但被輔助技能只能在你移動一段距離後才能再次使用，同一行必須寫明。"
+    },
+    {
+      "id": "spirit-cost-clarity-ii",
+      "support": {
+        "zh": "清晰 II",
+        "en": "Clarity II"
+      },
+      "requiresContext": "精魂|保留|Spirit",
+      "reason": "清晰 II (Clarity II)：持續增益輔助，額外保留 20 精魂（PoE2DB）。插在哪個技能上都要寫出精魂成本，或說明該技能沒有保留。"
+    },
+    {
+      "id": "spirit-cost-vitality-ii",
+      "support": {
+        "zh": "活力 II",
+        "en": "Vitality II"
+      },
+      "requiresContext": "精魂|保留|Spirit",
+      "reason": "活力 II (Vitality II)：持續增益輔助，額外保留 40 精魂（PoE2DB）。插在哪個技能上都要寫出精魂成本，或說明該技能沒有保留。"
+    },
+    {
+      "id": "spirit-cost-cannibalism-ii",
+      "support": {
+        "zh": "食人 II",
+        "en": "Cannibalism II"
+      },
+      "requiresContext": "精魂|保留|Spirit",
+      "reason": "食人 II (Cannibalism II)：持續增益輔助，額外保留 30 精魂（PoE2DB）。插在哪個技能上都要寫出精魂成本，或說明該技能沒有保留。"
+    },
+    {
+      "id": "spirit-cost-herbalism-ii",
+      "support": {
+        "zh": "藥草學 II",
+        "en": "Herbalism II"
+      },
+      "requiresContext": "精魂|保留|Spirit",
+      "reason": "藥草學 II (Herbalism II)：持續增益輔助，額外保留 30 精魂（PoE2DB）。插在哪個技能上都要寫出精魂成本，或說明該技能沒有保留。"
     }
   ],
   "skillFacts": [
