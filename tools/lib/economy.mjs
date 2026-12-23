@@ -8,6 +8,15 @@ export const ECON_TYPES = ['Currency', 'Fragments', 'Runes', 'Essences', 'Omens'
 
 const fmt = (v) => (v == null ? '' : v >= 100 ? v.toFixed(0) : v >= 1 ? v.toFixed(2) : v.toPrecision(3));
 
+// poe.ninja quotes every price in `core.primary` and that currency changes during a league (exalted at launch, divine later).
+// `core.rates[x]` = how many x one unit of the primary currency buys, so price-in-x = value * unitRates(s)[x].
+export function unitRates(s) {
+  const of = (id) => (s.primary === id ? 1 : s.rates?.[id] ?? null);
+  const [ex, div, chaos] = ['exalted', 'divine', 'chaos'].map(of);
+  if (ex == null) throw new Error(`economy snapshot has no exalted rate (primary=${s.primary}, rates=${JSON.stringify(s.rates)}); prices would be mislabelled`);
+  return { ex, div, chaos };
+}
+
 export async function syncEconomy(league = loadConfig().league) {
   const slug = slugLeague(league);
   const all = {};
@@ -36,10 +45,11 @@ export async function syncEconomy(league = loadConfig().league) {
 }
 
 function writeEconomyMd(s) {
-  const divInEx = s.rates?.divine ? 1 / s.rates.divine : null;
-  const chaosInEx = s.rates?.chaos ? 1 / s.rates.chaos : null;
+  const u = unitRates(s);
+  const divInEx = u.div ? u.ex / u.div : null;
+  const chaosInEx = u.chaos ? u.ex / u.chaos : null;
   let md = `# 經濟行情 Economy — ${s.league}\n\n> 自動產生 by \`npm run economy\` · 資料來源 poe.ninja (Currency Exchange) · 更新時間 ${s.fetchedAt}\n\n`;
-  md += `**基準貨幣 Base:** 崇高石 Exalted Orb (ex)\n\n`;
+  md += `**顯示單位:** 崇高石 Exalted Orb (ex) 與神聖石 Divine Orb (div)。poe.ninja 目前的報價單位是 \`${s.primary}\`，已換算。\n\n`;
   if (divInEx) md += `- 1 神聖石 Divine Orb ≈ **${fmt(divInEx)} ex**\n`;
   if (chaosInEx) md += `- 1 混沌石 Chaos Orb ≈ **${fmt(chaosInEx)} ex**\n`;
   md += `\n`;
@@ -47,7 +57,7 @@ function writeEconomyMd(s) {
     if (!rows.length) continue;
     md += `## ${type}\n\n`;
     md += mdTable(['繁中', 'English', '價值 (ex)', '價值 (div)', '7日變化 %', '成交量 (ex)'],
-      rows.slice(0, 40).map((r) => [r.zh ?? '', r.en, fmt(r.value), divInEx ? fmt(r.value / divInEx) : '', r.change7d == null ? '' : r.change7d.toFixed(1), fmt(r.volume)]));
+      rows.slice(0, 40).map((r) => [r.zh ?? '', r.en, fmt(r.value == null ? null : r.value * u.ex), u.div ? fmt(r.value == null ? null : r.value * u.div) : '', r.change7d == null ? '' : r.change7d.toFixed(1), fmt(r.volume == null ? null : r.volume * u.ex)]));
     md += `\n\n`;
   }
   writeText(path.join(KB, '07-economy', `prices-${slugLeague(s.league)}.md`), md);
@@ -56,12 +66,12 @@ function writeEconomyMd(s) {
 export function priceLookup(q, league = loadConfig().league) {
   const s = readJson(path.join(DATA, 'economy', slugLeague(league), 'latest.json'));
   const n = q.toLowerCase();
-  const divInEx = s.rates?.divine ? 1 / s.rates.divine : null;
+  const u = unitRates(s);
   const hits = [];
   for (const [type, rows] of Object.entries(s.types)) for (const r of rows) {
-    if ((r.en ?? '').toLowerCase().includes(n) || (r.zh ?? '').includes(q)) hits.push({ type, ...r, div: divInEx ? r.value / divInEx : null });
+    if ((r.en ?? '').toLowerCase().includes(n) || (r.zh ?? '').includes(q)) hits.push({ type, ...r, ex: r.value == null ? null : r.value * u.ex, div: r.value == null || !u.div ? null : r.value * u.div });
   }
-  return { fetchedAt: s.fetchedAt, hits };
+  return { fetchedAt: s.fetchedAt, divInEx: u.div ? u.ex / u.div : null, hits };
 }
 
 export async function syncMeta(league = loadConfig().league) {

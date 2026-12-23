@@ -1,0 +1,211 @@
+-- Headless Path of Building (PoE2) worker: reads one JSON request per line on stdin, answers one JSON line per request.
+-- Started by tools/pob-headless/pob.mjs with cwd = <PoB source>/src and PoB's own LuaJIT runtime, so PoB runs unmodified.
+package.path = "./?.lua;../runtime/lua/?.lua;../runtime/lua/?/init.lua;" .. package.path
+package.cpath = "../runtime/?.dll;" .. package.cpath
+local realPrint = print
+print = function() end -- PoB logs to stdout; keep stdout for answers only
+ConPrintf = function() end
+dofile("HeadlessWrapper.lua")
+ConPrintf = function() end
+local json = require("dkjson")
+
+local KEYS = { "FullDPS", "TotalDPS", "CombinedDPS", "AverageDamage", "AverageHit", "Speed", "HitChance", "CritChance", "CritMultiplier", "TotalDotDPS", "PoisonDPS", "IgniteDPS", "BleedDPS", "ImpaleDPS", "WithPoisonDPS", "WithIgniteDPS", "WithBleedDPS",
+	"TotalEHP", "Life", "EnergyShield", "Mana", "Ward", "Armour", "Evasion", "EvadeChance", "DeflectChance", "EffectiveBlockChance", "PhysicalMaximumHitTaken", "FireMaximumHitTaken", "ColdMaximumHitTaken", "LightningMaximumHitTaken", "ChaosMaximumHitTaken",
+	"FireResist", "ColdResist", "LightningResist", "ChaosResist", "FireResistOverCap", "ColdResistOverCap", "LightningResistOverCap", "LifeRegenRecovery", "LifeLeechGainRate", "LifeOnHitRate", "ManaCost", "ManaRegenRecovery", "ManaLeechGainRate",
+	"Str", "Dex", "Int", "ReqStr", "ReqDex", "ReqInt", "Spirit", "SpiritUnreserved", "FrenzyChargesMax", "MovementSpeedMod", "EffectiveMovementSpeedMod", "StunThreshold", "ProjectileCount", "AreaOfEffectRadius", "Cooldown" }
+
+local function pick(o)
+	local r = { }
+	for _, k in ipairs(KEYS) do
+		local v = o[k]
+		if type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge then r[k] = v end
+	end
+	if o.Minion then
+		r.Minion = { }
+		for _, k in ipairs({ "TotalDPS", "CombinedDPS", "AverageHit", "Speed", "Life", "EnergyShield", "TotalEHP", "CritChance", "FireResist", "ColdResist", "LightningResist", "ChaosResist" }) do
+			local v = o.Minion[k]
+			if type(v) == "number" and v == v and v ~= math.huge then r.Minion[k] = v end
+		end
+	end
+	return r
+end
+
+local function refresh()
+	build.modFlag = true
+	build.buildFlag = true
+	runCallback("OnFrame")
+	build.calcsTab:BuildOutput()
+end
+
+local function groupOf(skill)
+	local list = build.skillsTab.socketGroupList
+	for i, g in ipairs(list) do local a = g.gemList and g.gemList[1]; if a and a.nameSpec == skill then return i end end
+	for i, g in ipairs(list) do for _, gem in ipairs(g.gemList or { }) do if gem.nameSpec == skill then return i end end end
+end
+
+local function selectSkill(req)
+	if req.skill then
+		local idx = groupOf(req.skill)
+		if not idx then error("no socket group with gem " .. req.skill) end
+		build.mainSocketGroup = idx
+		local g = build.skillsTab.socketGroupList[idx]
+		if req.activeSkill then g.mainActiveSkill = req.activeSkill end
+	end
+end
+
+local function setConfig(cfg)
+	for k, v in pairs(cfg or { }) do
+		if v == json.null then build.configTab.input[k] = nil else build.configTab.input[k] = v end
+	end
+	build.configTab:BuildModList()
+end
+
+local function nodeInfo(n)
+	return { id = n.id, name = n.dn or n.name, type = n.type, x = n.x, y = n.y, stats = n.sd, dist = n.pathDist, alloc = n.alloc and true or false, asc = n.ascendancyName, mode = n.allocMode }
+end
+
+local ops = { }
+
+function ops.load(req)
+	local xml = req.xml
+	if req.path then local f = assert(io.open(req.path, "r")); xml = f:read("*a"); f:close() end
+	loadBuildFromXML(xml, req.name or "headless")
+	selectSkill(req)
+	if req.config then setConfig(req.config) end
+	refresh()
+	return ops.info(req)
+end
+
+function ops.info(req)
+	local o = build.calcsTab.mainOutput or { }
+	local groups = { }
+	for i, g in ipairs(build.skillsTab.socketGroupList) do
+		local gems = { }
+		for _, gem in ipairs(g.gemList or { }) do gems[#gems + 1] = { name = gem.nameSpec, level = gem.level, quality = gem.quality, enabled = gem.enabled, ok = gem.gemData ~= nil } end
+		groups[#groups + 1] = { index = i, slot = g.slot, enabled = g.enabled, gems = gems, includeInFullDPS = g.includeInFullDPS, main = i == build.mainSocketGroup, active = g.mainActiveSkill }
+	end
+	local used, asc, sec, ws1, ws2 = build.spec:CountAllocNodes()
+	return { output = pick(o), groups = req.brief and nil or groups, points = { used = used, asc = asc, ws1 = ws1, ws2 = ws2 }, class = build.spec.curClassName, ascendancy = build.spec.curAscendClassName, level = build.characterLevel }
+end
+
+function ops.config(req) setConfig(req.config); refresh(); return ops.info(req) end
+function ops.skill(req) selectSkill(req); refresh(); return ops.info(req) end
+
+-- effect of every reachable unallocated node (whole path) and of removing every allocated notable (with dependants)
+function ops.nodes(req)
+	local calc, base = build.calcsTab:GetMiscCalculator()
+	local maxd, out = req.maxDist or 8, { add = { }, remove = { } }
+	local want = { Notable = true, Keystone = true, Socket = req.sockets, Normal = req.small }
+	for id, n in pairs(build.spec.nodes) do
+		if not n.alloc and n.path and not n.ascendancyName and want[n.type] and (n.pathDist or 1000) <= maxd then
+			local set, small = { }, 0
+			for _, p in pairs(n.path) do set[p] = true end
+			local o = calc({ addNodes = set }, req.full)
+			local r = nodeInfo(n); r.output = pick(o); out.add[#out.add + 1] = r
+			r.path = { }; for _, p in ipairs(n.path) do r.path[#r.path + 1] = p.id end
+		elseif n.alloc and (n.type == "Notable" or n.type == "Keystone" or (req.small and n.type == "Normal")) then
+			local set, c = { }, 0
+			for _, p in pairs(n.depends or { n }) do set[p] = true; c = c + 1 end
+			local o = calc({ removeNodes = set }, req.full)
+			local solo = calc({ removeNodes = { [n] = true } }, req.full)
+			local r = nodeInfo(n); r.output = pick(o); r.solo = pick(solo); r.dependants = c; out.remove[#out.remove + 1] = r
+		end
+	end
+	out.base = pick(base)
+	return out
+end
+
+-- arbitrary what-if: add/remove node ids (no path check), replace an item (text), evaluated without changing the build
+function ops.whatif(req)
+	local calc, base = build.calcsTab:GetMiscCalculator()
+	local res = { base = pick(base), list = { } }
+	for i, c in ipairs(req.cases) do
+		local ov = { }
+		if c.add then ov.addNodes = { }; for _, id in ipairs(c.add) do ov.addNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end
+		if c.remove then ov.removeNodes = { }; for _, id in ipairs(c.remove) do ov.removeNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end
+		if c.slot then
+			ov.repSlotName = c.slot
+			if c.item then local it = new("Item", c.item); it:NormaliseQuality(); it:BuildAndParseRaw(); ov.repItem = it end
+		end
+		res.list[i] = { key = c.key, output = pick(calc(ov, req.full)) }
+	end
+	return res
+end
+
+-- try every support gem in one socket of a group (index 2..6); returns the output for each
+function ops.supports(req)
+	local g = build.skillsTab.socketGroupList[req.group or build.mainSocketGroup]
+	local res, names = { }, req.names
+	if not names then
+		names = { }
+		for _, gd in pairs(data.gems) do if gd.grantedEffect and gd.grantedEffect.support and not gd.grantedEffect.hidden then names[#names + 1] = gd.name end end
+	end
+	local calc, base = build.calcsTab:GetMiscCalculator()
+	local slot = req.slot or (#g.gemList + 1)
+	local old = g.gemList[slot]
+	for _, name in ipairs(names) do
+		local gd = data.gems[data.gemForBaseName and data.gemForBaseName[name:lower()] or ""]
+		if not gd then for _, d in pairs(data.gems) do if d.name == name then gd = d; break end end end
+		if gd then
+			g.gemList[slot] = { level = gd.naturalMaxLevel or 1, quality = 0, count = 1, enabled = true, enableGlobal1 = true, enableGlobal2 = true, gemId = gd.id, nameSpec = gd.name, skillId = gd.grantedEffectId, gemData = gd }
+			build.skillsTab:ProcessSocketGroup(g)
+			local ok, o = pcall(calc, { }, req.full)
+			res[#res + 1] = { name = name, output = ok and pick(o) or nil, err = not ok and tostring(o) or nil }
+		end
+	end
+	g.gemList[slot] = old
+	build.skillsTab:ProcessSocketGroup(g)
+	return { base = pick(base), slot = slot, list = res }
+end
+
+-- change the build for real (kept for later requests)
+function ops.setgems(req)
+	local g = build.skillsTab.socketGroupList[req.group or groupOf(req.skill)]
+	for i = #g.gemList, 2, -1 do g.gemList[i] = nil end
+	for _, name in ipairs(req.supports) do
+		local gd; for _, d in pairs(data.gems) do if d.name == name then gd = d; break end end
+		if not gd then error("no gem " .. name) end
+		g.gemList[#g.gemList + 1] = { level = gd.naturalMaxLevel or 1, quality = 0, count = 1, enabled = true, enableGlobal1 = true, enableGlobal2 = true, gemId = gd.id, nameSpec = gd.name, skillId = gd.grantedEffectId, gemData = gd }
+	end
+	build.skillsTab:ProcessSocketGroup(g); refresh(); return ops.info(req)
+end
+
+function ops.alloc(req)
+	for _, id in ipairs(req.remove or { }) do local n = build.spec.nodes[id]; if n and n.alloc then build.spec:DeallocNode(n) end end
+	for _, id in ipairs(req.add or { }) do local n = build.spec.nodes[id]; if n and not n.alloc then build.spec.allocMode = req.mode or 0; build.spec:AllocNode(n) end end
+	build.spec.allocMode = 0
+	build.spec:BuildAllDependsAndPaths(); refresh(); return ops.info(req)
+end
+
+function ops.equip(req)
+	local it = new("Item", req.item); it:NormaliseQuality(); it:BuildAndParseRaw()
+	build.itemsTab:AddItem(it, true); build.itemsTab.slots[req.slot]:SetSelItemId(it.id); build.itemsTab:PopulateSlots(); refresh(); return ops.info(req)
+end
+
+function ops.items()
+	local r = { }
+	for name, slot in pairs(build.itemsTab.slots) do local it = build.itemsTab.items[slot.selItemId]; if it then r[#r + 1] = { slot = name, name = it.name, raw = it.raw } end end
+	return { items = r }
+end
+
+function ops.tree()
+	local r = { }
+	for id, n in pairs(build.spec.allocNodes) do r[#r + 1] = nodeInfo(n) end
+	return { nodes = r }
+end
+
+function ops.eval(req) return assert(loadstring(req.code))(build) end
+function ops.xml() return { xml = build:SaveDB("code") } end
+function ops.version() return { version = launch and launch.versionNumber, tree = latestTreeVersion } end
+
+realPrint("@@" .. json.encode({ ready = true }))
+io.stdout:flush()
+for line in io.lines() do
+	local req = json.decode(line)
+	local t0 = os.clock()
+	local ok, res = xpcall(function() return assert(ops[req.op], "unknown op " .. tostring(req.op))(req) end, function(e) return tostring(e) .. "\n" .. debug.traceback() end)
+	local ans = ok and res or { error = res }
+	ans.id = req.id; ans.ms = math.floor((os.clock() - t0) * 1000)
+	realPrint("@@" .. json.encode(ans))
+	io.stdout:flush()
+end

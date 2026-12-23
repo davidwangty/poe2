@@ -65,8 +65,9 @@ async function main() {
     case 'sync-tree': await (await import('./lib/sync-tree.mjs')).syncTree(); break;
     case 'glossary': (await import('./lib/glossary.mjs')).writeGlossaries(); break;
     case 'economy': {
-      const s = await (await import('./lib/economy.mjs')).syncEconomy(league);
-      console.log(`Saved. 1 div = ${(1 / s.rates.divine).toFixed(1)} ex. See kb/07-economy/`);
+      const { syncEconomy, unitRates } = await import('./lib/economy.mjs');
+      const u = unitRates(await syncEconomy(league));
+      console.log(`Saved. 1 div = ${u.div ? (u.ex / u.div).toFixed(1) : '?'} ex. See kb/07-economy/`);
       break;
     }
     case 'meta': { const lg = await (await import('./lib/economy.mjs')).syncMeta(league); console.log(`Saved meta for ${lg.leagueName} (${lg.total} chars).`); break; }
@@ -78,9 +79,9 @@ async function main() {
     }
     case 'price': {
       const { priceLookup } = await import('./lib/economy.mjs');
-      const { fetchedAt, hits } = priceLookup(q, league);
-      console.log(`(snapshot ${fetchedAt}; run "npm run economy" to refresh)`);
-      console.log(hits.length ? mdTable(['類別', '繁中', 'English', 'ex', 'div', '7d %'], hits.map((h) => [h.type, h.zh, h.en, h.value?.toFixed(3), h.div?.toFixed(4), h.change7d?.toFixed(1)])) : '沒有結果 No results (only exchange-tradable items are priced)');
+      const { fetchedAt, divInEx, hits } = priceLookup(q, league);
+      console.log(`(snapshot ${fetchedAt}; 1 div = ${divInEx?.toFixed(1) ?? '?'} ex; run "npm run economy" to refresh)`);
+      console.log(hits.length ? mdTable(['類別', '繁中', 'English', 'ex', 'div', '7d %'], hits.map((h) => [h.type, h.zh, h.en, h.ex?.toFixed(2), h.div?.toFixed(4), h.change7d?.toFixed(1)])) : '沒有結果 No results (only exchange-tradable items are priced)');
       break;
     }
     case 'stat': {

@@ -9,7 +9,7 @@ export const DATA = path.join(ROOT, 'data');
 export const KB = path.join(ROOT, 'kb');
 export const CACHE = path.join(DATA, '.cache');
 
-export const UA = 'poe2-kb-toolkit/1.0 (personal knowledge base; contact: github.com/davidwangty/poe2)';
+export const UA = 'poe2-kb-toolkit/1.0 (personal knowledge base)';
 
 export function loadConfig() {
   const p = path.join(ROOT, 'config.json');
