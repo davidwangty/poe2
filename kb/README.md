@@ -14,6 +14,7 @@
    - [PoE2 核心戰鬥機制、防禦與裝備工藝指南](04-mechanics/core-mechanics-and-crafting.md)
 5. **異界終局 (Endgame & Atlas)**
    - [PoE2 1.0 異界輿圖完整攻略（75 點天賦／三大師／三大陣營／五大高收益農法）](05-endgame/atlas-and-waystones.md)（[互動網頁版](05-endgame/atlas-and-waystones.html) · [來源研究對照](05-endgame/research/atlas-1.0-sources.md)）
+   - [PoE2 1.0 譫妄 (Delirium) 機制專題解說](05-endgame/delirium-guide-1.0.md)（[互動網頁版](05-endgame/delirium-guide-1.0.html)）
 6. **流派與 PoB2 管理**
    - [毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1.0 1 級到異界完整攻略](06-builds/poisonburst-arrow-pathfinder-1.0.md)
    - [流派筆記與 PoB2 匯入教學](06-builds/README.md)
