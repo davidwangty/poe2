@@ -155,6 +155,13 @@ function ops.strip()
 	local res = ops.info(req or { }); res.removed = ids; return res
 end
 
+-- choose the attribute of travel nodes: set = { ["nodeId"] = 1 Strength | 2 Dexterity | 3 Intelligence }
+function ops.attrs(req)
+	for id, i in pairs(req.set) do build.spec:SwitchAttributeNode(tonumber(id), i) end
+	build.spec:BuildAllDependsAndPaths(); refresh()
+	return ops.info(req)
+end
+
 -- measures complete trees without changing the build: tree = { main = { ids }, ws1 = { ids }, ws2 = { ids } }. keys: outputs to return (default DPS and EHP)
 function ops.trees(req)
 	local calc = build.calcsTab:GetMiscCalculator()

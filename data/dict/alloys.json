@@ -1,0 +1,560 @@
+[
+  {
+    "en": "Celestial Alloy",
+    "zh": "星界合金",
+    "mods": [
+      {
+        "slot": "長杖或法杖",
+        "lines": [
+          "+(142-188)最大魔力",
+          "+1全部法術技能等級"
+        ],
+        "slotEn": "Staff or Wand",
+        "linesEn": [
+          "+(142-188)to maximum Mana",
+          "+1 to Level of all Spell Skills"
+        ]
+      },
+      {
+        "slot": "軍用武器",
+        "lines": [
+          "+(327-427)命中值",
+          "增加(5-8)%暴擊率"
+        ],
+        "slotEn": "Martial Weapon",
+        "linesEn": [
+          "+(327-427)to Accuracy Rating",
+          "(5-8)% increased Critical Hit Chance"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Transcendent Alloy",
+    "zh": "超凡合金",
+    "mods": [
+      {
+        "slot": "長杖",
+        "lines": [
+          "獲得等同於(11-16)%元素傷害的額外冰冷傷害",
+          "增加(39-47)%施法速度"
+        ],
+        "slotEn": "Staff",
+        "linesEn": [
+          "Gain(11-16)% of Elemental Damage as Extra Cold Damage",
+          "(39-47)% increased Cast Speed"
+        ]
+      },
+      {
+        "slot": "法器或法杖",
+        "lines": [
+          "獲得等同於(7-11)%元素傷害的額外冰冷傷害",
+          "增加(26-31)%施法速度"
+        ],
+        "slotEn": "Focus or Wand",
+        "linesEn": [
+          "Gain(7-11)% of Elemental Damage as Extra Cold Damage",
+          "(26-31)% increased Cast Speed"
+        ]
+      },
+      {
+        "slot": "軍用武器",
+        "lines": [
+          "增加(15-20)%物理傷害",
+          "+(7-10)點全部能力值"
+        ],
+        "slotEn": "Martial Weapon",
+        "linesEn": [
+          "(15-20)% increased Physical Damage",
+          "+(7-10)to all Attributes"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Sovereign Alloy",
+    "zh": "君主合金",
+    "mods": [
+      {
+        "slot": "武器",
+        "lines": [
+          "增加(20-30)%鑲嵌的物品效果"
+        ],
+        "slotEn": "Weapons",
+        "linesEn": [
+          "(20-30)% increased effect of Socketed Augment Items"
+        ]
+      },
+      {
+        "slot": "護甲",
+        "lines": [
+          "增加(24-30)%符文保護"
+        ],
+        "slotEn": "Armour",
+        "linesEn": [
+          "(24-30)% increased Runic Ward"
+        ]
+      },
+      {
+        "slot": "飾品或腰帶",
+        "lines": [
+          "增加(20-30)%變動抗性詞綴的大小"
+        ],
+        "slotEn": "Jewellery or Belt",
+        "linesEn": [
+          "(20-30)% increased Explicit Resistance Modifier magnitudes"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "The Runefather's Alloy",
+    "zh": "符文之父的合金",
+    "mods": [
+      {
+        "slot": "鈍器",
+        "lines": [
+          "技能有(60-75)%機率在使用後保持40%的榮耀"
+        ],
+        "slotEn": "Mace",
+        "linesEn": [
+          "(60-75)% chance for Skills to retain 40% of Glory on use"
+        ]
+      },
+      {
+        "slot": "細杖",
+        "lines": [
+          "風暴之鐘會於(4-5)次額外擊中後被破壞"
+        ],
+        "slotEn": "Quarterstaff",
+        "linesEn": [
+          "Tempest Bells are destroyed after an additional(4-5)Hits"
+        ]
+      },
+      {
+        "slot": "長矛",
+        "lines": [
+          "+(8-10)武器距離"
+        ],
+        "slotEn": "Spear",
+        "linesEn": [
+          "+(8-10)to Weapon Range"
+        ]
+      },
+      {
+        "slot": "魔符",
+        "lines": [
+          "擊中造成的閃電傷害也會貢獻至易燃和點燃幅度"
+        ],
+        "slotEn": "Talisman",
+        "linesEn": [
+          "Lightning Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "The Runebinder's Alloy",
+    "zh": "符文縛者的合金",
+    "mods": [
+      {
+        "slot": "長杖",
+        "lines": [
+          "當你的植物過度生長時有(25-50)%機率獲得自然統治者"
+        ],
+        "slotEn": "Staff",
+        "linesEn": [
+          "(25-50)% chance to gain Nature's Archon when your Plants Overgrow"
+        ]
+      },
+      {
+        "slot": "法杖",
+        "lines": [
+          "元素技能的上限+1"
+        ],
+        "slotEn": "Wand",
+        "linesEn": [
+          "+1 to Limit for Elemental Skills"
+        ]
+      },
+      {
+        "slot": "權杖",
+        "lines": [
+          "+(3-4)最大魁儡大師層數"
+        ],
+        "slotEn": "Sceptre",
+        "linesEn": [
+          "+(3-4)maximum stacks of Puppet Master"
+        ]
+      },
+      {
+        "slot": "十字弓",
+        "lines": [
+          "+2個砲塔圖騰上限"
+        ],
+        "slotEn": "Crossbow",
+        "linesEn": [
+          "+2 to Ballista Totem Limit"
+        ]
+      },
+      {
+        "slot": "弓",
+        "lines": [
+          "增加(40-50)%你的印記技能效果"
+        ],
+        "slotEn": "Bow",
+        "linesEn": [
+          "(40-50)% increased Effect of your Mark Skills"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Runic Alloy",
+    "zh": "符文合金",
+    "mods": [
+      {
+        "slot": "戒指",
+        "lines": [
+          "+(37-49)最大符文保護"
+        ],
+        "slotEn": "Ring",
+        "linesEn": [
+          "+(37-49)to maximum Runic Ward"
+        ]
+      },
+      {
+        "slot": "項鍊",
+        "lines": [
+          "增加(6-10)%最大符文保護"
+        ],
+        "slotEn": "Amulet",
+        "linesEn": [
+          "(6-10)% increased maximum Runic Ward"
+        ]
+      },
+      {
+        "slot": "腰帶",
+        "lines": [
+          "增加(15-20)%符文保護回復率"
+        ],
+        "slotEn": "Belt",
+        "linesEn": [
+          "(15-20)% increased Runic Ward Regeneration Rate"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Adaptive Alloy",
+    "zh": "適應合金",
+    "mods": [
+      {
+        "slot": "長杖",
+        "lines": [
+          "當你損失符文保護時，獲得(42-52)%傷害的額外火焰傷害"
+        ],
+        "slotEn": "Staff",
+        "linesEn": [
+          "Gain(42-52)% of Damage as Extra Fire Damage while you are missing Runic Ward"
+        ]
+      },
+      {
+        "slot": "法杖",
+        "lines": [
+          "當你損失符文保護時，獲得(21-26)%傷害的額外火焰傷害"
+        ],
+        "slotEn": "Wand",
+        "linesEn": [
+          "Gain(21-26)% of Damage as Extra Fire Damage while you are missing Runic Ward"
+        ]
+      },
+      {
+        "slot": "權杖",
+        "lines": [
+          "每當你使用號令技能時，有(30-50)%滿溢機率獲得一層傀儡大師"
+        ],
+        "slotEn": "Sceptre",
+        "linesEn": [
+          "(30-50)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
+        ]
+      },
+      {
+        "slot": "手套",
+        "lines": [
+          "當擁有失去的符文保護時增加(10-15)%攻擊速度"
+        ],
+        "slotEn": "Gloves",
+        "linesEn": [
+          "(10-15)% increased Attack Speed while missing Runic Ward"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Protective Alloy",
+    "zh": "防護合金",
+    "mods": [
+      {
+        "slot": "腰帶",
+        "lines": [
+          "使用護符時恢復(32-45)點符文保護"
+        ],
+        "slotEn": "Belt",
+        "linesEn": [
+          "Recover(32-45)Runic Ward when a Charm is used"
+        ]
+      },
+      {
+        "slot": "武器",
+        "lines": [
+          "+(51-74)最大符文保護"
+        ],
+        "slotEn": "Weapons",
+        "linesEn": [
+          "+(51-74)to maximum Runic Ward"
+        ]
+      },
+      {
+        "slot": "盾牌",
+        "lines": [
+          "你格擋時恢復(10-15)點符文保護"
+        ],
+        "slotEn": "Shield",
+        "linesEn": [
+          "Recover(10-15)Runic Ward when you Block"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Mystic Alloy",
+    "zh": "秘能合金",
+    "mods": [
+      {
+        "slot": "頭盔",
+        "lines": [
+          "法術技能增加(10-15)%範圍效果"
+        ],
+        "slotEn": "Helmet",
+        "linesEn": [
+          "Spell Skills have(10-15)% increased Area of Effect"
+        ]
+      },
+      {
+        "slot": "手套",
+        "lines": [
+          "攻擊增加(10-15)%範圍效果"
+        ],
+        "slotEn": "Gloves",
+        "linesEn": [
+          "(10-15)% increased Area of Effect for Attacks"
+        ]
+      },
+      {
+        "slot": "長靴",
+        "lines": [
+          "+(10-15)精魂"
+        ],
+        "slotEn": "Boots",
+        "linesEn": [
+          "+(10-15)to Spirit"
+        ]
+      },
+      {
+        "slot": "箭袋",
+        "lines": [
+          "投射物攻擊有(25-35)%機率會連鎖"
+        ],
+        "slotEn": "Quiver",
+        "linesEn": [
+          "Projectile Attacks have(25-35)% chance to Chain"
+        ]
+      },
+      {
+        "slot": "法術武器",
+        "lines": [
+          "+1最大元素灌注數量"
+        ],
+        "slotEn": "Caster Weapon",
+        "linesEn": [
+          "+1 to maximum number of Elemental Infusions"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Expansive Alloy",
+    "zh": "延展合金",
+    "mods": [
+      {
+        "slot": "手套",
+        "lines": [
+          "痕跡可從(35-50)%更遠距離撿拾"
+        ],
+        "slotEn": "Gloves",
+        "linesEn": [
+          "Remnants can be collected from(35-50)% further away"
+        ]
+      },
+      {
+        "slot": "身體護甲",
+        "lines": [
+          "增加(35-50)%存在範圍的範圍效果"
+        ],
+        "slotEn": "Body Armour",
+        "linesEn": [
+          "(35-50)% increased Presence Area of Effect"
+        ]
+      },
+      {
+        "slot": "頭盔",
+        "lines": [
+          "增加(18-29)%魔力消耗效用"
+        ],
+        "slotEn": "Helmet",
+        "linesEn": [
+          "(18-29)% increased Mana Cost Efficiency"
+        ]
+      },
+      {
+        "slot": "長靴",
+        "lines": [
+          "暫時召喚物技能具有 +(1-2)召出召喚物上限"
+        ],
+        "slotEn": "Boots",
+        "linesEn": [
+          "Temporary Minion Skills have +(1-2)to Limit of Minions summoned"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Swift Alloy",
+    "zh": "迅捷合金",
+    "mods": [
+      {
+        "slot": "手套",
+        "lines": [
+          "增加(9-12)%施法速度"
+        ],
+        "slotEn": "Gloves",
+        "linesEn": [
+          "(9-12)% increased Cast Speed"
+        ]
+      },
+      {
+        "slot": "戒指",
+        "lines": [
+          "增加(7-9)%攻擊速度"
+        ],
+        "slotEn": "Ring",
+        "linesEn": [
+          "(7-9)% increased Attack Speed"
+        ]
+      },
+      {
+        "slot": "盾牌或法器",
+        "lines": [
+          "增加(30-49)%圖騰設置速度"
+        ],
+        "slotEn": "Shield or Focus",
+        "linesEn": [
+          "(30-49)% increased Totem Placement speed"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Cyclonic Alloy",
+    "zh": "氣旋合金",
+    "mods": [
+      {
+        "slot": "身體護甲",
+        "lines": [
+          "減少(30-15)%你身上的減益效果緩速程度"
+        ],
+        "slotEn": "Body Armour",
+        "linesEn": [
+          "(30-15)% reduced Slowing Potency of Debuffs on You"
+        ]
+      },
+      {
+        "slot": "長靴",
+        "lines": [
+          "增加(15-19)%技能效果持續時間"
+        ],
+        "slotEn": "Boots",
+        "linesEn": [
+          "(15-19)% increased Skill Effect Duration"
+        ]
+      },
+      {
+        "slot": "手套",
+        "lines": [
+          "增加(20-25)%敵人身上的傷害型異常狀態持續時間"
+        ],
+        "slotEn": "Gloves",
+        "linesEn": [
+          "(20-25)% increased Duration of Damaging Ailments on Enemies"
+        ]
+      },
+      {
+        "slot": "頭盔",
+        "lines": [
+          "增加(35-42)%統治者持續時間"
+        ],
+        "slotEn": "Helmet",
+        "linesEn": [
+          "(35-42)% increased Archon Buff duration"
+        ]
+      }
+    ]
+  },
+  {
+    "en": "Prismatic Alloy",
+    "zh": "煥彩合金",
+    "mods": [
+      {
+        "slot": "手套",
+        "lines": [
+          "傷害穿透(9-15)%元素抗性"
+        ],
+        "slotEn": "Gloves",
+        "linesEn": [
+          "Damage Penetrates(9-15)% Elemental Resistances"
+        ]
+      },
+      {
+        "slot": "軍用武器",
+        "lines": [
+          "增加(20-30)%你所施加之異常狀態的幅度"
+        ],
+        "slotEn": "Martial Weapon",
+        "linesEn": [
+          "(20-30)% increased Magnitude of Ailments you inflict"
+        ]
+      },
+      {
+        "slot": "法器、長杖或法杖",
+        "lines": [
+          "增加(40-50)%曝曬效果"
+        ],
+        "slotEn": "Focus, Staff or Wand",
+        "linesEn": [
+          "(40-50)% increased Exposure Effect"
+        ]
+      },
+      {
+        "slot": "權杖",
+        "lines": [
+          "增加(40-49)%召喚物所施加之傷害型異常狀態的幅度"
+        ],
+        "slotEn": "Sceptre",
+        "linesEn": [
+          "Minions have(40-49)% increased Magnitude of Damaging Ailments"
+        ]
+      }
+    ]
+  }
+]

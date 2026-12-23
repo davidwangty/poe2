@@ -13,9 +13,16 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
   sync-all                 Sync everything below + economy + meta
   sync-trade               GGG Trade2 data EN + 繁中 (stats/items/static/leagues)
   sync-db                  繁中<->EN item/gem dictionary (Exiled-Exchange-2) + PoE2DB gem/ascendancy index
+  sync-terms [Page ...]    Official 繁中<->EN names of quests, maps, bosses and mechanics (PoE2DB link pairs) -> data/dict/terms.json
   sync-tree                Official passive tree export (classes, keystones, notables)
   economy [--league L]     poe.ninja currency-exchange prices -> data/economy + kb/07-economy
   meta [--league L]        poe.ninja class/ascendancy popularity -> kb/06-builds
+  sync-alloys              Verisium alloy modifiers per item slot (PoE2DB) -> data/dict/alloys.json
+
+網頁 Web pages (離線):
+  build-site               Build every .html page from its .md source (also runs refresh-prices and gen-crafting)
+  refresh-prices           Rewrite <!--p:名稱-->…<!--/p--> price marks in kb/**/*.md from the latest snapshot
+  gen-crafting             Regenerate the rune / soul core and alloy / emotion / essence tables
 
 查詢 Query (離線, uses synced data):
   search <text>            Search 繁中/English across items, gems, currency, stats
@@ -35,6 +42,19 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
                            Render a real 1.0 passive tree route SVG image from official coordinates
   build-filter             Download latest NeverSink PoE2 1.0 base filters & inject Pathfinder overlays
 `;
+
+/** Prices and generated tables first, then all pages. Returns false when a link, image or anchor is broken. */
+async function buildPages() {
+  const { ROOT } = await import('./lib/core.mjs');
+  (await import('./lib/gen-crafting.mjs')).genCrafting(ROOT);
+  const p = (await import('./lib/live-prices.mjs')).refreshPrices(ROOT);
+  const r = (await import('./lib/site.mjs')).buildSite(ROOT);
+  console.log(`Built ${r.pages.length} pages; ${p.tokens} prices from the ${p.date} snapshot.`);
+  for (const x of p.unknown) console.log('  ! 沒有價格: ' + x);
+  for (const x of r.missing) console.log('  ! 選單裡有、但檔案不存在: ' + x);
+  for (const x of r.problems) console.log('  ! ' + x);
+  return !r.problems.length;
+}
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
@@ -57,6 +77,7 @@ async function main() {
       const { writeGlossaries } = await import('./lib/glossary.mjs');
       console.log('== Glossaries'); writeGlossaries();
       console.log('== Class pages'); (await import('./lib/gen-classes.mjs')).genClasses();
+      console.log('== Web pages'); await buildPages();
       console.log('Done.');
       break;
     }
@@ -68,6 +89,7 @@ async function main() {
       const { syncEconomy, unitRates } = await import('./lib/economy.mjs');
       const u = unitRates(await syncEconomy(league));
       console.log(`Saved. 1 div = ${u.div ? (u.ex / u.div).toFixed(1) : '?'} ex. See kb/07-economy/`);
+      await buildPages();
       break;
     }
     case 'meta': { const lg = await (await import('./lib/economy.mjs')).syncMeta(league); console.log(`Saved meta for ${lg.leagueName} (${lg.total} chars).`); break; }
@@ -143,6 +165,11 @@ async function main() {
       for (const b of res) console.log(`  Built ${b.out} (base: ${b.base} ${b.version}, ${b.lines} lines)`);
       break;
     }
+    case 'sync-alloys': { const r = await (await import('./lib/sync-alloys.mjs')).syncAlloys(league); console.log(`Saved ${r.length} alloys to data/dict/alloys.json`); break; }
+    case 'refresh-prices': { const r = (await import('./lib/live-prices.mjs')).refreshPrices(); console.log(`${r.tokens} prices checked (snapshot ${r.date}), ${r.files} files updated${r.unknown.length ? '\n  ! unknown: ' + r.unknown.join('、') : ''}`); break; }
+    case 'gen-crafting': { const r = (await import('./lib/gen-crafting.mjs')).genCrafting(); console.log(`Wrote ${r.augments} augment, ${r.emotions} emotion, ${r.essences} essence rows${r.unknown.length ? '\n  ! no price: ' + r.unknown.join('、') : ''}`); break; }
+    case 'build-site': if (!(await buildPages())) process.exitCode = 1; break;
+    case 'sync-terms': { const n = await (await import('./lib/sync-terms.mjs')).syncTerms(rest.length ? rest : undefined); console.log(`Saved ${n} official name pairs to data/dict/terms.json`); break; }
     case 'web-fetch': {
       const { fetchPoe2dbPage } = await import('./lib/sync-db.mjs');
       for (const slug of rest) {

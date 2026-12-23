@@ -1,0 +1,87 @@
+{
+  "_doc": "Wrong or outdated wording that must not come back into the web pages. re = regular expression, unless = allowed when the same line matches this, use = what to write instead. Checked against PoE2DB zh-TW and the official 1.0.x patch notes on 2026-12-24.",
+  "terms": [
+    {
+      "re": "被選者之地",
+      "use": "天選之所 (Site of the Chosen)"
+    },
+    {
+      "re": "剝離石",
+      "use": "無效石 (Orb of Annulment)"
+    },
+    {
+      "re": "法烏斯特|安琪(?!兒)|芬恩",
+      "use": "安潔 (Ange)"
+    },
+    {
+      "re": "散逸遺物",
+      "use": "散落的聖物"
+    },
+    {
+      "re": "億萬年的污染",
+      "use": "億萬年的汙染"
+    },
+    {
+      "re": "進化壓力",
+      "use": "演化壓力"
+    },
+    {
+      "re": "枯柳",
+      "use": "凋萎敗柳 (The Withered Willow)"
+    },
+    {
+      "re": "葛諾伯爵",
+      "use": "吉恩諾伯爵 (Count Geonor)"
+    },
+    {
+      "re": "亞曼拉",
+      "use": "賈嫚拉 (Jamanra)"
+    },
+    {
+      "re": "先行者之塔",
+      "use": "先行者高塔 (Precursor Towers)"
+    },
+    {
+      "re": "先行者信標",
+      "use": "先行者烽塔"
+    },
+    {
+      "re": "先行者堡壘",
+      "use": "先行者要塞"
+    },
+    {
+      "re": "國王港",
+      "use": "金司馬區 (Kingsmarch)"
+    },
+    {
+      "re": "齊古拉避難所",
+      "use": "高地神塔庇護所 (The Ziggurat Refuge)"
+    },
+    {
+      "re": "卡迪根的傑作",
+      "use": "卡迪根的巨作 (Cadigan's Masterwork)"
+    },
+    {
+      "re": "李奧波特的喝采",
+      "use": "里歐波德的掌聲 (Leopold's Applause)"
+    },
+    {
+      "re": "Crimson (Copper|Leather|Silver)",
+      "unless": "1\\.0\\.0c|改名",
+      "use": "腥紅銅錠／腥紅皮革／腥紅銀錠（1.0.0c 改名）"
+    },
+    {
+      "re": "(?:再打|重複擊殺|第二次擊殺).{0,12}仲裁者.{0,20}(?:4\\d|補滿|全部).{0,6}點",
+      "use": "1.0 起每次擊殺只給 3 點"
+    },
+    {
+      "re": "震響權杖|太陽項鍊|無鑲嵌戒|藍寶石戒指",
+      "use": "官方名稱：雜響權杖／日耀項鍊／潛能之戒／藍玉戒指"
+    },
+    {
+      "re": "混沌(?:稀有度|怪物|效用|數量)之兆|混沌系預兆|Omen of Chaotic",
+      "unless": "停止掉落|不再掉落|拿不到",
+      "use": "1.0 起不再掉落（官方更新說明），不要當成農法"
+    }
+  ]
+}

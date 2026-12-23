@@ -11,11 +11,13 @@
     "sync:db": "node tools/cli.mjs sync-db",
     "sync:tree": "node tools/cli.mjs sync-tree",
     "economy": "node tools/cli.mjs economy",
+    "site": "node tools/cli.mjs build-site",
     "price": "node tools/cli.mjs price",
     "trade": "node tools/cli.mjs trade",
     "search": "node tools/cli.mjs search",
     "pob": "node tools/cli.mjs pob-import",
-    "wiki": "node tools/cli.mjs web-fetch"
+    "wiki": "node tools/cli.mjs web-fetch",
+    "test": "node tests/validate-guides.mjs && node tests/validate-filters.mjs && node tests/validate-site.mjs"
   },
   "engines": {
     "node": ">=22.0.0"

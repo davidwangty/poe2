@@ -4,12 +4,13 @@ on:
   push:
     branches: ["main"]
     paths:
-      - "index.html"
+      - "**/*.html"
+      - "**/*.css"
+      - "**/*.js"
+      - "**/*.svg"
+      - "**/*.filter"
+      - "**/*.build"
       - ".nojekyll"
-      - "kb/05-endgame/**"
-      - "kb/06-builds/**"
-      - "kb/07-economy/*.html"
-      - "filters/*.filter"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -35,19 +36,13 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Assemble slim static site (_site)
+      # Every committed web file, except folders that are not part of the site
+      - name: Assemble static site (_site)
         run: |
-          mkdir -p _site/kb/05-endgame/assets _site/kb/06-builds/assets _site/kb/07-economy _site/filters
-          cp index.html _site/
+          mkdir -p _site
+          git ls-files -z -- '*.html' '*.css' '*.js' '*.svg' '*.filter' '*.build' ':!:share' ':!:docs' ':!:tools' ':!:tests' ':!:data' | xargs -0 cp --parents -t _site
           touch _site/.nojekyll
-          cp kb/05-endgame/*.html _site/kb/05-endgame/ 2>/dev/null || true
-          cp kb/05-endgame/assets/*.svg _site/kb/05-endgame/assets/ 2>/dev/null || true
-          cp kb/06-builds/*.html _site/kb/06-builds/
-          cp kb/07-economy/*.html _site/kb/07-economy/ 2>/dev/null || true
-          cp kb/06-builds/assets/*.svg _site/kb/06-builds/assets/
-          cp kb/06-builds/assets/*.js _site/kb/06-builds/assets/ 2>/dev/null || true
-          cp kb/06-builds/assets/*.css _site/kb/06-builds/assets/ 2>/dev/null || true
-          cp filters/*.filter _site/filters/
+          find _site -type f | wc -l
           du -sh _site
 
       - name: Upload Pages artifact
