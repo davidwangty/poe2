@@ -12,9 +12,10 @@ export const POB_DIR = path.resolve(HERE, '../../data/.cache/pob-headless');
 const EXE = path.join(POB_DIR, 'runtime', 'luajit.exe');
 const SRC = path.join(POB_DIR, 'repo', 'src');
 
-export async function startPob() {
-  if (!fs.existsSync(EXE) || !fs.existsSync(SRC)) throw new Error('Headless PoB is not installed. Run: node tools/pob-headless/setup.mjs');
-  const cp = spawn(EXE, [path.join(HERE, 'worker.lua')], { cwd: SRC, stdio: ['pipe', 'pipe', 'pipe'] });
+// src: another PoB source tree (e.g. an older version) to compare against; default is the installed one
+export async function startPob({ src = SRC } = {}) {
+  if (!fs.existsSync(EXE) || !fs.existsSync(src)) throw new Error('Headless PoB is not installed. Run: node tools/pob-headless/setup.mjs');
+  const cp = spawn(EXE, [path.join(HERE, 'worker.lua')], { cwd: src, stdio: ['pipe', 'pipe', 'pipe'] });
   let buf = '', err = '', id = 0;
   const waiting = new Map();
   let ready; const readyP = new Promise((r, j) => { ready = r; cp.on('exit', (c) => { j(new Error(`PoB worker exited (${c})\n${err.slice(-2000)}`)); for (const w of waiting.values()) w.reject(new Error(`PoB worker exited (${c})\n${err.slice(-2000)}`)); }); });
@@ -50,3 +51,23 @@ export async function startPool(n = 8) {
 
 export const codeToXml = (code) => zlib.inflateSync(Buffer.from(code.trim().replace(/-/g, '+').replace(/_/g, '/'), 'base64')).toString('utf8');
 export const xmlToCode = (xml) => zlib.deflateSync(Buffer.from(xml, 'utf8'), { level: 9 }).toString('base64').replace(/\+/g, '-').replace(/\//g, '_');
+
+// Quest rewards are passive tree nodes since PoB 0.27. Builds saved by older versions lack them, which understates life, resistances and Spirit.
+// picks: choice node id -> option name. Defaults follow what most of the top Infiltrators take (see kb/06-builds/research).
+export const CAMPAIGN_QUEST_NODES = [46213, 14354, 55625, 34570, 49308, 49123, 17386, 48343, 9654, 22820, 52660, 61963, 64768, 30762, 61559, 7855];
+export const LOGBOOK_QUEST_NODES = [7753, 57906, 44745]; // Expedition logbook quests (maps)
+const DEFAULT_PICKS = { 22820: 'Kabala Clan Relic', 52660: 'Venom Draught of Stone', 61963: "Kaom's Lesson", 64768: /Life Recovery/, 30762: 'Lightning Tattoo of Tawhoa', 61559: 'Cold Tattoo of Tasalio', 7855: 'Fire Tattoo of Ngamahu' };
+let treeNodes;
+export function withQuestRewards(xml, { picks = {}, logbooks = false } = {}) {
+  treeNodes ??= JSON.parse(fs.readFileSync(path.join(SRC, 'TreeData', '1_0', 'tree.json'), 'utf8')).nodes;
+  const want = [...CAMPAIGN_QUEST_NODES, ...(logbooks ? LOGBOOK_QUEST_NODES : [])];
+  const chosen = { ...DEFAULT_PICKS, ...picks };
+  const overrides = Object.entries(chosen).map(([id, name]) => {
+    const o = treeNodes[id].options.find((x) => (name instanceof RegExp ? name.test(x.stats.join(' ')) : x.name === name));
+    if (!o) throw new Error(`No quest reward option ${name} on node ${id}`);
+    return `<VariantOverride effectId="${o.effectId}" nodeId="${id}"/>`;
+  });
+  return xml.replace(/(<Spec [^>]*?nodes=")([^"]*)(")/g, (_, a, list, c) => a + [...new Set([...list.split(',').filter(Boolean), ...want.map(String)])].join(',') + c)
+    .replace(/<VariantOverride [^>]*nodeId="(\d+)"[^>]*\/>\s*/g, (m, id) => (chosen[id] ? '' : m))
+    .replace(/<Overrides>/g, `<Overrides>${overrides.join('')}`);
+}

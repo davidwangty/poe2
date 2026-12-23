@@ -84,8 +84,9 @@ function ops.info(req)
 		for _, gem in ipairs(g.gemList or { }) do gems[#gems + 1] = { name = gem.nameSpec, level = gem.level, quality = gem.quality, enabled = gem.enabled, ok = gem.gemData ~= nil } end
 		groups[#groups + 1] = { index = i, slot = g.slot, enabled = g.enabled, gems = gems, includeInFullDPS = g.includeInFullDPS, main = i == build.mainSocketGroup, active = g.mainActiveSkill }
 	end
-	local used, asc, sec, ws1, ws2 = build.spec:CountAllocNodes()
-	return { output = pick(o), groups = req.brief and nil or groups, points = { used = used, asc = asc, ws1 = ws1, ws2 = ws2 }, class = build.spec.curClassName, ascendancy = build.spec.curAscendClassName, level = build.characterLevel }
+	local used, asc, _, sockets, ws1, ws2 = build.spec:CountAllocNodes()
+	local main = used - ws1 - ws2
+	return { output = pick(o), groups = req.brief and nil or groups, points = { total = main + math.max(ws1, ws2), main = main, ws1 = ws1, ws2 = ws2, sockets = sockets, asc = asc }, class = build.spec.curClassName, ascendancy = build.spec.curAscendClassName, level = build.characterLevel }
 end
 
 function ops.config(req) setConfig(req.config); refresh(); return ops.info(req) end
@@ -115,7 +116,8 @@ function ops.nodes(req)
 	return out
 end
 
--- arbitrary what-if: add/remove node ids (no path check), replace an item (text), evaluated without changing the build
+-- arbitrary what-if: add/remove node ids (no path check), evaluated without changing the build.
+-- Items are not supported here on purpose: PoB's item preview drops skills granted by other items (e.g. the parry debuff from Greentusk). Use ops.gear.
 function ops.whatif(req)
 	local calc, base = build.calcsTab:GetMiscCalculator()
 	local res = { base = pick(base), list = { } }
@@ -123,13 +125,52 @@ function ops.whatif(req)
 		local ov = { }
 		if c.add then ov.addNodes = { }; for _, id in ipairs(c.add) do ov.addNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end
 		if c.remove then ov.removeNodes = { }; for _, id in ipairs(c.remove) do ov.removeNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end
-		if c.slot then
-			ov.repSlotName = c.slot
-			if c.item then local it = new("Item", c.item); it:NormaliseQuality(); it:BuildAndParseRaw(); ov.repItem = it end
-		end
 		res.list[i] = { key = c.key, output = pick(calc(ov, req.full)) }
 	end
 	return res
+end
+
+-- the passive tree as a graph (current class), for route searches
+function ops.graph()
+	local r = { }
+	for id, n in pairs(build.spec.nodes) do
+		if not n.ascendancyName and n.type ~= "Mastery" and n.linked and #n.linked > 0 then
+			local e = { }
+			for _, l in ipairs(n.linked) do if not l.ascendancyName and l.type ~= "Mastery" then e[#e + 1] = l.id end end
+			r[#r + 1] = { id = id, n = n.dn or n.name, t = n.type, s = n.sd, e = e, attr = n.isAttribute and true or nil, start = n.type == "ClassStart" and (n.alloc and 1 or 0) or nil, x = math.floor(n.x or 0), y = math.floor(n.y or 0), lock = n.unlockConstraint and true or nil }
+		end
+	end
+	return { nodes = r, class = build.spec.curClassName }
+end
+
+-- empties the passive tree but keeps the class start, ascendancy, quest rewards and granted nodes; ops.trees then measures whole trees on the same gear
+function ops.strip()
+	local spec, removed = build.spec, { }
+	for id, n in pairs(spec.allocNodes) do
+		if n.type ~= "ClassStart" and n.type ~= "AscendClassStart" and not n.ascendancyName and not n.isQuestReward and not n.isGrantedPassive and n.linked and #n.linked > 0 then removed[#removed + 1] = n end
+	end
+	local ids = { }
+	for _, n in ipairs(removed) do n.alloc = false; n.allocMode = nil; spec.allocNodes[n.id] = nil; ids[#ids + 1] = n.id end
+	spec:BuildAllDependsAndPaths(); refresh()
+	local res = ops.info(req or { }); res.removed = ids; return res
+end
+
+-- measures complete trees without changing the build: tree = { main = { ids }, ws1 = { ids }, ws2 = { ids } }. keys: outputs to return (default DPS and EHP)
+function ops.trees(req)
+	local calc = build.calcsTab:GetMiscCalculator()
+	local keys, res = req.keys or { "TotalDPS", "TotalEHP" }, { }
+	for i, t in ipairs(req.trees) do
+		local add = { }
+		for mode, list in pairs({ [0] = t.main or { }, [1] = t.ws1 or { }, [2] = t.ws2 or { } }) do
+			for _, id in ipairs(list) do local n = assert(build.spec.nodes[id], "no node " .. id); n.allocMode = mode; add[n] = true end
+		end
+		local o = calc({ addNodes = add }, req.full)
+		local r = { }
+		for j, k in ipairs(keys) do local v = o[k]; r[j] = type(v) == "number" and v == v and v ~= math.huge and v or 0 end
+		res[i] = r
+		for n in pairs(add) do n.allocMode = nil end
+	end
+	return { list = res }
 end
 
 -- try every support gem in one socket of a group (index 2..6); returns the output for each
@@ -178,8 +219,35 @@ function ops.alloc(req)
 end
 
 function ops.equip(req)
-	local it = new("Item", req.item); it:NormaliseQuality(); it:BuildAndParseRaw()
+	local it = new("Item"):Item(req.item); it:NormaliseQuality(); it:BuildAndParseRaw()
 	build.itemsTab:AddItem(it, true); build.itemsTab.slots[req.slot]:SetSelItemId(it.id); build.itemsTab:PopulateSlots(); refresh(); return ops.info(req)
+end
+
+-- really equips every case, measures it, then restores the old gear. case = { key, swaps = { { slot, item } }, supports = { names }, skillLevel }
+function ops.gear(req)
+	local tab, res = build.itemsTab, { list = { } }
+	refresh(); res.base = pick(build.calcsTab.mainOutput)
+	for i, c in ipairs(req.cases) do
+		local old = { }
+		local ok, err = pcall(function()
+			for _, s in ipairs(c.swaps or { }) do
+				local slot = assert(tab.slots[s.slot], "no slot " .. s.slot)
+				old[#old + 1] = { slot, slot.selItemId }
+				if s.item then
+					local it = new("Item"):Item(s.item); it:NormaliseQuality(); it:BuildAndParseRaw()
+					tab:AddItem(it, true); slot:SetSelItemId(it.id)
+				else slot:SetSelItemId(0) end
+			end
+			tab:PopulateSlots(); refresh()
+		end)
+		res.list[i] = { key = c.key, output = ok and pick(build.calcsTab.mainOutput) or nil, err = not ok and tostring(err) or nil }
+		if not (req.keep and i == #req.cases) then
+			for j = #old, 1, -1 do old[j][1]:SetSelItemId(old[j][2]) end
+			tab:PopulateSlots()
+		end
+	end
+	refresh()
+	return res
 end
 
 function ops.items()
@@ -201,7 +269,7 @@ function ops.version() return { version = launch and launch.versionNumber, tree 
 realPrint("@@" .. json.encode({ ready = true }))
 io.stdout:flush()
 for line in io.lines() do
-	local req = json.decode(line)
+	local req = json.decode(line, 1, json.null)
 	local t0 = os.clock()
 	local ok, res = xpcall(function() return assert(ops[req.op], "unknown op " .. tostring(req.op))(req) end, function(e) return tostring(e) .. "\n" .. debug.traceback() end)
 	local ans = ok and res or { error = res }

@@ -1,6 +1,6 @@
 # 換界石 / Waystone
 
-> 來源 https://poe2db.tw/tw/Waystones · 擷取 2026-12-12T08:42:29.955Z
+> 來源 https://poe2db.tw/tw/Waystones · 擷取 2026-12-23T20:12:35.095Z
 
 **說明:** 換界石是可以用來前往輿圖上的地圖的物品。
 
@@ -88,9 +88,9 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  失落之塔 頭目戰: 羽毛瘟疫．切札 
  最宏偉的紀念碑，驕傲地矗立在沒有任何觀眾的舞台。
  沙吐 頭目戰: 沙行者 
- 海鳥的天堂。水手的地獄。
+ 飢餓的島嶼正等待下一頓美餐被沖上岸。
  鍛造 頭目戰: 巨型守衛者．瓦斯威德 
- 從來沒有活人燃燒過這些火焰。
+ 這座洞窟燃燒著致命的高溫。
  硫化洞窟 頭目戰: 骨之巨像 , 深坑之王 
  眾多野獸最後一次尋找避難所。
  泥沼 頭目戰: 寒冬之嘲．梨歐娜 
@@ -104,7 +104,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  海角 頭目戰: 墮落之子．哈斯克 
  堅實的牆壁能夠抵禦軍隊，卻無法阻止它帶來的飢荒。
  崇高之巔 頭目戰: 無情者．歐羅頓 
- 大地最後的痕跡，消失在天際之外。
+ 立於此處，令人不禁俯視世人。
  魔影墓場 頭目戰: 暗黑執政官．泰科 
  沉寂的石頭代表著古老的墳墓和忘卻的悲傷。
  靜謐陵墓 頭目戰: 信仰之嘲．融蠟 
@@ -112,7 +112,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  蒸氣之泉 頭目戰: 巨蛇女王．瑪娜莎 
  備受摧殘大地的淚水。
  滲漏 頭目戰: 真菌巨靈 
- 觀眾早已離去，演出卻仍須繼續。
+ 汙穢世代的腐臭家園。
  河畔 頭目戰: 碎顱者．澤寇亞 
  奔騰的水流威脅著要改動地貌。
  乾草原 頭目戰: 反叛鐵鏽之王．葛森 
@@ -124,13 +124,13 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  朽髓 頭目戰: 骨之暴君．札瓦里 
  黑暗籠罩著這些綿延不絕的峽谷。
  瓦爾古城 頭目戰: 邪魔毒蛇．納普阿茲 
- 傲慢使人們相信，他們可以從先人的錯誤中生存下來。
+ 瓦爾克拉斯昔日的風貌，在眼前展開，令人屏息。
  血林 頭目戰: 移動大地．戈里安 
  有毒的樹會結出有害的果實。
  天然井 頭目戰: 天空先知．巴拉克 
  腳下的地面不停移動，令人不安。
  隱密石窟 頭目戰: 骨之暴君．札瓦里 
- 腐化覆蓋了昔日備受喜愛的漫步長廊。
+ 光明所及之處，生命蓬勃發展。
  溪谷 頭目戰: 熾烈衛士．特茲卡特 
  一道深深刻在世界裡的傷口，永遠無法痊癒。
  高山山脊 頭目戰: 烈焰之誓．伊娜提亞 , 冰霜之舌．蓋利達 
@@ -140,13 +140,13 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  堡壘 頭目戰: 霜禍．維納 
  最後的貴族們在治理上備受大眾唾棄。
  小溪 頭目戰: 憎恨之靈．提爾尼 
- 黑暗能量使森林的生命之血凝結。
+ 卡瑪薩邪教早在奧札爾墮落前便將其掏空殆盡。
  緋紅海岸 頭目戰: 燼裔．沃克哈爾 
  漁夫曾在這裡滿載而歸。
  腐蝕 頭目戰: 真菌巨靈 
  孢子在空氣中起舞，只為找到全新的宿主。
  棄置之地 頭目戰: 深坑之王 
- 一座被時間和沙塵摧殘的城市。
+ 貧民窟是王國不敢揭開的一道傷疤。
  肅穆之地 頭目戰: 恐懼之伴．賽菲菈 
  征服者的貪婪會引起被征服者的反抗心。
  巢穴 頭目戰: 真菌巨靈 
@@ -231,7 +231,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  無常之島 頭目戰: 深坑之王 
  被遺棄的流浪者骸骨堆積於此。
  幽殤之園 頭目戰: 恐懼之伴．賽菲菈 
- 綿延不絕的污物與水流輸送設施。
+ 精心安排的人生，在奢華的牢籠中成形。
  崖壁 頭目戰: 勇士．布拉克斯 
  最宏偉的雕塑，並非靠錘子或鑿子雕刻而成。
  沉洞 頭目戰: 白之亞瑪 
@@ -312,7 +312,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  熔岩映照的幽暗中，有什麼正發出隆隆聲響。
  伐林地 頭目戰: 滅親者．莫溫恩 
  砍伐仍在繼續，直至陷入瘋狂。
- 陡斷峭壁 頭目戰: 煉獄之怒．莫瓦克 
+ 陡斷峭壁 頭目戰: 巨型守衛者．瓦斯威德 
  這座洞窟燃燒著致命的高溫。
  妄想幻象異界 map no arrow terrain attachment in area [1] 
  map drop no league tablets [1] 
@@ -434,7 +434,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  殘破原野 頭目戰: 殘忍之炎．艾爾瓦菈 , 霜寒之手．瑞爾 
  衝突與恐懼統治著黑夜。
  河流堡 頭目戰: 幽暗凶靈．薩瑞爾 
- 如今唯有死亡的陰影棲息於此。
+ 為取悅城中居民而造的人造自然景觀。
  盧戈薩 頭目戰: 深邃之女．希沃亞 
  在深淵之中，仍能尋得美感。
  停屍間 頭目戰: 重塑者．米卡塔 
@@ -456,41 +456,41 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  受威脅的聚落 map one chest contains waystone [1] 
  曾居於此的人們，所留下的已寥寥無幾。
  腐化村莊 一座毀於狂熱之火的村莊。
- 貴族墓城 頭目戰: 黃昏使者．斯泰諾 , 黎明呼喚者．崔維安 
+ 貴族墓城 頭目戰: 玷污誓言．席格伯特 , 破碎教則．戈德溫 
  一座建於簡陋墳墓之上的奢華陵寢。
- 設防監獄 頭目戰: 邪惡典獄長．莫里卡 
+ 設防監獄 頭目戰: 恐懼典獄長．歐斯溫 
  狂風呼嘯著穿過這座古老監獄的牢房。
  人質營地 森林邊緣的一處臨時營地。
  亡命商隊 一處專為伏擊毫無戒備的旅人而設的埋伏之地。
  沙漠廣場 map one chest contains waystone [1] 
  凡生活於黃沙之間的人，皆可踏足此地。
- 乾涸蓄水池 頭目戰: 法里登王子．亞茲馬迪 
+ 乾涸蓄水池 頭目戰: 時光之誓．梅斯拉 
  瓦斯提里並非一直都是沙漠。此處曾有流水潺潺……
- 蛇人領地 頭目戰: 眼鏡蛇領主．艾爾札拉 
+ 蛇人領地 頭目戰: 雜響之王．伊赫莫德 
  向蝮蛇部落證明你的價值。
- 不破要塞 頭目戰: 墮炎．沃納斯 
+ 不破要塞 頭目戰: 烈焰暴君．萊爾頓 
  一條開鑿於古老岩石之中、設有防禦工事的通道。
- 無情部落 頭目戰: 飲血者．伊希利茲 , 撕肉者．吉克塔茲 
+ 無情部落 頭目戰: 沸血者．阿瑪提里 , 剝皮者．阿波奇托 
  你的皮肉將被剝下，供眾人觀賞。
  荒蕪沼澤 map one chest contains waystone [1] 
  黃沙與濕熱叢林的交會之處。
- 不祥祭壇 頭目戰: 凍結之爪．拉卡爾 
+ 不祥祭壇 頭目戰: 冰川尖嘯．克里札爾 
  一場隱藏於林間的召喚儀式。
- 迷失者聚落 頭目戰: 迷失長矛．萊塔拉 
+ 迷失者聚落 頭目戰: 霧縛者．瓦夏 
  旅人們踏遍各式各樣的林地。
- 喧鬧獸園 頭目戰: 沙地潛獵者．吉爾加基爾 
+ 喧鬧獸園 頭目戰: 沙丘居民．卡拉許 
  囚禁著來自瓦爾克拉斯各地的野獸。
- 死靈法師集會 頭目戰: 骨術師．泰克．博．古格 
+ 死靈法師集會 頭目戰: 惡毒之舌．雷克．塔克．波爾 
  灰燼與骸骨染黑了黃沙。
  狂亂村莊 一個陷入瘋狂與腐化的部落。
  沿海戰營 map one chest contains waystone [1] 
  潮汐與黃沙征戰不休。
  駐防莊園 一座腐朽莊園綿延不絕的殘骸。
- 荒廢燈塔 頭目戰: 不屈者．普魯維斯 
+ 荒廢燈塔 頭目戰: 無神者．阿瓦利烏斯 
  沒有船隻敢冒險停靠於那陰暗的港口。
- 險惡挖掘場 頭目戰: 恐懼行刑官．瓦倫 
+ 險惡挖掘場 頭目戰: 遭唾棄的戰斧．波頓 
  停止挖掘的人，終將成為灰漿。
- 古靈聖域 頭目戰: 破裂者．凱羅斯 
+ 古靈聖域 頭目戰: 受難者．帕倫 
  古靈依舊存在，其主人卻早已逝去。
  拉斯米爾城堡 頭目戰: 拉斯米爾軍閥．埃爾德拉 
  一座開鑿於山壁之中的堅固城堡……
@@ -508,40 +508,40 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  山巔指引 一名行商在險峻的時代販售商品。
  靜謐聖所 一名行商在險峻的時代販售商品。
  藏身處：莊園 昔日輝煌的一抹殘影。
- 小徑 頭目戰: 白之亞瑪 
+ 小徑 頭目戰: 憎恨之靈．提爾尼 
  卡瑪薩邪教早在奧札爾墮落前便將其掏空殆盡。
  群鳥聚落 頭目戰: 羽毛瘟疫．切札 
  羽毛點綴著遍布鳥類殘骸的峭壁。
  灰燼之地 頭目戰: 污垢女王 
  沒有任何神智清醒的生靈會踏足這片灰燼荒原。
- 腐敗之地 頭目戰: 恐懼之伴．賽菲菈 
+ 腐敗之地 頭目戰: 狂暴之王 
  綿延不絕的污物與水流輸送設施。
- 渡口 頭目戰: Remius, Auria's Chosen Son 
+ 渡口 頭目戰: 歐力亞的天選之子．雷米烏斯 
  一條河流從你我相會的道路下方流過。
  莊園城堡 [DNT] Flavour Text
- 城市公園 頭目戰: The Heinous Violation 
+ 城市公園 頭目戰: 幽暗凶靈．薩瑞爾 
  為取悅城中居民而造的人造自然景觀。
- 陵墓 頭目戰: Core of the Blight 
+ 陵墓 頭目戰: 凋落之核 
  富人的骸骨，卻不配安放於藏骨堂中。
- 修道院 頭目戰: 骨之暴君．札瓦里 
+ 修道院 頭目戰: 歐力亞的天選之子．雷米烏斯 
  腐化覆蓋了昔日備受喜愛的漫步長廊。
- 療養院 頭目戰: 貧民保姆．愛爾薩 
+ 療養院 頭目戰: 閹割者．瑪戈 
  踏入此地之人，務必守住自己的心智。
- 歌舞廳 頭目戰: 真菌巨靈 
+ 歌舞廳 頭目戰: 放浪者．瓦倫提諾 
  觀眾早已離去，演出卻仍須繼續。
- 神聖高地 頭目戰: Mortin, the Sworn Guardian 
+ 神聖高地 頭目戰: 無情者．歐羅頓 
  立於此處，令人不禁俯視世人。
- 孤絕之地 頭目戰: 覆鱗者．澤拉斯 
+ 孤絕之地 頭目戰: 沙行者 
  飢餓的島嶼正等待下一頓美餐被沖上岸。
- 王國之緣 頭目戰: 監守中士．奧迪格 
+ 王國之緣 頭目戰: 深坑之王 
  貧民窟是王國不敢揭開的一道傷疤。
- 海港 頭目戰: 救世者之槌．馬格努斯 
+ 海港 頭目戰: 清算之槌．烏爾托爾 
  一座沒有船帆迎接海風的港灣。
- 圓頂群 頭目戰: 特拉特斯獨眼巨人．薩克斯 
+ 圓頂群 頭目戰: 獨眼者．特里維頓 
  夜色照亮了貴族們開闢的陰險路徑。
- 檔案庫 頭目戰: Acheron, Priest of the Damned 
+ 檔案庫 頭目戰: 詛亡祭司．阿刻戎 
  華美的殿堂之中，信仰與知識相互交織。
- 環道 頭目戰: 覆殼惡魔．特里托 
+ 環道 頭目戰: 寶石覆殼者．奈托爾 
  昔日的競技場，角鬥士在此成為冠軍。
  艾茲麥城堡 區域中怪物都處於伏擊狀態
  一座開鑿於山壁之中的堅固城堡……
@@ -550,27 +550,26 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  卡魯城堡 區域中怪物都處於伏擊狀態
  一座由木材與潮汐共同塑造的沿海軍營……
  被圍困的村莊 無數翅膀拍動的聲響，幾乎淹沒了村民的慘叫……
- 郊區 頭目戰: 覆殼惡魔．特里托 
- [DNT] FIll me in!
+ 郊區 頭目戰: 暗黑執政官．泰科 
+ 沉寂的石頭代表著古老的墳墓和忘卻的悲傷。
  劇場 頭目戰: 死亡化身 
- The spectacles of man oft end in bloodshed.
- 赤貧居所 頭目戰: 黑鴉 
- map block ritual at boss area [1] 
- 明亮的色彩掩蓋住底下的腐敗。
- 廣場 頭目戰: 真菌巨靈 
- 孢子在空氣中起舞，只為找到全新的宿主。
- 地窖迴廊 頭目戰: 巨蛇女王．瑪娜莎 
- 備受摧殘大地的淚水。
- 居所 頭目戰: 霜禍．維納 
- 最後的貴族們在治理上備受大眾唾棄。
- 碼頭 頭目戰: 深海領主．瑪爾戈 
- 大海最終會歸還一切。即便是死者也不例外。
- 樓中樓 頭目戰: 真菌巨靈 
- 孢子在空氣中起舞，只為找到全新的宿主。
- 惡靈學院 頭目戰: Mortin, the Sworn Guardian 
- Curated lives shaped within an extravagant cage.
- 眺望台 頭目戰: 救世者之槌．馬格努斯 
- A breathtaking view of what Wraeclast once was.
+ 世人的盛大演出，往往以流血收場。
+ 赤貧居所 頭目戰: 閹割者．瑪戈 
+ Dreary ruins born of imposed suffering.
+ 廣場 頭目戰: 可憎褻瀆 
+ Shadow oozes from the cracks of gilded glory.
+ 地窖迴廊 頭目戰: 凋落之核 
+ A foul plague spreads among noble bones.
+ 居所 頭目戰: 寶石覆殼者．奈托爾 
+ Decadence built upon the backs of pious fools.
+ 碼頭 頭目戰: 征服者．雷諾爾 
+ Skies as black as the wrathful water below.
+ 樓中樓 頭目戰: 詛亡祭司．阿刻戎 
+ They march to their death, urged ever onward.
+ 惡靈學院 頭目戰: 恐懼之伴．賽菲菈 
+ 精心安排的人生，在奢華的牢籠中成形。
+ 眺望台 頭目戰: 邪魔毒蛇．納普阿茲 
+ 瓦爾克拉斯昔日的風貌，在眼前展開，令人屏息。
  Map Legends /37 
  當前地點
  地圖節點 
@@ -607,93 +606,9 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  充能 瓦爾烽塔 
  收集 維里西姆痕跡 
  完成所有 裂痕巢穴 
- Conquerors
+ Open all Supply Chests 
  無名先知 
- Map Device Recipes /14 
- 物品 地圖 等級 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- 聖物寶庫 65 
- Desecrated Waystone Mods /19 
- 名稱 Pre/Suf Description 
- 深淵的 前綴 增加 (50 — 100) %深淵怪物賦予的經驗
- map map item drop chance +% final from map [20] 
- map pack size +% final from map [16] 
- 深淵的 前綴 區域中含有額外 (2 — 3) 道 深淵 
- map item drop rarity +% final from map [25] 
- map map item drop chance +% final from map [20] 
- 深淵的 前綴 增加 (50 — 100) % 深淵 生成的怪物數量
- map map item drop chance +% final from map [20] 
- map pack size +% final from map [12] 
- 深淵的 前綴 深淵 生成 3 隻額外 稀有 怪物
-此區域被深淵佔據
-區域中含有額外 (14 — 18) 道 深淵 
- map map item drop chance +% final from map [25] 
- map pack size +% final from map [10] 
- 深淵的 前綴 深淵能通往一名深淵頭目
- map item drop rarity +% final from map [25] 
- map map item drop chance +% final from map [10] 
- 深淵的 前綴 區域含有額外 1 位培育之后
- map map item drop chance +% final from map [25] 
- map pack size +% final from map [12] 
- 深淵的 前綴 深淵坑洞有 (50 — 80) %機率生成的所有怪物稀有度至少為魔法
-深淵裂縫有 (40 — 60) %機率生成的所有怪物稀有度至少為魔法
- map map item drop chance +% final from map [25] 
- map number of magic packs +% [40] 
- 深淵的 前綴 深淵能通往絕望深淵
- map item drop rarity +% final from map [25] 
- map map item drop chance +% final from map [20] 
- 深淵的 前綴 深淵 怪物根據每1關閉的坑洞增加難度和獎勵
- map map item drop chance +% final from map [20] 
- map pack size +% final from map [12] 
- 深淵的 前綴 區域中的 深淵 坑洞總是含有獎勵
- map map item drop chance +% final from map [25] 
- map number of magic packs +% [40] 
- map number of rare packs +% [30] 
- 深淵的 前綴 區域中 自然生成 的 稀有 怪物擁有 1 個額外深淵 詞綴 
- map map item drop chance +% final from map [25] 
- map number of rare packs +% [30] 
- 消耗之 後綴 區域中 自然生成 的 稀有 怪物會對他們 存在範圍 中遭擊殺的怪物進行 噬魂 
-玩家在區域中擊殺 稀有 怪物時會偷取其 噬魂者 
- map map item drop chance +% final from map [25] 
- map pack size +% final from map [18] 
- 循環之 後綴 每10秒玩家和其 召喚物 有3秒無法造成傷害
- map map item drop chance +% final from map [40] 
- map number of rare packs +% [50] 
- 降速之 後綴 玩家 近期 每使用一個技能便有 3 %更少移動與 技能速度 
- map item drop rarity +% final from map [45] 
- map map item drop chance +% final from map [25] 
- 攫取之 後綴 怪物 擊中 時造成 1 層 緩速藤蔓 
- map map item drop chance +% final from map [30] 
- map pack size +% final from map [22] 
- 報應之 後綴 擊殺1隻 稀有或傳奇 怪物後
-玩家受到 死亡印記 ，持續 10 秒
- map item drop rarity +% final from map [40] 
- map map item drop chance +% final from map [25] 
- map pack size +% final from map [10] 
- 虹吸之 後綴 區域中有多個魔力吸收地面
- map ground effect patches per 100 tiles [10] 
- map ground effect radius [16] 
- map ground mana siphoning base lightning damage to deal per minute [7200] 
- map ground mana siphoning mana degeneration per minute [1200] 
- map map item drop chance +% final from map [35] 
- map pack size +% final from map [18] 
- 聯合之 後綴 map map item drop chance +% final from map [20] 
- map pack size +% final from map [22] 
- 聯合之 後綴 map map item drop chance +% final from map [25] 
- map number of rare packs +% [50] 
- Waystone Ref /19 
+ Waystone Ref /116 
  換界石 
 換界石是可以用來前往輿圖上的地圖的物品。
 更高階級的換界石可以開啟更高等級的區域，含有更加困難、但也掉落高等級物品的怪物，且可以使用更高等級的輿圖天賦。
@@ -731,6 +646,54 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  深淵碑牌 同時會增加 25 %無盡深淵中的怪物擁有 深淵詞綴 的機率
  深淵碑牌 同時會增加 25 %無盡深淵中的怪物擁有巫妖詞綴的機率
  深淵碑牌 同時會增加 4 %無盡深淵中的怪物群大小
+ 聖祖之力 
+ 適用於 等級 75 以上的 區域
+ 需要完成聖祖殿 
+ 每有一個影響地圖區域的 碑牌 ，即增加 3 %你 換界石 的固定詞綴效果
+ 地圖每有一條固定詞綴，即增加 2 %怪物掉落的物品稀有度
+ 增加 18 %傳奇怪物掉落物品的稀有度
+ 增加 20 %你地圖內的 傳奇 怪物掉落 卓越物品 的機率
+ 卓越之境 
+ 適用於 等級 75 以上的 區域
+ 需要完成燃燒豐碑 
+ 你的 碑牌 可以被升級成稀有等級並+1最大詞綴數量
+ 可以找到 卓越 武器和 護甲 
+ 增加 15 % 地圖頭目 掉落的 換界石 數量
+ 適應性生物學 
+ 適用於 等級 70 以上的 區域
+ 需要完成東側或西側閘門 
+ 增加 10 % 地圖頭目 掉落的 換界石 數量
+ +1 稀有 怪物的最大 怪物詞綴 
+每一 怪物詞綴 會賦予增加至少100%掉落物品的稀有度
+ 增加 65 % 稀有 怪物的 怪物詞綴 機率
+ 增加 10 %找到的 碑牌 數量
+ 突變怪物 
+ 適用於 等級 70 以上的 區域
+ 需要完成東側或西側閘門 
+ 增加 10 % 地圖頭目 掉落的 換界石 數量
+ +1 稀有 怪物的最大 怪物詞綴 
+每一 怪物詞綴 會賦予增加至少100%掉落物品的稀有度
+ 增加 65 % 稀有 怪物的 怪物詞綴 機率
+ 增加 10 %找到的 碑牌 數量
+ 億萬年的汙染 
+ 現在可以找到 輻照先行者碑牌 
+ 魔法怪物每擁有一條 怪物詞綴 ，即增加 5 %掉落的物品 稀有度 
+ 增加 10 % 地圖頭目 掉落的 換界石 數量
+ 增加 110 % 魔法 怪物
+ 億萬年的惡化 
+ 複製每個區域中的 1 名 稀有 怪物
+ 增加 10 % 地圖頭目 掉落的 換界石 數量
+ 碑牌 同時會增加 10 %其賦予機制中怪物
+掉落的物品稀有度
+ 增加 75 % 稀有 怪物
+ 億萬年的宰制 
+ 增加 20 %你地圖內 地圖頭目 掉落物品的 稀有度 
+ 強大地圖頭目 可以掉落 總督先行者碑牌 
+ 增加 10 % 地圖頭目 掉落的 換界石 數量
+ 增加 15 %傳奇怪物掉落物品的稀有度
+ 同道流亡者 
+ 增加 300 % 盜賊流亡者 機率
+ 盜賊流亡者 有 10 %機率額外掉落一個 換界石 
  可用的復活 
 大部分的終局內容允許一定的死亡次數，於次數達到上限後便無法再次進入區域。除了與頭目戰鬥的時候之外，大部分的區域允許因其他原因而無限次數的離開和重新進入。
 在頭目戰中死亡時， 地圖擁有者 可以讓所有玩家在一個新的區域副本中重生，再次嘗試與頭目戰鬥。
@@ -767,134 +730,216 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
 終局任務是遍佈輿圖的戰鬥。
 你可以在輿圖上選擇一個可進入的任務並提供 換界石 來開始任務。
 你將前往戰場，且需要整頓部隊準備開戰。
- 換界石 Mods /107 
- 等級 Pre/Suf Description 
- 1 前綴 
- 1 後綴 稀有怪物有 1 個額外詞綴
+ 稀有怪物有 1 個額外詞綴
 增加 10 %此區域找到的 換界石 
-增加 25 % 稀有 怪物 
- 1 前綴 怪物造成等同於傷害 (5 — 9) %的額外火焰傷害
+增加 25 % 稀有 怪物
+ Waystones_low_tier Suffix
+ 怪物造成等同於傷害 (5 — 9) %的額外火焰傷害
 怪物擁有 16 %更多 效用 
 此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (10 — 14) %的額外火焰傷害
-怪物擁有 16 %更多 效用 
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (15 — 19) %的額外火焰傷害
-怪物擁有 16 %更多 效用 
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (20 — 24) %的額外火焰傷害
-怪物擁有 16 %更多 效用 
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (5 — 9) %的額外冰冷傷害
+ Waystones_low_tier Prefix
+ 怪物造成等同於傷害 (5 — 9) %的額外冰冷傷害
 此區域找到的物品擁有 14 %更多 稀有度 
 此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (10 — 14) %的額外冰冷傷害
-此區域找到的物品擁有 14 %更多 稀有度 
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (15 — 19) %的額外冰冷傷害
-此區域找到的物品擁有 14 %更多 稀有度 
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (20 — 24) %的額外冰冷傷害
-此區域找到的物品擁有 14 %更多 稀有度 
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (5 — 9) %的額外閃電傷害
+ Waystones_low_tier Prefix
+ 怪物造成等同於傷害 (5 — 9) %的額外閃電傷害
  8 %更多怪物群大小
 此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (10 — 14) %的額外閃電傷害
- 8 %更多怪物群大小
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (15 — 19) %的額外閃電傷害
- 8 %更多怪物群大小
-此區域找到 15 %更多 換界石 
- 1 前綴 怪物造成等同於傷害 (20 — 24) %的額外閃電傷害
- 8 %更多怪物群大小
-此區域找到 15 %更多 換界石 
- 1 前綴 增加 (5 — 9) %怪物傷害
+ Waystones_low_tier Prefix
+ 增加 (5 — 9) %怪物傷害
  25 %更多 魔法和稀有 怪物
  稀有 怪物有 25 %更多 怪物詞綴 機率
 此區域找到 20 %更多 換界石 
- 1 前綴 增加 (10 — 14) %怪物傷害
- 25 %更多 魔法和稀有 怪物
- 稀有 怪物有 25 %更多 怪物詞綴 機率
-此區域找到 20 %更多 換界石 
- 1 前綴 增加 (15 — 19) %怪物傷害
- 25 %更多 魔法和稀有 怪物
- 稀有 怪物有 25 %更多 怪物詞綴 機率
-此區域找到 20 %更多 換界石 
- 1 前綴 增加 (20 — 24) %怪物傷害
- 25 %更多 魔法和稀有 怪物
- 稀有 怪物有 25 %更多 怪物詞綴 機率
-此區域找到 20 %更多 換界石 
- 1 前綴 怪物增加 (10 — 15) % 攻擊 、施放、移動速度
- 9 %更多怪物群大小
-此區域找到 25 %更多 換界石 
- 1 前綴 增加 (80 — 120) %怪物的 暴擊 率
+ Waystones_low_tier Prefix
+ 增加 (80 — 120) %怪物的 暴擊 率
  +(11 — 15) %怪物 暴擊傷害加成 
  9 %更多怪物群大小
 此區域找到 15 %更多 換界石 
- 1 前綴 增加 (140 — 180) %怪物的 暴擊 率
- +(16 — 20) %怪物 暴擊傷害加成 
- 9 %更多怪物群大小
-此區域找到 15 %更多 換界石 
- 1 前綴 增加 (200 — 240) %怪物的 暴擊 率
- +(21 — 25) %怪物 暴擊傷害加成 
- 9 %更多怪物群大小
-此區域找到 15 %更多 換界石 
- 1 前綴 增加 (260 — 300) %怪物的 暴擊 率
- +(26 — 30) %怪物 暴擊傷害加成 
- 9 %更多怪物群大小
-此區域找到 15 %更多 換界石 
- 1 前綴 (10 — 14) %更多怪物生命
+ Waystones_low_tier Prefix
+ (10 — 14) %更多怪物生命
  23 %更多 魔法和稀有 怪物
  稀有 怪物有 23 %更多 怪物詞綴 機率
 此區域找到 15 %更多 換界石 
- 1 前綴 (15 — 19) %更多怪物生命
- 23 %更多 魔法和稀有 怪物
- 稀有 怪物有 23 %更多 怪物詞綴 機率
-此區域找到 15 %更多 換界石 
- 1 前綴 (20 — 25) %更多怪物生命
- 23 %更多 魔法和稀有 怪物
- 稀有 怪物有 23 %更多 怪物詞綴 機率
-此區域找到 15 %更多 換界石 
- 1 前綴 (26 — 30) %更多怪物生命
- 23 %更多 魔法和稀有 怪物
- 稀有 怪物有 23 %更多 怪物詞綴 機率
-此區域找到 15 %更多 換界石 
- 1 後綴 + (20 — 24) %怪物元素抗性
+ Waystones_low_tier Prefix
+ + (20 — 24) %怪物元素抗性
 此區域找到的物品擁有 14 %更多 稀有度 
 此區域找到 10 %更多 換界石 
- 1 後綴 + (25 — 29) %怪物元素抗性
-此區域找到的物品擁有 14 %更多 稀有度 
-此區域找到 10 %更多 換界石 
- 1 後綴 + (30 — 34) %怪物元素抗性
-此區域找到的物品擁有 14 %更多 稀有度 
-此區域找到 10 %更多 換界石 
- 1 後綴 + (35 — 40) %怪物元素抗性
-此區域找到的物品擁有 14 %更多 稀有度 
-此區域找到 10 %更多 換界石 
- 1 後綴 怪物為 裝甲的 
+ Waystones_low_tier Suffix
+ 怪物為 裝甲的 
  18 %更多 魔法和稀有 怪物
  稀有 怪物有 18 %更多 怪物詞綴 機率
 此區域找到 15 %更多 換界石 
- 1 後綴 怪物為 閃避的 
+ Waystones_low_tier Suffix
+ Sacrifice_of_the_Vaal Suffix
+ Nightmare_map Suffix
+ 怪物為 閃避的 
  6 %更多怪物群大小
 此區域找到 15 %更多 換界石 
- 1 後綴 怪物獲得等同於最大生命 (12 — 25) %的額外最大 能量護盾 
+ Waystones_low_tier Suffix
+ Sacrifice_of_the_Vaal Suffix
+ Nightmare_map Suffix
+ 怪物獲得等同於最大生命 (12 — 25) %的額外最大 能量護盾 
 此區域找到的物品擁有 13 %更多 稀有度 
 此區域找到 15 %更多 換界石 
- 1 前綴 怪物有 (13 — 19) %機率在 擊中 時造成 中毒 
+ Waystones_low_tier Suffix
+ Sacrifice_of_the_Vaal Suffix
+ Nightmare_map Suffix
+ 怪物有 (13 — 19) %機率在 擊中 時造成 中毒 
  7 %更多怪物群大小
 此區域找到 10 %更多 換界石 
- 1 前綴 怪物有 (20 — 26) %機率在 擊中 時造成 中毒 
+ Waystones_low_tier Prefix
+ 怪物有 (5 — 10) %機率在 擊中 時引起 流血 
+怪物擁有 13 %更多 效用 
+此區域找到 10 %更多 換界石 
+ Waystones_low_tier Prefix
+ 增加 (30 — 39) %怪物異常狀態門檻
+增加 (30 — 39) %怪物的暈眩門檻
+怪物擁有 13 %更多 效用 
+此區域找到 10 %更多 換界石 
+ Waystones_low_tier Suffix
+ 怪物 破壞的護甲值 等同於造成的 (15 — 20) % 物理傷害 
+ 19 %更多 魔法和稀有 怪物
+ 稀有 怪物有 19 %更多 怪物詞綴 機率
+此區域找到 10 %更多 換界石 
+ Waystones_low_tier Prefix
+ 怪物增加 (10 — 20) %命中值
  7 %更多怪物群大小
 此區域找到 10 %更多 換界石 
- 1 前綴 怪物有 (27 — 33) %機率在 擊中 時造成 中毒 
+ Waystones_low_tier Prefix
+ 怪物造成等同於傷害 (5 — 9) %的額外混沌傷害
+此區域找到的物品擁有 15 %更多 稀有度 
+此區域找到 15 %更多 換界石 
+ Waystones_low_tier Prefix
+ 增加 (50 — 60) %怪物的暈眩累積
+怪物擁有 13 %更多 效用 
+此區域找到 15 %更多 換界石 
+ Waystones_low_tier Prefix
+ 怪物增加 (60 — 79) % 元素 異常狀態施加 
+此區域找到的物品擁有 11 %更多 稀有度 
+此區域找到 15 %更多 換界石 
+ Waystones_low_tier Suffix
+ 怪物發射 2 個額外投射物
+ 9 %更多怪物群大小
+此區域找到 25 %更多 換界石 
+ Waystones_low_tier Prefix
+ 增加怪物 50 %範圍效果
+此區域找到 20 %更多 換界石 
+ Waystones_low_tier Suffix
+ 玩家正在持續被 衰弱 詛咒 
+怪物擁有 16 %更多 效用 
+此區域找到 20 %更多 換界石 
+ Waystones_low_tier Suffix
+ Sacrifice_of_the_Vaal Suffix
+ Nightmare_map Suffix
+ 玩家正在持續被 時空鎖鏈 詛咒 
+ 8 %更多怪物群大小
+此區域找到 20 %更多 換界石 
+ Waystones_low_tier Suffix
+ Sacrifice_of_the_Vaal Suffix
+ Nightmare_map Suffix
+ 玩家正在持續被 元素要害 詛咒 
+此區域找到的物品擁有 13 %更多 稀有度 
+此區域找到 20 %更多 換界石 
+ Waystones_low_tier Suffix
+ Sacrifice_of_the_Vaal Suffix
+ Nightmare_map Suffix
+ 區域中有多個 點燃地面 
+怪物擁有 15 %更多 效用 
+此區域找到 15 %更多 換界石 
+ ground fire art variation [1033] 
+ map ground effect patches per 100 tiles [4] 
+ map ground effect radius [20] 
+ Waystones_low_tier Suffix
+ 區域會有多塊 冰緩地面 
+此區域找到的物品擁有 12 %更多 稀有度 
+此區域找到 15 %更多 換界石 
+ ground ice art variation [1014] 
+ map ground effect patches per 100 tiles [3] 
+ map ground effect radius [26] 
+ Waystones_low_tier Suffix
+ 區域會有多塊 感電地面 
+ 7 %更多怪物群大小
+此區域找到 15 %更多 換界石 
+ ground lightning art variation [1011] 
+ map ground effect patches per 100 tiles [5] 
+ map ground effect radius [17] 
+ Waystones_low_tier Suffix
+ 怪物傷害穿透 (6 — 8) %元素抗性
+此區域找到的物品擁有 16 %更多 稀有度 
+此區域找到 20 %更多 換界石 
+ Waystones_low_tier Prefix
+ 玩家 (-4 — -3) %最大抗性
+ 10 %更多怪物群大小
+此區域找到 25 %更多 換界石 
+ Waystones_low_tier Suffix
+ 減少 (24 — 20) %玩家獲得的 藥劑 充能
+ 7 %更多怪物群大小
+此區域找到 15 %更多 換界石 
+ Waystones_low_tier Suffix
+ 玩家擁有 (29 — 20) %更少生命和 能量護盾 恢復率
+此區域找到的物品擁有 15 %更多 稀有度 
+此區域找到 20 %更多 換界石 
+ Waystones_low_tier Suffix
+ 玩家有 (20 — 15) %更少冷卻時間恢復率
+此區域找到的物品擁有 12 %更多 稀有度 
+此區域找到 15 %更多 換界石 
+ Waystones_low_tier Suffix
+ 怪物遭 暴擊 時，減少 (15 — 19) %承受的額外傷害
+ 18 %更多 魔法和稀有 怪物
+ 稀有 怪物有 18 %更多 怪物詞綴 機率
+此區域找到 10 %更多 換界石 
+ Waystones_low_tier Suffix
+ 怪物身上的 詛咒 具有 (30 — 20) %更少 效果 
+此區域找到的物品擁有 10 %更多 稀有度 
+此區域找到 10 %更多 換界石 
+ Waystones_low_tier Suffix
+ 怪物造成等同於傷害 (10 — 14) %的額外火焰傷害
+怪物擁有 16 %更多 效用 
+此區域找到 15 %更多 換界石 
+ Waystones_mid_tier Prefix
+ 怪物造成等同於傷害 (10 — 14) %的額外冰冷傷害
+此區域找到的物品擁有 14 %更多 稀有度 
+此區域找到 15 %更多 換界石 
+ Waystones_mid_tier Prefix
+ 怪物造成等同於傷害 (10 — 14) %的額外閃電傷害
+ 8 %更多怪物群大小
+此區域找到 15 %更多 換界石 
+ Waystones_mid_tier Prefix
+ 增加 (10 — 14) %怪物傷害
+ 25 %更多 魔法和稀有 怪物
+ 稀有 怪物有 25 %更多 怪物詞綴 機率
+此區域找到 20 %更多 換界石 
+ Waystones_mid_tier Prefix
+ 增加 (140 — 180) %怪物的 暴擊 率
+ +(16 — 20) %怪物 暴擊傷害加成 
+ 9 %更多怪物群大小
+此區域找到 15 %更多 換界石 
+ Waystones_mid_tier Prefix
+ (15 — 19) %更多怪物生命
+ 23 %更多 魔法和稀有 怪物
+ 稀有 怪物有 23 %更多 怪物詞綴 機率
+此區域找到 15 %更多 換界石 
+ Waystones_mid_tier Prefix
+ + (25 — 29) %怪物元素抗性
+此區域找到的物品擁有 14 %更多 稀有度 
+此區域找到 10 %更多 換界石 
+ Waystones_mid_tier Suffix
+ 怪物有 (20 — 26) %機率在 擊中 時造成 中毒 
  7 %更多怪物群大小
 此區域找到 10 %更多 換界石 
- 1 前綴 怪物有 (34 — 40) %機率在 擊中 時造成 中毒 
- 7 %更多怪物群大小
+ Waystones_mid_tier Prefix
+ 怪物有 (10 — 15) %機率在 擊中 時引起 流血 
+怪物擁有 13 %更多 效用 
 此區域找到 10 %更多 換界石 
- 1 前綴 怪物有 (5 —
+ Waystones_mid_tier Prefix
+ 增加 (50 — 59) %怪物異常狀態門檻
+增加 (40 — 49) %怪物的暈眩門檻
+怪物擁有 13 %更多 效用 
+此區域找到 10 %更多 換界石 
+ Waystones_mid_tier Suffix
+ 怪物 破壞的護甲值 等同於造成的 (20 — 25) % 物理傷害 
+ 19 %更多 魔法和稀有 怪物
+ 稀有 怪
 ```
 
 ## English
@@ -1195,8 +1240,8 @@ Contains an Imprisoned Boss that absorbs Essences from Rare Monsters
  Something rumbles in the lava-lit gloom.
  Deforestation Boss Fights: Morwyn, the Kinslayer 
  The felling continues, unto insanity.
- Precipice Boss Fights: Morvak, the Infernal 
- This cavern burns hot and deadly.
+ Forge Boss Fights: Vastweld, the Colossal Guardian 
+ No living hands ever stoked these flames.
  Simulacrum of Delusion map no arrow terrain attachment in area [1] 
  map drop no league tablets [1] 
  map disable portal use [1] 
@@ -1315,5 +1360,5 @@ and death.
  They dig not to discover, but to escape.
  Ice Cave Boss Fights: The Frostborn Fiend 
  The chill is second only to the stench.
- Razed Fields Boss Fi
+ Razed
 ```
