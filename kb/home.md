@@ -21,7 +21,7 @@
 
 <!-- box: key | 滅世螺旋弓 潛伏者 -->
 
-Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照 poe.ninja 前 18 名同流派玩家。全部做完約 230–250 崇高。**[打開攻略 →](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)**
+Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照 poe.ninja 前 18 名同流派玩家。全部做完約 215–240 崇高。**[打開攻略 →](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)**
 
 <!-- /box -->
 
@@ -40,6 +40,7 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 - **[指定一條詞綴](04-mechanics/emotions-and-essences-1.0.md)** 合金、液態情感、精髓能加什麼。
 - **[通貨價格](07-economy/prices-conquerors-of-wraeclast.md)** 1 神聖 = <!--p:@div-->304<!--/p--> 崇高（<!--p:@date-->2026-12-24<!--/p-->）。
 - **[物品過濾器](../filters/README.md)** 每個流派三個階段，下載就能用。
+- **[回血和回魔](04-mechanics/recovery-1.0.md)** 血補不回來、藥劑空了怎麼辦。
 - **[輔助寶石的隱藏條件](04-mechanics/support-constraints-1.0.md)** 為什麼這顆輔助沒有效果。
 - **[國際服交易](07-economy/trade-guide-1.0.md)** 直接購買、定價、避免被騙。
 

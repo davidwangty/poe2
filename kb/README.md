@@ -45,6 +45,7 @@
 
 - [核心規則](04-mechanics/core-mechanics-and-crafting.md)：想知道「為什麼打不痛、為什麼會死」的人
 - [流派運作細節](04-mechanics/how-builds-work-1.0.md)：照著攻略玩，但想知道「為什麼要這樣按」的人
+- [回血和回魔](04-mechanics/recovery-1.0.md)：血或魔力常常補不回來、藥劑一直是空的人
 - [機制字典（官方提示字）](04-mechanics/keywords-1.0.md)
 - [技能寶石：在哪切、幾級能用](04-mechanics/gems-skills-1.0.md)
 - [輔助寶石一覽](04-mechanics/gems-supports-1.0.md)
@@ -92,4 +93,4 @@
 
 ## 原始資料
 
-- [PoE2DB 參考頁](90-reference/poe2db/)：499 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+- [PoE2DB 參考頁](90-reference/poe2db/)：503 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
