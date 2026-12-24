@@ -1399,6 +1399,311 @@ Show
 # ==============================================================================
 `,
   },
+
+  gasArrowCampaign: {
+    match: /2-semi-strict/i,
+    out: 'filters/15-Infiltrator-GasArrow-Campaign.filter',
+    stageTitle: '階段 1：第 1–6 章劇情 (NeverSink 1.0 Semi-Strict + 毒氣箭漩渦置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 毒氣箭漩渦潛伏者 (Gas Arrow + Blazing Vortex Infiltrator)
+# 階段 1：第 1–6 章劇情 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
+# 紅色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [GA-1] 會用到的傳奇基底：希望之火（部落弓）、憤怒的誕生（岩石脛甲）、萌芽希望（解凍護符）
+Show
+    Rarity Unique
+    BaseType "Tribal Bow" "Stone Greaves" "Thawing Charm"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 239 68 68 255
+    SetBackgroundColor 153 27 27 255
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+# [GA-2] 稀有弓：每秒傷害比手上的高就換，Lv 50 換希望之火
+Show
+    Class == "Bows"
+    Rarity Rare
+    AreaLevel <= 55
+    SetFontSize 43
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 1 Red Hexagon
+
+# [GA-3] 魔法弓：看物理傷害
+Show
+    Class == "Bows"
+    Rarity Magic
+    AreaLevel <= 45
+    SetFontSize 37
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 225
+    SetBackgroundColor 52 14 14 215
+
+# [GA-4] 箭袋：弓技能傷害、攻擊速度
+Show
+    Class == "Quivers"
+    Rarity Magic Rare
+    SetFontSize 40
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 2 Red Triangle
+
+# [GA-5] 鞋子：看移動速度。Lv 33 穿憤怒的誕生
+Show
+    Class == "Boots"
+    Rarity Magic Rare
+    AreaLevel <= 33
+    SetFontSize 38
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+
+# [GA-6] 項鍊（全部投射物技能等級、琥珀護身符給力量）、戒指（攻擊附加傷害）、腰帶（力量）
+Show
+    Class == "Amulets" "Rings" "Belts"
+    Rarity Rare
+    SetFontSize 40
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 2 Red Circle
+
+# [GA-7] 閃避、能量護盾的稀有防具：看生命和抗性
+Show
+    Class == "Body Armours" "Helmets" "Gloves"
+    Rarity Rare
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 235
+    SetBackgroundColor 52 14 14 225
+
+# [GA-8] 要插的符文：鍛鐵符文（練等的弓）、爵士邁爾克的盛夏符文（希望之火）
+Show
+    BaseType "Iron Rune" "Thane Myrk's Rune of Summer"
+    SetFontSize 40
+    SetTextColor 254 202 202 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 52 14 14 245
+    PlayAlertSound 2 220
+    PlayEffect Red
+    MinimapIcon 1 Red Diamond
+
+${CLEAN_CAMPAIGN_WHITES}
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  gasArrowEarlyMaps: {
+    match: /3-strict/i,
+    out: 'filters/16-Infiltrator-GasArrow-EarlyMaps.filter',
+    stageTitle: '階段 2：輿圖初期 T1–T10 (NeverSink 1.0 Strict + 毒氣箭漩渦置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 毒氣箭漩渦潛伏者 (Gas Arrow + Blazing Vortex Infiltrator)
+# 階段 2：輿圖初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 紅色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [GA-1] 會用到的傳奇基底：希望之火（部落弓）、憤怒的誕生（岩石脛甲）、萌芽希望（解凍護符）
+Show
+    Rarity Unique
+    BaseType "Tribal Bow" "Stone Greaves" "Thawing Charm"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 239 68 68 255
+    SetBackgroundColor 153 27 27 255
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+# [GA-2] 稀有珠寶：全部撿起來鑑定。「擊中時虛弱／致盲／施加曝曬」三種後綴自己要用，也很好賣
+Show
+    Class == "Jewels"
+    Rarity Rare
+    BaseType == "Emerald" "Ruby" "Sapphire"
+    SetFontSize 45
+    SetTextColor 254 226 226 255
+    SetBorderColor 239 68 68 255
+    SetBackgroundColor 69 10 10 255
+    PlayAlertSound 2 260
+    PlayEffect Red
+    MinimapIcon 0 Red Diamond
+
+# [GA-3] 稀有箭袋：弓技能傷害、攻擊附加火焰傷害、攻擊速度
+Show
+    Class == "Quivers"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 42
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 1 Red Triangle
+
+# [GA-4] 稀有手套和戒指：攻擊附加火焰傷害、生命、抗性。戒指要智慧
+Show
+    Class == "Gloves" "Rings"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 42
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 2 Red Circle
+
+# [GA-5] 稀有項鍊：全部投射物技能等級 +2、敏捷。稀有腰帶：生命、力量、抗性
+Show
+    Class == "Amulets" "Belts"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 42
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 2 Red Circle
+
+# [GA-6] 稀有胸甲：閃避、精魂。稀有頭盔：能量護盾
+Show
+    Class == "Body Armours" "Helmets"
+    Rarity Rare
+    ItemLevel >= 65
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 235
+    SetBackgroundColor 52 14 14 225
+
+# [GA-7] 要插在弓上的符文：爵士邁爾克的盛夏符文、費爾羅的狩獵符文
+Show
+    BaseType "Thane Myrk's Rune of Summer" "Farrul's Rune of the Hunt"
+    SetFontSize 40
+    SetTextColor 254 202 202 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 52 14 14 245
+    PlayAlertSound 2 220
+    PlayEffect Red
+    MinimapIcon 1 Red Diamond
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  gasArrowEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/17-Infiltrator-GasArrow-Endgame.filter',
+    stageTitle: '階段 3：輿圖後期 T11 以上 (NeverSink 1.0 Very-Strict + 毒氣箭漩渦置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 毒氣箭漩渦潛伏者 (Gas Arrow + Blazing Vortex Infiltrator)
+# 階段 3：輿圖後期 T11 以上 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 紅色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [GA-1] 會用到的傳奇基底：希望之火（部落弓）、憤怒的誕生（岩石脛甲）、萌芽希望（解凍護符）
+Show
+    Rarity Unique
+    BaseType "Tribal Bow" "Stone Greaves" "Thawing Charm"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 239 68 68 255
+    SetBackgroundColor 153 27 27 255
+    PlayAlertSound 6 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+# [GA-2] 稀有珠寶：全部撿起來鑑定。「擊中時虛弱／致盲／施加曝曬」三種後綴自己要用，也很好賣
+Show
+    Class == "Jewels"
+    Rarity Rare
+    BaseType == "Emerald" "Ruby" "Sapphire"
+    SetFontSize 45
+    SetTextColor 254 226 226 255
+    SetBorderColor 239 68 68 255
+    SetBackgroundColor 69 10 10 255
+    PlayAlertSound 2 260
+    PlayEffect Red
+    MinimapIcon 0 Red Diamond
+
+# [GA-3] 稀有弓的底：狂戰者之弓。全部投射物技能等級 +4 以上才贏過希望之火
+Show
+    Class == "Bows"
+    Rarity Rare
+    BaseType == "Warmonger Bow"
+    ItemLevel >= 81
+    SetFontSize 43
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 1 Red Hexagon
+
+# [GA-4] 稀有箭袋：全部投射物技能等級 +1、攻擊速度 8%、攻擊附加火焰傷害
+Show
+    Class == "Quivers"
+    Rarity Rare
+    ItemLevel >= 80
+    SetFontSize 42
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 1 Red Triangle
+
+# [GA-5] 稀有手套和戒指：攻擊附加火焰傷害、生命、抗性。戒指要智慧
+Show
+    Class == "Gloves" "Rings"
+    Rarity Rare
+    ItemLevel >= 80
+    SetFontSize 40
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 2 Red Circle
+
+# [GA-6] 稀有項鍊：全部投射物技能等級 +2 或 +3。稀有腰帶：生命、力量、抗性
+Show
+    Class == "Amulets" "Belts"
+    Rarity Rare
+    ItemLevel >= 80
+    SetFontSize 40
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 245
+    SetBackgroundColor 52 14 14 235
+    MinimapIcon 2 Red Circle
+
+# [GA-7] 稀有胸甲：閃避、精魂。稀有頭盔：能量護盾
+Show
+    Class == "Body Armours" "Helmets"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 254 202 202 255
+    SetBorderColor 239 68 68 235
+    SetBackgroundColor 52 14 14 225
+
+# [GA-8] 要插在弓上的符文：爵士邁爾克的盛夏符文、費爾羅的狩獵符文
+Show
+    BaseType "Thane Myrk's Rune of Summer" "Farrul's Rune of the Hunt"
+    SetFontSize 40
+    SetTextColor 254 202 202 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 52 14 14 245
+    PlayAlertSound 2 220
+    PlayEffect Red
+    MinimapIcon 1 Red Diamond
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
 };
 
 export async function buildFilters() {

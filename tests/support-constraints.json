@@ -195,6 +195,16 @@
         "慢"
       ],
       "reason": "長引線 (Long Fuse)：引爆傷害多 30%／35%，但引爆時間增加 50%／70%。攻略要寫明比較慢爆。"
+    },
+    {
+      "id": "immolate-no-ignite",
+      "support": {
+        "zh": "犧牲",
+        "en": "Immolate"
+      },
+      "requiresContext": "不能再?點燃|無法點燃|cannot ignite",
+      "severity": "warn",
+      "reason": "犧牲 (Immolate)：對被點燃的敵人獲得 30% 傷害的火焰傷害，但被輔助的技能自己無法點燃。請寫明點燃從哪裡來。"
     }
   ],
   "skillFacts": [

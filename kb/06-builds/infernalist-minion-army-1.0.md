@@ -167,9 +167,9 @@
 
 ## 進輿圖後的升級順序
 
-照順序買。假設已經有 6 點昇華（貝達特之志）。沒有的話先去打，它值 2 隻守衛、傷害 +21%。
+照順序買。假設已經有 6 點昇華（貝達特之志）。沒有的話先去打，它值 2 隻守衛、傷害 +21%。有效生命是 Lv 80 的數字。
 
-| 步驟 | 價格 | Lv 66 傷害 | 變化 | Lv 80 傷害 | 守衛 | 有效生命（Lv 80） |
+| 步驟 | 價格 | Lv 66 傷害 | 變化 | Lv 80 傷害 | 守衛 | 有效生命 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 剛進輿圖：權杖 +2，其他只有生命和抗性 | — | 9.4 萬 | — | 13.0 萬 | 3 | 15,013 |
 | **1.** [日耀項鍊](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Solar%20Amulet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：召喚物技能等級 +2、生命 80 | 5–10 崇高 | 12.6 萬 | +34% | 17.0 萬 | 3 | 不變 |

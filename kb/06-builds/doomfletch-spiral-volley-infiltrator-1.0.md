@@ -392,6 +392,7 @@
 
 **先不要買：**
 
+- **整套換成[毒氣箭漩渦](gas-arrow-vortex-infiltrator-1.0.md)**：清圖按鍵少，但打王每秒約 43–48 萬，是這套做完（約 136 萬）的三分之一。天賦還要退 74–82 點，約 24–27 萬金幣。
 - **水井之心 (Heart of the Well)**：換掉一顆好的綠寶石，傷害 0%。冰冷加閃電的約 12 神聖。
 - **敏銳敕令 (Decree of Acuity)**：傷害 0%，有效生命 −14%。
 - **[里歐波德的掌聲 (Leopold's Applause)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Leopold%27s%20Applause%22%2C%22type%22%3A%22Embroidered%20Gloves%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)**：對低抗性的王多 12–16%，但有效生命 −24%，冰冷抗性掉到 36%。

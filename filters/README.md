@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-24; version=1.0.1（NeverSink 1.0.3）; time=2 分鐘; for=想讓地上只亮出該撿的東西的人 -->
+<!-- meta: updated=2026-12-25; version=1.0.1（NeverSink 1.0.3）; time=2 分鐘; for=想讓地上只亮出該撿的東西的人 -->
 
 # 物品過濾器
 
@@ -16,6 +16,7 @@
 | 流派 | 框的顏色 | 劇情 | 輿圖初期 | 輿圖後期 |
 | --- | --- | --- | --- | --- |
 | **滅世螺旋弓 潛伏者** | 冰藍 | — | [13 下載](13-Infiltrator-Doomfletch-EarlyMaps.filter) | [14 下載](14-Infiltrator-Doomfletch-Endgame.filter) |
+| **毒氣箭漩渦 潛伏者** | 紅 | [15 下載](15-Infiltrator-GasArrow-Campaign.filter) | [16 下載](16-Infiltrator-GasArrow-EarlyMaps.filter) | [17 下載](17-Infiltrator-GasArrow-Endgame.filter) |
 | **陷阱 潛伏者** | 紫 | [10 下載](10-Infiltrator-Trap-Campaign.filter) | [11 下載](11-Infiltrator-Trap-EarlyMaps.filter) | [12 下載](12-Infiltrator-Trap-Endgame.filter) |
 | **召喚軍團 薩滿** | 青綠 | [07 下載](07-Shaman-Minion-Campaign.filter) | [08 下載](08-Shaman-Minion-EarlyMaps.filter) | [09 下載](09-Shaman-Minion-Endgame.filter) |
 | **召喚軍團 獄火師** | 橘 | [04 下載](04-Infernalist-Minion-Campaign.filter) | [05 下載](05-Infernalist-Minion-EarlyMaps.filter) | [06 下載](06-Infernalist-Minion-Endgame.filter) |
@@ -28,6 +29,7 @@
 | 流派 | 劇情 | 輿圖初期 | 輿圖後期 |
 | --- | --- | --- | --- |
 | 滅世螺旋弓 | — | 核心傳奇、**所有稀有珠寶**、稀有手套和戒指、閃避鞋、胸甲、頭盔、項鍊 | 同左，只留高等級的 |
+| 毒氣箭漩渦 | 稀有和魔法弓、箭袋、鞋子（Lv 33 前）、項鍊、戒指、腰帶、閃避和能量護盾防具、弓的符文 | **所有稀有珠寶**、箭袋、手套、戒指、項鍊、腰帶、胸甲、頭盔、弓的符文 | 同左，只留 80 級以上的。另外標狂戰者之弓 |
 | 陷阱 | 稀有和魔法陷阱、稀有匕首、閃避和能量護盾防具、鞋子、項鍊、戒指、鍛鐵符文 | 稀有陷阱、75 級以上的陷阱底材、綠寶石、防具、項鍊、戒指、腰帶、符文 | 74 級以上的稀有陷阱、80 級以上的陷阱底材、75 級以上的綠寶石、80 級以上的防具和飾品 |
 | 薩滿 | 權杖、**稀有腰帶**、頭盔、鞋子 | 稀有權杖、75 級以上的權杖基底、65 級以上的稀有腰帶 | 80 級以上的權杖、腰帶、項鍊、戒指 |
 | 獄火師 | 稀有權杖、雜響權杖、能量護盾頭盔、紋章盾、鞋子、項鍊、戒指 | 稀有權杖、75 級以上的權杖底材、能量護盾防具、藍寶石、項鍊、戒指 | 80 級以上的權杖、防具、項鍊、戒指，藍寶石 |

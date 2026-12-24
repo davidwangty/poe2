@@ -19,7 +19,7 @@
 - **適合：** 喜歡先布置、再一次引爆的人。不怕按鍵多。
 - **便宜：** 做完全部升級約 150 崇高，不到 1 神聖石。
 - **不適合：** 想用一個鍵清圖，或想要最高傷害的人。
-- **和弓比：** 同樣花約 100 崇高，Lv 66 打王約 19 萬，[毒爆箭追獵者](poisonburst-arrow-pathfinder-1.0.md)約 28 萬。
+- **和弓比：** 同樣花約 100 崇高，Lv 66 打王約 19 萬，[毒爆箭追獵者](poisonburst-arrow-pathfinder-1.0.md)約 28 萬、[毒氣箭漩渦潛伏者](gas-arrow-vortex-infiltrator-1.0.md)約 26 萬。同職業的毒氣箭漩渦，Lv 50 換最便宜。
 - **多少人玩：** poe.ninja 上 90 級以上，同時用破片陷阱和飛鏢陷阱的有 1,214 人。Gamerch 的流派表給 Tier 1.5：刷圖 ◯、頭目 ◎、造價 ◯。
 - **打頂級頭目有優勢：** 主要傷害是混沌。PoE2DB 上，所有頂級頭目的混沌抗性都是 0%。
 
@@ -177,9 +177,9 @@
 
 ## 進輿圖後的升級順序
 
-照順序買，便宜又有效的排前面。傷害是「打一隻王 60 秒的每秒平均」。Lv 80 的數字已經包含絕望 (Despair)。
+照順序買，便宜又有效的排前面。傷害是「打一隻王 60 秒的每秒平均」。Lv 80 的數字已經包含絕望 (Despair)。有效生命也是 Lv 80 的。
 
-| 步驟 | 價格 | Lv 66 傷害 | 變化 | Lv 80 傷害 | 有效生命（Lv 80） |
+| 步驟 | 價格 | Lv 66 傷害 | 變化 | Lv 80 傷害 | 有效生命 |
 | --- | --- | --- | --- | --- | --- |
 | 剛進輿圖：Lv 61 的精製陷阱，其他只有生命和抗性 | — | 5.9 萬 | — | 10.5 萬 | 3,297 |
 | **1.** [物理每秒傷害 350 以上的陷阱](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22weapon.trap%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22pdps%22%3A%7B%22min%22%3A350%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A66%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 1–3 崇高 | 7.7 萬 | +32% | 13.8 萬 | 不變 |

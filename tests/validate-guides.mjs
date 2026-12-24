@@ -37,6 +37,7 @@ const BANNED_MONK_NAMES_ON_SHADOW = ['Flow Like Water', 'Crashing Wave', 'Step L
 const BUILDS = [
   { slug: 'infernalist', html: 'kb/06-builds/infernalist-minion-army-1.0.html', treeVar: 'INFERNALIST_TREE_DATA', compVar: 'COMPANION_INFERNALIST', mustKeepInActs: ['憤怒狂靈'] },
   { slug: 'infiltrator', html: 'kb/06-builds/infiltrator-trap-1.0.html', treeVar: 'INFILTRATOR_TREE_DATA', compVar: 'COMPANION_INFILTRATOR', mustKeepInActs: [] },
+  { slug: 'gas-arrow-vortex', html: 'kb/06-builds/gas-arrow-vortex-infiltrator-1.0.html', treeVar: 'GAS_ARROW_TREE_DATA', compVar: 'COMPANION_GAS_ARROW', mustKeepInActs: [] },
   { slug: 'pathfinder', html: 'kb/06-builds/poisonburst-arrow-pathfinder-1.0.html', treeVar: 'PATHFINDER_TREE_DATA', compVar: 'COMPANION_PATHFINDER', mustKeepInActs: [] },
   { slug: 'acidic-concoction', html: 'kb/06-builds/acidic-concoction-pathfinder-1.0.html', treeVar: 'ACIDIC_CONCOCTION_TREE_DATA', compVar: 'COMPANION_ACIDIC', mustKeepInActs: [] },
   { slug: 'shaman', html: 'kb/06-builds/shaman-spirit-minion-army-1.0.html', treeVar: 'SHAMAN_TREE_DATA', compVar: 'COMPANION_SHAMAN', mustKeepInActs: ['憤怒狂靈'] },

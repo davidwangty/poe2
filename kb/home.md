@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-24; version=1.0.1 -->
+<!-- meta: updated=2026-12-25; version=1.0.1 -->
 
 # 流亡黯道 2 法典
 
@@ -26,6 +26,7 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 <!-- /box -->
 
 <!-- cards -->
+- **[毒氣箭漩渦 潛伏者](06-builds/gas-arrow-vortex-infiltrator-1.0.md)** 清圖兩個鍵，兩件傳奇約 15 崇高就成形。最多人玩的潛伏者。
 - **[陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)** 丟陷阱存傷害，飛鏢自動抽出來。進輿圖先花約 20 崇高。
 - **[毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)** 清地圖只按一個鍵，約 100 崇高傷害變 7 倍，但比較脆。
 - **[酸液調和 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)** 先丟瓶子開荒，終局轉飛刃風暴。
