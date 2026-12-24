@@ -1,0 +1,58 @@
+// Every skill, spirit and support gem with its official Chinese card (PoE2DB) -> data/dict/gems.json.
+// Used for the cards that open on gem names in the pages, the gem list page and for checking numbers in guides.
+// About 1,270 cards: the first run takes some 20 minutes, later runs read the disk cache for a few days.
+import path from 'node:path';
+import { DATA, http, readJson, writeJson } from './core.mjs';
+
+const LISTS = { Skill_Gems: 'skill', Spirit_Gems: 'spirit', Support_Gems: 'support', Lineage_Supports: 'lineage' };
+const ATTR = { gem_red: 'str', gem_green: 'dex', gem_blue: 'int' };
+const text = (h) => h.replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"')
+  .replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').trim();
+const oneLine = (h) => text(h).replace(/\n+/g, ' ');
+
+/** One gem card -> { zh, en, type, tags, tier, ilvl, category, cost, reserve, levels, needs, desc, parts:[{name, props, stats}], quality } */
+export function parseGemCard(html) {
+  const zh = text(html.match(/<div class="itemName">\s*<span class="lc">([\s\S]*?)<\/span>\s*<\/div>/)?.[1] || ''); if (!zh) return null;
+  const type = text(html.match(/<div class="itemName typeLine">\s*<span class="lc">([\s\S]*?)<\/span>\s*<\/div>/)?.[1] || '');
+  const en = text(html.match(/<div class="default fst-italic">[\s\S]*?<\/div>\s*<div>([\s\S]*?)<\/div>/)?.[1] || '');
+  const card = { zh, en, type, tags: [], props: {}, needs: [], desc: '', parts: [], quality: [] }; let part = null; const cur = () => part || (card.parts.push((part = { name: '', stats: [] })), part);
+  const re = /<div class="(property|requirements|secDescrText|explicitMod|hybridProperty|qualityMod|secondaryQualityMod)"[^>]*>([\s\S]*?)<\/div>|<span class="ItemType[^"]*">([\s\S]*?)<\/span>/g;
+  for (const [, cls, body, head] of html.matchAll(re)) {
+    if (head !== undefined) { part = { name: text(head), stats: [] }; card.parts.push(part); continue; }
+    if (/class="secondary collapse"/.test(body)) continue; const t = oneLine(body); if (!t) continue;
+    if (cls === 'property') { const m = t.match(/^([^:：]{1,12})[:：]\s*(.+)$/); if (m) card.props[m[1].trim()] = m[2].trim(); else card.tags = t.split(/\s*,\s*/); }
+    else if (cls === 'requirements') card.needs.push(t.replace(/^(輔助需求|需求)\s*[:：]\s*/, (_, k) => (k === '輔助需求' ? '輔助需求 ' : '')));
+    else if (cls === 'secDescrText') card.desc = (card.desc ? card.desc + '\n' : '') + text(body);
+    else if (cls === 'explicitMod') cur().stats.push(t);
+    else if (cls === 'hybridProperty') cur().stats.push(t);
+    else card.quality.push(t);
+  }
+  card.parts = card.parts.filter((p) => p.stats.length);
+  const lv = card.props['階級']?.match(/^(\d+)(?:\s*\(物品等級 (\d+)\))?/); if (lv) { card.tier = +lv[1]; if (lv[2]) card.ilvl = +lv[2]; }
+  return card;
+}
+
+export async function syncGems({ log = console.log } = {}) {
+  const todo = new Map();
+  for (const [page, kind] of Object.entries(LISTS)) {
+    const h = await http(`https://poe2db.tw/tw/${page}`, { as: 'text', cacheTtlMs: 864e5 });
+    for (const [, cls, hover, slug, name] of h.matchAll(/<a class="(gem_\w+|gemitem)" data-hover="([^"]+)" href="\/tw\/([^"]+)">([^<]+)<\/a>/g)) {
+      const id = decodeURIComponent(slug); const old = todo.get(id);
+      if (!old || kind === 'spirit' || kind === 'lineage') todo.set(id, { slug: id, kind, attr: ATTR[cls] || old?.attr || '', name: text(name), hover: hover.replace(/&amp;/g, '&') });
+    }
+  }
+  const out = []; const bad = []; let n = 0;
+  for (const g of todo.values()) {
+    if (++n % 100 === 0) log(`  ${n} / ${todo.size}`);
+    try {
+      const card = parseGemCard(await http(/^https?:/.test(g.hover) ? g.hover : 'https://poe2db.tw/tw/hover' + g.hover, { as: 'text', cacheTtlMs: 5 * 864e5 }));
+      if (!card || /DNT/.test(card.zh + card.en)) { bad.push(g.slug); continue; }
+      const { slug, kind, attr } = g; out.push({ slug, kind, attr, ...card, en: card.en || card.zh });
+    } catch (e) { bad.push(`${g.slug} (${e.message})`); }
+  }
+  out.sort((a, b) => a.kind.localeCompare(b.kind) || a.en.localeCompare(b.en));
+  writeJson(path.join(DATA, 'dict/gems.json'), out);
+  return { gems: out.length, bad };
+}
+
+export const loadGems = () => readJson(path.join(DATA, 'dict/gems.json'));

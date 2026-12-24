@@ -1,6 +1,6 @@
 # 破裂石 / Fracturing Orb
 
-> 來源 https://poe2db.tw/tw/Fracturing_Orb · 擷取 2026-12-23T20:11:48.621Z
+> 來源 https://poe2db.tw/tw/Fracturing_Orb · 擷取 2026-12-24T04:04:34.035Z
 
 **說明:** 破裂至少有四個 可破裂詞綴的稀有物品上的一條隨機詞綴，
 並將它鎖定位置。
@@ -53,14 +53,14 @@ CurrencyFractureRare ">
  破裂石 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.73 神聖石 1 破裂石 880 
- 373 崇高石 1 破裂石 6 
+ 2.79 神聖石 1 破裂石 955 
+ 489 崇高石 1 破裂石 4 
  80 混沌石 1 破裂石 1 
  破裂石 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.73 神聖石 1 破裂石 880 
- 373 崇高石 1 破裂石 6 
+ 2.79 神聖石 1 破裂石 955 
+ 489 崇高石 1 破裂石 4 
  80 混沌石 1 破裂石 1 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
@@ -123,26 +123,26 @@ Shift click to unstack.
  Fracturing Orb /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 64.8 Chaos Orb 1 Fracturing Orb 60,674 
- 2.55 Divine Orb 1 Fracturing Orb 58,069 
- 643 Exalted Orb 1 Fracturing Orb 2,365 
+ 64 Chaos Orb 1 Fracturing Orb 59,152 
+ 2.56 Divine Orb 1 Fracturing Orb 57,126 
+ 656 Exalted Orb 1 Fracturing Orb 2,108 
  Fracturing Orb /16 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 64.8 Chaos Orb 1 Fracturing Orb 60,674 
- 2.55 Divine Orb 1 Fracturing Orb 58,069 
- 643 Exalted Orb 1 Fracturing Orb 2,365 
- 8.17 Orb of Annulment 1 Fracturing Orb 75 
- 26.1 Greater Chaos Orb 1 Fracturing Orb 33 
- 1.05 Perfect Chaos Orb 1 Fracturing Orb 19 
- 37.9 Vaal Orb 1 Fracturing Orb 7 
- 1.33 Perfect Exalted Orb 1 Fracturing Orb 6 
- 4 Perfect Jeweller's Orb 1 Fracturing Orb 5 
+ 64 Chaos Orb 1 Fracturing Orb 59,152 
+ 2.56 Divine Orb 1 Fracturing Orb 57,126 
+ 656 Exalted Orb 1 Fracturing Orb 2,108 
+ 6.43 Orb of Annulment 1 Fracturing Orb 46 
+ 26.8 Greater Chaos Orb 1 Fracturing Orb 33 
+ 1 Perfect Exalted Orb 1.46 Fracturing Orb 19 
+ 1.31 Perfect Chaos Orb 1 Fracturing Orb 13 
+ 38.8 Vaal Orb 1 Fracturing Orb 9 
+ 3.75 Perfect Jeweller's Orb 1 Fracturing Orb 4 
+ 18.8 Orb of Chance 1 Fracturing Orb 4 
  1 Omen of Dextral Annulment 3 Fracturing Orb 3 
- 18.7 Gemcutter's Prism 1 Fracturing Orb 3 
- 22 Orb of Chance 1 Fracturing Orb 2 
- 1 Omen of Whittling 1 Fracturing Orb 2 
- 56 Greater Exalted Orb 1 Fracturing Orb 2 
+ 52 Greater Exalted Orb 1 Fracturing Orb 3 
+ 18 Gemcutter's Prism 1 Fracturing Orb 2 
+ 1 Astrid's Creativity 2 Fracturing Orb 2 
  100 Regal Orb 1 Fracturing Orb 1 
  100 Orb of Alchemy 1 Fracturing Orb 1 
  Edit 

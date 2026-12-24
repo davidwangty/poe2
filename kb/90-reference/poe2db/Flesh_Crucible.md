@@ -1,6 +1,6 @@
 # 血肉坩堝 鑽石 / Flesh Crucible Diamond
 
-> 來源 https://poe2db.tw/tw/Flesh_Crucible · 擷取 2026-12-21T18:42:19.958Z
+> 來源 https://poe2db.tw/tw/Flesh_Crucible · 擷取 2026-12-24T04:04:27.810Z
 
 **說明:** Random 1 Keystone Passive Skill [1,38]
 (20-10)% less [random stat]

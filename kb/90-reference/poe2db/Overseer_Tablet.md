@@ -1,6 +1,6 @@
 # 總督碑牌 / Overseer Tablet
 
-> 來源 https://poe2db.tw/tw/Overseer_Tablet · 擷取 2026-12-23T20:11:21.636Z
+> 來源 https://poe2db.tw/tw/Overseer_Tablet · 擷取 2026-12-24T04:05:59.124Z
 
 ## 繁中內容
 

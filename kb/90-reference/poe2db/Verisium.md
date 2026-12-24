@@ -1,6 +1,6 @@
 # 維里西姆 / Verisium
 
-> 來源 https://poe2db.tw/tw/Verisium · 擷取 2026-12-23T19:39:57.958Z
+> 來源 https://poe2db.tw/tw/Verisium · 擷取 2026-12-24T04:08:31.542Z
 
 ## 繁中內容
 
@@ -70,16 +70,16 @@ CurrencyVerisiumMetal1 ">
  維里西姆 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 崇高石 52.8 維里西姆 1,031,151 
- 1 神聖石 17468 維里西姆 943,263 
- 1 混沌石 244 維里西姆 15,601 
+ 1 神聖石 17135 維里西姆 1,148,038 
+ 1 崇高石 52.3 維里西姆 962,196 
+ 1 混沌石 174 維里西姆 11,321 
  維里西姆 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 崇高石 52.8 維里西姆 1,031,151 
- 1 神聖石 17468 維里西姆 943,263 
- 1 混沌石 244 維里西姆 15,601 
- 符文鍛造 /740 
+ 1 神聖石 17135 維里西姆 1,148,038 
+ 1 崇高石 52.3 維里西姆 962,196 
+ 1 混沌石 174 維里西姆 11,321 
+ 符文鍛造 /759 
  符鍛生鏽胸甲 護甲值 : 45 
  基礎移動速度: -0.05 
  保護: 29 
@@ -144,13 +144,13 @@ CurrencyVerisiumMetal1 ">
  符鍛榮耀戰鎧 護甲值 : 351 
  基礎移動速度: -0.05 
  保護: 203 
- 需求: 等級 61 , 113 力量 
+ 需求: 等級 61 , 105 力量 
  當你 戰吼 時技能會生成 (3 — 5) 榮耀 
  符文鍛造: 榮耀戰鎧 , 維里西姆 320 
  符鍛征服者鎧甲 護甲值 : 496 
  基礎移動速度: -0.05 
  保護: 129 
- 需求: 等級 67 , 121 力量 
+ 需求: 等級 67 , 116 力量 
  威嚇 擊中 你的敵人
  符文鍛造: 征服者鎧甲 , 維里西姆 360 
  符鍛深淵胸甲 護甲值 : 248 
@@ -219,17 +219,16 @@ CurrencyVerisiumMetal1 ">
  需求: 等級 58 , 92 敏捷 
  獲得等同 (15 — 20) % 閃避值 的 偏斜值 
  符文鍛造: 硬皮外套 , 維里西姆 280 
- 符鍛精美背心 閃避值 : 187 
- 能量護盾 : 58 
+ 符鍛精美背心 閃避值 : 340 
  基礎移動速度: -0.03 
  保護: 142 
- 需求: 等級 61 , 80 敏捷 , 80 智慧 
+ 需求: 等級 61 , 105 敏捷 
  無視穿著 護甲 所帶來的 護甲移動懲罰 
  符文鍛造: 精美背心 , 維里西姆 320 
  符鍛束帶外套 閃避值 : 316 
  基礎移動速度: -0.03 
  保護: 215 
- 需求: 等級 67 , 121 敏捷 
+ 需求: 等級 67 , 116 敏捷 
  增加 (15 — 25) %對你生效的 護符 效果
  符文鍛造: 束帶外套 , 維里西姆 360 
  符鍛飾裝大衣 閃避值 : 203 
@@ -300,13 +299,13 @@ CurrencyVerisiumMetal1 ">
  符鍛禍害之衣 能量護盾 : 88 
  基礎移動速度: -0.03 
  保護: 277 
- 需求: 等級 61 , 113 智慧 
+ 需求: 等級 61 , 105 智慧 
  增加 (20 — 30) % 奉獻 效果
  符文鍛造: 禍害之衣 , 維里西姆 320 
  符鍛奧術之衣 能量護盾 : 113 
  基礎移動速度: -0.03 
  保護: 181 
- 需求: 等級 67 , 121 智慧 
+ 需求: 等級 67 , 116 智慧 
  +1 最大 元素灌注 數量
  符文鍛造: 奧術之衣 , 維里西姆 360 
  符鍛啟蒙長袍 能量護盾 : 62 
@@ -380,28 +379,28 @@ CurrencyVerisiumMetal1 ">
  閃避值 : 175 
  基礎移動速度: -0.04 
  保護: 203 
- 需求: 等級 61 , 62 力量 , 62 敏捷 
+ 需求: 等級 61 , 58 力量 , 58 敏捷 
  鬥旗技能增加 (12 — 20) %光環 幅度 
  符文鍛造: 英雄護甲 , 維里西姆 320 
  符鍛競技鎖甲 護甲值 : 232 
  閃避值 : 211 
  基礎移動速度: -0.04 
  保護: 129 
- 需求: 等級 67 , 67 力量 , 67 敏捷 
+ 需求: 等級 67 , 65 力量 , 65 敏捷 
  +(20 — 25) % 火焰抗性 
  符文鍛造: 競技鎖甲 , 維里西姆 360 
  符鍛競技鎖甲 護甲值 : 232 
  閃避值 : 211 
  基礎移動速度: -0.04 
  保護: 129 
- 需求: 等級 67 , 67 力量 , 67 敏捷 
+ 需求: 等級 67 , 65 力量 , 65 敏捷 
  +(20 — 25) % 冰冷抗性 
  符文鍛造: 競技鎖甲 , 維里西姆 360 
  符鍛競技鎖甲 護甲值 : 232 
  閃避值 : 211 
  基礎移動速度: -0.04 
  保護: 129 
- 需求: 等級 67 , 67 力量 , 67 敏捷 
+ 需求: 等級 67 , 65 力量 , 65 敏捷 
  +(20 — 25) % 閃電抗性 
  符文鍛造: 競技鎖甲 , 維里西姆 360 
  符鍛超載護甲 護甲值 : 136 
@@ -474,14 +473,14 @@ CurrencyVerisiumMetal1 ">
  能量護盾 : 54 
  基礎移動速度: -0.04 
  保護: 203 
- 需求: 等級 61 , 62 力量 , 62 智慧 
+ 需求: 等級 61 , 58 力量 , 58 智慧 
  免疫 詛咒 
  符文鍛造: 尊敬法衣 , 維里西姆 320 
  符鍛烏鴉披肩 護甲值 : 223 
  能量護盾 : 62 
  基礎移動速度: -0.04 
  保護: 172 
- 需求: 等級 67 , 67 力量 , 67 智慧 
+ 需求: 等級 67 , 65 力量 , 65 智慧 
  暫時召喚物 技能具有 +(1 — 2) 召出 召喚物 上限 
  符文鍛造: 烏鴉披肩 , 維里西姆 360 
  符鍛極盛法衣 護甲值 : 82 
@@ -553,14 +552,14 @@ CurrencyVerisiumMetal1 ">
  能量護盾 : 61 
  基礎移動速度: -0.03 
  保護: 163 
- 需求: 等級 61 , 62 敏捷 , 62 智慧 
+ 需求: 等級 61 , 58 敏捷 , 58 智慧 
  當你進入 潛行 時獲得 1 層 流順之風 
  符文鍛造: 制裁者外衣 , 維里西姆 320 
  符鍛虔誠裝束 閃避值 : 236 
  能量護盾 : 72 
  基礎移動速度: -0.03 
  保護: 64 
- 需求: 等級 67 , 67 敏捷 , 67 智慧 
+ 需求: 等級 67 , 65 敏捷 , 65 智慧 
  獲得等同於你的 智慧 的命中值
  符文鍛造: 虔誠裝束 , 維里西姆 360 
  符鍛刺客裝束 閃避值 : 124 
@@ -1128,7 +1127,8 @@ CurrencyVerisiumMetal1 ">
  能量護盾 : 6 
  保護: 11 
  需求: 等級 4 , 6 敏捷 , 6 智慧 
- 符文鍛造: 
+ 符文鍛造: 紗布裹手 , 維里西姆 15 
+ 符鍛
 ```
 
 ## English
@@ -1179,15 +1179,15 @@ Shift click to unstack.
  Adds a verisium effect when you level up.
  Verisium Portal 
  Portal Modification , Verisium 
- Cost: 130 
+ Cost: 170 
  This character's portals use the Verisium Portal.
  Verisium Weapon Effect 
  Weapon Effect , Verisium 
- Cost: 130 
+ Cost: 170 
  Adds the Verisium Weapon Effect to any equipped weapon.
  Verisium Dodge Roll Effect 
  Quicksilver Flask Effect , Verisium 
- Cost: 70 
+ Cost: 90 
  Adds a verisium effect when you use a Quicksilver Flask.
  Verisium Parasite Pet 
  Verisium 
@@ -1196,45 +1196,51 @@ Shift click to unstack.
  Verisium /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Chaos Orb 482 Verisium 94,263,964 
- 1 Divine Orb 11251 Verisium 66,179,663 
- 1 Exalted Orb 40.2 Verisium 26,988,101 
- Verisium /32 
+ 1 Chaos Orb 466 Verisium 94,629,111 
+ 1 Divine Orb 11127 Verisium 65,581,142 
+ 1 Exalted Orb 37.2 Verisium 25,155,852 
+ Verisium /38 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Chaos Orb 482 Verisium 94,263,964 
- 1 Divine Orb 11251 Verisium 66,179,663 
- 1 Exalted Orb 40.2 Verisium 26,988,101 
- 1 Liquid Verisium 1027 Verisium 994,726 
- 1 Orb of Augmentation 2.43 Verisium 57,004 
- 1 Exceptional Verisium 516 Verisium 27,365 
- 1 Orb of Annulment 445 Verisium 20,484 
- 1 Vaal Orb 70.7 Verisium 20,082 
- 1 Regal Orb 13 Verisium 10,897 
- 1 Greater Chaos Orb 522 Verisium 9,918 
- 1 Perfect Jeweller's Orb 837 Verisium 4,186 
- 1.03 Orb of Transmutation 1 Verisium 3,669 
- 1 Orb of Alchemy 159 Verisium 1,749 
- 1 Armourer's Scrap 200 Verisium 600 
- 1 Iron Rune 225 Verisium 450 
+ 1 Chaos Orb 466 Verisium 94,629,111 
+ 1 Divine Orb 11127 Verisium 65,581,142 
+ 1 Exalted Orb 37.2 Verisium 25,155,852 
+ 1 Liquid Verisium 1057 Verisium 927,982 
+ 1 Orb of Augmentation 2.48 Verisium 62,514 
+ 1 Exceptional Verisium 461 Verisium 38,765 
+ 1 Greater Chaos Orb 523 Verisium 37,650 
+ 1 Vaal Orb 78.9 Verisium 35,753 
+ 1 Orb of Annulment 502 Verisium 17,577 
+ 1 Regal Orb 6.94 Verisium 6,048 
+ 1 Perfect Jeweller's Orb 759 Verisium 4,555 
+ 1 Orb of Alchemy 68.9 Verisium 2,689 
+ 1.08 Orb of Transmutation 1 Verisium 2,668 
+ 1 Orb of Chance 216 Verisium 1,080 
+ 1 Uncut Support Gem (Level 4) 75.7 Verisium 530 
  1 Greater Desert Rune 125 Verisium 250 
- 1 Arcanist's Etcher 10 Verisium 230 
- 1 Artificer's Orb 200 Verisium 200 
- 1 Uncut Support Gem (Level 4) 150 Verisium 150 
+ 1 Blacksmith's Whetstone 7.5 Verisium 225 
+ 1 Medved's Crest of the Circle 68 Verisium 204 
+ 1 Arcanist's Etcher 10 Verisium 130 
  1 Greater Jeweller's Orb 100 Verisium 100 
+ 1 Greater Body Rune 100 Verisium 100 
+ 1 Uncut Support Gem (Level 5) 100 Verisium 100 
+ 1 Soul Core of Opiloti 82 Verisium 82 
+ 1 Iron Rune 50 Verisium 50 
  1 Greater Adept Rune 50 Verisium 50 
  1 Uncut Skill Gem (Level 9) 25 Verisium 50 
- 1 Lesser Jeweller's Orb 20 Verisium 40 
- 1 Lesser Storm Rune 34 Verisium 34 
+ 1 Greater Glacial Rune 50 Verisium 50 
+ 1 Gemcutter's Prism 50 Verisium 50 
+ 1 Preserved Jawbone 34 Verisium 34 
+ 1 Lesser Jeweller's Orb 30 Verisium 30 
  1 Lesser Body Rune 10 Verisium 30 
- 1 Uncut Support Gem (Level 1) 5.8 Verisium 29 
- 1 Medved's Crest of the Circle 24 Verisium 24 
- 1 Orb of Chance 6 Verisium 18 
  1 Greater Exalted Orb 11 Verisium 11 
- 1 Uncut Skill Gem (Level 14) 2 Verisium 2 
+ 1 Soul Core of Tacati 10 Verisium 10 
+ 1 Essence of Enhancement 6 Verisium 6 
+ 1 Uncut Support Gem (Level 1) 1 Verisium 4 
+ 1 Artificer's Orb 1 Verisium 2 
  1 Essence of the Body 1 Verisium 1 
- 4 Blacksmith's Whetstone 1 Verisium 1 
- Runeforging /740 
+ 1 Uncut Support Gem (Level 2) 1 Verisium 1 
+ Runeforging /759 
  Runeforged Rusted Cuirass Armour : 45 
  Base Movement Speed: -0.05 
  Runic Ward : 29 
@@ -1299,13 +1305,13 @@ Shift click to unstack.
  Runeforged Glorious Plate Armour : 351 
  Base Movement Speed: -0.05 
  Runic Ward : 203 
- Requires: Level 61 , 113 Str 
+ Requires: Level 61 , 105 Str 
  Skills generate (3 — 5) Glory when you Warcry 
  Runeforging: Glorious Plate , Verisium 320 
  Runeforged Conqueror Plate Armour : 496 
  Base Movement Speed: -0.05 
  Runic Ward : 129 
- Requires: Level 67 , 121 Str 
+ Requires: Level 67 , 116 Str 
  Intimidate enemies when they Hit you
  Runeforging: Conqueror Plate , Verisium 360 
  Runeforged Abyssal Cuirass Armour : 248 
@@ -1374,17 +1380,16 @@ Shift click to unstack.
  Requires: Level 58 , 92 Dex 
  Gain Deflection Rating equal to (15 — 20) % of Evasion Rating 
  Runeforging: Hardleather Coat , Verisium 280 
- Runeforged Exquisite Vest Evasion Rating : 187 
- Energy Shield : 58 
+ Runeforged Exquisite Vest Evasion Rating : 340 
  Base Movement Speed: -0.03 
  Runic Ward : 142 
- Requires: Level 61 , 80 Dex , 80 Int 
+ Requires: Level 61 , 105 Dex 
  Ignore all Movement Penalties from Armour 
  Runeforging: Exquisite Vest , Verisium 320 
  Runeforged Belted Coat Evasion Rating : 316 
  Base Movement Speed: -0.03 
  Runic Ward : 215 
- Requires: Level 67 , 121 Dex 
+ Requires: Level 67 , 116 Dex 
  Charms applied to you have (15 — 25) % increased Effect
  Runeforging: Belted Coat , Verisium 360 
  Runeforged Adorned Coat Evasion Rating : 203 
@@ -1455,13 +1460,13 @@ Shift click to unstack.
  Runeforged Havoc Raiment Energy Shield : 88 
  Base Movement Speed: -0.03 
  Runic Ward : 277 
- Requires: Level 61 , 113 Int 
+ Requires: Level 61 , 105 Int 
  Offering Skills have (20 — 30) % increased Buff effect
  Runeforging: Havoc Raiment , Verisium 320 
  Runeforged Arcane Raiment Energy Shield : 113 
  Base Movement Speed: -0.03 
  Runic Ward : 181 
- Requires: Level 67 , 121 Int 
+ Requires: Level 67 , 116 Int 
  +1 to maximum number of Elemental Infusions 
  Runeforging: Arcane Raiment , Verisium 360 
  Runeforged Enlightened Robe Energy Shield : 62 
@@ -1535,28 +1540,28 @@ Shift click to unstack.
  Evasion Rating : 175 
  Base Movement Speed: -0.04 
  Runic Ward : 203 
- Requires: Level 61 , 62 Str , 62 Dex 
+ Requires: Level 61 , 58 Str , 58 Dex 
  Banner Skills have (12 — 20) % increased Aura Magnitudes 
  Runeforging: Heroic Armour , Verisium 320 
  Runeforged Tournament Mail Armour : 232 
  Evasion Rating : 211 
  Base Movement Speed: -0.04 
  Runic Ward : 129 
- Requires: Level 67 , 67 Str , 67 Dex 
+ Requires: Level 67 , 65 Str , 65 Dex 
  +(20 — 25) % to Fire Resistance 
  Runeforging: Tournament Mail , Verisium 360 
  Runeforged Tournament Mail Armour : 232 
  Evasion Rating : 211 
  Base Movement Speed: -0.04 
  Runic Ward : 129 
- Requires: Level 67 , 67 Str , 67 Dex 
+ Requires: Level 67 , 65 Str , 65 Dex 
  +(20 — 25) % to Cold Resistance 
  Runeforging: Tournament Mail , Verisium 360 
  Runeforged Tournament Mail Armour : 232 
  Evasion Rating : 211 
  Base Movement Speed: -0.04 
  Runic Ward : 129 
- Requires: Level 67 , 67 Str , 67 Dex 
+ Requires: Level 67 , 65 Str , 65 Dex 
  +(20 — 25) % to Lightning Resistance 
  Runeforging: Tournament Mail , Verisium 360 
  Runeforged Overclad Armour Armour : 136 
@@ -1629,14 +1634,14 @@ Shift click to unstack.
  Energy Shield : 54 
  Base Movement Speed: -0.04 
  Runic Ward : 203 
- Requires: Level 61 , 62 Str , 62 Int 
+ Requires: Level 61 , 58 Str , 58 Int 
  Immune to Curses 
  Runeforging: Revered Vestments , Verisium 320 
  Runeforged Corvus Mantle Armour : 223 
  Energy Shield : 62 
  Base Movement Speed: -0.04 
  Runic Ward : 172 
- Requires: Level 67 , 67 Str , 67 Int 
+ Requires: Level 67 , 65 Str , 65 Int 
  Temporary Minion Skills have +(1 — 2) to Limit of Minions summoned
  Runeforging: Corvus Mantle , Verisium 360 
  Runeforged Zenith Vestments Armour : 82 
@@ -1708,14 +1713,14 @@ Shift click to unstack.
  Energy Shield : 61 
  Base Movement Speed: -0.03 
  Runic Ward : 163 
- Requires: Level 61 , 62 Dex , 62 Int 
+ Requires: Level 61 , 58 Dex , 58 Int 
  Gain 1 Tailwind when you enter Stealth 
  Runeforging: Reckoner Jacket , Verisium 320 
  Runeforged Umbral Garb Evasion Rating : 236 
  Energy Shield : 72 
  Base Movement Speed: -0.03 
  Runic Ward : 64 
- Requires: Level 67 , 67 Dex , 67 Int 
+ Requires: Level 67 , 65 Dex , 65 Int 
  Gain Accuracy Rating equal to your Intelligence 
  Runeforging: Umbral Garb , Verisium 360 
  Runeforged Assassin Garb Evasion Rating : 124 
@@ -1739,13 +1744,5 @@ Shift click to unstack.
  Runic Ward : 103 
  Requires: Level 62 , 98 Str 
  Runeforging: Stone Cuirass , Verisium 330 
- Runeforged Layered Vest Evasion Rating : 364 
- Base Movement Speed: -0.03 
- Runic Ward : 73 
- Requires: Level 54 , 86 Dex 
- Runeforging: Layered Vest , Verisium 255 
- Runeforged Runner Vest Evasion Rating : 362 
- Base Movement Speed: -0.03 
- Runic Ward : 119 
- Re
+ Runeforged Layered Vest Evasion Rating :
 ```

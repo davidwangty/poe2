@@ -1,6 +1,6 @@
 # 神殿 / Shrine
 
-> 來源 https://poe2db.tw/tw/Shrine · 擷取 2026-12-23T20:23:22.230Z
+> 來源 https://poe2db.tw/tw/Shrine · 擷取 2026-12-24T04:07:16.086Z
 
 **說明:** 神殿是以各種效果強化其存在範圍內的怪物的先行者神器。
 擊敗神殿周圍的所有怪物膜拜者後與其互動，可暫時為自己獲得力量。
@@ -124,159 +124,10 @@ Shrine Ref /24
  Temple_Tablet Suffix
  地圖內含有額外的 (1 — 2) 個 神殿 
  Overseer_Tablet Suffix
- 神殿 /43 
+ 神殿 /28 
  神殿 
 神殿是以各種效果強化其 存在範圍 內的怪物的先行者神器。
 擊敗神殿周圍的所有怪物 膜拜者 後與其互動，可暫時為自己獲得力量。
- 迅速神殿 
- Duration: 45 sec 
- 你增加行動速度和投射物速度。
- 增加 80 % 投射物 速度
- 增加 50 %行動速度
- has shrine effect [1] 
- 暴風神殿 
- Duration: 45 sec 
- 你的周圍持續的放電
- has shrine effect [1] 
- 霜寒神殿 
- Duration: 45 sec 
- 你的周圍將持續散發冰霜新星
- has shrine effect [1] 
- 隕石神殿 
- Duration: 45 sec 
- 你的周圍下起了火雨
- has shrine effect [1] 
- 暴風神殿 
- Duration: 45 sec 
- 你將會持續散發電弧
- has shrine effect [1] 
- 鑽石神殿 
- Duration: 45 sec 
- 你必定造成 暴擊 
- always crit [1] 
- has shrine effect [1] 
- 狂擊神殿 
- Duration: 45 sec 
- 你的攻擊造成更多傷害、會擊退敵人且增加敵人被你暈眩的時間。
- 增加 30 %敵人暈眩時間
- 增加 50 %傷害
- 擊中 時會 擊退敵人 
- 更多鮮血
- has shrine effect [1] 
- 荊棘神殿 
- Duration: 45 sec 
- 你將反射部分的物理及元素傷害
- elemental damage taken % to deal to attacker [18] 
- has shrine effect [1] 
- physical damage taken % to deal to attacker [18] 
- 回復神殿 
- Duration: 45 sec 
- 你獲得額外的生命及魔力回復
- 10 %每秒魔力回復
- 每秒回復 6.67 %生命
- has shrine effect [1] 
- 耐久神殿 
- Duration: 45 sec 
- 你的體型、生命與範圍攻擊都獲得了強化。
- 增加 40 %最大生命
- 增加 40 %範圍效果
- 增加 30 %角色體型
- has shrine effect [1] 
- 無畏神殿 
- Duration: 45 sec 
- 你獲得額外護甲，閃避值與能量護盾。
- 增加 100 % 護甲值 
- 增加 100 % 閃避值 
- 增加 100 %最大 能量護盾 
- has shrine effect [1] 
- 抗性神殿 
- Duration: 45 sec 
- 你獲得額外的元素抗性
- +50 %全 元素 抗性 
- +10 %最大全部抗性
- has shrine effect [1] 
- 聖潔神殿 
- Duration: 45 sec 
- 你不會受到任何傷害
- base cannot be damaged [1] 
- has shrine effect [1] 
- 回響神殿 
- Duration: 45 sec 
- 你的技能將會被重複施放。
- [DNT-UNUSED]Skills happen an additional 1 Times
- echoing shrine attack speed +% final [100] 
- echoing shrine cast speed +% final [100] 
- has shrine effect [1] 
- 邪法神殿 
- Duration: 45 sec 
- 你的打擊充滿怨念，會造成隨機的詛咒。
- has shrine effect [1] 
- 骷髏神殿 
- Duration: 45 sec 
- 你將被骷髏護衛所圍繞
- has shrine effect [1] 
- 迷霧神殿 
- Duration: 45 sec 
- 你的周圍環繞著煙霧
- has shrine effect [1] 
- 充能神殿 
- Duration: 45 sec 
- 你在擊中和擊殺時，有機率獲得1顆暴擊、狂怒或耐力球，並且能量球有額外加成。
- 每個耐力球 +4 %全部元素抗性
- 每有一個狂怒球增加 4 % 攻擊 速度
- 每顆耐力球有 4 %額外物理傷害減免
- 每個暴擊球增加 40 % 暴擊 率
- 擊殺時有 60 %機率獲得1顆 暴擊球 、 狂怒球 、或是 耐力球 
- 擊中時有 20 %機率獲得1顆暴擊球、狂怒球或耐力球
- 每顆狂怒、暴擊或耐力球增加 5 %傷害
- base cast speed +% per frenzy charge [4] 
- has shrine effect [1] 
- object inherent damage +% final per frenzy charge [4] 
- 漆黑神殿 
- Duration: 45 sec 
- 你獲得部分非混沌傷害的額外混沌傷害，並且你擊殺的敵人有機率爆炸，造成部分他們最大生命的混沌傷害。
- 獲得 等同於非混沌傷害 10 %的額外混沌傷害
- 你擊殺的敵人有 40 %機率爆炸，造成等同四分之一其最大生命的 混沌 傷害
- has shrine effect [1] 
- 貪婪神殿 
- Duration: 45 sec 
- 你增加物品數量和稀有度，但增加承受傷害。
- 增加 50 %找到的 物品稀有度 
- 增加 15 %物品數量
- 增加 20 %承受傷害
- has shrine effect [1] 
- 賽根斯神殿 
- Duration: 45 sec 
- 你不會被冰緩、冰凍或暈眩。你承受的部分物理傷害轉為冰冷傷害。
- 有 100 %機率避免被 冰緩 
- 有 100 %機率避免被 冰凍 
- 無法被 暈眩 
- 承受 20 %的擊中物理傷害視為冰冷傷害
- has shrine effect [1] 
- 月影神神殿 
- Duration: 45 sec 
- 你增加冰冷傷害、你的技能額外連鎖次數、你發射額外投射物和你必定避免投射物。
- 增加 50 % 冰冷 傷害
- 技能連鎖 +2 
- 技能發射額外 2 個 投射物 
- 避免投射物
- has shrine effect [1] 
- 日耀神神殿 
- Duration: 45 sec 
- 你增加火焰傷害、必定暴擊、不會承受暴擊的額外傷害和避免全部元素異常狀態。
- 增加 50 % 火焰 傷害
- 有 100 %機率避免元素異常狀態
- 遭 暴擊 時不會承受額外傷害
- always crit [1] 
- has shrine effect [1] 
- 艾爾卡莉神殿 
- Duration: 45 sec 
- 你增加混沌傷害、獲得部分物理和元素傷害視為額外混沌傷害、減少承受持續傷害。
- 獲得 等同於 15 % 物理 傷害的額外 混沌 傷害
- 獲得 等同於 15 %元素傷害的額外混沌傷害
- 增加 50 % 混沌 傷害
- 減少 100 %所承受的持續性傷害
- has shrine effect [1] 
  隕石神殿 
  Duration: 45 sec 
  你獲得火焰傷害，且隕星在你周圍從天而降。
@@ -309,7 +160,7 @@ Shrine Ref /24
  你不會受到任何傷害。
  base cannot be damaged [1] 
  has shrine effect [1] 
- 受困的怪物 
+ 探求神殿 
  Duration: 45 sec 
  你增加物品掉落稀有度。
  增加 100 %找到的 物品稀有度 
@@ -326,12 +177,12 @@ Shrine Ref /24
  10 %每秒魔力回復
  每秒回復 10 %生命
  has shrine effect [1] 
- 貪婪神殿 
+ 啟蒙神殿 
  Duration: 45 sec 
  你獲得的經驗增加。
  增加 100 %獲得的經驗
  has shrine effect [1] 
- 探求神殿 
+ 貪婪神殿 
  Duration: 45 sec 
  你所擊殺的怪物僅會掉落金幣。
  增加 100 %殺死敵人時掉落的金幣數量
@@ -348,7 +199,7 @@ Shrine Ref /24
  你必定造成 暴擊 
  always crit [1] 
  has shrine effect [1] 
- 裝備限制 
+ 汙染神殿 
  Duration: 45 sec 
  所有掉落裝備都為已汙染狀態。
  has shrine effect [1] 
@@ -370,10 +221,63 @@ Shrine Ref /24
  你獲得混沌傷害。擊殺的敵人會爆炸，並依其最大生命造成混沌傷害。
  你擊殺的敵人有 100 %機率爆炸，造成等同四分之一其最大生命的 混沌 傷害
  has shrine effect [1] 
- 探求神殿 
+ 貪婪神殿 
  Duration: 45 sec 
  所有掉落的裝備都會轉換成其他物品。
  drop no equipment [1] 
+ has shrine effect [1] 
+ 羅米拉的磨蝕神殿 
+ Duration: 45 sec 
+ 你正在對敵人施加腐化之血。
+ corrupted blood % max life application per minute increased on lower rarity monster only [45] 
+ has shrine effect [1] 
+ 羅米拉的奴役神殿 
+ Duration: 45 sec 
+ 你所擊殺的敵人會吸引桑古爾。
+ has shrine effect [1] 
+ player has beyond from stat [1] 
+ 羅米拉的撕裂神殿 
+ Duration: 45 sec 
+ 你造成的所有 擊中 傷害都會施加 流血 ，且增加 流血 幅度。
+ 擊中 時 流血 
+ 增加 50 %你所施加之 流血 的 幅度 
+ 元素傷害 也會 貢獻 至 流血 幅度 
+ chaos damage can inflict bleeding [1] 
+ has shrine effect [1] 
+ 羅米拉的終極神殿 
+ Duration: 45 sec 
+ 你擁有 撲殺 ，且增加 撲殺 門檻。
+ 撲殺 
+ 增加 50 % 撲殺 門檻
+ 更多鮮血
+ has shrine effect [1] 
+ 羅米拉的振奮神殿 
+ Duration: 45 sec 
+ 你從所有造成的傷害中 偷取生命 ，且部分 生命偷取 會立即生效。
+ 60 %的 法術 傷害 偷取為生命 
+ 60 %的 荊棘 傷害 偷取為生命 
+ base life leech from any attack damage permyriad [6000] 
+ has shrine effect [1] 
+ life leech % is instant [15] 
+ 羅米拉的惡兆神殿 
+ Duration: 45 sec 
+ 你的 先手打擊 會施加 腐化之血 。
+ has shrine effect [1] 
+ opening strikes inflict up to permyriad target maximum life as corrupted blood [10000] 
+ 羅米拉的靈魂神殿 
+ Duration: 45 sec 
+ 你有一定機率 吞噬 你所擊殺怪物的 靈魂 。
+ has shrine effect [1] 
+ soul eater eat soul chance on kill permyriad per monster power [250000] 
+ 羅米拉的群潮神殿 
+ Duration: 45 sec 
+ 你獲得等同一定傷害比例的額外物理傷害，且周圍環繞著一陣吸血蝙蝠漩渦。
+ 獲得 等同於傷害 50 %的額外 物理 傷害
+ has shrine effect [1] 
+ 羅米拉的收割神殿 
+ Duration: 45 sec 
+ 你獲得等同一定傷害比例的額外物理傷害，且撕裂之鐮會定期在你周圍揮斬。
+ 獲得 等同於傷害 50 %的額外 物理 傷害
  has shrine effect [1] 
  關鍵字 "> 
  神殿 
@@ -683,177 +587,28 @@ Other monsters may be affected by the Shrine's Presence but do not count as Wors
  Temple_Tablet Suffix
  Map contains (1 — 2) additional Shrines 
  Overseer_Tablet Suffix
- Shrine /43 
+ Shrine /28 
  Shrine 
 Shrines are Precursor Artifacts that empower monsters with its Presence with various effects.
 Defeat all the monsters Worshipping the Shrine and interact with it to temporarily gain the power for yourself.
- Acceleration Shrine 
- Duration: 45 sec 
- You have increased Action Speed and Projectile Speed
- 80 % increased Projectile Speed
- 50 % increased Action Speed
- has shrine effect [1] 
- Tempest Shrine 
- Duration: 45 sec 
- Shock Novas happen around you
- has shrine effect [1] 
- Freezing Shrine 
- Duration: 45 sec 
- Ice Novas happen around you
- has shrine effect [1] 
  Meteoric Shrine 
  Duration: 45 sec 
- Fire rains down around you
- has shrine effect [1] 
- Tempest Shrine 
- Duration: 45 sec 
- Lightning arcs from you
- has shrine effect [1] 
- Diamond Shrine 
- Duration: 45 sec 
- You always deal Critical Hits 
- always crit [1] 
- has shrine effect [1] 
- Brutal Shrine 
- Duration: 45 sec 
- Your hits have Knockback, and increased Damage and Stun Duration
- 30 % increased Stun Duration on Enemies
- 50 % increased Damage
- Knocks Enemies Back on Hit 
- Extra gore
- has shrine effect [1] 
- Thorned Shrine 
- Duration: 45 sec 
- You Reflect some Physical and Elemental Damage
- elemental damage taken % to deal to attacker [18] 
- has shrine effect [1] 
- physical damage taken % to deal to attacker [18] 
- Replenishing Shrine 
- Duration: 45 sec 
- You are regenerating Life and Mana
- Regenerate 10 % of maximum Mana per second
- Regenerate 6.67 % of maximum Life per second
- has shrine effect [1] 
- Enduring Shrine 
- Duration: 45 sec 
- You have increased Life, Area of Effect, and Size
- 40 % increased maximum Life
- 40 % increased Area of Effect
- 30 % increased Character Size
- has shrine effect [1] 
- Impenetrable Shrine 
- Duration: 45 sec 
- You have increased Armour, Evasion and Energy Shield
- 100 % increased Armour 
- 100 % increased Evasion Rating 
- 100 % increased maximum Energy Shield 
- has shrine effect [1] 
- Resistance Shrine 
- Duration: 45 sec 
- You have additional Resistance to Elemental Damage
- +50 % to all Elemental Resistances 
- +10 % to all maximum Resistances
- has shrine effect [1] 
- Divine Shrine 
- Duration: 45 sec 
- You cannot be Damaged
- base cannot be damaged [1] 
- has shrine effect [1] 
- Echoing Shrine 
- Duration: 45 sec 
- Your skills are repeated.
- [DNT-UNUSED]Skills happen an additional 1 Times
- echoing shrine attack speed +% final [100] 
- echoing shrine cast speed +% final [100] 
- has shrine effect [1] 
- Hexing Shrine 
- Duration: 45 sec 
- Your hits inflict random curses.
- has shrine effect [1] 
- Skeletal Shrine 
- Duration: 45 sec 
- Skeletons are summoned to you
- has shrine effect [1] 
- Shrouded Shrine 
- Duration: 45 sec 
- Smoke shrouds you
- has shrine effect [1] 
- Charged Shrine 
- Duration: 45 sec 
- You have a chance to gain a Power, Frenzy or Endurance Charge on Hit and on Kill, and gain extra bonuses from Charges.
- +4 % to all Elemental Resistances per Endurance Charge
- 4 % increased Attack Speed per Frenzy Charge
- 4 % additional Physical Damage Reduction per Endurance Charge
- 40 % increased Critical Hit Chance per Power Charge
- 60 % chance to gain a Power , Frenzy , or Endurance Charge on kill
- 20 % chance to gain a Power, Frenzy or Endurance Charge on Hit
- 5 % increased Damage per Endurance, Frenzy or Power Charge
- base cast speed +% per frenzy charge [4] 
- has shrine effect [1] 
- object inherent damage +% final per frenzy charge [4] 
- Gloom Shrine 
- Duration: 45 sec 
- You gain a portion of Non-Chaos Damage as extra Chaos Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as Chaos Damage. 
- Gain 10 % of Non-Chaos Damage as Extra Chaos Damage
- Enemies you kill have a 40 % chance to explode, dealing a quarter of their maximum Life as Chaos damage
- has shrine effect [1] 
- Covetous Shrine 
- Duration: 45 sec 
- You have increased Item Quantity and Rarity but take increased Damage
- 50 % increased Rarity of Items found
- 15 % increased Quantity of Items found
- 20 % increased Damage taken
- has shrine effect [1] 
- Tsoagoth Shrine 
- Duration: 45 sec 
- You cannot be Chilled, Frozen or Stunned. You take some Physical Damage as Cold Damage.
- 100 % chance to Avoid being Chilled 
- 100 % chance to Avoid being Frozen 
- Cannot be Stunned 
- 20 % of Physical Damage from Hits taken as Cold Damage
- has shrine effect [1] 
- Lunaris Shrine 
- Duration: 45 sec 
- You have increased Cold Damage, your skills chain additional times, you fire additional Projectiles, and you always avoid Projectiles.
- 50 % increased Cold Damage
- Skills Chain +2 times
- Skills fire 2 additional Projectiles 
- Avoid Projectiles
- has shrine effect [1] 
- Solaris Shrine 
- Duration: 45 sec 
- You have increased Fire Damage, always critically strike, take no extra damage from critical strikes and avoid all Elemental Ailments.
- 50 % increased Fire Damage
- 100 % chance to Avoid Elemental Ailments
- Take no Extra Damage from Critical Hits 
- always crit [1] 
- has shrine effect [1] 
- Arakaali Shrine 
- Duration: 45 sec 
- You have increased Chaos Damage, gain some Physical and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.
- Gain 15 % of Physical Damage as extra Chaos Damage
- Gain 15 % of Elemental Damage as Extra Chaos Damage
- 50 % increased Chaos Damage
- 100 % reduced Damage taken from Damage Over Time
- has shrine effect [1] 
- Meteoric Shrine 
- Duration: 45 sec 
- You gain Damage as Fire Damage and Meteors rain down around you.
+ You Gain Damage as Fire Damage and Meteors rain down around you.
  Gain 50 % of Damage as Extra Fire Damage
  has shrine effect [1] 
  Tempest Shrine 
  Duration: 45 sec 
- You gain Damage as Lightning Damage and bolts strike the ground around you.
+ You Gain Damage as Lightning Damage and bolts strike the ground around you.
  Gain 50 % of Damage as Extra Lightning Damage
  has shrine effect [1] 
  Freezing Shrine 
  Duration: 45 sec 
- You gain Damage as Cold Damage and freezing shards fire around you in a spiral.
+ You Gain Damage as Cold Damage and freezing shards fire around you in a spiral.
  Gain 50 % of Damage as Extra Cold Damage
  has shrine effect [1] 
  Gloom Shrine 
  Duration: 45 sec 
- You gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.
+ You Gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.
  Gain 25 % of Damage as Extra Chaos Damage
  Enemies you kill have a 100 % chance to explode, dealing a quarter of their maximum Life as Chaos damage
  has shrine effect [1] 
@@ -868,7 +623,7 @@ Defeat all the monsters Worshipping the Shrine and interact with it to temporari
  You cannot be Damaged.
  base cannot be damaged [1] 
  has shrine effect [1] 
- Trapped Monster 
+ Seeking Shrine 
  Duration: 45 sec 
  You have increased Rarity of Items Found.
  100 % increased Rarity of Items found
@@ -885,12 +640,12 @@ Defeat all the monsters Worshipping the Shrine and interact with it to temporari
  Regenerate 10 % of maximum Mana per second
  Regenerate 10 % of maximum Life per second
  has shrine effect [1] 
- Greed Shrine 
+ Enlightning Shrine 
  Duration: 45 sec 
  You gain increased Experience.
  100 % increased Experience gain
  has shrine effect [1] 
- Seeking Shrine 
+ Greed Shrine 
  Duration: 45 sec 
  Monsters you kill only drop gold.
  100 % increased Quantity of Gold Dropped by Slain Enemies
@@ -907,32 +662,85 @@ Defeat all the monsters Worshipping the Shrine and interact with it to temporari
  You always deal Critical Hits .
  always crit [1] 
  has shrine effect [1] 
- Equipping Restrictions 
+ Tainted Shrine 
  Duration: 45 sec 
  All item drops are Corrupted.
  has shrine effect [1] 
  player found items are corrupted [1] 
  Meteoric Shrine 
  Duration: 60 sec 
- You gain Damage as Fire Damage and Meteors rain down around you.
+ You Gain Damage as Fire Damage and Meteors rain down around you.
  has shrine effect [1] 
  Tempest Shrine 
  Duration: 60 sec 
- You gain Damage as Lightning Damage and bolts strike the ground around you.
+ You Gain Damage as Lightning Damage and bolts strike the ground around you.
  has shrine effect [1] 
  Freezing Shrine 
  Duration: 60 sec 
- You gain Damage as Cold Damage and freezing shards fire around you in a spiral.
+ You Gain Damage as Cold Damage and freezing shards fire around you in a spiral.
  has shrine effect [1] 
  Gloom Shrine 
  Duration: 60 sec 
- You gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.
+ You Gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.
  Enemies you kill have a 100 % chance to explode, dealing a quarter of their maximum Life as Chaos damage
  has shrine effect [1] 
- Seeking Shrine 
+ Greed Shrine 
  Duration: 45 sec 
  All Equipment found converted to other items.
  drop no equipment [1] 
+ has shrine effect [1] 
+ Romira's Detrition Shrine 
+ Duration: 45 sec 
+ You are applying Corrupted Blood to enemies
+ corrupted blood % max life application per minute increased on lower rarity monster only [45] 
+ has shrine effect [1] 
+ Romira's Servitude Shrine 
+ Duration: 45 sec 
+ Enemies you kill attract the Sanguar.
+ has shrine effect [1] 
+ player has beyond from stat [1] 
+ Romira's Laceration Shrine 
+ Duration: 45 sec 
+ All damage you deal inflicts Bleeding on Hit and you have increased Bleeding magnitude.
+ Inflict Bleeding on Hit 
+ 50 % increased Magnitude of Bleeding you inflict
+ Elemental Damage also Contributes to Bleeding Magnitude 
+ chaos damage can inflict bleeding [1] 
+ has shrine effect [1] 
+ Romira's Finality Shrine 
+ Duration: 45 sec 
+ You have Culling Strike and increased Culling Strike Threshold.
+ Culling Strike 
+ 50 % increased Culling Strike Threshold
+ Extra gore
+ has shrine effect [1] 
+ Romira's Invigoration Shrine 
+ Duration: 45 sec 
+ You Leech Life from all damage you deal and a portion of Life Leech is instant.
+ 60 % of Spell Damage Leeched as Life 
+ 60 % of Thorns Damage Leeched as Life 
+ base life leech from any attack damage permyriad [6000] 
+ has shrine effect [1] 
+ life leech % is instant [15] 
+ Romira's Portent Shrine 
+ Duration: 45 sec 
+ Your Opening Blows inflict Corrupted Blood .
+ has shrine effect [1] 
+ opening strikes inflict up to permyriad target maximum life as corrupted blood [10000] 
+ Romira's Soul Shrine 
+ Duration: 45 sec 
+ You have a chance to Eat Souls of monsters you kill.
+ has shrine effect [1] 
+ soul eater eat soul chance on kill permyriad per monster power [250000] 
+ Romira's Swarming Shrine 
+ Duration: 45 sec 
+ You Gain Damage as Extra Physical Damage and you are swarmed by a vortex of vampiric bats.
+ Gain 50 % of Damage as Extra Physical Damage
+ has shrine effect [1] 
+ Romira's Reaping Shrine 
+ Duration: 45 sec 
+ You Gain Damage as Physical Damage and and Rending scythes periodically cleave around you.
+ Gain 50 % of Damage as Extra Physical Damage
  has shrine effect [1] 
  Acronym "> 
  Shrine 
@@ -1079,5 +887,51 @@ Area contains Shrines guarded by Pantheon Monsters
  Mountain Adept 
  100 % increased chance of Strongboxes in Mountain Areas
  20 % increased Quantity of Items found in Chests in Mountain Areas
- 60 % increased Effect of Buffs granted by Shrines in Mounta
+ 60 % increased Effect of Buffs granted by Shrines in Mountain Areas
+ Strongboxes in Mountain Areas grant a random Shrine Buff 
+ Seasonal Blessing 
+ 50 % increased Duration of Buffs granted by Shrines 
+ 50 % increased Effect of Buffs granted by Shrines 
+ 33 % chance for Shrine Worshippers to be Magic 
+ Divined Blessing 
+ 100 % increased chance to encounter certain Shrines 
+The selected Shrine will also provide a bonus to all Shrine Worshippers 
+ 15 % increased Rarity of Items Dropped by Shrine Worshippers 
+ Seeking Shrines 
+ 15 % increased Experience from Shrine Worshippers 
+ Enlightening Shrines 
+ Hits against Shrine Worshippers Gain 15 % of Damage as Extra Chaos Damage
+ Gloom Shrines 
+ Scattered Relics 
+ 300 % increased chance of Shrines 
+ 15 % increased Rarity of Items Dropped by Shrine Worshippers 
+ Ascendancy Passive /1 
+ Oathsworn 
+ Ascendancy: Knight 
+ Character: Duelist 
+ When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds
+ Community Wiki
+ Edit 
+ Shrine
+ There are also all kinds of other random encounters you might run into as you play maps. One such encounter are Precursor Artifacts.
+ These are ancient, corrupting monuments that irradiate the monsters around them. The monsters that feed off corruption are drawn to their power.
+ If you defeat the monsters and cleanse the artifacts, you will get a powerful temporary buff. 
+ Some of the buffs make you faster, others rain lightning or fire around you,
+and some even give you increased experience or help you find better items. 
+ Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
+ Sites
+ poedb.tw 
+ tlidb.com 
+ poe2db.tw 
+ paldb.cc 
+ News
+ GGG Tracker 
+ Concurrent Players 
+ About Site
+ Privacy 
+ Disclaimers 
+ Patreon 
+ Community
+ /u/chuanhsing 
+ Copyright &copy; 2014-2026 PoE2DB.
 ```

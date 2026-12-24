@@ -1,6 +1,6 @@
 # 輿圖 / Atlas
 
-> 來源 https://poe2db.tw/tw/Atlas · 擷取 2026-12-23T20:11:28.729Z
+> 來源 https://poe2db.tw/tw/Atlas · 擷取 2026-12-24T04:02:13.134Z
 
 ## 繁中內容
 

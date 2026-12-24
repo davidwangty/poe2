@@ -1,6 +1,6 @@
 # 腐化聖域 / Corrupted Nexus
 
-> 來源 https://poe2db.tw/tw/Corrupted_Nexus · 擷取 2026-12-23T20:23:26.792Z
+> 來源 https://poe2db.tw/tw/Corrupted_Nexus · 擷取 2026-12-24T04:03:24.394Z
 
 **說明:** 腐化聖域為強烈腐化的來源，由一名強力的腐化頭目看守著。
 

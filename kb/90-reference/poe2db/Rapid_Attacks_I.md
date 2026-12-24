@@ -1,6 +1,6 @@
 # 疾速攻擊 I / Rapid Attacks I
 
-> 來源 https://poe2db.tw/tw/Rapid_Attacks_I · 擷取 2026-12-15T13:22:51.377Z
+> 來源 https://poe2db.tw/tw/Rapid_Attacks_I · 擷取 2026-12-24T04:06:33.244Z
 
 **說明:** 輔助攻擊，使攻擊加快。
 
@@ -46,9 +46,9 @@ SupportGemMartialTempo ">
  Version history /1 
  版本 Changes 
  1.0.0 - 疾速攻擊 II ：現在賦予增加 20% 攻擊速度（原為 25%）。
- - 疾速攻擊 III ：現在無法取得。
- - 疾速攻擊 III ：已更名為驟雨狂襲。
- Supported Gem /262 
+ - 疾速攻擊 III：現在無法取得。
+ - 疾速攻擊 III：已更名為驟雨狂襲。
+ Supported Gem /265 
  躍擊 朝著目標區域躍起，並在落地時以你的武器重擊並 擊退 範圍內的敵人。被踩到的敵人將會
 被推出去。
  重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
@@ -100,8 +100,8 @@ SupportGemMartialTempo ">
  雷霆跳躍 躍向空中，並把 長矛 刺入目標地面，釋放一道 閃電 衝擊波。
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
@@ -140,7 +140,7 @@ SupportGemMartialTempo ">
  號令：{0} 
  狂亂翱翔
  屍術矢 從你前方的大地升起骨刺，對敵人造成傷害。範圍內的 屍體 與死亡的 復甦 召喚物 會被扯出並重新組合成存在時間短暫的骨骼構裝體 不死族 召喚物 為你而戰。較大的 屍體 會產生多個骨骼構裝體。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  貪婪蟲群 啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的 召喚物 ，會 攻擊 敵人，使其 中毒 並 破壞 其 護甲 。
  熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
  閃現打擊 傳送到敵人身邊並對其進行 打擊 。消耗 暴擊球 來對附近敵人進行額外次數的傳送 打擊 。
@@ -152,6 +152,7 @@ SupportGemMartialTempo ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
  攻城炮台
  砲火
@@ -193,6 +194,7 @@ SupportGemMartialTempo ">
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
  寒冰軌跡 向後方跳躍並以你的長杖擊碎地面以呼喚 冰晶 ，在周圍創造出可由你和敵人傷害的 冰緩地面 。 冰晶 遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
  幻影箭矢 發射一支箭矢嵌入擊中處，並持續一小段時間。持續時間結束後，箭矢會以靈體烈焰的形式爆炸，化為灰燼並對敵人造成傷害，且有高機率使其 點燃 。若該爆炸 點燃 任何敵人，則也會對範圍內的敵人施加 點燃 。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
  舉盾 舉起你的 盾牌 來 格擋 所有來襲的 可格擋 擊中。當附近有敵人時，在 格擋 後立即釋放以使出一次盾牌重擊，對敵人造成傷害並使其 暈眩 。當你舉起 盾牌 且成功 格擋 擊中時，不會因其 被輕微暈眩 ，但 格擋 過多傷害可能會導致你被 沉重暈眩 。當你舉起 盾牌 時無法 閃避 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
  高速彈藥 以 穿透 弩箭 裝填你的十字弓 ，其會對 完全破甲 的敵人施加 碎甲 ，使任何對該敵人的 擊中 造成額外傷害。
  分裂彈藥 使用分裂彈藥 裝填 你的十字弓 。其會發射飛行時分裂的 穿透 弩箭。弩箭擊中 冰凍 的敵人時會 消耗 冰凍 效果，並引發寒冰碎片爆炸。這些碎片可 融合 。
@@ -270,6 +272,9 @@ SupportGemMartialTempo ">
  虛空幻象
  暗影幻象 啟動期間，每當你翻滾閃避時便會創造一個短暫存在的 幽影 。以此方式創造的 幽影 擁有 1 點生命，若被敵人 擊中 摧毀則會 觸發 一次爆炸。若你在 衝刺 期間被 擊中 ，也會 觸發 相同的爆炸。
  暗影幻象
+ 創造幽影
+ 幽影爆炸
+ 幽影爆炸
  翅翼猛襲 變形 成 飛龍型態 並煽動雙翼向後移動，發射強大的氣流 擊退 敵人。 可 沉重暈眩 的敵人會被暈眩並發出一道衝擊波，並且有機率給予你一顆 暴擊球 .。此技能可以在其他技能施放期間使用來中斷它們。
  黏油轟擊 變形 成 飛龍型態 並對敵人噴吐 油 ，在 投射物 著地的位置造成 油滑地面 。 如果可以，則會消耗一顆 暴擊球 來改為 引導 連續但不會造成的 油滑地面 通電 油 。 投射物 會以一連串的形式發射，使複數 投射物 能 擊中 同一目標。
  火焰吐息 變形 成 飛龍型態 並飛向高空，以一道火焰吐息燃盡敵人。會在短暫時間後結束 引導 ，但可以透過消耗 盛怒 延長。如果可以，則會消耗一顆 暴擊球 來 賦能 技能， 獲得 額外 閃電 傷害並減少消耗 盛怒 的速度。
@@ -298,9 +303,9 @@ SupportGemMartialTempo ">
  旋風斬 引導 以高速旋轉，對周圍目標造成傷害並向前移動。經過 元素地表 時會吸收該 元素 屬性，對 擊中 的敵人施加該 元素地面 的 減益效果 。在 血腥或沙戮姿態 下使用此技能時， 引導 的最初幾秒會向外飛出鮮血波浪或沙盤；而在 鮮血地面 上旋轉，則會使其轉化為 鮮血強化 狀態。
  極地冰旋 引導 並快速旋轉，對你周遭的目標造成傷害並向前移動。和 元素地面 重疊時會汲取該 元素 ，向被 擊中 的敵人施加該 元素地面 對應的 減益效果 。從 血腥或沙戮姿態 下使用此技能會在 引導 的前幾秒向外發射血浪或沙盤。
  星裔猛襲 透過 冰凍 或 冰緩 敵人來累積 榮耀 。當你達到最大 榮耀 時，你可以向後躍起，將 錘 像墜落的彗星般全力砸向目標。碰撞會釋放 熔岩裂隙 ，並導致星辰在該區域短暫落下。
- 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。此技能無法被 先祖強化 。
+ 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。
  裂地刺穿 快速連續向前刺擊三次。連擊的 最終打擊 會向前鑽刺，快速造成額外 擊中 並施加 流血 。在 準備姿態 下使用此技能時，會立即施放 最終打擊 ；此外，若你處於 血腥姿態 ，鑽刺第一次 擊中 每個敵人時會釋放鮮血新星；若你處於 沙戮姿態 ，則會釋放沙盤。
- 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在 準備姿態 下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
  弒血連斬 施展一連串的三次連續斬擊，撕裂目標身上的傷口。被 擊中 的 流血 目標會使其 流血 撕裂 ，使該 流血 傷害被更快地造成。 最終打擊 的攻擊距離更長，會 撕裂 更多 流血 ，且若你在 準備姿態 下使用此技能，將會立即施放。 擊中 一名 流血 的目標時會使其鮮血爆裂，形成一場血肉飛濺的爆炸。
  阿茲莫里群落 啟動時，在擊殺受 元素異常狀態 影響的敵人、或擊中受 元素異常狀態 影響的稀有和傳奇敵人時，會召喚短暫存活的阿茲莫里群落。這些群集為無法被指定的 召喚物 ，且會追捕並 攻擊 周遭的敵人，在 擊中 時施加 仙靈之火 。
  風切突刺 穿過一名敵人或朝目標地點突刺，在移動路徑上造成傷害，並 撲殺 生命值夠低的敵人。 擊中 敵人時，其身上的 疾風刀刃 會立即啟動並造成額外傷害，而處於 失血 狀態的敵人則會失去額外生命。可在 準備姿態 中使用且不會解除該姿態。此突刺每擊殺一名敵人便會賦予一個 狂怒球 ，更高 稀有度 的怪物會賦予額外 能量球 。你周圍可被 撲殺 的敵人將會被高亮標示。
@@ -311,6 +316,7 @@ SupportGemMartialTempo ">
  風切居合 消耗所有 狂怒球 以疾風包覆你的 劍 ，附加 物理 傷害，使你的 劍 攻擊 施加 疾風刀刃 ，並為你的 劍 攻擊 附加一道 物理 風浪。在該 增益效果 作用期間再次使用此技能會增加該 增益效果 的持續時間與傷害。
  風切居合
  疾風之波
+ 動能過載 舉起你的 十字弓 以 格擋 所有來襲的 可格擋 擊中。舉起 十字弓 期間， 格擋 的 擊中 會對你造成 沉重暈眩 累積。在 格擋 一次 擊中 後不久鬆開會產生一道動能衝擊波，對你前方的敵人造成 物理 傷害。根據你的 沉重暈眩累積 造成更多傷害。
  天墜 透過消耗 符文保護 以累積 榮耀 。當你達到最大 榮耀 時，你可以從天穹之上呼喚一團質量巨大的維里西姆，在目標位置造成高額傷害並召喚一名 暫時召喚物 。以距離你較近的位置為目標時，則會使你施法時向後跳躍。若允許，則會 消耗 一個 維里西姆灌注 以增加召喚的 召喚物 數量。
  維里西姆顯化 啟動時，以 攻擊 擊中 會消耗 符文保護 以召喚一個維里西姆顯化，一個會迅速 攻擊 周遭敵人、無視號令的短暫 暫時召喚物 。敵人不會主動與這些 召喚物 交戰，並可穿越它們。
  往昔碎片 消耗 符文保護 以創造一座維里西姆火山，在初始噴發時造成傷害並 觸發 寒冰碎片 。
@@ -321,16 +327,11 @@ SupportGemMartialTempo ">
  刀刃之雨 將你的 符文保護 傾瀉至凝聚的刀刃之中。在 增益效果 期間，這些刀刃會落於你的 投射物 攻擊 擊中 的敵人。
  刀刃之雨
  墜落刀刃
- 剔骨 消耗你的 狂怒球 ，傳送至你周圍的敵人身邊並對其發動 打擊 。擊殺敵人會將其 肢解 ，並提升該次技能剩餘攻擊的效益。
+ 剔骨 消耗你的 狂怒球 ，傳送至你周圍的敵人身邊並對其發動 打擊 。擊殺敵人會將其 肢解 並延長該次技能使用，使你在更大的範圍內傳送並 打擊 更多次。
  山嶺復甦 
  塔薩里奧的衝鋒 朝一名敵人突進並以長矛刺穿目標。 擊中 處於 冰凍 狀態的敵人會 消耗 該 冰凍 效果，引發內爆將附近敵人拉向中心，緊接著造成二次 冰冷 傷害爆炸。此技能無法獲得 先祖強化 。
  鋼鐵暴雨 透過對敵人造成 沉重昏眩 來累積 榮耀 。當 榮耀 達到最大值時，你可以在目標位置召喚劍雨。每把劍在落地時都會對敵人造成傷害，並留下一把 埋藏之刃 。
- 威嚇 發出一聲 戰吼 ，使附近敵人受到 威嚇 ，並使接下來的 近戰 攻擊 獲得 賦能 ，在 擊中 時 觸發 一道造成傷害的衝擊波。消耗一顆 耐力球 可無視此技能的冷卻時間。
- 威嚇
- 震波
- 完美颮風 引導 為你的弓充能，隨後釋放出強力的射擊。若在 完美時機 釋放，箭矢將轉化為咆哮的狂颮 投射物 。在命中或到達持續時間結束時，狂颮 投射物 會爆裂成一組較小且軌跡不定的小狂颮。若小狂颮觸及來自你其他技能的 旋風 ，將會消耗該 旋風 以創造額外且造成更多傷害的小狂颮。穿過 元素地面 或消耗元素 旋風 會賦予狂颮該對應元素的額外傷害。
- 雷霆衝擊 以雷霆萬鈞之勢 重擊 地面，造成不基於你武器傷害的攻擊傷害，並在該範圍留下 感電地面 
- 狂躁金屬 技能持續期間，位於你 存在範圍 內的[Buried Blade|埋藏之刃]會液化並重
+ 威嚇 發出一聲 戰吼 ，使附近敵人受到 威嚇 ，並使
 ```
 
 ## English
@@ -374,7 +375,7 @@ SupportGemMartialTempo ">
  1.0.0 - Rapid Attacks II :Now grants 20% increased Attack Speed (previously 25%).
  - Rapid Attacks III:Can no longer be obtained.
  - Rapid Attacks III:Has been renamed to Frantic Rapid Attacks.
- Supported Gem /262 
+ Supported Gem /266 
  Leap Slam Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are
 pushed out of the way.
  Shield Charge Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.
@@ -426,8 +427,8 @@ pushed out of the way.
  Thunderous Leap Leap into the air and plunge your Spear into the ground at the target location, emitting a Lightning -charged shockwave.
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
  Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
@@ -465,6 +466,5 @@ pushed out of the way.
  Spiralling Conspiracy
  Command: {0} 
  Mad Flight
- Unearth Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Undead Minions that fight for you. Larger Corpses create more than one Bone Construct.
- Raging Spirits While active, Fire Spells you use you
+ Unearth Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Undead Minions that figh
 ```

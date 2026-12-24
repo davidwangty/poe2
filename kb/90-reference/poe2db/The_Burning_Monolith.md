@@ -1,6 +1,6 @@
 # 燃燒豐碑 / The Burning Monolith
 
-> 來源 https://poe2db.tw/tw/The_Burning_Monolith · 擷取 2026-12-23T20:24:54.324Z
+> 來源 https://poe2db.tw/tw/The_Burning_Monolith · 擷取 2026-12-24T04:07:45.217Z
 
 **說明:** 燃燒豐碑容納著整個瓦爾克拉斯最危險的敵人。
 若要挑戰此敵人，必須從青銅、鋼鐵和岩石城塞收集三個不同的危機碎片。
@@ -100,78 +100,10 @@ The Arbiter of Ash 傳奇 /6
  The Burning Monolith 灰燼仲裁者 160 
  The Burning Monolith 神聖仲裁者 121 
  The Burning Monolith 神秘實體 1 
- Atlas passive skill Passive /37 
+ Atlas passive skill Passive /20 
  AtlasIncursionStart_ 
  SubTree: Incursion 
  數量: 7 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
- 減少不穩定狀態 
- SubTree: Incursion 
- 數量: 18 
- 減少 1 % 神廟不穩定 
  減少不穩定狀態 
  SubTree: Incursion 
  數量: 18 
@@ -195,6 +127,7 @@ The Arbiter of Ash 傳奇 /6
  需要在神殿中擊敗建築師 
  SubTree: Incursion 
  新增改造研究所 限制房間 ，可為神廟添加 生物群系 加成
+ 在擊敗建師時，每一間改造研究所都會允許你能額外放置一間額外的 限制房間 
  受保護的寶藏 
  SubTree: Incursion 
  限制房間 有 50 %機率含有一個額外寶箱或掉落額外物品
@@ -487,6 +420,7 @@ Area allows unlimited Revivals
  Requires defeating the Architect in the Temple 
  SubTree: Incursion 
  Adds Terraforming Research Restricted Rooms which add Biome Bonuses to the Temple
+ Each Terraforming Research Room from defeating the Architect allows placement of an additional Restricted Room 
  Protected Treasures 
  SubTree: Incursion 
  Restricted Rooms have 50 % chance to contain additional chests or drop additional items

@@ -1284,7 +1284,7 @@
      "id": "Metadata/Items/Gem/SupportGemRetreatThree"
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemRageforgedTwo"
+     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo"
     }
    ]
   },
@@ -1300,10 +1300,13 @@
      "id": "Metadata/Items/Gems/SupportGemProfusionTwo"
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+     "id": "Metadata/Items/Gems/SupportGemRageThree"
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemRageThree"
+     "id": "Metadata/Items/Gem/SupportGemAncestralCallTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
     }
    ]
   },

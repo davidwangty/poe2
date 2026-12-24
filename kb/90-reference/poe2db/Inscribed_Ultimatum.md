@@ -1,6 +1,6 @@
 # 最後通牒雕刻 / Inscribed Ultimatum
 
-> 來源 https://poe2db.tw/tw/Inscribed_Ultimatum · 擷取 2026-12-23T20:12:25.994Z
+> 來源 https://poe2db.tw/tw/Inscribed_Ultimatum · 擷取 2026-12-24T04:05:14.207Z
 
 ## 繁中內容
 

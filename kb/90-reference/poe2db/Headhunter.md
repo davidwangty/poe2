@@ -1,6 +1,6 @@
 # 獵首 重革腰帶 / Headhunter Heavy Belt
 
-> 來源 https://poe2db.tw/tw/Headhunter · 擷取 2026-12-20T01:35:18.078Z
+> 來源 https://poe2db.tw/tw/Headhunter · 擷取 2026-12-24T04:04:48.489Z
 
 **說明:** +(40—60)最大生命
 +(10—20)點力量
@@ -159,7 +159,7 @@ When you kill a Rare monster, you gain its Modifiers for 60 seconds
  +10 % 最大閃電抗性 
  +50 % 閃電抗性 
  MonsterArmourPenetration1 之粉碎
- 破壞的護甲值 等同於造成的 1000 % 物理傷害 
+ 破壞 等同於 1000 %造成 物理傷害 的護甲值
  MonsterIncreasedAccuracy1 之精密
  增加 200 % 命中 值
  MonsterDamageGainedAsChaos1 之末日

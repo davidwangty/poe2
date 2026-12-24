@@ -1,6 +1,6 @@
 # 奧爾羅斯的決心 終極生命藥劑 / Olroth's Resolve Ultimate Life Flask
 
-> 來源 https://poe2db.tw/tw/Olroths_Resolve · 擷取 2026-12-20T01:35:25.213Z
+> 來源 https://poe2db.tw/tw/Olroths_Resolve · 擷取 2026-12-24T04:05:53.021Z
 
 **說明:** 每次使用增加(100—150)%充能
 當效果結束時，失去等同於當前符文保護的50%，以獲得等同於該數值200%的守護，持續10秒
@@ -11,41 +11,6 @@ Lose 50% of current Runic Ward when Effect ends to gain200% of that amount as Gu
 ## 繁中內容
 
 ```text
-奧爾羅斯的決心 終極生命藥劑 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 奧爾羅斯的決心
  奧爾羅斯的決心 
  終極生命藥劑 
@@ -113,41 +78,6 @@ Lose 50% of current Runic Ward when Effect ends to gain200% of that amount as Gu
 ## English
 
 ```text
-Olroth's Resolve Ultimate Life Flask - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Olroth&#039;s Resolve
  Olroth's Resolve 
  Ultimate Life Flask 

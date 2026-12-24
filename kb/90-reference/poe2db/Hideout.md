@@ -1,6 +1,6 @@
 # 藏身處 / Hideout
 
-> 來源 https://poe2db.tw/tw/Hideout · 擷取 2026-12-23T20:32:36.030Z
+> 來源 https://poe2db.tw/tw/Hideout · 擷取 2026-12-24T04:05:00.480Z
 
 **說明:** 含有一個藏身處，可將其完全清空以解鎖可供個人使用的藏身處。
 
@@ -13,7 +13,7 @@ All monsters in the area are at least Magic.
 ## 繁中內容
 
 ```text
-藏身處 /41 
+藏身處 /50 
  藏身處：救贖烽塔 
  藏身處：樹冠 
  藏身處：無畏隊 
@@ -55,6 +55,15 @@ All monsters in the area are at least Magic.
  藏身處：先行者迷宮 
  藏身處：莊園 
  藏身處：花園 
+ 藏身處：屋頂 
+ 藏身處：叢林 
+ 藏身處：神性之巔 
+ 藏身處：破碎教堂 
+ [DNT] Beast Hideout 
+ 藏身處：流亡嘉年華2026 
+ 藏身處：腐化邊界 
+ 藏身處：龐然巨蛇巢穴 
+ 藏身處：龐然巨鳥巢穴 
  ContainsHideout Ref /0 
  藏身處 
 含有一個藏身處，可將其完全清空以解鎖可供個人使用的藏身處。
@@ -85,7 +94,7 @@ All monsters in the area are at least Magic.
 ## English
 
 ```text
-Hideouts /41 
+Hideouts /50 
  Beacon of Salvation Hideout 
  Canopy Hideout 
  The Dreadnought Hideout 
@@ -127,6 +136,15 @@ Hideouts /41
  Labyrinth Hideout 
  Estate Hideout 
  Gardens Hideout 
+ Rooftop Hideout 
+ Jungle Hideout 
+ Apex of Divinity Hideout 
+ The Fractured Church Hideout 
+ [DNT] Beast Hideout 
+ Exilecon 2026 Hideout 
+ Edge of Corruption Hideout 
+ Colossal Viper's Den Hideout 
+ Colossal Bird's Nest Hideout 
  ContainsHideout Ref /0 
  Hideout 
 Contains a Hideout that can be fully cleared to unlock the Hideout for personal use.

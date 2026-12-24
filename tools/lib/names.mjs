@@ -1,6 +1,10 @@
 // Official bilingual names (繁中 <-> English) with a type and a PoE2DB link, for colouring and checking pages.
 import fs from 'node:fs';
 import path from 'node:path';
+import { keywordList, TAP, MECHANICS } from './gen-keywords.mjs';
+import { loadCards, findCard } from './cards.mjs';
+
+export const DICT = 'kb/04-mechanics/keywords-1.0.html';
 
 const PAIR = /([\u4e00-\u9fff][\u4e00-\u9fff・．·：0-9A-Za-z ]{0,18}?)\s*[（(]\s*([A-Z][A-Za-zÀ-ÿ'’,:&; \-]{1,44}?)\s*[)）]/g;
 export const norm = (s) => String(s).toLowerCase().replace(/&#39;|’/g, "'").trim();
@@ -49,20 +53,43 @@ export function loadNames(root) {
       for (const z of e.zh) for (const b of base.zh) if (z.endsWith(' ' + b)) add(name, z.slice(0, -b.length - 1), 'unique', dbSlug(name));
     }
   }
+  if (fs.existsSync(path.join(root, 'data/dict/keywords.json'))) {
+    const list = keywordList(root); map.terms = new Map(); map.tap = new Map();
+    for (const k of list) { add(k.en, k.zh, 'term', k.slug); map.terms.set(norm(k.en), k.id); if (TAP.includes(k.en)) map.tap.set(k.zh, k.id); }
+    for (const t of MECHANICS) map.get(norm(t)).type = 'term'; // a gem has the same name, but the text nearly always means the rule
+    for (const t of TAP) if (!list.some((k) => k.en === t)) throw new Error('gen-keywords: no such term: ' + t);
+    const longer = new Set(); for (const e of map.values()) for (const z of e.zh) for (const t of map.tap.keys()) if (z.length > t.length && z.length < 20 && z.includes(t)) longer.add(z);
+    map.tapRe = new RegExp([...longer, ...map.tap.keys()].sort((a, b) => b.length - a.length).map((z) => z.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  }
+  map.cards = loadCards(root); // cards that open on names
   return map;
+}
+
+/** Give the first use of each common term in a section a link that opens its official explanation. */
+export function markTerms(html, names, dict) {
+  if (!names.tapRe) return html; let seen = new Set(); let skip = 0;
+  return html.split(/(<[^>]+>)/).map((t) => {
+    if (t[0] === '<') {
+      if (/^<h2\b/.test(t)) seen = new Set(); const kw = t.match(/ data-kw="([^"]+)"/); if (kw) seen.add(kw[1]);
+      const m = t.match(/^<(\/?)(a|button|code|pre|summary|h[1-6]|th|figure|label)\b/); if (m) skip += m[1] ? -1 : 1; return t;
+    }
+    return skip || !t ? t : t.replace(names.tapRe, (z) => { const id = names.tap.get(z); if (!id || seen.has(id)) return z; seen.add(id); return `<a class="kw" data-kw="${id}" href="${dict}#kw-${id}">${z}</a>`; });
+  }).join('');
 }
 
 /** Longest official zh name that the text before "(English)" ends with. */
 function matchZh(entry, before) { let best = ''; for (const z of entry.zh) if (before.endsWith(z) && z.length > best.length) best = z; return best; }
 
 /** Wrap 「繁中 (English)」 pairs in already escaped text. */
-export function markNames(text, names) {
+export function markNames(text, names, dict) {
   return text.replace(PAIR, (all, zhRaw, enRaw) => {
     const en = enRaw.replace(/&#39;/g, "'").replace(/&amp;/g, '&'); const e = names.get(norm(en)); const enHtml = `<span class="en"> ${enRaw}</span>`; // the space is inside, so it disappears at a line break and in 只看中文 mode
     if (!e) return /^[A-Z]{1,4}$/.test(en) ? all : `${zhRaw}${/^(Act|Lv|Tier|T\d)/.test(en) ? ` (${enRaw})` : enHtml}`;
     const zhText = zhRaw.replace(/\s+$/, ''); const zh = matchZh(e, zhText) || zhText.split(/[\s・．·：]+/).pop(); const head = zhText.slice(0, zhText.length - zh.length);
     const t = e.type === 'lineage' ? 'support' : e.type;
-    return `${head}${e.slug ? `<a class="nm n-${t}" href="https://poe2db.tw/tw/${e.slug}" target="_blank" rel="noopener">${zh}</a>` : `<span class="nm n-${t}">${zh}</span>`}${enHtml}`;
+    const kw = dict && ['term', 'notable'].includes(t) && names.terms?.get(norm(en)); if (kw) return `${head}<a class="nm n-${t} kw" data-kw="${kw}" href="${dict}#kw-${kw}">${zh}</a>${enHtml}`;
+    const c = dict && names.cards && findCard(names.cards, en, e.type); const card = c ? ` data-card="${c.id.replace(/[&"<>]/g, '')}"` : '';
+    return `${head}${e.slug ? `<a class="nm n-${t}"${card} href="https://poe2db.tw/tw/${e.slug}" target="_blank" rel="noopener">${zh}</a>` : `<span class="nm n-${t}">${zh}</span>`}${enHtml}`;
   });
 }
 

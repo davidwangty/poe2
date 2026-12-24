@@ -1,6 +1,6 @@
 # 組織切除 / Necrosectomy
 
-> 來源 https://poe2db.tw/tw/Necrosectomy · 擷取 2026-12-21T01:09:32.823Z
+> 來源 https://poe2db.tw/tw/Necrosectomy · 擷取 2026-12-24T04:05:49.700Z
 
 **說明:** 目標身上每有一層壞死劇毒，即增加15%穿刺幅度，至多45%
 

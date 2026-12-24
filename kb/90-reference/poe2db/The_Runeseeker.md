@@ -1,6 +1,6 @@
 # 符文探求者 / The Runeseeker
 
-> 來源 https://poe2db.tw/tw/The_Runeseeker · 擷取 2026-12-23T20:32:38.545Z
+> 來源 https://poe2db.tw/tw/The_Runeseeker · 擷取 2026-12-24T04:08:05.724Z
 
 ## 繁中內容
 

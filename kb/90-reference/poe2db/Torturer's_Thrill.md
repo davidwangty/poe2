@@ -1,6 +1,6 @@
 # 拷問者的快感 / Torturer's Thrill
 
-> 來源 https://poe2db.tw/tw/Torturer's_Thrill · 擷取 2026-12-15T08:36:53.716Z
+> 來源 https://poe2db.tw/tw/Torturer's_Thrill · 擷取 2026-12-24T04:08:14.670Z
 
 **說明:** 你在過去8秒內每抽取一層穿刺，即增加4%穿刺幅度，至多40%
 

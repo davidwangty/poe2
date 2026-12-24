@@ -1,6 +1,6 @@
 # 充能調節 / Charge Regulation
 
-> 來源 https://poe2db.tw/tw/Charge_Regulation · 擷取 2026-12-21T18:41:58.424Z
+> 來源 https://poe2db.tw/tw/Charge_Regulation · 擷取 2026-12-24T04:03:07.520Z
 
 **說明:** 啟動時，你會根據生效的能量球獲得強力的增益效果。然而，維持增益效果需每隔幾秒消耗能量球。
 

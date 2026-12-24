@@ -1,6 +1,6 @@
 # 異變體 / The Aberration
 
-> 來源 https://poe2db.tw/tw/The_Aberration · 擷取 2026-12-23T20:24:04.753Z
+> 來源 https://poe2db.tw/tw/The_Aberration · 擷取 2026-12-24T04:07:41.610Z
 
 ## 繁中內容
 
@@ -18,7 +18,7 @@
  擊殺受到 符文之父的挑戰 影響的目標時，獲得等同於其 強度 的 符文之父的自誇 
  釋放者 尊敬法衣 
  胸甲
- 需求: 等級 61 , 62 力量 , 62 智慧 
+ 需求: 等級 61 , 58 力量 , 58 智慧 
  免疫 詛咒 
  增加 (150 — 250) % 護甲值 和 能量護盾 
  +(10 — 20) 點 力量 與 智慧 
@@ -775,7 +775,7 @@ The Aberration Unique /3
  Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill
  The Unleashed Revered Vestments 
  Body Armours
- Requires: Level 61 , 62 Str , 62 Int 
+ Requires: Level 61 , 58 Str , 58 Int 
  Immune to Curses 
  (150 — 250) % increased Armour and Energy Shield 
  +(10 — 20) to Strength and Intelligence 

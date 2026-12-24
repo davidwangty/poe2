@@ -1,6 +1,6 @@
 # 浩劫覺醒 / Cataclysm's Wake
 
-> 來源 https://poe2db.tw/tw/Cataclysms_Wake · 擷取 2026-12-23T20:33:24.762Z
+> 來源 https://poe2db.tw/tw/Cataclysms_Wake · 擷取 2026-12-24T04:03:00.062Z
 
 **說明:** 具有地圖頭目的地區在進入時有20%機率含有腐化
 增加35%腐化聖域中的稀有怪物詞綴機率
@@ -111,7 +111,7 @@ Cataclysm's Wake
  Cataclysm's Wake 
  Normal
  Map
- Reward: Crystalline Core of Knowledge I , Crystalline Core of Knowledge II , Crystalline Core of Knowledge II , Crystalline Core of Knowledge IV , Crystalline Core of Knowledge V , Crystalline Core of Knowledge III , Crystalline Core of Knowledge VII , Crystalline Core of Knowledge VIII , Crystalline Core of Knowledge IV , Crystalline Core of Knowledge X , Crystalline Core of Knowledge XI , Crystalline Core of Knowledge V , Crystalline Core of Knowledge XIII , Crystalline Core of Knowledge XIV , Crystalline Core of Knowledge VI 
+ Reward: Crystalline Core of Knowledge I , Crystalline Core of Knowledge II , Crystalline Core of Knowledge IV , Crystalline Core of Knowledge V , Crystalline Core of Knowledge III , Crystalline Core of Knowledge VII , Crystalline Core of Knowledge VIII , Crystalline Core of Knowledge X , Crystalline Core of Knowledge XI , Crystalline Core of Knowledge XIII , Crystalline Core of Knowledge XIV , Crystalline Core of Knowledge VI 
  Normal 
  Crystalline Core of Knowledge I 
  Crystalline Core of Knowledge II 

@@ -1,6 +1,6 @@
 # 時空穿越 / Incursion
 
-> 來源 https://poe2db.tw/tw/Incursion · 擷取 2026-12-23T20:11:04.834Z
+> 來源 https://poe2db.tw/tw/Incursion · 擷取 2026-12-24T04:05:10.500Z
 
 ## 繁中內容
 

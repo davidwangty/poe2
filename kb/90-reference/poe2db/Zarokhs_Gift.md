@@ -1,6 +1,6 @@
 # 澤洛克之贈 / Zarokh's Gift
 
-> 來源 https://poe2db.tw/tw/Zarokhs_Gift · 擷取 2026-12-23T19:43:15.892Z
+> 來源 https://poe2db.tw/tw/Zarokhs_Gift · 擷取 2026-12-24T04:09:39.583Z
 
 **說明:** 不祥珠寶插槽
 

@@ -1,6 +1,6 @@
 # 護符 / Charms
 
-> 來源 https://poe2db.tw/tw/Charms · 擷取 2026-12-23T20:11:55.180Z
+> 來源 https://poe2db.tw/tw/Charms · 擷取 2026-12-24T04:03:08.823Z
 
 **說明:** 護符是一種防護性的小飾物，會在滿足特定條件時自動使用，以賦予防禦效果。與藥劑類似，護符需要充能才能使用。護符的充能可透過擊殺怪物來恢復，獲得的充能等同於怪物強度的一半。檢查點與水井在啟動時會完全重置護符的充能。
 
@@ -392,10 +392,8 @@ The maximum number of Charm slots is capped at 3.
  有 (1 — 3) 個 護符 欄位
  增加 (20 — 30) % 藥劑 充能獲取
  +(40 — 60) 最大魔力
- +(30 — 40) % 冰冷抗性 
  +(30 — 40) % 閃電抗性 
  (7 — 12) 每秒生命回復
- 不能被冰緩
  不會被 感電 
  技能 上限 + 1 
  獨創 實用腰帶 
@@ -483,10 +481,9 @@ The maximum number of Charm slots is capped at 3.
  有 (1 — 3) 個 護符 欄位
  增加 (20 — 30) % 藥劑 充能獲取
  +(40 — 60) 最大魔力
- +(60 — 80) % 冰冷抗性 
+ +(30 — 40) % 冰冷抗性 
  (7 — 12) 每秒生命回復
  不能被冰緩
- 不會被 感電 
  技能 上限 + 1 
  澤佛伊的創世紀 增加 (10 — 30) % 護符 充能獲取
  增加 (10 — 30) % 藥劑 的生命恢復
@@ -522,7 +519,7 @@ The maximum number of Charm slots is capped at 3.
  權杖 : 變形 期間增加 25 % 暴擊 機率
  束帶外套 閃避值 : 451 
  基礎移動速度: -0.03 
- 需求: 等級 67 , 121 敏捷 
+ 需求: 等級 67 , 116 敏捷 
  增加 (15 — 25) %對你生效的 護符 效果
  生皮腰帶 有 (1 — 3) 個 護符 欄位
  增加 (30 — 40) % 藥劑 的生命恢復
@@ -594,10 +591,10 @@ The maximum number of Charm slots is capped at 3.
  符鍛束帶外套 閃避值 : 316 
  基礎移動速度: -0.03 
  保護: 215 
- 需求: 等級 67 , 121 敏捷 
+ 需求: 等級 67 , 116 敏捷 
  增加 (15 — 25) %對你生效的 護符 效果
  防護合金 堆疊數量: 1 / 10 
- 移除一條隨機詞綴，且必定為一件 稀有 物品新增一條詞綴
+ 移除一條隨機詞綴，且必定為一件 稀有 物品新增 1 條詞綴
  腰帶: 使用 護符 時恢復 (32 — 45) 點 符文保護 
  武器: +(51 — 74) 最大 符文保護 
  盾牌 : 你 格擋 時恢復 (10 — 15) 點 符文保護 
@@ -732,7 +729,7 @@ The maximum number of Charm slots is capped at 3.
  護符 每秒獲得 (0.08 — 0.17) 充能
  Amulets Corrupted 
  護符 每秒獲得 (0.33 — 0.58) 充能
- Amulets Orb of Sacrifice
+ Amulets Kamasa's Orb of Sacrifice 
  增加 (4 — 9) % 護符 效果持續時間
  Belts Prefix
  增加 (10 — 15) % 護符 效果持續時間
@@ -1201,10 +1198,8 @@ second if you have used a Life Flask Recently
  Has (1 — 3) Charm Slots
  (20 — 30) % increased Flask Charges gained
  +(40 — 60) to maximum Mana
- +(30 — 40) % to Cold Resistance 
  +(30 — 40) % to Lightning Resistance 
  (7 — 12) Life Regeneration per second
- Cannot be Chilled
  Cannot be Shocked 
  Storm Skills have + 1 to Limit 
  Ingenuity Utility Belt 
@@ -1292,10 +1287,9 @@ second if you have used a Life Flask Recently
  Has (1 — 3) Charm Slots
  (20 — 30) % increased Flask Charges gained
  +(40 — 60) to maximum Mana
- +(60 — 80) % to Cold Resistance 
+ +(30 — 40) % to Cold Resistance 
  (7 — 12) Life Regeneration per second
  Cannot be Chilled
- Cannot be Shocked 
  Storm Skills have + 1 to Limit 
  Zerphi's Genesis (10 — 30) % increased Charm Charges gained
  (10 — 30) % increased Life Recovery from Flasks 
@@ -1331,7 +1325,7 @@ second if you have used a Life Flask Recently
  Sceptres : 25 % increased Critical Hit Chance while Shapeshifted 
  Belted Coat Evasion Rating : 451 
  Base Movement Speed: -0.03 
- Requires: Level 67 , 121 Dex 
+ Requires: Level 67 , 116 Dex 
  Charms applied to you have (15 — 25) % increased Effect
  Rawhide Belt Has (1 — 3) Charm Slots
  (30 — 40) % increased Life Recovery from Flasks 
@@ -1403,7 +1397,7 @@ second if you have used a Life Flask Recently
  Runeforged Belted Coat Evasion Rating : 316 
  Base Movement Speed: -0.03 
  Runic Ward : 215 
- Requires: Level 67 , 121 Dex 
+ Requires: Level 67 , 116 Dex 
  Charms applied to you have (15 — 25) % increased Effect
  Protective Alloy Stack Size: 1 / 10 
  Removes a random modifier and augments a Rare item with a new guaranteed modifier
@@ -1418,5 +1412,8 @@ second if you have used a Life Flask Recently
  Bonded :
  Weapon: Charms gain 0.25 charges per Second
  Boots : 30 % increased Armour if you haven't Dodge Rolled Recently 
- Legacy of Elevor
+ Legacy of Elevore Limited to: 1 Aldur's Legacy 
+ Requires: Level 65 
+ Socket-bound 
+ Helm
 ```

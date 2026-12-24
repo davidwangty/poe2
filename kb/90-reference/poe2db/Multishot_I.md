@@ -1,6 +1,6 @@
 # 多重射擊 I / Multishot I
 
-> 來源 https://poe2db.tw/tw/Multishot_I · 擷取 2026-12-15T13:22:48.889Z
+> 來源 https://poe2db.tw/tw/Multishot_I · 擷取 2026-12-24T04:05:43.449Z
 
 **說明:** 輔助投射物技能，使其發射額外的投射物，同時降低被輔助的技能的攻擊和施法速度，並減少其傷害。
 
@@ -46,7 +46,7 @@ SupportGemScattershot ">
  輔助寶石 
  ItemType
  Metadata/Items/Gems/SupportGemScattershot
- Supported Gem /115 
+ Supported Gem /116 
  熔火爆破 刺穿地上的熔融岩石並投向目標。該 投射物 會在撞擊時爆炸，對敵人造成傷害，對其後方扇形範圍發散出破片。
  先祖戰吼 運用透過 點燃 敵人所獲得的 榮耀 並施展一次 戰吼 ，讓你成為岡姆的化身。在岡姆的化身作用期間，你踏過的地方會 觸發 熔火步伐， 近戰 打擊 和 重擊 會受到 先祖強化 ，且你的 近戰 打擊 會 觸發 火山迸發。
  先祖戰吼
@@ -71,8 +71,8 @@ SupportGemScattershot ">
  旋風 揮動 長矛 來掀起一道龍捲風。龍捲風會不規則地向前移動，使其中的敵人遭到 致盲 ，並重複 擊中 他們。如果龍捲風接觸到你其他技能生成的 旋風 ，它會消耗 旋風 並生成造成更多傷害的額外龍捲風。越過 元素地面 或消耗元素 旋風 時，會賦予龍捲風該元素的額外傷害。
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
@@ -122,6 +122,7 @@ SupportGemScattershot ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
  攻城炮台
  砲火
@@ -210,7 +211,7 @@ SupportGemScattershot ">
  安魂之奏
  安魂曲
  黯光懼靈 召喚一個會使被 擊中 的敵人陷入觀察者的凝視的無敵黯光懼靈 召喚物 。擊殺這些敵人，或是在敵人為 稀有 或 傳奇 時 擊中 它們，會[Triggers|觸發]汙穢之眼以召喚暫時的 召喚物 。
- 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在 準備姿態 下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
  午夜飛掠 將你的 盾牌 當作 投射物 擲出，其會於飛行至最大距離時 迴旋 。此技能在 盾牌 飛行途中會被夜殞之擁取代。以夜殞之擁破壞 冰晶 或接住 迴旋 的 盾牌 會無視此技能的冷卻時間。
  熔火噴濺 對擊中的目標發射熔岩 投射物 ，會於掉落在周遭時爆炸，在範圍內造成 攻擊 傷害。
  維里西姆顯化 啟動時，以 攻擊 擊中 會消耗 符文保護 以召喚一個維里西姆顯化，一個會迅速 攻擊 周遭敵人、無視號令的短暫 暫時召喚物 。敵人不會主動與這些 召喚物 交戰，並可穿越它們。
@@ -220,13 +221,16 @@ SupportGemScattershot ">
  鋼鐵暴雨
  埋藏之刃
  完美颮風 引導 為你的弓充能，隨後釋放出強力的射擊。若在 完美時機 釋放，箭矢將轉化為咆哮的狂颮 投射物 。在命中或到達持續時間結束時，狂颮 投射物 會爆裂成一組較小且軌跡不定的小狂颮。若小狂颮觸及來自你其他技能的 旋風 ，將會消耗該 旋風 以創造額外且造成更多傷害的小狂颮。穿過 元素地面 或消耗元素 旋風 會賦予狂颮該對應元素的額外傷害。
- 狂躁金屬 技能持續期間，位於你 存在範圍 內的[Buried Blade|埋藏之刃]會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
+ 狂躁金屬 技能持續期間，位於你 存在範圍 內的 埋藏之刃 會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
  狂躁金屬
  漂浮劍刃投射物
  血月結晶 發射充滿鮮血的爆裂 碎片 ，根據目標身上 流血 預期傷害的一定百分比，在範圍內造成 物理 傷害。無法施加 流血 。
  嗜血潛獵 鎖定你的獵物並逼近取其性命，進入 潛行 狀態並創造一個 幽影 。系統會隨機選擇附近一名敵人作為你的獵物，而附近所有其他敵人則會受到死神之觸影響，縮短其偵測範圍。擊殺你的獵物會治療你，並 觸發 一把浸血匕首在受死神之觸影響的敵人之間 連鎖 彈射。此技能可在使用其他技能期間施放以中斷當前技能。
  嗜血潛獵
  死神匕首
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
+ 震盪陷阱
+ 震盪陷阱
  急凍陷阱 投擲一個 陷阱 ，在 觸發 時釋放一道冰寒衝擊波，緊接著引發一連串小型爆炸，具有極高機率 冰凍 目標。從目標身上 抽取穿刺 會 觸發 寒冰碎片 。
  急凍陷阱
  急凍陷阱
@@ -237,7 +241,7 @@ SupportGemScattershot ">
  虛空匕首 向後空翻並扇形投擲一排匕首，可多次 擊中 同一目標並對其造成 穿刺 。在 潛行 狀態下使用此技能不會打破 潛行 或進行後空翻，且會以更緊密的散射範圍投擲幽影飛刀。幽影飛刀不會 擊中 或造成傷害，但會施加強力的 靈體穿刺 。
  染疫齊射 向後跳躍並投擲多把飛刀，飛刀會刺入目標或地形並在短暫延遲後引爆。嵌入 中毒 敵人的飛刀會在同一區域創造毒霧，將該敵人身上效果最強的 中毒 以 壞死劇毒 的形式 擴散 。若毒霧被 引爆 技能擊中則將會引爆，產生火焰爆炸。
  迴旋之刃 向前旋轉並朝周圍以螺旋軌跡投擲出一排飛刀，對 擊中 的目標造成 穿刺 。多把飛刀可擊中同一名目標。處於 伏擊 狀態時，會根據消耗的 黑暗 量投擲額外飛刀。
- 毒蛇鞭笞 投擲一枚在 潛行 狀態下使用時會 連鎖 並吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會根據毒蛇鞭笞的傷害，將其身上的普通 中毒 替換為 壞死劇毒 。
+ 毒蛇鞭笞 投擲一枚會吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會在目標之間 連鎖 ，並將該目標身上的非 壞死 中毒 擴散 至每個後續被 擊中 的目標。
  飛鏢陷阱 此技能會在你的 危險 被啟動時 觸發 ，並朝十字方向發射可造成 癱瘓 與 中毒 的飛鏢。
  馬雷葛蘿的抽取 引導 馬雷葛蘿之力，伸出手臂將前方目標身上的 穿刺 強行扯出，把碎片吸入手中。釋放技能時會將這些碎片發射出去。
  雷霆震懾 透過施加 感電 來累積 榮耀 。當 榮耀 達到上限時，為你的武器賦予 閃電 增益 ，持續一段時間，在 近戰 擊中 時 觸發 蓄能雷彈，並使 攻擊 附加額外 閃電 傷害。
@@ -301,7 +305,7 @@ SupportGemScattershot ">
  Support Gems 
  ItemType
  Metadata/Items/Gems/SupportGemScattershot
- Supported Gem /115 
+ Supported Gem /116 
  Molten Blast Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.
  Ancestral Cry Perform a Warcry using Glory gained by Igniting enemies to turn you into an embodiment of Kaom. While embodying Kaom, you Trigger Volcanic Steps while travelling, Melee Strikes and Slams you use are Ancestrally Boosted , and your Melee Strikes Trigger Volcanic Eruption.
  Ancestral Cry
@@ -326,8 +330,8 @@ SupportGemScattershot ">
  Twister Whip up a twister with a flick of your Spear . The twister moves forward erratically, Blinding and repeatedly Hitting enemies within. If a twister touches a Whirlwind from your other skills, it Consumes the Whirlwind to create additional twisters that deal more damage. Passing over Elemental Ground Surfaces or Consuming an elemental Whirlwind will grant twisters extra damage of that element.
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
  Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
@@ -377,6 +381,7 @@ SupportGemScattershot ">
  Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
  Mist Raven
  Command: {0} 
+ Mirror Breaker
  Siege Ballista Deploy a Ballista Totem that fires bolts skyward, to explode a short time after landing.
  Siege Ballista
  Artillery
@@ -426,5 +431,5 @@ SupportGemScattershot ">
  Plasma Blast Load your Crossbow with unstable bolts that require a lengthy charging period to fire but deal devastating damage, Pierce through enemies, and explode upon hitting terrain. Additional Projectiles are fired in a spread, unlike other Crossbow Skills.
  Load Plasma Blast
  Plasma Blast
- Shockburst Shards Load your Crossbow with charged bolts that fragment in flight, releasing damaging pulses upon Hitting an enemy affected by a Lightning Ailment . These fragm
+ Shockburst Shards Load your Crossbow with 
 ```

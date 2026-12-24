@@ -1,6 +1,6 @@
 # 殺手本能 / Killer Instinct
 
-> 來源 https://poe2db.tw/tw/Killer_Instinct · 擷取 2026-12-15T08:36:57.425Z
+> 來源 https://poe2db.tw/tw/Killer_Instinct · 擷取 2026-12-24T04:05:25.255Z
 
 **說明:** 滿血時增加40%攻擊傷害
 貧血時增加60%攻擊傷害

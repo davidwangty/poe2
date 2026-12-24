@@ -1,45 +1,10 @@
 # 頭目 / Boss
 
-> 來源 https://poe2db.tw/tw/Boss · 擷取 2026-12-23T20:12:07.892Z
+> 來源 https://poe2db.tw/tw/Boss · 擷取 2026-12-24T04:02:43.244Z
 
 ## 繁中內容
 
 ```text
-頭目 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  關鍵字 "> 
  怪物 詞綴 /27 
  名稱 等級 Pre/Suf Description Weight 
@@ -377,7 +342,7 @@
  獲得兩點異界地圖頭目輿圖天賦點數
  勝者的知識之書 V 一本天賦之書。右鍵點擊以取得兩點異界地圖頭目輿圖天賦點數。
  獲得兩點異界地圖頭目輿圖天賦點數
- 傳奇 /3 
+ 傳奇 /4 
  手套 碑牌 
  狩獵季節 總督碑牌 
  碑牌
@@ -400,6 +365,13 @@
  當你的雙手欄位為空時，可視同使用 單手錘 進行 攻擊 
 使用 裝備 單手錘 傷害的 空手攻擊 會使用此物品的傷害
  local display facebreaker damage imitation weapon [1] 
+ 鮮血祝聖 輻照碑牌 
+ 碑牌
+ 在地圖內加入 照耀 區域
+剩餘 10 次使用
+ Cannot be applied to Hunting Grounds
+ Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements
+ map monster additional packs for boss-chimerawetlands [15] 
  Passive /24 
  來吧！面對我！ 
  SubTree: Delirium 
@@ -564,41 +536,6 @@
 ## English
 
 ```text
-Boss - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Acronym "> 
  Monsters mods /27 
  Name Level Pre/Suf Description Weight 
@@ -1047,5 +984,15 @@ summon a random Deadly Map Boss
  Requires completing the Burning Monolith 
  Your Tablets may be upgraded to Rare and have +1 Maximum Modifier
  Weapons and Armour may be found as Exceptional Items 
- 15 % increased Q
+ 15 % increased Quantity of Waystones dropped by Map Bosses 
+ Adaptive Biology 
+ Applies to Level 70 + Areas
+ Requires completing the Eastern or Western Gateway 
+ 10 % increased Quantity of Waystones dropped by Map Bosses 
+ +1 to maximum Monster Modifiers on Rare Monsters
+Each Monster Modifier grants at least 100% increased Rarity of Items Dropped
+ Rare Monsters have 65 % increased chance of Monster Modifiers 
+ 10 % increased Quantity of Tablets found
+ Mutating Monsters 
+ Applies to
 ```

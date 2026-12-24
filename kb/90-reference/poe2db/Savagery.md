@@ -1,6 +1,6 @@
 # 野性之心 / Savagery
 
-> 來源 https://poe2db.tw/tw/Savagery · 擷取 2026-12-21T18:42:21.892Z
+> 來源 https://poe2db.tw/tw/Savagery · 擷取 2026-12-24T04:07:03.912Z
 
 **說明:** 當你獲得一顆狂怒球時，有20%機率獲得一顆額外的狂怒球
 

@@ -1,6 +1,6 @@
 # 冰凍 / Freeze
 
-> 來源 https://poe2db.tw/tw/Freeze · 擷取 2026-12-15T08:44:50.713Z
+> 來源 https://poe2db.tw/tw/Freeze · 擷取 2026-12-24T04:04:35.434Z
 
 **說明:** 輔助任何會擊中的技能，使其能更有效地冰凍目標。
 
@@ -43,8 +43,10 @@ SupportGemGlaciation ">
  輔助寶石 
  ItemType
  Metadata/Items/Gems/SupportGemGlaciation
- Version history /18 
+ Version history /19 
  版本 Changes 
+ 1.0.1 * 冰凍陷阱：現在每額外抽取一次穿刺，就會額外創造一個冰霜碎片。
+ * 傳奇匕首「 寒冬嚙蝕 」現在對每名敵人只能造成一次必定冰凍。
  1.0.0B * 修正了「分裂彈藥」會引發比預期更多次冰凍消耗爆炸的問題。
  1.0.0 - 現在也賦予「極寒墓守」技能，讓你以冰凍屏障保護自己，最多可達 10 個階段。每個階段使你擁有 10% 更多護甲，被擊中時屏障會被摧毀，並在你周圍造成一次冰霜爆炸。現有物品不受這些改動影響。
  - 現在賦予「對冰凍敵人的擊中會將怪物元素抗性數值視為反轉」、「擊中時致盲被冰緩的敵人」，以及「50-100% 冰冷抗性」。
@@ -136,7 +138,7 @@ SupportGemGlaciation ">
  修正「粗陋祭祀」無法與「阻礙」或「混沌冰凍」輔助搭配使用的錯誤。
  0.1.1f * 更新三龍戰紀傳奇物品的說明，以表明擊中的冰冷傷害不會貢獻至冰凍累積。
  0.1.1 * 修正冰川之刺的擊中會冰凍敵人的錯誤。
- Supported Gem /402 
+ Supported Gem /406 
  躍擊 朝著目標區域躍起，並在落地時以你的武器重擊並 擊退 範圍內的敵人。被踩到的敵人將會
 被推出去。
  重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
@@ -214,8 +216,8 @@ SupportGemGlaciation ">
  颶風之力
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
@@ -252,7 +254,7 @@ SupportGemGlaciation ">
  力量抽取 嘗試剝奪一名敵人的生命力。位於 撲殺 範圍內的敵人會被重點標示，在被 擊中 時立即被擊殺，並賦予一顆 暴擊球 。只能以 撲殺 範圍內的敵人作為目標。
  電弧 從施放者向目標敵人延伸出一道 閃電 之弧，並對其他附近敵人 連鎖 。情況許可時，會 消耗 閃電 灌注 來造成更多傷害並進一步 連鎖 。
  極地裝甲 啟動時，召喚一道會隨時間增強的寒冰屏障。當屏障處於增強階段時，擊中你的 近戰 攻擊 會移除一個階段，引發冰霜爆發，對攻擊者造成 冰冷 法術 傷害。
- 燒毀 透過任何技能消耗魔力來獲得燃料，並使用累積的燃料施展一道 火焰 波浪，對你前方的敵人施加 點燃 。你 引導 的時間越長，火焰就越熾烈。情況許可時，會 消耗 一道 火焰 灌注 來產生 點燃地面 。使用此技能時無法獲得燃料。
+ 燒毀 透過任何技能消耗魔力來獲得燃料，接著使用累積的燃料從手中喚出一道 火焰 洪流，對你前方的敵人施加 點燃 。若允許，會 消耗 一個 火焰 灌注 來同時產生 點燃地面 。使用此技能時無法獲得燃料。
  製燭者的焚炎 從手中召喚出一道 火焰 洪流， 點燃 前方的敵人。火焰會隨著你持續 引導 而逐漸增強。如果允許，會 消耗 一個 火焰 灌注 ，以大幅提高射程並施加 曝曬 。
  烈焰爆破 透過 引導 在你周圍積聚毀滅性能量。釋放能量時會引發毀滅性的爆炸， 引導 時間越長，爆炸的範圍和威力越大。
  天雷之珠 發射一個緩慢移動、可穿越敵人的 投射物 。該 投射物 本身無法 擊中 敵人，但會不斷對附近敵人釋放 閃電 。情況許可時，會消耗 火焰 灌注 來造成持續緩速，在行進過程中產生 點燃地面 ，並在消散後爆炸，對一個區域造成 火焰 傷害。
@@ -296,7 +298,6 @@ SupportGemGlaciation ">
  靈體撕裂 發射一枚會追蹤敵人的 穿透 投射物 。被擊中的敵人會受到一個 減益效果 影響，在短時間內造成 混沌 持續傷害。移除敵人身上的 衰敗 可造成大幅提升的傷害。
  烈焰之牆 在角色面前製造一道 火焰 之牆， 點燃 其範圍內的所有事物。任何由你和 友方 發射的 投射物 穿過牆壁時，會附加 火焰 傷害。情況許可時，會 消耗 一道 閃電 灌注 ，同時為該 投射物 附加 閃電 傷害。
  咒術枯萎 引爆區域內所有敵人身上的一個 詛咒 ，造成帶有 混沌 傷害的爆炸，但同時移除該 詛咒 。持續時間已過至少一半的 詛咒 所造成的爆炸範圍更大且傷害更高。
- 抽血 以 連鎖 血液觸手的形式噴射你的血液，攻擊前方錐形範圍內的敵人。被觸手 擊中 的敵人會受到 物理 傷害，並被施加 腐化之血 。
  收割 召喚一把血腥鐮刀橫掃指定區域，對敵人造成 物理 傷害並施加 暴擊弱點 。無法受 觸發 。
  凜冬之眼 發射一個本身不會 擊中 敵人的眼球 投射物 。眼球在飛行過程中會持續釋放出呈螺旋形分布、造成傷害的碎片 投射物 。如果眼球通過 元素地面 或 球體 ，則會獲得該地表的效果，使碎片造成對應 類型 且更高的傷害。
  導雷 召喚 閃電 擊中你面前扇形範圍內的所有敵人，對 感電 敵人造成顯著更多傷害。如果目標區域內有 感電 敵人，額外的雷彈會在擊中的目標間分配。目標位置離你較近時，施展此技能會使你朝後方跳躍。
@@ -317,7 +318,7 @@ SupportGemGlaciation ">
  冰凍裂片 發射寒冰 投射物 掃射弧形範圍。同一敵人可能遭多個 投射物 擊中。
  凜冬裂片 召喚一枚懸浮在你頭頂的冰凍裂片，每次重新施放此法術都會使其變大。經過一小段時間後，裂片會朝一名敵人射出，優先鎖定最後指定為目標的敵人，並在撞擊時造成範圍 冰冷 傷害。裂片體積越大，撞擊的作用範圍就越大。若允許，會 消耗 一個 冰冷 灌注 以創造 冰緩地面 並 觸發 寒冰碎片 。冰凍裂片不會與敵人發生碰撞。
  分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  黑暗雕像 召出一個 圖騰 ，對帶有 混沌 持續傷害 減益效果 的敵人進行猛烈攻擊。
  黑暗雕像
  惡劣凝聚
@@ -329,7 +330,7 @@ SupportGemGlaciation ">
  解脫 在敵人的心臟種下一顆深淵能量種子。對敵人造成足夠傷害或擊殺時會引爆其心臟，在範圍內造成 物理 傷害。
  餘燼齊射 召喚出在你上方盤旋的熾熱餘燼。在短時間後，餘燼飛向敵人，擊中時對一片範圍造成 火焰 傷害，並優先挑選最後一個作為目標的敵人為目標。重新施放此法術會重置所有現有餘燼的持續時間。在同一次齊射中發射的多個餘燼會嘗試以不同的敵人為目標。情況許可時，會 消耗 一道 閃電 灌注 ，使所有齊射產生 連鎖 至敵人的光束。
  貪婪蟲群 啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的 召喚物 ，會 攻擊 敵人，使其 中毒 並 破壞 其 護甲 。
- 餘燼齊射 召喚出在你上方盤旋的熾熱餘燼。在短時間後，餘燼飛向敵人，擊中時對一片範圍造成 火焰 傷害，
+ 餘燼齊射 
 ```
 
 ## English
@@ -368,8 +369,9 @@ SupportGemGlaciation ">
  Support Gems 
  ItemType
  Metadata/Items/Gems/SupportGemGlaciation
- Version history /17 
+ Version history /18 
  Version Changes 
+ 1.0.1 * The Winter's Bite unique dagger can now only cause a guaranteed freeze on each enemy once.
  1.0.0B * Fixed a bug where Fragmentation Rounds could cause more Freeze consumption explosions than intended.
  1.0.0 - Freeze and Pin can now be Consumed on enemies multiple times before the immobilisation is removed. By default, Normal and Magic Enemies can have their Freeze or Pin Consumed a single time, Rare enemies can have their Freeze or Pin Consumed twice, and Unique monsters three times. Enemies with a Debuff consumed this way will not become immune until the effect has been Consumed enough times to fully remove it. There are also methods available for increasing the number of times you can consume these effects.
  - Hailstorm Rounds : Now has 40% more duration of Freeze (previously Penetrates 60% Cold Resistance).
@@ -441,6 +443,5 @@ SupportGemGlaciation ">
  0.2.0e * The Freeze Buildup from Ice Nova and Ice Nova when cast near a Frostbolt are now matching. Ice Nova now has 100-157% more Freeze Buildup at Gem levels 1-20 (previously 50% only when cast on Frostbolt ).
  0.2.0d * Elemental Sundering now pauses the Freeze, Shock and Ignites on targets when building up to explode, and now consumes them when exploding. Previously the ailment was removed as soon as the buildup began, this change has been made so targets remain frozen until the explosion.
  0.2.0 - Freeze now builds up roughly 48% slower on enemies.
- - Added a new multi-choice Practical Remedies Ascendancy Passive Skill that provides the ability to allocate Grounding Stick, Dousing Vial, or Thawing Campfire, which provide Immunity to Shock, Immunity to Ignite, and Immunity to Freeze respectively.
- - The Icebreaker Notab
+ - Added a new multi-choice Practical Remedies Ascendancy Passive Skill that provides the ability to allocate Grounding Stick, Dousing Vial, or Thawing Campfire, which provide
 ```

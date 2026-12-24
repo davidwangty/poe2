@@ -1,6 +1,6 @@
 # 無盡苦痛 / Lasting Anguish
 
-> 來源 https://poe2db.tw/tw/Lasting_Anguish · 擷取 2026-12-15T08:36:52.536Z
+> 來源 https://poe2db.tw/tw/Lasting_Anguish · 擷取 2026-12-24T04:05:27.668Z
 
 **說明:** 你在過去8秒內每抽取目標身上的一層穿刺，即減少其20%生命回復率
 25%滿溢機率穿刺可以被額外抽取一次

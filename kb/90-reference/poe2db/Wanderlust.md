@@ -1,6 +1,6 @@
 # 苦行之履 裹腳便鞋 / Wanderlust Wrapped Sandals
 
-> 來源 https://poe2db.tw/tw/Wanderlust · 擷取 2026-12-15T08:41:53.113Z
+> 來源 https://poe2db.tw/tw/Wanderlust · 擷取 2026-12-24T04:09:15.772Z
 
 **說明:** 增加20%移動速度
 +(10—20)最大能量護盾
@@ -38,8 +38,8 @@ Your speed is unaffected by Slows
  1 1 1 能量護盾 增加 (15 — 25) % 能量護盾 
  物品等級 區域 Weight 1 增加 (15 — 25) % 能量護盾 能量護盾 1 
  Close 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 元素 火焰 抗性 +(20 — 25) % 火焰抗性 
  物品等級 Global Weight 1 +(20 — 25) % 火焰抗性 元素 火焰 抗性 1 
@@ -62,15 +62,15 @@ Your speed is unaffected by Slows
  1 1 1 元素 冰冷 異常狀態 增加 (20 — 30) % 冰凍門檻 
  物品等級 Global Weight 1 增加 (20 — 30) % 冰凍門檻 元素 冰冷 異常狀態 1 
  Close 
- 1 1 1 減少 (20 — 30) %你身上的 減益效果 緩速 程度
- 物品等級 Global Weight 1 減少 (20 — 30) %你身上的 減益效果 緩速 程度 1 
+ 1 1 1 減少 (30 — 20) %你身上的 減益效果 緩速 程度
+ 物品等級 Global Weight 1 減少 (30 — 20) %你身上的 減益效果 緩速 程度 1 
  Close 
  10 1 Total 
  Version history /1 
  版本 Changes 
  1.0.0 - 傳承．苦行之履符文現在賦予「減少 66% 你身上減益效果的緩速強度」（原為「你的速度不受緩速影響」）。
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  能量 
  Icon
@@ -140,8 +140,8 @@ Unique "> Wanderlust
  1 1 1 Energy Shield (15 — 25) % increased Energy Shield 
  Item Level Local Weight 1 (15 — 25) % increased Energy Shield Energy Shield 1 
  Close 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Elemental Fire Resistance +(20 — 25) % to Fire Resistance 
  Item Level Global Weight 1 +(20 — 25) % to Fire Resistance Elemental Fire Resistance 1 
@@ -164,15 +164,15 @@ Unique "> Wanderlust
  1 1 1 Elemental Cold Ailment (20 — 30) % increased Freeze Threshold 
  Item Level Global Weight 1 (20 — 30) % increased Freeze Threshold Elemental Cold Ailment 1 
  Close 
- 1 1 1 (20 — 30) % reduced Slowing Potency of Debuffs on You
- Item Level Global Weight 1 (20 — 30) % reduced Slowing Potency of Debuffs on You 1 
+ 1 1 1 (30 — 20) % reduced Slowing Potency of Debuffs on You
+ Item Level Global Weight 1 (30 — 20) % reduced Slowing Potency of Debuffs on You 1 
  Close 
  10 1 Total 
  Version history /1 
  Version Changes 
  1.0.0 - The Legacy of Wanderlust Rune now grants 66% reduced Slowing Potency of Debuffs on You (previously Your Speed is Unaffected by Slows).
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Energy 
  Icon

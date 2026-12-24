@@ -1,6 +1,6 @@
 # 致盲 / Blind
 
-> 來源 https://poe2db.tw/tw/Blind · 擷取 2026-12-23T19:43:02.713Z
+> 來源 https://poe2db.tw/tw/Blind · 擷取 2026-12-24T04:02:39.638Z
 
 **說明:** 被致盲會降低 20% 命中值和閃避值，除非有其他特殊條件，否則該效果會持續 4 秒。
 
@@ -234,9 +234,6 @@
  山地精華 
  獲得 等同於傷害 5 %的額外 冰冷 傷害
  增加 20 % 冰凍 累積
- 暗影刺客: 增加 20 % 致盲 持續時間
- 暗影刺客: 當你 禁錮 敵人時，對其造成 威嚇 ，持續 4 秒
- 暗影刺客: 增加 20 % 禁錮 累積
  初次嘗試 
  液態情感 : 偏執 , 怒意 , 恐懼 
  生命已滿時無法被 致盲 
@@ -441,7 +438,7 @@
  盲目之 1 Jewel 後綴 範圍內 小型天賦 也會賦予 攻擊 擊中 有 1 %機率 致盲 敵人 攻擊 dex_radius_jewel 0
  default 0
  1 Jewel 已汙染 不會被 致盲 default 1
- 鮮血之 65 Conquerors 後綴 戰吼 施加 致盲 conquerors_maraketh amulet 1
+ 鮮血之 65 Conquerors 後綴 戰吼 施加 致盲 Rithva amulet 1
  default 0
  鮮血之 65 Conquerors 後綴 致盲 一名敵人時施加 驚恐 ，持續 6 秒 gloves 1
  default 0
@@ -449,7 +446,7 @@
  default 0
  1 AssassinCoin 前綴 增加 (15 — 20) % 致盲 效果 default 1
  1 AssassinCoin 前綴 增加 (18 — 30) % 致盲 效果 default 1
- - 克拉里的惡咒 1 AssassinCoin 後綴 增加 (30 — 50) % 致盲 效果 default 1
+ - 克拉里的惡咒 1 AssassinCoin 後綴 增加 (50 — 60) % 致盲 效果 default 1
  物品 /4 
  鋒利爪 物理 傷害: 11-38 
  暴擊 率: 5% 
@@ -571,9 +568,6 @@
  山地精華 
  獲得 等同於傷害 5 %的額外 冰冷 傷害
  增加 20 % 冰凍 累積
- 暗影刺客: 增加 20 % 致盲 持續時間
- 暗影刺客: 當你 禁錮 敵人時，對其造成 威嚇 ，持續 4 秒
- 暗影刺客: 增加 20 % 禁錮 累積
  初次嘗試 
  液態情感 : 偏執 , 怒意 , 恐懼 
  生命已滿時無法被 致盲 
@@ -880,9 +874,6 @@ Supports Melee Skills which Hit enemies. Grants Sand-Ingrained on Killing a Blin
  Essence of the Mountain 
  Gain 5 % of Damage as Extra Cold Damage
  20 % increased Freeze Buildup
- Shadow: 20 % increased Blind Duration
- Shadow: Enemies are Intimidated for 4 seconds when you Immobilise them
- Shadow: 20 % increased Immobilisation Buildup
  First Approach 
  Liquid Emotions : Paranoia , Ire , Fear 
  Cannot be Blinded while on Full Life
@@ -1009,5 +1000,7 @@ Whip up a twister with a flick of your Spear . The twister moves forward erratic
  Black Powder Blitz 
 Replaces your dodge roll with an explosive-assisted leap, firing off a round from your prosthetic cannon leg that Blinds and Ignites enemies in the area you escape from. The explosion will cause any Grenades in its area of effect to also explode.
  Whirlwind Lance 
-Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and cau
+Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
+ Sand Scour 
+Step backwa
 ```

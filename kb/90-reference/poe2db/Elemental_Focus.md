@@ -1,6 +1,6 @@
 # 元素專注 / Elemental Focus
 
-> 來源 https://poe2db.tw/tw/Elemental_Focus · 擷取 2026-12-21T19:08:17.709Z
+> 來源 https://poe2db.tw/tw/Elemental_Focus · 擷取 2026-12-24T04:04:03.760Z
 
 **說明:** 輔助任何會擊中目標的技能，使其造成更高的元素傷害，但無法造成元素異常狀態。
 
@@ -26,7 +26,7 @@ SupportGemElementalFocus ">
  1 雷霆之杖 , 電球 
  3 活體炸彈 , 火球 , 寒霜之鏢 , 迸裂 , 骷髏縱火者 
  4 閃電之捷 , 冰霜之捷 
- 5 餘燼齊射 , 毒氣擲彈 
+ 5 餘燼齊射 
  7 虹吸打擊 , 爆炸箭矢 
  9 冰鏃箭矢 , 充能長杖 , 攻城炮台 
  11 電鍊箭矢 , 彗星 , 粉碎之掌 , 雷暴彈藥 
@@ -47,7 +47,7 @@ SupportGemElementalFocus ">
  Version history /1 
  版本 Changes 
  0.3.0 - 修正了一個錯誤：「電刑輔助」可以對被「元素專注」輔助的技能施加感電效果。
- Supported Gem /403 
+ Supported Gem /406 
  躍擊 朝著目標區域躍起，並在落地時以你的武器重擊並 擊退 範圍內的敵人。被踩到的敵人將會
 被推出去。
  重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
@@ -125,8 +125,8 @@ SupportGemElementalFocus ">
  颶風之力
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
@@ -163,7 +163,7 @@ SupportGemElementalFocus ">
  力量抽取 嘗試剝奪一名敵人的生命力。位於 撲殺 範圍內的敵人會被重點標示，在被 擊中 時立即被擊殺，並賦予一顆 暴擊球 。只能以 撲殺 範圍內的敵人作為目標。
  電弧 從施放者向目標敵人延伸出一道 閃電 之弧，並對其他附近敵人 連鎖 。情況許可時，會 消耗 閃電 灌注 來造成更多傷害並進一步 連鎖 。
  極地裝甲 啟動時，召喚一道會隨時間增強的寒冰屏障。當屏障處於增強階段時，擊中你的 近戰 攻擊 會移除一個階段，引發冰霜爆發，對攻擊者造成 冰冷 法術 傷害。
- 燒毀 透過任何技能消耗魔力來獲得燃料，並使用累積的燃料施展一道 火焰 波浪，對你前方的敵人施加 點燃 。你 引導 的時間越長，火焰就越熾烈。情況許可時，會 消耗 一道 火焰 灌注 來產生 點燃地面 。使用此技能時無法獲得燃料。
+ 燒毀 透過任何技能消耗魔力來獲得燃料，接著使用累積的燃料從手中喚出一道 火焰 洪流，對你前方的敵人施加 點燃 。若允許，會 消耗 一個 火焰 灌注 來同時產生 點燃地面 。使用此技能時無法獲得燃料。
  製燭者的焚炎 從手中召喚出一道 火焰 洪流， 點燃 前方的敵人。火焰會隨著你持續 引導 而逐漸增強。如果允許，會 消耗 一個 火焰 灌注 ，以大幅提高射程並施加 曝曬 。
  烈焰爆破 透過 引導 在你周圍積聚毀滅性能量。釋放能量時會引發毀滅性的爆炸， 引導 時間越長，爆炸的範圍和威力越大。
  天雷之珠 發射一個緩慢移動、可穿越敵人的 投射物 。該 投射物 本身無法 擊中 敵人，但會不斷對附近敵人釋放 閃電 。情況許可時，會消耗 火焰 灌注 來造成持續緩速，在行進過程中產生 點燃地面 ，並在消散後爆炸，對一個區域造成 火焰 傷害。
@@ -227,7 +227,7 @@ SupportGemElementalFocus ">
  冰凍裂片 發射寒冰 投射物 掃射弧形範圍。同一敵人可能遭多個 投射物 擊中。
  凜冬裂片 召喚一枚懸浮在你頭頂的冰凍裂片，每次重新施放此法術都會使其變大。經過一小段時間後，裂片會朝一名敵人射出，優先鎖定最後指定為目標的敵人，並在撞擊時造成範圍 冰冷 傷害。裂片體積越大，撞擊的作用範圍就越大。若允許，會 消耗 一個 冰冷 灌注 以創造 冰緩地面 並 觸發 寒冰碎片 。冰凍裂片不會與敵人發生碰撞。
  分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  黑暗雕像 召出一個 圖騰 ，對帶有 混沌 持續傷害 減益效果 的敵人進行猛烈攻擊。
  黑暗雕像
  惡劣凝聚
@@ -242,9 +242,10 @@ SupportGemElementalFocus ">
  餘燼齊射 召喚出在你上方盤旋的熾熱餘燼。在短時間後，餘燼飛向敵人，擊中時對一片範圍造成 火焰 傷害，並優先挑選最後一個作為目標的敵人為目標。重新施放此法術會重置所有現有餘燼的持續時間。在同一次齊射中發射的多個餘燼會嘗試以不同的敵人為目標。情況許可時，會 消耗 一道 閃電 灌注 ，使所有齊射產生 連鎖 至敵人的光束。
  雷彈 呼喚一發 感電 雷電 打擊小範圍內的敵人。
  冰風暴 呼喚無數寒冰彈如冰雹一般灑落在目標區域。前方敵人身上的 冰緩 和 冰凍 會被 消耗 ，透過製造強化冰彈為冰風暴提供燃料。
+ 冰雪之心 對你 存在範圍 內的所有敵人施加 冰緩 。
  劇烈爆發 啟動時，任何技能首次 擊中 一名你 存在範圍 內的 感電 敵人時，該技能也會 擊中 你 存在範圍 內的其他 感電 敵人，同時擊中的敵人有其最大值。
  寒霜之鏢 朝目標施放一定數量的寒冰 投射物 。 Projectiles|投射物 擊中 受 冰緩 或 冰凍 的目標時，會產生冰岩，在撞擊地面時造成額外傷害。情況許可時，會 消耗 一道 冰冷 灌注 ，使得每一個 投射物 卡入敵人體內，接著爆炸。
- 索拉萊之魂 啟動期間，由你自身使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
+ 索拉萊之魂 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
  索拉萊之魂
  靈魂之火
  熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
@@ -259,6 +260,7 @@ SupportGemElementalFocus ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
  攻城炮台
  砲火
@@ -303,6 +305,7 @@ SupportGemElementalFocus ">
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
  寒冰軌跡 向後方跳躍並以你的長杖擊碎地面以呼喚 冰晶 ，在周圍創造出可由你和敵人傷害的 冰緩地面 。 冰晶 遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
  幻影箭矢 發射一支箭矢嵌入擊中處，並持續一小段時間。持續時間結束後，箭矢會以靈體烈焰的形式爆炸，化為灰燼並對敵人造成傷害，且有高機率使其 點燃 。若該爆炸 點燃 任何敵人，則也會對範圍內的敵人施加 點燃 。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
  舉盾 舉起你的 盾牌 來 格擋 所有來襲的 可格擋 擊中。當附近有敵人時，在 格擋 後立即釋放以使出一次盾牌重擊，對敵人造成傷害並使其 暈眩 。當你舉起 盾牌 且成功 格擋 擊中時，不會因其 被輕微暈眩 ，但 格擋 過多傷害可能會導致你被 沉重暈眩 。當你舉起 盾牌 時無法 閃避 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
  祕法招架 啟動期間，隨時間為你的 招架 灌注祕法之力。當完全灌注時，你下一次成功的 招架 會 觸發 祕法波動，對所有 擊中 的敵人施加 招架減益 ，並在短時間內強化你的武器以賦予魔力 偷取 。
  祕法招架
@@ -356,14 +359,7 @@ SupportGemElementalFocus ">
  風暴浪湧 以 細杖 進行橫掃，在你前方的地面上投射出一道長條裂縫狀的 閃電 。
  分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
  元素表現 製造烈炎爆炸、電弧弩箭或冰之波動的投射物。爆炸的機率與你的 力量 成正比；弩箭的機率與你的 敏捷 成正比；波動的機率與你的 智慧 成正比。
- 夏烏拉之手 衝向一名敵人並對其進行 打擊 ，觸發插槽中的 印記 且強化其效果，並施加插槽中的 詛咒 ，且其持續時間增加。
- 召喚獄炎獵犬 啟動以召喚一頭 復甦 獄炎獵犬， 點燃 其附近的敵人。可被 號令 在目標身上引爆。
- 召喚獄炎獵犬
- 號令：{0} 
- 最終幻象．納維拉 召喚納維拉，一名聽從你的號令的無敵水之巨靈 召喚物 。納維拉僅會在你對她發出 號令 時行動，以 法術 為你和你的 友方 降下恢復性的賜福。
- 最終幻象．納維拉
- 號令：{0} 
- 納維拉的封
+ 夏烏拉之手 衝向
 ```
 
 ## English
@@ -385,7 +381,7 @@ SupportGemElementalFocus ">
  1 Lightning Rod , Spark 
  3 Living Bomb , Fireball , Frost Darts , Snap , Skeletal Arsonist 
  4 Herald of Thunder , Herald of Ice 
- 5 Ember Fusillade , Gas Grenade 
+ 5 Ember Fusillade 
  7 Siphoning Strike , Explosive Shot 
  9 Ice-Tipped Arrows , Charged Staff , Siege Ballista 
  11 Shockchain Arrow , Comet , Shattering Palm , Stormblast Bolts 
@@ -406,7 +402,7 @@ SupportGemElementalFocus ">
  Version history /1 
  Version Changes 
  0.3.0 - Fixed a bug where Electrocute Support was able to inflict Electrocute with Skills that were also supported by Elemental Focus.
- Supported Gem /404 
+ Supported Gem /407 
  Leap Slam Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are
 pushed out of the way.
  Shield Charge Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.
@@ -484,8 +480,8 @@ pushed out of the way.
  Gale Force
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
  Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
@@ -497,5 +493,5 @@ pushed out of the way.
  Bloodhound's Mark Mark a target, making them suffer Heavy Stun build up from Blood Loss . The Mark will Activate , Consuming itself to Trigger Blood Explosion, when they are Heavy Stunned , or when they are killed if they suffered enough Blood Loss . The Mark 's duration does not expire while the Marked target is suffering Blood Loss .
  Bloodhound's Mark
  Blood Explosion
- Spear of Solaris Build Glory by inflicting Freeze , Shock or Ignite on enemies. When you have maximum Glory you may call forth the Azmeri goddess Solaris, jumping backwards and throwing your Spear in the air. On landing the spear deals heavy damage in an area, then calls a divine skybeam that pulses periodically and creates expanding Ignited Ground . Mod
+ Spear of Solaris Build Glory by inflicting Freeze , Shock or Ignite on enemies. When you have maximum Glory you may call forth the Azmeri goddess Solaris, jumping backwards and throwing your Spear in the air. On landing the spear deals heavy damage in an area, then calls a divine skybeam that pulses periodically and creates expandin
 ```

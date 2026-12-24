@@ -1,6 +1,6 @@
 # 病疫之難 / Plague Bearer
 
-> 來源 https://poe2db.tw/tw/Plague_Bearer · 擷取 2026-12-15T13:22:23.268Z
+> 來源 https://poe2db.tw/tw/Plague_Bearer · 擷取 2026-12-24T04:06:07.914Z
 
 **說明:** 啟動時會儲存一部分你的中毒對目標施加的傷害。使用此技能會釋放儲存的毒素，對你周圍的敵人造成傷害並施加壞死劇毒。
 
@@ -119,7 +119,7 @@ SkillGemPlagueBearer ">
  0.2.0g * 修復了一個導致「病疫之難」的「新星」不被視為範圍傷害的錯誤。
  0.2.0 現在「病疫之難」在寶石等級 1-20 下最多可以儲存 43-14567 點傷害（原為 54-14989 點），寶石等級超過 20 時調幅會大幅降低。
  修正了使用藥劑時可能導致某些技能表現異常的問題，例如「病疫之難」的劇毒新星層數被清除。
- Supported By /206 
+ Supported By /205 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  病疫之難 
@@ -335,8 +335,8 @@ SkillGemPlagueBearer ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  病疫之難 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  病疫之難 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -406,8 +406,6 @@ SkillGemPlagueBearer ">
  精準 II 階級: 4 (物品等級 45)
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的 命中 值。
  病疫之難 
- 狂暴 輔助由自身使用的技能。若有可消耗的狂怒球，在使用被輔助的技能時，會消耗一顆 狂怒球 並大幅提高 技能速度 。被輔助的技能不能產生 狂怒球 。無法輔助本身就已經會消耗 狂怒球 的技能。
- 病疫之難 
  疾病 輔助會 擊中 的技能，使被輔助的技能造成 流血 的基礎機率改為套用至 中毒 的基礎機率，並使 中毒 的基礎機率改為套用至 流血 機率。
  病疫之難 
  憐憫 輔助由自身使用或 觸發 、會造成 傷害性擊中 的技能。若你在施加被輔助的技能時有 異常狀態 ，輔助技能便會造成更強的對應 異常狀態 ，同時移除其對你造成的 異常狀態 。
@@ -454,7 +452,7 @@ SkillGemPlagueBearer ">
  超暴擊 階級: 3 (物品等級 33)
  輔助任何會 擊中 敵人的技能，使其 暴擊 造成更多傷害，但降低 暴擊 率。
  病疫之難 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  病疫之難 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -678,7 +676,7 @@ SkillGemPlagueBearer ">
  商城物品 /5 
  隱藏特效效果 
  物品外觀 , 其它 
- Cost: 40 
+ Cost: 50 
  移除玩家極地裝甲、暴風之盾、鮮血狂怒、熔岩護盾、迷蹤、石化之血、光環、病疫之難、凋零之步、詛咒和捷光環的視覺特效。
  病疫之難．絢麗眾星 
  病疫之難外觀 , 絢麗眾星 
@@ -690,7 +688,7 @@ SkillGemPlagueBearer ">
  將技能「病疫之難」的特效替換為冥河。
  病疫之難．凋落 
  病疫之難外觀 , 凋落禁地 
- Cost: 55 
+ Cost: 70 
  將技能「病疫之難」的特效替換為凋落。
  病疫之難 
  啟動時，儲存你的 中毒 所施加傷害的一定百分比，直至達到上限。
@@ -705,7 +703,7 @@ SkillGemPlagueBearer ">
  1
  BuffMergeModesID
  3
- Code plague bearer gains % of damage from inflicted poisons IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
+ Code plague bearer gains % of damage from inflicted poisons IsPublic 0 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
  病疫之難 
  你正承受敵人病疫之難的感染傷害。
  base_chaos_damage_taken_per_minute
@@ -716,7 +714,7 @@ SkillGemPlagueBearer ">
  1
  BuffMergeModesID
  3
- Code base chaos damage taken per minute IsPublic 1 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 3 
+ Code base chaos damage taken per minute IsPublic 1 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 3 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -848,7 +846,7 @@ Deals unscalable Physical damage equal to the stored Poison
  0.2.0g * Fixed a bug where Plague Bearer's Nova was not considered to be area damage.
  0.2.0 - Plague Bearer now stores up to 197-15257 Poison Damage at Gem levels 4-20 (previously 158-14989). The damage past Gem level 20 has also been reduced.
  - Fixed some wonkyness with Skills that could occur when using Flasks, such as Plague Bearer poison nova stacks being cleared.
- Supported By /206 
+ Supported By /205 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Plague Bearer 

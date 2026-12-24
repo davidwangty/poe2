@@ -1,6 +1,6 @@
 # 戰鬥狂怒 / Combat Frenzy
 
-> 來源 https://poe2db.tw/tw/Combat_Frenzy · 擷取 2026-12-21T18:41:56.094Z
+> 來源 https://poe2db.tw/tw/Combat_Frenzy · 擷取 2026-12-24T04:03:16.026Z
 
 **說明:** 啟動時，當你冰凍、觸電或釘身一名敵人時，賦予你一顆狂怒球。此效果每幾秒只能觸發一次。
 

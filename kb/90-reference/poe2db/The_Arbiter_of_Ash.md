@@ -1,6 +1,6 @@
 # 灰燼仲裁者 / The Arbiter of Ash
 
-> 來源 https://poe2db.tw/tw/The_Arbiter_of_Ash · 擷取 2026-12-23T20:11:44.413Z
+> 來源 https://poe2db.tw/tw/The_Arbiter_of_Ash · 擷取 2026-12-24T04:07:42.817Z
 
 ## 繁中內容
 

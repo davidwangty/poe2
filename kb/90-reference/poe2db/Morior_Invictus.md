@@ -1,6 +1,6 @@
 # 不敗亡者 宏偉華服 / Morior Invictus Grand Regalia
 
-> 來源 https://poe2db.tw/tw/Morior_Invictus · 擷取 2026-12-20T01:35:32.435Z
+> 來源 https://poe2db.tw/tw/Morior_Invictus · 擷取 2026-12-24T04:05:42.148Z
 
 **說明:** 增加(300—400)%護甲值、閃避和能量護盾
 [3 Random Socket Modifiers]

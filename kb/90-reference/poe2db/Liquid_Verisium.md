@@ -1,6 +1,6 @@
 # 液態維里西姆 / Liquid Verisium
 
-> 來源 https://poe2db.tw/tw/Liquid_Verisium · 擷取 2026-12-23T19:40:01.007Z
+> 來源 https://poe2db.tw/tw/Liquid_Verisium · 擷取 2026-12-24T04:05:33.516Z
 
 **說明:** 立即以一個隨機符文銘刻開始一場符文遺物遭遇。
 
@@ -50,14 +50,14 @@ CurrencyRerollRemnant ">
  液態維里西姆 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 神聖石 30.2 液態維里西姆 8,836 
- 29.8 崇高石 1 液態維里西姆 516 
+ 1 神聖石 28.4 液態維里西姆 7,323 
+ 31.7 崇高石 1 液態維里西姆 678 
  1 混沌石 1 液態維里西姆 40 
  液態維里西姆 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 神聖石 30.2 液態維里西姆 8,836 
- 29.8 崇高石 1 液態維里西姆 516 
+ 1 神聖石 28.4 液態維里西姆 7,323 
+ 31.7 崇高石 1 液態維里西姆 678 
  1 混沌石 1 液態維里西姆 40 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
@@ -119,23 +119,23 @@ Shift click to unstack.
  Liquid Verisium /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Divine Orb 15.3 Liquid Verisium 448,026 
- 1.77 Chaos Orb 1 Liquid Verisium 363,507 
- 25.3 Exalted Orb 1 Liquid Verisium 39,289 
+ 1 Divine Orb 15.6 Liquid Verisium 433,874 
+ 1.74 Chaos Orb 1 Liquid Verisium 348,185 
+ 25.2 Exalted Orb 1 Liquid Verisium 37,859 
  Liquid Verisium /11 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Divine Orb 15.3 Liquid Verisium 448,026 
- 1.77 Chaos Orb 1 Liquid Verisium 363,507 
- 25.3 Exalted Orb 1 Liquid Verisium 39,289 
- 1 Perfect Regal Orb 633 Liquid Verisium 5,060 
- 1 Perfect Orb of Transmutation 24.8 Liquid Verisium 2,480 
- 1 Perfect Orb of Augmentation 394 Liquid Verisium 1,970 
- 1027 Verisium 1 Liquid Verisium 969 
- 1 Greater Chaos Orb 1.51 Liquid Verisium 858 
- 1 Orb of Annulment 3.03 Liquid Verisium 528 
+ 1 Divine Orb 15.6 Liquid Verisium 433,874 
+ 1.74 Chaos Orb 1 Liquid Verisium 348,185 
+ 25.2 Exalted Orb 1 Liquid Verisium 37,859 
+ 1 Perfect Regal Orb 770 Liquid Verisium 3,850 
+ 1 Perfect Orb of Transmutation 20 Liquid Verisium 1,940 
+ 1057 Verisium 1 Liquid Verisium 878 
+ 1 Greater Chaos Orb 1.49 Liquid Verisium 765 
+ 1 Orb of Annulment 3.03 Liquid Verisium 636 
  1 Gemcutter's Prism 40 Liquid Verisium 160 
- 1 Perfect Chaos Orb 6 Liquid Verisium 12 
+ 1 Perfect Chaos Orb 6 Liquid Verisium 18 
+ 1 Perfect Exalted Orb 6 Liquid Verisium 6 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

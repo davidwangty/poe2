@@ -1,6 +1,6 @@
 # 寬頭箭袋 / Broadhead Quiver
 
-> 來源 https://poe2db.tw/tw/Broadhead_Quiver · 擷取 2026-12-21T14:18:37.413Z
+> 來源 https://poe2db.tw/tw/Broadhead_Quiver · 擷取 2026-12-24T04:02:50.395Z
 
 ## 繁中內容
 

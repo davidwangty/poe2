@@ -1,6 +1,6 @@
 # 照耀 / Irradiated
 
-> 來源 https://poe2db.tw/tw/Irradiated · 擷取 2026-12-23T20:23:37.248Z
+> 來源 https://poe2db.tw/tw/Irradiated · 擷取 2026-12-24T04:05:16.534Z
 
 **說明:** 照耀區域具有 +1 怪物等級
 

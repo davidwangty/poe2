@@ -1,6 +1,6 @@
 # 驟雨之弦 短弓 / Quill Rain Shortbow
 
-> 來源 https://poe2db.tw/tw/Quill_Rain · 擷取 2026-12-15T13:22:25.555Z
+> 來源 https://poe2db.tw/tw/Quill_Rain · 擷取 2026-12-24T04:06:28.296Z
 
 **說明:** 增加100%攻擊速度
 +(10—20)點敏捷
@@ -44,8 +44,8 @@
  投射物 分裂 時有 50 %機率發射1個額外投射物
  符文鍛造: 卓越維里西姆 5 , 烏特雷的聖杯之徽 1 
  瓦爾寶珠 已汙染 附魔 /11 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 傷害 物理 攻擊 增加 (15 — 25) % 物理 傷害
  物品等級 區域 Weight 1 增加 (15 — 25) % 物理 傷害 傷害 物理 攻擊 1 
@@ -82,7 +82,7 @@
  版本 Changes 
  0.3.0 - 啟用以下競賽獎勵的商城物品款式，可於《流亡黯道 2》中使用：特殊造型：冬之心、特殊造型：扭曲之鐘、特殊造型：福爾的忠誠之符、特殊造型：維多里奧的捷思、特殊造型：恩吉爾的諧和、特殊造型：烈陽徽記、特殊造型：純淨之淚、特殊造型：恨意、特殊造型：嗜魂、特殊造型：燃焰、特殊造型：拿瑪乎蒂基、特殊造型：自然組織、特殊造型：梅吉諾德的力量泉源、特殊造型：夏烏拉之眼、特殊造型：餘燼之痕、特殊造型：意志呼喚、特殊造型：鮮血支配、特殊造型：幽暗之語、特殊造型：均衡之符、特殊造型：貪慾之記、特殊造型：雙玉戒指、特殊造型：魔靈之符、特殊造型：藍玉戒指、特殊造型：素布腰帶、特殊造型：勝者之戒、特殊造型：永生、特殊造型：冰靈之吼、特殊造型：熾炎之使、特殊造型：昇華之途、特殊造型：龍蛻之帶、特殊造型：魯米的靈藥、特殊造型：瑪拉凱的巧技、特殊造型：德瑞的魔具、特殊造型：三相戒指、特殊造型：普蘭德斯之記、特殊造型：岡姆的遠見、特殊造型：獵首、特殊造型：夢語之痕、特殊造型：貝雷克的冰與火之歌、特殊造型：貝雷克的冰與雷之曲、特殊造型：靈護、特殊造型：昇華之燈、特殊造型：普蘭德斯之徽、特殊造型：貝雷克的火與雷之樂、特殊造型：基加薩魯、特殊造型：寶視精華、特殊造型：潛能之戒、特殊造型：夜守、特殊造型：拉維安加之泉、特殊造型：卡魯的戰徽、特殊造型：戴亞迪安的晨曦、特殊造型：亡者呼喚、特殊造型：屠戮之心、特殊造型：墮落之血、特殊造型：阿茲里的聖徽、特殊造型：黃玉戒指、特殊造型：竊罪、特殊造型：元素之章、特殊造型：信念之砧、特殊造型：紅玉戒指、特殊造型：珊瑚戒指、特殊造型：普蘭德斯之印、特殊造型：月光石戒指、特殊造型：明恩的慧心、特殊造型：英靈寶環、特殊造型：皮革腰帶、特殊造型：赤紅珠寶、特殊造型：神賜、特殊造型：德瑞索的戰禮、特殊造型：奧術之符、特殊造型：黑曜護身符、特殊造型：紫晶戒指、特殊造型：薩費爾的智慧、特殊造型：黑炎之芒、特殊造型：希比爾的冰爪、特殊造型：戒律之影、特殊造型：恩吉爾的叉刃、特殊造型：生機之記、特殊造型：囚神杵、特殊造型：驟雨之弦、特殊造型：昇華不朽、特殊造型：拉茲瓦的靈石、特殊造型：拉什卡德的耐心
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  Icon
  Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/QuillRain
  Release Version
@@ -158,8 +158,8 @@ present into past, life into death."
  Projectiles have 50 % chance for an additional Projectile when Forking 
  Runeforging: Exceptional Verisium 5 , Uhtred's Crest of the Chalice 1 
  Vaal Orb Corrupted Enchantment /11 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Damage Physical Attack (15 — 25) % increased Physical Damage
  Item Level Local Weight 1 (15 — 25) % increased Physical Damage Damage Physical Attack 1 
@@ -196,7 +196,7 @@ present into past, life into death."
  Version Changes 
  0.3.0 - Enabled the Microtransaction variants of the following race rewards for use in Path of Exile 2: Alternate Art Winterheart, Alternate Art Warped Timepiece, Alternate Art Volls Devotion, Alternate Art Victarios Acuity, Alternate Art Ungils Harmony, Alternate Art The Ignomon, Alternate Art Tear Of Purity, Alternate Art Taste Of Hate, Alternate Art Soulthirst, Alternate Art Pyre, Alternate Art Ngamahu Tiki, Alternate Art Natural Hierarchy, Alternate Art Meginords Girdle, Alternate Art Eye Of Chayula, Alternate Art Emberwake, Alternate Art Call Of The Brotherhood, Alternate Art Bloodgrip, Alternate Art Blackheart, Alternate Art Astramentis, Alternate Art Andvarius, Alternate Art Two Stone Ring, Alternate Art Sidhebreath, Alternate Art Sapphire Ring, Alternate Art Rustic Sash, Alternate Art Ring Of The Victor, Alternate Art Immortal Flesh, Alternate Art Asphyxias Wrath, Alternate Art The Searing Touch, Alternate Art Demigod's Stride, Alternate Art Wurm's Molt, Alternate Art Rumis Concoction, Alternate Art Malachais Artifice, Alternate Art Doedres Damning, Alternate Art Prismatic Ring, Alternate Art Perandus Signet, Alternate Art Kaoms Sign, Alternate Art Headhunter, Alternate Art Dream Fragments, Alternate Art Bereks Pass, Alternate Art Bereks Grip, Alternate Art Aurumvorax, Alternate Art Demigod's Beacon, Alternate Art Crest Of Perandus, Alternate Art Bereks Respite, Alternate Art Kikazaru, Alternate Art Divination Distillate, Alternate Art Unset Ring, Alternate Art Nights Hold, Alternate Art Laviangas Spirit, Alternate Art Karui Ward, Alternate Art Dyadian Dawn, Alternate Art Death Rush, Alternate Art Carnage Heart, Alternate Art Blood Of Corruption, Alternate Art Atziris Foible, Alternate Art Topaz Ring, Alternate Art Thief's Torment, Alternate Art The Taming, Alternate Art The Anvil, Alternate Art Talisman Of The Victor, Alternate Art Ruby Ring, Alternate Art Coral Ring, Alternate Art Perandus Blazon, Alternate Art Moonstone Ring, Alternate Art Mings Heart, Alternate Art Le Heup Of All, Alternate Art Leather Belt, Alternate Art Crimson Jewel, Alternate Art Gifts From Above, Alternate Art Daressos Salute, Alternate Art Auxium, Alternate Art Onyx Amulet, Alternate Art Amethyst Ring, Alternate Art Saffells Frame, Alternate Art Blackgleam, Alternate Art Cybils Paw, Alternate Art Divinarius, Alternate Art Ungils Gauche, Alternate Art Lifesprig, Alternate Art Pillar Of The Caged God, Alternate Art Quill Rain, Alternate Art Demigod's Immortality, Alternate Art Stone Of Lazhwar and Alternate Art Rashkaldors Patience.
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Icon
  Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/QuillRain
  Release Version

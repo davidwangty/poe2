@@ -1,6 +1,6 @@
 # 水井之心 鑽石 / Heart of the Well
 
-> 來源 https://poe2db.tw/tw/Heart_of_the_Well · 擷取 2026-12-21T01:09:27.562Z
+> 來源 https://poe2db.tw/tw/Heart_of_the_Well · 擷取 2026-12-24T04:04:49.622Z
 
 **說明:** [Custom Desecrated prefix]
 [Custom Desecrated prefix]

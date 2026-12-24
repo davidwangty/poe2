@@ -1,6 +1,6 @@
 # 裂痕石 / Breachstone
 
-> 來源 https://poe2db.tw/tw/Breachstone · 擷取 2026-12-23T20:12:19.027Z
+> 來源 https://poe2db.tw/tw/Breachstone · 擷取 2026-12-24T04:02:45.675Z
 
 ## 繁中內容
 
@@ -236,12 +236,12 @@
  裂痕石 /2 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1.65 神聖石 1 裂痕石 258 
+ 1.72 神聖石 1 裂痕石 241 
  400 崇高石 1 裂痕石 3 
  裂痕石 /2 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1.65 神聖石 1 裂痕石 258 
+ 1.72 神聖石 1 裂痕石 241 
  400 崇高石 1 裂痕石 3 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
@@ -490,17 +490,17 @@ Breach Bosses have a chance to drop a Breachstone
  Breachstone /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 23.9 Chaos Orb 1 Breachstone 25,436 
- 1 Divine Orb 1.12 Breachstone 5,953 
- 266 Exalted Orb 1 Breachstone 1,832 
+ 24.1 Chaos Orb 1 Breachstone 27,138 
+ 1 Divine Orb 1.09 Breachstone 6,782 
+ 263 Exalted Orb 1 Breachstone 1,846 
  Breachstone /6 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 23.9 Chaos Orb 1 Breachstone 25,436 
- 1 Divine Orb 1.12 Breachstone 5,953 
- 266 Exalted Orb 1 Breachstone 1,832 
- 5 Orb of Annulment 1 Breachstone 10 
- 15 Greater Chaos Orb 1 Breachstone 6 
+ 24.1 Chaos Orb 1 Breachstone 27,138 
+ 1 Divine Orb 1.09 Breachstone 6,782 
+ 263 Exalted Orb 1 Breachstone 1,846 
+ 15 Greater Chaos Orb 1 Breachstone 11 
+ 5 Orb of Annulment 1 Breachstone 6 
  2 Breach Splinter 1 Breachstone 1 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.

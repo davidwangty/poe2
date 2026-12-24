@@ -1,6 +1,6 @@
 # 獨創 / Ingenuity
 
-> 來源 https://poe2db.tw/tw/Ingenuity · 擷取 2026-12-20T01:35:19.486Z
+> 來源 https://poe2db.tw/tw/Ingenuity · 擷取 2026-12-24T04:05:13.188Z
 
 **說明:** +25智慧
 

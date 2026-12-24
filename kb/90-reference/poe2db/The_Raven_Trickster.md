@@ -1,6 +1,6 @@
 # 渡鴉欺詐者 / The Raven Trickster
 
-> 來源 https://poe2db.tw/tw/The_Raven_Trickster · 擷取 2026-12-23T20:24:00.297Z
+> 來源 https://poe2db.tw/tw/The_Raven_Trickster · 擷取 2026-12-24T04:08:04.520Z
 
 ## 繁中內容
 
@@ -41,7 +41,7 @@
  已汙染 
  觀鳥者 精美背心 
  胸甲
- 需求: 等級 61 , 226 敏捷 
+ 需求: 等級 61 , 210 敏捷 
  賦予技能: 等級 14 迷霧渡鴉 
  無視穿著 護甲 所帶來的 護甲移動懲罰 
  增加 (210 — 240) % 閃避 值
@@ -51,7 +51,7 @@
  你 存在範圍 中的敵人每秒獲得1層 殘忍瘋狂 
  觀鳥者 精美背心 
  胸甲
- 需求: 等級 61 , 226 敏捷 
+ 需求: 等級 61 , 210 敏捷 
  賦予技能: 等級 14 迷霧渡鴉 
  無視穿著 護甲 所帶來的 護甲移動懲罰 
  增加 (210 — 240) % 閃避 值
@@ -853,7 +853,7 @@ The Raven Trickster Unique /8
  Corrupted 
  The Auspex Exquisite Vest 
  Body Armours
- Requires: Level 61 , 226 Dex 
+ Requires: Level 61 , 210 Dex 
  Grants Skill: Level 14 Mist Raven 
  Ignore all Movement Penalties from Armour 
  (210 — 240) % increased Evasion Rating
@@ -863,7 +863,7 @@ The Raven Trickster Unique /8
  Enemies in your Presence gain 1 Gruelling Madness each second
  The Auspex Exquisite Vest 
  Body Armours
- Requires: Level 61 , 226 Dex 
+ Requires: Level 61 , 210 Dex 
  Grants Skill: Level 14 Mist Raven 
  Ignore all Movement Penalties from Armour 
  (210 — 240) % increased Evasion Rating

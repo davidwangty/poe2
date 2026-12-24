@@ -1,6 +1,6 @@
 # 毒素植栽 / Toxic Growth
 
-> 來源 https://poe2db.tw/tw/Toxic_Growth · 擷取 2026-12-15T13:22:20.869Z
+> 來源 https://poe2db.tw/tw/Toxic_Growth · 擷取 2026-12-24T04:08:15.749Z
 
 **說明:** 朝空中發射劇毒膿包之雨。毒囊在衝擊時造成傷害，接著在一段延遲後引爆。它們可以被施加中毒，使其引爆效果加快和加劇。
 
@@ -41,6 +41,8 @@ SkillGemToxicGrowth ">
  pustules grow as though taking X additional poison damage per minute when overgrown [150,11650] 
  range backflip conditional distance [46] 
  toxic pustule duration expires 1% faster per x poison millidamage taken [65,3521] 
+ toxic pustule max additional burst base radius + [15] 
+ toxic pustule max burst damage +% final from stored poison [300] 
  toxic pustule poison damage taken for max damage and area bonus [38,2071] 
  來自品質的額外效果： 
  造成之 中毒 具有 (0 — 20) %更多 幅度 
@@ -50,8 +52,9 @@ SkillGemToxicGrowth ">
  擊中 時有 100 %機率造成 中毒 
  爆炸範圍為 0.8 公尺
  過度生長 的膿包視為每秒承受 (2.5 — 194.2) 中毒 傷害
- 膿包保存對其施加的 中毒 的預期傷害
  膿包每承受 (0.07 — 3.52) 中毒 傷害，即加速1% 引爆 速度
+ 承受的 中毒 傷害會增加至多 1.5 公尺的爆炸範圍
+ 承受的 中毒 傷害會賦予至多 300 %更多傷害
  膿包在承受總計 (38 — 2071) 中毒 傷害後會獲得最大傷害和範圍加成
  active skill base secondary area of effect radius [45] 
  active skill projectile speed +% variation final [150] 
@@ -69,6 +72,7 @@ SkillGemToxicGrowth ">
  number of poisonbloom arrow bloom allowed [12] 
  projectiles fire at ground [1] 
  range backflip conditional distance [46] 
+ skill specific stat description mode [1] 
  來自品質的額外效果： 
  增加 (0 — 40) % 中毒 持續時間 
  可以在技能面板管理技能。
@@ -76,10 +80,10 @@ SkillGemToxicGrowth ">
  Show hidden stats Open Video 
  Recommended Support Gems /5 
  階級 寶石 
- 1 衰敗 , 遞增之毒 , 極速苦痛 I 
+ 1 腐蝕 , 遞增之毒 , 極速苦痛 I 
  2 致命毒藥 I 
  3 近身戰 I , 遠程射擊 II , 聯合 I 
- 4 致命毒藥 II , 聯合 II , 易怒 II 
+ 4 致命毒藥 II , 聯合 II , 短引線 II 
  5 近身戰 II , 混沌專精 , 長引線 II 
  來自 /1
  未切割的技能寶石（等級 5） 
@@ -148,7 +152,7 @@ SkillGemToxicGrowth ">
  0.2.0 使用逃脫之矢與毒素植栽時所執行的跳躍動作，現在可以跨越敵人與少量地形。跳躍衝擊也將在日後獲得相同更新。
  「毒素植栽」現在需要更多儲存的中毒量，才能達到最大爆炸範圍與傷害，並且需要更多儲存的中毒量才能加速毒素釋放。現在膿包持續時間為 15 秒（原為 6 秒）。儲存的中毒量現在最多可為基礎爆炸範圍額外最多 +1.5 公尺（原為 +1 公尺）。現在會發射 6 支箭矢（原為 8 支），品質加成會提供最多 +0 至 +2 支箭矢以及 +0 至 +2 個膿包（原為 +0 至 +3 發投射物）。現在最多只能同時存在 6 個膿包。
  修正了「毒素植栽」的中毒擊中效果未在敘述裡的錯誤。
- Supported By /266 
+ Supported By /265 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  毒素植栽 
@@ -326,10 +330,10 @@ SkillGemToxicGrowth ">
  毒素植栽 
  切割 輔助會 擊中 的 攻擊 技能。被輔助的技能 擊中 時也會造成 切割 ，使目標更容易受到 流血 效果。造成 流血 時便會移除目標的所有 切割 效果。
  毒素植栽 
- 易怒 I 階級: 2 (物品等級 16)
+ 短引線 I 階級: 2 (物品等級 16)
  輔助在經過一段時間後 引爆 的技能，縮短其 引爆 前的時間。
  毒素植栽 
- 易怒 II 階級: 4 (物品等級 45)
+ 短引線 II 階級: 4 (物品等級 45)
  輔助在經過一段時間後 引爆 的技能，大幅縮短其 引爆 前的時間，但使其傷害減少。
  毒素植栽 
  堅忍 I 階級: 3 (物品等級 33)
@@ -469,8 +473,8 @@ SkillGemToxicGrowth ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  毒素植栽 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  毒素植栽 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -561,8 +565,6 @@ SkillGemToxicGrowth ">
  輔助所有會創造 投射物 的技能，讓這些 投射物 在擊中地形時，有機會造成 連鎖 。
  毒素植栽 
  彈射 III 輔助所有會創造 投射物 的技能，消耗額外的 投射物 ，讓這些 投射物 在擊中地形時造成 連鎖 ，並使其必定 穿透 。
- 毒素植栽 
- 狂暴 輔助由自身使用的技能。若有可消耗的狂怒球，在使用被輔助的技能時，會消耗一顆 狂怒球 並大幅提高 技能速度 。被輔助的技能不能產生 狂怒球 。無法輔助本身就已經會消耗 狂怒球 的技能。
  毒素植栽 
  齊射 階級: 3 (物品等級 33)
  輔助由自身使用、會發射 投射物 的 攻擊 技能，使其隨時間獲得 封印 。使用時會破除 封印 ，使其發射額外 投射物 。被輔助的技能的 投射物 會朝隨機方向發射。無法輔助需要 連擊 、具有冷卻時間或已會獲得 封印 的技能。
@@ -674,7 +676,7 @@ SkillGemToxicGrowth ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  毒素植栽 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  毒素植栽 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -713,11 +715,7 @@ SkillGemToxicGrowth ">
  感電傳導II 輔助任何會 擊中 的技能，使你在 感電 一名目標時，有一定機率同時 感電 附近的目標。總是 感電 濕透 的目標。
  毒素植栽 
  深度冰凍 階級: 1
- 輔助任何會 擊中 目標的技能，使其造成的 冰凍 持續時間延長。
- 毒素植栽 
- 精確暴擊 輔助任何會 擊中 目標的技能，使其較常 暴擊 ，但造成更少的 暴擊 傷害。
- 毒素植栽 
- 霜火 階級: 3 (物品等級 33)
+ 輔助任何會 擊中 目標的技能，使其造成的
 ```
 
 ## English
@@ -755,6 +753,8 @@ SkillGemToxicGrowth ">
  pustules grow as though taking X additional poison damage per minute when overgrown [150,11650] 
  range backflip conditional distance [46] 
  toxic pustule duration expires 1% faster per x poison millidamage taken [65,3521] 
+ toxic pustule max additional burst base radius + [15] 
+ toxic pustule max burst damage +% final from stored poison [300] 
  toxic pustule poison damage taken for max damage and area bonus [38,2071] 
  Additional Effects From Quality: 
  (0 — 20) % more Magnitude of Poison inflicted
@@ -763,9 +763,10 @@ SkillGemToxicGrowth ">
  Attack Damage: (45 — 93)% 
  100 % chance to Poison on Hit 
  Explosion radius is 0.8 metres
- Pustules store expected damage of Poisons inflicted on them
  Overgrown Pustules count as taking (2.5 — 194.2) additional Poison damage per second
  Pustules Detonate 1% faster per (0.07 — 3.52) damage taken from Poison 
+ Poison damage taken adds up to 1.5 metres to explosion radius
+ Poison damage taken grants up to 300 % more damage
  Pustules have maximum bonus to damage and radius after taking (38 — 2071) total damage from Poison 
  active skill base secondary area of effect radius [45] 
  active skill projectile speed +% variation final [150] 
@@ -783,6 +784,7 @@ SkillGemToxicGrowth ">
  number of poisonbloom arrow bloom allowed [12] 
  projectiles fire at ground [1] 
  range backflip conditional distance [46] 
+ skill specific stat description mode [1] 
  Additional Effects From Quality: 
  (0 — 40) % increased Poison Duration 
  Skills can be managed in the Skills Panel.
@@ -862,7 +864,7 @@ SkillGemToxicGrowth ">
  0.2.0 - The jumps performed when using Escape Shot and Toxic Growth now allow you to jump over enemies and small amounts of terrain. Vaulting Impact will also receive this change at a later date.
  - Toxic Growth now requires more Stored Poison to reach maximum Radius and Damage, and more Stored Poison to expire faster. Pustule Duration time is now 15 seconds (previously 6). Stored Poison now adds up to +1.5 metres to base Explosion Radius (previously +1). Now Fires 6 Arrows (previously 8), and Quality now provides Fires +0-2 Arrows and +0-2 Pustules (previously +0-3 Projectiels). Now has a limit of 6 Pustules.
  - Fixed a bug where Toxic Growth poisoning on hit was not described.
- Supported By /266 
+ Supported By /265 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Toxic Growth 
@@ -1056,7 +1058,5 @@ SkillGemToxicGrowth ">
  Supports any Skill that Hits , giving it a chance to grant an Endurance Charge when causing a Heavy Stun . 
  Toxic Growth 
  Enduring Impact II Tier: 4 (Item Level 45)
- Supports any Skill that Hits , giving it a chance to grant an Endurance Charge when causing a Heavy Stun . 
- Toxic Growth 
- Xoph's Pyre Supports Skills that Hit , granting extra Chaos damage and causing Chaos damage to 
+
 ```

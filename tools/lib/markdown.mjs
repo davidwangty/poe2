@@ -77,7 +77,7 @@ export function render(md, ctx) {
   };
 
   function blocks(lines) {
-    const out = []; let i = 0; let next = null; // next = class for the block that follows a directive
+    const out = []; let i = 0; let next = null; let nextArg = ''; // next = class for the block that follows a directive
     const cls = () => { const c = next; next = null; return c ? ` class="${c}"` : ''; };
     while (i < lines.length) {
       const line = lines[i];
@@ -91,7 +91,7 @@ export function render(md, ctx) {
         if (name === 'details') { const r = until(lines, i, '/details'); i = r.end; out.push(`<details class="fold"><summary>${inl(arg)}</summary><div class="fold-body">${blocks(r.body)}</div></details>`); continue; }
         if (name === 'box') { const r = until(lines, i, '/box'); i = r.end; const [kind, ...t] = arg.split('|').map((x) => x.trim()); out.push(`<div class="box ${esc(kind || '')}">${t.length ? `<p class="box-title">${inl(t.join('|'))}</p>` : ''}${blocks(r.body)}</div>`); continue; }
         if (name === 'cols') { const r = until(lines, i, '/cols'); i = r.end; const parts = [[]]; for (const l of r.body) if (/^\s*<!--\s*col\s*-->\s*$/.test(l)) parts.push([]); else parts[parts.length - 1].push(l); out.push(`<div class="cols">${parts.filter((p) => p.join('').trim()).map((p) => `<div>${blocks(p)}</div>`).join('')}</div>`); continue; }
-        if (['cards', 'steps', 'compact', 'wide', 'kv', 'plain', 'tiles', 'filter'].includes(name)) { next = name; continue; }
+        if (['cards', 'steps', 'compact', 'wide', 'kv', 'plain', 'tiles', 'filter'].includes(name)) { next = name; nextArg = arg; continue; }
         const custom = ctx.directive?.(name, arg); if (custom) out.push(custom);
         continue;
       }
@@ -133,7 +133,7 @@ export function render(md, ctx) {
         const kind = next || ''; next = null; const names = head.map((h) => plain(h));
         const td = (c, k) => { const t = c.match(/^\[( |x|X)\]\s*(.*)$/); return `<td${align[k] ? ` class="${align[k]}"` : ''}${names[k] ? ` data-label="${esc(names[k])}"` : ''}>${t ? task(t[1] !== ' ', t[2]) : inl(c)}</td>`; };
         const hasHead = names.some(Boolean);
-        out.push(`<div class="table ${kind}${head.length > 2 && !/compact|wide/.test(kind) ? ' stack' : ''}"><table>${hasHead ? `<thead><tr>${head.map((h, k) => `<th${align[k] ? ` class="${align[k]}"` : ''}>${inl(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr>${head.map((_, k) => td(r[k] ?? '', k)).join('')}</tr>`).join('')}</tbody></table></div>`);
+        out.push(`<div${kind === 'filter' && nextArg ? ` data-cats="${esc(nextArg)}"` : ''} class="table ${kind}${kind === 'filter' && align.filter((a) => a === 'r').length > 1 ? ' nums' : head.length > 2 && !/compact|wide/.test(kind) ? ' stack' : ''}"><table>${hasHead ? `<thead><tr>${head.map((h, k) => `<th${align[k] ? ` class="${align[k]}"` : ''}>${inl(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr>${head.map((_, k) => td(r[k] ?? '', k)).join('')}</tr>`).join('')}</tbody></table></div>`);
         continue;
       }
 

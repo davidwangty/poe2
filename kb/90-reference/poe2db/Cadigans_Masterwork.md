@@ -1,6 +1,6 @@
 # 卡迪根的巨作 / Cadigan's Masterwork
 
-> 來源 https://poe2db.tw/tw/Cadigans_Masterwork · 擷取 2026-12-21T17:18:20.942Z
+> 來源 https://poe2db.tw/tw/Cadigans_Masterwork · 擷取 2026-12-24T04:02:52.902Z
 
 **說明:** 一具傑作級維里西姆哨兵將與你同行，為你賦予隨機的符文詞綴。所賦予的詞綴會在切換區域時隨機變更。
 

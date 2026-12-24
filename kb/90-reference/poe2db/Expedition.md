@@ -1,6 +1,6 @@
 # 探險 / Expedition
 
-> 來源 https://poe2db.tw/tw/Expedition · 擷取 2026-12-23T20:10:57.299Z
+> 來源 https://poe2db.tw/tw/Expedition · 擷取 2026-12-24T04:04:18.465Z
 
 **說明:** 探險是古老的卡爾葛墓地，其地下埋藏著維里西姆遺物和危險。
 
@@ -324,7 +324,7 @@ Using Logbooks on the Atlas can reveal Grand Expeditions which are larger versio
  1 前綴 增加 100 %怪物的 元素異常狀態門檻 
  1 前綴 符文 怪物 擊中 時套用 1 個隨機 詛咒 
  1 前綴 怪物為 無咒 
- 1 前綴 擊中 破壞的護甲值 等同於造成的 200 % 物理傷害 
+ 1 前綴 怪物的 擊中 會 破壞 等同於 200 %造成 物理傷害 的護甲值 
  1 前綴 怪物被擊殺時不會賦予 藥劑 充能 
  1 前綴 每4秒， 符文 怪物在1秒內回復 15 %生命 
  1 前綴 怪物 貧血 時增加 30 % 攻擊 速度
@@ -607,54 +607,10 @@ Using Logbooks on the Atlas can reveal Grand Expeditions which are larger versio
  站穩腳跟 
  SubTree: Expedition 
  區域中每完成一個遺物，即增加 50 % 維里西姆遺物 的 怪物稀有度 
- Atlas passive skill Passive /25 
+ Atlas passive skill Passive /14 
  AtlasExpeditionStart 
  SubTree: Expedition 
  數量: 7 
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
- 日誌機率 
- SubTree: Expedition 
- 數量: 12 
- 增加 5 % 符文 怪物掉落 探險日誌 的數量
  日誌機率 
  SubTree: Expedition 
  數量: 12 

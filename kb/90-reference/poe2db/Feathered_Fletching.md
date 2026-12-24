@@ -1,6 +1,6 @@
 # 羽毛箭羽 / Feathered Fletching
 
-> 來源 https://poe2db.tw/tw/Feathered_Fletching · 擷取 2026-12-23T19:52:54.132Z
+> 來源 https://poe2db.tw/tw/Feathered_Fletching · 擷取 2026-12-24T04:04:24.395Z
 
 **說明:** 投射物速度增減也會套用於弓的傷害
 

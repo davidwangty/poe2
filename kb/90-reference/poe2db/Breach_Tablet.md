@@ -1,6 +1,6 @@
 # 裂痕碑牌 / Breach Tablet
 
-> 來源 https://poe2db.tw/tw/Breach_Tablet · 擷取 2026-12-23T20:11:09.587Z
+> 來源 https://poe2db.tw/tw/Breach_Tablet · 擷取 2026-12-24T04:02:48.076Z
 
 ## 繁中內容
 

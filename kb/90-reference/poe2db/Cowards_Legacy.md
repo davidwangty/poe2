@@ -1,6 +1,6 @@
 # 懦夫的遺產 鎖甲腰帶 / Coward's Legacy Mail Belt
 
-> 來源 https://poe2db.tw/tw/Cowards_Legacy · 擷取 2026-12-23T19:53:13.920Z
+> 來源 https://poe2db.tw/tw/Cowards_Legacy · 擷取 2026-12-24T04:03:28.009Z
 
 **說明:** 增加5%移動速度
 (-20—-10)點力量
@@ -19,41 +19,6 @@ You count as on Low Life
 ## 繁中內容
 
 ```text
-懦夫的遺產 鎖甲腰帶 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 懦夫的遺產
  懦夫的遺產 
  鎖甲腰帶 
@@ -75,7 +40,9 @@ You count as on Low Life
  增加 (30 — 40) % 藥劑 的生命和魔力恢復
  (-20 — -10) 點 力量 
  +(20 — 30) 點 敏捷 
- 你處於最大生命的 75 %或更低時，會視為 貧血狀態 
+ 增加 5 %移動速度
+ 你受到 絕望 詛咒 
+ 你視為 貧血 
  貧血狀態 時，每秒回復 (2 — 3) %最大生命
  增加 (20 — 30) % 藥劑 充能獲取
  貧血狀態 時， +(100 — 150) 閃避 值
@@ -173,41 +140,6 @@ You count as on Low Life
 ## English
 
 ```text
-Coward's Legacy Mail Belt - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Coward&#039;s Legacy
  Coward's Legacy 
  Mail Belt 
@@ -228,7 +160,9 @@ Face it, or curse your bloodline for all eternity.
  (30 — 40) % increased Life and Mana Recovery from Flasks 
  (-20 — -10) to Strength 
  +(20 — 30) to Dexterity 
- You are considered on Low Life while at 75 % of maximum Life or below instead
+ 5 % increased Movement Speed
+ You are Cursed with Despair 
+ You count as on Low Life 
  Regenerate (2 — 3) % of maximum Life per second while on Low Life 
  (20 — 30) % increased Flask Charges gained
  +(100 — 150) to Evasion Rating while on Low Life 

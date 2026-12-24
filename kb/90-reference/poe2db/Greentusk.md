@@ -1,6 +1,6 @@
 # 綠獠牙 聖域之劍 / Greentusk Sanctuary Sword
 
-> 來源 https://poe2db.tw/tw/Greentusk · 擷取 2026-12-21T17:17:56.630Z
+> 來源 https://poe2db.tw/tw/Greentusk · 擷取 2026-12-24T04:04:45.989Z
 
 **說明:** 附加(8—12)至(14—20)物理傷害
 增加(10—15)%攻擊速度
@@ -38,6 +38,14 @@ Engage applies Parried on Hit while in Off-hand Hits do not remove the Parried D
 其餘則化為養分，滋養那片牠們膽敢以征伐玷汙的土地。"
 - 瑞佛領主
  Greentusk
+ Unique 符文鍛造 /1 
+ 符鍛聖域之劍 物理 傷害: 57-95 
+ 暴擊 率: 5% 
+ 每秒攻擊次數: 1.45 
+ 武器範圍: 1.3 
+ 需求: 等級 50 , 41 力量 , 58 敏捷 
+ 賦予技能: 招架 
+ 符文鍛造: 維里西姆 1720 , 烏特雷的聖杯之徽 1 
  瓦爾寶珠 已汙染 附魔 /12 
  1 1 1 減少 (20 — 10) % 能力值 需求
  物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
@@ -76,8 +84,9 @@ Engage applies Parried on Hit while in Off-hand Hits do not remove the Parried D
  物品等級 Global Weight 1 增加 (20 — 30) % 攻擊 元素 傷害 傷害 元素 火焰 冰冷 閃電 1 
  Close 
  12 1 Total 
- Version history /1 
+ Version history /2 
  版本 Changes 
+ 1.0.1 * 綠獠牙
  1.0.0 - 全新傳奇物品： 綠獠牙 ：
  市集
  US 市集 , TW 市集 , CN 市集 
@@ -156,6 +165,14 @@ Unique "> Greentusk
 sent scurrying back to Sarn with their tails between their legs...
 or else left to feed the soil they dared sully with their conquest."
 - Thane Rigwald
+ Unique Runeforging /1 
+ Runeforged Sanctuary Sword Physical Damage: 57-95 
+ Critical Hit Chance: 5% 
+ Attacks per Second: 1.45 
+ Weapon Range: 1.3 
+ Requires: Level 50 , 41 Str , 58 Dex 
+ Grants Skill: Parry 
+ Runeforging: Verisium 1720 , Uhtred's Crest of the Chalice 1 
  Vaal Orb Corrupted Enchantment /12 
  1 1 1 (20 — 10) % reduced Attribute Requirements
  Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
@@ -194,8 +211,9 @@ or else left to feed the soil they dared sully with their conquest."
  Item Level Global Weight 1 (20 — 30) % increased Elemental Damage with Attacks Damage Elemental Fire Cold Lightning 1 
  Close 
  12 1 Total 
- Version history /1 
+ Version history /2 
  Version Changes 
+ 1.0.1 * Greentusk 
  1.0.0 - New Unique item: Greentusk .
  The Market
  US The Market , TW The Market , CN The Market 

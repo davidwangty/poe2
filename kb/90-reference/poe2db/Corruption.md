@@ -1,6 +1,6 @@
 # 腐化 / Corruption
 
-> 來源 https://poe2db.tw/tw/Corruption · 擷取 2026-12-23T20:23:24.285Z
+> 來源 https://poe2db.tw/tw/Corruption · 擷取 2026-12-24T04:03:26.792Z
 
 **說明:** 含有腐化，代表區域可能會追加額外的詞綴。
 

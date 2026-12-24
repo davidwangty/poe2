@@ -1,6 +1,6 @@
 # 增幅液態憂鬱 / Potent Liquid Melancholy
 
-> 來源 https://poe2db.tw/tw/Potent_Liquid_Melancholy · 擷取 2026-12-23T19:42:55.064Z
+> 來源 https://poe2db.tw/tw/Potent_Liquid_Melancholy · 擷取 2026-12-24T04:06:11.477Z
 
 **說明:** 隨機移除一條稀有基礎珠寶上的詞綴，並新增一條
 必出的工藝詞綴。
@@ -59,14 +59,14 @@ EndgameDistilledEmotion1 ">
  增幅液態憂鬱 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 61.7 崇高石 1 增幅液態憂鬱 114 
- 1 神聖石 1.33 增幅液態憂鬱 8 
+ 63.5 崇高石 1 增幅液態憂鬱 110 
+ 1 神聖石 1.44 增幅液態憂鬱 13 
  5 混沌石 1 增幅液態憂鬱 2 
  增幅液態憂鬱 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 61.7 崇高石 1 增幅液態憂鬱 114 
- 1 神聖石 1.33 增幅液態憂鬱 8 
+ 63.5 崇高石 1 增幅液態憂鬱 110 
+ 1 神聖石 1.44 增幅液態憂鬱 13 
  5 混沌石 1 增幅液態憂鬱 2 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
@@ -135,16 +135,16 @@ Shift click to unstack.
  Potent Liquid Melancholy /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1.58 Chaos Orb 1 Potent Liquid Melancholy 18,360 
- 18.2 Exalted Orb 1 Potent Liquid Melancholy 9,295 
- 1 Divine Orb 14 Potent Liquid Melancholy 1,634 
+ 1.43 Chaos Orb 1 Potent Liquid Melancholy 17,763 
+ 17.8 Exalted Orb 1 Potent Liquid Melancholy 9,011 
+ 1 Divine Orb 16.3 Potent Liquid Melancholy 1,289 
  Potent Liquid Melancholy /4 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1.58 Chaos Orb 1 Potent Liquid Melancholy 18,360 
- 18.2 Exalted Orb 1 Potent Liquid Melancholy 9,295 
- 1 Divine Orb 14 Potent Liquid Melancholy 1,634 
- 1 Orb of Annulment 2 Potent Liquid Melancholy 26 
+ 1.43 Chaos Orb 1 Potent Liquid Melancholy 17,763 
+ 17.8 Exalted Orb 1 Potent Liquid Melancholy 9,011 
+ 1 Divine Orb 16.3 Potent Liquid Melancholy 1,289 
+ 1 Orb of Annulment 2 Potent Liquid Melancholy 22 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

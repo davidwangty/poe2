@@ -1,6 +1,6 @@
 # 審慎計畫 / Careful Planning
 
-> 來源 https://poe2db.tw/tw/Careful_Planning · 擷取 2026-12-15T08:36:47.786Z
+> 來源 https://poe2db.tw/tw/Careful_Planning · 擷取 2026-12-24T04:02:59.125Z
 
 **說明:** 增加5%技能速度
 增加15%冷卻時間恢復率

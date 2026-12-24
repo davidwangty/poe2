@@ -1,6 +1,6 @@
 # 緊急時刻 / Time of Need
 
-> 來源 https://poe2db.tw/tw/Time_of_Need · 擷取 2026-12-15T08:47:33.988Z
+> 來源 https://poe2db.tw/tw/Time_of_Need · 擷取 2026-12-24T04:08:13.254Z
 
 **說明:** 啟動時，祈求神聖的祝褔，每隔一段治療你並移除你身上的詛咒和元素異常狀態。
 
@@ -99,73 +99,111 @@ SkillGemTimeOfNeed ">
  Supported By /38 
  活力 I 階級: 1
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的生命回復。
+ 緊急時刻 
  活力 II 階級: 4 (物品等級 45)
  輔助 持續 增益效果 的技能，使你在該技能啟動期間，可以獲得更多的生命回復。
+ 緊急時刻 
  藥草學 I 階級: 2 (物品等級 16)
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以從 藥劑 獲得更多的生命恢復。
+ 緊急時刻 
  藥草學 II 階級: 4 (物品等級 45)
  輔助 持續 增益效果 的技能，使你在該技能啟動期間，可以從 藥劑 獲得更多的生命恢復。
+ 緊急時刻 
  食人 I 階級: 3 (物品等級 33)
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以透過擊殺目標恢復生命。
+ 緊急時刻 
  食人 II 階級: 4 (物品等級 45)
  輔助 持續 增益效果 的技能，使你在該技能啟動期間，可以透過擊殺目標恢復生命。
+ 緊急時刻 
  荊棘之皮 I 階級: 2 (物品等級 16)
  輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間造成的 荊棘 傷害增加。
+ 緊急時刻 
  荊棘之皮 II 階級: 4 (物品等級 45)
  輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間造成的 荊棘 傷害增加。
+ 緊急時刻 
  極惡打擊 I 階級: 2 (物品等級 16)
  輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間，於 貧血 時造成的 攻擊 傷害增加。
+ 緊急時刻 
  極惡打擊 II 階級: 4 (物品等級 45)
  輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間，於 貧血 時造成的 攻擊 傷害增加。
+ 緊急時刻 
  冷靜 階級: 3 (物品等級 33)
  輔助 持續 增益效果 技能，使被輔助的技能啟動期間施加在你身上的 點燃 持續時間縮短。
+ 緊急時刻 
  烏特雷的出走 輔助擁有等級的技能，若被輔助的技能沒有搭配其他輔助寶石，則賦予其許多額外等級。
+ 緊急時刻 
  烏特雷的徵兆 輔助可升級的技能，若被輔助的技能恰好搭配一顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+ 緊急時刻 
  烏特雷的占卜術 輔助可升級的技能，若被輔助的技能恰好搭配兩顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+ 緊急時刻 
  恢復 I 階級: 2 (物品等級 16)
  輔助由你自身使用、非立即、且擁有冷卻時間的技能，給予其在冷卻時間內的使用次數。
+ 緊急時刻 
  恢復 II 階級: 4 (物品等級 45)
  輔助由你自身使用、非立即、且擁有冷卻時間的技能，給予其在冷卻時間內的使用次數。
+ 緊急時刻 
  恢復 III 階級: 5 (物品等級 55)
  輔助會由你自己使用、非即時且具有冷卻時間的技能，賦予該冷卻時間額外的使用次數，並使該技能在使用且進入冷卻時恢復你的生命。
+ 緊急時刻 
  精準 I 階級: 1
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的 命中 值。
+ 緊急時刻 
  精準 II 階級: 4 (物品等級 45)
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的 命中 值。
+ 緊急時刻 
  冷卻時間恢復 I 階級: 3 (物品等級 33)
  輔助具冷卻時間的技能，增加其 冷卻時間恢復率 速度。無法輔助由 召喚物 使用的技能。
+ 緊急時刻 
  冷卻時間恢復 II 階級: 4 (物品等級 45)
  輔助具冷卻時間的技能，增加其 冷卻時間恢復率 速度。無法輔助由 召喚物 使用的技能。
+ 緊急時刻 
  滿腔熱血 階級: 3 (物品等級 33)
  輔助 持續 增益效果 技能，使被輔助的技能啟動期間施加在你身上的 冰凍 持續時間縮短。
+ 緊急時刻 
  清晰 I 階級: 1
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
+ 緊急時刻 
  清晰 II 階級: 4 (物品等級 45)
  輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
+ 緊急時刻 
  秘術 I 階級: 2 (物品等級 16)
  輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間，於 能量護盾 全滿時增加造成的 法術 傷害。
+ 緊急時刻 
  秘術 II 階級: 4 (物品等級 45)
  輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間，於 能量護盾 全滿時增加造成的 法術 傷害。
+ 緊急時刻 
  湧升流 I 輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間，於魔力未滿時你的 召喚物 造成的傷害增加。
+ 緊急時刻 
  湧升流 II 輔助 持續 增益效果 技能，使你在被輔助的技能啟動期間，於魔力未滿時你的 召喚物 造成的傷害增加。
+ 緊急時刻 
  不屈之心 階級: 3 (物品等級 33)
  輔助 持續 增益效果 技能，使被輔助的技能啟動期間施加在你身上的 感電 持續時間縮短。
+ 緊急時刻 
  阿茲里的共融 輔助 常駐 技能，使其 保留 生命而非 精魂 。無法輔助會創造 召喚物 的技能。
+ 緊急時刻 
  魔能氣場 階級: 5 (物品等級 55)
  輔助 持續 增益效果 技能，使進入 貧魔 狀態時，在短時間內即使魔力不足，也不會阻止你施放 法術 或 觸發 。
+ 緊急時刻 
  魁儡大師 I 階級: 2 (物品等級 16)
  輔助 持續 增益效果 技能，使你的 召喚物 在被輔助技能啟用期間 復甦 時，有機率獲得一層 魁儡大師 。
+ 緊急時刻 
  魁儡大師 II 階級: 4 (物品等級 45)
  輔助 持續 增益效果 技能，使你的 召喚物 在被輔助技能啟用期間 復甦 時，有機率獲得一層 魁儡大師 。
+ 緊急時刻 
  她的宣告 輔助 持續 的 增益效果 技能，使進入你 存在範圍 的目標在該技能啟動期間成為 被威嚇 狀態。
+ 緊急時刻 
  神使之心 輔助 持續 的 增益效果 技能，使目標有機率以你的 抗性 為 90% 計算其 擊中傷害 ，該技能啟動期間生效。
+ 緊急時刻 
  仲裁者的延伸 輔助 持續 的 增益效果 技能，使你在該技能啟動期間定期為你 存在範圍 內的友方賦予 守護 。
+ 緊急時刻 
  烏特雷的星座 輔助由自身使用、具有冷卻時間的非即時技能，為其額外賦予兩次冷卻用量，並根據你最近使用過的不同冷卻時間技能數量獲得更多傷害。
+ 緊急時刻 
  治癒符文 輔助 持續 的 增益效果 技能，使你失去 符文保護 並根據失去的 符文保護 量治療附近的友方。治療量會在生命未滿的友方之間均分。
+ 緊急時刻 
  商城物品 /1 
  隱藏特效效果 
  物品外觀 , 其它 
- Cost: 40 
+ Cost: 50 
  移除玩家極地裝甲、暴風之盾、鮮血狂怒、熔岩護盾、迷蹤、石化之血、光環、病疫之難、凋零之步、詛咒和捷光環的視覺特效。
  緊急時刻 
  你獲得持續性的祝福，為你治療並移除你身上的詛咒和異常狀態
@@ -179,7 +217,7 @@ SkillGemTimeOfNeed ">
  1
  BuffMergeModesID
  1
- Code life regeneration rate +% IsPublic 1 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
+ Code life regeneration rate +% IsPublic 1 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -292,73 +330,111 @@ Blessing frequency
  Supported By /38 
  Vitality I Tier: 1
  Supports Persistent Buff Skills, causing you to gain Life Regeneration while the Skill is active.
+ Time of Need 
  Vitality II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to gain Life Regeneration while the Skill is active.
+ Time of Need 
  Herbalism I Tier: 2 (Item Level 16)
  Supports Persistent Buff Skills, causing you to gain increased Life recovery from Flasks while the Skill is active.
+ Time of Need 
  Herbalism II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to gain increased Life recovery from Flasks while the Skill is active.
+ Time of Need 
  Cannibalism I Tier: 3 (Item Level 33)
  Supports Persistent Buff Skills, causing you to recover Life on kill while the Skill is active.
+ Time of Need 
  Cannibalism II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to recover Life on kill while the Skill is active.
+ Time of Need 
  Thornskin I Tier: 2 (Item Level 16)
  Supports Persistent Buff Skills, causing you to deal increased Thorns damage while the Supported Skill is active.
+ Time of Need 
  Thornskin II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to deal increased Thorns damage while the Supported Skill is active.
+ Time of Need 
  Direstrike I Tier: 2 (Item Level 16)
  Supports Persistent Buff Skills, causing you to deal increased Attack damage while on Low Life while the Supported Skill is active.
+ Time of Need 
  Direstrike II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to deal increased Attack damage while on Low Life while the Supported Skill is active.
+ Time of Need 
  Cool Headed Tier: 3 (Item Level 33)
  Supports Persistent Buff Skills, causing Ignite applied to you to last for a shorter duration while the Supported Skill is active.
+ Time of Need 
  Uhtred's Exodus Supports Skills which have levels, granting them many additional levels as long as no other Support Gems are Supporting the Skill.
+ Time of Need 
  Uhtred's Omen Supports Skills which have levels, granting them many additional levels as long as exactly one other Support Gem is Supporting the Skill.
+ Time of Need 
  Uhtred's Augury Supports Skills which have levels, granting them many additional levels as long as exactly two other Support Gems are Supporting the Skill.
+ Time of Need 
  Second Wind I Tier: 2 (Item Level 16)
  Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown.
+ Time of Need 
  Second Wind II Tier: 4 (Item Level 45)
  Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown.
+ Time of Need 
  Second Wind III Tier: 5 (Item Level 55)
  Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown and causing them to recover your Life when a Skill is used and goes on Cooldown. 
+ Time of Need 
  Precision I Tier: 1
  Supports Persistent Buff Skills, causing you to gain increased Accuracy while the Skill is active.
+ Time of Need 
  Precision II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to gain increased Accuracy while the Skill is active.
+ Time of Need 
  Cooldown Recovery I Tier: 3 (Item Level 33)
  Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover . Cannot Support the Skills of Minions .
+ Time of Need 
  Cooldown Recovery II Tier: 4 (Item Level 45)
  Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover . Cannot Support the Skills of Minions .
+ Time of Need 
  Warm Blooded Tier: 3 (Item Level 33)
  Supports Persistent Buff Skills, causing Freeze applied to you to last for a shorter duration while the Supported Skill is active.
+ Time of Need 
  Clarity I Tier: 1
  Supports Persistent Buff Skills, causing you to gain increased Mana Regeneration while the Skill is active.
+ Time of Need 
  Clarity II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to gain increased Mana Regeneration while the Skill is active.
+ Time of Need 
  Mysticism I Tier: 2 (Item Level 16)
  Supports Persistent Buff Skills, causing you to deal more Spell damage while on full Energy Shield while the Supported Skill is active.
+ Time of Need 
  Mysticism II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, causing you to deal more Spell damage while on full Energy Shield while the Supported Skill is active.
+ Time of Need 
  Upwelling I Supports Persistent Buff Skills, causing your Minions to deal increased damage while you are not on full Mana while the Supported Skill is active.
+ Time of Need 
  Upwelling II Supports Persistent Buff Skills, causing your Minions to deal increased damage while you are not on full Mana while the Supported Skill is active.
+ Time of Need 
  Strong Hearted Tier: 3 (Item Level 33)
  Supports Persistent Buff Skills, causing Shock applied to you to last for a shorter duration while the Supported Skill is active.
+ Time of Need 
  Atziri's Communion Supports Persistent Skills, making them Reserve Life instead of Spirit . Cannot Support Skills which create Minions .
+ Time of Need 
  Atmospheric Mana Tier: 5 (Item Level 55)
  Supports Persistent Buff Skills, causing reaching Low Mana to cause insufficient Mana to not prevent your Spell casts or Triggers for a short duration.
+ Time of Need 
  Puppet Master I Tier: 2 (Item Level 16)
  Supports Persistent Buff Skills, granting you a chance to gain a Puppet Master stack when one of your Minions is Revived while the Supported Skill is active.
+ Time of Need 
  Puppet Master II Tier: 4 (Item Level 45)
  Supports Persistent Buff Skills, granting you a chance to gain a Puppet Master stack when one of your Minions is Revived while the Supported Skill is active.
+ Time of Need 
  Her Declaration Supports Persistent Buff Skills, causing targets that enter your Presence to become Intimidated while the Skill is active.
+ Time of Need 
  Seraph's Heart Supports Persistent Buff Skills, providing a chance for targets to calculate their Hits as though your Resistances were 90% while the Skill is active.
+ Time of Need 
  Arbiter's Reach Supports Persistent Buff Skills, causing you periodically grant Guard to allies in your Presence while the Skill is active.
+ Time of Need 
  Uhtred's Constellation Supports non-instant Skills you use yourself which have a Cooldown, granting them two additional Cooldown uses and more damage per different Skill with a Cooldown you have used recently.
+ Time of Need 
  Healing Runes Supports Persistent Buff Skills, causing you to lose Runic Ward and heal nearby allies based on the Ward lost. Healing done is split between allies who are not on full Life.
+ Time of Need 
  Microtransactions /1 
  Invisible Buff Effect 
  Item Skin , Miscellaneous 
- Cost: 40 
+ Cost: 50 
  Removes the visual effects on the player from arctic armour, tempest shield, blood rage, molten shell, plague bearer, phase run, petrified blood, withering step, any aura, any blasphemied curse, or any herald gem.
  Time of Need 
  You are receiving periodic Blessings, which heal you and remove Curses and Ailments from you
@@ -371,7 +447,7 @@ Blessing frequency
  1
  BuffMergeModesID
  1
- Code life regeneration rate +% IsPublic 1 IsLocal 0 IsWeaponLocal 0 IsProxied IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
+ Code life regeneration rate +% IsPublic 1 IsLocal 0 IsWeaponLocal 0 IsProxied 1 IsParty 0 IsVirtual 0 IsScalable 1 StatSemantics 1 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

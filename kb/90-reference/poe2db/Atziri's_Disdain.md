@@ -1,6 +1,6 @@
 # 阿茲里的蔑視 黃金頭環 / Atziri's Disdain Gold Circlet
 
-> 來源 https://poe2db.tw/tw/Atziri's_Disdain · 擷取 2026-12-15T08:41:49.470Z
+> 來源 https://poe2db.tw/tw/Atziri's_Disdain · 擷取 2026-12-24T04:02:32.318Z
 
 **說明:** +(60—100)最大魔力
 增加(10—20)%找到的物品稀有度
@@ -15,41 +15,6 @@ Gain (10—15)% of maximum Life as Extra maximum Energy Shield
 ## 繁中內容
 
 ```text
-阿茲里的蔑視 黃金頭環 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 阿茲里的蔑視
  阿茲里的蔑視 
  黃金頭環 
@@ -82,8 +47,8 @@ Gain (10—15)% of maximum Life as Extra maximum Energy Shield
  1 1 1 能量護盾 增加 (15 — 25) % 能量護盾 
  物品等級 區域 Weight 1 增加 (15 — 25) % 能量護盾 能量護盾 1 
  Close 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 元素 冰冷 抗性 +(1 — 3) % 最大冰冷抗性 
  物品等級 Global Weight 1 +(1 — 3) % 最大冰冷抗性 元素 冰冷 抗性 1 
@@ -113,7 +78,7 @@ Gain (10—15)% of maximum Life as Extra maximum Energy Shield
  * 將傳奇長矛「阿茲里的蔑視」更名為「阿茲里的輕視】，以此和另一件同名傳奇物品區分。
  0.2.0 現在「阿茲里的蔑視」傳奇頭盔具有 10% 承受的傷害無視能量護盾（原為 20-25%），以及最大魔力 +60-100（原為 +40-60）。現在它也具有「獲得相當於 10-15% 最大生命的額外最大能量護盾（原為 25-30%）」。此物品的現有版本可以使用神聖石更新至新數值。
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  承受傷害 , 稀有度 , 獲得相當 , 魔力 , 生命 , 能量 
  Icon
@@ -155,41 +120,6 @@ Gain (10—15)% of maximum Life as Extra maximum Energy Shield
 ## English
 
 ```text
-Atziri's Disdain Gold Circlet - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Atziri&#039;s Disdain
  Atziri's Disdain 
  Gold Circlet 
@@ -221,8 +151,8 @@ their very lives. She looked on with impatience.
  1 1 1 Energy Shield (15 — 25) % increased Energy Shield 
  Item Level Local Weight 1 (15 — 25) % increased Energy Shield Energy Shield 1 
  Close 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Elemental Cold Resistance +(1 — 3) % to Maximum Cold Resistance 
  Item Level Global Weight 1 +(1 — 3) % to Maximum Cold Resistance Elemental Cold Resistance 1 
@@ -250,7 +180,7 @@ their very lives. She looked on with impatience.
  Version Changes 
  0.2.0 - The Atziri's Disdain Unique Helmet now has 10% of Damage taken bypasses Energy Shield (previously 20-25%), and +60-100 to Maximum Mana (previously +40-60). It also now has "Gain 10-15% of Maximum Life as Extra Maximum Energy Shield" (previously 25-30%). Existing versions of this item can be updated to the new values with a Divine Orb.
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Damage taken , Rarity , Gain , Mana , Life , Energy 
  Icon

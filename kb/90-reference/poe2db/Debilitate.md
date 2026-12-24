@@ -1,6 +1,6 @@
 # 虛弱 / Debilitate
 
-> 來源 https://poe2db.tw/tw/Debilitate · 擷取 2026-12-23T19:42:57.511Z
+> 來源 https://poe2db.tw/tw/Debilitate · 擷取 2026-12-24T04:03:36.675Z
 
 **說明:** 虛弱是一種減益效果，會減少 20% 移動速度和 10% 造成的傷害。若沒有特別註明，虛弱持續 1 秒。
 

@@ -1,6 +1,6 @@
 # 幻像異界 / Simulacrum
 
-> 來源 https://poe2db.tw/tw/Simulacrum · 擷取 2026-12-23T20:11:39.926Z
+> 來源 https://poe2db.tw/tw/Simulacrum · 擷取 2026-12-24T04:07:18.491Z
 
 **說明:** 為一張地圖添加異界幻象
 
@@ -47,11 +47,11 @@ CurrencyAfflictionFragment ">
  幻像異界 /1 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 6.81 神聖石 1 幻像異界 59 
+ 6.49 神聖石 1 幻像異界 63 
  幻像異界 /1 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 6.81 神聖石 1 幻像異界 59 
+ 6.49 神聖石 1 幻像異界 63 
  Community Wiki
  Edit 
  Simulacrum
@@ -112,16 +112,15 @@ CurrencyAfflictionFragment ">
  Simulacrum /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 9.66 Divine Orb 1 Simulacrum 9,903 
- 243 Chaos Orb 1 Simulacrum 6,538 
- 2561 Exalted Orb 1 Simulacrum 28 
- Simulacrum /6 
+ 9.68 Divine Orb 1 Simulacrum 9,375 
+ 239 Chaos Orb 1 Simulacrum 6,188 
+ 2548 Exalted Orb 1 Simulacrum 24 
+ Simulacrum /5 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 9.66 Divine Orb 1 Simulacrum 9,903 
- 243 Chaos Orb 1 Simulacrum 6,538 
- 2561 Exalted Orb 1 Simulacrum 28 
- 1 Lesser Jeweller's Orb 3.25 Simulacrum 26 
+ 9.68 Divine Orb 1 Simulacrum 9,375 
+ 239 Chaos Orb 1 Simulacrum 6,188 
+ 2548 Exalted Orb 1 Simulacrum 24 
  10 Simulacrum Splinter 1 Simulacrum 3 
  10 Orb of Annulment 1 Simulacrum 1 
  Community Wiki

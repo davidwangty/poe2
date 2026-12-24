@@ -1,6 +1,6 @@
 # 弱點 / Weak Points
 
-> 來源 https://poe2db.tw/tw/Weak_Points · 擷取 2026-12-15T08:36:42.610Z
+> 來源 https://poe2db.tw/tw/Weak_Points · 擷取 2026-12-24T04:09:20.598Z
 
 **說明:** 若在過去8秒內你的擊中抽取過穿刺，增加16%傷害
 若你在過去8秒內施加過傷害型異常狀態，增加16%傷害
@@ -13,41 +13,6 @@
 ## 繁中內容
 
 ```text
-弱點 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  弱點 
  若在過去8秒內你的 擊中 抽取過穿刺 ，增加 16 %傷害
  若你在過去8秒內施加過 傷害型異常狀態 ，增加 16 %傷害
@@ -95,41 +60,6 @@
 ## English
 
 ```text
-Weak Points - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Weak Points 
  16 % increased Damage if your Hits have Extracted Impale in the past 8 seconds
  16 % increased Damage if you've inflicted a Damaging Ailment in the past 8 seconds

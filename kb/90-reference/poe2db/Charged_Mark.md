@@ -1,6 +1,6 @@
 # 蓄電印記 / Charged Mark
 
-> 來源 https://poe2db.tw/tw/Charged_Mark · 擷取 2026-12-23T19:43:18.342Z
+> 來源 https://poe2db.tw/tw/Charged_Mark · 擷取 2026-12-24T04:03:05.107Z
 
 **說明:** 輔助印記技能，使其啟動時觸發蓄電印記。 蓄電印記會在目標位置創造感電地面。
 

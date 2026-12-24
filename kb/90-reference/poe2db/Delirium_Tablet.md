@@ -1,6 +1,6 @@
 # 譫妄碑牌 / Delirium Tablet
 
-> 來源 https://poe2db.tw/tw/Delirium_Tablet · 擷取 2026-12-23T20:11:16.866Z
+> 來源 https://poe2db.tw/tw/Delirium_Tablet · 擷取 2026-12-24T04:03:44.000Z
 
 ## 繁中內容
 

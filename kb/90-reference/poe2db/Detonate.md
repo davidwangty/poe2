@@ -1,26 +1,28 @@
 # 引爆 / Detonate
 
-> 來源 https://poe2db.tw/tw/Detonate · 擷取 2026-12-15T05:00:38.515Z
+> 來源 https://poe2db.tw/tw/Detonate · 擷取 2026-12-24T04:03:48.829Z
 
-**說明:** 觸發你所有已放置的陷阱，使其依照你放置的順序依序引爆。若你在潛行狀態下使用此技能，所有引爆皆視同伏擊，並從你的黑暗獲得額外傷害。
+**說明:** 觸發大範圍內你已放置的陷阱，使其依照你放置的順序依序引爆。若你在潛行狀態下使用此技能，所有引爆皆視同伏擊，且此技能會消耗你的黑暗，將其傷害加成賦予陷阱。
 
-**Description:** Trigger all of your placed Traps, causing them to detonate in the order in which you placed them. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness. 
+**Description:** Trigger your placed Traps within a large area, causing them to detonate in the order in which you placed them. If you use this Skill from Stealth, all of the detonations count as Ambushing, and this Skill spends your Darkness to grant its damage bonus to the Traps. 
 
 ## 繁中內容
 
 ```text
 SkillGemDetonate "> 
  引爆 
- 陷阱 
- 引爆器 
+ 法術 
+ 陷阱 , 引爆器 
  階級: 9 
  等級: (9 — 20) 
  消耗: (9 — 19) 魔力 
+ 施放時間: 0.50 秒 
  需求: 等級 (31 — 90) , (32 — 86) 敏捷 , (32 — 86) 智慧 
  需求: 陷阱 
- 觸發 你所有已放置的 陷阱 ，使其依照你放置的順序依序引爆。若你在 潛行 狀態下使用此技能，所有引爆皆視同 伏擊 ，並從你的 黑暗 獲得額外傷害。
+ 觸發 大範圍內你已放置的 陷阱 ，使其依照你放置的順序依序引爆。若你在 潛行 狀態下使用此技能，所有引爆皆視同 伏擊 ，且此技能會消耗你的 黑暗 ，將其傷害加成賦予 陷阱 。
  沒有插槽
  觸發的 陷阱 擁有 (8 — 30) %更多範圍效果
+ 觸發 範圍為 5.5 公尺
  base deal no damage [1] 
  base skill can ambush [1] 
  can perform skill while moving [1] 
@@ -70,7 +72,7 @@ SkillGemDetonate ">
  39 48 68 
  40 50 70 
  關鍵字
- 觸發 , Stealth , Darkness , Ambushing 
+ 觸發 , 潛行 , 黑暗 , 伏擊 
  Id
  Detonate
  BaseType 
@@ -78,15 +80,23 @@ SkillGemDetonate ">
  Class 
  技能寶石 
  TargetTypes
- 地面
+ 地面, 
  Type
- Detonator
+ Detonator, 法術
  ItemType
  Metadata/Items/Gems/SkillGemDetonate
  ActiveSkillsCode
  detonate
- Version history /10 
+ Version history /12 
  版本 Changes 
+ 1.0.1 * 重新武裝的陷阱現在在觸發時一律會立即爆炸，而不會在與其他陷阱同時觸發時套用陷阱依序引爆機制。由潛伏者「 伊澤洛的原型 」技能引起的重新武裝為此改動的例外。
+ * 集束陷阱：炸彈投射物現在可以立即引爆，無需等待短暫延遲。
+ * 引爆：現在會觸發目標位置大範圍內的陷阱，而非你所有的陷阱。它現在也屬於法術。
+ * 新增核心天賦「 爆破專家 」，賦予「增加 40% 陷阱暴擊傷害加成」與「減少 15% 陷阱引爆時間」。
+ * 位於「 爆破專家 」前方的小型天賦點現在賦予「減少 10% 陷阱引爆時間」（原為陷阱冷卻恢復速度）。
+ * 「 伊澤洛的原型 」技能不再與以其他方式觸發的陷阱共用引爆序列。
+ * 當遭遇戰完成時，探險炸藥引爆器的放置按鈕現在會被移除。
+ 1.0.0C * 修正要塞地圖中的探險引爆器可能生成在無法抵達之地形中的問題。
  1.0.0 - 全新技能： 引爆 ：
  - 集束擲彈 ：現在擁有「獲得 10% 傷害的冰冷傷害」及「獲得 10% 傷害的閃電傷害」（原為減少 40% 引爆時間）。
  - 活體引爆 ：現在擁有 20% 更多範圍效果（原為 +0.4 公尺半徑）。
@@ -126,24 +136,66 @@ SkillGemDetonate ">
  「電流擲彈」的冷卻時間現在為 6 秒（原為 3 秒）。爆炸範圍現在為 2 至 2.4 公尺（寶石等級 1-20，原為 1.8-2.4 公尺）。引爆時間現在為 2.5 秒（原為 1.2 秒）。
  修正「長引線」輔助沒有防止擲彈被引爆的錯誤。
  0.1.1 * 修正當寶石被設定為使用你目前未啟動的武器套裝時，寒冰之捷依然會引爆碎裂的敵人的錯誤。
- Supported By /11 
+ Supported By /22 
  效率 I 階級: 1
  輔助任何擁有消耗的技能，使其使用所需的消耗減少。無法輔助保留 精魂 的技能。
+ 引爆 
  效率 II 階級: 4 (物品等級 45)
  輔助任何技能，使其使用消耗減少。無法輔助保留 精魂 的技能。
+ 引爆 
  活栓 階級: 2 (物品等級 16)
  輔助任何技能，使其的魔力消耗轉換為消耗生命。無法輔助保留 精魂 的技能。
+ 引爆 
  阿特路伊的出血 輔助任何技能，使其一部分的魔力消耗轉換為消耗生命。被輔助的技能會 獲得 相當於部分生命消耗的額外 物理 傷害。無法輔助保留 精魂 的技能。
+ 引爆 
  烏特雷的出走 輔助擁有等級的技能，若被輔助的技能沒有搭配其他輔助寶石，則賦予其許多額外等級。
+ 引爆 
  烏特雷的徵兆 輔助可升級的技能，若被輔助的技能恰好搭配一顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+ 引爆 
  烏特雷的占卜術 輔助可升級的技能，若被輔助的技能恰好搭配兩顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+ 引爆 
+ 緩速強度 階級: 1
+ 輔助任何技能，使得施加的 緩速 效果更強。
+ 引爆 
+ 能量抑制 階級: 2 (物品等級 16)
+ 輔助由你自己使用或 觸發 的任何技能，若你擁有 能量球 ，則會使其造成更多傷害，但會防止其消耗 能量球 。無法輔助需要 能量球 才能使用的技能。
+ 引爆 
+ 疾速施法 I 階級: 1
+ 輔助 法術 ，使其施法速度加快。
+ 引爆 
+ 疾速施法 II 階級: 4 (物品等級 45)
+ 輔助 法術 ，使其施放得更快。
+ 引爆 
+ 變形疾速施法 階級: 5 (物品等級 55)
+ 輔助 法術 ，使你過去8秒每施展一個不同 法術 ，使其施放得更快。
+ 引爆 
+ 秘能波動 階級: 1
+ 輔助你自己施放的 法術 ，追蹤你施放法術所消耗的魔力。消耗足夠的魔力時，會獲得魔力回復和施法速度爆發。
+ 引爆 
+ 強力曝曬 階級: 2 (物品等級 16)
+ 輔助會對目標造成 曝曬 的技能，提高該施加 曝曬 的效果。
+ 引爆 
+ 細思施法 階級: 2 (物品等級 16)
+ 輔助會 擊中 目標和由自身施放的 法術 技能，犧牲施法速度來提高傷害。
+ 引爆 
+ 精神錯亂 階級: 4 (物品等級 45)
+ 輔助由自身使用、可造成傷害的技能。被輔助的技能會獲得一個等同於其魔力消耗的 能量護盾 消耗，並且造成更多非 異常狀態 的持續傷害。
+ 引爆 
  瀆神 階級: 1
  輔助由自身的技能。被輔助的技能在使用時會消耗一具 屍體 ，以造成更多 混沌 傷害。
+ 引爆 
  全境瀆神 階級: 5 (物品等級 55)
  輔助由自身的技能。被輔助的技能在使用時會消耗一具 屍體 ，以造成更多 混沌 傷害。
+ 引爆 
  宣洩 已禁用，什麼都不會做。
+ 引爆 
+ 阿茲里的呼喚 [DNT-UNUSED] Supports Spells you use yourself which Hit targets. On Critical Hit with Supported Spells , Trigger Atziri's Storm at the location of the nearest target.
+ 引爆 
  緩行 階級: 3 (物品等級 33)
  輔助由你自身使用的技能，使周遭目標在使用技能時被略為 緩速 。
+ 引爆 
+ 欺詐者的碎片 輔助你所施放的非立即 法術 。被輔助的 法術 會觸發破碎仿身，創造一個會在你擁有足夠數量時施放該 法術 的破碎複製體。
+ 引爆 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -168,16 +220,18 @@ SkillGemDetonate ">
 ```text
 SkillGemDetonate "> 
  Detonate 
- Trap 
- Detonator 
+ Spell 
+ Trap , Detonator 
  Tier: 9 
  Level: (9 — 20) 
  Cost: (9 — 19) Mana 
+ Cast Time: 0.50 sec 
  Requires: Level (31 — 90) , (32 — 86) Dex , (32 — 86) Int 
  Requires: Traps 
- Trigger all of your placed Traps , causing them to detonate in the order in which you placed them. If you use this Skill from Stealth , all of the detonations count as Ambushing , and gain damage from your Darkness . 
+ Trigger your placed Traps within a large area, causing them to detonate in the order in which you placed them. If you use this Skill from Stealth , all of the detonations count as Ambushing , and this Skill spends your Darkness to grant its damage bonus to the Traps . 
  Has no Sockets
  Traps Triggered have (8 — 30) % more area of effect
+ Trigger radius is 5.5 metres
  base deal no damage [1] 
  base skill can ambush [1] 
  can perform skill while moving [1] 
@@ -234,15 +288,17 @@ SkillGemDetonate ">
  Class 
  Skill Gems 
  TargetTypes
- Ground
+ Ground, 
  Type
- Detonator
+ Detonator, Spell
  ItemType
  Metadata/Items/Gems/SkillGemDetonate
  ActiveSkillsCode
  detonate
- Version history /10 
+ Version history /11 
  Version Changes 
+ 1.0.1 * Cluster Trap 's bomb projectiles can now be detonated immediately, rather than waiting until a short time before it can be detonated.
+ * Detonate now triggers traps within a large radius of a target location, instead of all of your traps. It is also now a spell.
  1.0.0 - New Skill: Detonate .
  - Detonate Living : Now has 20% more Area of Effect (previously +0.4m to Radius).
  - Poison clouds no longer detonate when they are touching an ignited enemy.
@@ -269,24 +325,66 @@ SkillGemDetonate ">
  * Improved the telegraphing for Azak Shamans' Detonate Dead skill.
  * Fixed a bug where enemies could cast detonate dead on players minions when the player was using the Sacrifice Gem.
  0.1.0d * Updated the description on Hexblast to clarify that it only detonates a single Curse per Enemy in its radius.
- Supported By /11 
+ Supported By /22 
  Efficiency I Tier: 1
  Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit .
+ Detonate 
  Efficiency II Tier: 4 (Item Level 45)
  Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit .
+ Detonate 
  Lifetap Tier: 2 (Item Level 16)
  Supports any Skill, turning its Mana cost into a Life cost. Cannot Support Skills which reserve Spirit .
+ Detonate 
  Atalui's Bloodletting Supports any Skill, turning a portion of its Mana cost into a Life cost. Supported Skills also Gain a portion of their Life cost as extra Physical damage. Cannot Support Skills which reserve Spirit .
+ Detonate 
  Uhtred's Exodus Supports Skills which have levels, granting them many additional levels as long as no other Support Gems are Supporting the Skill.
+ Detonate 
  Uhtred's Omen Supports Skills which have levels, granting them many additional levels as long as exactly one other Support Gem is Supporting the Skill.
+ Detonate 
  Uhtred's Augury Supports Skills which have levels, granting them many additional levels as long as exactly two other Support Gems are Supporting the Skill.
+ Detonate 
+ Slow Potency Tier: 1
+ Supports any Skill, causing Slows it inflicts to be more powerful.
+ Detonate 
+ Charge Inhibitor Tier: 2 (Item Level 16)
+ Supports any Skill you use or Trigger yourself, causing it to deal more Damage if you have a Charge but prevents it from consuming Charges . Cannot Support Skills which require Charges to be used.
+ Detonate 
+ Rapid Casting I Tier: 1
+ Supports Spells , causing them to cast faster.
+ Detonate 
+ Rapid Casting II Tier: 4 (Item Level 45)
+ Supports Spells , causing them to cast faster.
+ Detonate 
+ Shifting Rapid Casting Tier: 5 (Item Level 55)
+ Supports Spells , causing them to cast faster for each different Spell you've cast in the last eight seconds.
+ Detonate 
+ Arcane Surge Tier: 1
+ Supports Spells you cast yourself, tracking the mana you spend to cast them. Spending enough mana grants a burst of Mana Regeneration and Cast Speed.
+ Detonate 
+ Potent Exposure Tier: 2 (Item Level 16)
+ Supports Skills which can inflict Exposure on targets, increasing the effect of that Exposure .
+ Detonate 
+ Considered Casting Tier: 2 (Item Level 16)
+ Supports Spell Skills that Hit and you cast yourself, boosting damage at the cost of Cast Speed.
+ Detonate 
+ Derange Tier: 4 (Item Level 45)
+ Supports Skills which you use yourself which can deal damage. Supported Skills gain an Energy Shield cost equal to their Mana cost, while also dealing more non- Ailment damage over time.
+ Detonate 
  Profanity Tier: 1
  Supports Skills you use yourself. Supported Skills consume a Corpse on use, dealing more Chaos damage if they do.
+ Detonate 
  Pervasive Profanity Tier: 5 (Item Level 55)
  Supports Skills you use yourself. Supported Skills consume a Corpse on use, dealing more Chaos damage if they do.
+ Detonate 
  Catharsis Disabled, does nothing.
+ Detonate 
+ Atziri's Call [DNT-UNUSED] Supports Spells you use yourself which Hit targets. On Critical Hit with Supported Spells , Trigger Atziri's Storm at the location of the nearest target.
+ Detonate 
  Reprieve Tier: 3 (Item Level 33)
  Supports Skills you use yourself, causing nearby targets to be briefly Slowed on Skill use.
+ Detonate 
+ Trickster's Shard Supports non-instant Spells you cast yourself. Supported Spells will Trigger Fragment Self, creating a Fractured Mimic which will cast that Spell if you get enough of them.
+ Detonate 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

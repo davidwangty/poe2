@@ -1,6 +1,6 @@
 # 活體解剖 / Vivisection
 
-> 來源 https://poe2db.tw/tw/Vivisection · 擷取 2026-12-15T08:36:55.012Z
+> 來源 https://poe2db.tw/tw/Vivisection · 擷取 2026-12-24T04:09:11.486Z
 
 **說明:** +5你可以在目標身上施加的最大穿刺數量
 

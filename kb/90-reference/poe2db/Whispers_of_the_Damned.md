@@ -1,8 +1,8 @@
 # 詛亡低語 / Whispers of the Damned
 
-> 來源 https://poe2db.tw/tw/Whispers_of_the_Damned · 擷取 2026-12-21T01:09:48.202Z
+> 來源 https://poe2db.tw/tw/Whispers_of_the_Damned · 擷取 2026-12-24T04:09:24.362Z
 
-**說明:** 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的混沌傷害，會使其他所有連結目標失去等同於部分該混沌傷害的生命。此外，亦會賦能你後續的攻擊，以造成額外混沌傷害。此效果不會打破潛行。
+**說明:** 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的混沌傷害，會使其他所有連結目標失去等同於部分該混沌傷害的生命。此外，亦會賦能你後續的攻擊或觸發 ，以造成額外混沌傷害。此效果不會打破潛行。
 
 **Description:** Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers subsequent Attacks you use or Trigger to deal extra Chaos damage. Does not break Stealth.
 
@@ -19,7 +19,7 @@ SkillGemWhispersOfTheDamned ">
  冷卻時間: 6.00 秒 
  使用時間: 0.80 秒 
  需求: 等級 (14 — 90) , (17 — 86) 敏捷 , (17 — 86) 智慧 
- 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的 混沌 傷害，會使其他所有連結目標 失去 等同於部分該 混沌 傷害的生命。此外，亦會 賦能 你後續的 攻擊 ，以造成額外 混沌 傷害。此效果不會打破 潛行 。
+ 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的 混沌 傷害，會使其他所有連結目標 失去 等同於部分該 混沌 傷害的生命。此外，亦會 賦能 你後續的 攻擊 或 觸發 ，以造成額外 混沌 傷害。此效果不會打破 潛行 。
  戰吼範圍為 6 公尺
  連結敵人們的命運，持續 (6.5 — 8) 秒
  連結目標承受的 混沌 傷害，會使其他連結目標失去等同於所承受傷害 25 %的生命
@@ -87,7 +87,7 @@ SkillGemWhispersOfTheDamned ">
  39 201 68 8.95 
  40 208 69 9 
  關鍵字
- Warcry , Chaos damage , 獲得相當 , Empower , 生命 , 潛行 
+ 觸發 , Warcry , Chaos damage , 獲得相當 , Empower , 生命 , 潛行 
  Id
  WhispersOfTheDamned
  BaseType 
@@ -103,8 +103,9 @@ SkillGemWhispersOfTheDamned ">
  Metadata/Items/Gems/SkillGemWhispersOfTheDamned
  ActiveSkillsCode
  whispers_of_the_damned
- Version history /1 
+ Version history /2 
  版本 Changes 
+ 1.0.0C * 「詛亡低語」現在可以強化所有攻擊，包括觸發的攻擊。
  1.0.0 - 全新技能： 詛亡低語 ：
  Supported By /48 
  效率 I 階級: 1
@@ -356,7 +357,7 @@ range, counting up to 50 Power
  39 201 68 8.95 
  40 208 69 9 
  Acronym
- Warcry , Chaos damage , Gain , Empower , Life , Stealth 
+ Trigger , Warcry , Chaos damage , Gain , Empower , Life , Stealth 
  Id
  WhispersOfTheDamned
  BaseType 

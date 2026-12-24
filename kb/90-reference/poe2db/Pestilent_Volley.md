@@ -1,6 +1,6 @@
 # 染疫齊射 / Pestilent Volley
 
-> 來源 https://poe2db.tw/tw/Pestilent_Volley · 擷取 2026-12-21T01:09:50.628Z
+> 來源 https://poe2db.tw/tw/Pestilent_Volley · 擷取 2026-12-24T04:06:03.966Z
 
 **說明:** 向後跳躍並投擲多把飛刀，飛刀會刺入目標或地形並在短暫延遲後引爆。嵌入中毒敵人的飛刀會在同一區域創造毒霧，將該敵人身上效果最強的中毒以壞死劇毒的形式擴散。若毒霧被引爆技能擊中則將會引爆，產生火焰爆炸。
 
@@ -97,8 +97,8 @@ SkillGemPestilentVolley ">
  Recommended Support Gems /5 
  階級 寶石 
  1 疾速攻擊 I , 瀆神 
- 2 癱瘓 , 易怒 I , 進逼地面 
- 3 混沌同調 , 審慎 , 毒蛇之霧 
+ 2 癱瘓 , 短引線 I , 進逼地面 
+ 3 混沌同調 , 毒蛇之霧 , 毒性殘留 
  4 疾速攻擊 II , 長引線 I , 打帶跑 
  5 混沌專精 , 長引線 II , 撤退 III 
  來自 /1
@@ -162,7 +162,7 @@ SkillGemPestilentVolley ">
  Version history /1 
  版本 Changes 
  1.0.0 - 全新技能： 染疫齊射 ：
- Supported By /271 
+ Supported By /272 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  染疫齊射 
@@ -360,10 +360,10 @@ SkillGemPestilentVolley ">
  染疫齊射 
  切割 輔助會 擊中 的 攻擊 技能。被輔助的技能 擊中 時也會造成 切割 ，使目標更容易受到 流血 效果。造成 流血 時便會移除目標的所有 切割 效果。
  染疫齊射 
- 易怒 I 階級: 2 (物品等級 16)
+ 短引線 I 階級: 2 (物品等級 16)
  輔助在經過一段時間後 引爆 的技能，縮短其 引爆 前的時間。
  染疫齊射 
- 易怒 II 階級: 4 (物品等級 45)
+ 短引線 II 階級: 4 (物品等級 45)
  輔助在經過一段時間後 引爆 的技能，大幅縮短其 引爆 前的時間，但使其傷害減少。
  染疫齊射 
  堅忍 I 階級: 3 (物品等級 33)
@@ -506,8 +506,8 @@ SkillGemPestilentVolley ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  染疫齊射 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  染疫齊射 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -689,6 +689,9 @@ SkillGemPestilentVolley ">
  毒蛇之霧 階級: 3 (物品等級 33)
  輔助會創造 毒霧 的技能，使氣雲中佈滿毒蛇，週期性地撕咬敵人並對其造成傷害與 緩速 。
  染疫齊射 
+ 毒性殘留 階級: 3 (物品等級 33)
+ 輔助能產生 毒 霧的技能，使其為你或你的 友方 所發射且穿過毒霧的 投射物 附上一層 中毒 塗層。帶有塗層的 投射物 在 擊中 時會造成 中毒 。
+ 染疫齊射 
  冰冷同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 冰冷 傷害，但造成更少 火焰 和 閃電 傷害。
  染疫齊射 
@@ -704,7 +707,7 @@ SkillGemPestilentVolley ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  染疫齊射 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  染疫齊射 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -766,11 +769,7 @@ SkillGemPestilentVolley ">
  輔助會造成 擊中 的任何技能，使其造成 點燃 的目標在死亡時有機率發生爆炸。
  染疫齊射 
  魔力閃焰 階級: 2 (物品等級 16)
- 輔助任何會 擊中 目標的技能，使其 暴擊 觸發魔力閃焰。魔力閃焰會消耗你的魔力並造成 火焰 傷害。
- 染疫齊射 
- 弱點感知 階級: 1
- 輔助任何會 擊中 的技能，使其會對滿血的目標施加 暴擊弱點 。
- 染
+ 輔助任何會 
 ```
 
 ## English
@@ -864,7 +863,7 @@ lodged in a Poisoned target
  Tier Gems 
  1 Rapid Attacks I , Profanity 
  2 Maim , Short Fuse I , Encroaching Ground 
- 3 Chaos Attunement , Deliberation , Cloud Of Vipers 
+ 3 Chaos Attunement , Cloud Of Vipers , Toxic Residue 
  4 Rapid Attacks II , Long Fuse I , Hit and Run 
  5 Chaos Mastery , Long Fuse II , Retreat III 
  From /1
@@ -928,7 +927,7 @@ lodged in a Poisoned target
  Version history /1 
  Version Changes 
  1.0.0 - New Skill: Pestilent Volley .
- Supported By /271 
+ Supported By /272 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Pestilent Volley 
@@ -1156,5 +1155,5 @@ lodged in a Poisoned target
  Pestilent Volley 
  Amanamu's Tithe Supports any Skill that Hits , granting an Abyssal Monster Modifier when it Culls a target.
  Pestilent Volley 
- Zerphi's Infamy Supports Attacks and Warcries you use yourself. Supported Skills gain a Glory requirement, and build Glory when you spend Life on Skills. Supported Skills deal more damage and have significantly
+ Zerphi's Infamy Supports Attacks and Warcries you use yourself. Supported Skills gain a Glory requirement, and build Glory when you spend Life on Skills. Supported Skills deal more damage and have significantl
 ```

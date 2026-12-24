@@ -1,8 +1,8 @@
 # 褻瀆詞綴 / Desecrated Modifiers
 
-> 來源 https://poe2db.tw/tw/Desecrated_Modifiers · 擷取 2026-12-23T20:12:01.686Z
+> 來源 https://poe2db.tw/tw/Desecrated_Modifiers · 擷取 2026-12-24T04:03:46.422Z
 
-**說明:** 褻瀆一件物品可為其增加一條未揭露的褻瀆詞綴。如果物品的詞綴已滿則會隨機取代其中一條詞綴。這些詞綴可以在靈魂深井揭露。褻瀆詞綴無法被破裂
+**說明:** 褻瀆一件物品可為其增加一條未揭露的褻瀆詞綴。如果物品的詞綴已滿則會隨機取代其中一條詞綴。這些詞綴可以在靈魂之井揭露。褻瀆詞綴無法被破裂
 
 具有褻瀆詞綴的物品無法再次被褻瀆。
 
@@ -15,7 +15,7 @@ Items with Desecrated Modifiers cannot be Desecrated again.
 ```text
 Abyssalify Ref /30 
  褻瀆詞綴 
-褻瀆一件物品可為其增加一條未揭露的褻瀆詞綴。如果物品的詞綴已滿則會隨機取代其中一條詞綴。這些詞綴可以在靈魂深井揭露。褻瀆詞綴無法 被破裂 
+褻瀆一件物品可為其增加一條未揭露的褻瀆詞綴。如果物品的詞綴已滿則會隨機取代其中一條詞綴。這些詞綴可以在靈魂之井揭露。褻瀆詞綴無法 被破裂 
 具有褻瀆詞綴的物品無法再次被褻瀆。
  長杖 
  未誕生的巫妖 貪婪長杖 
@@ -93,7 +93,10 @@ Abyssalify Ref /30
  邪惡軍備 
  需要封閉北側深淵裂傷 
  SubTree: Abyss 
- 深淵 怪物掉落的階級5 稀有 裝備 會擁有一條 褻瀆詞綴 
+ 升級一件由 深淵 怪物所掉落的階級5 稀有 裝備 
+ 新增一條 褻瀆詞綴 
+ 有 10 %機率添加2條 褻瀆詞綴 
+ 必定擁有最大數量的插槽
  深淵 
 深淵為一座通往地底深處的坑洞，其中有多道分支的裂縫。深淵附近生成的任何怪物會受其弱化。
 擊敗這些受弱化的怪物會導致裂縫關閉。
@@ -178,7 +181,7 @@ Abyssalify Ref /30
  深淵之 1 後綴 增加 (1 — 2) % 敏捷 能力 
  深淵之 1 後綴 增加 (1 — 2) % 智慧 能力 
  深淵之 1 後綴 增加 (1 — 2) % 力量 能力 
- Desecrated Mods /252 
+ Desecrated Mods /251 
  名稱 等級 Pre/Suf Description 
  阿姆那姆的 65 前綴 增加 (8 — 16) % 詛咒 幅度 amanamu 法術 詛咒 
  阿姆那姆的 65 前綴 若你 近期 消耗過一顆 耐力球 ，增加 (20 — 30) % 點燃 幅度 amanamu 異常狀態 
@@ -191,15 +194,15 @@ Abyssalify Ref /30
  阿姆那姆的 65 前綴 +1 全部 召喚物 技能等級 amanamu 召喚物 寶石 
  阿姆那姆的 65 前綴 增加 (12 — 20) % 奉獻 效果 amanamu 
  阿姆那姆的 65 前綴 來自已裝備身體護甲的 護甲值 增加 (35 — 50) % amanamu 護甲 
- 阿姆那姆的 65 前綴 被包圍 時，增加 (60 — 79) % 攻擊 傷害 傷害 攻擊 
- 阿姆那姆的 65 前綴 增加 (7 — 15) %你在 準備 時所使用技能的範圍效果 
+ 阿姆那姆的 65 前綴 被包圍 時，增加 (60 — 79) % 攻擊 傷害 amanamu 傷害 攻擊 
+ 阿姆那姆的 65 前綴 增加 (7 — 15) %你在 準備 時所使用技能的範圍效果 amanamu 
  阿姆那姆的 65 前綴 增加 (40 — 59) % 盟友 造成的傷害
 當你的 盟友 位於你的 存在範圍 內時，增加 (40 — 59) %傷害 amanamu 
  阿姆那姆的 65 前綴 攻擊 增加 (12 — 23) %範圍效果 amanamu 攻擊 
  阿姆那姆的 65 前綴 當你使用 護符時 ，有 (10 — 18) %機率不消耗充能 護符 amanamu 
  阿姆那姆的 65 前綴 每100點最大生命，附加 2 至 4 點 火焰 荊棘 傷害 amanamu 元素 火焰 
  阿姆那姆的 65 前綴 護符 每秒獲得 (0.1 — 0.2) 充能 護符 amanamu 
- 阿姆那姆的 65 前綴 增加 (20 — 30) % 穿刺 幅度 物理 
+ 阿姆那姆的 65 前綴 增加 (20 — 30) % 穿刺 幅度 amanamu 物理 
  阿姆那姆的 65 前綴 增加 (41 — 59) %對 完全破甲 敵人造成的傷害 amanamu 傷害 
  阿姆那姆的 65 前綴 以此 武器 造成的 擊中 會穿透 (15 — 25) %火焰抗性 amanamu 傷害 元素 火焰 攻擊 
  阿姆那姆的 65 前綴 增加 (86 — 99) %對 完全破甲 敵人造成的傷害 amanamu 傷害 
@@ -210,8 +213,8 @@ Abyssalify Ref /30
  阿姆那姆的 65 前綴 增加 (55 — 64) % 法術 傷害
 增加 (55 — 64) % 召喚物 造成的傷害 amanamu 法術 召喚物 
  阿姆那姆的 65 前綴 增加 (74 — 89) % 元素傷害 amanamu 傷害 元素 火焰 冰冷 閃電 
- 阿姆那姆的 65 前綴 增加 (15 — 25) % 穿刺 幅度 物理 
- 阿姆那姆的 65 前綴 (30 — 50) % 滿溢 機率 穿刺 可以被額外抽取一次 傷害 物理 
+ 阿姆那姆的 65 前綴 增加 (15 — 25) % 穿刺 幅度 amanamu 物理 
+ 阿姆那姆的 65 前綴 (30 — 50) % 滿溢 機率 穿刺 可以被額外抽取一次 amanamu 傷害 物理 
  阿姆那姆的 65 前綴 獲得 等同於傷害 (40 — 50) %的額外 混沌 傷害 amanamu 傷害 混沌 
  阿姆那姆的 65 前綴 +(35 — 50) 精魂 amanamu 
  阿姆那姆的 65 前綴 消耗生命的 法術 有 (71 — 81) %更多 法術 傷害 amanamu 
@@ -219,16 +222,16 @@ Abyssalify Ref /30
  阿姆那姆的 65 前綴 增加 (86 — 99) % 火焰 傷害
 增加 (14 — 23) % 點燃 幅度 amanamu 元素 火焰 異常狀態 
  阿姆那姆的 65 前綴 增加 (15 — 25) %全域 護甲 、 閃避 、和 能量護盾 amanamu 
- 阿姆那姆的 65 前綴 被包圍 時，增加 (86 — 99) % 攻擊 傷害 傷害 攻擊 
+ 阿姆那姆的 65 前綴 被包圍 時，增加 (86 — 99) % 攻擊 傷害 amanamu 傷害 攻擊 
  阿姆那姆的 65 前綴 若你 近期 造成 擊中 ，增加 (60 — 79) % 召喚物 造成的傷害 amanamu 傷害 召喚物 
- 阿姆那姆的 65 前綴 增加 (10 — 15) %你產生的 痕跡 效果 
- 阿姆那姆的 65 前綴 增加 (10 — 20) %你在 準備 時所使用技能的範圍效果 
+ 阿姆那姆的 65 前綴 增加 (10 — 15) %你產生的 痕跡 效果 amanamu 
+ 阿姆那姆的 65 前綴 增加 (10 — 20) %你在 準備 時所使用技能的範圍效果 amanamu 
  柯戈的 65 前綴 增加 (86 — 99) % 強化攻擊 造成的傷害 kurgal 傷害 攻擊 
  柯戈的 65 前綴 戰吼 賦能 額外 (1 — 2) 次 攻擊 kurgal 攻擊 
  柯戈的 65 前綴 +(1 — 2) 最大 元素灌注 數量 kurgal 元素 
  柯戈的 65 前綴 每100最大魔力增加 (4 — 5) % 法術 傷害 kurgal 魔力 傷害 法術 
- 柯戈的 65 前綴 引導 技能增加 (86 — 99) %傷害 傷害 
- 柯戈的 65 前綴 投擲陷阱的技能+ 1 冷卻使用次數 
+ 柯戈的 65 前綴 引導 技能增加 (86 — 99) %傷害 kurgal 傷害 
+ 柯戈的 65 前綴 投擲陷阱的技能+ 1 冷卻使用次數 kurgal 
  柯戈的 65 前綴 增加 (30 — 40) %從已裝備 箭袋 獲得的加成 kurgal 
  柯戈的 65 前綴 增加 (85 — 109) % 投射物 對距離2公尺內的敵人造成的擊中傷害 kurgal 傷害 
  柯戈的 65 前綴 如果你在過去8秒內以 投射物 攻擊 擊中 ，增加 (60 — 79) % 近戰 傷害 kurgal 
@@ -237,7 +240,7 @@ Abyssalify Ref /30
  柯戈的 65 前綴 祈願 法術 增加 (61 — 79) %造成的傷害 kurgal 法術 
  柯戈的 65 前綴 已祈求 的 法術 會造成 (17 — 25) %更多傷害 kurgal 
  柯戈的 65 前綴 法術 技能增加 (10 — 20) %範圍效果 kurgal 法術 
- 柯戈的 65 前綴 危險 增加 (10 — 20) %範圍效果 
+ 柯戈的 65 前綴 危險 增加 (10 — 20) %範圍效果 kurgal 
  柯戈的 65 前綴 增加 (86 — 99) % 冰冷 傷害
 增加 (14 — 23) % 冰凍 累積 kurgal 元素 冰冷 異常狀態 
  柯戈的 65 前綴 增加 (20 — 30) % 投射物 對距離超過6公尺的敵人造成的擊中傷害 kurgal 
@@ -252,12 +255,12 @@ Abyssalify Ref /30
  柯戈的 65 前綴 祈願 法術 增加 (75 — 89) %造成的傷害 kurgal 法術 
  柯戈的 65 前綴 增加 (110 — 154) % 物理 傷害
 減少 15 % 攻擊 速度 kurgal 物理 攻擊 速度 
- 柯戈的 65 前綴 增加 (60 — 79) % 幽影 所造成的傷害 傷害 
+ 柯戈的 65 前綴 增加 (60 — 79) % 幽影 所造成的傷害 kurgal 傷害 
  柯戈的 65 前綴 投射物 有 (25 — 35) %機率從地形額外 連鎖 一次 kurgal 
- 柯戈的 65 前綴 增加 (20 — 30) % 幽影 最大生命 生命 
- 柯戈的 65 前綴 若你的 存在範圍 內至少有5把 埋藏之刃 ，增加 (60 — 79) %傷害 傷害 
- 柯戈的 65 前綴 若你的 存在範圍 內至少有5把 埋藏之刃 ，增加 (86 — 99) %傷害 傷害 
- 柯戈的 65 前綴 引導 技能增加 (60 — 79) %傷害 傷害 
+ 柯戈的 65 前綴 增加 (20 — 30) % 幽影 最大生命 kurgal 生命 
+ 柯戈的 65 前綴 若你的 存在範圍 內至少有5把 埋藏之刃 ，增加 (60 — 79) %傷害 kurgal 傷害 
+ 柯戈的 65 前綴 若你的 存在範圍 內至少有5把 埋藏之刃 ，增加 (86 — 99) %傷害 kurgal 傷害 
+ 柯戈的 65 前綴 引導 技能增加 (60 — 79) %傷害 kurgal 傷害 
  烏拉曼的 65 前綴 當你有一個 圖騰 ，增加 (86 — 99) %傷害 ulaman 傷害 
  烏拉曼的 65 前綴 當你有一個 圖騰 ，增加 (41 — 59) %傷害 ulaman 傷害 
  烏拉曼的 65 前綴 來自已裝備身體護甲的 閃避 值增加 (35 — 50) % ulaman 閃避 
@@ -267,35 +270,34 @@ Abyssalify Ref /30
  烏拉曼的 65 前綴 以此 武器 造成的 擊中 會穿透 (15 — 25) %閃電抗性 ulaman 傷害 元素 閃電 攻擊 
  烏拉曼的 65 前綴 +1 個已召喚使用 近戰攻擊 的 圖騰 上限 ulaman 
  烏拉曼的 65 前綴 技能有 (20 — 30) %機率在使用後保持40%的 榮耀 ulaman 
- 烏拉曼的 65 前綴 增加 (40 — 64) %你所施加之 傷害型異常狀態 的 幅度 異常狀態 
+ 烏拉曼的 65 前綴 增加 (40 — 64) %你所施加之 傷害型異常狀態 的 幅度 ulaman 異常狀態 
  烏拉曼的 65 前綴 增加 (74 — 89) %持續傷害 ulaman 傷害 
- 烏拉曼的 65 前綴 陷阱 有 (15 — 25) % 滿溢機率 會於觸發後 再次武裝 
- 烏拉曼的 65 前綴 匕首 技能有 (15 — 25) %機率使發射的 投射物 數量加倍 
+ 烏拉曼的 65 前綴 陷阱 有 (15 — 25) % 滿溢機率 會於觸發後 再次武裝 ulaman 
+ 烏拉曼的 65 前綴 匕首 技能有 (15 — 25) %機率使發射的 投射物 數量加倍 ulaman 
  烏拉曼的 65 前綴 增加 (86 — 99) % 閃電 傷害
 增加 (14 — 23) %你所施加之 感電 的 幅度 ulaman 元素 閃電 異常狀態 
  烏拉曼的 65 前綴 每100最大生命增加 (4 — 5) % 法術 傷害 ulaman 生命 傷害 法術 
- 烏拉曼的 65 前綴 增加 (40 — 64) %你所施加之 傷害型異常狀態 的 幅度 ulaman 異常狀態 
  烏拉曼的 65 前綴 當你使用 藥劑 時，有 (10 — 18) %機率不消耗充能 ulaman 
- 烏拉曼的 65 前綴 增加 (60 — 79) % 伏擊 技能的傷害 傷害 
+ 烏拉曼的 65 前綴 增加 (60 — 79) % 伏擊 技能的傷害 ulaman 傷害 
  烏拉曼的 65 前綴 獲得 等同於傷害 (21 — 25) %的額外 物理 傷害 ulaman 傷害 物理 
  烏拉曼的 65 前綴 生命 藥劑 每秒獲得 (0.1 — 0.2) 充能 ulaman 
  烏拉曼的 65 前綴 裝備 近戰 武器時有 (20 — 25) %更多 法術 傷害 ulaman 
  烏拉曼的 65 前綴 使用 近戰 武器時，增加 (61 — 79) % 法術 傷害 ulaman 法術 
  烏拉曼的 65 前綴 +1 個已召喚施放 法術的 圖騰 上限 ulaman 法術 
  烏拉曼的 65 前綴 投射物 速度增減也會套用於 弓 的傷害 ulaman 
- 烏拉曼的 65 前綴 增加 (30 — 42) %你所施加之 傷害型異常狀態 的 幅度 異常狀態 
+ 烏拉曼的 65 前綴 增加 (30 — 42) %你所施加之 傷害型異常狀態 的 幅度 ulaman 異常狀態 
  烏拉曼的 65 前綴 增加 (60 — 79) % 投射物 對距離超過6公尺的敵人造成的擊中傷害 ulaman 
  烏拉曼的 65 前綴 貧血 時增加 (15 — 25) % 攻擊 傷害 ulaman 傷害 攻擊 
- 烏拉曼的 65 前綴 若你 近期 從 準備姿態 下使用過技能，增加 (60 — 79) %傷害 傷害 攻擊 
- 烏拉曼的 65 前綴 若你 近期 從 準備姿態 下使用過技能，增加 (86 — 99) %傷害 傷害 攻擊 
+ 烏拉曼的 65 前綴 若你 近期 從 準備姿態 下使用過技能，增加 (60 — 79) %傷害 ulaman 傷害 攻擊 
+ 烏拉曼的 65 前綴 若你 近期 從 準備姿態 下使用過技能，增加 (86 — 99) %傷害 ulaman 傷害 攻擊 
  烏拉曼的 65 前綴 在任何生命 藥劑 效果期間，增加 (20 — 30) %生命回復率 ulaman 
- 阿姆那姆之 65 後綴 +(3 — 5) 你可以在目標身上施加的最大 穿刺 數量 傷害 物理 
+ 阿姆那姆之 65 後綴 +(3 — 5) 你可以在目標身上施加的最大 穿刺 數量 amanamu 傷害 物理 
  阿姆那姆之 65 後綴 技能增加 (4 — 8) % 精魂 保留 效用 amanamu 
  阿姆那姆之 65 後綴 技能增加 (6 — 12) % 精魂 保留 效用 amanamu 
- 阿姆那姆之 65 後綴 增加 (10 — 20) % 被包圍 的範圍效果 
- 阿姆那姆之 65 後綴 +(20 — 30) 你可以在目標身上施加的最大 穿刺 數量 
+ 阿姆那姆之 65 後綴 增加 (10 — 20) % 被包圍 的範圍效果 amanamu 
+ 阿姆那姆之 65 後綴 +(20 — 30) 你可以在目標身上施加的最大 穿刺 數量 amanamu 
  阿姆那姆之 65 後綴 減少 (20 — 12) %你身上的 減益效果 緩速 程度 amanamu 
- 阿姆那姆之 65 後綴 從 準備姿態 下使用的 劍 技能有 (12 — 15) %機率會被 迴響 攻擊 
+ 阿姆那姆之 65 後綴 從 準備姿態 下使用的 劍 技能有 (12 — 15) %機率會被 迴響 amanamu 攻擊 
  阿姆那姆之 65 後綴 你的 沉重暈眩 累積消退速度加快 (30 — 40) % amanamu 
  阿姆那姆之 65 後綴 由你自身使用的 錘 重擊 技能有 (20 — 27) % 滿溢 機率造成 餘震 amanamu 攻擊 
  阿姆那姆之 65 後綴 法術 技能增加 (8 — 16) %範圍效果 amanamu 法術 
@@ -305,7 +307,7 @@ Abyssalify Ref /30
  阿姆那姆之 65 後綴 減少 (35 — 25) %你身上的 詛咒 效果 amanamu 法術 詛咒 
  阿姆那姆之 65 後綴 承受的 (10 — 20) %傷害 補償 為生命 amanamu 生命 
  阿姆那姆之 65 後綴 創造裂縫的技能有 (25 — 31) %機率創造額外一道裂縫 amanamu 攻擊 
- 阿姆那姆之 65 後綴 破壞的護甲值 等同於造成的 (4 — 7) % 物理傷害 amanamu 傷害 物理 
+ 阿姆那姆之 65 後綴 破壞 等同於 (4 — 7) %造成 物理傷害 的護甲值 amanamu 傷害 物理 
  阿姆那姆之 65 後綴 增加 (12 — 18) % 攻擊 速度
 增加 (12 — 18) % 盟友 的 攻擊 速度 amanamu 
  阿姆那姆之 65 後綴 +(9 — 15) 點 力量 與 智慧 amanamu 能力 
@@ -314,10 +316,10 @@ Abyssalify Ref /30
  阿姆那姆之 65 後綴 有 +(40 — 60) % 滿溢 機率 穿透 一個目標 amanamu 
  阿姆那姆之 65 後綴 +(2 — 4) %荊棘的 暴擊 率 amanamu 傷害 暴擊 
  阿姆那姆之 65 後綴 閃避翻滾距離 +(0.1 — 0.2) 公尺 amanamu 
- 阿姆那姆之 65 後綴 破壞的護甲值 等同於造成的 (2 — 4) % 物理傷害 amanamu 傷害 物理 
+ 阿姆那姆之 65 後綴 破壞 等同於 (2 — 4) %造成 物理傷害 的護甲值 amanamu 傷害 物理 
  阿姆那姆之 65 後綴 創造裂縫的技能有 (15 — 25) %機率創造額外一道裂縫 amanamu 攻擊 
  阿姆那姆之 65 後綴 由你自身使用的 錘 重擊 技能有 (14 — 20) % 滿溢 機率造成 餘震 amanamu 攻擊 
- 阿姆那姆之 65 後綴 光環 技能增加 (8 — 16) % 幅度 amanamu 
+ 阿姆那姆之 65 後綴 光環 技能增加 (8 — 16) % 幅度 amanamu 光環 
  阿姆那姆之 65 後綴 增加 (8 — 12) %技能效果持續時間 amanamu 
  阿姆那姆之 65 後綴 痕跡 可從 (20 — 30) %更遠距離撿拾 amanamu 
  阿姆那姆之 65 後綴 擊中 時有 (10 — 20) %機率造成 目眩 amanamu 
@@ -328,10 +330,10 @@ Abyssalify Ref /30
  阿姆那姆之 65 後綴 擊中 時有 (25 — 40) %機率額外累積一個 連擊 amanamu 
  阿姆那姆之 65 後綴 擲彈 有 (15 — 25) %機率啟動第二次 amanamu 
  阿姆那姆之 65 後綴 詛咒 啟動速度加快 (20 — 10) % amanamu 法術 詛咒 
- 阿姆那姆之 65 後綴 從 準備姿態 下使用的 劍 技能有 (12 — 20) %機率會被 迴響 攻擊 
+ 阿姆那姆之 65 後綴 從 準備姿態 下使用的 劍 技能有 (12 — 20) %機率會被 迴響 amanamu 攻擊 
  阿姆那姆之 65 後綴 減少 (15 — 10) %裝備與技能寶石的 能力值 需求 amanamu 
  阿姆那姆之 65 後綴 盾牌 技能會於 沉重暈眩 目標時完全 破壞其護甲 amanamu 
- 阿姆那姆之 65 後綴 有 (10 — 20) %機率額外創造一道 痕跡 
+ 阿姆那姆之 65 後綴 有 (10 — 20) %機率額外創造一道 痕跡 amanamu 
  阿姆那姆之 65 後綴 +1 全部 召喚物 技能等級 amanamu 召喚物 寶石 
  阿姆那姆之 65 後綴 減少 (20 — 30) %你身上的 點燃 持續時間 amanamu 元素 火焰 異常狀態 
  阿姆那姆之 65 後綴 增加 (12 — 20) % 詛咒 範圍效果 amanamu 法術 詛咒 
@@ -341,28 +343,28 @@ Abyssalify Ref /30
  阿姆那姆之 65 後綴 增加 (10 — 20) %生成的 榮耀 amanamu 
  阿姆那姆之 65 後綴 增加 (25 — 35) % 存在範圍 的範圍效果 amanamu 光環 
  阿姆那姆之 65 後綴 +1 %最大全部抗性 amanamu 抗性 
- 阿姆那姆之 65 後綴 伏擊 技能增加 (25 — 35) % 禁錮 累積 異常狀態 
- 阿姆那姆之 65 後綴 增加 (15 — 25) % 被包圍 的範圍效果 
+ 阿姆那姆之 65 後綴 伏擊 技能增加 (25 — 35) % 禁錮 累積 amanamu 異常狀態 
+ 阿姆那姆之 65 後綴 增加 (15 — 25) % 被包圍 的範圍效果 amanamu 
  柯戈之 65 後綴 對 帶有印記 的敵人增加 (39 — 51) % 暴擊 率 kurgal 暴擊 
  柯戈之 65 後綴 你的 十字弓 有 (15 — 20) %機率立即裝填 kurgal 
  柯戈之 65 後綴 增加 (17 — 25) %裝填速度 kurgal 攻擊 速度 
  柯戈之 65 後綴 增加 (25 — 34) % 投射物 對距離超過6公尺的敵人 暴擊 機率 kurgal 
  柯戈之 65 後綴 當你消耗至少10 連擊 時，恢復 (4 — 6) %最大魔力 kurgal 魔力 
- 柯戈之 65 後綴 增加 (20 — 30) % 幽影 持續時間 
+ 柯戈之 65 後綴 增加 (20 — 30) % 幽影 持續時間 kurgal 
  柯戈之 65 後綴 增加 (17 — 25) % 戰吼 冷卻時間恢復率 kurgal 
- 柯戈之 65 後綴 增加 (20 — 30) % 危險 的 禁錮 累積 異常狀態 
- 柯戈之 65 後綴 +1 幽影 上限 
+ 柯戈之 65 後綴 增加 (20 — 30) % 危險 的 禁錮 累積 kurgal 異常狀態 
+ 柯戈之 65 後綴 +1 幽影 上限 kurgal 
  柯戈之 65 後綴 增加 (25 — 34) % 禁錮 累積 kurgal 
  柯戈之 65 後綴 增加 (25 — 31) % 戰吼 冷卻時間恢復率 kurgal 
  柯戈之 65 後綴 若你 近期 有閃避翻滾，增加 (8 — 12) %魔力消耗 效用 kurgal 魔力 
  柯戈之 65 後綴 若你 近期 格擋 過，增加 (40 — 50) % 能量護盾充能率 kurgal 能量護盾 
  柯戈之 65 後綴 你 格擋 時獲得 (6 — 12) 魔力 kurgal 魔力 
  柯戈之 65 後綴 生命值所受的 (10 — 20) %傷害由魔力扣除 kurgal 生命 魔力 
- 柯戈之 65 後綴 增加 (7 — 15) % 引導 技能的魔力消耗 效用 魔力 
+ 柯戈之 65 後綴 增加 (7 — 15) % 引導 技能的魔力消耗 效用 kurgal 魔力 
  柯戈之 65 後綴 +(23 — 31) %的 護甲值 也會套用至 混沌傷害 kurgal 
  柯戈之 65 後綴 承受 元素傷害 的 (10 — 20) % 補償 為 能量護盾 kurgal 
  柯戈之 65 後綴 承受的 (10 — 20) %傷害 補償 為魔力 kurgal 生命 魔力 
- 柯戈之 65 後綴 +(1 — 3) 埋藏之刃 的 上限 
+ 柯戈之 65 後綴 +(1 — 3) 埋藏之刃 的 上限 kurgal 
  柯戈之 65 後綴 增加 (30 — 40) %魔力回復率 kurgal 魔力 
  柯戈之 65 後綴 處於靜止狀態時，增加 (40 — 50) %魔力回復率 kurgal 魔力 
  柯戈之 65 後綴 增加 (8 — 15) % 攻擊 消耗 效用 kurgal 攻擊 
@@ -370,8 +372,8 @@ Abyssalify Ref /30
  柯戈之 65 後綴 滿血時增加 (8 — 15) %施法速度 kurgal 法術 速度 
  柯戈之 65 後綴 當你 暴擊 時，有 (10 — 15) %機率獲得 秘能波動 kurgal 暴擊 
  柯戈之 65 後綴 增加 (20 — 30) %你身上的 秘能波動 效果 kurgal 魔力 法術 
- 柯戈之 65 後綴 增加 (10 — 20) % 引導 技能的魔力消耗 效用 魔力 
- 柯戈之 65 後綴 +(2 — 4) 埋藏之刃 的 上限 
+ 柯戈之 65 後綴 增加 (10 — 20) % 引導 技能的魔力消耗 效用 kurgal 魔力 
+ 柯戈之 65 後綴 +(2 — 4) 埋藏之刃 的 上限 kurgal 
  柯戈之 65 後綴 增加 (6 — 10) %魔力消耗 效用 kurgal 魔力 
  柯戈之 65 後綴 +(9 — 15) 點 敏捷 與 智慧 kurgal 能力 
  柯戈之 65 後綴 +(13 — 17) %冰冷和混沌抗性 kurgal 元素 冰冷 混沌 抗性 
@@ -387,17 +389,17 @@ Abyssalify Ref /30
  柯戈之 65 後綴 擊殺時恢復 (2 — 3) %魔力 kurgal 魔力 
  柯戈之 65 後綴 增加 (8 — 12) % 冷卻時間恢復率 kurgal 
  柯戈之 65 後綴 增加 (10 — 15) % 曝曬 效果 kurgal 元素 火焰 冰冷 閃電 
- 柯戈之 65 後綴 增加 (15 — 25) %投擲 陷阱 的 冷卻時間恢復率 
+ 柯戈之 65 後綴 增加 (15 — 25) %投擲 陷阱 的 冷卻時間恢復率 kurgal 
  柯戈之 65 後綴 增加 (18 — 26) % 投射物 對距離超過6公尺的敵人 暴擊 機率 kurgal 
  柯戈之 65 後綴 拾取 元素灌注 時，有 (15 — 25) %機率獲得額外一個同類型的 元素灌注 kurgal 
- 烏拉曼之 65 後綴 +1 陷阱 上限 
+ 烏拉曼之 65 後綴 +1 陷阱 上限 ulaman 
  烏拉曼之 65 後綴 +(13 — 17) %閃電和混沌抗性 ulaman 元素 閃電 混沌 抗性 
- 烏拉曼之 65 後綴 伏擊 技能增加 (30 — 40) % 暴擊 率 暴擊 
- 烏拉曼之 65 後綴 減少 (22 — 14) %在 準備姿態 下移動的移動速度懲罰 速度 
- 烏拉曼之 65 後綴 減少 (30 — 20) %在 準備姿態 下移動的移動速度懲罰 速度 
- 烏拉曼之 65 後綴 增加 (20 — 30) %敵人身上的 傷害型異常狀態 持續時間 異常狀態 
+ 烏拉曼之 65 後綴 伏擊 技能增加 (30 — 40) % 暴擊 率 ulaman 暴擊 
+ 烏拉曼之 65 後綴 減少 (22 — 14) %在 準備姿態 下移動的移動速度懲罰 ulaman 速度 
+ 烏拉曼之 65 後綴 減少 (30 — 20) %在 準備姿態 下移動的移動速度懲罰 ulaman 速度 
+ 烏拉曼之 65 後綴 增加 (20 — 30) %敵人身上的 傷害型異常狀態 持續時間 ulaman 異常狀態 
  烏拉曼之 65 後綴 移動時增加 (40 — 50) %的生命回復率 ulaman 生命 
- 烏拉曼之 65 後綴 增加 (12 — 22) %敵人身上的 傷害型異常狀態 持續時間 異常狀態 
+ 烏拉曼之 65 後綴 增加 (12 — 22) %敵人身上的 傷害型異常狀態 持續時間 ulaman 異常狀態 
  烏拉曼之 65 後綴 無法對你造成 腐化之血 ulaman 物理 異常狀態 
  烏拉曼之 65 後綴 (10 — 20) % 法術 魔力消耗 轉換 為生命消耗 ulaman 生命 法術 
  烏拉曼之 65 後綴 格擋 時，承受的 (30 — 40) % 物理 傷害轉換為 閃電 
@@ -422,7 +424,7 @@ Abyssalify Ref /30
  烏拉曼之 65 後綴 增加 (4 — 8) %被你施加 印記 的敵人受到的傷害 ulaman 
  烏拉曼之 65 後綴 +(9 — 15) 點 力量 與 敏捷 ulaman 能力 
  烏拉曼之 65 後綴 增加 (4 — 7) %你施加阻礙的敵人承受的 物理 傷害 ulaman 
- 烏拉曼之 65 後綴 持有 匕首 時， 近戰 打擊 範圍 +(0.1 — 0.3) 公尺 攻擊 
+ 烏拉曼之 65 後綴 持有 匕首 時， 近戰 打擊 範圍 +(0.1 — 0.3) 公尺 ulaman 攻擊 
  烏拉曼之 65 後綴 近戰 擊中 時，獲得 (3 — 6) 層 盛怒 kurgal 攻擊 
  烏拉曼之 65 後綴 增加 (8 — 13) % 攻擊 速度
 當你的 盟友 位於你的 存在範圍 內時，增加 (8 — 13) % 攻擊 速度 ulaman 
@@ -433,12 +435,12 @@ Abyssalify Ref /30
  烏拉曼之 65 後綴 增加 (25 — 31) % 圖騰 設置速度 ulaman 速度 
  烏拉曼之 65 後綴 增加 (17 — 25) % 圖騰 設置速度 ulaman 速度 
  烏拉曼之 65 後綴 (15 — 20) %技能魔力消耗 轉換 為生命消耗 ulaman 生命 
- 烏拉曼之 65 後綴 +(4 — 8) 最大 黑暗 
+ 烏拉曼之 65 後綴 +(4 — 8) 最大 黑暗 ulaman 
  烏拉曼之 65 後綴 法術 暴擊 時， 破壞 等同於 (11 — 18) %造成的 物理 傷害的 護甲 ulaman 法術 暴擊 
  烏拉曼之 65 後綴 增加 (31 — 39) % 護甲值 破壞 ulaman 
  烏拉曼之 65 後綴 法術 技能有 (25 — 35) %機率發射額外2個 投射物 ulaman 法術 
  烏拉曼之 65 後綴 貧血狀態 時增加 (30 — 40) %施法速度 ulaman 法術 速度 
- 烏拉曼之 65 後綴 全部技能寶石等級 +1 ulaman 寶石 
+ 烏拉曼之 65 後綴 全部技能等級 +1 ulaman 寶石 
  烏拉曼之 65 後綴 捷光環 技能增加 (10 — 20) % 保留 效用 ulaman 
  烏拉曼之 65 後綴 擊殺時恢復 (2 — 3) %生命 ulaman 生命 
  烏拉曼之 65 後綴 增加 (3 — 6) % 技能速度 ulaman 速度 
@@ -518,24 +520,7 @@ Abyssalify Ref /30
  揭露的褻瀆詞綴可能包含基礎詞綴。除非使用預兆來保證特定人名詞綴。
  胸甲、手套、靴子與頭盔不具備前綴褻瀆詞綴。
  權杖不具備專屬褻瀆詞綴。
- 珠寶專屬詞綴僅會出現在普通珠寶上，不適用於永恆珠寶。
- 巫妖專屬的預兆僅適用於武器與飾品。 source 
- Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
- Sites
- poedb.tw 
- tlidb.com 
- poe2db.tw 
- paldb.cc 
- News
- GGG Tracker 
- Concurrent Players 
- About Site
- Privacy 
- Patreon 
- Community
- 編年史 Discord 
- /u/chuanhsing 
- Copyright &copy; 2014-2026 流亡2編年
+
 ```
 
 ## English
@@ -621,7 +606,10 @@ chance for otherworldly modifiers
  Armaments of Evil 
  Requires closing the Northern Abyssal Wounds 
  SubTree: Abyss 
- Tier 5 Rare Equipment dropped by Abyssal monsters have a Desecrated Modifier 
+ Upgrade Tier 5 Rare Equipment dropped by Abyssal monsters
+ Add a Desecrated Modifier 
+ 10 % chance to add 2 Desecrated Modifiers 
+ Guarantee maximum Sockets
  Abyss 
 An Abyss is a pit which leads deep underground with multiple fissures branching from it. Any monsters spawned near an Abyss will be weakened by it.
 Defeating these weakened monsters will cause the fissures to close.
@@ -706,7 +694,7 @@ Damage Penetrates (4 — 7) % Fire Resistance Damage Elemental Fire
  of the Abyss 1 Suffix (1 — 2) % increased Dexterity Attribute 
  of the Abyss 1 Suffix (1 — 2) % increased Intelligence Attribute 
  of the Abyss 1 Suffix (1 — 2) % increased Strength Attribute 
- Desecrated Mods /252 
+ Desecrated Mods /251 
  Name Level Pre/Suf Description 
  Amanamu's 65 Prefix (8 — 16) % increased Curse Magnitudes amanamu Caster Curse 
  Amanamu's 65 Prefix (20 — 30) % increased Magnitude of Ignite if you've consumed an Endurance Charge Recently amanamu Ailment 
@@ -719,15 +707,15 @@ Damage Penetrates (4 — 7) % Fire Resistance Damage Elemental Fire
  Amanamu's 65 Prefix +1 to Level of all Minion Skills amanamu Minion Gem 
  Amanamu's 65 Prefix Offering Skills have (12 — 20) % increased Buff effect amanamu 
  Amanamu's 65 Prefix (35 — 50) % increased Armour from Equipped Body Armour amanamu Armour 
- Amanamu's 65 Prefix (60 — 79) % increased Attack Damage while Surrounded Damage Attack 
- Amanamu's 65 Prefix Skills used while Readied have (7 — 15) % increased Area of Effect 
+ Amanamu's 65 Prefix (60 — 79) % increased Attack Damage while Surrounded amanamu Damage Attack 
+ Amanamu's 65 Prefix Skills used while Readied have (7 — 15) % increased Area of Effect amanamu 
  Amanamu's 65 Prefix Companions deal (40 — 59) % increased Damage
  (40 — 59) % increased Damage while your Companion is in your Presence amanamu 
  Amanamu's 65 Prefix (12 — 23) % increased Area of Effect for Attacks amanamu Attack 
  Amanamu's 65 Prefix (10 — 18) % chance for Charms you use to not consume Charges Charm amanamu 
  Amanamu's 65 Prefix 2 to 4 Fire Thorns damage per 100 maximum Life amanamu Elemental Fire 
  Amanamu's 65 Prefix Charms gain (0.1 — 0.2) charges per Second Charm amanamu 
- Amanamu's 65 Prefix (20 — 30) % increased Impale Magnitude Physical 
+ Amanamu's 65 Prefix (20 — 30) % increased Impale Magnitude amanamu Physical 
  Amanamu's 65 Prefix (41 — 59) % increased Damage against Enemies with Fully Broken Armour amanamu Damage 
  Amanamu's 65 Prefix Hits with this Weapon Penetrate (15 — 25) % Fire Resistance amanamu Damage Elemental Fire Attack 
  Amanamu's 65 Prefix (86 — 99) % increased Damage against Enemies with Fully Broken Armour amanamu Damage 
@@ -738,8 +726,8 @@ Damage Penetrates (4 — 7) % Fire Resistance Damage Elemental Fire
  Amanamu's 65 Prefix (55 — 64) % increased Spell Damage
  Minions deal (55 — 64) % increased Damage amanamu Caster Minion 
  Amanamu's 65 Prefix (74 — 89) % increased Elemental Damage amanamu Damage Elemental Fire Cold Lightning 
- Amanamu's 65 Prefix (15 — 25) % increased Impale Magnitude Physical 
- Amanamu's 65 Prefix (30 — 50) % Surpassing chance to extract an additional Impale Damage Physical 
+ Amanamu's 65 Prefix (15 — 25) % increased Impale Magnitude amanamu Physical 
+ Amanamu's 65 Prefix (30 — 50) % Surpassing chance to extract an additional Impale amanamu Damage Physical 
  Amanamu's 65 Prefix Gain (40 — 50) % of Damage as Extra Chaos Damage amanamu Damage Chaos 
  Amanamu's 65 Prefix +(35 — 50) to Spirit amanamu 
  Amanamu's 65 Prefix (71 — 81) % more Spell Damage with Spells that cost Life amanamu 
@@ -747,16 +735,16 @@ Damage Penetrates (4 — 7) % Fire Resistance Damage Elemental Fire
  Amanamu's 65 Prefix (86 — 99) % increased Fire Damage
  (14 — 23) % increased Ignite Magnitude amanamu Elemental Fire Ailment 
  Amanamu's 65 Prefix (15 — 25) % increased Global Armour , Evasion and Energy Shield amanamu 
- Amanamu's 65 Prefix (86 — 99) % increased Attack Damage while Surrounded Damage Attack 
+ Amanamu's 65 Prefix (86 — 99) % increased Attack Damage while Surrounded amanamu Damage Attack 
  Amanamu's 65 Prefix Minions deal (60 — 79) % increased Damage if you've Hit Recently amanamu Damage Minion 
- Amanamu's 65 Prefix Remnants you create have (10 — 15) % increased effect 
- Amanamu's 65 Prefix Skills used while Readied have (10 — 20) % increased Area of Effect 
+ Amanamu's 65 Prefix Remnants you create have (10 — 15) % increased effect amanamu 
+ Amanamu's 65 Prefix Skills used while Readied have (10 — 20) % increased Area of Effect amanamu 
  Kurgal's 65 Prefix Empowered Attacks deal (86 — 99) % increased Damage kurgal Damage Attack 
  Kurgal's 65 Prefix Warcries Empower (1 — 2) additional Attacks kurgal Attack 
  Kurgal's 65 Prefix +(1 — 2) to maximum number of Elemental Infusions kurgal Elemental 
  Kurgal's 65 Prefix (4 — 5) % increased Spell Damage per 100 maximum Mana kurgal Mana Damage Caster 
- Kurgal's 65 Prefix Channelling Skills deal (86 — 99) % increased Damage Damage 
- Kurgal's 65 Prefix Skills which Throw Traps have + 1 Cooldown Uses 
+ Kurgal's 65 Prefix Channelling Skills deal (86 — 99) % increased Damage kurgal Damage 
+ Kurgal's 65 Prefix Skills which Throw Traps have + 1 Cooldown uses kurgal 
  Kurgal's 65 Prefix (30 — 40) % increased bonuses gained from Equipped Quiver kurgal 
  Kurgal's 65 Prefix Projectiles deal (85 — 109) % increased Damage with Hits against Enemies within 2m kurgal Damage 
  Kurgal's 65 Prefix (60 — 79) % increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds kurgal 
@@ -765,7 +753,7 @@ Damage Penetrates (4 — 7) % Fire Resistance Damage Elemental Fire
  Kurgal's 65 Prefix Invocated Spells deal (61 — 79) % increased Damage kurgal Caster 
  Kurgal's 65 Prefix Invocated Spells deal (17 — 25) % more Damage kurgal 
  Kurgal's 65 Prefix Spell Skills have (10 — 20) % increased Area of Effect kurgal Caster 
- Kurgal's 65 Prefix (10 — 20) % increased Hazard Area of Effect 
+ Kurgal's 65 Prefix (10 — 20) % increased Hazard Area of Effect kurgal 
  Kurgal's 65 Prefix (86 — 99) % increased Cold Damage
  (14 — 23) % increased Freeze Buildup kurgal Elemental Cold Ailment 
  Kurgal's 65 Prefix Projectiles deal (20 — 30) % increased Damage with Hits against Enemies further than 6m kurgal 
@@ -780,12 +768,12 @@ Damage Penetrates (4 — 7) % Fire Resistance Damage Elemental Fire
  Kurgal's 65 Prefix Invocated Spells deal (75 — 89) % increased Damage kurgal Caster 
  Kurgal's 65 Prefix (110 — 154) % increased Physical Damage
  15 % reduced Attack Speed kurgal Physical Attack Speed 
- Kurgal's 65 Prefix (60 — 79) % increased damage with Shades Damage 
+ Kurgal's 65 Prefix (60 — 79) % increased damage with Shades kurgal Damage 
  Kurgal's 65 Prefix Projectiles have (25 — 35) % chance to Chain an additional time from terrain kurgal 
- Kurgal's 65 Prefix Shades have (20 — 30) % increased maximum Life Life 
- Kurgal's 65 Prefix (60 — 79) % increased Damage while at least 5 Buried Blades are in your Presence Damage 
- Kurgal's 65 Prefix (86 — 99) % increased Damage while at least 5 Buried Blades are in your Presence Damage 
- Kurgal's 65 Prefix Channelling Skills deal (60 — 79) % increased Damage Damage 
+ Kurgal's 65 Prefix Shades have (20 — 30) % increased maximum Life kurgal Life 
+ Kurgal's 65 Prefix (60 — 79) % increased Damage while at least 5 Buried Blades are in your Presence kurgal Damage 
+ Kurgal's 65 Prefix (86 — 99) % increased Damage while at least 5 Buried Blades are in your Presence kurgal Damage 
+ Kurgal's 65 Prefix Channelling Skills deal (60 — 79) % increased Damage kurgal Damage 
  Ulaman's 65 Prefix (86 — 99) % increased Damage while you have a Totem ulaman Damage 
  Ulaman's 65 Prefix (41 — 59) % increased Damage while you have a Totem ulaman Damage 
  Ulaman's 65 Prefix (35 — 50) % increased Evasion Rating from Equipped Body Armour ulaman Evasion 
@@ -795,35 +783,32 @@ Damage Penetrates (4 — 7) % Fire Resistance Damage Elemental Fire
  Ulaman's 65 Prefix Hits with this Weapon Penetrate (15 — 25) % Lightning Resistance ulaman Damage Elemental Lightning Attack 
  Ulaman's 65 Prefix +1 to maximum number of Summoned Totems which use Melee Attacks ulaman 
  Ulaman's 65 Prefix (20 — 30) % chance for Skills to retain 40% of Glory on use ulaman 
- Ulaman's 65 Prefix (40 — 64) % increased Magnitude of Damaging Ailments you inflict Ailment 
+ Ulaman's 65 Prefix (40 — 64) % increased Magnitude of Damaging Ailments you inflict ulaman Ailment 
  Ulaman's 65 Prefix (74 — 89) % increased Damage over Time ulaman Damage 
- Ulaman's 65 Prefix Traps have (15 — 25) % Surpassing Chance to Rearm 
- Ulaman's 65 Prefix Dagger Skills have (15 — 25) % chance to double number of Projectiles fired 
+ Ulaman's 65 Prefix Traps have (15 — 25) % Surpassing Chance to Rearm ulaman 
+ Ulaman's 65 Prefix Dagger Skills have (15 — 25) % chance to double number of Projectiles fired ulaman 
  Ulaman's 65 Prefix (86 — 99) % increased Lightning Damage
  (14 — 23) % increased Magnitude of Shock you inflict ulaman Elemental Lightning Ailment 
  Ulaman's 65 Prefix (4 — 5) % increased Spell Damage per 100 Maximum Life ulaman Life Damage Caster 
- Ulaman's 65 Prefix (40 — 64) % increased Magnitude of Damaging Ailments you inflict ulaman Ailment 
  Ulaman's 65 Prefix (10 — 18) % chance for Flasks you use to not consume Charges ulaman 
- Ulaman's 65 Prefix (60 — 79) % increased Damage with Ambushing Skills Damage 
+ Ulaman's 65 Prefix (60 — 79) % increased Damage with Ambushing Skills ulaman Damage 
  Ulaman's 65 Prefix Gain (21 — 25) % of Damage as Extra Physical Damage ulaman Damage Physical 
  Ulaman's 65 Prefix Life Flasks gain (0.1 — 0.2) charges per Second ulaman 
  Ulaman's 65 Prefix (20 — 25) % more Spell Damage while wielding a Melee Weapon ulaman 
  Ulaman's 65 Prefix (61 — 79) % increased Spell Damage while wielding a Melee Weapon ulaman Caster 
  Ulaman's 65 Prefix +1 to maximum number of Summoned Totems which cast Spells ulaman Caster 
  Ulaman's 65 Prefix Increases and Reductions to Projectile Speed also apply to Damage with Bows ulaman 
- Ulaman's 65 Prefix (30 — 42) % increased Magnitude of Damaging Ailments you inflict Ailment 
+ Ulaman's 65 Prefix (30 — 42) % increased Magnitude of Damaging Ailments you inflict ulaman Ailment 
  Ulaman's 65 Prefix Projectiles deal (60 — 79) % increased Damage with Hits against Enemies further than 6m ulaman 
  Ulaman's 65 Prefix (15 — 25) % increased Attack Damage while on Low Life ulaman Damage Attack 
- Ulaman's 65 Prefix (60 — 79) % increased Damage if you have used a skill from Ready Stance Recently Damage Attack 
- Ulaman's 65 Prefix (86 — 99) % increased Damage if you have used a skill from Ready Stance Recently Damage Attack 
+ Ulaman's 65 Prefix (60 — 79) % increased Damage if you have used a skill from Ready Stance Recently ulaman Damage Attack 
+ Ulaman's 65 Prefix (86 — 99) % increased Damage if you have used a skill from Ready Stance Recently ulaman Damage Attack 
  Ulaman's 65 Prefix (20 — 30) % increased Life Regeneration rate during Effect of any Life Flask ulaman 
- of Amanamu 65 Suffix You can apply +(3 — 5) Maximum Impales on targets Damage Physical 
+ of Amanamu 65 Suffix You can apply +(3 — 5) Maximum Impales on targets amanamu Damage Physical 
  of Amanamu 65 Suffix (4 — 8) % increased Spirit Reservation Efficiency of Skills amanamu 
  of Amanamu 65 Suffix (6 — 12) % increased Spirit Reservation Efficiency of Skills amanamu 
- of Amanamu 65 Suffix (10 — 20) % increased Surrounded Area of Effect 
- of Amanamu 65 Suffix You can apply +(20 — 30) Maximum Impales on targets 
+ of Amanamu 65 Suffix (10 — 20) % increased Surrounded Area of Effect amanamu 
+ of Amanamu 65 Suffix You can apply +(20 — 30) Maximum Impales on targets amanamu 
  of Amanamu 65 Suffix (20 — 12) % reduced Slowing Potency of Debuffs on You amanamu 
- of Amanamu 65 Suffix Sword Skills used from Ready Stance have (12 — 15) % chance to be Echoed Attack 
- of Amanamu 65 Suffix Your Heavy Stun buildup empties (30 — 40) % faster amanamu 
- of Amanamu 65 Suffix (20 — 27) % Surpassing chance for M
+ of Amanamu 65 Suffix Sword Skills used from Ready Stance have (12 — 15
 ```

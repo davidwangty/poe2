@@ -1,6 +1,6 @@
 # 絲克瑪試煉 / Trial of the Sekhemas
 
-> 來源 https://poe2db.tw/tw/Trial_of_the_Sekhemas · 擷取 2026-12-23T20:11:59.550Z
+> 來源 https://poe2db.tw/tw/Trial_of_the_Sekhemas · 擷取 2026-12-24T04:08:16.962Z
 
 ## 繁中內容
 
@@ -90,7 +90,11 @@ Zarokh, the Temporal 傳奇 /14
  +(10 — 20) 點全部 能力值 
  每 裝備 一件帶有 冰冷 抗性 詞綴的物品， +(5 — 10) % 火焰 與 閃電 抗性 
  Has 1 Jewel Socket (Hidden)
- 小圖示 /848 
+ 小圖示 /852 
+ ConquerorsVampireSpiritActivated
+ ConquerorsCastleThrone 王座
+ HideoutBigBird
+ HideoutBigSnake
  G4_5_2_SealedVampireInactive
  G4_5_2_SealedVampireActive 孤立靈液
  G4_5_1_ChattersawInactive
@@ -123,7 +127,7 @@ Zarokh, the Temporal 傳奇 /14
  ConquerorsOghamPrisonTreasuryInactive
  ConquerorsOghamPrisonTreasuryActive 寶庫
  G1_7_KnightGraveActive 騎士之墓
- ConquerorsCraftingBench 鑄匠台
+ ConquerorsCraftingBench 重鑄台
  ConquerorsEncounterInactive
  CorruptedPrecursorBeacon 腐化先行者烽塔
  G2_10_1_RashidaInactive
@@ -404,7 +408,7 @@ Zarokh, the Temporal 傳奇 /14
  AtlasAnomalyEzomyte 魔幻石陣
  P2_1_TitansHeadAnvilInactive
  P2_1_TitansHeadAnvilActive 泰坦之首鐵砧
- AbyssWellOfSouls 靈魂深井
+ AbyssWellOfSouls 靈魂之井
  P2_7_WellInactive
  P2_7_WellActive
  G4_8b_BossInactive
@@ -548,7 +552,7 @@ Zarokh, the Temporal 傳奇 /14
  LostCityOfKethShrineLandmarkInactive
  LostCityOfKethShrineLandmarkActive 遺棄祈禱
  OldForestWitchHutLandmarkInactive
- OldForestWitchHutLandmarkActive 艾列格尼的小屋
+ OldForestWitchHutLandmarkActive 阿瑞涅的小屋
  MastodonBadlandsEffigyLandmarkInactive
  MastodonBadlandsEffigyLandmarkActive 化石紀念品
  MournersPathVaseLandmarkInactive
@@ -763,12 +767,6 @@ Zarokh, the Temporal 傳奇 /14
  FlaskFountainEmpty
  FlaskFountainFull
  UltimatumCaptureRune
- UltimatumAltar
- RitualRuneFinished
- HarvestPortal
- RitualRune
- HeistStockpile
- RewardChestR
 ```
 
 ## English
@@ -859,7 +857,11 @@ Zarokh, the Temporal Unique /14
  +(10 — 20) to all Attributes 
  +(5 — 10) % to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier
  Has 1 Jewel Socket (Hidden)
- Minimap Icons /848 
+ Minimap Icons /852 
+ ConquerorsVampireSpiritActivated
+ ConquerorsCastleThrone Throne
+ HideoutBigBird
+ HideoutBigSnake
  G4_5_2_SealedVampireInactive
  G4_5_2_SealedVampireActive Ichor of Isolation
  G4_5_1_ChattersawInactive
@@ -1362,7 +1364,5 @@ Zarokh, the Temporal Unique /14
  JungleOutskirtsMaggotAmbushLandmarkInactive
  JungleOutskirtsMaggotAmbushLandmarkActive Larva Hollow
  UpperMachinariumTreasureRoomLandmarkInactive
- UpperMachinariumTreasureRoomLandmarkActive Supply Room
- LowerMachinariumCorruptionDeviceLandmarkInactive
- LowerMachinariumCorruptionDevice
+ UpperMachinariumTreasureRoomLandmarkActi
 ```

@@ -1,6 +1,6 @@
 # 分裂 / Fork
 
-> 來源 https://poe2db.tw/tw/Fork · 擷取 2026-12-15T13:22:54.992Z
+> 來源 https://poe2db.tw/tw/Fork · 擷取 2026-12-24T04:04:31.513Z
 
 **說明:** 輔助投射物技能，使投射物分裂。
 
@@ -44,8 +44,9 @@ SupportGemFork ">
  輔助寶石 
  ItemType
  Metadata/Items/Gems/SupportGemFork
- Version history /8 
+ Version history /9 
  版本 Changes 
+ 1.0.1 * 分裂彈藥：減少約 10%。
  1.0.0B * 修正了「分裂彈藥」會引發比預期更多次冰凍消耗爆炸的問題。
  1.0.0 - 寒霜之鏢 ：現在擁有「額外分裂 1 次」（原為額外分裂 2 次）。
  - 分裂彈藥 ：源自傳奇敵人的爆炸不再擁有「擊中擁有 50% 更多傷害」。
@@ -65,7 +66,7 @@ SupportGemFork ">
  0.2.0 「分裂彈藥」的基礎爆炸範圍現在在所有寶石等級皆為 1.8 公尺（原為等級 1-20 的時候為 1.4-1.6 公尺）。
  現在「龍捲射擊」的分裂效果也會套用至投擲的長矛。
  「分裂」現在會使其輔助技能的投射物在分裂後造成的傷害降低 30%（原為 50%）。
- Supported Gem /91 
+ Supported Gem /92 
  熔火爆破 刺穿地上的熔融岩石並投向目標。該 投射物 會在撞擊時爆炸，對敵人造成傷害，對其後方扇形範圍發散出破片。
  先祖戰吼 運用透過 點燃 敵人所獲得的 榮耀 並施展一次 戰吼 ，讓你成為岡姆的化身。在岡姆的化身作用期間，你踏過的地方會 觸發 熔火步伐， 近戰 打擊 和 重擊 會受到 先祖強化 ，且你的 近戰 打擊 會 觸發 火山迸發。
  先祖戰吼
@@ -125,6 +126,7 @@ SupportGemFork ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
  攻城炮台
  砲火
@@ -193,7 +195,7 @@ SupportGemFork ">
  先祖之魂 此技能會於你召喚 圖騰 時[Triggered|觸發]，召喚一個先祖之靈 召喚物 為你作戰。若召喚出召喚物的圖騰死亡，由其觸發的先祖之靈也會死亡。
  黏油轟擊 變形 成 飛龍型態 並對敵人噴吐 油 ，在 投射物 著地的位置造成 油滑地面 。 如果可以，則會消耗一顆 暴擊球 來改為 引導 連續但不會造成的 油滑地面 通電 油 。 投射物 會以一連串的形式發射，使複數 投射物 能 擊中 同一目標。
  黯光懼靈 召喚一個會使被 擊中 的敵人陷入觀察者的凝視的無敵黯光懼靈 召喚物 。擊殺這些敵人，或是在敵人為 稀有 或 傳奇 時 擊中 它們，會[Triggers|觸發]汙穢之眼以召喚暫時的 召喚物 。
- 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在 準備姿態 下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
  午夜飛掠 將你的 盾牌 當作 投射物 擲出，其會於飛行至最大距離時 迴旋 。此技能在 盾牌 飛行途中會被夜殞之擁取代。以夜殞之擁破壞 冰晶 或接住 迴旋 的 盾牌 會無視此技能的冷卻時間。
  維里西姆顯化 啟動時，以 攻擊 擊中 會消耗 符文保護 以召喚一個維里西姆顯化，一個會迅速 攻擊 周遭敵人、無視號令的短暫 暫時召喚物 。敵人不會主動與這些 召喚物 交戰，並可穿越它們。
  往昔碎片 消耗 符文保護 以創造一座維里西姆火山，在初始噴發時造成傷害並 觸發 寒冰碎片 。
@@ -206,6 +208,9 @@ SupportGemFork ">
  嗜血潛獵 鎖定你的獵物並逼近取其性命，進入 潛行 狀態並創造一個 幽影 。系統會隨機選擇附近一名敵人作為你的獵物，而附近所有其他敵人則會受到死神之觸影響，縮短其偵測範圍。擊殺你的獵物會治療你，並 觸發 一把浸血匕首在受死神之觸影響的敵人之間 連鎖 彈射。此技能可在使用其他技能期間施放以中斷當前技能。
  嗜血潛獵
  死神匕首
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
+ 震盪陷阱
+ 震盪陷阱
  支配 在短暫延遲後 詛咒 區域內的所有目標，並將短時間內被擊殺的任何怪物召喚至你的控制之下。
  支配
  支配召喚物
@@ -215,13 +220,13 @@ SupportGemFork ">
  集束陷阱 投擲一個在 觸發 時會發射大量小型炸彈 投射物 的 陷阱 。炸彈會在延遲後或被 引爆 時爆炸。陷阱與炸彈在爆炸時皆會以破片 穿刺 敵人。
  集束陷阱
  集束陷阱
- 毒蛇鞭笞 投擲一枚在 潛行 狀態下使用時會 連鎖 並吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會根據毒蛇鞭笞的傷害，將其身上的普通 中毒 替換為 壞死劇毒 。
+ 毒蛇鞭笞 投擲一枚會吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會在目標之間 連鎖 ，並將該目標身上的非 壞死 中毒 擴散 至每個後續被 擊中 的目標。
  飛鏢陷阱 此技能會在你的 危險 被啟動時 觸發 ，並朝十字方向發射可造成 癱瘓 與 中毒 的飛鏢。
  馬雷葛蘿的抽取 引導 馬雷葛蘿之力，伸出手臂將前方目標身上的 穿刺 強行扯出，把碎片吸入手中。釋放技能時會將這些碎片發射出去。
  雷霆震懾 透過施加 感電 來累積 榮耀 。當 榮耀 達到上限時，為你的武器賦予 閃電 增益 ，持續一段時間，在 近戰 擊中 時 觸發 蓄能雷彈，並使 攻擊 附加額外 閃電 傷害。
  雷霆震懾
  蓄能雷彈
- Fork Ref /29 
+ Fork Ref /35 
  分裂 
 分裂 投射物 會在首次擊中敵人時一分為二，且不會 裂化 或 穿透 。
  弓 戒指 
@@ -249,6 +254,10 @@ SupportGemFork ">
  +(2 — 4) % 暴擊 率
  擊中 有 (15 — 30) %的機率將敵方怪物的 元素 抗性 數值視為顛倒
  如果你在過去8秒內以 近戰 擊中 ，則 投射物 有 (50 — 75) %機率 分裂 
+ 智者織衫 Can Roll: 來自 法術 的 投射物 分裂 
+ 骷髏馬克的掌握 Can Roll: 投射物 分裂 時有 (40 — 50) %機率發射1個額外投射物
+ Can Roll: 投射物 分裂 時有 (40 — 50) %機率發射1個額外投射物
+ 投射物 有 (15 — 20) %機率從地形額外 連鎖 一次
  雄鹿魔偶 堆疊數量: 1 / 10 
  僅限: 1 
  頭部 : 投射物 有 15 %機率會 分裂 
@@ -352,6 +361,26 @@ SupportGemFork ">
 當你使用非 近戰 投射物 攻擊 來浸染該 攻擊 所發射的 投射物 時，便會消耗元素波動，使其在抵達飛行終點時觸發一次波動爆發。
 預設下，你的武器最多可同時讓 6 種波動生效。波動會持續 15 秒。波動為當前武器的特定效果，所以不會影響非武器傷害，且不會在切換武器後繼承。
 會 裂化 或 分裂 的 投射物 不會獲得波動的增益效果。
+ 投射物 分裂 時有 (25 — 50) %機率發射1個額外投射物
+ Gloves_str Kolr's Hunt 
+ Gloves_dex Kolr's Hunt 
+ Gloves_int Kolr's Hunt 
+ Gloves_str_dex Kolr's Hunt 
+ Gloves_str_int Kolr's Hunt 
+ Gloves_dex_int Kolr's Hunt 
+ 投射物 分裂 時有 (51 — 100) %機率發射1個額外投射物
+ Gloves_str Kolr's Hunt 
+ Gloves_dex Kolr's Hunt 
+ Gloves_int Kolr's Hunt 
+ Gloves_str_dex Kolr's Hunt 
+ Gloves_str_int Kolr's Hunt 
+ Gloves_dex_int Kolr's Hunt 
+ 投射物 分裂 時有 (10 — 15) %機率發射1個額外投射物
+ Emerald Suffix
+ Diamond Suffix
+ 範圍內核心天賦也會賦予 投射物 分裂 時有 (5 — 7) %機率發射1個額外投射物
+ Time-Lost_Emerald Suffix
+ Time-Lost_Diamond Suffix
  關鍵字 "> 
  分裂 
 分裂 投射物 會在首次擊中敵人時一分為二，且不會 裂化 或 穿透 。
@@ -532,7 +561,7 @@ SupportGemFork ">
  * Fixed a bug where Whirlwind Lance just skedaddled when supported by Fork .
  0.2.0 - Fork now causes Projectiles from Supported Skills to deal 30% less Damage after Forking (previously 50%).
  - Fork now causes Projectiles from Supported Skills to deal 30% less Damage after Forking (previously 50%).
- Supported Gem /91 
+ Supported Gem /92 
  Molten Blast Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.
  Ancestral Cry Perform a Warcry using Glory gained by Igniting enemies to turn you into an embodiment of Kaom. While embodying Kaom, you Trigger Volcanic Steps while travelling, Melee Strikes and Slams you use are Ancestrally Boosted , and your Melee Strikes Trigger Volcanic Eruption.
  Ancestral Cry
@@ -592,6 +621,7 @@ SupportGemFork ">
  Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
  Mist Raven
  Command: {0} 
+ Mirror Breaker
  Siege Ballista Deploy a Ballista Totem that fires bolts skyward, to explode a short time after landing.
  Siege Ballista
  Artillery
@@ -659,6 +689,6 @@ SupportGemFork ">
  Command: {0} 
  Ancestral Spirits This skill is Triggered each time you summon a Totem , summoning an Ancestral Spirit Minion to fight for you. If the Totem dies then the Ancestral Spirit triggered by it's summoning will die too.
  Oil Barrage Shapeshift into a Wyvern and spit Oil at enemies, creating Oil Ground where the Projectiles land. Consumes Power Charges if possible to instead Channel a sustained barrage of electrified Oil that does not create Oil Ground . Projectiles are fired in sequence, allowing multiple Projectiles to Hit the same target.
- Lightless Stalker Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique , [Triggers] Foul Eye to summon a temporary Minions .
- Charged Slash Slash in front of you, dealing Shocking Hits . If used from Ready Stance , instead perform a spinning slash that creates Chaining Projectiles 
+ Lightless Stalker Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique , Triggers Foul Eye to summon a temporary Minions .
+ Charged Slash Slash in front of you, dealing Shocking Hits . If used from Ready Stance , instead perform a spinning slash that creates Chainin
 ```

@@ -1,8 +1,8 @@
-# 衰敗 / Corrosion
+# 腐蝕 / Corrosion
 
-> 來源 https://poe2db.tw/tw/Corrosion · 擷取 2026-12-15T13:22:42.935Z
+> 來源 https://poe2db.tw/tw/Corrosion · 擷取 2026-12-24T04:03:22.219Z
 
-**說明:** 輔助任何會擊中的技能，造成中毒並且會破壞目標的護甲。無法輔助會消耗[ArmourBreak|完全護甲破壞的技能。
+**說明:** 輔助任何會擊中的技能，造成中毒並且會破壞目標的護甲。無法輔助會消耗完全護甲破壞的技能。
 
 **Description:** Supports any Skill that Hits, causing Poison it applies to also Break target Armour. Cannot Support Skills that Consume Fully Broken Armour.
 
@@ -10,16 +10,16 @@
 
 ```text
 SupportGemCorrosion "> 
- 衰敗 
+ 腐蝕 
  輔助 
  物理 , 混沌 
  階級: 1 
- 類別 : 衰敗 
+ 類別 : 腐蝕 
  消耗加成: 110% 
  輔助需求 ： +5 敏捷 
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  被輔助的技能施加的 中毒 也會
- 破壞 等同於造成的 中毒 傷害 30 %的 護甲值 
+ 破壞 等同於 30 %造成 中毒 傷害的 護甲值 
  將此寶石放入技能面板中的輔助寶石插槽，以將其效果套用至該技能。你無法在一個技能中同時插入多個同一類別的輔助寶石。
  Corrosion
  Show hidden stats 
@@ -37,28 +37,18 @@ SupportGemCorrosion ">
  Id
  Corrosion
  BaseType 
- 衰敗
+ 腐蝕
  Class 
  輔助寶石 
  ItemType
  Metadata/Items/Gems/SupportGemCorrosion
- Version history /2 
+ Version history /4 
  版本 Changes 
- 1.0.0 - 以下詞綴已加入瓦爾栽培寶珠的詞綴池：「每秒失去 4% 最大生命、每 100 最大生命增加 7% 持續傷害、每 100 最大生命增加 3% 造成的衰敗」，以及「每秒失去 4% 最大生命、每 100 你的最大生命使召喚物增加 2% 暴擊率、每 100 你的最大生命使召喚物增加 7% 傷害」。
- - 為多個混沌技能新增一種機制：衰敗。衰敗是由特定混沌技能（例如瘟疫、靈魂吸取和瀆神祭祀）施加的減益效果，之後可被與衰敗互動的技能（例如靈魂抽取）移除。
- - 新增了全新的昇華天賦「 幻夢者之捷 」，賦予保留技能夏烏拉之捷，使非捷光環的攻擊擊中施加衰敗，並在以致命一擊消耗受影響敵人的衰敗時，產生混沌傷害爆炸。此天賦也賦予主動技能幻夢者之怒，可用來在帶有衰敗的存活目標身上引發這些捷光環爆炸。
- - 在天賦樹的女巫與女術者區域新增了 12 個衰敗天賦。
- - 原本擁有 0 魔力消耗的固有觸發技能與輔助，現在改為沒有消耗。先前這會使額外消耗的來源（魔力、生命消耗、盛怒）套用到這些觸發技能上。受此改動影響的技能與輔助如下：飛速生長、護甲爆破、猛擊吶喊、鮮血爆炸、骨片爆炸、荊棘猛擊、爆燃銘文、爆發沼地蟾蜍、蒺藜、催化解放、蓄電印記輔助、汙染戰吼、雷鳴湍流、雷殞、隕坑衝擊、寒冰蔓延、黑暗業報、致死決意、分解、磁化電極、元素解放、元素波動、夜殞之擁、強化電球、灼炎扇舞、火熱死寂、燃炎回收、火炎之柱、堅韌之吼、破碎仿身、颶風之力、冷酷復活、恐怖燃焰、血晶、冰雹、寒冰碎片、鋼鐵守護、活體閃電、魔力閃焰、隕石、熔火噴濺、病疫之難、疫源爆發、劇毒孢子、瀆神衰敗、驟羽爆發、神翼懲降、憎惡碎綻、飛掠之石、午夜飛掠、星裔猛襲、星墜、靜電震盪、召喚惡狼、塔赫亞的復仇、扭曲契約、瓦拉庫的衝鋒、火山迸發和熔火步伐。
- - 全新技能：靈魂抽取。撕裂你前方敵人的靈魂，造成混沌傷害。移除敵人身上的衰敗，以造成大幅增加的傷害。
- - 全新技能：靈體撕裂，可在全新基底物品撕裂長杖上取得。此技能與靈魂抽取類似，會移除目標身上的衰敗，以造成大幅增加的傷害。
- - 瘟疫 ：現在會將被擊殺目標身上的每層中毒擴散給範圍內的一名敵人，而非將每層中毒擴散給所有敵人。若可行，每層中毒會各自擴散給不同的敵人。其他混沌持續傷害減益效果的擴散行為不變。現在擁有「於寶石等級 1 至 20 時每秒施加 1-47 衰敗」。
- - 瀆神祭祀現在擁有「於寶石等級 7-20 時每秒施加 39-326.1 衰敗」。
- - 衰敗 ：現在會破壞等同於 30% 中毒傷害的護甲（原為 80%）。
- - 腐朽咒術 ：瀆神衰敗現在改為施加非傷害型減益效果，隨時間造成衰敗（原為造成混沌持續傷害）。
- - *（新增）* 新增昇華天賦技能 幻夢者之捷 ：此天賦賦予保留技能 夏烏拉之捷 ，使非捷光環技能的攻擊擊中施加衰敗，並在對受到衰敗影響的敵人造成致命一擊而消耗衰敗時，引發造成混沌傷害的爆炸。同時賦予主動技能 幻夢者之怒 ，可對仍存活且受到衰敗影響的目標引發上述捷光環爆炸。
- - 瘟疫 ：現在會將被擊殺目標身上的每個中毒效果分別擴散至範圍內的一名敵人，而非將每個中毒效果擴散至所有敵人。若情況允許，每個中毒效果會擴散至不同的敵人。其他混沌持續傷害減益效果的擴散機制維持不變。現在於寶石等級 1 至 20 時，每秒施加 1–47 衰敗。
- 0.2.0 修正衰敗輔助會讓所有毒素都套用護甲破壞效果，而非僅有造成實際傷害的毒素的錯誤。
- Supported Gem /399 
+ 1.0.0 - 全新輔助： 腐蝕沙塵 。
+ 0.5.0 * 「 腐朽咒術 」：不再使被輔助的詛咒直接施加腐蝕，而是改為觸發一個施加腐蝕的技能，其傷害依據該輔助寶石所插槽的寶石等級進行縮放。
+ 0.2.0 修正在腐蝕地圖中無法找到魔法和稀有寶箱的錯誤。
+ 0.1.1 * 優化邪教射手的技能的能見度，其腐蝕毒雨技能造成的傷害也已降低。
+ Supported Gem /403 
  重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
  護甲碎擊 對目標進行一次強而有力的 打擊 ，擊退敵人並削弱他們的 護甲 。
  震波圖騰 召出一個 圖騰 重擊 附近地面，對附近敵人造成多次傷害。 碎裂地面 被此 重擊 擊中時會噴發，對身處其中的敵人造成傷害。 圖騰 無法製造 碎裂地面 。此技能可以在 變形 期間使用。
@@ -133,8 +123,8 @@ SupportGemCorrosion ">
  颶風之力
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
@@ -171,7 +161,7 @@ SupportGemCorrosion ">
  力量抽取 嘗試剝奪一名敵人的生命力。位於 撲殺 範圍內的敵人會被重點標示，在被 擊中 時立即被擊殺，並賦予一顆 暴擊球 。只能以 撲殺 範圍內的敵人作為目標。
  電弧 從施放者向目標敵人延伸出一道 閃電 之弧，並對其他附近敵人 連鎖 。情況許可時，會 消耗 閃電 灌注 來造成更多傷害並進一步 連鎖 。
  極地裝甲 啟動時，召喚一道會隨時間增強的寒冰屏障。當屏障處於增強階段時，擊中你的 近戰 攻擊 會移除一個階段，引發冰霜爆發，對攻擊者造成 冰冷 法術 傷害。
- 燒毀 透過任何技能消耗魔力來獲得燃料，並使用累積的燃料施展一道 火焰 波浪，對你前方的敵人施加 點燃 。你 引導 的時間越長，火焰就越熾烈。情況許可時，會 消耗 一道 火焰 灌注 來產生 點燃地面 。使用此技能時無法獲得燃料。
+ 燒毀 透過任何技能消耗魔力來獲得燃料，接著使用累積的燃料從手中喚出一道 火焰 洪流，對你前方的敵人施加 點燃 。若允許，會 消耗 一個 火焰 灌注 來同時產生 點燃地面 。使用此技能時無法獲得燃料。
  製燭者的焚炎 從手中召喚出一道 火焰 洪流， 點燃 前方的敵人。火焰會隨著你持續 引導 而逐漸增強。如果允許，會 消耗 一個 火焰 灌注 ，以大幅提高射程並施加 曝曬 。
  烈焰爆破 透過 引導 在你周圍積聚毀滅性能量。釋放能量時會引發毀滅性的爆炸， 引導 時間越長，爆炸的範圍和威力越大。
  天雷之珠 發射一個緩慢移動、可穿越敵人的 投射物 。該 投射物 本身無法 擊中 敵人，但會不斷對附近敵人釋放 閃電 。情況許可時，會消耗 火焰 灌注 來造成持續緩速，在行進過程中產生 點燃地面 ，並在消散後爆炸，對一個區域造成 火焰 傷害。
@@ -215,7 +205,6 @@ SupportGemCorrosion ">
  靈體撕裂 發射一枚會追蹤敵人的 穿透 投射物 。被擊中的敵人會受到一個 減益效果 影響，在短時間內造成 混沌 持續傷害。移除敵人身上的 衰敗 可造成大幅提升的傷害。
  烈焰之牆 在角色面前製造一道 火焰 之牆， 點燃 其範圍內的所有事物。任何由你和 友方 發射的 投射物 穿過牆壁時，會附加 火焰 傷害。情況許可時，會 消耗 一道 閃電 灌注 ，同時為該 投射物 附加 閃電 傷害。
  咒術枯萎 引爆區域內所有敵人身上的一個 詛咒 ，造成帶有 混沌 傷害的爆炸，但同時移除該 詛咒 。持續時間已過至少一半的 詛咒 所造成的爆炸範圍更大且傷害更高。
- 抽血 以 連鎖 血液觸手的形式噴射你的血液，攻擊前方錐形範圍內的敵人。被觸手 擊中 的敵人會受到 物理 傷害，並被施加 腐化之血 。
  收割 召喚一把血腥鐮刀橫掃指定區域，對敵人造成 物理 傷害並施加 暴擊弱點 。無法受 觸發 。
  凜冬之眼 發射一個本身不會 擊中 敵人的眼球 投射物 。眼球在飛行過程中會持續釋放出呈螺旋形分布、造成傷害的碎片 投射物 。如果眼球通過 元素地面 或 球體 ，則會獲得該地表的效果，使碎片造成對應 類型 且更高的傷害。
  導雷 召喚 閃電 擊中你面前扇形範圍內的所有敵人，對 感電 敵人造成顯著更多傷害。如果目標區域內有 感電 敵人，額外的雷彈會在擊中的目標間分配。目標位置離你較近時，施展此技能會使你朝後方跳躍。
@@ -236,7 +225,7 @@ SupportGemCorrosion ">
  冰凍裂片 發射寒冰 投射物 掃射弧形範圍。同一敵人可能遭多個 投射物 擊中。
  凜冬裂片 召喚一枚懸浮在你頭頂的冰凍裂片，每次重新施放此法術都會使其變大。經過一小段時間後，裂片會朝一名敵人射出，優先鎖定最後指定為目標的敵人，並在撞擊時造成範圍 冰冷 傷害。裂片體積越大，撞擊的作用範圍就越大。若允許，會 消耗 一個 冰冷 灌注 以創造 冰緩地面 並 觸發 寒冰碎片 。冰凍裂片不會與敵人發生碰撞。
  分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  黑暗雕像 召出一個 圖騰 ，對帶有 混沌 持續傷害 減益效果 的敵人進行猛烈攻擊。
  黑暗雕像
  惡劣凝聚
@@ -251,9 +240,10 @@ SupportGemCorrosion ">
  餘燼齊射 召喚出在你上方盤旋的熾熱餘燼。在短時間後，餘燼飛向敵人，擊中時對一片範圍造成 火焰 傷害，並優先挑選最後一個作為目標的敵人為目標。重新施放此法術會重置所有現有餘燼的持續時間。在同一次齊射中發射的多個餘燼會嘗試以不同的敵人為目標。情況許可時，會 消耗 一道 閃電 灌注 ，使所有齊射產生 連鎖 至敵人的光束。
  雷彈 呼喚一發 感電 雷電 打擊小範圍內的敵人。
  冰風暴 呼喚無數寒冰彈如冰雹一般灑落在目標區域。前方敵人身上的 冰緩 和 冰凍 會被 消耗 ，透過製造強化冰彈為冰風暴提供燃料。
+ 冰雪之心 對你 存在範圍 內的所有敵人施加 冰緩 。
  劇烈爆發 啟動時，任何技能首次 擊中 一名你 存在範圍 內的 感電 敵人時，該技能也會 擊中 你 存在範圍 內的其他 感電 敵人，同時擊中的敵人有其最大值。
  寒霜之鏢 朝目標施放一定數量的寒冰 投射物 。 Projectiles|投射物 擊中 受 冰緩 或 冰凍 的目標時，會產生冰岩，在撞擊地面時造成額外傷害。情況許可時，會 消耗 一道 冰冷 灌注 ，使得每一個 投射物 卡入敵人體內，接著爆炸。
- 索拉萊之魂 啟動期間，由你自身使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
+ 索拉萊之魂 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
  索拉萊之魂
  靈魂之火
  熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
@@ -268,9 +258,11 @@ SupportGemCorrosion ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
  攻城炮台
  砲火
+ 抽血 以 連鎖 血液觸手的形式噴射你的血液，攻擊前方錐形範圍內的敵人。被觸手 擊中 的敵人會受到 物理 傷害，並被施加 腐化之血 。
  迴旋擊 向前旋轉 打擊 ，揮掃周圍的敵人。
  破風爆裂 揮擊時產生一道強風，打擊範圍內的敵人，依據與敵人之間的距離使其 目眩 並 擊退 。
  寒冰波 向後翻並朝你前方釋放一道 冰凍 波，將 可冰凍 的敵人立即 冰凍 。
@@ -311,6 +303,7 @@ SupportGemCorrosion ">
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
  寒冰軌跡 向後方跳躍並以你的長杖擊碎地面以呼喚 冰晶 ，在周圍創造出可由你和敵人傷害的 冰緩地面 。 冰晶 遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
  幻影箭矢 發射一支箭矢嵌入擊中處，並持續一小段時間。持續時間結束後，箭矢會以靈體烈焰的形式爆炸，化為灰燼並對敵人造成傷害，且有高機率使其 點燃 。若該爆炸 點燃 任何敵人，則也會對範圍內的敵人施加 點燃 。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
  舉盾 舉起你的 盾牌 來 格擋 所有來襲的 可格擋 擊中。當附近有敵人時，在 格擋 後立即釋放以使出一次盾牌重擊，對敵人造成傷害並使其 暈眩 。當你舉起 盾牌 且成功 格擋 擊中時，不會因其 被輕微暈眩 ，但 格擋 過多傷害可能會導致你被 沉重暈眩 。當你舉起 盾牌 時無法 閃避 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
  祕法招架 啟動期間，隨時間為你的 招架 灌注祕法之力。當完全灌注時，你下一次成功的 招架 會 觸發 祕法波動，對所有 擊中 的敵人施加 招架減益 ，並在短時間內強化你的武器以賦予魔力 偷取 。
  祕法招架
@@ -347,7 +340,27 @@ SupportGemCorrosion ">
  利爪刺擊 以你的爪施展 打擊 。
  利爪刺擊 以你的雙爪交替施展 打擊 。
  匕首刺擊 以你的匕首施展 打擊 。 伏擊 時，則會衝刺至目標並 打擊 。
- 潛影突襲 快速進行三次 打擊 ，其 最終打擊 會創造一個衝刺過敵人的 幽影 ，並使任意其他你的 幽影 傳送至目標處並重複該衝刺。處於 伏擊 狀態時，會衝刺至目標並立即施展 最終打擊 
+ 潛影突襲 快速進行三次 打擊 ，其 最終打擊 會創造一個衝刺過敵人的 幽影 ，並使任意其他你的 幽影 傳送至目標處並重複該衝刺。處於 伏擊 狀態時，會衝刺至目標並立即施展 最終打擊 。
+ 匕首刺擊 以你的雙匕首交替施展 打擊 。 伏擊 時，則會衝刺至目標並 打擊 。
+ 長矛刺擊 以你的 長矛 施展 打擊 。
+ 長矛刺擊 以你的 長矛 施展 打擊 。
+ 長矛投擲 猛力投出你的 長矛 。若你有 狂怒球 便會將其消耗，使 長矛 在抵達飛行終點時爆炸。
+ 弓箭射擊 以你的弓射出一支箭矢。
+ 十字弓射擊 使用十字弓發射一支弩箭。
+ 爆裂物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 火焰 攻擊 傷害。對附近受 點燃 敵人投擲額外的小型藥劑。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 烈性混合物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 閃電 攻擊 傷害，有高機率造成 感電 。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 粉碎混合物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 冰冷 攻擊 傷害，並造成 曝曬 。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 流血混合物 消耗魔力 藥劑 的充能，投出一個爆炸瓶，對一片區域造成 物理 攻擊 傷害，並使受擊中敵人的 流血加劇 。此傷害並不基於你的空手傷害，所以不視為 空手攻擊 。
+ 元素風暴 在指定位置創造一道 火焰 、 冰冷 或 閃電 靜止風暴，並持續存在一段時間，以 擊中 而 觸發 風暴的最高 元素傷害 類型為依據。 擊中 無法造成 元素傷害 則不會 觸發 風暴。
+ 跳躍衝擊 跳向前方 重擊 地面，發出一道震波。震波會對受 目眩 的敵人施加 卸防姿態 ，對這些敵人的任何 擊中 會造成額外傷害。
+ 風暴浪湧 以 細杖 進行橫掃，在你前方的地面上投射出一道長條裂縫狀的 閃電 。
+ 分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
+ 元素表現 製造烈炎爆炸、電弧弩箭或冰之波動的投射物。爆炸的機率與你的 力量 成正比；弩箭的機率與你的 敏捷 成正比；波動的機率與你的 智慧 成正比。
+ 夏烏拉之手 衝向一名敵人並對其進行 打擊 ，觸發插槽中的 印記 且強化其效果，並施加插槽中的 詛咒 ，且其持續時間增加。
+ 召喚獄炎獵犬 啟動以召喚一頭 復甦 獄炎獵犬， 點燃 其附近的敵人。可被 號令 在目標身上引爆。
+ 召喚獄炎獵犬
+ 號令：{0} 
+ 最終幻象．納維拉 召喚納維拉，一名聽從你的號令的無敵水之巨靈 召喚物 。納維拉僅會在你對她發出 號令 時行動，以 法術 為你和你的 友方 降下恢復性的賜福。
 ```
 
 ## English
@@ -389,7 +402,7 @@ SupportGemCorrosion ">
  Version Changes 
  1.0.0 - Corrosion :Now Breaks Armour equal to 30% of Poison Damage (previously 80%).
  0.2.0 - Fixed a bug where Corrosion Support caused all poisons present on the target to apply armour break based on their magnitude, not just those actually applying damage to the target.
- Supported Gem /399 
+ Supported Gem /404 
  Shield Charge Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.
  Armour Breaker Strike with a forceful blow, knocking enemies back and weakening their Armour .
  Shockwave Totem Raise a Totem that Slams the ground around it, repeatedly damaging nearby enemies. Jagged Ground erupts when hit by this Slam , damaging enemies standing on it. The Totem cannot create Jagged Ground . This Skill can be used while Shapeshifted .
@@ -464,8 +477,8 @@ SupportGemCorrosion ">
  Gale Force
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
  Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
@@ -479,5 +492,5 @@ SupportGemCorrosion ">
  Blood Explosion
  Spear of Solaris Build Glory by inflicting Freeze , Shock or Ignite on enemies. When you have maximum Glory you may call forth the Azmeri goddess Solaris, jumping backwards and throwing your Spear in the air. On landing the spear deals heavy damage in an area, then calls a divine skybeam that pulses periodically and creates expanding Ignited Ground . Modifiers to number of Projectiles fired do not apply to this skill.
  Storm Lance Throw an electrified Spear that lodges in the ground and periodically zaps nearby enemies with Lightning bolts. If the Spear is Detonated by another Skill, it immediately unleashes a volley of bolts and expires. Consumes a Frenzy Charge if possible to fire bolts more frequently for a shorter duration, automatically Detonate at the end of its duration, and create Shocked Ground on Detonation.
- Elemental Sundering Plunge your Spear into the ground to emit a pulse that Consumes Freeze , Shock and Ignite on a number of nearby enemies, Allies and Corpses . The pulse itself deal
+ Elemental Sundering Plunge your Spear into the ground to emit a pul
 ```

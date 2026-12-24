@@ -1,6 +1,6 @@
 # 鬧鬼 殘破長袍 / Ghostwrithe Tattered Robe
 
-> 來源 https://poe2db.tw/tw/Ghostwrithe · 擷取 2026-12-15T08:41:50.690Z
+> 來源 https://poe2db.tw/tw/Ghostwrithe · 擷取 2026-12-24T04:04:42.381Z
 
 **說明:** +100最大能量護盾
 +(29—37)%混沌抗性
@@ -13,41 +13,6 @@
 ## 繁中內容
 
 ```text
-鬧鬼 殘破長袍 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 鬧鬼
  鬧鬼 
  殘破長袍 
@@ -71,8 +36,8 @@
  1 1 1 能量護盾 增加 (15 — 25) % 能量護盾 
  物品等級 區域 Weight 1 增加 (15 — 25) % 能量護盾 能量護盾 1 
  Close 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 物理 額外 (3 — 5) % 物理 傷害減免
  物品等級 Global Weight 1 額外 (3 — 5) % 物理 傷害減免 物理 1 
@@ -101,7 +66,7 @@
  0.4.0 * 「 鬧鬼 」現在具有「35%最大生命轉換為能量護盾」（原為25%）。
  0.2.0 現在「鬧鬼」傳奇胸甲提供 25% 的最大生命轉換為能量護盾（原為 50%）。此傳奇物品的現有版本可以使用神聖石更新。
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  抗性 , 生命 , 能量 
  Icon
@@ -141,41 +106,6 @@
 ## English
 
 ```text
-Ghostwrithe Tattered Robe - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Ghostwrithe
  Ghostwrithe 
  Tattered Robe 
@@ -198,8 +128,8 @@ Ghostwrithe Tattered Robe - PoE2DB, Path of Exile Wiki us
  1 1 1 Energy Shield (15 — 25) % increased Energy Shield 
  Item Level Local Weight 1 (15 — 25) % increased Energy Shield Energy Shield 1 
  Close 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Physical (3 — 5) % additional Physical Damage Reduction
  Item Level Global Weight 1 (3 — 5) % additional Physical Damage Reduction Physical 1 
@@ -228,7 +158,7 @@ Ghostwrithe Tattered Robe - PoE2DB, Path of Exile Wiki us
  0.4.0 - Ghostwrithe now has "35% of Maximum Life Converted to Energy Shield" (previously 25%).
  0.2.0 - The Ghostwrithe Unique Body Armour now provides 25% of Maximum Life converted to Energy Shield (previously 50%). Existing versions of this unique can be updated with a Divine Orb.
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Resistance , Life , Energy 
  Icon

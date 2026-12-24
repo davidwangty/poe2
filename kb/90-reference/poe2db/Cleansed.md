@@ -1,6 +1,6 @@
 # 已淨化 / Cleansed
 
-> 來源 https://poe2db.tw/tw/Cleansed · 擷取 2026-12-23T20:23:28.864Z
+> 來源 https://poe2db.tw/tw/Cleansed · 擷取 2026-12-24T04:03:12.332Z
 
 **說明:** 此區域的腐化已淨化，可為該區域加入一個額外詞綴。
 
@@ -47,8 +47,8 @@ Cleansed 詞綴 /11
  療癒大地 
  適用於 等級 75 以上的 區域
  需要完成燃燒豐碑 
- 已淨化 區域中含有額外 8 群 已淨化 怪物
  已淨化 的怪物有機率掉落 破裂石 
+ 已淨化 區域中含有額外 8 群 已淨化 怪物
  淨化的恩賜 
  適用於 等級 75 以上的 區域
  需要完成燃燒豐碑 
@@ -133,8 +133,8 @@ Cleansed areas also contain monsters twisted by the disruption of power in the a
  Healing the Land 
  Applies to Level 75 + Areas
  Requires completing the Burning Monolith 
- Cleansed Areas contain 8 additional packs of Cleansed Monsters
  Cleansed Monsters have a chance to drop Fracturing Orbs 
+ Cleansed Areas contain 8 additional packs of Cleansed Monsters
  Gift of the Cleansed 
  Applies to Level 75 + Areas
  Requires completing the Burning Monolith 

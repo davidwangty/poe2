@@ -1,6 +1,6 @@
 # 清晰 I / Clarity I
 
-> 來源 https://poe2db.tw/tw/Clarity_I · 擷取 2026-12-17T15:14:36.033Z
+> 來源 https://poe2db.tw/tw/Clarity_I · 擷取 2026-12-24T04:03:11.223Z
 
 **說明:** 輔助持續的增益效果技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
 
@@ -84,7 +84,7 @@ SupportGemClarity ">
  元素異常狀態時施放 啟動期間，當你對敵人造成 冰凍 、 感電 或 點燃 時獲得 能量 ，並在到達最大 能量 時觸發插槽中的法術。
  暴擊時施放 啟動時，當你 暴擊 敵人時獲得 能量 ，並在到達最大 能量 時觸發插槽中的 法術 。
  魔力痕跡 召喚奧術能量來回復自己的魔力。啟動時，你所擊殺的受 元素異常狀態 影響之敵人有一定機率生成一個魔力 痕跡 ，對受 元素異常狀態 影響之目標造成 暴擊 則每隔數秒生成一個魔力 痕跡 。拾起一個魔力 痕跡 會賦予你魔力，可 溢出 最大魔力。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  冷酷之宴 啟動時，你的 復甦 召喚物 會儲存其最大生命的一部分，在死亡時成為可收集的殘酷 痕跡 。使用冷酷復活會消耗你收集的生命來 復甦 相當於該生命總量的死亡 召喚物 。
  冷酷之宴
  冷酷復活
@@ -106,7 +106,7 @@ SupportGemClarity ">
  法術回音 啟動時，當你施展 法術 ，便會獲得 能量 。收集到足夠的 能量 後使用祈願，將會消耗 能量 以觸發插槽中的 法術 ，若有足夠的 能量 則可以觸發多次。
  虹吸元素 啟動時，每當你對目標造成 冰凍 、 感電 或 點燃 ，有一定機率產生 灌注 痕跡 。
  鏡面折射 反射鏡面會在你的 存在 中週期性的出現。以 法術 投射物 擊中 鏡面時會使其碎裂，在被摧毀的鏡面處以新星狀環繞複製該投射物。被複製的 投射物 可以再透過碰撞其他鏡面被複製。
- 索拉萊之魂 啟動期間，由你自身使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
+ 索拉萊之魂 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
  索拉萊之魂
  靈魂之火
  溫暖 釋放一個 光環 ，賦予你和 存在範圍 內的 友方 傷害 補償 為生命和魔力。
@@ -170,6 +170,9 @@ SupportGemClarity ">
  虛空幻象
  暗影幻象 啟動期間，每當你翻滾閃避時便會創造一個短暫存在的 幽影 。以此方式創造的 幽影 擁有 1 點生命，若被敵人 擊中 摧毀則會 觸發 一次爆炸。若你在 衝刺 期間被 擊中 ，也會 觸發 相同的爆炸。
  暗影幻象
+ 創造幽影
+ 幽影爆炸
+ 幽影爆炸
  閃光掌 當你以 空手 近戰 攻擊 擊中 時會降下雷彈，對周圍的所有敵人造成 空手 攻擊 傷害。
  未來昔日 悉妮蔻拉洞悉你的未來昔日，給予你轉換悲慘命運的機會。在經過一段時間的後事之師後，她會賦予你洞燭機先，讓你在翻滾閃避的時候避免遭擊中。當你在翻滾閃避時遭擊中，悉妮蔻拉讓你在承受擊中傷害前立即恢復至最大生命，並賦予你超越境界，使你不會死亡。
  荊棘叢 啟動時，儲存你造成的一部分 物理 攻擊 傷害。施放 法術 會使用儲存的傷害並創造一片 荊棘地面 並對移動的敵人造成 法術 傷害。
@@ -206,8 +209,8 @@ SupportGemClarity ">
  爆炸轉化
  轉化爆炸
  傳承堅決 使插槽中的 鬥旗 技能在你周遭施加 光環 ，在不須放置鬥旗的情況下持續影響你和周遭友方。
- 女王進軍 啟動時，衝刺會使你成為一陣蝗蟲群，在你周遭的區域內造成不基於 武器 傷害的 物理 攻擊 傷害。若此 擊中 任何目標，你會承受傷害並累積 沉重暈眩 ，但你衝刺期間不會受到來自其他來源的 沉重暈眩 累積或被中斷衝刺。
- 狂躁金屬 技能持續期間，位於你 存在範圍 內的[Buried Blade|埋藏之刃]會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
+ 女王進軍 啟動時，衝刺會使你成為一陣蝗蟲群，在你周遭的區域內造成 穿刺 攻擊 傷害。若此 擊中 任何目標，你會承受傷害並獲得 沉重暈眩 累積，但你衝刺期間來自其他來源的傷害不會施加 沉重暈眩 或中斷你的衝刺。
+ 狂躁金屬 技能持續期間，位於你 存在範圍 內的 埋藏之刃 會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
  狂躁金屬
  漂浮劍刃投射物
  [DNT] Spiritrealm Infusions 
@@ -219,7 +222,7 @@ SupportGemClarity ">
  極寒墓守
  極寒憾破
  輝耀 從你的頭盔放射耀眼光芒，根據你的 照亮範圍 點燃 你周遭的敵人。
- 拿馬乎之魂 當你使用 先祖強化 的 火焰 法術 擊中 敵人時，召喚一名拿馬乎之魂。拿馬乎之魂會尋找敵人並施放你的先祖怒炎法術。
+ 拿馬乎之魂 當由你或你的 主要 召喚物 使用 先祖強化 的 火焰 法術 擊中 敵人時，召喚一名拿馬乎之魂。拿馬乎之魂會尋找敵人並施放你的先祖怒炎法術。
  拿馬乎之魂
  先祖怒炎
  狂宴之刃 啟動時， 偷取 無法修復你的生命，而是改為會累積血償。當你累積足夠的血償，你會失去所有累積數量已獲得 鮮血收割 ，持續一段時間。
@@ -412,8 +415,11 @@ SupportGemClarity ">
  Fire Spell on Hit While active, gains Energy when you Hit enemies with Melee Attacks and triggers socketed Fire spells on reaching maximum Energy .
  Void Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit .
  Void Illusion
- Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The same explosion is also Triggered if you are Hit while Sprinting .
+ Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The similar explosion is also Triggered if you are Hit while Sprinting .
  Shadow Illusion
+ Create Shade
+ Shade Explosion
+ Sprint Explosion
  Crackling Palm When you Hit with Unarmed Melee Attacks , calls down lightning bolts which deal Unarmed Attack damage to all surrounding enemies.
- Future-Past Hinekora observes your Future-Past granting you the opportunity to subvert a lesser fate. After a period of Hindsight, she will grant you her Foresight, which prevents you from avoiding Hits while Dodge Rolling. When you are Hit while Dodge Rolling, Hinekora restores you to full Life immediat
+ Future-Past Hinekora observes your Future-Past granting you the opportunity to subvert a lesser fate. After a period of Hindsight, she will grant you her Foresight, which prevents you from avoiding Hits while Dodge Rolling. When you are Hit while Dodge 
 ```

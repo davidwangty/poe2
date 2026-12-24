@@ -1,6 +1,6 @@
 # 延長持續時間 I / Prolonged Duration I
 
-> 來源 https://poe2db.tw/tw/Prolonged_Duration_I · 擷取 2026-12-15T13:22:52.595Z
+> 來源 https://poe2db.tw/tw/Prolonged_Duration_I · 擷取 2026-12-24T04:06:22.388Z
 
 **說明:** 輔助任何具持續時間的技能，延長其持續時間。
 
@@ -25,8 +25,8 @@ SupportGemPersistence ">
  技能寶石 /10 
  階級 寶石 
  1 毒爆箭矢 , 烈焰之牆 , 屍術矢 , 旋風 , 纏繞 , 火山 
- 3 震波圖騰 , 藤蔓箭矢 , 活體炸彈 , 風暴之鐘 , 撼敵之掌 
- 4 拾荒者護板 , 憤怒狂靈 , 凋零光環 , 戰爭之旗 , 恢復期 , 殘猛狂怒 , 狂躁金屬 , 祕法招架 
+ 3 震波圖騰 , 藤蔓箭矢 , 風暴之鐘 , 撼敵之掌 
+ 4 拾荒者護板 , 憤怒狂靈 , 凋零光環 , 戰爭之旗 , 恢復期 , 殘猛狂怒 , 狂躁金屬 , 祕法招架 , 索拉萊之魂 
  5 電極箭矢 , 風暴漩渦 , 劇痛獻祭 , 殭屍復甦 , 毒氣擲彈 , 閃電風暴 
  7 炎火脈動 , 毒氣箭矢 , 電流印記 , 冰凍印記 , 法術圖騰 , 風切居合 
  8 殘留幻象 , 碎片清除者 , 反抗之旗 , 幻影投射 , 木質外膚 
@@ -49,7 +49,7 @@ SupportGemPersistence ">
  輔助寶石 
  ItemType
  Metadata/Items/Gems/SupportGemPersistence
- Supported Gem /268 
+ Supported Gem /269 
  震波圖騰 召出一個 圖騰 重擊 附近地面，對附近敵人造成多次傷害。 碎裂地面 被此 重擊 擊中時會噴發，對身處其中的敵人造成傷害。 圖騰 無法製造 碎裂地面 。此技能可以在 變形 期間使用。
  震波圖騰
  震波重擊
@@ -90,8 +90,8 @@ SupportGemPersistence ">
  爆炸長矛 投出一把彈頭 長矛 ，穿透敵人並刺入其落地的地形。 長矛 會在 引爆時間 結束或被 引爆 時爆炸。擁有 狂怒球 時會將其消耗以立即產生爆炸，在 X 型範圍內造成更多傷害，並製造 點燃地面 。
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  電流印記 對一個目標施加 印記 ，使其更容易被 觸電 。當帶有印記的目標 觸電 時，印記會 啟動 ，賦予一個給予額外 閃電傷害 的 增益效果 並 消耗 該 印記 。當你持有該 增益效果 時， 標記 其他敵人會移除 增益效果 。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  幻影投射 啟動時，閃避翻滾會 觸發 一道幻影，在短時間內使用插槽中的 投射物 攻擊 ，之後消失。
  幻影投射
  幻影投射
@@ -123,14 +123,14 @@ SupportGemPersistence ">
  閃電傳送 如果一名敵人處於 撲殺 門檻內，則傳送至目標體內，使其發生劇烈爆炸；反之則為其施加 減益效果 ，使其在減益持續時間內若生命降至 撲殺 門檻時觸發同樣的效果。此技能也可以對天雷之珠的 投射物 使用。傳送時目標會被摧毀，且爆炸會對周圍的敵人造成 閃電 傷害。以敵人為目標時，該爆炸也會創造出 感電地面 。成功使用時會產生一道 閃電 灌注 。會對 撲殺 門檻內的敵人以醒目提示標註。
  烈炎風暴 在目標區域降下火焰之雨。可 消耗 所有三種的 元素灌注 ，受 火焰灌注 時明顯增大、受 閃電灌注 時會產生雷彈，而受 冰冷灌注 時會降下寒冰彈。
  元素要害 在短暫延遲後，對一片區域內的所有目標降下 詛咒 ，降低其 元素 抗性 。
- 燒毀 透過任何技能消耗魔力來獲得燃料，並使用累積的燃料施展一道 火焰 波浪，對你前方的敵人施加 點燃 。你 引導 的時間越長，火焰就越熾烈。情況許可時，會 消耗 一道 火焰 灌注 來產生 點燃地面 。使用此技能時無法獲得燃料。
+ 燒毀 透過任何技能消耗魔力來獲得燃料，接著使用累積的燃料從手中喚出一道 火焰 洪流，對你前方的敵人施加 點燃 。若允許，會 消耗 一個 火焰 灌注 來同時產生 點燃地面 。使用此技能時無法獲得燃料。
  製燭者的焚炎 從手中召喚出一道 火焰 洪流， 點燃 前方的敵人。火焰會隨著你持續 引導 而逐漸增強。如果允許，會 消耗 一個 火焰 灌注 ，以大幅提高射程並施加 曝曬 。
  靈魂抽取 向前伸出手臂 引導 並撕裂敵人的靈魂，造成 混沌 傷害。移除敵人身上的 衰敗 可巨幅增加造成的傷害。
  天雷之珠 發射一個緩慢移動、可穿越敵人的 投射物 。該 投射物 本身無法 擊中 敵人，但會不斷對附近敵人釋放 閃電 。情況許可時，會消耗 火焰 灌注 來造成持續緩速，在行進過程中產生 點燃地面 ，並在消散後爆炸，對一個區域造成 火焰 傷害。
  骸骨奉獻 使用骨刺刺穿一個骷髏以在骨刺存在的時間內為你的 召喚物 施加護盾，降低他們受到的 擊中 傷害。當受到的 擊中 傷害超過一定門檻，該 召喚物 的護盾會吸收那次 擊中 的所有傷害，然後護盾會引爆。骨刺屬於 召喚物 ，並且會為自己施加護盾。如果骨刺死亡，你其他 召喚物 身上的護盾會消失。
  寒霜爆 產生一顆脈動冰霜 球體 。每次脈動對附近敵人造成 元素 曝曬 。 球體 持續時間結束時會 引爆 ，對周圍敵人造成 冰冷 傷害，並留下一道 冰冷 灌注 。
  風暴漩渦 創造一個會對周圍敵人發射 連鎖 雷 彈的電能 球體 。 球體 在持續時間結束時會留下一道 閃電灌注 痕跡 。
- 瘟疫 使一名敵人受到 混沌 持續傷害的 減益效果 。如果該敵人在受到瘟疫影響時死亡，其會擴散目標上自身的效果、 詛咒 、和其他 混沌 持續傷害 減益效果 至附近的敵人身上。以此方式 擴散 的每個 中毒 會擴散至範圍內的單一目標，其他被擴散的 減益效果 則會擴散至所有目標。若復活或引爆受到瘟疫影響的屍體， 召喚物 或爆炸則會在擊中時散播瘟疫。
+ 瘟疫 使一名敵人受到 混沌 持續傷害的 減益效果 。如果該敵人在受到瘟疫影響時死亡，其會擴散目標上自身的效果、 詛咒 、和其他 混沌 持續傷害 減益效果 至附近的敵人身上。以此方式 擴散 的每個 中毒 會 擴散 至範圍內固定數量的目標，其他被擴散的 減益效果 則會 擴散 至所有目標。若復活或引爆受到瘟疫影響的屍體， 召喚物 或爆炸則會在[HitDamage|擊中]時散播瘟疫。
  死亡凋零 引導衰弱的咒術，讓範圍內的敵人受到 凋零 。
  靈魂吸取 發射一個 投射物 ，對擊中的敵人施加強力的 混沌 持續傷害減益效果。
  骷髏巨獸 啟動以召喚力量超群的 復甦 骷髏蠻兵，其可以 暈眩 可暈眩 的敵人，可經由 號令 施放 戰吼 。該 戰吼 會 威嚇 附近敵人，並 消耗 敵人身上的 冰凍 來對其周圍區域造成傷害。
@@ -174,7 +174,7 @@ SupportGemPersistence ">
  凜冬裂片
  寒冰碎片
  分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  瀆神祭祀 以粗陋符文標記一具 屍體 ，對周圍敵人造成 混沌 持續傷害。祭祀結束後會消耗該 屍體 ，而你會獲得一個 暴擊球 。
  靈魂獻祭 用骨刺穿透一具骷髏，在骨刺持續期間賦予你強力的 法術 傷害 增益效果 。無法影響你的 召喚物 。骨刺本身也被視為 召喚物 。如果它死亡，效果就會立即結束。
  黑暗雕像 召出一個 圖騰 ，對帶有 混沌 持續傷害 減益效果 的敵人進行猛烈攻擊。
@@ -197,7 +197,7 @@ SupportGemPersistence ">
  恢復期
  冰風暴 呼喚無數寒冰彈如冰雹一般灑落在目標區域。前方敵人身上的 冰緩 和 冰凍 會被 消耗 ，透過製造強化冰彈為冰風暴提供燃料。
  鏡面折射 反射鏡面會在你的 存在 中週期性的出現。以 法術 投射物 擊中 鏡面時會使其碎裂，在被摧毀的鏡面處以新星狀環繞複製該投射物。被複製的 投射物 可以再透過碰撞其他鏡面被複製。
- 索拉萊之魂 啟動期間，由你自身使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
+ 索拉萊之魂 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
  熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
  阿茲莫里巨狼 召喚一隻遠古的 復甦 阿茲莫里巨狼，被 號令 時將會嚎叫並呼喚魂靈開始永恆狩獵。其攻擊時將會 癱瘓 目標，且可以猛撲撕咬以施加 流血 ，或嚎叫並啟發周遭友方。
  阿茲莫里巨狼
@@ -205,6 +205,7 @@ SupportGemPersistence ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  蓄血儲備 啟動時，將你透過 偷取 恢復的生命按一定比例儲存為血液。使用此技能會劇烈噴出儲存的血液，在短時間內對你周圍的敵人造成傷害。
  蓄血儲備
  蓄血儲備
@@ -241,6 +242,7 @@ SupportGemPersistence ">
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
  寒冰軌跡 向後方跳躍並以你的長杖擊碎地面以呼喚 冰晶 ，在周圍創造出可由你和敵人傷害的 冰緩地面 。 冰晶 遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
  幻影箭矢 發射一支箭矢嵌入擊中處，並持續一小段時間。持續時間結束後，箭矢會以靈體烈焰的形式爆炸，化為灰燼並對敵人造成傷害，且有高機率使其 點燃 。若該爆炸 點燃 任何敵人，則也會對範圍內的敵人施加 點燃 。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
  祕法招架 啟動期間，隨時間為你的 招架 灌注祕法之力。當完全灌注時，你下一次成功的 招架 會 觸發 祕法波動，對所有 擊中 的敵人施加 招架減益 ，並在短時間內強化你的武器以賦予魔力 偷取 。
  祕法招架
  祕法波動
@@ -311,6 +313,9 @@ SupportGemPersistence ">
  虛空幻象
  暗影幻象 啟動期間，每當你翻滾閃避時便會創造一個短暫存在的 幽影 。以此方式創造的 幽影 擁有 1 點生命，若被敵人 擊中 摧毀則會 觸發 一次爆炸。若你在 衝刺 期間被 擊中 ，也會 觸發 相同的爆炸。
  暗影幻象
+ 創造幽影
+ 幽影爆炸
+ 幽影爆炸
  雙靈波動 賦予你的武器 波動 。該武器的非 近戰 投射物 攻擊 會消耗 波動 ，使得射出的 投射物 在抵達飛行終點時爆炸。
  黏油轟擊 變形 成 飛龍型態 並對敵人噴吐 油 ，在 投射物 著地的位置造成 油滑地面 。 如果可以，則會消耗一顆 暴擊球 來改為 引導 連續但不會造成的 油滑地面 通電 油 。 投射物 會以一連串的形式發射，使複數 投射物 能 擊中 同一目標。
  火焰吐息 變形 成 飛龍型態 並飛向高空，以一道火焰吐息燃盡敵人。會在短暫時間後結束 引導 ，但可以透過消耗 盛怒 延長。如果可以，則會消耗一顆 暴擊球 來 賦能 技能， 獲得 額外 閃電 傷害並減少消耗 盛怒 的速度。
@@ -357,10 +362,7 @@ SupportGemPersistence ">
  星裔猛襲 透過 冰凍 或 冰緩 敵人來累積 榮耀 。當你達到最大 榮耀 時，你可以向後躍起，將 錘 像墜落的彗星般全力砸向目標。碰撞會釋放 熔岩裂隙 ，並導致星辰在該區域短暫落下。
  裂地刺穿 快速連續向前刺擊三次。連擊的 最終打擊 會向前鑽刺，快速造成額外 擊中 並施加 流血 。在 準備姿態 下使用此技能時，會立即施放 最終打擊 ；此外，若你處於 血腥姿態 ，鑽刺第一次 擊中 每個敵人時會釋放鮮血新星；若你處於 沙戮姿態 ，則會釋放沙盤。
  阿茲莫里群落 啟動時，在擊殺受 元素異常狀態 影響的敵人、或擊中受 元素異常狀態 影響的稀有和傳奇敵人時，會召喚短暫存活的阿茲莫里群落。這些群集為無法被指定的 召喚物 ，且會追捕並 攻擊 周遭的敵人，在 擊中 時施加 仙靈之火 。
- 午夜天頂 啟動時，使用其他技能造成 暴擊 擊中 並擊殺目標，或對強大目標造成 暴擊 擊中 時，會使你獲得極地花瓣。一旦擁有足夠的極地花瓣，它們將被 消耗 ，並在最近一個目標附近創造 冰晶 。
- 滅世天切 引導 以力量包覆你的劍刃，釋放時將天地一分為二。在 血腥或沙戮姿態 下使用此技能，會製造 鮮血地面 或一道具傷害性的風牆。每層 階段 都會增加 打擊 的範圍與傷害。此技能擁有獨立的 攻擊 時間。
- 艾格納之牙 向左右各揮動一次你的 劍 ，在前方形成兩道由尖牙般的 冰晶 構成的冰牆。接著讓你的劍刃覆上冰霜，再將其 重擊 向地面，造成傷害並摧毀範圍內的 冰晶 。
- 風切居合 消耗所有 狂怒球 以疾風包覆
+ 午夜天頂 啟動時，使用其他技能造成 暴擊 擊中 並擊殺目標，或對強大目標造成 暴擊 擊中 時，會使你獲得極地花瓣。一旦擁有足
 ```
 
 ## English
@@ -381,8 +383,8 @@ SupportGemPersistence ">
  Skill Gems /10 
  Tier Gems 
  1 Poisonburst Arrow , Flame Wall , Unearth , Twister , Entangle , Volcano 
- 3 Shockwave Totem , Vine Arrow , Living Bomb , Tempest Bell , Staggering Palm 
- 4 Scavenged Plating , Raging Spirits , Withering Presence , War Banner , Convalescence , Savage Fury , Seething Metal , Arcane Parry 
+ 3 Shockwave Totem , Vine Arrow , Tempest Bell , Staggering Palm 
+ 4 Scavenged Plating , Raging Spirits , Withering Presence , War Banner , Convalescence , Savage Fury , Seething Metal , Arcane Parry , Spirits of Solerai 
  5 Electrocuting Arrow , Orb of Storms , Pain Offering , Raise Zombie , Gas Grenade , Thunderstorm 
  7 Volcanic Fissure , Gas Arrow , Voltaic Mark , Freezing Mark , Spell Totem , Slicing Winds 
  8 Lingering Illusion , Shard Scavenger , Defiance Banner , Projected Mirage , Barkskin 
@@ -405,7 +407,7 @@ SupportGemPersistence ">
  Support Gems 
  ItemType
  Metadata/Items/Gems/SupportGemPersistence
- Supported Gem /268 
+ Supported Gem /270 
  Shockwave Totem Raise a Totem that Slams the ground around it, repeatedly damaging nearby enemies. Jagged Ground erupts when hit by this Slam , damaging enemies standing on it. The Totem cannot create Jagged Ground . This Skill can be used while Shapeshifted .
  Shockwave Totem
  Shockwave Slam
@@ -446,8 +448,8 @@ SupportGemPersistence ">
  Explosive Spear Hurl a single payload Spear that pierces through enemies and lodges in terrain where it lands. The Spear will explode at the end of its Detonation Time or if Detonated . Consumes a Frenzy Charge if you have one to explode immediately, dealing more damage in a cross-shaped area and creating Ignited Ground .
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Voltaic Mark Mark a target, making them more susceptible to being Electrocuted . When the Marked target is Electrocuted , the Mark Activates , granting a Buff which gives extra Lightning damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff .
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Projected Mirage While active, dodge rolling will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.
  Projected Mirage
  Projected Mirage
@@ -479,14 +481,14 @@ SupportGemPersistence ">
  Lightning Warp Target an enemy to either teleport inside the target's body if they are under the Cull threshold, causing it to violently explode, or to apply a Debuff to them, which will cause the same effect if that enemy falls under the Cull threshold during its duration. Can also be used on Ball Lightning Projectiles . On teleport, the target is destroyed, and the explosion deals Lightning damage to surrounding enemies. If targeting an enemy, the explosion also creates Shocked Ground . Creates a Lightning Infusion on successful use. Highlights enemies that can be Culled .
  Firestorm Rain a storm of flaming bolts over the targeted area. Can Consume all three types of Elemental Infusion , creating a much larger storm when Fire-Infused , causing lightning bolts when Lightning-Infused , and raining ice bolts when Cold-Infused .
  Elemental Weakness Curse all targets in an area after a short delay, lowering their Elemental Resistances .
- Incinerate Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel . Consumes a Fire Infusion if possible to also create Ignited Ground . Cannot gain fuel while using this skill.
+ Incinerate Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. Consumes a Fire Infusion if possible to also create Ignited Ground . Cannot gain fuel while using this skill.
  Candlemaker's Incinerate Conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel . Consumes a Fire Infusion if possible to gain massively increased Range and apply Exposure . 
  Soul Extraction Reach forward and Channel to tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy to do massively increased Damage.
  Ball Lightning Fire a slow-moving Projectile that moves through enemies. The Projectile itself does not Hit enemies, but repeatedly discharges bolts of Lightning at nearby enemies. Consumes a Fire Infusion if possible to slow down over time, create Ignited Ground as it travels, and explode dealing Fire damage in an Area after it dissipates.
  Bone Offering Impale a Skeleton on a bone spike to shield your Minions while the spike remains, reducing the amount of damage taken from Hits . Taking a Hit that deals damage above a certain threshold will cause that Minion's shield to absorb all damage from that Hit , then explode. The bone spike is itself a Minion , and shields itself. If it dies, shields on your other Minions disappear.
  Frost Bomb Create a pulsing Orb of frost. Each pulse inflicts Elemental Exposure on nearby enemies. When the Orb 's duration ends, it Detonates , dealing Cold damage to surrounding enemies and leaving behind a Cold Infusion .
  Orb of Storms Create an Orb of electricity that fires Chaining Lightning bolts at nearby enemies. The Orb leaves behind a Lightning Infusion Remnant when it expires.
- Contagion Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses , and other Chaos damage over time Debuffs on the target to nearby enemies. Each Poison Spread this way is spread to one target in range, other spread [Debuffs] are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to spread Contagion on hit.
+ Contagion Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses , and other Chaos damage over time Debuffs on the target to nearby enemies. Each Poison Spread this way is Spread to a fixed number of targets in range, whereas other Debuffs are Spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to apply Contagion on [HitDamage|Hit].
  Wither Channel a debilitating hex that Withers enemies in the area.
  Essence Drain Fire a Projectile that applies a powerful Chaos damage over time debuff to enemies it hits.
  Skeletal Brute Activate to summon hard-hitting, Reviving Skeletal Brutes that can Stun Primed enemies and Warcry on Command . This Warcry Intimidates nearby enemies and Consumes Freeze on enemies and allies to deal damage in an Area around them.
@@ -501,9 +503,5 @@ SupportGemPersistence ">
  Skeletal Frost Mage Minion
  Command: {0} 
  Ice Bomb
- Skeletal Storm Mage Activate to summon Reviving Skeletal Storm Mages that can call down a lightning strike on dead Skeletons on Command .
- Skeletal Storm Mage Minion
- Command: {0} 
- Death Storm
- Skeletal Cleric Act
+ Skeletal Storm Mage Activate to summon Reviving Skeletal Storm Mages that can call down a lightning strike on dead S
 ```

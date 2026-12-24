@@ -1,6 +1,6 @@
 # 骷髏馬克的容器 / Vessel of Kulemak
 
-> 來源 https://poe2db.tw/tw/Vessel_of_Kulemak · 擷取 2026-12-23T20:24:06.857Z
+> 來源 https://poe2db.tw/tw/Vessel_of_Kulemak · 擷取 2026-12-24T04:08:36.201Z
 
 ## 繁中內容
 

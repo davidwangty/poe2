@@ -1,6 +1,6 @@
 # 迷霧之王 / The King in the Mists
 
-> 來源 https://poe2db.tw/tw/The_King_in_the_Mists · 擷取 2026-12-23T20:11:42.137Z
+> 來源 https://poe2db.tw/tw/The_King_in_the_Mists · 擷取 2026-12-24T04:07:58.555Z
 
 ## 繁中內容
 

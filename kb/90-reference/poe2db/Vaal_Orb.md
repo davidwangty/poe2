@@ -1,6 +1,6 @@
 # 瓦爾寶珠 / Vaal Orb
 
-> 來源 https://poe2db.tw/tw/Vaal_Orb · 擷取 2026-12-23T20:11:50.765Z
+> 來源 https://poe2db.tw/tw/Vaal_Orb · 擷取 2026-12-24T04:08:27.742Z
 
 **說明:** 隨機改造一件物品並使其汙染
 
@@ -50,15 +50,15 @@ CurrencyCorrupt ">
  瓦爾寶珠 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 神聖石 107 瓦爾寶珠 28,866 
- 5.64 崇高石 1 瓦爾寶珠 9,602 
- 1 混沌石 1.63 瓦爾寶珠 273 
+ 1 神聖石 116 瓦爾寶珠 31,234 
+ 5.15 崇高石 1 瓦爾寶珠 9,633 
+ 1 混沌石 1.81 瓦爾寶珠 243 
  瓦爾寶珠 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 神聖石 107 瓦爾寶珠 28,866 
- 5.64 崇高石 1 瓦爾寶珠 9,602 
- 1 混沌石 1.63 瓦爾寶珠 273 
+ 1 神聖石 116 瓦爾寶珠 31,234 
+ 5.15 崇高石 1 瓦爾寶珠 9,633 
+ 1 混沌石 1.81 瓦爾寶珠 243 
  已汙染 Mods /124 
  已汙染物品 
 大部分的物品工藝和修改手段無法使用於已汙染物品。使用已汙染物品不會有懲罰。
@@ -122,7 +122,7 @@ CurrencyCorrupt ">
  1 Item 增加 (20 — 30) %傷害 傷害 
  1 Item 增加 (4 — 6) % 技能速度 速度 
  1 Item 增加 (15 — 20) % 暴擊傷害加成 傷害 暴擊 
- 1 Item 全部技能寶石等級 +1 寶石 
+ 1 Item 全部技能等級 +1 寶石 
  1 Item +(10 — 15) 點 力量 能力 
  1 Item +(10 — 15) 點 敏捷 能力 
  1 Item +(10 — 15) 點 智慧 能力 
@@ -256,154 +256,140 @@ Shift click to unstack.
  Vaal Orb /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Divine Orb 70.1 Vaal Orb 2,131,134 
- 1 Chaos Orb 2.72 Vaal Orb 2,113,331 
- 5.02 Exalted Orb 1 Vaal Orb 499,882 
- Vaal Orb /165 
+ 1 Divine Orb 68.5 Vaal Orb 2,117,059 
+ 1 Chaos Orb 2.7 Vaal Orb 2,074,534 
+ 5.22 Exalted Orb 1 Vaal Orb 483,999 
+ Vaal Orb /163 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Divine Orb 70.1 Vaal Orb 2,131,134 
- 1 Chaos Orb 2.72 Vaal Orb 2,113,331 
- 5.02 Exalted Orb 1 Vaal Orb 499,882 
- 1 Orb of Annulment 19.3 Vaal Orb 20,321 
- 1 Greater Chaos Orb 4.51 Vaal Orb 6,626 
- 1 Orb of Chance 4.81 Vaal Orb 6,028 
- 1.89 Armourer's Scrap 1 Vaal Orb 4,471 
- 1 Perfect Jeweller's Orb 30.9 Vaal Orb 3,708 
- 4.41 Orb of Alchemy 1 Vaal Orb 3,488 
- 1 Greater Jeweller's Orb 1.59 Vaal Orb 3,466 
- 1 Perfect Exalted Orb 86.7 Vaal Orb 2,948 
- 1 Gemcutter's Prism 1.81 Vaal Orb 2,790 
- 1 Perfect Chaos Orb 105 Vaal Orb 2,634 
- 1.31 Blacksmith's Whetstone 1 Vaal Orb 2,296 
- 5.4 Regal Orb 1 Vaal Orb 2,089 
- 1 Greater Exalted Orb 2.88 Vaal Orb 2,063 
- 1 Uncut Support Gem (Level 5) 2.75 Vaal Orb 1,918 
- 1 Greater Iron Rune 5.34 Vaal Orb 1,324 
- 1 Perfect Orb of Augmentation 5.27 Vaal Orb 1,054 
- 1 Glassblower's Bauble 2.27 Vaal Orb 690 
- 1.3 Artificer's Orb 1 Vaal Orb 579 
- 1 Omen of Sinistral Exaltation 4.47 Vaal Orb 456 
- 1 Omen of Resurgence 2.99 Vaal Orb 437 
- 1 Arcanist's Etcher 1.16 Vaal Orb 334 
- 70.7 Verisium 1 Vaal Orb 284 
- 1 Fracturing Orb 37.9 Vaal Orb 265 
- 1 Greater Storm Rune 2.56 Vaal Orb 264 
- 1 Greater Glacial Rune 2.44 Vaal Orb 237 
- 1 Greater Desert Rune 2.76 Vaal Orb 232 
- 37.3 Orb of Augmentation 1 Vaal Orb 174 
- 1 Omen of Dextral Exaltation 3.84 Vaal Orb 146 
- 1.54 Uncut Skill Gem (Level 18) 1 Vaal Orb 112 
- 1 Perfect Orb of Transmutation 1.14 Vaal Orb 112 
- 1 Greater Essence of Enhancement 2.9 Vaal Orb 90 
- 1 Medved's Crest of the Circle 5.38 Vaal Orb 86 
+ 1 Divine Orb 68.5 Vaal Orb 2,117,059 
+ 1 Chaos Orb 2.7 Vaal Orb 2,074,534 
+ 5.22 Exalted Orb 1 Vaal Orb 483,999 
+ 1 Orb of Annulment 21 Vaal Orb 25,348 
+ 1 Greater Chaos Orb 4.53 Vaal Orb 8,099 
+ 1 Orb of Chance 4.67 Vaal Orb 5,450 
+ 1.82 Armourer's Scrap 1 Vaal Orb 4,459 
+ 1 Perfect Jeweller's Orb 31.9 Vaal Orb 4,116 
+ 4.41 Orb of Alchemy 1 Vaal Orb 3,700 
+ 1 Perfect Chaos Orb 112 Vaal Orb 3,486 
+ 1 Greater Jeweller's Orb 1.67 Vaal Orb 3,254 
+ 1 Perfect Exalted Orb 97.5 Vaal Orb 3,024 
+ 1 Greater Exalted Orb 3.17 Vaal Orb 2,880 
+ 1 Gemcutter's Prism 1.84 Vaal Orb 2,648 
+ 1 Uncut Support Gem (Level 5) 2.98 Vaal Orb 2,489 
+ 1.3 Blacksmith's Whetstone 1 Vaal Orb 2,200 
+ 5.34 Regal Orb 1 Vaal Orb 2,017 
+ 1 Greater Iron Rune 4.82 Vaal Orb 1,465 
+ 1 Perfect Orb of Augmentation 5.41 Vaal Orb 1,179 
+ 1 Glassblower's Bauble 2.24 Vaal Orb 800 
+ 1 Omen of Resurgence 2.99 Vaal Orb 569 
+ 1.1 Artificer's Orb 1 Vaal Orb 545 
+ 1 Omen of Sinistral Exaltation 5 Vaal Orb 495 
+ 78.9 Verisium 1 Vaal Orb 453 
+ 1 Arcanist's Etcher 1.18 Vaal Orb 426 
+ 1 Fracturing Orb 38.8 Vaal Orb 349 
+ 1 Omen of Dextral Exaltation 3.88 Vaal Orb 341 
+ 1 Greater Glacial Rune 2.67 Vaal Orb 286 
+ 1 Greater Storm Rune 2.74 Vaal Orb 263 
+ 1 Greater Desert Rune 2.86 Vaal Orb 246 
+ 42 Orb of Augmentation 1 Vaal Orb 156 
+ 1 Perfect Orb of Transmutation 1.17 Vaal Orb 124 
+ 1 Medved's Crest of the Circle 6.83 Vaal Orb 82 
  1 Uncut Skill Gem (Level 1) 5.33 Vaal Orb 80 
- 1 Uncut Skill Gem (Level 17) 1.57 Vaal Orb 77 
  1 Omen of Abyssal Echoes 75 Vaal Orb 75 
- 1 Omen of Bartering 6.17 Vaal Orb 74 
- 1 Omen of Amelioration 8.22 Vaal Orb 74 
- 36.2 Orb of Transmutation 1 Vaal Orb 73 
- 9.38 Lesser Jeweller's Orb 1 Vaal Orb 73 
- 1 Uncut Skill Gem (Level 19) 5.58 Vaal Orb 67 
- 1 Soul Core of Tacati 10.2 Vaal Orb 61 
- 1 Gnawed Rib 6.33 Vaal Orb 57 
- 1 Gnawed Jawbone 4.18 Vaal Orb 46 
- 1 Preserved Jawbone 2 Vaal Orb 46 
+ 1 Uncut Skill Gem (Level 19) 3.57 Vaal Orb 75 
+ 1 Omen of Bartering 5.62 Vaal Orb 73 
+ 29.5 Orb of Transmutation 1 Vaal Orb 68 
+ 1.06 Uncut Skill Gem (Level 17) 1 Vaal Orb 67 
+ 2.82 Uncut Skill Gem (Level 18) 1 Vaal Orb 65 
+ 1 Soul Core of Tacati 7.63 Vaal Orb 61 
+ 1 Uncut Support Gem (Level 4) 2.8 Vaal Orb 56 
+ 10.5 Lesser Jeweller's Orb 1 Vaal Orb 53 
+ 1 Omen of Amelioration 6.13 Vaal Orb 49 
+ 1 Greater Essence of Enhancement 1.25 Vaal Orb 45 
+ 1 Preserved Rib 1.73 Vaal Orb 45 
  1 Omen of Whittling 40 Vaal Orb 40 
+ 1 Uncut Skill Gem (Level 16) 1.9 Vaal Orb 38 
+ 1 Preserved Jawbone 2.57 Vaal Orb 36 
+ 1 Preserved Collarbone 3.78 Vaal Orb 34 
+ 1 Idol of Ralakesh 17 Vaal Orb 34 
  1 Ancient Jawbone 16 Vaal Orb 32 
+ 1 Uncut Skill Gem (Level 12) 1.55 Vaal Orb 31 
+ 1.03 Uncut Skill Gem (Level 15) 1 Vaal Orb 30 
  1 Concentrated Liquid Fear 30 Vaal Orb 30 
- 1 Perfect Regal Orb 1.76 Vaal Orb 30 
- 1.03 Uncut Skill Gem (Level 15) 1 Vaal Orb 29 
- 345 Scroll of Wisdom 1 Vaal Orb 27 
- 1.41 Greater Orb of Augmentation 1 Vaal Orb 27 
- 1 Uncut Skill Gem (Level 4) 2.6 Vaal Orb 26 
+ 1 Gnawed Jawbone 2.55 Vaal Orb 28 
+ 1.81 Greater Orb of Transmutation 1 Vaal Orb 27 
+ 353 Scroll of Wisdom 1 Vaal Orb 27 
+ 1 Perfect Regal Orb 1.73 Vaal Orb 26 
+ 1 Gnawed Rib 2.6 Vaal Orb 26 
+ 3.08 Greater Orb of Augmentation 1 Vaal Orb 25 
  1 Soul Core of Topotante 6 Vaal Orb 24 
- 1.09 Uncut Support Gem (Level 4) 1 Vaal Orb 23 
- 1 Uncut Skill Gem (Level 13) 1.35 Vaal Orb 23 
- 2.91 Greater Regal Orb 1 Vaal Orb 22 
- 1 Greater Essence of Opulence 20 Vaal Orb 20 
- 1 Deadly Fate 10 Vaal Orb 20 
- 1 Primate Idol 6.33 Vaal Orb 19 
- 1.32 Uncut Support Gem (Level 3) 1 Vaal Orb 19 
- 1 Cowardly Fate 5.67 Vaal Orb 17 
- 1 Uncut Skill Gem (Level 16) 3.4 Vaal Orb 17 
- 1 uruks-smelting 1.6 Vaal Orb 16 
- 1 Soul Core of Opiloti 3 Vaal Orb 15 
- 1 Greater Inspiration Rune 3 Vaal Orb 15 
- 1 Uncut Skill Gem (Level 12) 1 Vaal Orb 14 
- 1 Greater Body Rune 2.8 Vaal Orb 14 
- 1.08 Preserved Rib 1 Vaal Orb 12 
- 1 Greater Rebirth Rune 2 Vaal Orb 12 
+ 1 Uncut Skill Gem (Level 4) 2.75 Vaal Orb 22 
+ 1 Uncut Skill Gem (Level 13) 1.13 Vaal Orb 18 
+ 1 Primate Idol 4 Vaal Orb 16 
+ 1 Soul Core of Opiloti 2.67 Vaal Orb 16 
+ 3.06 Greater Regal Orb 1 Vaal Orb 16 
+ 1 uruks-smelting 1.5 Vaal Orb 15 
+ 1 Cowardly Fate 7 Vaal Orb 14 
+ 1 Greater Body Rune 3.25 Vaal Orb 13 
  1 Greater Essence of Haste 12 Vaal Orb 12 
  1 Lesser Glacial Rune 4 Vaal Orb 12 
  1 Hedgewitch Assandra's Rune of Wisdom 12 Vaal Orb 12 
  1 Medved's Saga 12 Vaal Orb 12 
- 1 Preserved Collarbone 3.67 Vaal Orb 11 
- 1 Uncut Spirit Gem (Level 17) 5.5 Vaal Orb 11 
- 1 Uncut Skill Gem (Level 14) 1 Vaal Orb 10 
- 1 Idol of Ralakesh 5 Vaal Orb 10 
+ 1.64 Uncut Support Gem (Level 3) 1 Vaal Orb 11 
+ 1 Greater Essence of Seeking 5.5 Vaal Orb 11 
+ 1 Greater Essence of Electricity 2 Vaal Orb 10 
+ 1 Perfect Essence of Abrasion 1.43 Vaal Orb 10 
  1 Omen of Putrefaction 10 Vaal Orb 10 
- 1 Greater Robust Rune 1.8 Vaal Orb 9 
- 1 Perfect Essence of Abrasion 1.29 Vaal Orb 9 
- 1.38 Chance Shard 1 Vaal Orb 8 
- 1 Greater Essence of Electricity 4 Vaal Orb 8 
- 1 Greater Essence of the Infinite 1 Vaal Orb 8 
+ 1.1 Greater Essence of the Infinite 1 Vaal Orb 10 
+ 1 Uncut Spirit Gem (Level 11) 2.25 Vaal Orb 9 
+ 1 Greater Mind Rune 1.14 Vaal Orb 8 
  1 Exceptional Verisium 8 Vaal Orb 8 
- 1 Lesser Desert Rune 3.5 Vaal Orb 7 
- 1 Uncut Skill Gem (Level 7) 1 Vaal Orb 7 
- 1 Greater Mind Rune 1.4 Vaal Orb 7 
  1 Uncut Spirit Gem (Level 14) 1.75 Vaal Orb 7 
- 1 Vorana's Crest of the Scythe 1.2 Vaal Orb 6 
- 1 Omen of Dextral Crystallisation 1 Vaal Orb 6 
- 1 Uncut Spirit Gem (Level 11) 1.5 Vaal Orb 6 
- 1 Perfect Essence of Sorcery 2 Vaal Orb 6 
- 1 Greater Resolve Rune 1.2 Vaal Orb 6 
- 1 Boar Idol 3 Vaal Orb 6 
+ 1 Perfect Essence of Battle 2.33 Vaal Orb 7 
+ 1 Expedition Logbook 7 Vaal Orb 7 
  1 Rune of the Hunt 3 Vaal Orb 6 
- 1 arakaalis-lust 1 Vaal Orb 5 
- 1 Uncut Skill Gem (Level 11) 1 Vaal Orb 5 
+ 1 Uncut Spirit Gem (Level 19) 3 Vaal Orb 6 
+ 1 Greater Robust Rune 3 Vaal Orb 6 
+ 1 Uncut Skill Gem (Level 5) 2 Vaal Orb 6 
  1 Stag Idol 5 Vaal Orb 5 
+ 1 Boar Idol 5 Vaal Orb 5 
+ 1 Greater Rebirth Rune 1.67 Vaal Orb 5 
+ 1 Perfect Essence of Sorcery 2.5 Vaal Orb 5 
+ 1 Uncut Spirit Gem (Level 6) 1 Vaal Orb 5 
  1 Hayoxi's Soul Core of Heatproofing 5 Vaal Orb 5 
- 1 Perfect Essence of Battle 2.5 Vaal Orb 5 
- 1 Uncut Spirit Gem (Level 13) 1 Vaal Orb 4 
- 1.5 Uncut Support Gem (Level 1) 1 Vaal Orb 4 
+ 1 Rune of the Blossom 2.5 Vaal Orb 5 
+ 1 Cryptic Key 1 Vaal Orb 5 
+ 1 Omen of Dextral Necromancy 2.5 Vaal Orb 5 
+ 1.25 Greater Resolve Rune 1 Vaal Orb 4 
  1 Uncut Spirit Gem (Level 10) 4 Vaal Orb 4 
- 1 Greater Essence of Abrasion 1 Vaal Orb 3 
+ 1 Uncut Skill Gem (Level 11) 1 Vaal Orb 4 
+ 1 Uncut Skill Gem (Level 14) 1.33 Vaal Orb 4 
+ 1 Omen of Sinistral Necromancy 2 Vaal Orb 4 
  1 Perfect Essence of Insulation 3 Vaal Orb 3 
  1 Greater Stone Rune 1.5 Vaal Orb 3 
- 1 Uncut Spirit Gem (Level 6) 1 Vaal Orb 3 
- 1 Rune of the Blossom 3 Vaal Orb 3 
+ 1 Lesser Desert Rune 3 Vaal Orb 3 
+ 1 Uncut Skill Gem (Level 7) 1 Vaal Orb 3 
  1 tecrods-revenge 3 Vaal Orb 3 
- 1 ailiths-chimes 1 Vaal Orb 3 
- 2 Greater Essence of Thawing 1 Vaal Orb 2 
- 1 Uncut Spirit Gem (Level 18) 1 Vaal Orb 2 
- 3 Greater Essence of Sorcery 1 Vaal Orb 2 
- 1 tacatis-ire 2 Vaal Orb 2 
- 1.5 Perfect Essence of the Body 1 Vaal Orb 2 
- 1 Greater Adept Rune 1 Vaal Orb 2 
- 1 Greater Orb of Transmutation 1 Vaal Orb 2 
+ 1 Uncut Spirit Gem (Level 5) 1 Vaal Orb 3 
+ 3 Neural Catalyst 1 Vaal Orb 3 
+ 1 Uncut Skill Gem (Level 6) 1 Vaal Orb 3 
+ 4 Greater Essence of Sorcery 1 Vaal Orb 3 
+ 1 Greater Essence of Abrasion 1 Vaal Orb 2 
+ 1 Uncut Spirit Gem (Level 13) 1 Vaal Orb 2 
  1 Perfect Essence of Enhancement 1 Vaal Orb 2 
  1 Farrul's Rune of the Hunt 1 Vaal Orb 2 
  1 Greater Essence of Insulation 2 Vaal Orb 2 
  1 vruuns-inevitability 1 Vaal Orb 2 
  1 Ancient Rune of Witchcraft 1 Vaal Orb 2 
- 1 dominus-grasp 1 Vaal Orb 1 
- 1 Rune of Vital Flame 1 Vaal Orb 1 
- 1 Idol of Thruldana 1 Vaal Orb 1 
- 1 Vaal Arcanist's Infuser 1 Vaal Orb 1 
- 1 Iron Rune 1 Vaal Orb 1 
- 1 Passion of Aldur 1 Vaal Orb 1 
- 1 morganas-tempest 1 Vaal Orb 1 
- 1 Uncut Skill Gem (Level 5) 1 Vaal Orb 1 
- 1 rathas-assault 1 Vaal Orb 1 
- 1 Glacial Rune 1 Vaal Orb 1 
- 1 Greater Essence of Command 1 Vaal Orb 1 
- 1 Uncut Spirit Gem (Level 7) 1 Vaal Orb 1 
- 1 Mind Rune 1 Vaal Orb 1 
- 1 Uncut Support Gem (Level 2) 1 Vaal Orb 1 
- 1 Olroth's Crest of the Sun 1 Vaal Orb 1 
- 1 Wolf Idol 1 Vaal Orb 1 
- 1 Ancient Rune of Prowess 1 Vaal Orb 1 
+ 1 Vorana's Crest of the Scythe 1 Vaal Orb 2 
+ 1 Uncut Skill Gem (Level 9) 1 Vaal Orb 2 
+ 1 bhatairs-vengeance 1 Vaal Orb 2 
+ 1 Perfect Essence of Thawing 1 Vaal Orb 2 
+ 3 Greater Essence of the Body 1 Vaal Orb 2 
+ 1 Idol of Grold 1 Vaal Orb 2 
+ 1 Essence of Abrasion 2 Vaal Orb 2 
+ 1 Gnawed Collarbone 2 Vaal Orb 2 
  2 Lesser Essence of Thawing 1 Vaal Orb 1 
  1 Uncut Spirit Gem (Level 4) 1 Vaal Orb 1 
  1 Tacati's Soul Core of Affliction 1 Vaal Orb 1 
@@ -413,18 +399,30 @@ Shift click to unstack.
  1 Uncut Spirit Gem (Level 15) 1 Vaal Orb 1 
  1 Flesh Catalyst 1 Vaal Orb 1 
  1 Soul Core of Cholotl 1 Vaal Orb 1 
- 1 Uncut Spirit Gem (Level 19) 1 Vaal Orb 1 
- 1 Uncut Skill Gem (Level 9) 1 Vaal Orb 1 
+ 1 Greater Adept Rune 1 Vaal Orb 1 
  1 uhtreds-rite 1 Vaal Orb 1 
+ 2 Perfect Essence of the Body 1 Vaal Orb 1 
+ 1 Uncut Spirit Gem (Level 17) 1 Vaal Orb 1 
  1 Uncut Spirit Gem (Level 12) 1 Vaal Orb 1 
  1 Perfect Essence of Electricity 1 Vaal Orb 1 
  1 Thane Myrk's Rune of Summer 1 Vaal Orb 1 
- 1 bhatairs-vengeance 1 Vaal Orb 1 
- 1 Perfect Essence of Thawing 1 Vaal Orb 1 
+ 2 Chance Shard 1 Vaal Orb 1 
  1 Diluted Liquid Greed 1 Vaal Orb 1 
  1 Essence of the Body 1 Vaal Orb 1 
  1 Lesser Essence of the Body 1 Vaal Orb 1 
- 1 Uncut Spirit Gem (Level 5) 1 Vaal Orb 1 
+ 1 Uncut Skill Gem (Level 3) 1 Vaal Orb 1 
+ 3 Essence of Enhancement 1 Vaal Orb 1 
+ 1 Greater Essence of Ruin 1 Vaal Orb 1 
+ 1 Omen of the Liege 1 Vaal Orb 1 
+ 1 Thane Grannell's Rune of Mastery 1 Vaal Orb 1 
+ 1 Chilling Flux 1 Vaal Orb 1 
+ 1 Crackling Flux 1 Vaal Orb 1 
+ 1 Omen of Greater Exaltation 1 Vaal Orb 1 
+ 2 Uncut Support Gem (Level 1) 1 Vaal Orb 1 
+ 1 Lesser Essence of Electricity 1 Vaal Orb 1 
+ 1 Greater Essence of Alacrity 1 Vaal Orb 1 
+ 1 Soul Core of Citaqualotl 1 Vaal Orb 1 
+ 1 ailiths-chimes 1 Vaal Orb 1 
  1 Breath of Aldur 1 Vaal Orb 1 
  1 Warding Rune of Annihilation 1 Vaal Orb 1 
  Corrupted Mods /125 

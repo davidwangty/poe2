@@ -1,6 +1,6 @@
 # 多里亞尼的凱旋 / Doryani's Triumph
 
-> 來源 https://poe2db.tw/tw/Doryanis_Triumph · 擷取 2026-12-23T20:24:09.013Z
+> 來源 https://poe2db.tw/tw/Doryanis_Triumph · 擷取 2026-12-24T04:03:56.081Z
 
 ## 繁中內容
 

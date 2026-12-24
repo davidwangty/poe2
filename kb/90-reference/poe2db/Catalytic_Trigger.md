@@ -1,6 +1,6 @@
 # 催化觸發 / Catalytic Trigger
 
-> 來源 https://poe2db.tw/tw/Catalytic_Trigger · 擷取 2026-12-15T05:00:02.283Z
+> 來源 https://poe2db.tw/tw/Catalytic_Trigger · 擷取 2026-12-24T04:03:02.954Z
 
 **說明:** 敵人每有一種異常狀態，即有10%機率使你於擊殺他們時獲得一次你陷阱的冷卻使用次數
 

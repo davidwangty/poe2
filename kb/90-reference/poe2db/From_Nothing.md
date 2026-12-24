@@ -1,6 +1,6 @@
 # 從無到有 鑽石 / From Nothing
 
-> 來源 https://poe2db.tw/tw/From_Nothing · 擷取 2026-12-20T01:35:22.808Z
+> 來源 https://poe2db.tw/tw/From_Nothing · 擷取 2026-12-24T04:04:38.775Z
 
 **說明:** 範圍Passive Skill內的天賦可以在沒有連結你的天賦樹下被配置
 

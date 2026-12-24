@@ -1,6 +1,6 @@
 # 先祖怒嚎 II / Ancestral Call II
 
-> 來源 https://poe2db.tw/tw/Ancestral_Call_II · 擷取 2026-12-21T17:18:16.109Z
+> 來源 https://poe2db.tw/tw/Ancestral_Call_II · 擷取 2026-12-24T04:02:07.081Z
 
 **說明:** 輔助由你自身使用的打擊技能，每隔幾秒提供一次強力的先祖強化。無法輔助由召喚物使用的技能，或具有使用條件的技能。
 
@@ -47,7 +47,7 @@ SupportGemAncestralCallTwo ">
  輔助寶石 
  ItemType
  Metadata/Items/Gem/SupportGemAncestralCallTwo
- Supported Gem /78 
+ Supported Gem /79 
  護甲碎擊 對目標進行一次強而有力的 打擊 ，擊退敵人並削弱他們的 護甲 。
  碎骨 使用近戰 打擊 攻擊敵人。該 打擊 會對處於 可暈眩 狀態的敵人造成 沉重暈眩 。對敵人造成 沉重暈眩 時會產生一道衝擊波，對範圍內造成大量傷害並獲得一顆 耐力球 ，稀有度越高的怪物會提供額外的 球 。
  完美打擊 引導 來為你的武器充入 火焰 。在 完美時機 施放會產生一道會造成傷害的熾烈 火焰 波動。
@@ -70,7 +70,7 @@ SupportGemAncestralCallTwo ">
  號令：{0} 
  裂骨者
  屍術矢 從你前方的大地升起骨刺，對敵人造成傷害。範圍內的 屍體 與死亡的 復甦 召喚物 會被扯出並重新組合成存在時間短暫的骨骼構裝體 不死族 召喚物 為你而戰。較大的 屍體 會產生多個骨骼構裝體。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  閃現打擊 傳送到敵人身邊並對其進行 打擊 。消耗 暴擊球 來對附近敵人進行額外次數的傳送 打擊 。
  阿茲莫里巨狼 召喚一隻遠古的 復甦 阿茲莫里巨狼，被 號令 時將會嚎叫並呼喚魂靈開始永恆狩獵。其攻擊時將會 癱瘓 目標，且可以猛撲撕咬以施加 流血 ，或嚎叫並啟發周遭友方。
  阿茲莫里巨狼
@@ -98,6 +98,9 @@ SupportGemAncestralCallTwo ">
  撼敵之掌
  投射物
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
+ 風暴狩獵
+ 風暴籠罩
  正拳 施展 空手 打擊 。
  細杖打擊 以你的細杖施展 打擊 。
  鏈錘打擊 以你的鏈錘施展 打擊 。
@@ -142,9 +145,9 @@ SupportGemAncestralCallTwo ">
  準備姿態
  旋風斬 引導 以高速旋轉，對周圍目標造成傷害並向前移動。經過 元素地表 時會吸收該 元素 屬性，對 擊中 的敵人施加該 元素地面 的 減益效果 。在 血腥或沙戮姿態 下使用此技能時， 引導 的最初幾秒會向外飛出鮮血波浪或沙盤；而在 鮮血地面 上旋轉，則會使其轉化為 鮮血強化 狀態。
  極地冰旋 引導 並快速旋轉，對你周遭的目標造成傷害並向前移動。和 元素地面 重疊時會汲取該 元素 ，向被 擊中 的敵人施加該 元素地面 對應的 減益效果 。從 血腥或沙戮姿態 下使用此技能會在 引導 的前幾秒向外發射血浪或沙盤。
- 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。此技能無法被 先祖強化 。
+ 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。
  裂地刺穿 快速連續向前刺擊三次。連擊的 最終打擊 會向前鑽刺，快速造成額外 擊中 並施加 流血 。在 準備姿態 下使用此技能時，會立即施放 最終打擊 ；此外，若你處於 血腥姿態 ，鑽刺第一次 擊中 每個敵人時會釋放鮮血新星；若你處於 沙戮姿態 ，則會釋放沙盤。
- 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在 準備姿態 下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
  弒血連斬 施展一連串的三次連續斬擊，撕裂目標身上的傷口。被 擊中 的 流血 目標會使其 流血 撕裂 ，使該 流血 傷害被更快地造成。 最終打擊 的攻擊距離更長，會 撕裂 更多 流血 ，且若你在 準備姿態 下使用此技能，將會立即施放。 擊中 一名 流血 的目標時會使其鮮血爆裂，形成一場血肉飛濺的爆炸。
  阿茲莫里群落 啟動時，在擊殺受 元素異常狀態 影響的敵人、或擊中受 元素異常狀態 影響的稀有和傳奇敵人時，會召喚短暫存活的阿茲莫里群落。這些群集為無法被指定的 召喚物 ，且會追捕並 攻擊 周遭的敵人，在 擊中 時施加 仙靈之火 。
  靈魂容器 召喚一個 變形 魂靈容器 盟友 ，會使用插槽中 巨熊 、 狼人 、和 飛龍 技能的複製。
@@ -218,7 +221,7 @@ once every 3 seconds
  Support Gems 
  ItemType
  Metadata/Items/Gem/SupportGemAncestralCallTwo
- Supported Gem /79 
+ Supported Gem /80 
  Armour Breaker Strike with a forceful blow, knocking enemies back and weakening their Armour .
  Boneshatter Attack enemies with a melee Strike . The Strike will cause a Heavy Stun on enemies that are Primed for Stun . Heavy Stunning enemies creates a Shockwave, dealing a large amount of damage in an area and granting an Endurance Charge , with higher Rarity monsters granting additional Charges .
  Perfect Strike Channel to charge up your weapon with Fire . Releasing with Perfect Timing will create a damaging wave of intense Fire .
@@ -269,6 +272,9 @@ once every 3 seconds
  Staggering Palm
  Projectile
  Tempest Bell Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo , use this skill to cause the Bell on your staff to grow to massive size as you drop it on the ground. The Bell damages enemies on impact and can be Hit by your skills, creating a damaging shockwave. Elemental Ailments applied to the Bell cause its shockwaves to deal extra damage of the corresponding type, and Hits which would have caused Knockback increase the area of effect of the shockwaves.
+ Stormhunt Channel to charge yourself with Lightning and release to leap forward. Releasing with Perfect Timing Triggers Stormshroud where you land which creates a Storm that deals damage in an area for a duration. While in the Storm you and Allies cause more Electrocute buildup and a portion of Physical Hit damage is taken as Lightning damage. Failing to Perfectly Time this skill causes it to go on cooldown.
+ Stormhunt
+ Stormshroud
  Punch Perform an Unarmed Strike .
  Quarterstaff Strike Strike with your Quarterstaff.
  Flail Strike Strike with your Flail.

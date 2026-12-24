@@ -1,6 +1,6 @@
 # 陰暗通道 劇毒箭袋 / Murkshaft Toxic Quiver
 
-> 來源 https://poe2db.tw/tw/Murkshaft · 擷取 2026-12-16T16:24:14.536Z
+> 來源 https://poe2db.tw/tw/Murkshaft · 擷取 2026-12-24T04:05:46.982Z
 
 **說明:** 攻擊附加(6—10)至(13—17)物理傷害
 每個被擊殺的敵人，獲得(10—15)魔力
@@ -19,41 +19,6 @@ local display triggers level x toad on kill [1]
 ## 繁中內容
 
 ```text
-陰暗通道 劇毒箭袋 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 陰暗通道
  陰暗通道 
  劇毒箭袋 
@@ -103,7 +68,7 @@ local display triggers level x toad on kill [1]
  Close 
  9 1 Total 
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  Hit , 持續時間 , 致盲 , 中毒 , 獲得相當 , 魔力 
  Icon
@@ -131,7 +96,7 @@ local display triggers level x toad on kill [1]
  對目標施加 中毒 時，對其 致盲 
  Family GlobalChanceToBlindOnHit Domains 物品 (1) GenerationType 傳奇 (3) Stats blind on poison inflicted 1 — 1 Global 
  local display triggers level x toad on kill [1] 
- Family GrantedSkill Domains 物品 (1) GenerationType 傳奇 (3) Stats local display triggers level x toad on kill 1 — 1 Global 
+ Grants 賦予技能: 爆發沼地蟾蜍 Family GrantedSkill Domains 物品 (1) GenerationType 傳奇 (3) Stats local display triggers level x toad on kill 1 — 1 Global 
  Craft Tags poison 混沌 異常狀態 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
@@ -155,41 +120,6 @@ local display triggers level x toad on kill [1]
 ## English
 
 ```text
-Murkshaft Toxic Quiver - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Murkshaft
  Murkshaft 
  Toxic Quiver 
@@ -238,7 +168,7 @@ rumour. They're actually for brewing poisons."
  Close 
  9 1 Total 
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Hit , Duration , Blind , Poison , Gain , Mana 
  Icon
@@ -266,7 +196,7 @@ rumour. They're actually for brewing poisons."
  Blind Targets when you Poison them 
  Family GlobalChanceToBlindOnHit Domains Item (1) GenerationType Unique (3) Stats blind on poison inflicted 1 — 1 Global 
  local display triggers level x toad on kill [1] 
- Family GrantedSkill Domains Item (1) GenerationType Unique (3) Stats local display triggers level x toad on kill 1 — 1 Global 
+ Grants Grants Skill: Bursting Fen Toad Family GrantedSkill Domains Item (1) GenerationType Unique (3) Stats local display triggers level x toad on kill 1 — 1 Global 
  Craft Tags poison Chaos Ailment 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.

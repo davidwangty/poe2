@@ -1,6 +1,6 @@
 # 貪婪蟲群 / Ravenous Swarm
 
-> 來源 https://poe2db.tw/tw/Ravenous_Swarm · 擷取 2026-12-21T01:09:47.075Z
+> 來源 https://poe2db.tw/tw/Ravenous_Swarm · 擷取 2026-12-24T04:06:36.029Z
 
 **說明:** 啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的召喚物，會攻擊敵人，使其中毒並破壞其護甲。
 
@@ -32,7 +32,7 @@ SkillGemRavenousSwarm ">
  Show hidden stats 
  Recommended Support Gems /5 
  階級 寶石 
- 1 衰敗 , 遞增之毒 , 護甲破壞者 I 
+ 1 腐蝕 , 遞增之毒 , 護甲破壞者 I 
  2 癱瘓 , 打破忍耐 , 致命毒藥 I 
  3 護甲破壞者 II , 極速苦痛 II , 割除 
  4 疾速攻擊 II , 致命毒藥 II , 撲殺 I 
@@ -89,19 +89,21 @@ SkillGemRavenousSwarm ">
  TargetTypes
  任何
  Type
- 增益, 消耗保留, OngoingSkill, Persistent, Limit, 持續時間, 召喚物, 創造召喚物, 物理, 混沌, AttackInPlace, AffectedByCooldownRate, ReserveInAllSets
+ 增益, 消耗保留, OngoingSkill, Persistent, Limit, 持續時間, 召喚物, 創造召喚物, 物理, 混沌, AttackInPlace, AffectedByCooldownRate, ReserveInAllSets, MinionsAreUndamagable
  ItemType
  Metadata/Items/Gem/SkillGemRavenousSwarm
  ActiveSkillsCode
  ravenous_swarm
- Version history /5 
+ Version history /7 
  版本 Changes 
+ 1.0.1 * 修正了一個「阿茲莫里群集」與「 貪婪蟲群 」未被輔助寶石視為「無法受傷害的召喚物」的問題。
+ 1.0.0C * 修正「貪婪蟲群」可以彼此重疊堆疊的問題。
  1.0.0B * 修正了若你的武器帶有「+寶石等級」來源，會導致「貪婪蟲群」停止攻擊的問題。
  1.0.0 - 貪婪蟲群 ：蟲群現在的攻擊速度加快 40%，且不再於持續時間結束後消失。
  0.5.0 * 「 貪婪蟲群 」：現在擁有「冷卻時間回復率修正也適用於蟲群生成頻率」。
  0.4.0 - 修正了一個錯誤：「貪婪蟲群」未正確顯示可用的蟲群上限。
  0.3.0 - 新增智慧持續增益寶石——貪婪蜂群：啟動時，若自身周圍存在敵人，將會從身上召喚追擊敵人的貪婪蟲群。這些蟲群為無法被指定的召喚物，且會週期性的攻擊並使蟲群範圍內的敵人中毒。
- Supported By /317 
+ Supported By /302 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  貪婪蟲群 
@@ -158,22 +160,6 @@ SkillGemRavenousSwarm ">
  貪婪蟲群 
  盛怒 III 階級: 5 (物品等級 55)
  輔助 近戰 攻擊 ，使其在 擊中 時賦予 盛怒 。當使用者未達最大 盛怒 時，被輔助的技能會大幅提高 攻擊 速度。
- 貪婪蟲群 
- 肉盾 I 階級: 1
- 輔助會創造可被傷害之 召喚物 的技能，使其造成和承受更少傷害。
- 貪婪蟲群 
- 肉盾 II 階級: 3 (物品等級 33)
- 輔助會創造可被傷害之 召喚物 的技能，使其造成和承受更少傷害。
- 貪婪蟲群 
- 布魯特斯的腦 輔助創造 召喚物 的技能，使那些 召喚物 無法造成或承受傷害。無法輔助創造無法被傷害的 召喚物 的技能。
- 貪婪蟲群 
- 煉獄軍團 I 階級: 2 (物品等級 16)
- 輔助創造可被傷害之 召喚物 的技能，使其和附近目標 點燃 。 點燃 的傷害根據被輔助 召喚物 的生命而定。
- 貪婪蟲群 
- 煉獄軍團 II 階級: 5 (物品等級 55)
- 輔助創造可被傷害之 召喚物 的技能，使其和附近目標 點燃 。 點燃 的傷害根據被輔助 召喚物 的生命而定。
- 貪婪蟲群 
- 煉獄軍團 III 輔助創造可被傷害之 召喚物 的技能，使其和附近目標 點燃 。 點燃 的傷害根據被輔助 召喚物 的生命而定。
  貪婪蟲群 
  活栓 階級: 2 (物品等級 16)
  輔助任何技能，使其的魔力消耗轉換為消耗生命。無法輔助保留 精魂 的技能。
@@ -486,8 +472,8 @@ SkillGemRavenousSwarm ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  貪婪蟲群 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  貪婪蟲群 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -609,7 +595,7 @@ SkillGemRavenousSwarm ">
  輔助 近戰 攻擊 。若你在過去八秒內以 投射物 攻擊 擊中 ，被輔助的技能造成的 近戰 傷害便會提高，但自身不會造成 投射物 傷害。
  貪婪蟲群 
  追擊 III 階級: 5 (物品等級 55)
- 輔助 近戰 攻擊 。若你在過去兩秒內以 投射物 攻擊 擊中 ，被輔助的技能造成的 近戰 傷害便會提高，但自身不會造成 投射物 傷害。
+ 輔助會 擊中 的 近戰 攻擊 。若你在過去四秒內以 投射物 攻擊 擊中 ，被輔助的技能會造成更多 近戰 傷害，但自身無法造成 投射物 傷害。
  貪婪蟲群 
  無遠弗屆 輔助會在一定範圍造成傷害的 攻擊 技能。被輔助的技能會大幅增加範圍效果，但對附近目標擁有更少 命中 。
  貪婪蟲群 
@@ -700,16 +686,13 @@ SkillGemRavenousSwarm ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  貪婪蟲群 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  貪婪蟲群 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
  貪婪蟲群 
  集中範圍 階級: 1
  輔助任何有範圍效果的技能，使該範圍變得更小，但其造成的任何範圍傷害更高。
- 貪婪蟲群 
- 元素軍隊 階級: 1
- 輔助會創造 召喚物 的技能，提高這些 召喚物 的元素 抗性 。
  貪婪蟲群 
  霜咬 I 階級: 1
  輔助由你自身使用或 觸發 的傷害性技能與 戰吼 。使用被輔助技能 冰凍 目標時，會獲得一個短暫以 冰冷 灌注你傷害的 增益 。
@@ -730,12 +713,6 @@ SkillGemRavenousSwarm ">
  貪婪蟲群 
  凋零之觸 階級: 1
  輔助任何會 擊中 的技能，使其有一定機率在 擊中 時為目標施加 凋零 。
- 貪婪蟲群 
- 豢養狂熱 I 階級: 3 (物品等級 33)
- 輔助會創造可被傷害之 召喚物 的技能，使其造成和承受更多傷害。
- 貪婪蟲群 
- 豢養狂熱 II 階級: 4 (物品等級 45)
- 輔助會創造可被傷害之 召喚物 的技能，使其造成和承受更多傷害。
  貪婪蟲群 
  冰霜匯聚 階級: 2 (物品等級 16)
  輔助任何會 擊中 目標的技能，使其在 冰凍 目標周圍創造出數道 冰緩地面 。
@@ -776,19 +753,11 @@ SkillGemRavenousSwarm ">
  弱點感知 階級: 1
  輔助任何會 擊中 的技能，使其會對滿血的目標施加 暴擊弱點 。
  貪婪蟲群 
- 復仇之靈 階級: 2 (物品等級 16)
- 輔助會創造可被傷害之 召喚物 的技能，使其 貧血 時劇烈的爆炸。
- 貪婪蟲群 
  召喚物契約 I 階級: 1
  輔助由自身使用的傷害技能，使用時自你的 召喚物 汲取生命來強化技能傷害。只有在擁有生命值足夠、可以承受該汲取量的 召喚物 時才會生效。
  貪婪蟲群 
  召喚物契約 II 階級: 4 (物品等級 45)
  輔助由自身使用的傷害技能，使用時自你的 召喚物 汲取生命來強化技能傷害。只有在擁有生命值足夠、可以承受該汲取量的 召喚物 時才會生效。
- 貪婪蟲群 
- 臨終恐息 階級: 1
- 輔助會創造 復甦 召喚物 的技能，使這些 召喚物 在承受致命傷害時仍可持續戰鬥，並在短暫延遲後死亡。
- 貪婪蟲群 
- 特克羅德的復仇 輔助創造出 持續 召喚物 的技能，使這些 召喚物 在承受致命傷害時仍可持續戰鬥，並在一小段時間後死亡。進入此狀態時，被輔助的技能的 召喚物 獲得 噬魂者 及瞬間加速。
  貪婪蟲群 
  冰冷曝曬 階級: 4 (物品等級 45)
  輔助任何會 擊中 的技能，使其施加 冰凍 時造成 曝曬 。
@@ -797,7 +766,36 @@ SkillGemRavenousSwarm ">
  輔助 混沌 技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
  貪婪蟲群 
  物理專精 階級: 5 (物品等級 55)
- 輔
+ 輔助 物理 技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+ 貪婪蟲群 
+ 召喚物專精 階級: 5 (物品等級 55)
+ 輔助 召喚物 技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+ 貪婪蟲群 
+ 清晰 I 階級: 1
+ 輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
+ 貪婪蟲群 
+ 清晰 II 階級: 4 (物品等級 45)
+ 輔助 持續 的 增益效果 技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
+ 貪婪蟲群 
+ 獻祭羔羊 I 階級: 1
+ 輔助會創造 召喚物 的技能，讓能夠以 召喚物 為目標的技能在情況允許時優先以被輔助的技能的 召喚物 而不是其他 召喚物 為目標。
+ 貪婪蟲群 
+ 獻祭羔羊 II 階級: 3 (物品等級 33)
+ 輔助能創造 召喚物 的技能，讓能夠以 召喚物 為目標的技能在情況允許時優先以被輔助的技能的 召喚物 而不是其他 召喚物 為目標，並使其總是視為可引爆。
+ 貪婪蟲群 
+ 強力曝曬 階級: 2 (物品等級 16)
+ 輔助會對目標造成 曝曬 的技能，提高該施加 曝曬 的效果。
+ 貪婪蟲群 
+ 崛起風暴 階級: 2 (物品等級 16)
+ 輔助會造成傷害的技能，使其在過去8秒內根據使用的每一種不同 元素 類型的技能，提高被輔助的技能所造成的 元素傷害 。不能輔助 召喚物 技能。
+ 貪婪蟲群 
+ 廣闊區域 階級: 1
+ 輔助所有由自身使用的技能，使它的效果範圍大幅增加，但是冷卻時間延長。
+ 貪婪蟲群 
+ 切除 輔助所有由自身使用的技能，使造成 暴擊 的機率大幅增加，但是冷卻時間延長。
+ 貪婪蟲群 
+ 咒怨 輔助所有由自身使用的技能，使造成 異常狀態 的機率大幅增加，但是冷卻時間延長。
+
 ```
 
 ## English
@@ -882,13 +880,14 @@ Swarm spawning frequency
  TargetTypes
  Any
  Type
- Buff, HasReservation, OngoingSkill, Persistent, Limit, Duration, Minion, CreatesMinion, Physical, Chaos, AttackInPlace, AffectedByCooldownRate, ReserveInAllSets
+ Buff, HasReservation, OngoingSkill, Persistent, Limit, Duration, Minion, CreatesMinion, Physical, Chaos, AttackInPlace, AffectedByCooldownRate, ReserveInAllSets, MinionsAreUndamagable
  ItemType
  Metadata/Items/Gem/SkillGemRavenousSwarm
  ActiveSkillsCode
  ravenous_swarm
- Version history /7 
+ Version history /8 
  Version Changes 
+ 1.0.1 * Fixed a bug where Azmerian Swarm and Ravenous Swarm were not counted as undamageable minions by support gems.
  1.0.0C * Fixed a bug where Ravenous Swarms could stack on top of each other.
  1.0.0B * Fixed an issue where Ravenous Swarm would stop attacking if you had a source of +to level of Gems on your Weapon. This is a bug.
  1.0.0 - Ravenous Swarm : Swarms now attack 40% faster, and no longer expire after a Duration.
@@ -898,7 +897,7 @@ Swarm spawning frequency
  0.5.0 * Ravenous Swarm : Now has "Modifiers to Cooldown Recovery Rate also apply to swarm spawning frequency".
  0.4.0 - Fixed a bug where Ravenous Swarm did not display correct Active Swarm Limit.
  0.3.0 - Added a new Intelligence Persistent Buff Gem — Ravenous Swarm: While active and enemies are nearby, swarms of insects emerge from your body to pursue enemies. The swarms are untargetable Minions that periodically Attack and Poison enemies within the swarm.
- Supported By /317 
+ Supported By /302 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Ravenous Swarm 
@@ -955,22 +954,6 @@ Swarm spawning frequency
  Ravenous Swarm 
  Rage III Tier: 5 (Item Level 55)
  Supports Melee Attacks , causing them to grant Rage on Hit . Supported Skills have signficantly higher Attack speed while the user is not at maximum Rage .
- Ravenous Swarm 
- Meat Shield I Tier: 1
- Supports Skills which create damageable Minions , making those Minions both take and deal less damage.
- Ravenous Swarm 
- Meat Shield II Tier: 3 (Item Level 33)
- Supports Skills which create damageable Minions , making those Minions both take and deal less damage.
- Ravenous Swarm 
- Brutus' Brain Supports Skills which create damageable Minions , causing those Minions to be unable to take or deal damage.
- Ravenous Swarm 
- Infernal Legion I Tier: 2 (Item Level 16)
- Supports Skills which create damageable Minions , causing them and targets near them to Ignite . The damage of the Ignite is based on the Life of the Supported Minion .
- Ravenous Swarm 
- Infernal Legion II Tier: 5 (Item Level 55)
- Supports Skills which create damageable Minions , causing them and targets near them to Ignite . The damage of the Ignite is based on the Life of the Supported Minion .
- Ravenous Swarm 
- Infernal Legion III Supports Skills which create damageable Minions , causing them and targets near them to Ignite . The damage of the Ignite is based on the Life of the Supported Minion .
  Ravenous Swarm 
  Lifetap Tier: 2 (Item Level 16)
  Supports any Skill, turning its Mana cost into a Life cost. Cannot Support Skills which reserve Spirit .
@@ -1171,5 +1154,20 @@ Swarm spawning frequency
  Incision Supports Attacks that Hit . Supported Skills inflict Incision on Hit , which causes targets to be increasingly more likely to be inflicted with Bleeding . All Incision is removed from a target on inflicting it with Bleeding .
  Ravenous Swarm 
  Stoicism I Tier: 3 (Item Level 33)
- Supports Attacks you use yourself that Hi
+ Supports Attacks you use yourself that Hit . Supported Skills steadily gain more damage, up to a cap. This damage bonus is reset if you Dodge Roll or use a Travel Skill.
+ Ravenous Swarm 
+ Stoicism II Tier: 5 (Item Level 55)
+ Supports Attacks you use yourself that Hit . Supported Skills steadily gain more damage, up to a cap. This damage bonus is reset if you Dodge Roll or use a Travel Skill.
+ Ravenous Swarm 
+ Enduring Impact I Tier: 1
+ Supports any Skill that Hits , giving it a chance to grant an Endurance Charge when causing a Heavy Stun . 
+ Ravenous Swarm 
+ Enduring Impact II Tier: 4 (Item Level 45)
+ Supports any Skill that Hits , giving it a chance to grant an Endurance Charge when causing a Heavy Stun . 
+ Ravenous Swarm 
+ Xoph's Pyre Supports Skills that Hit , granting extra Chaos damage and causing Chaos damage to Contribute to Ignite .
+ Ravenous Swarm 
+ Uul-Netol's Embrace Supports Skills that Hit , granting extra Chaos damage and causing Chaos damage to Break Armour .
+ Ravenous Swarm 
+ Uhtre
 ```

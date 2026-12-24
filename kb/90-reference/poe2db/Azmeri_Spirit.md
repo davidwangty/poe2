@@ -1,6 +1,6 @@
 # 阿茲莫里魂靈 / Azmeri Spirit
 
-> 來源 https://poe2db.tw/tw/Azmeri_Spirit · 擷取 2026-12-23T20:23:14.109Z
+> 來源 https://poe2db.tw/tw/Azmeri_Spirit · 擷取 2026-12-24T04:02:34.816Z
 
 **說明:** 阿茲莫里魂靈是各種阿茲莫里動物守護者的靈魂。
 阿茲莫里魂靈會以妖精的形象現身，並在你靠近時逃離。魂靈接觸到的普通或魔法怪物會受到魂靈掌控，使其變得更強大。
@@ -89,9 +89,10 @@ Spirit-Influenced or Possessed monsters are stronger and more rewarding. Possess
  隨風而行 
  適用於 等級 70 以上的 區域
  需要完成東側或西側閘門 
- 選擇更快或更穩定的 阿茲莫里魂靈 
+ 調整 阿茲莫里魂靈 的行為模式
  增加50% 阿茲莫里魂靈 的移動速度
  阿茲莫里魂靈 不再於周遭沒有玩家時消失
+ 自然生成 的 阿茲莫里魂靈 會被困於荊棘叢中，且在其被釋放前無法 影響 怪物
  草原嫻熟 
  增加 100 % 草原 區域的 阿茲莫里魂靈 機率
  增加 6 % 草原 區域中的怪物群大小
@@ -272,9 +273,10 @@ Spirit-Influenced or Possessed monsters are stronger and more rewarding. Possess
  隨風而行 
  適用於 等級 70 以上的 區域
  需要完成東側或西側閘門 
- 選擇更快或更穩定的 阿茲莫里魂靈 
+ 調整 阿茲莫里魂靈 的行為模式
  增加50% 阿茲莫里魂靈 的移動速度
  阿茲莫里魂靈 不再於周遭沒有玩家時消失
+ 自然生成 的 阿茲莫里魂靈 會被困於荊棘叢中，且在其被釋放前無法 影響 怪物
  草原嫻熟 
  增加 100 % 草原 區域的 阿茲莫里魂靈 機率
  增加 6 % 草原 區域中的怪物群大小
@@ -339,7 +341,7 @@ Spirit-Influenced or Possessed monsters are stronger and more rewarding. Possess
 - 增加掉落物品稀有度
 - 稀有怪物擁有額外怪物詞綴的機率
 - 普通怪物升級為魔法怪物的機率
- 苦痛 /23 
+ 苦痛 /13 
  名稱 Touched 驚恐 
  貓頭鷹之魂 貓頭鷹之觸
  獲得 等同於傷害 10 %的額外 冰冷 傷害
@@ -412,7 +414,7 @@ Spirit-Influenced or Possessed monsters are stronger and more rewarding. Possess
 減少 50 %你身上的 減益效果 緩速 程度
  possessed by wild spirit [1] 
  孤狼之魂 狼之觸
- 破壞的護甲值 等同於造成的 250 % 擊中傷害 
+ 破壞 等同於 250 %造成 擊中傷害 的護甲值
  攻擊 擊中 時有 50 %機率造成 癱瘓 
 增加 20 %移動速度
 增加 20 % 攻擊 速度
@@ -422,118 +424,7 @@ Spirit-Influenced or Possessed monsters are stronger and more rewarding. Possess
  touched by vivid spirit [1] 孤狼之魂
 增加 5 %移動速度
 增加 10 % 技能速度 
- 破壞的護甲值 等同於造成的 3 % 擊中傷害 
- possessed by vivid spirit [1] 
- 公鹿之魂 公鹿之觸
- 獲得 等同於傷害 10 %的額外 閃電 傷害
- +30 %全 元素 抗性 
-增加 20 %移動速度
-增加 20 % 攻擊 速度
-增加 20 %施法速度
- cant touch this [1] 
- monster is touched by ghost [1] 
- touched by vivid spirit [1] 公鹿之魂
-增加 5 %移動速度
-增加 10 % 技能速度 
- 獲得 等同於傷害 20 %的額外 閃電 傷害
- +3 % 最大全元素抗性 
- possessed by vivid spirit [1] 
- 靈貓之魂 貓之觸
-增加 100 % 暴擊 率
- monster additional dexterity ratio % for evasion [100] 
-增加 20 %移動速度
-增加 20 % 攻擊 速度
-增加 20 %施法速度
- cant touch this [1] 
- monster is touched by ghost [1] 
- touched by vivid spirit [1] 靈貓之魂
-增加 5 %移動速度
-增加 10 % 技能速度 
-增加 60 % 閃避值 
-增加 30 % 暴擊 率
- possessed by vivid spirit [1] 
- 貓頭鷹之魂 貓頭鷹之觸
- 獲得 等同於傷害 10 %的額外 冰冷 傷害
- base maximum life % to gain as total energy shield [20] 
-增加 10 %傷害
- cant touch this [1] 
- monster is touched by ghost [1] 
- touched by primal spirit [1] 貓頭鷹之魂
- 獲得 等同於傷害 20 %的額外 冰冷 傷害
-增加 25 % 能量護盾充能率 
-增加 30 %傷害
- possessed by primal spirit [1] 
- 蝮蛇之魂 蝮蛇之觸
- 擊中 的 所有傷害 貢獻 至 中毒 幅度
- 擊中 時造成 中毒 
-增加 10 %傷害
- cant touch this [1] 
- monster is touched by ghost [1] 
- touched by primal spirit [1] 蝮蛇之魂
- 獲得 等同於傷害 20 %的額外 混沌 傷害
-增加 30 %傷害
-增加 50 %你所施加之 中毒 的 幅度 
- possessed by primal spirit [1] 
- 猿猴之魂 猿猴之觸
-增加 100 % 冰凍 累積
- 擊中 的 所有傷害 貢獻 至 冰緩 幅度
-增加 10 %傷害
- cant touch this [1] 
- monster is touched by ghost [1] 
- touched by primal spirit [1] 猿猴之魂
- +3 % 最大混沌抗性 
- +23 % 混沌抗性 
-增加 30 % 召喚物 造成的傷害
- possessed by primal spirit [1] 
- 巨熊之魂 熊之觸
-增加 20 %最大生命
-增加 60 % 暈眩 累積
-增加 100 % 暈眩門檻 
- cant touch this [1] 
- monster difficulty tankiness +% [50] 
- monster is touched by ghost [1] 
- touched by wild spirit [1] 巨熊之魂
-增加 30 %生命回復率
-增加 60 % 暈眩 累積
-增加 60 % 暈眩門檻 
-減少 8 %承受傷害
- possessed by wild spirit [1] 
- 野豬之魂 野豬之觸
- 獲得 等同於傷害 10 %的額外 火焰 傷害
- 擊中 時 流血 
- cant touch this [1] 
- monster difficulty tankiness +% [50] 
- monster is touched by ghost [1] 
- touched by wild spirit [1] 野豬之魂
- 獲得 等同於傷害 20 %的額外 物理 傷害
-減少 8 %承受傷害
-增加 50 %你所施加之 流血 的 幅度 
- possessed by wild spirit [1] 
- 公牛之魂 公牛之觸
-增加 50 % 元素異常狀態門檻 
-減少 50 %你身上的 減益效果 緩速 程度
- monster additional strength ratio % for armour [100] 
- cant touch this [1] 
- monster difficulty tankiness +% [50] 
- monster is touched by ghost [1] 
- touched by wild spirit [1] 公牛之魂
-增加 60 % 護甲值 
-增加 60 % 元素異常狀態門檻 
-減少 8 %承受傷害
-減少 50 %你身上的 減益效果 緩速 程度
- possessed by wild spirit [1] 
- 孤狼之魂 狼之觸
- 破壞的護甲值 等同於造成的 250 % 擊中傷害 
- 攻擊 擊中 時有 50 %機率造成 癱瘓 
-增加 20 %移動速度
-增加 20 % 攻擊 速度
-增加 20 %施法速度
- cant touch this [1] 
- monster is touched by ghost [1] 
- touched by vivid spirit [1] 孤狼之魂
-增加 5 %移動速度
-增加 10 % 技能速度 
- 破壞的護甲值 等同於造成的 3 % 擊中傷害 
+ 破壞 等同於 3 %造成 擊中傷害 的護甲值
  possessed by vivid spirit [1] 
  公鹿之魂 公鹿之觸
  獲得 等同於傷害 10 %的額外 閃電 傷害
@@ -602,20 +493,6 @@ Spirit-Influenced or Possessed monsters are stronger and more rewarding. Possess
  monster difficulty tankiness +% [60] 
  monster is possessed [1] 
  possessed by sacred spirit [1] 
- 公鹿之魂 公鹿之觸
- 獲得 等同於傷害 10 %的額外 閃電 傷害
- +30 %全 元素 抗性 
-增加 20 %移動速度
-增加 20 % 攻擊 速度
-增加 20 %施法速度
- cant touch this [1] 
- monster is touched by ghost [1] 
- touched by vivid spirit [1] 公鹿之魂
-增加 5 %移動速度
-增加 10 % 技能速度 
- 獲得 等同於傷害 20 %的額外 閃電 傷害
- +3 % 最大全元素抗性 
- possessed by vivid spirit [1] 
  深淵之魂 深淵之觸
  cant possess this [1] 
 增加 20 %移動速度
@@ -633,6 +510,8 @@ Spirit-Influenced or Possessed monsters are stronger and more rewarding. Possess
  monster is possessed [1] 
  possessed by sacred spirit [1] 
  深淵之魂 {桑古爾之觸}
+ monster rare azmeri drops bat idol chance % [2] 
+ monster unique azmeri drops bat idol chance % [10] 
 增加 20 %移動速度
 增加 40 %傷害
 增加 20 % 攻擊 和施法速度
@@ -750,9 +629,10 @@ When a Monster is Possessed by a Sacred Spirit it is also Possessed by another r
  On the Wind 
  Applies to Level 70 + Areas
  Requires completing the Eastern or Western Gateway 
- Select between faster or stable Azmeri Spirits 
+ Adjust how Azmeri Spirits behave
  Azmeri Spirits have 50% increased Movement Speed
  Azmeri Spirits no longer dematerialise when there are no players nearby
+ Natural Azmeri Spirits are trapped in brambles and cannot Influence monsters until they are released
  Grass Adept 
  100 % increased chance of Azmeri Spirits in Grass Areas
  6 % increased Pack Size in Grass Areas
@@ -932,9 +812,10 @@ When a Monster is Possessed by a Sacred Spirit it is also Possessed by another r
  On the Wind 
  Applies to Level 70 + Areas
  Requires completing the Eastern or Western Gateway 
- Select between faster or stable Azmeri Spirits 
+ Adjust how Azmeri Spirits behave
  Azmeri Spirits have 50% increased Movement Speed
  Azmeri Spirits no longer dematerialise when there are no players nearby
+ Natural Azmeri Spirits are trapped in brambles and cannot Influence monsters until they are released
  Grass Adept 
  100 % increased chance of Azmeri Spirits in Grass Areas
  6 % increased Pack Size in Grass Areas
@@ -1095,9 +976,5 @@ Inflict Bleeding on Hit
  touched by vivid spirit [1] Spirit Of The Stag
  5 % increased Movement Speed
  10 % increased Skill Speed 
- Gain 20 % of Damage as Extra Lightning Damage
- +3 % to all Maximum Elemental Resistances 
- possessed by vivid spirit [1] 
- Spirit Of The Cat Cat-Touched
- 100 % increased Critical Hit Cha
+ Gain 20 % of
 ```

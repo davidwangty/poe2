@@ -1,6 +1,6 @@
 # 里歐波德的掌聲 刺繡手套 / Leopold's Applause Embroidered Gloves
 
-> 來源 https://poe2db.tw/tw/Leopolds_Applause · 擷取 2026-12-23T19:53:16.366Z
+> 來源 https://poe2db.tw/tw/Leopolds_Applause · 擷取 2026-12-24T04:05:31.016Z
 
 **說明:** 增加(60—100)%能量護盾
 +(60—100)最大魔力

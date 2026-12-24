@@ -1,6 +1,6 @@
 # 祭祀碑牌 / Ritual Tablet
 
-> 來源 https://poe2db.tw/tw/Ritual_Tablet · 擷取 2026-12-23T20:11:12.012Z
+> 來源 https://poe2db.tw/tw/Ritual_Tablet · 擷取 2026-12-24T04:06:54.042Z
 
 ## 繁中內容
 

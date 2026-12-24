@@ -1,6 +1,6 @@
 # 致命地圖頭目 / Deadly Map Boss
 
-> 來源 https://poe2db.tw/tw/Deadly_Map_Boss · 擷取 2026-12-23T20:23:35.230Z
+> 來源 https://poe2db.tw/tw/Deadly_Map_Boss · 擷取 2026-12-24T04:03:31.640Z
 
 **說明:** 致命地圖頭目屬於一種特殊的強大地圖頭目且只出現在特定地圖中，其具有更高的難度和更好的獎勵。
 

@@ -1,6 +1,6 @@
 # 召喚法陣 / Summoning Circle
 
-> 來源 https://poe2db.tw/tw/Summoning_Circle · 擷取 2026-12-23T20:23:18.135Z
+> 來源 https://poe2db.tw/tw/Summoning_Circle · 擷取 2026-12-24T04:07:34.086Z
 
 **說明:** 觸發召喚法陣會生成頭目。
 

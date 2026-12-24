@@ -1,6 +1,6 @@
 # 渡鴉之映 / Raven's Reflection
 
-> 來源 https://poe2db.tw/tw/Ravens_Reflection · 擷取 2026-12-23T20:12:14.450Z
+> 來源 https://poe2db.tw/tw/Ravens_Reflection · 擷取 2026-12-24T04:06:37.081Z
 
 **說明:** 將此物品帶到凋萎敗柳的鏡子。
 將此物品帶到凋萎敗柳的鏡子。

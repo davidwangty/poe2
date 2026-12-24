@@ -1,6 +1,6 @@
 # 希爾妲的狩獵 / Hilda's Hunting
 
-> 來源 https://poe2db.tw/tw/Hildas_Hunting · 擷取 2026-12-23T20:33:34.445Z
+> 來源 https://poe2db.tw/tw/Hildas_Hunting · 擷取 2026-12-24T04:05:01.765Z
 
 ## 繁中內容
 

@@ -1,6 +1,6 @@
 # 符文保護 / Runic Ward
 
-> 來源 https://poe2db.tw/tw/Runic_Ward · 擷取 2026-12-23T19:52:51.432Z
+> 來源 https://poe2db.tw/tw/Runic_Ward · 擷取 2026-12-24T04:06:59.057Z
 
 **說明:** 符文保護是死亡前的最後一道保障，會代替你的生命承受致死傷害。如果你在擁有符文保護時承受會將你生命歸0的傷害，你將會損失至1點生命並由符文保護承受剩餘的傷害。若你的符文保護不足以承受剩餘的傷害，你仍然會死亡。符文保護不會保護不是由承受傷害所造成的生命失去。
 
@@ -45,7 +45,7 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  49902
  Tags
  isUsed: true 
- Ward Ref /815 
+ Ward Ref /814 
  符文保護 
 符文保護是死亡前的最後一道保障，會代替你的生命承受致死傷害。如果你在擁有符文保護時承受會將你生命歸0的傷害，你將會損失至1點生命並由符文保護承受剩餘的傷害。若你的符文保護不足以承受剩餘的傷害，你仍然會死亡。符文保護不會保護不是由承受傷害所造成的生命失去。
 符文保護會以默認每秒5%的速度持續回復。
@@ -266,12 +266,12 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  符鍛榮耀戰鎧 護甲值 : 351 
  基礎移動速度: -0.05 
  保護: 203 
- 需求: 等級 61 , 113 力量 
+ 需求: 等級 61 , 105 力量 
  當你 戰吼 時技能會生成 (3 — 5) 榮耀 
  符鍛征服者鎧甲 護甲值 : 496 
  基礎移動速度: -0.05 
  保護: 129 
- 需求: 等級 67 , 121 力量 
+ 需求: 等級 67 , 116 力量 
  威嚇 擊中 你的敵人
  符鍛深淵胸甲 護甲值 : 248 
  基礎移動速度: -0.05 
@@ -326,16 +326,15 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  保護: 117 
  需求: 等級 58 , 92 敏捷 
  獲得等同 (15 — 20) % 閃避值 的 偏斜值 
- 符鍛精美背心 閃避值 : 187 
- 能量護盾 : 58 
+ 符鍛精美背心 閃避值 : 340 
  基礎移動速度: -0.03 
  保護: 142 
- 需求: 等級 61 , 80 敏捷 , 80 智慧 
+ 需求: 等級 61 , 105 敏捷 
  無視穿著 護甲 所帶來的 護甲移動懲罰 
  符鍛束帶外套 閃避值 : 316 
  基礎移動速度: -0.03 
  保護: 215 
- 需求: 等級 67 , 121 敏捷 
+ 需求: 等級 67 , 116 敏捷 
  增加 (15 — 25) %對你生效的 護符 效果
  符鍛飾裝大衣 閃避值 : 203 
  基礎移動速度: -0.03 
@@ -392,12 +391,12 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  符鍛禍害之衣 能量護盾 : 88 
  基礎移動速度: -0.03 
  保護: 277 
- 需求: 等級 61 , 113 智慧 
+ 需求: 等級 61 , 105 智慧 
  增加 (20 — 30) % 奉獻 效果
  符鍛奧術之衣 能量護盾 : 113 
  基礎移動速度: -0.03 
  保護: 181 
- 需求: 等級 67 , 121 智慧 
+ 需求: 等級 67 , 116 智慧 
  +1 最大 元素灌注 數量
  符鍛啟蒙長袍 能量護盾 : 62 
  基礎移動速度: -0.03 
@@ -459,25 +458,25 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  閃避值 : 175 
  基礎移動速度: -0.04 
  保護: 203 
- 需求: 等級 61 , 62 力量 , 62 敏捷 
+ 需求: 等級 61 , 58 力量 , 58 敏捷 
  鬥旗技能增加 (12 — 20) %光環 幅度 
  符鍛競技鎖甲 護甲值 : 232 
  閃避值 : 211 
  基礎移動速度: -0.04 
  保護: 129 
- 需求: 等級 67 , 67 力量 , 67 敏捷 
+ 需求: 等級 67 , 65 力量 , 65 敏捷 
  +(20 — 25) % 火焰抗性 
  符鍛競技鎖甲 護甲值 : 232 
  閃避值 : 211 
  基礎移動速度: -0.04 
  保護: 129 
- 需求: 等級 67 , 67 力量 , 67 敏捷 
+ 需求: 等級 67 , 65 力量 , 65 敏捷 
  +(20 — 25) % 冰冷抗性 
  符鍛競技鎖甲 護甲值 : 232 
  閃避值 : 211 
  基礎移動速度: -0.04 
  保護: 129 
- 需求: 等級 67 , 67 力量 , 67 敏捷 
+ 需求: 等級 67 , 65 力量 , 65 敏捷 
  +(20 — 25) % 閃電抗性 
  符鍛超載護甲 護甲值 : 136 
  閃避值 : 124 
@@ -538,13 +537,13 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  能量護盾 : 54 
  基礎移動速度: -0.04 
  保護: 203 
- 需求: 等級 61 , 62 力量 , 62 智慧 
+ 需求: 等級 61 , 58 力量 , 58 智慧 
  免疫 詛咒 
  符鍛烏鴉披肩 護甲值 : 223 
  能量護盾 : 62 
  基礎移動速度: -0.04 
  保護: 172 
- 需求: 等級 67 , 67 力量 , 67 智慧 
+ 需求: 等級 67 , 65 力量 , 65 智慧 
  暫時召喚物 技能具有 +(1 — 2) 召出 召喚物 上限 
  符鍛極盛法衣 護甲值 : 82 
  能量護盾 : 23 
@@ -604,13 +603,13 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  能量護盾 : 61 
  基礎移動速度: -0.03 
  保護: 163 
- 需求: 等級 61 , 62 敏捷 , 62 智慧 
+ 需求: 等級 61 , 58 敏捷 , 58 智慧 
  當你進入 潛行 時獲得 1 層 流順之風 
  符鍛虔誠裝束 閃避值 : 236 
  能量護盾 : 72 
  基礎移動速度: -0.03 
  保護: 64 
- 需求: 等級 67 , 67 敏捷 , 67 智慧 
+ 需求: 等級 67 , 65 敏捷 , 65 智慧 
  獲得等同於你的 智慧 的命中值
  符鍛刺客裝束 閃避值 : 124 
  能量護盾 : 38 
@@ -1207,7 +1206,8 @@ Monsters can also have Runic Ward. While a monster has Runic Ward, it cannot be 
  符鍛格子便鞋 能量護盾 : 27 
  保護: 26 
  需求: 等級 16 , 23 智慧 
- 符鍛絲綢便鞋 
+ 符鍛絲綢便鞋 能量護盾 : 36 
+ 保護: 31 
 ```
 
 ## English
@@ -1239,7 +1239,7 @@ Runic Ward
  49902
  Tags
  isUsed: true 
- Ward Ref /815 
+ Ward Ref /814 
  Runic Ward 
 Runic Ward is a last line of protection, absorbing fatal damage instead of your Life. If you take damage that would cause your Life to reach 0 while you have Runic Ward, you will drop to 1 Life and your Runic Ward will take the remaining damage. You will still die if you do not have enough Runic Ward to absorb the remaining damage. Runic Ward does not protect against Life loss that is not caused by taking damage.
 Runic Ward constantly regenerates at a default rate of 5% per second.
@@ -1461,12 +1461,12 @@ Has +1 to maximum Runic Ward per 2 player levels
  Runeforged Glorious Plate Armour : 351 
  Base Movement Speed: -0.05 
  Runic Ward : 203 
- Requires: Level 61 , 113 Str 
+ Requires: Level 61 , 105 Str 
  Skills generate (3 — 5) Glory when you Warcry 
  Runeforged Conqueror Plate Armour : 496 
  Base Movement Speed: -0.05 
  Runic Ward : 129 
- Requires: Level 67 , 121 Str 
+ Requires: Level 67 , 116 Str 
  Intimidate enemies when they Hit you
  Runeforged Abyssal Cuirass Armour : 248 
  Base Movement Speed: -0.05 
@@ -1521,16 +1521,15 @@ Has +1 to maximum Runic Ward per 2 player levels
  Runic Ward : 117 
  Requires: Level 58 , 92 Dex 
  Gain Deflection Rating equal to (15 — 20) % of Evasion Rating 
- Runeforged Exquisite Vest Evasion Rating : 187 
- Energy Shield : 58 
+ Runeforged Exquisite Vest Evasion Rating : 340 
  Base Movement Speed: -0.03 
  Runic Ward : 142 
- Requires: Level 61 , 80 Dex , 80 Int 
+ Requires: Level 61 , 105 Dex 
  Ignore all Movement Penalties from Armour 
  Runeforged Belted Coat Evasion Rating : 316 
  Base Movement Speed: -0.03 
  Runic Ward : 215 
- Requires: Level 67 , 121 Dex 
+ Requires: Level 67 , 116 Dex 
  Charms applied to you have (15 — 25) % increased Effect
  Runeforged Adorned Coat Evasion Rating : 203 
  Base Movement Speed: -0.03 
@@ -1587,12 +1586,12 @@ Has +1 to maximum Runic Ward per 2 player levels
  Runeforged Havoc Raiment Energy Shield : 88 
  Base Movement Speed: -0.03 
  Runic Ward : 277 
- Requires: Level 61 , 113 Int 
+ Requires: Level 61 , 105 Int 
  Offering Skills have (20 — 30) % increased Buff effect
  Runeforged Arcane Raiment Energy Shield : 113 
  Base Movement Speed: -0.03 
  Runic Ward : 181 
- Requires: Level 67 , 121 Int 
+ Requires: Level 67 , 116 Int 
  +1 to maximum number of Elemental Infusions 
  Runeforged Enlightened Robe Energy Shield : 62 
  Base Movement Speed: -0.03 
@@ -1654,25 +1653,25 @@ Has +1 to maximum Runic Ward per 2 player levels
  Evasion Rating : 175 
  Base Movement Speed: -0.04 
  Runic Ward : 203 
- Requires: Level 61 , 62 Str , 62 Dex 
+ Requires: Level 61 , 58 Str , 58 Dex 
  Banner Skills have (12 — 20) % increased Aura Magnitudes 
  Runeforged Tournament Mail Armour : 232 
  Evasion Rating : 211 
  Base Movement Speed: -0.04 
  Runic Ward : 129 
- Requires: Level 67 , 67 Str , 67 Dex 
+ Requires: Level 67 , 65 Str , 65 Dex 
  +(20 — 25) % to Fire Resistance 
  Runeforged Tournament Mail Armour : 232 
  Evasion Rating : 211 
  Base Movement Speed: -0.04 
  Runic Ward : 129 
- Requires: Level 67 , 67 Str , 67 Dex 
+ Requires: Level 67 , 65 Str , 65 Dex 
  +(20 — 25) % to Cold Resistance 
  Runeforged Tournament Mail Armour : 232 
  Evasion Rating : 211 
  Base Movement Speed: -0.04 
  Runic Ward : 129 
- Requires: Level 67 , 67 Str , 67 Dex 
+ Requires: Level 67 , 65 Str , 65 Dex 
  +(20 — 25) % to Lightning Resistance 
  Runeforged Overclad Armour Armour : 136 
  Evasion Rating : 124 
@@ -1733,13 +1732,13 @@ Has +1 to maximum Runic Ward per 2 player levels
  Energy Shield : 54 
  Base Movement Speed: -0.04 
  Runic Ward : 203 
- Requires: Level 61 , 62 Str , 62 Int 
+ Requires: Level 61 , 58 Str , 58 Int 
  Immune to Curses 
  Runeforged Corvus Mantle Armour : 223 
  Energy Shield : 62 
  Base Movement Speed: -0.04 
  Runic Ward : 172 
- Requires: Level 67 , 67 Str , 67 Int 
+ Requires: Level 67 , 65 Str , 65 Int 
  Temporary Minion Skills have +(1 — 2) to Limit of Minions summoned
  Runeforged Zenith Vestments Armour : 82 
  Energy Shield : 23 
@@ -1799,13 +1798,13 @@ Has +1 to maximum Runic Ward per 2 player levels
  Energy Shield : 61 
  Base Movement Speed: -0.03 
  Runic Ward : 163 
- Requires: Level 61 , 62 Dex , 62 Int 
+ Requires: Level 61 , 58 Dex , 58 Int 
  Gain 1 Tailwind when you enter Stealth 
  Runeforged Umbral Garb Evasion Rating : 236 
  Energy Shield : 72 
  Base Movement Speed: -0.03 
  Runic Ward : 64 
- Requires: Level 67 , 67 Dex , 67 Int 
+ Requires: Level 67 , 65 Dex , 65 Int 
  Gain Accuracy Rating equal to your Intelligence 
  Runeforged Assassin Garb Evasion Rating : 124 
  Energy Shield : 38 
@@ -1819,5 +1818,7 @@ Has +1 to maximum Runic Ward per 2 player levels
  Base Movement Speed: -0.04 
  Runic Ward : 215 
  Requires: Level 65 , 41 Str , 41 Dex , 41 Int 
- Runeforged Sacrificial Regalia Armour : 2
+ Runeforged Sacrificial Regalia Armour : 200 
+ Evasion Rating : 182 
+ E
 ```

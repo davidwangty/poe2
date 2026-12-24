@@ -1,10 +1,10 @@
 # 工程謎團 / Engineering Enigma
 
-> 來源 https://poe2db.tw/tw/Engineering_Enigma · 擷取 2026-12-15T08:36:48.977Z
+> 來源 https://poe2db.tw/tw/Engineering_Enigma · 擷取 2026-12-24T04:04:08.712Z
 
 **說明:** 投擲陷阱的技能+1冷卻使用次數
 
-**Description:** Skills which Throw Traps have +1 Cooldown Uses
+**Description:** Skills which Throw Traps have +1 Cooldown uses
 
 ## 繁中內容
 
@@ -51,7 +51,7 @@
 ```text
 Engineering Enigma 
  Liquid Emotions : Despair , Ire , Fear 
- Skills which Throw Traps have + 1 Cooldown Uses
+ Skills which Throw Traps have + 1 Cooldown uses
  ID
  shadow_traps5
  Icon
@@ -65,7 +65,7 @@ Engineering Enigma
  Diluted Liquid Ire 
  Concentrated Liquid Fear Engineering Enigma 
  Liquid Emotions : Despair , Ire , Fear 
- Skills which Throw Traps have + 1 Cooldown Uses
+ Skills which Throw Traps have + 1 Cooldown uses
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

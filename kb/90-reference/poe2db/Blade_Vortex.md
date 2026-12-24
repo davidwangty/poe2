@@ -1,6 +1,6 @@
 # 飛刃風暴 / Blade Vortex
 
-> 來源 https://poe2db.tw/tw/Blade_Vortex · 擷取 2026-12-21T00:45:50.534Z
+> 來源 https://poe2db.tw/tw/Blade_Vortex · 擷取 2026-12-24T04:02:37.242Z
 
 **說明:** 引導以週期性地從你周圍大範圍內的目標身上抽取穿刺，並創造出被拉向你身邊繞行旋轉的刀刃。這些刀刃在擊中敵人達固定次數後會碎裂消散，但若你停止引導則會繼續繞行。你的武器在引導期間也會化為一把刀刃繞行旋轉，但在你停止時會返回手中。
 
@@ -41,7 +41,7 @@ SkillGemBladeVortex ">
  impale explosion use alternate audio [1] 
  is area damage [1] 
  main channelling action sustains every % of attack time [1025] 
- movement speed +% final while performing action [-70] 
+ movement speed +% final while performing action [-35] 
  movement speed acceleration +% per second while performing action [160] 
  movement speed while performing action locked duration % [50] 
  來自品質的額外效果： 
@@ -53,9 +53,9 @@ SkillGemBladeVortex ">
  刀刃繞行範圍為 1.5 公尺
  刀刃每 540 秒會繞行你一次
  最多 50 把非武器刀刃
- 非武器的刀刃會於 (6 — 8) 次 擊中 後消散
+ 非武器的刀刃會於 (7 — 9) 次 擊中 後消散
  刀刃會對 普通 和 魔法 怪物
-減緩 65 %消散速度
+減緩 85 %消散速度
  刀刃會在你 30 秒內都沒有創造刀刃後消逝
  active skill base tertiary area of effect radius [13] 
  active skill hits have a fresh source frame index [1] 
@@ -78,7 +78,7 @@ SkillGemBladeVortex ">
  impale explosion use alternate audio [1] 
  is area damage [1] 
  main channelling action sustains every % of attack time [1025] 
- movement speed +% final while performing action [-70] 
+ movement speed +% final while performing action [-35] 
  movement speed acceleration +% per second while performing action [160] 
  movement speed while performing action locked duration % [50] 
  來自品質的額外效果： 
@@ -99,9 +99,9 @@ SkillGemBladeVortex ">
  active skill hits have a fresh source frame index [1] 
  attack is not melee override [1] 
  base skill show average damage instead of dps [1] 
- blade vortex blade hits vs normal and magic monsters use +% durability [-65] 
+ blade vortex blade hits vs normal and magic monsters use +% durability [-85] 
  blade vortex blade rotation degrees per second [540] 
- blade vortex maximum number of hits per blade [6,8] 
+ blade vortex maximum number of hits per blade [7,9] 
  blade vortex number of segments [50] 
  blade vortex remove up to X impale stacks from corpses [1] 
  can perform skill while moving [1] 
@@ -118,7 +118,7 @@ SkillGemBladeVortex ">
  impale explosion use alternate audio [1] 
  is area damage [1] 
  main channelling action sustains every % of attack time [1025] 
- movement speed +% final while performing action [-70] 
+ movement speed +% final while performing action [-35] 
  movement speed acceleration +% per second while performing action [160] 
  movement speed while performing action locked duration % [50] 
  skill specific stat description mode [1] 
@@ -139,37 +139,37 @@ SkillGemBladeVortex ">
  來自 /1
  未切割的技能寶石（等級 11） 
  Level Effect /30 
- 等級 Requires 等級 智慧 敏捷 魔力 Base Damage 抽取 非武器的刀刃會於 5 次 擊中 後消散 
- 11 41 41 41 13 15% 15% 6 
- 12 46 46 46 14 16% 16% 6 
- 13 52 51 51 15 16% 16% 7 
- 14 58 57 57 17 17% 17% 7 
- 15 64 62 62 18 18% 18% 7 
- 16 66 64 64 20 18% 18% 7 
- 17 72 70 70 22 19% 19% 7 
- 18 78 75 75 23 20% 20% 7 
- 19 84 80 80 25 20% 20% 8 
- 20 90 86 86 27 21% 21% 8 
- 21 29 22% 22% 8 
- 22 32 23% 23% 8 
- 23 34 23% 23% 8 
- 24 37 24% 24% 8 
- 25 39 25% 25% 9 
- 26 42 26% 26% 9 
- 27 45 27% 27% 9 
- 28 49 27% 27% 9 
- 29 52 28% 28% 9 
- 30 56 29% 29% 9 
- 31 60 30% 30% 10 
- 32 64 31% 31% 10 
- 33 68 32% 32% 10 
- 34 73 33% 33% 10 
- 35 77 34% 34% 10 
- 36 83 36% 36% 10 
- 37 88 37% 37% 11 
- 38 94 38% 38% 11 
- 39 100 39% 39% 11 
- 40 106 41% 41% 11 
+ 等級 Requires 等級 智慧 敏捷 魔力 Base Damage 抽取 非武器的刀刃會於 6 次 擊中 後消散 
+ 11 41 41 41 13 15% 15% 7 
+ 12 46 46 46 14 16% 16% 7 
+ 13 52 51 51 15 16% 16% 8 
+ 14 58 57 57 17 17% 17% 8 
+ 15 64 62 62 18 18% 18% 8 
+ 16 66 64 64 20 18% 18% 8 
+ 17 72 70 70 22 19% 19% 8 
+ 18 78 75 75 23 20% 20% 8 
+ 19 84 80 80 25 20% 20% 9 
+ 20 90 86 86 27 21% 21% 9 
+ 21 29 22% 22% 9 
+ 22 32 23% 23% 9 
+ 23 34 23% 23% 9 
+ 24 37 24% 24% 9 
+ 25 39 25% 25% 10 
+ 26 42 26% 26% 10 
+ 27 45 27% 27% 10 
+ 28 49 27% 27% 10 
+ 29 52 28% 28% 10 
+ 30 56 29% 29% 10 
+ 31 60 30% 30% 11 
+ 32 64 31% 31% 11 
+ 33 68 32% 32% 11 
+ 34 73 33% 33% 11 
+ 35 77 34% 34% 11 
+ 36 83 36% 36% 11 
+ 37 88 37% 37% 12 
+ 38 94 38% 38% 12 
+ 39 100 39% 39% 12 
+ 40 106 41% 41% 12 
  關鍵字
  Hit , 引導 , Chaos damage , Lightning damage , 攻擊速度 , 屍體 , 中毒 , 詞綴 , 獲得相當 , 異常狀態效果 , 擊中 , 觸電 
  Id
@@ -186,9 +186,11 @@ SkillGemBladeVortex ">
  Metadata/Items/Gems/SkillGemBladeVortex
  ActiveSkillsCode
  blade_vortex
- Version history /3 
+ Version history /4 
  版本 Changes 
- 1.0.0C - 修正了在組隊遊玩時使用「飛刃風暴（Blade Vortex）」可能導致客戶端崩潰的錯誤。
+ 1.0.1 * 飛刃風暴：在引導時的移動速度懲罰現在為 35%（原為 70%）。
+ * 飛刃風暴：刀刃現在於所有等級在崩解前都能多承受一次擊中，且對普通與魔法敵人的崩解速度減緩 85%（原為減緩 65%），這代表它們對較弱敵人能承受超過兩倍的擊中次數。
+ 1.0.0C * 修正組隊遊玩時，使用飛刃風暴可能發生的客戶端崩潰問題。
  1.0.0B * 修正了使用「宿敵武器外觀」商城特效搭配「飛刃風暴」時可能發生的客戶端崩潰問題。
  1.0.0 - 全新技能： 飛刃風暴 ：
  Supported By /233 
@@ -480,8 +482,8 @@ SkillGemBladeVortex ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  飛刃風暴 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  飛刃風暴 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -638,7 +640,7 @@ SkillGemBladeVortex ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  飛刃風暴 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  飛刃風暴 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -733,12 +735,7 @@ SkillGemBladeVortex ">
  骨片 階級: 2 (物品等級 16)
  飛刃風暴 
  精神錯亂 階級: 4 (物品等級 45)
- 輔助由自身使用、可造成傷害的技能。被輔助的技能會獲得一個等同於其魔力消耗的 能量護盾 消耗，並且造成更多非 異常狀態 的持續傷害。
- 飛刃風暴 
- 瀆神 階級: 1
- 輔助由自身的技能。被輔助的技能在使用時會消耗一具 屍體 ，以造成更多 混沌 傷害。
- 飛刃風暴 
- 全境瀆神 階級: 5 (物品等級
+ 輔助由自身使用、可造成傷害的技能。被輔助的技能會獲得一個等同於其魔力消耗的 能量護盾 消
 ```
 
 ## English
@@ -776,7 +773,7 @@ Other modifiers to Attack speed also affect this Skill's cost
  impale explosion use alternate audio [1] 
  is area damage [1] 
  main channelling action sustains every % of attack time [1025] 
- movement speed +% final while performing action [-70] 
+ movement speed +% final while performing action [-35] 
  movement speed acceleration +% per second while performing action [160] 
  movement speed while performing action locked duration % [50] 
  Additional Effects From Quality: 
@@ -788,8 +785,8 @@ Other modifiers to Attack speed also affect this Skill's cost
  Blade orbit radius is 1.5 metres
  Blades orbit you every 540 seconds
  Maximum 50 non-weapon blades
- Non-weapon blades disintegrate after (6 — 8) Hits 
- Blades disintegrate 65 % slower against
+ Non-weapon blades disintegrate after (7 — 9) Hits 
+ Blades disintegrate 85 % slower against
  Normal and Magic monsters
  Blades vanish if you create no blades for 30 seconds
  active skill base tertiary area of effect radius [13] 
@@ -813,7 +810,7 @@ Other modifiers to Attack speed also affect this Skill's cost
  impale explosion use alternate audio [1] 
  is area damage [1] 
  main channelling action sustains every % of attack time [1025] 
- movement speed +% final while performing action [-70] 
+ movement speed +% final while performing action [-35] 
  movement speed acceleration +% per second while performing action [160] 
  movement speed while performing action locked duration % [50] 
  Additional Effects From Quality: 
@@ -834,9 +831,9 @@ damage Contributes to Electrocution Buildup
  active skill hits have a fresh source frame index [1] 
  attack is not melee override [1] 
  base skill show average damage instead of dps [1] 
- blade vortex blade hits vs normal and magic monsters use +% durability [-65] 
+ blade vortex blade hits vs normal and magic monsters use +% durability [-85] 
  blade vortex blade rotation degrees per second [540] 
- blade vortex maximum number of hits per blade [6,8] 
+ blade vortex maximum number of hits per blade [7,9] 
  blade vortex number of segments [50] 
  blade vortex remove up to X impale stacks from corpses [1] 
  can perform skill while moving [1] 
@@ -853,7 +850,7 @@ damage Contributes to Electrocution Buildup
  impale explosion use alternate audio [1] 
  is area damage [1] 
  main channelling action sustains every % of attack time [1025] 
- movement speed +% final while performing action [-70] 
+ movement speed +% final while performing action [-35] 
  movement speed acceleration +% per second while performing action [160] 
  movement speed while performing action locked duration % [50] 
  skill specific stat description mode [1] 
@@ -873,37 +870,37 @@ damage Contributes to Electrocution Buildup
  From /1
  Uncut Skill Gem (Level 11) 
  Level Effect /30 
- Level Requires Level Int Dex Mana Base Damage Extraction Non-weapon blades disintegrate after 5 Hits 
- 11 41 41 41 13 15% 15% 6 
- 12 46 46 46 14 16% 16% 6 
- 13 52 51 51 15 16% 16% 7 
- 14 58 57 57 17 17% 17% 7 
- 15 64 62 62 18 18% 18% 7 
- 16 66 64 64 20 18% 18% 7 
- 17 72 70 70 22 19% 19% 7 
- 18 78 75 75 23 20% 20% 7 
- 19 84 80 80 25 20% 20% 8 
- 20 90 86 86 27 21% 21% 8 
- 21 29 22% 22% 8 
- 22 32 23% 23% 8 
- 23 34 23% 23% 8 
- 24 37 24% 24% 8 
- 25 39 25% 25% 9 
- 26 42 26% 26% 9 
- 27 45 27% 27% 9 
- 28 49 27% 27% 9 
- 29 52 28% 28% 9 
- 30 56 29% 29% 9 
- 31 60 30% 30% 10 
- 32 64 31% 31% 10 
- 33 68 32% 32% 10 
- 34 73 33% 33% 10 
- 35 77 34% 34% 10 
- 36 83 36% 36% 10 
- 37 88 37% 37% 11 
- 38 94 38% 38% 11 
- 39 100 39% 39% 11 
- 40 106 41% 41% 11 
+ Level Requires Level Int Dex Mana Base Damage Extraction Non-weapon blades disintegrate after 6 Hits 
+ 11 41 41 41 13 15% 15% 7 
+ 12 46 46 46 14 16% 16% 7 
+ 13 52 51 51 15 16% 16% 8 
+ 14 58 57 57 17 17% 17% 8 
+ 15 64 62 62 18 18% 18% 8 
+ 16 66 64 64 20 18% 18% 8 
+ 17 72 70 70 22 19% 19% 8 
+ 18 78 75 75 23 20% 20% 8 
+ 19 84 80 80 25 20% 20% 9 
+ 20 90 86 86 27 21% 21% 9 
+ 21 29 22% 22% 9 
+ 22 32 23% 23% 9 
+ 23 34 23% 23% 9 
+ 24 37 24% 24% 9 
+ 25 39 25% 25% 10 
+ 26 42 26% 26% 10 
+ 27 45 27% 27% 10 
+ 28 49 27% 27% 10 
+ 29 52 28% 28% 10 
+ 30 56 29% 29% 10 
+ 31 60 30% 30% 11 
+ 32 64 31% 31% 11 
+ 33 68 32% 32% 11 
+ 34 73 33% 33% 11 
+ 35 77 34% 34% 11 
+ 36 83 36% 36% 11 
+ 37 88 37% 37% 12 
+ 38 94 38% 38% 12 
+ 39 100 39% 39% 12 
+ 40 106 41% 41% 12 
  Acronym
  Hit , Channelling , Chaos damage , Lightning damage , Attack speed , Corpses , Poison , Modifiers , Gain , Magnitude , Hits , Electrocution 
  Id
@@ -920,8 +917,10 @@ damage Contributes to Electrocution Buildup
  Metadata/Items/Gems/SkillGemBladeVortex
  ActiveSkillsCode
  blade_vortex
- Version history /3 
+ Version history /4 
  Version Changes 
+ 1.0.1 * Blade Vortex ’s Movement Speed Penalty while channeling is now 35% (from 70%).
+ * Blade Vortex ’s Blades now last an additional hit before disintegrating at all levels and disintegrate 85% slower against Normal and Magic Enemies (previously 65% slower), meaning they last more than twice as many hits against weaker enemies.
  1.0.0C * Fixed a client crash that could occur with Blade Vortex while playing in a party.
  1.0.0B * Fixed a client crash that could occur with Blade Vortex when using some Weapon Skin microtransactions.
  1.0.0 - New Skill: Blade Vortex .
@@ -1127,9 +1126,5 @@ damage Contributes to Electrocution Buildup
  Blade Vortex 
  Xoph's Pyre Supports Skills that Hit , granting extra Chaos damage and causing Chaos damage to Contribute to Ignite .
  Blade Vortex 
- Uul-Netol's Embrace Supports Skills that Hit , granting extra Chaos damage and causing Chaos damage to Break Armour .
- Blade Vortex 
- Uhtred's Exodus Supports Skills which have levels, granting them many additional levels as long as no other Support Gems are Supporting the Skill.
- Blade Vortex 
- Uhtred's Omen Supports Skills which have levels, granting them many additi
+ Uul-Netol's Embrace Supports Sk
 ```

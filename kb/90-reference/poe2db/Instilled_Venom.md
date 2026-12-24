@@ -1,6 +1,6 @@
 # 灌注劇毒 / Instilled Venom
 
-> 來源 https://poe2db.tw/tw/Instilled_Venom · 擷取 2026-12-21T01:09:31.729Z
+> 來源 https://poe2db.tw/tw/Instilled_Venom · 擷取 2026-12-24T04:05:15.608Z
 
 **說明:** 增加15%中毒持續時間
 目標身上每層壞死劇毒都會賦予擊中時有10%機率施加凋零，持續 4 秒

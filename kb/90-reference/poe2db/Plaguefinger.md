@@ -1,6 +1,6 @@
 # 瘟疫之指 紗布裹手 / Plaguefinger Gauze Wraps
 
-> 來源 https://poe2db.tw/tw/Plaguefinger · 擷取 2026-12-15T13:22:26.763Z
+> 來源 https://poe2db.tw/tw/Plaguefinger · 擷取 2026-12-24T04:06:06.569Z
 
 **說明:** 增加(30—50)%閃避和能量護盾
 增加(4—6)%攻擊速度
@@ -20,7 +20,7 @@ All Damage from Hits Contributes to Poison Magnitude
 傳奇 "> 瘟疫之指
  瘟疫之指 
  紗布裹手 
- 手套
+ 瓦爾手套
  品質 : +20% 
  閃避值 : (14-16) 
  能量護盾 : (9-10) 
@@ -50,8 +50,8 @@ All Damage from Hits Contributes to Poison Magnitude
  1 1 1 閃避 能量護盾 增加 (15 — 25) % 閃避 和 能量護盾 
  物品等級 區域 Weight 1 增加 (15 — 25) % 閃避 和 能量護盾 閃避 能量護盾 1 
  Close 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 傷害 元素 火焰 傷害 穿透 (10 — 15) % 火焰抗性 
  物品等級 Global Weight 1 傷害 穿透 (10 — 15) % 火焰抗性 傷害 元素 火焰 1 
@@ -80,7 +80,7 @@ All Damage from Hits Contributes to Poison Magnitude
  0.5.0 * 「 瘟疫之指 」傳奇手套現在具有無法施加元素異常狀態。
  0.1.1 * 現在瘟疫之指傳奇手套提供「擊中時 20-30% 機率使目標中毒（原為 5-10%）」。此物品的現存版本可使用神聖石更新。
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  Hit , 閃避 , 異常狀態 , 中毒 , 異常狀態效果 , 擊中 , 能量 
  Icon
@@ -105,7 +105,7 @@ All Damage from Hits Contributes to Poison Magnitude
  Family AllDamageCanPoison Domains 物品 (1) GenerationType 傳奇 (3) Stats all damage can poison 1 — 1 Global — 無法變動的值 
  瘟疫之指 
  磐石之拳 
- 手套
+ 瓦爾手套
  品質 : +20% 
  需求: 等級 1 
  每2玩家等級 +3 閃避 值
@@ -127,7 +127,7 @@ All Damage from Hits Contributes to Poison Magnitude
  增加 (10 — 16) %你所施加之 中毒 的 幅度 
  暴擊 時使敵人 中毒 
  對未中毒目標增加 (30 — 60) %你施加 中毒 的 幅度 
- 減少 (10 — 60) %你身上的 中毒 持續時間
+ 減少 (60 — 10) %你身上的 中毒 持續時間
  每2玩家等級 +3 閃避 值
 每2玩家等級 +1 最大 能量護盾 
  local level requirement override [1] 
@@ -171,7 +171,7 @@ All Damage from Hits Contributes to Poison Magnitude
 Unique "> Plaguefinger
  Plaguefinger 
  Gauze Wraps 
- Gloves
+ Vaal Gloves
  Quality : +20% 
  Evasion Rating : (14-16) 
  Energy Shield : (9-10) 
@@ -200,8 +200,8 @@ Unique "> Plaguefinger
  1 1 1 Evasion Energy Shield (15 — 25) % increased Evasion and Energy Shield 
  Item Level Local Weight 1 (15 — 25) % increased Evasion and Energy Shield Evasion Energy Shield 1 
  Close 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Damage Elemental Fire Damage Penetrates (10 — 15) % Fire Resistance 
  Item Level Global Weight 1 Damage Penetrates (10 — 15) % Fire Resistance Damage Elemental Fire 1 
@@ -230,7 +230,7 @@ Unique "> Plaguefinger
  0.5.0 * The Plaguefinger Unique Gloves now have Cannot inflict Elemental Ailments.
  0.1.1 * The Plaguefinger Unique Gloves now provides 20-30% chance to Poison on Hit (previously 5-10%). Existing versions of this item can be updated using a Divine Orb.
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Hit , Evasion , Ailment , Poison , Magnitude , Hits , Energy 
  Icon
@@ -255,7 +255,7 @@ Unique "> Plaguefinger
  Family AllDamageCanPoison Domains Item (1) GenerationType Unique (3) Stats all damage can poison 1 — 1 Global — Unscalable Value 
  Plaguefinger 
  Fists of Stone 
- Gloves
+ Vaal Gloves
  Quality : +20% 
  Requires: Level 1 
  Has +3 to Evasion Rating per 2 player levels
@@ -276,7 +276,7 @@ Has +1 to maximum Energy Shield per 2 player levels
  (10 — 16) % increased Magnitude of Poison you inflict
  Critical Hits Poison the enemy
  (30 — 60) % increased Magnitude of Poison you inflict on targets that are not Poisoned
- (10 — 60) % reduced Poison Duration on you
+ (60 — 10) % reduced Poison Duration on you
  Has +3 to Evasion Rating per 2 player levels
 Has +1 to maximum Energy Shield per 2 player levels
  local level requirement override [1] 

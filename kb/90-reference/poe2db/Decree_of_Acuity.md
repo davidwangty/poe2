@@ -1,6 +1,6 @@
 # 敏銳敕令 遠古護面盔 / Decree of Acuity Ancient Visor
 
-> 來源 https://poe2db.tw/tw/Decree_of_Acuity · 擷取 2026-12-23T19:53:18.825Z
+> 來源 https://poe2db.tw/tw/Decree_of_Acuity · 擷取 2026-12-24T04:03:39.087Z
 
 **說明:** 增加(150—250)%護甲值和閃避
 +(25—35)點敏捷
@@ -17,41 +17,6 @@ The Effect of Blind on you is reversed
 ## 繁中內容
 
 ```text
-敏銳敕令 遠古護面盔 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 敏銳敕令
  敏銳敕令 
  遠古護面盔 
@@ -154,41 +119,6 @@ The Effect of Blind on you is reversed
 ## English
 
 ```text
-Decree of Acuity Ancient Visor - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Decree of Acuity
  Decree of Acuity 
  Ancient Visor 

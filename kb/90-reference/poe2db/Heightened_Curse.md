@@ -1,6 +1,6 @@
 # 增強詛咒 / Heightened Curse
 
-> 來源 https://poe2db.tw/tw/Heightened_Curse · 擷取 2026-12-17T14:35:27.984Z
+> 來源 https://poe2db.tw/tw/Heightened_Curse · 擷取 2026-12-24T04:04:54.449Z
 
 **說明:** 輔助詛咒技能，增強其力量。
 

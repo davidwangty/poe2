@@ -205,8 +205,8 @@ export const BUILDS = [
       levels: { s1: 1, s2: 80, 28: 81, 29: 84, 30: 88, 31: 89, 32: 90, 33: 92, 34: 94 },
       ascendancyNodes: [{ id: 49902, from: 75, text: '最後 2 點的路' }, { id: 42151, from: 75, text: '宏偉劫盜：選「卡迪根的巨作」' }],
       skills: [
-        { en: 'Spiral Volley', from: 80, text: '18 級（Lv 78、137 敏捷）。裝在武器組 I。滿狂怒球才放。', supports: ['Elemental Armament II', 'Heightened Charges', 'Retreat III', 'Rageforged II'] },
-        { en: 'Engage', from: 1, text: '6 級就好：等級幾乎不影響整體傷害，低等級省魔力。裝在武器組 II。', supports: ['Charge Profusion II', 'Rapid Attacks II', 'Rage III'] },
+        { en: 'Spiral Volley', from: 80, text: '18 級（Lv 78、137 敏捷）。裝在武器組 I。滿狂怒球才放。', supports: ['Elemental Armament II', 'Heightened Charges', 'Retreat III', 'Heavy Projectiles II'] },
+        { en: 'Engage', from: 1, text: '6 級就好：等級幾乎不影響整體傷害，低等級省魔力。裝在武器組 II。', supports: ['Charge Profusion II', 'Rage III', 'Ancestral Call II', 'Rapid Attacks II'] },
         { en: 'Rending Dash', from: 14, text: '位移、撲殺；擊殺給狂怒球。', supports: ['Cooldown Recovery II', 'Charge Profusion II'] },
         { en: 'Freezing Mark', from: 22, text: '9 級就好，省魔力。打王先上，8 秒補一次。', supports: ['Prolonged Duration II', 'Mark of Siphoning II'] },
         { en: 'Charge Regulation', from: 58, text: '30 精魂。18 級要 75 敏捷、75 智慧。在十字弓或細杖分頁切。' },

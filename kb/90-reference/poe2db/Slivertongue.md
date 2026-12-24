@@ -1,6 +1,6 @@
 # 裂舌 狂熱者之弓 / Slivertongue Zealot Bow
 
-> 來源 https://poe2db.tw/tw/Slivertongue · 擷取 2026-12-15T13:22:27.974Z
+> 來源 https://poe2db.tw/tw/Slivertongue · 擷取 2026-12-24T04:07:20.815Z
 
 **說明:** 附加(40—48)至(65—72)物理傷害
 +(4—6)%暴擊率
@@ -19,41 +19,6 @@ Arrows Pierce all targets after Forking
 ## 繁中內容
 
 ```text
-裂舌 狂熱者之弓 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 裂舌
  裂舌 
  狂熱者之弓 
@@ -80,8 +45,8 @@ Arrows Pierce all targets after Forking
  local weapon implicit hidden added minimum chaos damage [7] 
  符文鍛造: 維里西姆 775 , 烏特雷的聖杯之徽 1 
  瓦爾寶珠 已汙染 附魔 /11 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 傷害 物理 攻擊 增加 (15 — 25) % 物理 傷害
  物品等級 區域 Weight 1 增加 (15 — 25) % 物理 傷害 傷害 物理 攻擊 1 
@@ -115,7 +80,7 @@ Arrows Pierce all targets after Forking
  Close 
  11 1 Total 
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  Hit , 穿透 , 分裂 , 偷取 , 魔力 , 生命 
  Icon
@@ -165,41 +130,6 @@ Arrows Pierce all targets after Forking
 ## English
 
 ```text
-Slivertongue Zealot Bow - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Slivertongue
  Slivertongue 
  Zealot Bow 
@@ -225,8 +155,8 @@ Slivertongue Zealot Bow - PoE2DB, Path of Exile Wiki us
  local weapon implicit hidden added minimum chaos damage [7] 
  Runeforging: Verisium 775 , Uhtred's Crest of the Chalice 1 
  Vaal Orb Corrupted Enchantment /11 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Damage Physical Attack (15 — 25) % increased Physical Damage
  Item Level Local Weight 1 (15 — 25) % increased Physical Damage Damage Physical Attack 1 
@@ -260,7 +190,7 @@ Slivertongue Zealot Bow - PoE2DB, Path of Exile Wiki us
  Close 
  11 1 Total 
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Hit , Pierce , Fork , Leech , Mana , Life 
  Icon

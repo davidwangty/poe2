@@ -1,11 +1,11 @@
 # 潛伏者 / Infiltrator
 
-> 來源 https://poe2db.tw/tw/Infiltrator · 擷取 2026-12-21T17:19:10.990Z
+> 來源 https://poe2db.tw/tw/Infiltrator · 擷取 2026-12-24T04:05:11.791Z
 
 ## 繁中內容
 
 ```text
-潛伏者 昇華試煉 /19 
+潛伏者 昇華試煉 /16 
  潛伏者 
  角色: 暗影刺客 
  瓦爾克拉斯藏有許多祕密，正等著你去竊取。
@@ -25,10 +25,6 @@
  昇華: 潛伏者 
  角色: 暗影刺客 
  增加 5 %最大 符文保護 
- 穿刺效果 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 增加 15 % 穿刺 幅度 
  冷卻時間恢復率 
  昇華: 潛伏者 
  角色: 暗影刺客 
@@ -45,14 +41,6 @@
  昇華: 潛伏者 
  角色: 暗影刺客 
  引爆器 技能增加 10 %範圍效果
- 符文保護 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 增加 5 %最大 符文保護 
- 危險傷害 
- 昇華: 潛伏者 
- 角色: 暗影刺客 
- 增加 20 % 危險 的傷害
  目標：馬雷葛蘿的工作坊 
  昇華: 潛伏者 
  角色: 暗影刺客 
@@ -71,7 +59,7 @@
  你潛入了卡爾葛的熔爐，並帶著符文鍛造的秘密歸來：
  • 你 裝備 的胸甲每有5 護甲值 和 閃避值 ，即 +1 最大 符文保護 
  • 你 裝備 的胸甲每有5 能量護盾 ，即 +2 最大 符文保護 
- • 選中的技能會增加 100 % 符文保護 消耗 效用 ，且沒有保留
+ • 選中的技能會增加 100 % 符文保護 消耗 效用 ，且沒有基礎保留
  賦予技能: 地脈 
  infilitrator stolen kalguuran skill no reservation [1] 
  infilitrator stolen kalguuran skill ward cost efficiency +% [100] 
@@ -95,6 +83,7 @@
  宏偉劫盜 
  昇華: 潛伏者 
  角色: 暗影刺客 
+ 賦予物品: 馬雷葛蘿的完美 
  賦予技能: 伊澤洛的原型 
  賦予技能: 卡迪根的巨作 
  偷取視覺 
@@ -105,7 +94,7 @@
  專業規劃 
  昇華: 潛伏者 
  角色: 暗影刺客 
- 有冷卻時間的非瞬發技能有 +1 次冷卻使用次數
+ 有冷卻時間的非立即技能有 +1 次冷卻使用次數
  增加 30 % 冷卻時間恢復率 
  完美犯罪 
  昇華: 潛伏者 
@@ -216,7 +205,7 @@ Infiltrator Ascendancy /18
  You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:
  • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
  • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
- • Chosen Skill has 100 % increased Runic Ward Cost Efficiency and no Reservation
+ • Chosen Skill has 100 % increased Runic Ward Cost Efficiency and no base Reservation
  Grants Skill: Leylines 
  infilitrator stolen kalguuran skill no reservation [1] 
  infilitrator stolen kalguuran skill ward cost efficiency +% [100] 
@@ -240,6 +229,7 @@ Infiltrator Ascendancy /18
  The Grand Heist 
  Ascendancy: Infiltrator 
  Character: Shadow 
+ Grants Item: Maligaro's Perfection 
  Grants Skill: Izaro's Prototype 
  Grants Skill: Cadigan's Masterwork 
  Stolen Sight 
@@ -250,7 +240,7 @@ Infiltrator Ascendancy /18
  Expert Planning 
  Ascendancy: Infiltrator 
  Character: Shadow 
- Non-Instant Skills with Cooldowns have +1 Cooldown Uses
+ Non-Instant Skills with Cooldowns have +1 Cooldown uses
  30 % increased Cooldown Recovery Rate 
  Perfect Crime 
  Ascendancy: Infiltrator 

@@ -1,6 +1,6 @@
 # 裂痕 / Breach
 
-> 來源 https://poe2db.tw/tw/Breach · 擷取 2026-12-23T20:10:52.332Z
+> 來源 https://poe2db.tw/tw/Breach · 擷取 2026-12-24T04:02:44.464Z
 
 **說明:** 裂痕會使來自另一個世界的侵略者得以進入我們的世界。
 
@@ -542,7 +542,7 @@ If Ailith dies during this, the Hive will remain.
  昇華: 夏烏拉侍僧 
  角色: 僧侶 
  賦予技能: 遁入裂痕 
- Atlas passive skill Passive /33 
+ Atlas passive skill Passive /19 
  AtlasBreachStart 
  SubTree: Breach 
  數量: 7 
@@ -550,62 +550,6 @@ If Ailith dies during this, the Hive will remain.
  SubTree: Breach 
  數量: 8 
  增加 5 %找到的 胎贈 數量
- 胎贈數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的 胎贈 數量
- 胎贈數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的 胎贈 數量
- 胎贈數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的 胎贈 數量
- 胎贈數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的 胎贈 數量
- 胎贈數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的 胎贈 數量
- 胎贈數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的 胎贈 數量
- 胎贈數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的 胎贈 數量
- 巢裔之血數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的巢裔之血數量
- 巢裔之血數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的巢裔之血數量
- 巢裔之血數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的巢裔之血數量
- 巢裔之血數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的巢裔之血數量
- 巢裔之血數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的巢裔之血數量
- 巢裔之血數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的巢裔之血數量
- 巢裔之血數量 
- SubTree: Breach 
- 數量: 8 
- 增加 5 %找到的巢裔之血數量
  巢裔之血數量 
  SubTree: Breach 
  數量: 8 

@@ -14,16 +14,21 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
   sync-trade               GGG Trade2 data EN + 繁中 (stats/items/static/leagues)
   sync-db                  繁中<->EN item/gem dictionary (Exiled-Exchange-2) + PoE2DB gem/ascendancy index
   sync-terms [Page ...]    Official 繁中<->EN names of quests, maps, bosses and mechanics (PoE2DB link pairs) -> data/dict/terms.json
-  sync-tree                Official passive tree export (classes, keystones, notables)
+  sync-tree                Official passive tree export (classes, keystones, notables) and the Chinese text of every node
   economy [--league L]     poe.ninja currency-exchange prices -> data/economy + kb/07-economy
   meta [--league L]        poe.ninja class/ascendancy popularity -> kb/06-builds
+  sync-keywords            Official explanations of every game term (PoE2DB Keywords) -> data/dict/keywords.json
+  sync-cards [gems|uniques|currency]
+                           Official 繁中 cards of all gems (~25 min the first time), unique items and currencies (PoE2DB) -> data/dict
   sync-alloys              Verisium alloy modifiers per item slot (PoE2DB) -> data/dict/alloys.json
   sync-atlas               Atlas trees with area level and unlock condition per node (PoE2DB, ~8 min) -> data/tree/atlas-*.json
 
 網頁 Web pages (離線):
-  build-site               Build every .html page from its .md source (also runs refresh-prices, gen-crafting and render-atlas)
+  build-site               Build every .html page from its .md source (also runs refresh-prices, gen-crafting, gen-keywords and render-atlas)
   render-atlas             Atlas pictures and lists from tools/lib/atlas-specs.mjs -> kb/05-endgame
   refresh-prices           Rewrite <!--p:名稱-->…<!--/p--> price marks in kb/**/*.md from the latest snapshot
+  gen-keywords             Regenerate the mechanics dictionary and the term cards (assets/terms.js)
+  gen-gems                 Regenerate the skill gem and support gem pages from data/dict/gems.json
   gen-crafting             Regenerate the rune / soul core and alloy / emotion / essence tables
 
 查詢 Query (離線, uses synced data):
@@ -49,7 +54,10 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
 async function buildPages() {
   const { ROOT } = await import('./lib/core.mjs');
   (await import('./lib/gen-crafting.mjs')).genCrafting(ROOT);
+  (await import('./lib/gen-keywords.mjs')).genKeywords(ROOT);
+  (await import('./lib/gen-gems.mjs')).genGems(ROOT);
   (await import('./lib/render-atlas-tree.mjs')).renderAtlas();
+  (await import('./lib/economy.mjs')).writePricePage();
   const p = (await import('./lib/live-prices.mjs')).refreshPrices(ROOT);
   const r = (await import('./lib/site.mjs')).buildSite(ROOT);
   console.log(`Built ${r.pages.length} pages; ${p.tokens} prices from the ${p.date} snapshot.`);
@@ -57,6 +65,14 @@ async function buildPages() {
   for (const x of r.missing) console.log('  ! 選單裡有、但檔案不存在: ' + x);
   for (const x of r.problems) console.log('  ! ' + x);
   return !r.problems.length;
+}
+
+/** The official texts that open on names in the pages. */
+async function syncCards(only = []) {
+  const want = (k) => !only.length || only.includes(k);
+  if (want('currency')) console.log(`  ${(await (await import('./lib/sync-currency.mjs')).syncCurrency()).items} currencies, omens, runes and tablets`);
+  if (want('uniques')) console.log(`  ${(await (await import('./lib/sync-uniques.mjs')).syncUniques()).uniques} unique items`);
+  if (want('gems')) { const r = await (await import('./lib/sync-gems.mjs')).syncGems(); console.log(`  ${r.gems} gems${r.bad.length ? `; no card: ${r.bad.join(', ')}` : ''}`); }
 }
 
 async function main() {
@@ -73,6 +89,8 @@ async function main() {
       console.log('== Trade2 data'); await syncTrade();
       console.log('== Item dictionary'); await syncItems();
       console.log('== PoE2DB index'); await syncPoe2db();
+      console.log('== Game terms'); await (await import('./lib/sync-keywords.mjs')).syncKeywords();
+      console.log('== Gem, unique and currency cards'); await syncCards();
       console.log('== Passive tree'); await syncTree();
       const { syncEconomy, syncMeta } = await import('./lib/economy.mjs');
       console.log('== Economy'); await syncEconomy(league);
@@ -169,6 +187,10 @@ async function main() {
       break;
     }
     case 'sync-atlas': { const r = await (await import('./lib/sync-atlas.mjs')).syncAtlas(); console.log(`Saved ${r.nodes} Atlas nodes to data/tree/atlas-nodes.json${r.missing.length ? '\n  ! no page: ' + r.missing.join('、') : ''}`); break; }
+    case 'sync-cards': await syncCards(rest); await buildPages(); break;
+    case 'sync-keywords': { const r = await (await import('./lib/sync-keywords.mjs')).syncKeywords(); console.log(`Saved ${r.keywords} official explanations to data/dict/keywords.json (${r.skipped} unfinished ones left out)`); await buildPages(); break; }
+    case 'gen-gems': { const { ROOT } = await import('./lib/core.mjs'); const r = (await import('./lib/gen-gems.mjs')).genGems(ROOT); console.log(`${r.gems} gems, ${r.changed} pages changed${r.missing.length ? `; in a cutting tab but without a card: ${r.missing.join(', ')}` : ''}`); break; }
+    case 'gen-keywords': { const { ROOT } = await import('./lib/core.mjs'); const r = (await import('./lib/gen-keywords.mjs')).genKeywords(ROOT); console.log(`${r.terms} terms, ${r.changed} files changed`); break; }
     case 'sync-alloys': { const r = await (await import('./lib/sync-alloys.mjs')).syncAlloys(league); console.log(`Saved ${r.length} alloys to data/dict/alloys.json`); break; }
     case 'render-atlas': { const r = (await import('./lib/render-atlas-tree.mjs')).renderAtlas(); console.log(r.trees.map((t) => `${t.slug}: ${t.targets} targets, ${t.points} points`).join('\n') + `\n${r.blocks} lists filled${r.stale.length ? ', updated: ' + r.stale.join(', ') : ', nothing changed'}`); break; }
     case 'refresh-prices': { const r = (await import('./lib/live-prices.mjs')).refreshPrices(); console.log(`${r.tokens} prices checked (snapshot ${r.date}), ${r.files} files updated${r.unknown.length ? '\n  ! unknown: ' + r.unknown.join('、') : ''}`); break; }

@@ -1,6 +1,6 @@
 # 覲見國王 / An Audience with the King
 
-> 來源 https://poe2db.tw/tw/An_Audience_with_the_King · 擷取 2026-12-23T20:12:16.738Z
+> 來源 https://poe2db.tw/tw/An_Audience_with_the_King · 擷取 2026-12-24T04:02:08.302Z
 
 **說明:** 需要用來在輿圖上揭露無量困境。
 需要用來在輿圖上揭露無量困境。
@@ -81,13 +81,13 @@ CurrencyRitualBossFragment ">
  覲見國王 /2 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1.07 神聖石 1 覲見國王 602 
- 401 崇高石 1 覲見國王 30 
+ 1.05 神聖石 1 覲見國王 553 
+ 404 崇高石 1 覲見國王 29 
  覲見國王 /2 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1.07 神聖石 1 覲見國王 602 
- 401 崇高石 1 覲見國王 30 
+ 1.05 神聖石 1 覲見國王 553 
+ 404 崇高石 1 覲見國王 29 
  AudienceWithTheKing Ref /2 
  覲見國王 
 覲見國王是只會從 祭祀 機制掉落的物品。此物品可讓你穿過 界域之門 進入無量困境。
@@ -185,18 +185,19 @@ CurrencyRitualBossFragment ">
  An Audience with the King /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 17.7 Chaos Orb 1 An Audience with the King 68,601 
- 1 Divine Orb 1.55 An Audience with the King 18,021 
- 157 Exalted Orb 1 An Audience with the King 8,946 
- An Audience with the King /6 
+ 17.1 Chaos Orb 1 An Audience with the King 63,923 
+ 1 Divine Orb 1.57 An Audience with the King 16,197 
+ 156 Exalted Orb 1 An Audience with the King 7,686 
+ An Audience with the King /7 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 17.7 Chaos Orb 1 An Audience with the King 68,601 
- 1 Divine Orb 1.55 An Audience with the King 18,021 
- 157 Exalted Orb 1 An Audience with the King 8,946 
- 2 Orb of Annulment 1 An Audience with the King 30 
+ 17.1 Chaos Orb 1 An Audience with the King 63,923 
+ 1 Divine Orb 1.57 An Audience with the King 16,197 
+ 156 Exalted Orb 1 An Audience with the King 7,686 
+ 2 Orb of Annulment 1 An Audience with the King 20 
+ 13 Greater Chaos Orb 1 An Audience with the King 10 
  1 Head of the King 1 An Audience with the King 4 
- 17.5 Greater Chaos Orb 1 An Audience with the King 4 
+ 1 Regal Orb 1 An Audience with the King 1 
  AudienceWithTheKing Ref /2 
  An Audience With The King 
 An Audience with the King is an item that is an exclusive drop from the Ritual mechanic. This item allows you to access the Crux of Nothingness via the Realmgate .

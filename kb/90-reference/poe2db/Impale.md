@@ -1,6 +1,6 @@
 # 穿刺 / Impale
 
-> 來源 https://poe2db.tw/tw/Impale · 擷取 2026-12-15T05:00:19.981Z
+> 來源 https://poe2db.tw/tw/Impale · 擷取 2026-12-24T04:05:09.488Z
 
 **說明:** 輔助會擊中的攻擊，使其在擊中時造成穿刺，但無法抽取穿刺。
 
@@ -47,8 +47,12 @@ SupportGemImpale ">
  輔助寶石 
  ItemType
  Metadata/Items/Gem/SupportGemImpale
- Version history /6 
+ Version history /8 
  版本 Changes 
+ 1.0.1 * 冰凍陷阱：現在每額外抽取一次穿刺，就會額外創造一個冰霜碎片。
+ * 抽取觸電穿刺現在會額外向 8 公尺內最近的敵人發射一道閃電光束，並優先選擇未被該次抽取所引發之既有爆炸擊中的目標。該光束造成與閃電爆炸相同的傷害，但不會繼承其他特殊穿刺機制（例如：靈體穿刺、從中毒敵人身上抽取穿刺）賦予爆炸的任何額外傷害或屬性。
+ * 由昇華天賦「 誓忠於王 」所賦予的「 女王進軍 」技能，現在會依據你的武器造成傷害（原為空手傷害），擊中時會施加 2 層穿刺且擁有 200% 更多幅度，自我擊中會對玩家施加 300% 更多的暈眩累積，並且半徑為 3.5 公尺（原為 3 公尺）。
+ 1.0.0C * 修正了一個視覺特效問題。當你能在單次擊中抽取多個穿刺時，「裂碎刺刃」看起來似乎能超過其最大層數（但你實際上並未獲得任何額外傷害）。
  1.0.0B * 由從已中毒目標身上抽取穿刺而施加的「潰爛傷口」減益，現在會持續 8 秒（原為4秒）。
  1.0.0 - 現在賦予「骨矛陣」技能，會重踏地面，使一片骨矛從你前方的地面竄出。骨矛會持續一段時間，或在敵人碰觸時爆炸，對其造成傷害並使其癱瘓與穿刺。
  - 穿刺現在更容易施加，且天賦樹上新增了可進一步投資的選項，但現在預設上限為 20 層（原為 60 層）。
@@ -71,7 +75,7 @@ SupportGemImpale ">
  0.2.0 「骸骨風暴」的破片效果已轉化為一種名為「穿刺」的通用機制，類似於《流亡黯道 1》中的穿刺機制。當擊中對敵人造成穿刺後，該敵人下次被擊中時，將額外承受等同於先前穿刺擊中所造成的物理傷害 30% 的額外物理傷害。
  「骸骨風暴」現在改為在擊中時造成穿刺，而不再施加原本特定的減益效果，並具有 200% 更高的穿刺幅度。
  修正若被下令使用技能，被獻祭穿刺的骷髏偶爾依然會這麼做的錯誤。
- Supported Gem /288 
+ Supported Gem /290 
  躍擊 朝著目標區域躍起，並在落地時以你的武器重擊並 擊退 範圍內的敵人。被踩到的敵人將會
 被推出去。
  重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
@@ -141,8 +145,8 @@ SupportGemImpale ">
  颶風之力
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
@@ -188,7 +192,7 @@ SupportGemImpale ">
  號令：{0} 
  狂亂翱翔
  屍術矢 從你前方的大地升起骨刺，對敵人造成傷害。範圍內的 屍體 與死亡的 復甦 召喚物 會被扯出並重新組合成存在時間短暫的骨骼構裝體 不死族 召喚物 為你而戰。較大的 屍體 會產生多個骨骼構裝體。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  貪婪蟲群 啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的 召喚物 ，會 攻擊 敵人，使其 中毒 並 破壞 其 護甲 。
  熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
  閃現打擊 傳送到敵人身邊並對其進行 打擊 。消耗 暴擊球 來對附近敵人進行額外次數的傳送 打擊 。
@@ -201,6 +205,7 @@ SupportGemImpale ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
  攻城炮台
  砲火
@@ -242,6 +247,7 @@ SupportGemImpale ">
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
  寒冰軌跡 向後方跳躍並以你的長杖擊碎地面以呼喚 冰晶 ，在周圍創造出可由你和敵人傷害的 冰緩地面 。 冰晶 遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
  幻影箭矢 發射一支箭矢嵌入擊中處，並持續一小段時間。持續時間結束後，箭矢會以靈體烈焰的形式爆炸，化為灰燼並對敵人造成傷害，且有高機率使其 點燃 。若該爆炸 點燃 任何敵人，則也會對範圍內的敵人施加 點燃 。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
  舉盾 舉起你的 盾牌 來 格擋 所有來襲的 可格擋 擊中。當附近有敵人時，在 格擋 後立即釋放以使出一次盾牌重擊，對敵人造成傷害並使其 暈眩 。當你舉起 盾牌 且成功 格擋 擊中時，不會因其 被輕微暈眩 ，但 格擋 過多傷害可能會導致你被 沉重暈眩 。當你舉起 盾牌 時無法 閃避 ，但 閃避 會賦予同等的機率來避免該 沉重暈眩 累積。
  祕法招架 啟動期間，隨時間為你的 招架 灌注祕法之力。當完全灌注時，你下一次成功的 招架 會 觸發 祕法波動，對所有 擊中 的敵人施加 招架減益 ，並在短時間內強化你的武器以賦予魔力 偷取 。
  祕法招架
@@ -264,7 +270,6 @@ SupportGemImpale ">
  正拳 施展 空手 打擊 。
  細杖打擊 以你的細杖施展 打擊 。
  鏈錘打擊 以你的鏈錘施展 打擊 。
- 劍刃斬 使用你的劍進行 打擊 。在 準備姿態 下時使用會改為釋放一道劍波、 鮮血姿態 下會發射一道血浪、 沙戮姿態 則是一個沙盤。
  劍刃斬 使用你的劍進行 打擊 。在 準備姿態 下時使用會改為釋放一道劍波、 鮮血姿態 下會發射一道血浪、 沙戮姿態 則是一個沙盤。
  劍刃斬 快速交替使用雙劍進行 打擊 。在 準備姿態 下時使用會改為釋放數道劍波、 鮮血姿態 下會發射數道血浪、 沙戮姿態 則是數個沙盤。
  劍刃斬 使用你的劍進行 打擊 。在 準備姿態 下時使用會改為釋放一道劍波、 鮮血姿態 下會發射一道血浪、 沙戮姿態 則是一個沙盤。
@@ -331,6 +336,9 @@ SupportGemImpale ">
  虛空幻象
  暗影幻象 啟動期間，每當你翻滾閃避時便會創造一個短暫存在的 幽影 。以此方式創造的 幽影 擁有 1 點生命，若被敵人 擊中 摧毀則會 觸發 一次爆炸。若你在 衝刺 期間被 擊中 ，也會 觸發 相同的爆炸。
  暗影幻象
+ 創造幽影
+ 幽影爆炸
+ 幽影爆炸
  雙靈波動 賦予你的武器 波動 。該武器的非 近戰 投射物 攻擊 會消耗 波動 ，使得射出的 投射物 在抵達飛行終點時爆炸。
  翅翼猛襲 變形 成 飛龍型態 並煽動雙翼向後移動，發射強大的氣流 擊退 敵人。 可 沉重暈眩 的敵人會被暈眩並發出一道衝擊波，並且有機率給予你一顆 暴擊球 .。此技能可以在其他技能施放期間使用來中斷它們。
  爆發沼地蟾蜍 此技能會創造一隻會短暫四處跳躍、並隨後爆炸的劇毒蟾蜍，對一片區域造成 攻擊 傷害並施加 中毒 。此傷害不基於你的 武器 。
@@ -353,14 +361,7 @@ SupportGemImpale ">
  沙塵斬 後撤並向前斬擊和射出沙塵，使敵人 致盲 、並 沉重暈眩 可暈眩 的敵人。若允許，會 消耗 一顆 狂怒球 ，以額外發射沙盤。此技能可以在使用其他技能時施放以中斷該技能；且可在使用後按住以進入 準備姿態 ，若敵人受到 沉重暈眩 或消耗了 狂怒球 ，則改為進入 沙戮姿態 。
  沙塵斬
  準備姿態
- 角鬥士之威 在周身旋轉，同時以你的兩把 劍 進行 打擊 。 擊中 一名 受招架 的目標會 消耗 該 減益 以引發一陣會施加 流血 的血肉爆炸，而 擊中 一名處於 可暈眩 狀態的敵人會對其造成 沉重暈眩 。按住技能會使你進入 準備姿態 。此技能可使你同時進入 血腥與沙戮姿態 。若你以此技能引發了血肉爆炸則獲得 血腥姿態 ，若以此技能使敵人陷入 沉重暈眩 則獲得 沙戮姿態 。若可行，使用時會消耗一顆 狂怒球 ，使 擊中 時引發血肉爆炸、在使用時射出沙盤，並自動進入 血腥與沙戮姿態 。
- 角鬥士之威
- 準備姿態
- 夏烏拉統治者 透過對敵人造成 混沌 傷害來累積 榮耀 。當你擁有最大 榮耀 時，你可以懇求幻夢者寄宿於你體內，短暫成為他的 統治者 。
- 夏烏拉統治者
- 夏烏拉之志
- 旋風斬 引導 以高速旋轉，對周圍目標造成傷害並向前移動。經過 元素地表 時會吸收該 元素 屬性，對 擊中 的敵人施加該 元素地面 的 減益效果 。在 血腥或沙戮姿態 下使用此技能時， 引導 的最初幾秒會向外飛出鮮血波浪或沙盤；而在 鮮血地面 上旋轉，則會使其轉化為 鮮血強化 狀態。
- 極地冰旋 引導 並快速旋轉，對你周遭的目標造成傷害並向前移動。和 元素地面 重疊時會汲取該 元素 ，向被 擊中 的敵人施加該 元素地面 對應的 減益效果 。從 血腥或沙戮姿態 下使用此技能會在 引導 的前幾秒向外發射血浪或
+ 角鬥士之威 在周身旋轉，同時以你的兩把 劍 進行 打擊 。 擊中 一名 受招架 的目標會 消耗 該 減益 以引發一陣會施加 流血 的血肉
 ```
 
 ## English
@@ -403,8 +404,11 @@ SupportGemImpale ">
  Support Gems 
  ItemType
  Metadata/Items/Gem/SupportGemImpale
- Version history /8 
+ Version history /10 
  Version Changes 
+ 1.0.1 * Freezing Trap now creates an additional Ice Fragment per additional Impale extracted by the hit.
+ * The Queen's Procession skill granted by the Devotion to the King Ascendancy Passive Skill now deals damage based on your Weapon (previously unarmed damage), inflicts 2 Impales on hit with 200% more magnitude, self hits inflict 300% more Stun buildup on the player and has a 3.5 metre radius (previously 3).
+ 1.0.0C * Fixed a visual bug where Jagged Edge appeared to be able to exceed its maximum stack count if you were able to extract multiple impales in a single hit (although you did not actually gain any additional damage).
  1.0.0B * The Festering Wounds debuff inflicted by extracting Impale from Poisoned enemies now lasts 8 seconds (previously 4 seconds).
  1.0.0 - Impale is now easier to apply and has new options available on the Passive Skill Tree to further invest in it, but now has a default limit of 20 stacks (previously 60).
  - Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to the Impale's stored damage to the target and all other targets within 1.5 metres.
@@ -426,7 +430,7 @@ SupportGemImpale ">
  0.2.0 - Bonestorm's shrapnel has become a general mechanic called Impale, similar to the Impale mechanic from Path of Exile 1. Hits that Impale an enemy cause the next attack hit against that enemy to gain added physical damage equal to 30% of the physical damage dealt by the impaling hit.
  - Bonestorm now Impales on hit instead of applying a specialised debuff, and has 200% more Impale magnitude.
  - Fixed a bug where skeletons impaled on offerings could sometimes still use skills if commanded to do so.
- Supported Gem /288 
+ Supported Gem /291 
  Leap Slam Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are
 pushed out of the way.
  Shield Charge Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.
@@ -496,10 +500,7 @@ pushed out of the way.
  Gale Force
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices.
- Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
- Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
- Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
- Prim
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
+ Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying
 ```

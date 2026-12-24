@@ -1,6 +1,6 @@
 # 連續攻擊 / Concussive Attack
 
-> 來源 https://poe2db.tw/tw/Concussive_Attack · 擷取 2026-12-15T08:36:56.141Z
+> 來源 https://poe2db.tw/tw/Concussive_Attack · 擷取 2026-12-24T04:03:18.061Z
 
 **說明:** 增加15%暈眩累積
 增加25%攻擊傷害

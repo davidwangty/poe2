@@ -1,6 +1,6 @@
 # 邪靈祭祀 / Ritual
 
-> 來源 https://poe2db.tw/tw/Ritual · 擷取 2026-12-23T20:10:54.876Z
+> 來源 https://poe2db.tw/tw/Ritual · 擷取 2026-12-24T04:06:51.652Z
 
 **說明:** 祭祀神壇是能將在其祭祀法陣中被殺死的怪物吸收的獻祭地點。在一定數量的怪物被殺死之後，就能啟動祭祀。
 啟動祭祀會將被殺的怪物復活，要求你再度將它們殺死。
@@ -125,7 +125,7 @@ Favours can be deferred, paying a part of their cost but having them appear agai
  右旋廢止之兆 堆疊數量: 1 / 10 
  此物品在你的背包內啟動時，你的下一個
 無效石只會移除後綴。
- ContainsRitual Ref /44 
+ ContainsRitual Ref /27 
  祭祀 
 祭祀神壇是能將在其祭祀法陣中被殺死的怪物吸收的獻祭地點。在一定數量的怪物被殺死之後，就能啟動祭祀。
 啟動祭祀會將被殺的怪物復活，要求你再度將它們殺死。
@@ -141,74 +141,6 @@ Favours can be deferred, paying a part of their cost but having them appear agai
  在你地圖內 祭祀神壇 的重骰恩賜之物次數變為雙倍
  祭祀碑牌 在地圖內加入 祭祀神壇 
 剩餘 10 次使用
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
  增加貢禮 
  SubTree: Ritual 
  數量: 18 
@@ -280,7 +212,7 @@ Favours can be deferred, paying a part of their cost but having them appear agai
 完成所有祭祀神壇後將掉落一個 假人斷片 。
  洞見獎賞 
 此地圖 祭祀神壇 中的第一個恩惠物品清單會包含特定的物品。
- 增加 (18 — 30) %在地圖內的 祭祀神壇 所獻祭的怪物提供的貢禮數量
+ 增加 (18 — 30) %區域中被獻祭至 祭祀神壇 的怪物所賦予的貢禮
  Ritual_Tablet Suffix
  減少 (30 — 20) %地圖內的 祭祀神壇 重骰所需的貢禮數量
  Ritual_Tablet Suffix
@@ -423,7 +355,7 @@ Favours can be deferred, paying a part of their cost but having them appear agai
 剩餘 10 次使用 
  1 Tower 傳奇 在地圖內加入 祭祀神壇 
 剩餘 5 次使用 
- 奉獻之 1 Tower 後綴 增加 (18 — 30) %在地圖內的 祭祀神壇 所獻祭的怪物提供的貢禮數量 tower_augment_ritual 1
+ 奉獻之 1 Tower 後綴 增加 (18 — 30) %區域中被獻祭至 祭祀神壇 的怪物所賦予的貢禮 tower_augment_ritual 1
  default 0
  教條之 1 Tower 後綴 減少 (30 — 20) %地圖內的 祭祀神壇 重骰所需的貢禮數量 tower_augment_ritual 1
  default 0
@@ -547,78 +479,10 @@ Favours can be deferred, paying a part of their cost but having them appear agai
  角色: 女獵人 
  賦予技能: 儀式獻祭 
  head hunt without a corpse [1] 
- Atlas passive skill Passive /37 
+ Atlas passive skill Passive /20 
  AtlasRitualStart 
  SubTree: Ritual 
  數量: 7 
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
- 增加貢禮 
- SubTree: Ritual 
- 數量: 18 
- 增加 5 %於 祭祀神壇 獻祭的怪物所提供的貢禮數量
  增加貢禮 
  SubTree: Ritual 
  數量: 18 
@@ -717,17 +581,16 @@ Favours can be deferred, paying a part of their cost but having them appear agai
  使用已奉獻給迷霧之王的貢禮推遲恩惠之物時擁有 500 %更多已奉獻貢禮消耗
  祭祀 Rune Types /11 
  名稱 Detail Weight Level Min 增益 
- 汙穢的 淹沒祭祀地點的鮮血浪潮 100 65 
+ 汙穢的 鮮血浪潮將會行徑祭祀地點 100 65 
  潛伏 赤紅狼群從黑暗中發動攻擊 0 65 
- 破裂 邁入祭祀地點的爆破屍體 0 65 
- 受困 滿溢祭祀地點的蝗群 0 65 
- 受感染 襲捲祭祀地點的鼠患 100 65 
- 汙染 混沌膿泡膨脹並在接觸時爆炸 100 65 
- 凝滯之息 混沌植物釋出爆炸之莢
-藤蔓之牆出現 100 65 
- 削弱的 元素擾動之雲降低你的元素抗性
+ 破裂 爆破屍體將會邁入祭祀地點 0 65 
+ 受困 蝗群將會溢滿祭祀地點 0 65 
+ 受感染 鼠患將會襲捲祭祀地點 100 65 
+ 汙染 混沌膿泡會膨脹並在接觸時爆炸 100 65 
+ 凝滯之息 混沌植物會釋出爆炸之莢 100 65 
+ 削弱的 元素擾動之雲會降低你的元素抗性
 並增強怪物抗性 100 65 
- 呱呱叫 巨大疫蟾自黑暗中湧現 0 65 
+ 呱呱叫 巨大疫蟾會自黑暗中湧現 0 65 
  王后的 迷霧之后守護著這座祭祀 44 65 
  0 0 
  Community Wiki

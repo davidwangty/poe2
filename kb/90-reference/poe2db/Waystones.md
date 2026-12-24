@@ -1,6 +1,6 @@
 # 換界石 / Waystone
 
-> 來源 https://poe2db.tw/tw/Waystones · 擷取 2026-12-23T20:12:35.095Z
+> 來源 https://poe2db.tw/tw/Waystones · 擷取 2026-12-24T04:09:19.020Z
 
 **說明:** 換界石是可以用來前往輿圖上的地圖的物品。
 
@@ -88,9 +88,9 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  失落之塔 頭目戰: 羽毛瘟疫．切札 
  最宏偉的紀念碑，驕傲地矗立在沒有任何觀眾的舞台。
  沙吐 頭目戰: 沙行者 
- 飢餓的島嶼正等待下一頓美餐被沖上岸。
+ 海鳥的避風港。水手的險境。
  鍛造 頭目戰: 巨型守衛者．瓦斯威德 
- 這座洞窟燃燒著致命的高溫。
+ 凡人之手，從未觸及這團火焰。
  硫化洞窟 頭目戰: 骨之巨像 , 深坑之王 
  眾多野獸最後一次尋找避難所。
  泥沼 頭目戰: 寒冬之嘲．梨歐娜 
@@ -104,14 +104,14 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  海角 頭目戰: 墮落之子．哈斯克 
  堅實的牆壁能夠抵禦軍隊，卻無法阻止它帶來的飢荒。
  崇高之巔 頭目戰: 無情者．歐羅頓 
- 立於此處，令人不禁俯視世人。
+ 大地的最後殘跡，消逝於天際之外。
  魔影墓場 頭目戰: 暗黑執政官．泰科 
- 沉寂的石頭代表著古老的墳墓和忘卻的悲傷。
+ 沉默的石碑標記著古老的墳墓與被遺忘的悲傷。
  靜謐陵墓 頭目戰: 信仰之嘲．融蠟 
  在戰鬥中逝去之人註定無法安息。
  蒸氣之泉 頭目戰: 巨蛇女王．瑪娜莎 
  備受摧殘大地的淚水。
- 滲漏 頭目戰: 真菌巨靈 
+ 滲漏 頭目戰: 真菌巨獸 
  汙穢世代的腐臭家園。
  河畔 頭目戰: 碎顱者．澤寇亞 
  奔騰的水流威脅著要改動地貌。
@@ -124,7 +124,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  朽髓 頭目戰: 骨之暴君．札瓦里 
  黑暗籠罩著這些綿延不絕的峽谷。
  瓦爾古城 頭目戰: 邪魔毒蛇．納普阿茲 
- 瓦爾克拉斯昔日的風貌，在眼前展開，令人屏息。
+ 傲慢使人類深信自己能從前人的錯誤中倖存。
  血林 頭目戰: 移動大地．戈里安 
  有毒的樹會結出有害的果實。
  天然井 頭目戰: 天空先知．巴拉克 
@@ -140,16 +140,16 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  堡壘 頭目戰: 霜禍．維納 
  最後的貴族們在治理上備受大眾唾棄。
  小溪 頭目戰: 憎恨之靈．提爾尼 
- 卡瑪薩邪教早在奧札爾墮落前便將其掏空殆盡。
+ 黑暗能量凝結了森林的生命之血。
  緋紅海岸 頭目戰: 燼裔．沃克哈爾 
  漁夫曾在這裡滿載而歸。
- 腐蝕 頭目戰: 真菌巨靈 
+ 腐蝕 頭目戰: 真菌巨獸 
  孢子在空氣中起舞，只為找到全新的宿主。
  棄置之地 頭目戰: 深坑之王 
- 貧民窟是王國不敢揭開的一道傷疤。
+ 一座遭時間與黃沙肆虐的古城。
  肅穆之地 頭目戰: 恐懼之伴．賽菲菈 
  征服者的貪婪會引起被征服者的反抗心。
- 巢穴 頭目戰: 真菌巨靈 
+ 巢穴 頭目戰: 真菌巨獸 
  不可見帝國的傑作。
  煉獄 頭目戰: [DNT-UNUSED] Dog Trader 
  餘燼繚繞，樹皮劈啪作響，火花噴濺而出。
@@ -231,7 +231,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  無常之島 頭目戰: 深坑之王 
  被遺棄的流浪者骸骨堆積於此。
  幽殤之園 頭目戰: 恐懼之伴．賽菲菈 
- 精心安排的人生，在奢華的牢籠中成形。
+ 我們唯有透過先人留下的造物，方能窺見過往世代的思想。
  崖壁 頭目戰: 勇士．布拉克斯 
  最宏偉的雕塑，並非靠錘子或鑿子雕刻而成。
  沉洞 頭目戰: 白之亞瑪 
@@ -312,8 +312,8 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  熔岩映照的幽暗中，有什麼正發出隆隆聲響。
  伐林地 頭目戰: 滅親者．莫溫恩 
  砍伐仍在繼續，直至陷入瘋狂。
- 陡斷峭壁 頭目戰: 巨型守衛者．瓦斯威德 
- 這座洞窟燃燒著致命的高溫。
+ 鍛造廠 頭目戰: 巨型守衛者．瓦斯威德 
+ 凡人之手，從未觸及這團火焰。
  妄想幻象異界 map no arrow terrain attachment in area [1] 
  map drop no league tablets [1] 
  map disable portal use [1] 
@@ -434,7 +434,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  殘破原野 頭目戰: 殘忍之炎．艾爾瓦菈 , 霜寒之手．瑞爾 
  衝突與恐懼統治著黑夜。
  河流堡 頭目戰: 幽暗凶靈．薩瑞爾 
- 為取悅城中居民而造的人造自然景觀。
+ 如今唯有死亡的陰影棲息於此。
  盧戈薩 頭目戰: 深邃之女．希沃亞 
  在深淵之中，仍能尋得美感。
  停屍間 頭目戰: 重塑者．米卡塔 
@@ -504,37 +504,43 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  一座不知出自何人之手的古老要塞……
  招募前哨 
  鮮血聖所 頭目戰: 塞拉斯之主．瑟薇拉 
+ 玩家不會獲得或失去經驗值。
+ map pinnacle boss drops X corrupted rare tablets [1] 
+ map pinnacle boss rare socket currency chance % [5] 
+ map pinnacle boss special gem drop chance % [10] 
+ map is quest area [1] 
+ 區域擁有無限次的 復活次數 
  在水位不斷攀升的腥紅湖泊環繞下，每一場戰鬥都使他的復甦更近一步。
  山巔指引 一名行商在險峻的時代販售商品。
  靜謐聖所 一名行商在險峻的時代販售商品。
  藏身處：莊園 昔日輝煌的一抹殘影。
- 小徑 頭目戰: 憎恨之靈．提爾尼 
- 卡瑪薩邪教早在奧札爾墮落前便將其掏空殆盡。
+ 溪谷 頭目戰: 憎恨之靈．提爾尼 
+ 黑暗能量凝結了森林的生命之血。
  群鳥聚落 頭目戰: 羽毛瘟疫．切札 
  羽毛點綴著遍布鳥類殘骸的峭壁。
  灰燼之地 頭目戰: 污垢女王 
  沒有任何神智清醒的生靈會踏足這片灰燼荒原。
  腐敗之地 頭目戰: 狂暴之王 
- 綿延不絕的污物與水流輸送設施。
+ 蔓延的汙物與水道設施。
  渡口 頭目戰: 歐力亞的天選之子．雷米烏斯 
  一條河流從你我相會的道路下方流過。
  莊園城堡 [DNT] Flavour Text
- 城市公園 頭目戰: 幽暗凶靈．薩瑞爾 
- 為取悅城中居民而造的人造自然景觀。
+ 河堡 頭目戰: 幽暗凶靈．薩瑞爾 
+ 如今唯有死亡的陰影棲息於此。
  陵墓 頭目戰: 凋落之核 
  富人的骸骨，卻不配安放於藏骨堂中。
  修道院 頭目戰: 歐力亞的天選之子．雷米烏斯 
- 腐化覆蓋了昔日備受喜愛的漫步長廊。
+ 腐化如地毯般覆蓋了昔日備受喜愛的大道。
  療養院 頭目戰: 閹割者．瑪戈 
  踏入此地之人，務必守住自己的心智。
  歌舞廳 頭目戰: 放浪者．瓦倫提諾 
- 觀眾早已離去，演出卻仍須繼續。
- 神聖高地 頭目戰: 無情者．歐羅頓 
- 立於此處，令人不禁俯視世人。
- 孤絕之地 頭目戰: 沙行者 
- 飢餓的島嶼正等待下一頓美餐被沖上岸。
- 王國之緣 頭目戰: 深坑之王 
- 貧民窟是王國不敢揭開的一道傷疤。
+ 觀眾早已離去，但表演仍須繼續。
+ 巍峨峰頂 頭目戰: 無情者．歐羅頓 
+ 大地的最後殘跡，消逝於天際之外。
+ 沙吐 頭目戰: 沙行者 
+ 海鳥的避風港。水手的險境。
+ 荒漠 頭目戰: 深坑之王 
+ 一座遭時間與黃沙肆虐的古城。
  海港 頭目戰: 清算之槌．烏爾托爾 
  一座沒有船帆迎接海風的港灣。
  圓頂群 頭目戰: 獨眼者．特里維頓 
@@ -550,27 +556,27 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  卡魯城堡 區域中怪物都處於伏擊狀態
  一座由木材與潮汐共同塑造的沿海軍營……
  被圍困的村莊 無數翅膀拍動的聲響，幾乎淹沒了村民的慘叫……
- 郊區 頭目戰: 暗黑執政官．泰科 
- 沉寂的石頭代表著古老的墳墓和忘卻的悲傷。
+ 墓地 頭目戰: 暗黑執政官．泰科 
+ 沉默的石碑標記著古老的墳墓與被遺忘的悲傷。
  劇場 頭目戰: 死亡化身 
  世人的盛大演出，往往以流血收場。
  赤貧居所 頭目戰: 閹割者．瑪戈 
- Dreary ruins born of imposed suffering.
+ 由強加的苦難所造就的淒涼廢墟。
  廣場 頭目戰: 可憎褻瀆 
- Shadow oozes from the cracks of gilded glory.
- 地窖迴廊 頭目戰: 凋落之核 
- A foul plague spreads among noble bones.
+ 陰影自燦金榮光的裂縫中滲出。
+ 靜縊陵墓 頭目戰: 蹂躪凋落魔 
+ 汙穢的瘟疫在貴族的屍骨間蔓延。
  居所 頭目戰: 寶石覆殼者．奈托爾 
- Decadence built upon the backs of pious fools.
+ 建立在虔誠愚人背上的糜爛奢華。
  碼頭 頭目戰: 征服者．雷諾爾 
- Skies as black as the wrathful water below.
+ 天空漆黑如下方憤怒的水面。
  樓中樓 頭目戰: 詛亡祭司．阿刻戎 
- They march to their death, urged ever onward.
- 惡靈學院 頭目戰: 恐懼之伴．賽菲菈 
- 精心安排的人生，在奢華的牢籠中成形。
- 眺望台 頭目戰: 邪魔毒蛇．納普阿茲 
- 瓦爾克拉斯昔日的風貌，在眼前展開，令人屏息。
- Map Legends /37 
+ 他們行軍走向死亡，被不斷驅趕向前。
+ 墓誌銘 頭目戰: 恐懼之伴．賽菲菈 
+ 我們唯有透過先人留下的造物，方能窺見過往世代的思想。
+ 瓦爾古城 頭目戰: 邪魔毒蛇．納普阿茲 
+ 傲慢使人類深信自己能從前人的錯誤中倖存。
+ Map Legends /40 
  當前地點
  地圖節點 
  地圖節點（可進入）
@@ -587,6 +593,9 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  傳奇地圖 
  藏身處 
  流浪商人 
+ 玩家藏身處 
+ 終局任務 
+ 招募前哨 
  擊敗 地圖頭目 
  擊敗 腐化頭目 
  啟用所有 檢查點 
@@ -606,7 +615,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  充能 瓦爾烽塔 
  收集 維里西姆痕跡 
  完成所有 裂痕巢穴 
- Open all Supply Chests 
+ 開啟所有 補給箱 
  無名先知 
  Waystone Ref /116 
  換界石 
@@ -778,7 +787,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
  Waystones_low_tier Suffix
  Sacrifice_of_the_Vaal Suffix
  Nightmare_map Suffix
- 怪物獲得等同於最大生命 (12 — 25) %的額外最大 能量護盾 
+ 怪物獲得等同於 (12 — 25) %最大生命的額外最大 能量護盾 
 此區域找到的物品擁有 13 %更多 稀有度 
 此區域找到 15 %更多 換界石 
  Waystones_low_tier Suffix
@@ -797,7 +806,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
 怪物擁有 13 %更多 效用 
 此區域找到 10 %更多 換界石 
  Waystones_low_tier Suffix
- 怪物 破壞的護甲值 等同於造成的 (15 — 20) % 物理傷害 
+ 怪物 破壞 等同於 (15 — 20) %造成 物理傷害 的護甲值
  19 %更多 魔法和稀有 怪物
  稀有 怪物有 19 %更多 怪物詞綴 機率
 此區域找到 10 %更多 換界石 
@@ -937,9 +946,7 @@ Waystones can be modified to increase the difficulty and reward of monsters enco
 怪物擁有 13 %更多 效用 
 此區域找到 10 %更多 換界石 
  Waystones_mid_tier Suffix
- 怪物 破壞的護甲值 等同於造成的 (20 — 25) % 物理傷害 
- 19 %更多 魔法和稀有 怪物
- 稀有 怪
+ 怪物 破壞 等同於 (20 — 25) %造成 
 ```
 
 ## English

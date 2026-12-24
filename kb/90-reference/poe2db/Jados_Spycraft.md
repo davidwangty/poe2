@@ -1,6 +1,6 @@
 # 賈多的諜報活動 / Jado's Spycraft
 
-> 來源 https://poe2db.tw/tw/Jados_Spycraft · 擷取 2026-12-23T20:32:28.888Z
+> 來源 https://poe2db.tw/tw/Jados_Spycraft · 擷取 2026-12-24T04:05:20.245Z
 
 ## 繁中內容
 
@@ -172,8 +172,8 @@ EndgameClassQuestJado ">
  強大地圖頭目 會掉落一個額外傳奇物品
  ……沒人能預料這些遺物會造成多大的破壞。
  突發任務 賈多的諜報技術 T1 
+ 作用於 基礎地圖 的 已汙染 換界石 會改為開啟一個隨機地圖區域
  已污染 的 換界石 開啟地圖時增加 1 個額外變動詞綴
-作用於 基礎地圖 的 已汙染 換界石 會改為開啟一個隨機地圖區域
  責任所在，我等所向。
  未知威脅 賈多的諜報技術 T2 
  完成地圖時有 5 %機率揭露周遭的一張 異常地圖 
@@ -395,8 +395,8 @@ Quest Complete - You have assisted Jado in locating and retrieving powerful arte
  Powerful Map Bosses drop an additional unique item
  ...There is no telling what damage could be wrought by such relics.
  Unexpected Missions Jado's Spycraft T1 
- Corrupted Waystones open Maps with 1 additional random Modifiers
  Corrupted Waystones open a Random Map Area when used on Basic Maps 
+ Corrupted Waystones open Maps with 1 additional random Modifiers
  We go where our duty demands.
  Unforeseen Threats Jado's Spycraft T2 
  5 % chance on completing Maps for a nearby Anomaly Map to be revealed

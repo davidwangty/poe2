@@ -1,6 +1,6 @@
 # 輻照碑牌 / Irradiated Tablet
 
-> 來源 https://poe2db.tw/tw/Irradiated_Tablet · 擷取 2026-12-23T20:11:19.343Z
+> 來源 https://poe2db.tw/tw/Irradiated_Tablet · 擷取 2026-12-24T04:05:17.826Z
 
 ## 繁中內容
 

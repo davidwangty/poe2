@@ -1,6 +1,6 @@
 # 無盡深淵 / Abyssal Depths
 
-> 來源 https://poe2db.tw/tw/Abyssal_Depths · 擷取 2026-12-23T20:23:53.679Z
+> 來源 https://poe2db.tw/tw/Abyssal_Depths · 擷取 2026-12-24T04:02:01.049Z
 
 **說明:** 無盡深淵是偶爾會在完成區域內的最後一個深淵時發現的一種地下地牢。
 
@@ -23,7 +23,7 @@ At higher levels the Abyssal Depths can lead to powerful Boss Fights.
 ## 繁中內容
 
 ```text
-AbyssalDepths Ref /20 
+AbyssalDepths Ref /5 
  無盡深淵 
 無盡深淵是偶爾會在完成區域內的最後一個 深淵 時發現的一種地下地牢。
 無盡深淵中包含多深淵怪物，且所有稀有怪物都有一條 深淵詞綴 。
@@ -31,66 +31,6 @@ AbyssalDepths Ref /20
 無盡深淵最後的寶箱會掉落 保存良好的骨頭 ，同時有低機率掉落額外限定 預兆 和 族裔輔助寶石 。
 在高等級的無盡深淵中也有機率通往強大的頭目戰。
  無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
  SubTree: Abyss 
  數量: 17 
  增加 10 % 深淵 通往 無盡深淵 的機率
@@ -313,7 +253,7 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  Mods Natural Rare Monsters in Area have 1 extra Abyssal Modifiers 
  map drop no league tablets [1] 
  Topologies 
- Level Name Experience Damage Attack Time Life Armour Evasion Energy Shield 22 Strider of the Pit 14,885 58 1.47 19,459 148 -30 0 75 0 22 Strider of the Pit 14,885 58 1.47 19,459 148 -30 0 75 0 22 Shepherd of the Pit 10,826 42 1.47 14,152 148 146 0 -30 75 0 22 Abyssal Walker 796 41 1.5 305 106 0 0 0 0 22 Abyssal Strangler 796 41 1.5 305 106 0 0 0 0 22 Flesh Larva 478 25 1.5 183 106 0 0 0 0 22 Gargantuan Larva 796 41 1.8 305 106 0 0 0 0 22 Fungoid of the Pit 677 35 1.5 259 106 -30 0 30 0 22 Abyssal Shambler 796 41 1.5 305 106 0 0 0 0 22 Primordium of the Pit 517 32 1.5 198 106 0 -30 30 0 22 Hound of the Pit 478 25 1.5 183 106 0 -30 30 0 22 Hound of the Pit 955 50 1.5 366 106 0 -30 30 0 
+ Level Name Experience Damage Attack Time Life Armour Evasion Energy Shield 22 Strider of the Pit 14,885 58 1.47 19,459 148 -30 0 75 0 22 Strider of the Pit 14,885 58 1.47 19,459 148 -30 0 75 0 22 Shepherd of the Pit 10,826 42 1.47 14,152 148 146 0 -30 75 0 22 Shepherd of the Pit 10,826 42 1.47 14,152 148 146 0 -30 75 0 22 Abyssal Walker 796 41 1.5 305 106 0 0 0 0 22 Abyssal Strangler 796 41 1.5 305 106 0 0 0 0 22 Flesh Larva 478 25 1.5 183 106 0 0 0 0 22 Gargantuan Larva 796 41 1.8 305 106 0 0 0 0 22 Fungoid of the Pit 677 35 1.5 259 106 -30 0 30 0 22 Abyssal Shambler 796 41 1.5 305 106 0 0 0 0 22 Primordium of the Pit 517 32 1.5 198 106 0 -30 30 0 22 Hound of the Pit 478 25 1.5 183 106 0 -30 30 0 22 Hound of the Pit 955 50 1.5 366 106 0 -30 30 0 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

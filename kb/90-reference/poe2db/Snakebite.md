@@ -1,6 +1,6 @@
 # 蝮吻 棘刺護腕 / Snakebite Spined Bracers
 
-> 來源 https://poe2db.tw/tw/Snakebite · 擷取 2026-12-15T13:22:29.182Z
+> 來源 https://poe2db.tw/tw/Snakebite · 擷取 2026-12-24T04:07:22.030Z
 
 **說明:** 增加(40—60)%閃避值
 +(7—17)%混沌抗性
@@ -47,14 +47,14 @@ Targets can be affected by +1 of your Poisons at the same time
  目標可同時受到你的 +1 個 中毒 影響
  (6 — 10) 每秒生命回復
  當你 近期 有消耗 狂怒球 ，你造成的 中毒 增加 (30 — 40) %持續時間
- 減少 (40 — 60) %你身上的 中毒 持續時間
+ 減少 (60 — 40) %你身上的 中毒 持續時間
  每個你擊殺的中毒敵人，恢復 (0.5 — 1) %生命
  瓦爾寶珠 已汙染 附魔 /9 
  1 1 1 閃避 增加 (15 — 25) % 閃避 值
  物品等級 區域 Weight 1 增加 (15 — 25) % 閃避 值 閃避 1 
  Close 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 傷害 元素 火焰 傷害 穿透 (10 — 15) % 火焰抗性 
  物品等級 Global Weight 1 傷害 穿透 (10 — 15) % 火焰抗性 傷害 元素 火焰 1 
@@ -82,7 +82,7 @@ Targets can be affected by +1 of your Poisons at the same time
  版本 Changes 
  0.1.1 * 現在蝮吻傳奇手套提供「擊中時 20-30% 機率使目標中毒（原為 20%）」，且現在也提供「6-10 每秒生命回復」。
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  Hit , 回復 , 閃避 , 抗性 , 中毒 , 生命 
  Icon
@@ -133,7 +133,7 @@ Targets can be affected by +1 of your Poisons at the same time
  每個你擊殺的中毒敵人，恢復 (0.5 — 1) %生命
  你身上的每層中毒 +(12 — 23) %混沌抗性
 若你身上少於100層中毒，你造成的中毒反射至你
- 減少 (40 — 60) %你身上的 中毒 持續時間
+ 減少 (60 — 40) %你身上的 中毒 持續時間
  你身上每層中毒增加 (8 — 10) %移動速度，最多50%
 若你身上少於100層中毒，你造成的中毒反射至你
  每2玩家等級 +3 閃避 值
@@ -211,14 +211,14 @@ And the skill of compulsion.
  Targets can be affected by +1 of your Poisons at the same time
  (6 — 10) Life Regeneration per second
  (30 — 40) % increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently 
- (40 — 60) % reduced Poison Duration on you
+ (60 — 40) % reduced Poison Duration on you
  Recover (0.5 — 1) % of maximum Life per Poison affecting Enemies you Kill
  Vaal Orb Corrupted Enchantment /9 
  1 1 1 Evasion (15 — 25) % increased Evasion Rating
  Item Level Local Weight 1 (15 — 25) % increased Evasion Rating Evasion 1 
  Close 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Damage Elemental Fire Damage Penetrates (10 — 15) % Fire Resistance 
  Item Level Global Weight 1 Damage Penetrates (10 — 15) % Fire Resistance Damage Elemental Fire 1 
@@ -246,7 +246,7 @@ And the skill of compulsion.
  Version Changes 
  0.1.1 * The Snakebite Unique Gloves now provides 20-30% chance to Poison on Hit (previously 20%), and also now provides 6-10 Life Regenerated per Second.
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Hit , Regeneration , Evasion , Resistance , Poison , Life 
  Icon
@@ -296,7 +296,7 @@ And the skill of compulsion.
  Recover (0.5 — 1) % of maximum Life per Poison affecting Enemies you Kill
  +(12 — 23) % to Chaos Resistance per Poison on you
  Poison you inflict is Reflected to you
- (40 — 60) % reduced Poison Duration on you
+ (60 — 40) % reduced Poison Duration on you
  (8 — 10) % increased Movement Speed for each Poison on you up to a maximum of 50%
  Poison you inflict is Reflected to you
  Has +3 to Evasion Rating per 2 player levels

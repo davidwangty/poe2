@@ -1,6 +1,6 @@
 # 烏勒爾之骨 格子便鞋 / Bones of Ullr Lattice Sandals
 
-> 來源 https://poe2db.tw/tw/Bones_of_Ullr · 擷取 2026-12-20T01:35:27.624Z
+> 來源 https://poe2db.tw/tw/Bones_of_Ullr · 擷取 2026-12-24T04:02:41.948Z
 
 **說明:** 增加(5—15)%移動速度
 增加(40—60)%能量護盾
@@ -17,41 +17,6 @@
 ## 繁中內容
 
 ```text
-烏勒爾之骨 格子便鞋 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 烏勒爾之骨
  烏勒爾之骨 
  格子便鞋 
@@ -155,41 +120,6 @@
 ## English
 
 ```text
-Bones of Ullr Lattice Sandals - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Bones of Ullr
  Bones of Ullr 
  Lattice Sandals 

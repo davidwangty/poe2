@@ -1,6 +1,6 @@
 # 人海戰術 / Growing Swarm
 
-> 來源 https://poe2db.tw/tw/Growing_Swarm · 擷取 2026-12-15T18:00:55.299Z
+> 來源 https://poe2db.tw/tw/Growing_Swarm · 擷取 2026-12-24T04:04:47.499Z
 
 **說明:** 增加20%召喚物的範圍效果
 增加20%召喚物的冷卻時間恢復率

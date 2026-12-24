@@ -2,8 +2,17 @@
 import path from 'node:path';
 import { DATA, KB, http, writeJson, writeText, readJson, loadConfig, slugLeague, mdTable, today } from './core.mjs';
 import { toZh } from './dict.mjs';
+import { fmt as fmtPrice } from './live-prices.mjs';
 
 const NINJA = 'https://poe.ninja/poe2/api';
+// type on poe.ninja -> Chinese group name on the price page
+export const TYPE_ZH = {
+  Currency: '通貨', Omens: '預兆', Fragments: '碎片與鑰匙', LineageSupportGems: '族裔輔助', UncutGems: '未切割寶石', Runes: '符文', SoulCores: '靈魂核心', Idols: '魔偶', Essences: '精髓', Verisium: '維里西姆', Forgemarks: '熔爐標記',
+  Delirium: '譫妄', Breach: '裂痕', Ritual: '祭祀', Expedition: '探險', Abyss: '深淵', Vaal: '瓦爾',
+  UniqueWeapons: '傳奇武器', UniqueArmours: '傳奇防具', UniqueAccessories: '傳奇飾品', UniqueJewels: '傳奇珠寶', UniqueFlasks: '傳奇藥劑與護符', UniqueCharms: '傳奇藥劑與護符', UniqueTablets: '碑牌', PrecursorTablets: '碑牌', UniqueSanctumRelics: '傳奇聖物',
+};
+// listed by players in stash tabs (not on the currency exchange): the price is what similar offers ask for
+export const STASH_TYPES = ['UniqueWeapons', 'UniqueArmours', 'UniqueAccessories', 'UniqueJewels', 'UniqueFlasks', 'UniqueCharms', 'UniqueTablets', 'PrecursorTablets', 'UniqueSanctumRelics'];
 export const ECON_TYPES = ['Currency', 'Fragments', 'Runes', 'Essences', 'Omens', 'UncutGems', 'LineageSupportGems', 'SoulCores', 'Idols', 'Expedition', 'Ritual', 'Breach', 'Delirium', 'Abyss', 'Verisium', 'Forgemarks', 'Vaal'];
 
 const fmt = (v) => (v == null ? '' : v >= 100 ? v.toFixed(0) : v >= 1 ? v.toFixed(2) : v.toPrecision(3));
@@ -37,6 +46,16 @@ export async function syncEconomy(league = loadConfig().league) {
       console.log('FAILED ' + e.message);
     }
   }
+  for (const type of STASH_TYPES) {
+    process.stdout.write(`  poe.ninja ${type} ... `);
+    try {
+      const d = await http(`${NINJA}/economy/stash/current/item/overview?league=${encodeURIComponent(league)}&type=${type}`);
+      all[type] = (d.lines ?? []).map((l) => ({ id: l.detailsId, en: l.name, zh: toZh(l.name), base: l.baseType, baseZh: toZh(l.baseType), value: l.primaryValue, listings: l.listingCount, change7d: l.sparkLine?.totalChange ?? null, ...(l.variant ? { variant: l.variant } : {}), ...(l.corrupted ? { corrupted: true } : {}) })).sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
+      console.log(all[type].length);
+    } catch (e) {
+      console.log('FAILED ' + e.message);
+    }
+  }
   const snapshot = { league, fetchedAt: new Date().toISOString(), primary: core?.primary, rates: core?.rates, types: all };
   writeJson(path.join(DATA, 'economy', slug, 'latest.json'), snapshot);
   writeJson(path.join(DATA, 'economy', slug, 'history', `${today()}.json`), snapshot, false);
@@ -44,22 +63,74 @@ export async function syncEconomy(league = loadConfig().league) {
   return snapshot;
 }
 
+const VARIANT = { Normal: '普通', Magic: '魔法', Rare: '稀有' };
+/** The part of the name that tells two offers of one item apart: 普通 / 魔法 / 稀有 tablets, 符鍛 bases, the jewel type. */
+export const variantOf = (r) => (r.variant ? VARIANT[r.variant] ?? r.variant : /^Rune(forged|mastered) /.test(r.base ?? '') ? r.baseZh ?? r.base : '');
+
+/** kb/07-economy/prices-<league>.md from the saved snapshot. */
+export const writePricePage = (league = loadConfig().league) => writeEconomyMd(readJson(path.join(DATA, 'economy', slugLeague(league), 'latest.json')));
+
 function writeEconomyMd(s) {
-  const u = unitRates(s);
-  const divInEx = u.div ? u.ex / u.div : null;
-  const chaosInEx = u.chaos ? u.ex / u.chaos : null;
-  let md = `# 經濟行情 Economy — ${s.league}\n\n> 自動產生 by \`npm run economy\` · 資料來源 poe.ninja (Currency Exchange) · 更新時間 ${s.fetchedAt}\n\n`;
-  md += `**顯示單位:** 崇高石 Exalted Orb (ex) 與神聖石 Divine Orb (div)。poe.ninja 目前的報價單位是 \`${s.primary}\`，已換算。\n\n`;
-  if (divInEx) md += `- 1 神聖石 Divine Orb ≈ **${fmt(divInEx)} ex**\n`;
-  if (chaosInEx) md += `- 1 混沌石 Chaos Orb ≈ **${fmt(chaosInEx)} ex**\n`;
-  md += `\n`;
-  for (const [type, rows] of Object.entries(s.types)) {
-    if (!rows.length) continue;
-    md += `## ${type}\n\n`;
-    md += mdTable(['繁中', 'English', '價值 (ex)', '價值 (div)', '7日變化 %', '成交量 (ex)'],
-      rows.slice(0, 40).map((r) => [r.zh ?? '', r.en, fmt(r.value == null ? null : r.value * u.ex), u.div ? fmt(r.value == null ? null : r.value * u.div) : '', r.change7d == null ? '' : r.change7d.toFixed(1), fmt(r.volume == null ? null : r.volume * u.ex)]));
-    md += `\n\n`;
-  }
+  const u = unitRates(s); const money = (r) => fmtPrice(r.value * u.ex, u.ex / u.div); const pct = (v) => (v == null ? '' : `${v > 0 ? '+' : ''}${v.toFixed(0)}%`);
+  const many = new Map(); for (const t of STASH_TYPES) for (const r of s.types[t] ?? []) many.set(r.en, (many.get(r.en) ?? 0) + 1);
+  const name = (r) => { const v = variantOf(r) || (many.get(r.en) > 1 ? r.baseZh ?? r.base : ''); return `${r.zh ? `${r.zh} (${r.en})` : r.en}${v ? `<br><small>${v}</small>` : ''}`; };
+  const rows = Object.entries(s.types).flatMap(([t, l]) => l.filter((r) => r.value != null).map((r) => ({ ...r, stash: STASH_TYPES.includes(t), cat: TYPE_ZH[t] ?? t, ex: r.value * u.ex })));
+  const shown = rows.filter((r) => !r.stash || r.ex >= 1); const cats = [...new Set(Object.values(TYPE_ZH))].filter((c) => shown.some((r) => r.cat === c));
+  // busy items only: a handful of offers can move a price by hundreds of percent
+  const busy = rows.filter((r) => r.change7d != null && r.ex >= 10 && (r.stash ? r.listings >= 300 && r.listings < 10000 : r.volume * u.div >= 300));
+  const move = (l) => l.map((r) => `| ${name(r)} | ${money(r)} | ${pct(r.change7d)} |`).join('\n');
+  const at = new Date(s.fetchedAt).toLocaleString('sv-SE', { timeZone: 'Asia/Taipei', dateStyle: 'short', timeStyle: 'short' });
+  const md = `<!-- 由 node tools/cli.mjs economy 產生，請勿手改 -->
+<!-- meta: updated=${at.slice(0, 10)}; time=查詢用; for=想知道一件東西大概值多少的人 -->
+<!-- terms: off -->
+
+# 通貨與傳奇價格
+
+poe.ninja 在 **${at}** 的行情。價格每小時都在變，賣之前再用市集確認一次。
+
+<!-- cards -->
+- **1 神聖石**<br>${Math.round(u.ex / u.div)} 崇高石
+- **1 混沌石**<br>${fmt(u.ex / u.chaos)} 崇高石
+- **看不到的東西**<br>稀有裝備沒有行情，用市集找同樣的詞綴來比
+
+> [!NOTE] 傳奇和碑牌的數字怎麼看
+> 這是「掛出來的價格」，不是成交價。好的數值會貴很多，所以只能當參考。在賣的不到 20 件時，價格很不準。
+
+## 這 7 天的漲跌
+
+只列有很多人買賣、而且值 10 崇高以上的東西。
+
+<!-- cols -->
+<!-- col -->
+### 漲最多
+
+<!-- compact -->
+| 名稱 | 現在 | 7 天 |
+| --- | ---: | ---: |
+${move([...busy].sort((x, y) => y.change7d - x.change7d).slice(0, 10))}
+
+<!-- col -->
+### 跌最多
+
+<!-- compact -->
+| 名稱 | 現在 | 7 天 |
+| --- | ---: | ---: |
+${move([...busy].sort((x, y) => x.change7d - y.change7d).slice(0, 10))}
+<!-- /cols -->
+
+## 全部價格
+
+打字找名稱，或點一個分類。價格下面的小字，是有幾件在賣，或交易所一天的成交量。1 崇高以下的傳奇沒有列出。
+
+<!-- filter: ${cats.join('|')} -->
+| 名稱 | 價格 | 7 天 | 分類 |
+| --- | ---: | ---: | --- |
+${shown.sort((x, y) => cats.indexOf(x.cat) - cats.indexOf(y.cat) || y.ex - x.ex).map((r) => `| ${name(r)} | ${money(r)}<br><small>${r.stash ? `${r.listings >= 10000 ? '一萬件以上' : r.listings.toLocaleString('en-US') + ' 件'}在賣` : r.volume == null ? '' : `成交 ${fmtPrice(r.volume * u.ex, u.ex / u.div)}`}</small> | ${pct(r.change7d)} | ${r.cat} |`).join('\n')}
+
+## 資料來源
+
+[poe.ninja](https://poe.ninja/poe2/economy/conquerorsofwraeclast)。通貨類是交易所的成交價，傳奇和碑牌是玩家倉庫的掛單。更新方法：\`node tools/cli.mjs economy\`。
+`;
   writeText(path.join(KB, '07-economy', `prices-${slugLeague(s.league)}.md`), md);
 }
 

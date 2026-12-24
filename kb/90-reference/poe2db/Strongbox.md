@@ -1,6 +1,6 @@
 # 保險箱 / Strongbox
 
-> 來源 https://poe2db.tw/tw/Strongbox · 擷取 2026-12-23T20:23:20.184Z
+> 來源 https://poe2db.tw/tw/Strongbox · 擷取 2026-12-24T04:07:30.572Z
 
 **說明:** 保險箱是裝有各種物品的上鎖箱子。
 
@@ -161,7 +161,7 @@ Show Crafting
  Expedition_Tablet Suffix
  地圖內含有額外的 (1 — 2) 個 保險箱 
  Overseer_Tablet Suffix
- 保險箱 /292 
+ 保險箱 /297 
  名稱 Description 
  巨石 
  鬆動碎石 
@@ -412,6 +412,7 @@ Show Crafting
  強化符文 
  預兆祭壇 
  被刺穿的卡魯人 
+ 熔岩者的禮物 
  垃圾堆 
  衣櫃 
  水桶 
@@ -444,11 +445,15 @@ Show Crafting
  [DNT] On completing a logbook 
  貪握之匣 
  敗俗祭獻 
- 上鎖樹樁 
+ 上鎖寶箱 
  鎖櫃 
  維里西姆晶球 
  搜屍尋找傳奇 
  釣具箱 
+ 馬拉克斯士兵 
+ 黎明士兵 
+ 瓦爾士兵 
+ 卡魯士兵 
  羅非的倉庫 
  卵團 
  補給品 
@@ -858,8 +863,6 @@ Show Crafting
  chest play warning sound [1] 
  1 前綴 受到霜之女巫詛咒
  chest play warning sound [1] 
- 1 前綴 含有的非傳奇護甲與武器僅會擁有力量能力值需求 
- 1 前綴 含有
 ```
 
 ## English
@@ -1005,7 +1008,7 @@ Secured Strongboxes are guarded by additional Packs of Rare Monsters and may rol
  Expedition_Tablet Suffix
  Map contains (1 — 2) additional Strongboxes 
  Overseer_Tablet Suffix
- Strongbox /299 
+ Strongbox /304 
  Name Description 
  Boulder 
  Loose Rubble 
@@ -1261,6 +1264,7 @@ Secured Strongboxes are guarded by additional Packs of Rare Monsters and may rol
  Empowered Rune 
  Omen Altar 
  Impaled Karui 
+ Molten One's Gift 
  Trash Pile 
  Wardrobe 
  Bucket 
@@ -1299,6 +1303,10 @@ Secured Strongboxes are guarded by additional Packs of Rare Monsters and may rol
  Verisium Geode 
  Scavenge for Unique 
  Tackle Box 
+ Maraketh Soldier 
+ Twilight Soldier 
+ Vaal Soldier 
+ Karui Soldier 
  Rafe's Stash 
  Egg Sac 
  Egg Sacs 
@@ -1451,5 +1459,5 @@ Strongbox Monsters have 600 % increased Item Quantity
  default 0
  1 Strongbox Suffix strongbox construct has monsterdamagegainedascold1 [1] strongbox_robot_rare_guard 1
  default 0
- 1 Strongbox Suffix strongbox construct has monsterdamagegainedaslightning1 [1] strongbox_robot_rare_guar
+ 1 Strongbox Suf
 ```

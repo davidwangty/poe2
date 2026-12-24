@@ -1,6 +1,6 @@
 # 怪物詞綴 / Monster Modifiers
 
-> 來源 https://poe2db.tw/tw/Monster_Modifiers · 擷取 2026-12-23T20:23:46.365Z
+> 來源 https://poe2db.tw/tw/Monster_Modifiers · 擷取 2026-12-24T04:05:41.043Z
 
 **說明:** 魔法與稀有 怪物可能擁有怪物詞綴，這些詞綴會以多種危險的方式強化它們，使其成為更強大且致命的敵人。魔法怪物通常擁有一條怪物詞綴；而稀有怪物則默認可以擁有至多4條。
 
@@ -21,7 +21,7 @@ Other mechanics such as Azmeri Spirits, Essences and Delirium can add additional
 ## 繁中內容
 
 ```text
-MonsterModifiers Ref /48 
+MonsterModifiers Ref /49 
  怪物詞綴 
  魔法與稀有 怪物可能擁有怪物詞綴，這些詞綴會以多種危險的方式強化它們，使其成為更強大且致命的敵人。魔法怪物通常擁有一條怪物詞綴；而稀有怪物則默認可以擁有至多4條。
 每一條怪物詞綴都會增加至少 100% 其掉落的物品稀有度，和會賦予該怪物額外能力或永久增益效果。
@@ -117,6 +117,11 @@ MonsterModifiers Ref /48
  具有 地圖頭目 的地區在進入時有 20 %機率含有 腐化 
  增加 35 % 腐化聖域 中的 稀有 怪物 詞綴 機率
  增加 65 % 已汙染 區域中 稀有 怪物的 怪物詞綴 機率
+ 沙漠嫻熟 
+ 增加 100 % 沙漠 區域的 精髓 機率
+ 增加 15 % 沙漠 區域中的 稀有 怪物 群 擁有一名 額外稀有怪物 的機率
+ 增加 30 % 沙漠 區域中的 精髓 為完美 精髓 的機率
+ 增加 20 % 沙漠 區域中 稀有 怪物的 怪物詞綴 機率
  沼澤嫻熟 
  增加 100 % 沼澤 區域的 召喚法陣 機率
  沼澤 區域中的 稀有 怪物有 15 %機率會被一名隨機 地圖頭目 取代
@@ -206,7 +211,7 @@ MonsterModifiers Ref /48
  Waystones_low_tier Suffix
  Sacrifice_of_the_Vaal Suffix
  Nightmare_map Suffix
- 怪物 破壞的護甲值 等同於造成的 (15 — 20) % 物理傷害 
+ 怪物 破壞 等同於 (15 — 20) %造成 物理傷害 的護甲值
  19 %更多 魔法和稀有 怪物
  稀有 怪物有 19 %更多 怪物詞綴 機率
 此區域找到 10 %更多 換界石 
@@ -232,7 +237,7 @@ MonsterModifiers Ref /48
  稀有 怪物有 23 %更多 怪物詞綴 機率
 此區域找到 15 %更多 換界石 
  Waystones_mid_tier Prefix
- 怪物 破壞的護甲值 等同於造成的 (20 — 25) % 物理傷害 
+ 怪物 破壞 等同於 (20 — 25) %造成 物理傷害 的護甲值
  19 %更多 魔法和稀有 怪物
  稀有 怪物有 19 %更多 怪物詞綴 機率
 此區域找到 10 %更多 換界石 
@@ -247,29 +252,21 @@ MonsterModifiers Ref /48
  稀有 怪物有 25 %更多 怪物詞綴 機率
 此區域找到 20 %更多 換界石 
  Waystones_top_tier Prefix
- Sacrifice_of_the_Vaal Prefix
- Nightmare_map Prefix
  (20 — 25) %更多怪物生命
  23 %更多 魔法和稀有 怪物
  稀有 怪物有 23 %更多 怪物詞綴 機率
 此區域找到 15 %更多 換界石 
  Waystones_top_tier Prefix
- Sacrifice_of_the_Vaal Prefix
- Nightmare_map Prefix
- 怪物 破壞的護甲值 等同於造成的 (25 — 30) % 物理傷害 
+ 怪物 破壞 等同於 (25 — 30) %造成 物理傷害 的護甲值
  19 %更多 魔法和稀有 怪物
  稀有 怪物有 19 %更多 怪物詞綴 機率
 此區域找到 10 %更多 換界石 
  Waystones_top_tier Prefix
- Sacrifice_of_the_Vaal Prefix
- Nightmare_map Prefix
  怪物遭 暴擊 時，減少 (26 — 30) %承受的額外傷害
  18 %更多 魔法和稀有 怪物
  稀有 怪物有 18 %更多 怪物詞綴 機率
 此區域找到 10 %更多 換界石 
  Waystones_top_tier Suffix
- Sacrifice_of_the_Vaal Suffix
- Nightmare_map Suffix
  傳奇 怪物會擁有 1 個額外的 詞綴 
  Irradiated_Tablet Suffix
  Breach_Tablet Suffix
@@ -281,7 +278,7 @@ MonsterModifiers Ref /48
  Temple_Tablet Suffix
  地圖中的 維里西姆遺物 擁有+ (25 — 35) %機率添加一條額外符文 詞綴 
  Expedition_Tablet Suffix
- 宿敵詞綴 /337 
+ 宿敵詞綴 /359 
  額外火焰傷害
  獲得 等同於傷害 40 %的額外 火焰 傷害 
  額外火焰傷害 
@@ -364,9 +361,9 @@ MonsterModifiers Ref /48
  +10 % 最大閃電抗性 
  +50 % 閃電抗性 
  破壞護甲值
- 破壞的護甲值 等同於造成的 1000 % 物理傷害 
+ 破壞 等同於 1000 %造成 物理傷害 的護甲值 
  破甲 
- 破壞的護甲值 等同於造成的 1000 % 物理傷害 
+ 破壞 等同於 1000 %造成 物理傷害 的護甲值 
  命中值增加
 增加 200 % 命中 值 
  命中 
@@ -765,6 +762,28 @@ MonsterModifiers Ref /48
  20 %的 法術 傷害 偷取為生命 
  base life leech from any attack damage permyriad [2000] 
  opening strikes inflict up to permyriad target maximum life as corrupted blood [15] 
+ 鮮血膿包
+ 鮮血膿包
+ 吸血潮湧
+ 吸血潮湧
+ 我即黑夜
+ 我即黑夜
+ 腥紅風暴
+ 腥紅風暴
+ 赤潮
+ 赤潮
+ 最後一滴
+ 最後一滴
+ 強制轉換
+ 強制轉換
+ 無盡渴求
+ 無盡渴求
+ 催眠凝視 
+ 催眠凝視 
+ 鮮血收割
+ 鮮血收割
+ 復仇
+ 復仇
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -787,7 +806,7 @@ MonsterModifiers Ref /48
 ## English
 
 ```text
-MonsterModifiers Ref /48 
+MonsterModifiers Ref /49 
  Monster Modifiers 
  Magic and Rare Monsters have Modifiers which will augment them in many ways, making them more rewarding, but also more powerful and deadly. Magic Monsters will normally have a single Monster Modifier, whereas Rare Monsters have up to 4 by default.
 Each Monster Modifier grants at least 100% increased Rarity of Items Dropped, and can grant the Monster additional abilities or permanent buffs.
@@ -884,6 +903,11 @@ Sacrifice the Corpse of a Rare Monster to grant you its Modifiers for a duration
  Areas with Powerful Map Bosses have 20 % chance to contain Corruption when entered
  Rare Monsters in Corrupted Nexuses have a 35 % increased chance of Monster Modifiers 
  Rare Monsters in Corruption Areas have a 65 % increased chance of Monster Modifiers 
+ Desert Adept 
+ 100 % increased chance of Essences in Desert Areas
+ Rare Monster Packs in Desert Areas have a 15 % increased chance to have an Additional Rare Monster 
+ Essences found in Desert Areas have 30 % increased chance to be Perfect Essences 
+ Rare Monsters in Desert Areas have a 20 % increased chance of Monster Modifiers 
  Swamp Adept 
  100 % increased chance of Summoning Circles in Swamp Areas
  1 Rare Monster in Swamp Areas has 15 % chance to be replaced by a random Map Boss 
@@ -1013,29 +1037,21 @@ Rare Monsters have 18 % more chance of Monster Modifiers
 Rare Monsters have 25 % more chance of Monster Modifiers 
  20 % more Waystones found in Area
  Waystones_top_tier Prefix
- Sacrifice_of_the_Vaal Prefix
- Nightmare_map Prefix
  (20 — 25) % more Monster Life
  23 % more Magic and Rare Monsters
 Rare Monsters have 23 % more chance of Monster Modifiers 
  15 % more Waystones found in Area
  Waystones_top_tier Prefix
- Sacrifice_of_the_Vaal Prefix
- Nightmare_map Prefix
  Monsters Break Armour equal to (25 — 30) % of Physical Damage dealt
  19 % more Magic and Rare Monsters
 Rare Monsters have 19 % more chance of Monster Modifiers 
  10 % more Waystones found in Area
  Waystones_top_tier Prefix
- Sacrifice_of_the_Vaal Prefix
- Nightmare_map Prefix
  Monsters take (26 — 30) % reduced Extra Damage from Critical Hits 
  18 % more Magic and Rare Monsters
 Rare Monsters have 18 % more chance of Monster Modifiers 
  10 % more Waystones found in Area
  Waystones_top_tier Suffix
- Sacrifice_of_the_Vaal Suffix
- Nightmare_map Suffix
  Unique Monsters have 1 additional Rare Modifiers 
  Irradiated_Tablet Suffix
  Breach_Tablet Suffix
@@ -1047,7 +1063,7 @@ Rare Monsters have 18 % more chance of Monster Modifiers
  Temple_Tablet Suffix
  Verisium Remnants have + (25 — 35) % chance to add an additional Runic Modifier in Map
  Expedition_Tablet Suffix
- Archnemesis Mods /337 
+ Archnemesis Mods /359 
  Extra Fire Damage
  Gain 40 % of Damage as Extra Fire Damage 
  Extra Fire Damage 
@@ -1293,9 +1309,5 @@ Cannot Extract Impale
  Enraged 
  Enraged 
  Explodes Nearby Corpses
- Explodes Nearby Corpses 
- Lightning Mirage When Hit
- Lightning Mirage When Hit 
- Lightning Mirages When Hit
- Lightning Mirages When Hi
+ Explodes 
 ```

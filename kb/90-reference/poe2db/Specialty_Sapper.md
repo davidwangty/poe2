@@ -1,6 +1,6 @@
 # 專業工兵 / Specialty Sapper
 
-> 來源 https://poe2db.tw/tw/Specialty_Sapper · 擷取 2026-12-15T08:36:50.111Z
+> 來源 https://poe2db.tw/tw/Specialty_Sapper · 擷取 2026-12-24T04:07:25.962Z
 
 **說明:** 你透過危險施加的觸電可以被額外消耗一次
 你以危險施加的冰凍可以被額外消耗一次

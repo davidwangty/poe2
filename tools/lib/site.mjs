@@ -3,7 +3,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { render, inline, esc, plain } from './markdown.mjs';
-import { loadNames, markNames } from './names.mjs';
+import { loadNames, markNames, markTerms, DICT } from './names.mjs';
+import { keywordList } from './gen-keywords.mjs';
+import { cardScripts, cardIndex } from './cards.mjs';
+import { loadPrices } from './live-prices.mjs';
 
 const REPO = 'https://github.com/davidwangty/poe2/blob/main/';
 const M = 'kb/05-endgame/'; const B = 'kb/06-builds/'; const E = 'kb/07-economy/'; const K = 'kb/04-mechanics/';
@@ -44,6 +47,9 @@ export const NAV = [
   ] },
   { id: 'rules', title: '機制與規則', pages: [
     [K + 'core-mechanics-and-crafting.md', '核心機制'],
+    [K + 'keywords-1.0.md', '機制字典（官方提示字）'],
+    [K + 'gems-skills-1.0.md', '技能寶石：在哪切、幾級能用'],
+    [K + 'gems-supports-1.0.md', '輔助寶石一覽'],
     [K + 'support-constraints-1.0.md', '輔助寶石的隱藏條件'],
     ['kb/01-patch-1.0/conquerors-of-wraeclast.md', '1.0 改版重點'],
     ['kb/01-patch-1.0/patch-notes-1.0.x.md', '1.0 之後的更新'],
@@ -51,7 +57,7 @@ export const NAV = [
   ] },
   { id: 'trade', title: '交易與工具', pages: [
     [E + 'trade-guide-1.0.md', '國際服交易'],
-    [E + 'prices-conquerors-of-wraeclast.md', '通貨價格快照'],
+    [E + 'prices-conquerors-of-wraeclast.md', '通貨與傳奇價格'],
     [E + 'plugins-and-tools-1.0.md', '工具與擴充套件'],
     ['filters/README.md', '物品過濾器'],
   ] },
@@ -133,10 +139,10 @@ export function buildSite(root, { write = true } = {}) {
         head.push(`<link rel="stylesheet" href="${a('build-companion.css')}">`); tail.push(`<script src="${a(tree)}"></script>`, `<script src="${a(data)}"></script>`, `<script src="${a('build-companion.js')}"></script>`, `<script>initBuildCompanion({ treeData: window.${tv}, companion: window.${cv} });</script>`); return '';
       }
       if (name === 'class') { bodyClass.push(arg); return ''; }
-      if (name === 'legend') return '<p class="legend">名稱顏色：<span class="n-skill">主動技能</span><span class="n-support">輔助寶石</span><span class="n-spirit">精魂技能</span><span class="n-unique">傳奇</span><span class="n-notable">天賦</span><span>點名稱可開 PoE2DB 說明</span></p>';
+      if (name === 'legend') return '<p class="legend">名稱顏色：<span class="n-skill">主動技能</span><span class="n-support">輔助寶石</span><span class="n-spirit">精魂技能</span><span class="n-unique">傳奇</span><span class="n-notable">天賦</span><span>點名稱可看官方說明</span></p>';
       return ''; // unknown comments are ignored
     };
-    const text = (s) => markNames(s, names); let r;
+    const dict = p.out === DICT ? '' : rel(DICT); const text = (s) => markNames(s, names, dict); let r;
     try { r = render(md, { link, image, directive, text }); } catch (e) { problems.push(`${p.src}: ${e.message}`); continue; }
     const h1 = r.headings.find((h) => h.level === 1); if (!h1) problems.push(`${p.src}: 沒有 H1 標題`);
     const title = h1?.text || p.nav || p.src; p.title = title;
@@ -148,7 +154,7 @@ export function buildSite(root, { write = true } = {}) {
     const order = pages.filter((x) => menuOf.has(x.src)); const at = order.findIndex((x) => x.src === p.src); const prev = order[at - 1]; const next = at >= 0 ? order[at + 1] : null;
     const pager = at >= 0 ? `<nav class="pager" aria-label="上一篇與下一篇">${prev ? `<a class="prev" href="${rel(prev.out)}"><small>← 上一篇</small>${esc(prev.nav)}</a>` : ''}${next ? `<a class="next" href="${rel(next.out)}"><small>下一篇 →</small>${esc(next.nav)}</a>` : ''}</nav>` : '';
     const chips = [meta.version && `<li>適用版本 <b>${esc(meta.version)}</b></li>`, meta.updated && `<li>更新 <b>${esc(meta.updated)}</b></li>`, meta.time && `<li>閱讀 <b>${esc(meta.time)}</b></li>`, meta.for && `<li>適合 <b>${esc(meta.for)}</b></li>`].filter(Boolean).join('');
-    let body = r.html; if (chips) body = body.replace(/(<\/h1>)/, `$1\n<ul class="meta">${chips}</ul>`);
+    let body = dict ? markTerms(r.html, names, dict) : r.html; if (chips) body = body.replace(/(<\/h1>)/, `$1\n<ul class="meta">${chips}</ul>`);
     const inlineToc = showToc ? `<details class="toc-inline"><summary>本頁目錄</summary>${tocHtml}</details>` : ''; if (inlineToc) body = body.replace(/(?=<h2 )/, inlineToc + '\n');
     const home = p.src === HOME; const cls = [home && 'home', !showToc && 'no-toc', ...bodyClass].filter(Boolean).join(' ');
     const html = `<!DOCTYPE html>
@@ -193,7 +199,7 @@ ${tail.join('\n')}
     if (p.nav || p.parent) {
       let sec = { id: '', head: '', text: [] }; const push = () => { const t = sec.text.join(' ').replace(/\s+/g, ' ').trim(); if (t || sec.head) index.push([p.out + (sec.id ? '#' + sec.id : ''), title, sec.head, t.slice(0, 420)]); };
       let n = 0; let fence = false;
-      for (const l of md.replace(/<!--[\s\S]*?-->/g, '').split('\n')) { if (/^\s*```/.test(l)) { fence = !fence; continue; } if (fence) continue; const h = l.match(/^(#{1,4})\s+(.*)$/); if (h) { push(); const H = r.headings[n++]; sec = { id: H?.level === 1 ? '' : H?.id || '', head: H?.level === 1 ? '' : plain(h[2]), text: [] }; } else if (!/^\s*\|?\s*:?-{2,}/.test(l)) sec.text.push(plain(l.replace(/\|/g, ' ').replace(/^\s*([-*+>]|\d+\.)\s*(\[[ xX!A-Z]+\])?/, ''))); }
+      for (const l of md.replace(/<!--[\s\S]*?-->/g, '').split('\n')) { if (/^\s*```/.test(l)) { fence = !fence; continue; } if (fence) continue; if (p.out === DICT && /^\|/.test(l)) continue; const h = l.match(/^(#{1,4})\s+(.*)$/); if (h) { push(); const H = r.headings[n++]; sec = { id: H?.level === 1 ? '' : H?.id || '', head: H?.level === 1 ? '' : plain(h[2]), text: [] }; } else if (!/^\s*\|?\s*:?-{2,}/.test(l)) sec.text.push(plain(l.replace(/\|/g, ' ').replace(/^\s*([-*+>]|\d+\.)\s*(\[[ xX!A-Z]+\])?/, ''))); }
       push();
     }
   }
@@ -201,6 +207,9 @@ ${tail.join('\n')}
   const ids = new Map([...files].map(([f, h]) => [f, new Set([...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))]));
   for (const [f, h] of files) for (const m of h.replace(/<script[\s\S]*?<\/script>/g, '').matchAll(/href="([^":]*)#([^"]+)"/g)) { const t = m[1] ? path.posix.normalize(path.posix.join(path.posix.dirname(f), m[1])) : f; if (ids.has(t) && !ids.get(t).has(decodeURIComponent(m[2]))) problems.push(`${f}: 找不到段落 ${m[1]}#${m[2]}`); }
   files.set('kb/README.md', kbIndex(root, pages));
+  for (const k of keywordList(root)) index.push([`${DICT}#kw-${k.id}`, '機制字典', `${k.zh} (${k.en})`, k.text.replace(/\s+/g, ' ').slice(0, 160)]);
+  for (const [f, s] of cardScripts(names.cards, loadPrices(root))) files.set(f, s);
+  index.push(...cardIndex(names.cards));
   files.set('assets/search-index.js', `window.SITE_INDEX=${JSON.stringify(index)};\n`);
   if (write) for (const [f, h] of files) { if (HAND_MADE.has(f)) continue; const abs = path.join(root, f); if (fs.existsSync(abs) && fs.readFileSync(abs, 'utf8') === h) continue; fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, h); }
   return { files, pages, missing, problems, names };

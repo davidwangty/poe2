@@ -1,6 +1,6 @@
 # 原初核心 / Origin Core
 
-> 來源 https://poe2db.tw/tw/Origin_Core · 擷取 2026-12-23T20:12:12.250Z
+> 來源 https://poe2db.tw/tw/Origin_Core · 擷取 2026-12-24T04:05:56.718Z
 
 **說明:** 將其帶去起源之塔的頂端
 
@@ -83,11 +83,11 @@ MothersoulCombined ">
  原初核心 /1 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 4 神聖石 1 原初核心 42 
+ 4.17 神聖石 1 原初核心 48 
  原初核心 /1 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 4 神聖石 1 原初核心 42 
+ 4.17 神聖石 1 原初核心 48 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -180,16 +180,16 @@ would change... everything.
  Origin Core /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.52 Divine Orb 1 Origin Core 14,610 
- 63.3 Chaos Orb 1 Origin Core 6,525 
- 830 Exalted Orb 1 Origin Core 105 
+ 2.35 Divine Orb 1 Origin Core 14,474 
+ 56.6 Chaos Orb 1 Origin Core 6,484 
+ 807 Exalted Orb 1 Origin Core 122 
  Origin Core /4 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.52 Divine Orb 1 Origin Core 14,610 
- 63.3 Chaos Orb 1 Origin Core 6,525 
- 830 Exalted Orb 1 Origin Core 105 
- 11 Orb of Annulment 1 Origin Core 2 
+ 2.35 Divine Orb 1 Origin Core 14,474 
+ 56.6 Chaos Orb 1 Origin Core 6,484 
+ 807 Exalted Orb 1 Origin Core 122 
+ 11 Orb of Annulment 1 Origin Core 5 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

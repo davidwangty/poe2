@@ -1,6 +1,6 @@
 # 地圖頭目 / Map Boss
 
-> 來源 https://poe2db.tw/tw/Map_Boss · 擷取 2026-12-23T20:23:33.028Z
+> 來源 https://poe2db.tw/tw/Map_Boss · 擷取 2026-12-24T04:05:35.016Z
 
 **說明:** 終局地圖中通常會含有一個地圖頭目。這些地圖頭目是具有特殊機制的傳奇怪物，且掉落的獎勵會大幅增加。
 
@@ -11,7 +11,7 @@ Defeating the Map Boss will complete the Map.
 ## 繁中內容
 
 ```text
-MapBoss Ref /45 
+MapBoss Ref /30 
  地圖頭目 
 終局地圖中通常會含有一個地圖頭目。這些地圖頭目是具有特殊機制的傳奇怪物，且掉落的獎勵會大幅增加。
  碑牌 
@@ -27,66 +27,6 @@ MapBoss Ref /45
  地圖頭目 會擁有 1 個額外的 詞綴 
  總督碑牌 強化 地圖的頭目
 剩餘 10 次使用次數
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
- 宏偉之鏡機率 
- SubTree: Delirium 
- 數量: 16 
- 擊殺位於迷霧中的 地圖頭目 時，增加 5 % 宏偉之鏡 出現在一張周遭地圖的機率
  宏偉之鏡機率 
  SubTree: Delirium 
  數量: 16 
@@ -205,71 +145,11 @@ MapBoss Ref /45
  Overseer_Tablet Suffix
  增加 (13 — 20) % 地圖頭目 的掉落物品數量
  Overseer_Tablet Suffix
- Atlas passive skill Passive /36 
+ Atlas passive skill Passive /21 
  AtlasAbyssStart 
  SubTree: Abyss 
  數量: 7 
  無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
  SubTree: Abyss 
  數量: 17 
  增加 10 % 深淵 通往 無盡深淵 的機率
@@ -357,7 +237,10 @@ MapBoss Ref /45
  邪惡軍備 
  需要封閉北側深淵裂傷 
  SubTree: Abyss 
- 深淵 怪物掉落的階級5 稀有 裝備 會擁有一條 褻瀆詞綴 
+ 升級一件由 深淵 怪物所掉落的階級5 稀有 裝備 
+ 新增一條 褻瀆詞綴 
+ 有 10 %機率添加2條 褻瀆詞綴 
+ 必定擁有最大數量的插槽
  無盡戰爭 
  需要封閉南側深淵裂傷 
  SubTree: Abyss 
@@ -759,7 +642,10 @@ Great Beasts are Map Bosses marked by Hilda as worthy targets to defeat. Defeati
  Armaments of Evil 
  Requires closing the Northern Abyssal Wounds 
  SubTree: Abyss 
- Tier 5 Rare Equipment dropped by Abyssal monsters have a Desecrated Modifier 
+ Upgrade Tier 5 Rare Equipment dropped by Abyssal monsters
+ Add a Desecrated Modifier 
+ 10 % chance to add 2 Desecrated Modifiers 
+ Guarantee maximum Sockets
  Endless War 
  Requires closing the Southern Abyssal Wounds 
  SubTree: Abyss 

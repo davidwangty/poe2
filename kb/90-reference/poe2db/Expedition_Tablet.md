@@ -1,6 +1,6 @@
 # 探險碑牌 / Expedition Tablet
 
-> 來源 https://poe2db.tw/tw/Expedition_Tablet · 擷取 2026-12-23T20:11:14.390Z
+> 來源 https://poe2db.tw/tw/Expedition_Tablet · 擷取 2026-12-24T04:04:21.774Z
 
 ## 繁中內容
 

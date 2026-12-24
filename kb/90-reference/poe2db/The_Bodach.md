@@ -1,6 +1,6 @@
 # 博德克 / The Bodach
 
-> 來源 https://poe2db.tw/tw/The_Bodach · 擷取 2026-12-23T20:24:02.430Z
+> 來源 https://poe2db.tw/tw/The_Bodach · 擷取 2026-12-24T04:07:44.015Z
 
 ## 繁中內容
 

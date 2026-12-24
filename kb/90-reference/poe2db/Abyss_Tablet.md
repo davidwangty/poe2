@@ -1,6 +1,6 @@
 # 深淵碑牌 / Abyss Tablet
 
-> 來源 https://poe2db.tw/tw/Abyss_Tablet · 擷取 2026-12-23T20:11:23.987Z
+> 來源 https://poe2db.tw/tw/Abyss_Tablet · 擷取 2026-12-24T04:02:03.465Z
 
 ## 繁中內容
 

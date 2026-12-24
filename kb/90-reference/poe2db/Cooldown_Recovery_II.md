@@ -1,6 +1,6 @@
 # 冷卻時間恢復 II / Cooldown Recovery II
 
-> 來源 https://poe2db.tw/tw/Cooldown_Recovery_II · 擷取 2026-12-23T17:01:45.676Z
+> 來源 https://poe2db.tw/tw/Cooldown_Recovery_II · 擷取 2026-12-24T04:03:20.945Z
 
 **說明:** 輔助具冷卻時間的技能，增加其冷卻時間恢復率速度。無法輔助由召喚物使用的技能。
 
@@ -50,7 +50,7 @@ SupportGemIngenuityTwo ">
  Version history /1 
  版本 Changes 
  1.0.0 - 冷卻時間恢復 II ：現在賦予「增加 40% 被輔助技能的冷卻時間恢復率」（原為 30%）。
- Supported Gem /161 
+ Supported Gem /163 
  煉獄戰吼 如果附近有敵人，使用 戰吼 會 賦能 接下來的 攻擊 。戰吼範圍內的敵人會變得不穩定，並會在死亡時觸發戰燃。消耗 耐力球 可略過此技能的冷卻時間。
  煉獄戰吼
  戰燃
@@ -79,7 +79,7 @@ SupportGemIngenuityTwo ">
  風魔舞者
  颶風之力
  電流印記 對一個目標施加 印記 ，使其更容易被 觸電 。當帶有印記的目標 觸電 時，印記會 啟動 ，賦予一個給予額外 閃電傷害 的 增益效果 並 消耗 該 印記 。當你持有該 增益效果 時， 標記 其他敵人會移除 增益效果 。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  幻影投射 啟動時，閃避翻滾會 觸發 一道幻影，在短時間內使用插槽中的 投射物 攻擊 ，之後消失。
  幻影投射
  幻影投射
@@ -142,6 +142,10 @@ SupportGemIngenuityTwo ">
  法術回音 啟動時，當你施展 法術 ，便會獲得 能量 。收集到足夠的 能量 後使用祈願，將會消耗 能量 以觸發插槽中的 法術 ，若有足夠的 能量 則可以觸發多次。
  鏡面折射 反射鏡面會在你的 存在 中週期性的出現。以 法術 投射物 擊中 鏡面時會使其碎裂，在被摧毀的鏡面處以新星狀環繞複製該投射物。被複製的 投射物 可以再透過碰撞其他鏡面被複製。
  瓦拉庫的衝鋒 啟動時，承受的 閃電 傷害會在你身上累積充能。充能全滿時會花費所有充能以 觸發 此技能，創造一顆會對周圍敵人施放電弧的 連鎖 雷彈。
+ 迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
+ 迷霧渡鴉
+ 號令：{0} 
+ 狂鴉碎裂
  新生之儀 放置 1 個咒符於地面，給予在範圍內的你和友方強大的 增益效果 ，提供生命回復和增幅 護甲 、 閃避 、和 能量護盾 。當你站在咒符範圍內時，消耗越多的魔力，增益效果就會變得越強大。
  猛撲 變形 成 狼人型態 並跳躍至目標地點，對著地範圍內的敵人造成傷害。被 擊中 稀有度 最高的敵人會 觸發 掠食者印記，或是 觸發 任何此技能插槽中的 印記 技能。使用此技能會使你的任何惡狼 召喚物 立即跳躍。
  猛撲
@@ -156,6 +160,9 @@ SupportGemIngenuityTwo ">
  燃油擲彈 發射一顆彈跳 擲彈 ，在引信燃盡或撞擊敵人時爆發出 油 ，造成少量傷害，但 油 會覆蓋在 地面 和附近的敵人身上。透過此方式製造的油可以被 引爆器 技能或 點燃地面 點燃 。
  電流擲彈 發射一顆彈跳 擲彈 ，在引信燃燒完畢時釋放出會施加 觸電 的 閃電 爆發，使得所有對敵人的 閃電 擊中 在一段時間內貢獻至 觸電 累積。
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
+ 風暴狩獵
+ 風暴籠罩
  祕法招架 啟動期間，隨時間為你的 招架 灌注祕法之力。當完全灌注時，你下一次成功的 招架 會 觸發 祕法波動，對所有 擊中 的敵人施加 招架減益 ，並在短時間內強化你的武器以賦予魔力 偷取 。
  祕法招架
  祕法波動
@@ -224,6 +231,9 @@ SupportGemIngenuityTwo ">
  虛空幻象
  暗影幻象 啟動期間，每當你翻滾閃避時便會創造一個短暫存在的 幽影 。以此方式創造的 幽影 擁有 1 點生命，若被敵人 擊中 摧毀則會 觸發 一次爆炸。若你在 衝刺 期間被 擊中 ，也會 觸發 相同的爆炸。
  暗影幻象
+ 創造幽影
+ 幽影爆炸
+ 幽影爆炸
  火焰吐息 變形 成 飛龍型態 並飛向高空，以一道火焰吐息燃盡敵人。會在短暫時間後結束 引導 ，但可以透過消耗 盛怒 延長。如果可以，則會消耗一顆 暴擊球 來 賦能 技能， 獲得 額外 閃電 傷害並減少消耗 盛怒 的速度。
  縱橫劈斬 變形 為 狼人 並向後躍起，同時用雙爪撕裂地面。敵人可分別被兩道爪痕 擊中 。以兩道爪痕同時 擊中 帶有 印記 的敵人，會 啟動 印記 並引發額外的衝擊波。 碎片 會被拉向兩道爪痕交會的位置並立即引爆。此技能可在使用其他技能期間施放以中斷當前技能。
  力量巔峰 消耗所有 暴擊球 來主宰元素，獲得 元素傷害 ，以其他傷害類型施加 元素異常狀態 的能力。只能在 暴擊球 達到最大數量時使用。
@@ -257,11 +267,11 @@ SupportGemIngenuityTwo ">
  爆炸轉化
  轉化爆炸
  刀刃之雨 將你的 符文保護 傾瀉至凝聚的刀刃之中。在 增益效果 期間，這些刀刃會落於你的 投射物 攻擊 擊中 的敵人。
- 女王進軍 啟動時，衝刺會使你成為一陣蝗蟲群，在你周遭的區域內造成不基於 武器 傷害的 物理 攻擊 傷害。若此 擊中 任何目標，你會承受傷害並累積 沉重暈眩 ，但你衝刺期間不會受到來自其他來源的 沉重暈眩 累積或被中斷衝刺。
+ 女王進軍 啟動時，衝刺會使你成為一陣蝗蟲群，在你周遭的區域內造成 穿刺 攻擊 傷害。若此 擊中 任何目標，你會承受傷害並獲得 沉重暈眩 累積，但你衝刺期間來自其他來源的傷害不會施加 沉重暈眩 或中斷你的衝刺。
  威嚇 發出一聲 戰吼 ，使附近敵人受到 威嚇 ，並使接下來的 近戰 攻擊 獲得 賦能 ，在 擊中 時 觸發 一道造成傷害的衝擊波。消耗一顆 耐力球 可無視此技能的冷卻時間。
  威嚇
  震波
- 狂躁金屬 技能持續期間，位於你 存在範圍 內的[Buried Blade|埋藏之刃]會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
+ 狂躁金屬 技能持續期間，位於你 存在範圍 內的 埋藏之刃 會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
  狂躁金屬
  漂浮劍刃投射物
  [DNT] Manaforged Invocation 
@@ -291,7 +301,7 @@ SupportGemIngenuityTwo ">
  火焰陷阱 投擲一個 陷阱 ，當 觸發 時會造成 火焰 傷害，且特別擅長對目標施加 點燃 。
  火焰陷阱
  火焰陷阱
- 震盪陷阱 投擲一個 觸發 時會釋放一道強力的衝擊波的 陷阱 ，造成顯著的 重擊眩暈 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放一道將 點燃 擴散 為 點燃地面 的扇形餘燼；並使範圍內的毒霧擴張。
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
  震盪陷阱
  震盪陷阱
  急凍陷阱 投擲一個 陷阱 ，在 觸發 時釋放一道冰寒衝擊波，緊接著引發一連串小型爆炸，具有極高機率 冰凍 目標。從目標身上 抽取穿刺 會 觸發 寒冰碎片 。
@@ -319,8 +329,8 @@ SupportGemIngenuityTwo ">
  集束陷阱 投擲一個在 觸發 時會發射大量小型炸彈 投射物 的 陷阱 。炸彈會在延遲後或被 引爆 時爆炸。陷阱與炸彈在爆炸時皆會以破片 穿刺 敵人。
  集束陷阱
  集束陷阱
- 詛亡低語 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的 混沌 傷害，會使其他所有連結目標 失去 等同於部分該 混沌 傷害的生命。此外，亦會 賦能 你後續的 攻擊 ，以造成額外 混沌 傷害。此效果不會打破 潛行 。
- 應急計畫 動用你的緊急儲備，獲得一個暫時性 增益 ，使你能投擲更多 陷阱 。每投擲一個 陷阱 都會消耗一次冷卻使用次數。
+ 詛亡低語 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的 混沌 傷害，會使其他所有連結目標 失去 等同於部分該 混沌 傷害的生命。此外，亦會 賦能 你後續的 攻擊 或 觸發 ，以造成額外 混沌 傷害。此效果不會打破 潛行 。
+ 應急計畫 動用你的緊急儲備，獲得一個暫時性 增益 ，使你能投擲更多 陷阱 。
  替死鬼 當你陷入棘手險境時，誘餌正是甩開追兵的絕佳手段。啟動期間，被 擊中 會 觸發 在你附近創造一個 幽影 。
  替死鬼
  幽影
@@ -396,7 +406,7 @@ SupportGemIngenuityTwo ">
  Version history /1 
  Version Changes 
  1.0.0 - Cooldown Recovery II :Now grants Supported Skills have 40% Increased Cooldown Recovery rate (previously 30%).
- Supported Gem /162 
+ Supported Gem /163 
  Infernal Cry Perform a Warcry , Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge .
  Infernal Cry
  Combust
@@ -425,7 +435,7 @@ SupportGemIngenuityTwo ">
  Wind Dancer
  Gale Force
  Voltaic Mark Mark a target, making them more susceptible to being Electrocuted . When the Marked target is Electrocuted , the Mark Activates , granting a Buff which gives extra Lightning damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff .
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Projected Mirage While active, dodge rolling will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.
  Projected Mirage
  Projected Mirage
@@ -506,6 +516,9 @@ SupportGemIngenuityTwo ">
  Oil Grenade Fire a bouncing Grenade that bursts in a spray of Oil when the fuse expires or when it impacts an Enemy, dealing minimal damage but covering the ground and nearby enemies in Oil . Oil created this way can be Ignited by Detonator Skills or Ignited Ground .
  Voltaic Grenade Fire a bouncing Grenade that discharges an Electrocuting Lightning blast when its fuse expires, causing all Lightning Hits against enemies to contribute to Electrocution buildup for a duration.
  Tempest Bell Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo , use this skill to cause the Bell on your staff to grow to massive size as you drop it on the ground. The Bell damages enemies on impact and can be Hit by your skills, creating a damaging shockwave. Elemental Ailments applied to the Bell cause its shockwaves to deal extra damage of the corresponding type, and Hits which would have caused Knockback increase the area of effect of the shockwaves.
+ Stormhunt Channel to charge yourself with Lightning and release to leap forward. Releasing with Perfect Timing Triggers Stormshroud where you land which creates a Storm that deals damage in an area for a duration. While in the Storm you and Allies cause more Electrocute buildup and a portion of Physical Hit damage is taken as Lightning damage. Failing to Perfectly Time this skill causes it to go on cooldown.
+ Stormhunt
+ Stormshroud
  Arcane Parry While active, imbues your Parry with Arcane Force over time. When fully imbued, your next successful Parry will Trigger Arcane Wave, applying the Parried Debuff to all enemies Hit and enhancing your weapons with Mana Leech for a short duration.
  Arcane Parry
  Arcane Wave
@@ -543,6 +556,5 @@ SupportGemIngenuityTwo ">
  Beetle Swarm Harness Kelari's power to passively summon Beetle Minions to your aid and Consume Corpses in your Presence to cause even more to burst forth. The Beetles rush towards enemies and explode, Breaking their Armour .
  Align Fate While active, visages of yourself from alternate timelines will occasionally appear and cast one of your Spells from your first valid Weapon Set . Until the next visage appears, your next cast of the same Spell aligns your fate, Empowering that Spell . Visages can only cast damaging, non- Channelling , non- Buff Spells you could cast that have no cooldown.
  Idle Hands While active, your hands take on a mind of their own, periodically creating Puppets of yourself to cast one of your Spells from your first valid Weapon Set . For each different Spell your Puppets cast, you gain increased Skill Speed . Puppets can only cast damaging, non- Channelling , non- Buff Spells you could cast that have no cooldown.
- Moment of Vulnerability Send out a temporal Nova to take advantage of enemies' moment of vulnerability. Hitting enemies that are Primed for Stun , Electrocution , or Freeze causes a visage of them to appear, lasting as long as the original target would have been affected by the form of Immobilisation used to create the visage. A portion of the damage dealt to visages is also dealt to the original.
- Temporal Rift While active, passively leaves afterimages of your recent past. Cast the Spell to return to the oldest afterimage, teleporting to that location and resetting your Life, Mana and Energy Shield to the values they had at the time. Removes any upcoming damage delayed by
+ Moment of Vulnerability Send out a temporal Nova to take advantage of enemies' moment of vulnerability. Hitting enemies that are Primed for Stun , Electrocution , or Freeze causes a visage of them to appear, lasting as lo
 ```

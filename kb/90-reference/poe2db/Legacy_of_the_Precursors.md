@@ -1,45 +1,10 @@
 # 先行者之遺 / Legacy of the Precursors
 
-> 來源 https://poe2db.tw/tw/Legacy_of_the_Precursors · 擷取 2026-12-23T20:33:23.627Z
+> 來源 https://poe2db.tw/tw/Legacy_of_the_Precursors · 擷取 2026-12-24T04:05:29.897Z
 
 ## 繁中內容
 
 ```text
-先行者之遺 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  EndgameQuestInvestigateTower "> 
  先行者之遺 
  主線
@@ -522,41 +487,6 @@ Area: 高地神塔庇護所
 ## English
 
 ```text
-Legacy of the Precursors - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  EndgameQuestInvestigateTower "> 
  Legacy of the Precursors 
  Normal
@@ -635,5 +565,5 @@ Area: The Ziggurat Refuge NPC: Doryani The Citadel: Find your way over there as 
  Doryani Tablets: Hmm... this tablet you have found, I believe it is capable of altering energies in the area at the waystone's destination. Place a waystone along with a tablet into the machine. Activate it and travel there... let us see what comes of it. 
  Doryani A Word of Warning: I should warn you... in my search for ways to stop the Cataclysm, I entreated the ultimate wisdom in this world, and I paid a terrible price. That price is out there, still—and he is even more cunning and dangerous than I am, for he does not have my purity of purpose. When you meet him, destroy him utterly, and do not trouble yourself with your usual moral quandaries. 
  Doryani The Weapon: On its own, my piece of the Precursor Weapon can only neutralise {passive} Corruption. That is why you must destroy the {active} source in each deadly region first. This will be a long and grueling task, one that may take the rest of our lives... however long that may be. 
- Doryani The Weapon: I have invested considerable resources and many years of effort in the search, but my knowledge of the Precursors still remains 
+ Doryani The Weapon: I have invested considerable resources and many years of effort in the search, but my knowledge of the Precursors still remains scarce. They are as ancient to us as we are to you. On such time scales, geological events tend to obscure remnants of civilisation. There is evidence of great fires. Eruptions. Impacts from the sky. All I know is that they, too, delved into the secrets of this world. Corruption was just one of many forms of energy that they mastered. I have come across simple pictographs in their ruins, intended as a contingency, should others come without knowledge of their language. Most pictographs
 ```

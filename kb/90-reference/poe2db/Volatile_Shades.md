@@ -1,6 +1,6 @@
 # 幽影爆炸 / Volatile Shades
 
-> 來源 https://poe2db.tw/tw/Volatile_Shades · 擷取 2026-12-23T17:01:41.898Z
+> 來源 https://poe2db.tw/tw/Volatile_Shades · 擷取 2026-12-24T04:09:13.725Z
 
 **說明:** 輔助會創造幽影的技能，使這些幽影在死亡時觸發一陣爆炸。
 
@@ -102,6 +102,9 @@ SupportGemVolatileShades ">
  虛空幻象
  暗影幻象 啟動期間，每當你翻滾閃避時便會創造一個短暫存在的 幽影 。以此方式創造的 幽影 擁有 1 點生命，若被敵人 擊中 摧毀則會 觸發 一次爆炸。若你在 衝刺 期間被 擊中 ，也會 觸發 相同的爆炸。
  暗影幻象
+ 創造幽影
+ 幽影爆炸
+ 幽影爆炸
  暗影斗篷 將自己籠罩在陰影中，朝目標方向衝刺並進入 潛行 ，同時在你原先的位置創造一道 幽影 。 幽影 附近的目標會受到微量傷害並被 致盲 ，且 傳奇 怪物會受到更大範圍的 致盲 。此技能可在使用其他技能時使用以中斷它們。
  嗜血潛獵 鎖定你的獵物並逼近取其性命，進入 潛行 狀態並創造一個 幽影 。系統會隨機選擇附近一名敵人作為你的獵物，而附近所有其他敵人則會受到死神之觸影響，縮短其偵測範圍。擊殺你的獵物會治療你，並 觸發 一把浸血匕首在受死神之觸影響的敵人之間 連鎖 彈射。此技能可在使用其他技能期間施放以中斷當前技能。
  嗜血潛獵
@@ -116,7 +119,7 @@ SupportGemVolatileShades ">
  夢魘 透過創造 幽影 來累積 榮耀 。當你的 榮耀 達到上限時，喚起不可言說的力量來創造一個新的 幽影 ，隨後將你所有的 幽影 轉化為無敵的夢魘生物。這些魔化幽影會自行採取行動且不再複製你的技能或造成你的傷害，但能自由移動並發動 攻擊 ，直到賦予它們活力的能量耗盡為止。
  夢魘
  幽影鞭笞
- 複影瞬身 準備誘使敵人發動攻擊並藉此佔據優勢。下一次當附近的敵人即將 擊中 你時，將該敵人及周圍的其他敵人[EngulfInDarkness|吞沒於黑暗]，並在 潛行 狀態下傳送至其身後，同時在原位留下一具 幽影 代為承受該次 擊中 並發動反擊。以此方式迴避傷害會使你累積 沉重暈眩 值；若該次 擊中 使你遭受 沉重暈眩 ，則此技能的其他效果皆不會發生。
+ 複影瞬身 準備誘使敵人發動攻擊並藉此佔據優勢。下一次當附近的敵人即將 擊中 你時，使該敵人及周圍的所有敵人 沒於影中 ，並在 潛行 狀態下傳送至其身後，同時在原位留下一具 幽影 代為承受該次 擊中 並發動反擊。以此方式迴避傷害會使你累積 沉重暈眩 累積值；若該次 擊中 使你遭受 沉重暈眩 ，則此技能的其他效果皆不會發生。
  複影瞬身
  黑暗抓握
  終章謝幕 當你的 印記 啟動時 觸發 ，產生一陣煙霧爆發，使附近的觀眾陷入 致盲 、賦予你 潛行 ，並在你原本站立的位置留下一道 幽影 。
@@ -233,8 +236,11 @@ SupportGemVolatileShades ">
  Shade Dash
  Void Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit .
  Void Illusion
- Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The same explosion is also Triggered if you are Hit while Sprinting .
+ Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The similar explosion is also Triggered if you are Hit while Sprinting .
  Shadow Illusion
+ Create Shade
+ Shade Explosion
+ Sprint Explosion
  Shroud Cloak yourself in shadow, dash in the target direction and enter Stealth , creating a Shade at your previous location. Targets near the Shade take minor damage and are Blinded , and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.
  Bloodstalker Single out your prey and close in for the kill, entering Stealth and creating a Shade . A random nearby enemy is chosen as your Prey, and all other nearby enemies are Deathtouched, reducing their detection range. Killing your Prey heals you and Triggers a bloodsoaked dagger that Chains between Deathtouched enemies. This Skill can be used while using other Skills to interrupt them.
  Bloodstalker

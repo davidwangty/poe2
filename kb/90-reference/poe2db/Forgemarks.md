@@ -1,6 +1,6 @@
 # 熔爐標記 / Forgemarks
 
-> 來源 https://poe2db.tw/tw/Forgemarks · 擷取 2026-12-23T20:32:34.825Z
+> 來源 https://poe2db.tw/tw/Forgemarks · 擷取 2026-12-24T04:04:28.932Z
 
 **說明:** 熔爐標記是尚未完成的詞綴，可以在重鑄台重新鍛造該物品來揭露，從該物品通常可能出現的詞綴池中轉化為破裂詞綴。
 
@@ -21,41 +21,6 @@ Perfect Forgemarks transform into Fractured Modifiers with a Minimum Modifier Le
 ## 繁中內容
 
 ```text
-熔爐標記 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Forgemark Ref /12 
  熔爐標記 
 熔爐標記是尚未完成的詞綴，可以在重鑄台重新鍛造該物品來揭露，從該物品通常可能出現的詞綴池中轉化為 破裂詞綴 。
@@ -120,41 +85,6 @@ Perfect Forgemarks transform into Fractured Modifiers with a Minimum Modifier Le
 ## English
 
 ```text
-Forgemarks - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Forgemark Ref /12 
  Forgemarks 
 Forgemarks are unfinished modifiers which can be revealed by Reforging the item in the Reforging Bench, transforming them into new Fractured Modifiers from the pool of Modifiers that could normally appear on the item. 

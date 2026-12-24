@@ -1,6 +1,6 @@
 # 磨難之軛 血石項鍊 / Yoke of Suffering Bloodstone Amulet
 
-> 來源 https://poe2db.tw/tw/Yoke_of_Suffering · 擷取 2026-12-21T17:18:23.278Z
+> 來源 https://poe2db.tw/tw/Yoke_of_Suffering · 擷取 2026-12-24T04:09:37.143Z
 
 **說明:** +(10—15)%全元素抗性
 增加(15—30)%元素傷害
@@ -15,41 +15,6 @@ Enemies take (15—20)% increased Damage for each Elemental Ailment type amongyo
 ## 繁中內容
 
 ```text
-磨難之軛 血石項鍊 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 磨難之軛
  磨難之軛 
  血石項鍊 
@@ -80,8 +45,8 @@ Enemies take (15—20)% increased Damage for each Elemental Ailment type amongyo
  1 1 1 增加 (10 — 15) %找到的 物品稀有度 
  物品等級 Global Weight 1 增加 (10 — 15) %找到的 物品稀有度 1 
  Close 
- 1 1 1 寶石 全部技能寶石等級 +1 
- 物品等級 Global Weight 1 全部技能寶石等級 +1 寶石 1 
+ 1 1 1 寶石 全部技能等級 +1 
+ 物品等級 Global Weight 1 全部技能等級 +1 寶石 1 
  Close 
  1 1 1 能力 +(10 — 15) 點 力量 
  物品等級 Global Weight 1 +(10 — 15) 點 力量 能力 1 
@@ -149,41 +114,6 @@ Enemies take (15—20)% increased Damage for each Elemental Ailment type amongyo
 ## English
 
 ```text
-Yoke of Suffering Bloodstone Amulet - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Yoke of Suffering
  Yoke of Suffering 
  Bloodstone Amulet 

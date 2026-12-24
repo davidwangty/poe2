@@ -1,6 +1,6 @@
 # 分解 / Decompose
 
-> 來源 https://poe2db.tw/tw/Decompose · 擷取 2026-12-21T01:09:51.917Z
+> 來源 https://poe2db.tw/tw/Decompose · 擷取 2026-12-24T04:03:38.045Z
 
 **說明:** 消耗一具屍體以創造出一片可燃毒霧，對其中的敵人施加壞死劇毒。引爆技能會引爆毒霧，造成猛烈的火焰爆炸。
 
@@ -51,7 +51,7 @@ SkillGemCorpseCloud ">
  Show hidden stats 
  Recommended Support Gems /5 
  階級 寶石 
- 1 凋零之觸 , 延長持續時間 I , 衰敗 
+ 1 凋零之觸 , 延長持續時間 I , 腐蝕 
  2 爆裂瘟疫 , 懸賞 , 持續地面 I , 進逼地面 
  3 延長持續時間 II 
  4 致命毒藥 II 
@@ -124,7 +124,7 @@ SkillGemCorpseCloud ">
  0.2.0 現在由傳奇鞋子屍骨之靴提供的「分解」技能會讓毒雲視為對敵人造成最多等於屍體最大生命的 10-19.5% 混沌傷害來套用中毒（先前為 30-39.5%）。
  現在「毒氣箭矢」、「毒氣擲彈」和「分解」具有 6 個劇毒雲霧上限。
  現在「毒氣箭矢」、「毒氣擲彈」和「分解」產生的毒霧，每秒獲得 +20% 半徑，最多 +80%（先前為 +50%，最多 +200%）。
- Supported By /207 
+ Supported By /208 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  分解 
@@ -332,8 +332,8 @@ SkillGemCorpseCloud ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  分解 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  分解 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -439,6 +439,9 @@ SkillGemCorpseCloud ">
  毒蛇之霧 階級: 3 (物品等級 33)
  輔助會創造 毒霧 的技能，使氣雲中佈滿毒蛇，週期性地撕咬敵人並對其造成傷害與 緩速 。
  分解 
+ 毒性殘留 階級: 3 (物品等級 33)
+ 輔助能產生 毒 霧的技能，使其為你或你的 友方 所發射且穿過毒霧的 投射物 附上一層 中毒 塗層。帶有塗層的 投射物 在 擊中 時會造成 中毒 。
+ 分解 
  冰冷同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 冰冷 傷害，但造成更少 火焰 和 閃電 傷害。
  分解 
@@ -451,7 +454,7 @@ SkillGemCorpseCloud ">
  超暴擊 階級: 3 (物品等級 33)
  輔助任何會 擊中 敵人的技能，使其 暴擊 造成更多傷害，但降低 暴擊 率。
  分解 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  分解 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -725,13 +728,13 @@ SkillGemCorpseCloud ">
  Show hidden stats 
  Recommended Support Gems /5 
  階級 寶石 
- 1 凋零之觸 , 延長持續時間 I , 衰敗 
+ 1 凋零之觸 , 延長持續時間 I , 腐蝕 
  2 爆裂瘟疫 , 懸賞 , 持續地面 I , 進逼地面 
  3 延長持續時間 II , 毒蛇之霧 
  4 致命毒藥 II 
  5 混沌專精 , 持續地面 II 
- 來自 /1
- 屍骨之靴 
+ 來自 /7
+ 屍骨之靴 · Boots_str 鮮血標記 · Boots_dex 鮮血標記 · Boots_int 鮮血標記 · Boots_str_dex 鮮血標記 · Boots_str_int 鮮血標記 · Boots_dex_int 鮮血標記 
  Level Effect /40 
  等級 Requires 等級 造成 9 至 14 火焰 傷害 
  1 0 9, 14 
@@ -777,15 +780,7 @@ SkillGemCorpseCloud ">
  關鍵字
  Chaos damage , 中毒 , 消耗 , 獲得相當 , 生命 , 引爆器 
  Id
- CorpsewadeCorpseCloud
- BaseType 
- 分解
- Class 
- 技能寶石 
- TargetTypes
- 屍體
- Type
- 法術, Hit, 範圍, 圖騰技能, 範圍法術, 混沌, UsableWhileMoving, 持續時間, CreatesGroundEffect, Limit, TargetsDestructibleCorpses, 火焰, 可觸發, 被觸發, Inbuilt
+ Co
 ```
 
 ## English
@@ -904,7 +899,7 @@ SkillGemCorpseCloud ">
  0.2.0 - Decompose, the Skill granted by the Corpsewade Unique Boots, now causes the Poison Cloud to poison enemies as though dealing Chaos damage equal up to 10-19.5% of Corpse's Maximum Life at Gem levels 1-20 (previously 30-39.5%).
  - Gas Arrow, Gas Grenades and Decompose now have a limit of 6 Poison Clouds.
  - The Poison Cloud on Gas Arrow, Gas Grenade and Decompose now gain 20% more Radius per second, up to a maximum of 80% (all previously 50%, up to a maximum of 200%).
- Supported By /207 
+ Supported By /208 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Decompose 

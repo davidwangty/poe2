@@ -1,6 +1,6 @@
 # 信仰棱鏡 鑽石 / Prism of Belief Diamond
 
-> 來源 https://poe2db.tw/tw/Prism_of_Belief · 擷取 2026-12-20T01:35:24.104Z
+> 來源 https://poe2db.tw/tw/Prism_of_Belief · 擷取 2026-12-24T04:06:19.959Z
 
 **說明:** 全部技能+(1—3)等級
 

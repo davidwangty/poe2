@@ -1,6 +1,6 @@
 # 衝刺突擊 / Running Assault
 
-> 來源 https://poe2db.tw/tw/Running_Assault · 擷取 2026-12-21T01:09:43.278Z
+> 來源 https://poe2db.tw/tw/Running_Assault · 擷取 2026-12-24T04:06:59.994Z
 
 **說明:** 衝刺時無法被沉重暈眩
 在移動時使用技能有 40% 更少移動速度懲罰
@@ -11,41 +11,6 @@
 ## 繁中內容
 
 ```text
-衝刺突擊 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  衝刺突擊 
  昇華: 追獵者 
  角色: 遊俠 
@@ -61,8 +26,9 @@
  61991
  Tags
  isNotable: true isUsed: true 
- Version history /4 
+ Version history /5 
  版本 Changes 
+ 1.0.1 * 「 衝刺突擊 」：現在賦予減少 15–20% 移動時的移動速度懲罰（原為 10 至 15%）。
  1.0.0 - 昇華天賦「 衝刺突擊 」現在賦予「移動時使用技能的移動速度懲罰擁有 40% 更少」（原為 30%）。
  0.5.0 * 「 衝刺突擊 」昇華天賦現在賦予在移動時使用技能有 30% 更少移動速度懲罰（原為50%）。
  0.4.0 - 「衝刺突擊」昇華天賦現在同時使你衝刺時無法被沉重暈眩。
@@ -89,41 +55,6 @@
 ## English
 
 ```text
-Running Assault - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Running Assault 
  Ascendancy: Pathfinder 
  Character: Ranger 
@@ -138,8 +69,9 @@ Running Assault - PoE2DB, Path of Exile Wiki us
  61991
  Tags
  isNotable: true isUsed: true 
- Version history /4 
+ Version history /5 
  Version Changes 
+ 1.0.1 * Running Assault now grants 15-20% reduced Movement Speed Penalty while Moving (from 10 to 15%).
  1.0.0 - The Running Assault Ascendancy Passive Skill now grants 40% less Movement Speed Penalty from using Skills while moving (previously 30%).
  0.5.0 * The Running Assault Notable Passive Skill now grants 30% less Movement Speed Penalty from using Skills while moving (previously 50%).
  0.4.0 - Running Assault now also grants Cannot be Heavy Stunned while Sprinting.

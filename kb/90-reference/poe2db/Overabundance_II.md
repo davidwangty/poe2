@@ -1,6 +1,6 @@
 # 過剩 II / Overabundance II
 
-> 來源 https://poe2db.tw/tw/Overabundance_II · 擷取 2026-12-23T17:01:48.045Z
+> 來源 https://poe2db.tw/tw/Overabundance_II · 擷取 2026-12-24T04:05:57.931Z
 
 **說明:** 輔助那些同時只能擁有有限數量效果的技能，增加該上限，但會縮短效果持續時間。僅適用於使用「上限」一詞的限制。
 
@@ -47,7 +47,7 @@ SupportGemOverabundanceTwo ">
  Version history /1 
  版本 Changes 
  0.5.0 * 「 過剩 III 」：現在已正確於敘述中說明該寶石無法輔助持續性技能。此為文字說明的修正。
- Supported Gem /100 
+ Supported Gem /101 
  震波圖騰 召出一個 圖騰 重擊 附近地面，對附近敵人造成多次傷害。 碎裂地面 被此 重擊 擊中時會噴發，對身處其中的敵人造成傷害。 圖騰 無法製造 碎裂地面 。此技能可以在 變形 期間使用。
  震波圖騰
  震波重擊
@@ -66,8 +66,8 @@ SupportGemOverabundanceTwo ">
  藤蔓箭矢 朝空中發射一支箭矢，在短時間後落地，對敵人造成傷害，並在著地點生長出一株植物。該植物會生長出藤蔓並纏繞附近的敵人， 緩速 其移動速度並造成 混沌 持續傷害。植物可以被施加 中毒 ，使其造成更多傷害。
  爆炸長矛 投出一把彈頭 長矛 ，穿透敵人並刺入其落地的地形。 長矛 會在 引爆時間 結束或被 引爆 時爆炸。擁有 狂怒球 時會將其消耗以立即產生爆炸，在 X 型範圍內造成更多傷害，並製造 點燃地面 。
  電流印記 對一個目標施加 印記 ，使其更容易被 觸電 。當帶有印記的目標 觸電 時，印記會 啟動 ，賦予一個給予額外 閃電傷害 的 增益效果 並 消耗 該 印記 。當你持有該 增益效果 時， 標記 其他敵人會移除 增益效果 。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
  鮮血獵犬印記 對一個目標施加 印記 ，使他們 失血 ，並累積 沉重暈眩 。若目標在有 印記 時被 沉重暈眩 、或是承受足量 失血 並遭到擊殺時印記會 啟動 ， 消耗 自身以釋放一次鮮血爆炸。帶有 印記 的目標承受 失血 時， 印記 持續時間不會倒數。
  鮮血獵犬印記
@@ -87,7 +87,7 @@ SupportGemOverabundanceTwo ">
  日耀球 創造出一顆週期性地釋放火熱脈衝的火熱 球體 。非常靠近 球體 的敵人也會被 點燃 。烈焰爆破可鎖定日耀球，以球體做為中心，而非你的位置。
  寒澈噴泉 在地面噴發一道水柱噴泉，快速擊中敵人並造成冰凍的 冰冷 傷害。
  分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  瀆神祭祀 以粗陋符文標記一具 屍體 ，對周圍敵人造成 混沌 持續傷害。祭祀結束後會消耗該 屍體 ，而你會獲得一個 暴擊球 。
  靈魂獻祭 用骨刺穿透一具骷髏，在骨刺持續期間賦予你強力的 法術 傷害 增益效果 。無法影響你的 召喚物 。骨刺本身也被視為 召喚物 。如果它死亡，效果就會立即結束。
  黑暗雕像 召出一個 圖騰 ，對帶有 混沌 持續傷害 減益效果 的敵人進行猛烈攻擊。
@@ -101,7 +101,7 @@ SupportGemOverabundanceTwo ">
  貪婪蟲群 啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的 召喚物 ，會 攻擊 敵人，使其 中毒 並 破壞 其 護甲 。
  冰風暴 呼喚無數寒冰彈如冰雹一般灑落在目標區域。前方敵人身上的 冰緩 和 冰凍 會被 消耗 ，透過製造強化冰彈為冰風暴提供燃料。
  鏡面折射 反射鏡面會在你的 存在 中週期性的出現。以 法術 投射物 擊中 鏡面時會使其碎裂，在被摧毀的鏡面處以新星狀環繞複製該投射物。被複製的 投射物 可以再透過碰撞其他鏡面被複製。
- 索拉萊之魂 啟動期間，由你自身使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
+ 索拉萊之魂 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
  索拉萊之魂
  靈魂之火
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
@@ -124,6 +124,9 @@ SupportGemOverabundanceTwo ">
  毒氣擲彈 發射一顆會在引信燃燒完畢時爆發 毒性 氣體的彈跳 擲彈 ，對敵人造成傷害並留下不斷擴大的毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會使毒霧引發猛烈的火焰爆炸。
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
  寒冰軌跡 向後方跳躍並以你的長杖擊碎地面以呼喚 冰晶 ，在周圍創造出可由你和敵人傷害的 冰緩地面 。 冰晶 遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
+ 風暴狩獵
+ 風暴籠罩
  潛影突襲 快速進行三次 打擊 ，其 最終打擊 會創造一個衝刺過敵人的 幽影 ，並使任意其他你的 幽影 傳送至目標處並重複該衝刺。處於 伏擊 狀態時，會衝刺至目標並立即施展 最終打擊 。
  潛影突襲
  幽影衝刺
@@ -139,6 +142,9 @@ SupportGemOverabundanceTwo ">
  虛空幻象
  暗影幻象 啟動期間，每當你翻滾閃避時便會創造一個短暫存在的 幽影 。以此方式創造的 幽影 擁有 1 點生命，若被敵人 擊中 摧毀則會 觸發 一次爆炸。若你在 衝刺 期間被 擊中 ，也會 觸發 相同的爆炸。
  暗影幻象
+ 創造幽影
+ 幽影爆炸
+ 幽影爆炸
  纏繞 施放根鬚向前匍匐前進，對路徑上的敵人造成傷害。根鬚仍存在時，會迸發出藤蔓纏繞住敵人，對其造成傷害和 緩速 。
  藤蔓痛打 促使巨大的藤蔓生長，隨機出現在目標區域內。藤蔓會在猛砸地面後收回，並在可能的情況下攻擊附近的敵人。
  迫擊砲 召喚一個使用插槽中 擲彈 技能的巨砲 砲塔 圖騰 ，其 冷卻時間恢復率 大幅增加。
@@ -169,7 +175,7 @@ SupportGemOverabundanceTwo ">
  火焰陷阱 投擲一個 陷阱 ，當 觸發 時會造成 火焰 傷害，且特別擅長對目標施加 點燃 。
  火焰陷阱
  火焰陷阱
- 震盪陷阱 投擲一個 觸發 時會釋放一道強力的衝擊波的 陷阱 ，造成顯著的 重擊眩暈 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放一道將 點燃 擴散 為 點燃地面 的扇形餘燼；並使範圍內的毒霧擴張。
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
  震盪陷阱
  震盪陷阱
  急凍陷阱 投擲一個 陷阱 ，在 觸發 時釋放一道冰寒衝擊波，緊接著引發一連串小型爆炸，具有極高機率 冰凍 目標。從目標身上 抽取穿刺 會 觸發 寒冰碎片 。
@@ -199,7 +205,7 @@ SupportGemOverabundanceTwo ">
  夢魘 透過創造 幽影 來累積 榮耀 。當你的 榮耀 達到上限時，喚起不可言說的力量來創造一個新的 幽影 ，隨後將你所有的 幽影 轉化為無敵的夢魘生物。這些魔化幽影會自行採取行動且不再複製你的技能或造成你的傷害，但能自由移動並發動 攻擊 ，直到賦予它們活力的能量耗盡為止。
  夢魘
  幽影鞭笞
- 複影瞬身 準備誘使敵人發動攻擊並藉此佔據優勢。下一次當附近的敵人即將 擊中 你時，將該敵人及周圍的其他敵人[EngulfInDarkness|吞沒於黑暗]，並在 潛行 狀態下傳送至其身後，同時在原位留下一具 幽影 代為承受該次 擊中 並發動反擊。以此方式迴避傷害會使你累積 沉重暈眩 值；若該次 擊中 使你遭受 沉重暈眩 ，則此技能的其他效果皆不會發生。
+ 複影瞬身 準備誘使敵人發動攻擊並藉此佔據優勢。下一次當附近的敵人即將 擊中 你時，使該敵人及周圍的所有敵人 沒於影中 ，並在 潛行 狀態下傳送至其身後，同時在原位留下一具 幽影 代為承受該次 擊中 並發動反擊。以此方式迴避傷害會使你累積 沉重暈眩 累積值；若該次 擊中 使你遭受 沉重暈眩 ，則此技能的其他效果皆不會發生。
  複影瞬身
  黑暗抓握
  終章謝幕 當你的 印記 啟動時 觸發 ，產生一陣煙霧爆發，使附近的觀眾陷入 致盲 、賦予你 潛行 ，並在你原本站立的位置留下一道 幽影 。
@@ -265,7 +271,7 @@ SupportGemOverabundanceTwo ">
  Version history /1 
  Version Changes 
  0.5.0 * Overabundance III : Now properly describes that it cannot support Persistent Skills.
- Supported Gem /100 
+ Supported Gem /101 
  Shockwave Totem Raise a Totem that Slams the ground around it, repeatedly damaging nearby enemies. Jagged Ground erupts when hit by this Slam , damaging enemies standing on it. The Totem cannot create Jagged Ground . This Skill can be used while Shapeshifted .
  Shockwave Totem
  Shockwave Slam
@@ -284,8 +290,8 @@ SupportGemOverabundanceTwo ">
  Vine Arrow Fire an arrow into the air that lands after a short delay, damaging enemies and causing a plant to spring up at the impact location. The plant sprouts vines that latch onto nearby enemies, Slowing their movement speed and dealing Chaos damage over time. The plant can be Poisoned , causing it to deal more damage.
  Explosive Spear Hurl a single payload Spear that pierces through enemies and lodges in terrain where it lands. The Spear will explode at the end of its Detonation Time or if Detonated . Consumes a Frenzy Charge if you have one to explode immediately, dealing more damage in a cross-shaped area and creating Ignited Ground .
  Voltaic Mark Mark a target, making them more susceptible to being Electrocuted . When the Marked target is Electrocuted , the Mark Activates , granting a Buff which gives extra Lightning damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff .
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
  Bloodhound's Mark Mark a target, making them suffer Heavy Stun build up from Blood Loss . The Mark will Activate , Consuming itself to Trigger Blood Explosion, when they are Heavy Stunned , or when they are killed if they suffered enough Blood Loss . The Mark 's duration does not expire while the Marked target is suffering Blood Loss .
  Bloodhound's Mark
@@ -344,6 +350,9 @@ The bone spike is itself a Minion . If it dies, the effect ends immediately.
  Gas Grenade Fire a bouncing Grenade that causes a burst of Poison gas when its fuse expires, damaging enemies and leaving behind a growing gas cloud that inflicts Necrotic Poison on enemies within it. Detonator skills will cause the cloud to explode in a fiery blast.
  Tempest Bell Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo , use this skill to cause the Bell on your staff to grow to massive size as you drop it on the ground. The Bell damages enemies on impact and can be Hit by your skills, creating a damaging shockwave. Elemental Ailments applied to the Bell cause its shockwaves to deal extra damage of the corresponding type, and Hits which would have caused Knockback increase the area of effect of the shockwaves.
  Frozen Locus Leap backward and crack the ground with your staff to call forth an Ice Crystal which can be damaged by you and enemies. If the Crystal is destroyed it causes an icy explosion. This skill can be used while using other skills.
+ Stormhunt Channel to charge yourself with Lightning and release to leap forward. Releasing with Perfect Timing Triggers Stormshroud where you land which creates a Storm that deals damage in an area for a duration. While in the Storm you and Allies cause more Electrocute buildup and a portion of Physical Hit damage is taken as Lightning damage. Failing to Perfectly Time this skill causes it to go on cooldown.
+ Stormhunt
+ Stormshroud
  Shadow Assault Strike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing , dash to the target and immediately perform the Final Strike .
  Shadow Assault
  Shade Dash
@@ -357,21 +366,17 @@ The bone spike is itself a Minion . If it dies, the effect ends immediately.
  Hollow Focus While active, ethereal bells periodically appear near you. Your Hits immediately destroy the bells, creating a shockwave that damages nearby enemies and causes a Heavy Stun on enemies that are Primed for Stun . The bells are themselves always Primed for Stun , they can be Culled , and Hits against them are always Critical Hits .
  Void Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit .
  Void Illusion
- Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The same explosion is also Triggered if you are Hit while Sprinting .
+ Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The similar explosion is also Triggered if you are Hit while Sprinting .
  Shadow Illusion
+ Create Shade
+ Shade Explosion
+ Sprint Explosion
  Entangle Conjures a rootbound fissure that crawls forward, damaging enemies in its path. While the fissure persists, vines lash out from it and attach to nearby enemies, damaging and Slowing them.
  Thrashing Vines Spur the growth of huge vines, which emerge randomly within the target area. The vines crash to the ground then retreat, targeting nearby enemies if possible.
  Mortar Cannon Raise a cannon Ballista Totem which uses socketed Grenade Skills, with significantly improved Cooldown Recovery Rate .
- Lightless Stalker Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique , [Triggers] Foul Eye to summon a temporary Minions .
+ Lightless Stalker Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique , Triggers Foul Eye to summon a temporary Minions .
  Briarpatch While active, a portion of the Physical Attack damage you deal is stored. Casting a Spell uses the stored damage to create a patch of Thorny Ground that deals Spell damage to moving enemies.
  Azmerian Swarms While active, summons short-lived Azmerian Swarms when you kill enemies affected by Elemental Ailments or hit Rare or Unique enemies affected by Elemental Ailments . The swarms are untargetable Minions that pursue nearby enemies to Attack them and inflict Faerie Fire on Hit .
  Midnight Zenith While active, Critical Hits with other skills that kill targets, or hit powerful targets cause you to gain Arctic Petals. Once you have enough Arctic Petals they will be Consumed to create Ice Crystals near the most recent target.
- Grim Pillars Spend Runic Ward to cause damaging Ice-Crystal spears to erupt from the ground around you. These spears can be destroyed for an explosion of Cold damage.
- Fragments Of The Past Spend Runic Ward to create a Verisium volcano that deals damage on initial eruption and Triggers Ice Fragments .
- Fragments of the Past
- Ice Fragments
- Fragments Of The Past Spend Runic Ward to create a Verisium volcano that deals damage on initial eruption and Triggers Ice Fragments .
- Fragments of the Past
- Ice Fragments
- Conductive Runes Spend Runic Ward to create a number of Hazardous Runes in a cone 
+ Grim Pillars Spend Runic Ward to cause damaging Ice-Crystal spears to erupt
 ```

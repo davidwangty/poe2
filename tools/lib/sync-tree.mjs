@@ -63,6 +63,8 @@ export async function syncTree() {
   writeJson(path.join(DATA, 'tree', 'arcs.json'), arcs, false);
   // string ids: the in-game Build Planner names passives by these (tools/lib/export-build-planner.mjs)
   writeJson(path.join(DATA, 'tree', 'string-ids.json'), Object.fromEntries(nodes.filter((n) => n.id && (mainSet.has(n.key) || n.ascendancyId)).map((n) => [n.key, n.id])), false);
+  const zh = await (await import('./sync-tree-zh.mjs')).syncTreeZh(tree);
+  console.log(`  -> ${zh.nodes} nodes with Chinese text${zh.missing.length ? `; without a full translation: ${zh.missing.length}\n     ` + zh.missing.slice(0, 40).join('\n     ') : ''}`);
   console.log(`  -> ${classes.length} classes, ${keystones.length} keystones, ${notables.length} notables, ${ascNodes.length} ascendancy nodes, ${mainNodes.length} graph nodes, ${Object.keys(arcs).length} curved arcs`);
   return { classes, keystones, notables, ascNodes };
 }

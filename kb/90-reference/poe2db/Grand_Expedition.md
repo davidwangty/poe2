@@ -1,6 +1,6 @@
 # 大型探險 / Grand Expedition
 
-> 來源 https://poe2db.tw/tw/Grand_Expedition · 擷取 2026-12-23T20:23:58.136Z
+> 來源 https://poe2db.tw/tw/Grand_Expedition · 擷取 2026-12-24T04:04:44.782Z
 
 **說明:** 大型探險為更大版本的探險，包含更多數量的炸藥。這些探險可以出土特殊遺物和寶藏。
 
@@ -17,41 +17,6 @@ These areas have additional modifiers to improve their rewards.
 ## 繁中內容
 
 ```text
-大型探險 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  GrandExpedition Ref /5 
  大型探險 
 大型探險為更大版本的 探險 ，包含更多數量的炸藥。這些探險可以出土特殊 遺物 和寶藏。
@@ -102,41 +67,6 @@ These areas have additional modifiers to improve their rewards.
 ## English
 
 ```text
-Grand Expedition - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  GrandExpedition Ref /5 
  Grand Expedition 
 Grand Expeditions are a larger version of Expeditions with many more explosives. These contain special Remnants and treasures to unearth.

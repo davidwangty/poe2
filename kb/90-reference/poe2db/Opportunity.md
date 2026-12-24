@@ -1,6 +1,6 @@
 # 契機 終極生命藥劑 / Opportunity Ultimate Life Flask
 
-> 來源 https://poe2db.tw/tw/Opportunity · 擷取 2026-12-21T17:17:57.856Z
+> 來源 https://poe2db.tw/tw/Opportunity · 擷取 2026-12-24T04:05:54.226Z
 
 **說明:** 未保留生命已滿時不移除效果
 無法被手動使用
@@ -21,41 +21,6 @@ Skills have (80—120)% longer Perfect Timing window during effect
 ## 繁中內容
 
 ```text
-契機 終極生命藥劑 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 契機
  契機 
  終極生命藥劑 
@@ -132,41 +97,6 @@ Skills have (80—120)% longer Perfect Timing window during effect
 ## English
 
 ```text
-Opportunity Ultimate Life Flask - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Opportunity
  Opportunity 
  Ultimate Life Flask 

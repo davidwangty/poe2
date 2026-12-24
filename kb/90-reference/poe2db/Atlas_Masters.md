@@ -1,6 +1,6 @@
 # 輿圖大師 / Masters of the Atlas
 
-> 來源 https://poe2db.tw/tw/Atlas_Masters · 擷取 2026-12-23T20:32:31.232Z
+> 來源 https://poe2db.tw/tw/Atlas_Masters · 擷取 2026-12-24T04:02:14.272Z
 
 ## 繁中內容
 
@@ -12,8 +12,8 @@
  落入敵手 賈多的諜報技術 T1 
  強大地圖頭目 會掉落一個額外傳奇物品
  突發任務 賈多的諜報技術 T1 
+ 作用於 基礎地圖 的 已汙染 換界石 會改為開啟一個隨機地圖區域
  已污染 的 換界石 開啟地圖時增加 1 個額外變動詞綴
-作用於 基礎地圖 的 已汙染 換界石 會改為開啟一個隨機地圖區域
  未知威脅 賈多的諜報技術 T2 
  完成地圖時有 5 %機率揭露周遭的一張 異常地圖 
  神秘饋贈 賈多的諜報技術 T2 
@@ -62,8 +62,8 @@
  隱藏規律 多里亞尼的科學 T3 
  完成地圖時有 10 %解鎖周遭一張地圖
  截流攔河 多里亞尼的科學 T4 
- 阿茲莫里魂靈 可以 影響 稀有 怪物
  阿茲莫里魂靈 僅會在達到最大強化時 附身 至怪物
+ 阿茲莫里魂靈 可以 影響 稀有 怪物
  map tormented spirits touched rare monster +% power when slain [100] 
  偉大遺跡 多里亞尼的科學 T4 
  地圖頭目 友有 20 %機率會看守一座 先行者改造器 ，可用於更改周遭一片地圖的生物群系
@@ -148,8 +148,8 @@ Atlas Masters /36
  In The Wrong Hands Jado's Spycraft T1 
  Powerful Map Bosses drop an additional unique item
  Unexpected Missions Jado's Spycraft T1 
- Corrupted Waystones open Maps with 1 additional random Modifiers
  Corrupted Waystones open a Random Map Area when used on Basic Maps 
+ Corrupted Waystones open Maps with 1 additional random Modifiers
  Unforeseen Threats Jado's Spycraft T2 
  5 % chance on completing Maps for a nearby Anomaly Map to be revealed
  Mysterious Gifts Jado's Spycraft T2 
@@ -198,8 +198,8 @@ Opening the Strongbox activates the Construct
  Hidden Patterns Doryani's Science T3 
  10 % chance when completing a Map to make nearby Maps accessible
  Dam the River Doryani's Science T4 
- Azmeri Spirits may Influence Rare monsters
  Azmeri Spirits only Possess monsters after reaching maximum empowerment
+ Azmeri Spirits may Influence Rare monsters
  map tormented spirits touched rare monster +% power when slain [100] 
  Remnants of Greatness Doryani's Science T4 
  Map Bosses have 20 % chance to be guarding a Precursor Terraformer which can be used to change the biome of a group of maps nearby

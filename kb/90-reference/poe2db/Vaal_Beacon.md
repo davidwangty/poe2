@@ -1,6 +1,6 @@
 # 瓦爾烽塔 / Vaal Beacon
 
-> 來源 https://poe2db.tw/tw/Vaal_Beacon · 擷取 2026-12-23T20:23:10.133Z
+> 來源 https://poe2db.tw/tw/Vaal_Beacon · 擷取 2026-12-24T04:08:26.454Z
 
 **說明:** 啟動瓦爾烽塔會充能水晶，賦予通往阿茲里神廟的資格。
 
@@ -13,41 +13,6 @@ Within the Vaal Ruins a Vaal architect's console may be activated to allow the m
 ## 繁中內容
 
 ```text
-瓦爾烽塔 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  ContainsIncursion Ref /13 
  瓦爾烽塔 
 啟動瓦爾烽塔會 充能水晶 ，賦予通往阿茲里神廟的資格。
@@ -106,41 +71,6 @@ Within the Vaal Ruins a Vaal architect's console may be activated to allow the m
 ## English
 
 ```text
-Vaal Beacon - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  ContainsIncursion Ref /13 
  Vaal Beacon 
 Activating Vaal Beacons Energises Crystals allowing access to Atziri's Temple.

@@ -1,6 +1,6 @@
 # 毒爆箭矢 / Poisonburst Arrow
 
-> 來源 https://poe2db.tw/tw/Poisonburst_Arrow · 擷取 2026-12-15T13:22:17.245Z
+> 來源 https://poe2db.tw/tw/Poisonburst_Arrow · 擷取 2026-12-24T04:06:09.081Z
 
 **說明:** 發射一支劇毒弩箭，擊中時會產生毒爆，影響區域內的所有敵人。
 
@@ -136,7 +136,7 @@ SkillGemPoisonBurstArrow ">
  1.0.0 - 毒爆箭矢 ：中毒持續時間為 4 秒（原為 3 秒）。
  0.5.0 * 「 毒爆箭矢 」：在所有寶石等級時，中毒持續時間現在固定為 3 秒（原在寶石等級 1–20 時為 3–4.9 秒）。技能品質現在改為賦予造成之中毒具有 0–10% 更多幅度（原為 0–20%）。
  0.3.0 - 毒爆箭矢 ：品質現在提供0–20%更多中毒強度（原為0–20%增加中毒強度）。
- Supported By /268 
+ Supported By /267 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  毒爆箭矢 
@@ -460,8 +460,8 @@ SkillGemPoisonBurstArrow ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  毒爆箭矢 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  毒爆箭矢 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -547,8 +547,6 @@ SkillGemPoisonBurstArrow ">
  輔助所有會創造 投射物 的技能，讓這些 投射物 在擊中地形時，有機會造成 連鎖 。
  毒爆箭矢 
  彈射 III 輔助所有會創造 投射物 的技能，消耗額外的 投射物 ，讓這些 投射物 在擊中地形時造成 連鎖 ，並使其必定 穿透 。
- 毒爆箭矢 
- 狂暴 輔助由自身使用的技能。若有可消耗的狂怒球，在使用被輔助的技能時，會消耗一顆 狂怒球 並大幅提高 技能速度 。被輔助的技能不能產生 狂怒球 。無法輔助本身就已經會消耗 狂怒球 的技能。
  毒爆箭矢 
  齊射 階級: 3 (物品等級 33)
  輔助由自身使用、會發射 投射物 的 攻擊 技能，使其隨時間獲得 封印 。使用時會破除 封印 ，使其發射額外 投射物 。被輔助的技能的 投射物 會朝隨機方向發射。無法輔助需要 連擊 、具有冷卻時間或已會獲得 封印 的技能。
@@ -672,7 +670,7 @@ SkillGemPoisonBurstArrow ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  毒爆箭矢 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  毒爆箭矢 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -762,7 +760,12 @@ SkillGemPoisonBurstArrow ">
  毒爆箭矢 
  切除 輔助所有由自身使用的技能，使造成 暴擊 的機率大幅增加，但是冷卻時間延長。
  毒爆箭矢 
- 咒怨 輔助所有由自身
+ 咒怨 輔助所有由自身使用的技能，使造成 異常狀態 的機率大幅增加，但是冷卻時間延長。
+ 毒爆箭矢 
+ 骨片 階級: 2 (物品等級 16)
+ 毒爆箭矢 
+ 精神錯亂 階級: 4 (物品等級 45)
+ 輔助由自身使用、可造成傷害的技能。被輔助的技能會
 ```
 
 ## English
@@ -894,7 +897,7 @@ SkillGemPoisonBurstArrow ">
  1.0.0 - Poisonburst Arrow :Poison duration is 4 seconds (previously 3).
  0.5.0 * Poisonburst Arrow : Poison duration is now 3 seconds at all Gem levels (previously 3-4.9 seconds at Gem levels 1-20). Quality now grants 0-10% more Magnitude of Poison inflicted (previously 0-20%).
  0.3.0 - Poisonburst Arrow: Quality now provides 0-20% more Magnitude of Poison inflicted (previously 0-20% increased Magnitude of Poison inflicted).
- Supported By /268 
+ Supported By /267 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Poisonburst Arrow 

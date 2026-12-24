@@ -1,6 +1,6 @@
 # 穿透 I / Pierce I
 
-> 來源 https://poe2db.tw/tw/Pierce_I · 擷取 2026-12-15T13:22:50.095Z
+> 來源 https://poe2db.tw/tw/Pierce_I · 擷取 2026-12-24T04:06:05.443Z
 
 **說明:** 輔助投射物技能，使其投射物會穿透一個目標，但穿透後會造成更少傷害。
 
@@ -43,7 +43,7 @@ SupportGemPierce ">
  Version history /1 
  版本 Changes 
  1.0.0 - 火焰穿透 II ：現在無法取得。
- Supported Gem /91 
+ Supported Gem /92 
  熔火爆破 刺穿地上的熔融岩石並投向目標。該 投射物 會在撞擊時爆炸，對敵人造成傷害，對其後方扇形範圍發散出破片。
  先祖戰吼 運用透過 點燃 敵人所獲得的 榮耀 並施展一次 戰吼 ，讓你成為岡姆的化身。在岡姆的化身作用期間，你踏過的地方會 觸發 熔火步伐， 近戰 打擊 和 重擊 會受到 先祖強化 ，且你的 近戰 打擊 會 觸發 火山迸發。
  先祖戰吼
@@ -103,6 +103,7 @@ SupportGemPierce ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  攻城炮台 召喚一個對空中發射箭矢的 砲塔 圖騰 ，箭矢會在落地後不久爆炸。
  攻城炮台
  砲火
@@ -171,7 +172,7 @@ SupportGemPierce ">
  先祖之魂 此技能會於你召喚 圖騰 時[Triggered|觸發]，召喚一個先祖之靈 召喚物 為你作戰。若召喚出召喚物的圖騰死亡，由其觸發的先祖之靈也會死亡。
  黏油轟擊 變形 成 飛龍型態 並對敵人噴吐 油 ，在 投射物 著地的位置造成 油滑地面 。 如果可以，則會消耗一顆 暴擊球 來改為 引導 連續但不會造成的 油滑地面 通電 油 。 投射物 會以一連串的形式發射，使複數 投射物 能 擊中 同一目標。
  黯光懼靈 召喚一個會使被 擊中 的敵人陷入觀察者的凝視的無敵黯光懼靈 召喚物 。擊殺這些敵人，或是在敵人為 稀有 或 傳奇 時 擊中 它們，會[Triggers|觸發]汙穢之眼以召喚暫時的 召喚物 。
- 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在 準備姿態 下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
  午夜飛掠 將你的 盾牌 當作 投射物 擲出，其會於飛行至最大距離時 迴旋 。此技能在 盾牌 飛行途中會被夜殞之擁取代。以夜殞之擁破壞 冰晶 或接住 迴旋 的 盾牌 會無視此技能的冷卻時間。
  維里西姆顯化 啟動時，以 攻擊 擊中 會消耗 符文保護 以召喚一個維里西姆顯化，一個會迅速 攻擊 周遭敵人、無視號令的短暫 暫時召喚物 。敵人不會主動與這些 召喚物 交戰，並可穿越它們。
  往昔碎片 消耗 符文保護 以創造一座維里西姆火山，在初始噴發時造成傷害並 觸發 寒冰碎片 。
@@ -184,6 +185,9 @@ SupportGemPierce ">
  嗜血潛獵 鎖定你的獵物並逼近取其性命，進入 潛行 狀態並創造一個 幽影 。系統會隨機選擇附近一名敵人作為你的獵物，而附近所有其他敵人則會受到死神之觸影響，縮短其偵測範圍。擊殺你的獵物會治療你，並 觸發 一把浸血匕首在受死神之觸影響的敵人之間 連鎖 彈射。此技能可在使用其他技能期間施放以中斷當前技能。
  嗜血潛獵
  死神匕首
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
+ 震盪陷阱
+ 震盪陷阱
  支配 在短暫延遲後 詛咒 區域內的所有目標，並將短時間內被擊殺的任何怪物召喚至你的控制之下。
  支配
  支配召喚物
@@ -193,7 +197,7 @@ SupportGemPierce ">
  集束陷阱 投擲一個在 觸發 時會發射大量小型炸彈 投射物 的 陷阱 。炸彈會在延遲後或被 引爆 時爆炸。陷阱與炸彈在爆炸時皆會以破片 穿刺 敵人。
  集束陷阱
  集束陷阱
- 毒蛇鞭笞 投擲一枚在 潛行 狀態下使用時會 連鎖 並吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會根據毒蛇鞭笞的傷害，將其身上的普通 中毒 替換為 壞死劇毒 。
+ 毒蛇鞭笞 投擲一枚會吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會在目標之間 連鎖 ，並將該目標身上的非 壞死 中毒 擴散 至每個後續被 擊中 的目標。
  飛鏢陷阱 此技能會在你的 危險 被啟動時 觸發 ，並朝十字方向發射可造成 癱瘓 與 中毒 的飛鏢。
  馬雷葛蘿的抽取 引導 馬雷葛蘿之力，伸出手臂將前方目標身上的 穿刺 強行扯出，把碎片吸入手中。釋放技能時會將這些碎片發射出去。
  雷霆震懾 透過施加 感電 來累積 榮耀 。當 榮耀 達到上限時，為你的武器賦予 閃電 增益 ，持續一段時間，在 近戰 擊中 時 觸發 蓄能雷彈，並使 攻擊 附加額外 閃電 傷害。
@@ -251,7 +255,7 @@ SupportGemPierce ">
  Support Gems 
  ItemType
  Metadata/Items/Gems/SupportGemPierce
- Supported Gem /91 
+ Supported Gem /92 
  Molten Blast Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.
  Ancestral Cry Perform a Warcry using Glory gained by Igniting enemies to turn you into an embodiment of Kaom. While embodying Kaom, you Trigger Volcanic Steps while travelling, Melee Strikes and Slams you use are Ancestrally Boosted , and your Melee Strikes Trigger Volcanic Eruption.
  Ancestral Cry
@@ -311,6 +315,7 @@ SupportGemPierce ">
  Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
  Mist Raven
  Command: {0} 
+ Mirror Breaker
  Siege Ballista Deploy a Ballista Totem that fires bolts skyward, to explode a short time after landing.
  Siege Ballista
  Artillery
@@ -378,7 +383,7 @@ SupportGemPierce ">
  Command: {0} 
  Ancestral Spirits This skill is Triggered each time you summon a Totem , summoning an Ancestral Spirit Minion to fight for you. If the Totem dies then the Ancestral Spirit triggered by it's summoning will die too.
  Oil Barrage Shapeshift into a Wyvern and spit Oil at enemies, creating Oil Ground where the Projectiles land. Consumes Power Charges if possible to instead Channel a sustained barrage of electrified Oil that does not create Oil Ground . Projectiles are fired in sequence, allowing multiple Projectiles to Hit the same target.
- Lightless Stalker Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique , [Triggers] Foul Eye to summon a temporary Minions .
+ Lightless Stalker Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique , Triggers Foul Eye to summon a temporary Minions .
  Charged Slash Slash in front of you, dealing Shocking Hits . If used from Ready Stance , instead perform a spinning slash that creates Chaining Projectiles of electricity. Charges Buried Blades on Hit .
  Soaring Midnight Hurl your Shield as a Projectile which Returns to you at the end of its flight. While the Shield is in flight, this skill is replaced with Embrace the Fall. This skill's cooldown is skipped if you catch the Shield as it Returns , or destroy an Ice Crystal with the Embrace the Fall.
  Verisium Manifestations While active, Hitting with an Attack will spend Runic Ward to summon a Verisium Manifestation, a short-lived Temporary Minion that rapidly Attacks nearby enemies, ignoring commands. Enemies will not directly engage these Minions , and can pass through them.
@@ -388,5 +393,5 @@ SupportGemPierce ">
  Fragments Of The Past Spend Runic Ward to create a Verisium volcano that deals damage on initial eruption and Triggers Ice Fragments .
  Fragments of the Past
  Ice Fragments
- Perfect Squall Channel to charge up your bow before releasing a powerful shot. Releasing with Perfect Timing causes the arrow to transform into a roaring squall Projectile . On impact or reaching the end of its duration the Squall Projectile bursts into a set of smaller erratic squalls. If a smaller squall touches a Whirlwind from your other skills, it Consumes the Whirl
+ Perfect Squall Channel to charge up your bow before releasing a powerful shot. Releasing with Perfect Timing causes the arrow to transform into a roaring squall Projectile . On impact or reaching the end of its duration the Squall Projectile bursts into a set of smaller erratic squalls. If a smaller squall touches a Whirlwind from your other skills, it Cons
 ```

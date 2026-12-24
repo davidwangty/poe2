@@ -1,6 +1,6 @@
 # 毒氣箭矢 / Gas Arrow
 
-> 來源 https://poe2db.tw/tw/Gas_Arrow · 擷取 2026-12-15T13:22:19.651Z
+> 來源 https://poe2db.tw/tw/Gas_Arrow · 擷取 2026-12-24T04:04:41.344Z
 
 **說明:** 向地面發射一支毒性箭矢，創造出一片可燃毒霧，對其中的敵人施加壞死劇毒。被任何引爆技能擊中時都會引爆毒霧，造成猛烈的火焰爆炸。
 
@@ -84,9 +84,9 @@ SkillGemGasArrow ">
  Show hidden stats Open Video 
  Recommended Support Gems /5 
  階級 寶石 
- 1 火焰同調 , 延長持續時間 I , 衰敗 
+ 1 火焰同調 , 延長持續時間 I , 腐蝕 
  2 爆裂瘟疫 , 致命毒藥 I , 持續地面 I , 進逼地面 
- 3 齊射 , 毒蛇之霧 
+ 3 齊射 , 毒蛇之霧 , 毒性殘留 
  4 過剩 II , 致命毒藥 II , 新星迸裂 
  5 混沌專精 , 持續地面 II 
  來自 /1
@@ -484,8 +484,8 @@ SkillGemGasArrow ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  毒氣箭矢 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  毒氣箭矢 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -579,8 +579,6 @@ SkillGemGasArrow ">
  輔助所有會創造 投射物 的技能，讓這些 投射物 在擊中地形時，有機會造成 連鎖 。
  毒氣箭矢 
  彈射 III 輔助所有會創造 投射物 的技能，消耗額外的 投射物 ，讓這些 投射物 在擊中地形時造成 連鎖 ，並使其必定 穿透 。
- 毒氣箭矢 
- 狂暴 輔助由自身使用的技能。若有可消耗的狂怒球，在使用被輔助的技能時，會消耗一顆 狂怒球 並大幅提高 技能速度 。被輔助的技能不能產生 狂怒球 。無法輔助本身就已經會消耗 狂怒球 的技能。
  毒氣箭矢 
  齊射 階級: 3 (物品等級 33)
  輔助由自身使用、會發射 投射物 的 攻擊 技能，使其隨時間獲得 封印 。使用時會破除 封印 ，使其發射額外 投射物 。被輔助的技能的 投射物 會朝隨機方向發射。無法輔助需要 連擊 、具有冷卻時間或已會獲得 封印 的技能。
@@ -692,6 +690,9 @@ SkillGemGasArrow ">
  毒蛇之霧 階級: 3 (物品等級 33)
  輔助會創造 毒霧 的技能，使氣雲中佈滿毒蛇，週期性地撕咬敵人並對其造成傷害與 緩速 。
  毒氣箭矢 
+ 毒性殘留 階級: 3 (物品等級 33)
+ 輔助能產生 毒 霧的技能，使其為你或你的 友方 所發射且穿過毒霧的 投射物 附上一層 中毒 塗層。帶有塗層的 投射物 在 擊中 時會造成 中毒 。
+ 毒氣箭矢 
  冰冷同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 冰冷 傷害，但造成更少 火焰 和 閃電 傷害。
  毒氣箭矢 
@@ -707,7 +708,7 @@ SkillGemGasArrow ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  毒氣箭矢 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  毒氣箭矢 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -741,7 +742,7 @@ SkillGemGasArrow ">
  電擊虹吸 輔助任何會 擊中 的技能，使其擊殺 感電 目標時恢復 能量護盾 。
  毒氣箭矢 
  感電傳導 I 階級: 2 (物品等級 16)
- 輔助任何會 擊中 的技能，使你在 感電 一名目標時，有一定機率同時 感電 附近的
+ 輔助任何會 擊中 的技能，使你在 感電 一名目標時，有一定機率同時 感電 附近的目標。
 ```
 
 ## English
@@ -823,7 +824,7 @@ SkillGemGasArrow ">
  Tier Gems 
  1 Fire Attunement , Prolonged Duration I , Corrosion 
  2 Bursting Plague , Deadly Poison I , Persistent Ground I , Encroaching Ground 
- 3 Salvo , Cloud Of Vipers 
+ 3 Salvo , Cloud Of Vipers , Toxic Residue 
  4 Overabundance II , Deadly Poison II , Burst Nova 
  5 Chaos Mastery , Persistent Ground II 
  From /1
@@ -1118,6 +1119,5 @@ SkillGemGasArrow ">
  Supports Attacks that Hit , increasing the duration of Bleeding they inflict and making targets take increased Physical damage from all sources for as long as that Bleeding lasts.
  Gas Arrow 
  Gouge Tier: 2 (Item Level 16)
- Supports Attacks you use yourself that Hit , causing them to carve Flesh Chunks from targets when inflicting Bleeding .
- Gas 
+ Supports Attacks you use yourself that Hit , causing them to carve Flesh Chunks from targets when inflicting 
 ```

@@ -1,6 +1,6 @@
 # 重新佈署 II / Rearm II
 
-> 來源 https://poe2db.tw/tw/Rearm_II · 擷取 2026-12-15T08:44:46.533Z
+> 來源 https://poe2db.tw/tw/Rearm_II · 擷取 2026-12-24T04:06:38.289Z
 
 **說明:** 輔助會產生危險的技能。被輔助的技能產生的危險有機會在觸發後重新佈署一小段時間。
 
@@ -35,7 +35,7 @@ SupportGemRearmTwo ">
  未切割的輔助寶石（等級 5） 
  Level Effect /1 
  關鍵字
- Hazard , Surpassing Chance 
+ Hazard , 滿溢機率 
  Id
  RearmSupportTwo
  BaseType 
@@ -74,7 +74,7 @@ SupportGemRearmTwo ">
  火焰陷阱 投擲一個 陷阱 ，當 觸發 時會造成 火焰 傷害，且特別擅長對目標施加 點燃 。
  火焰陷阱
  火焰陷阱
- 震盪陷阱 投擲一個 觸發 時會釋放一道強力的衝擊波的 陷阱 ，造成顯著的 重擊眩暈 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放一道將 點燃 擴散 為 點燃地面 的扇形餘燼；並使範圍內的毒霧擴張。
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
  震盪陷阱
  震盪陷阱
  急凍陷阱 投擲一個 陷阱 ，在 觸發 時釋放一道冰寒衝擊波，緊接著引發一連串小型爆炸，具有極高機率 冰凍 目標。從目標身上 抽取穿刺 會 觸發 寒冰碎片 。
@@ -178,7 +178,7 @@ SupportGemRearmTwo ">
  Fire Trap Throw a Trap that deals Fire damage when Triggered and is particularly effective at Igniting targets.
  Fire Trap
  Fire Trap
- Concussive Trap Throw a Trap that emits a forceful blast wave when Triggered , causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release a cone of embers that Spread the Ignite as Ignited Ground , and any gas clouds in the area are expanded.
+ Concussive Trap Throw a Trap that emits a forceful blast wave when Triggered , causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release Projectiles that explode and Spread the Ignite as Ignited Ground on impact, and any gas clouds in the area are expanded.
  Concussive Trap
  Concussive Trap
  Freezing Trap Throw a Trap that emits an icy burst followed by a series of smaller explosions when Triggered , with very high potential to Freeze targets. Extracting Impale from a target Triggers Ice Fragments .

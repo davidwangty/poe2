@@ -1,6 +1,6 @@
 # 曝曬 / Exposure
 
-> 來源 https://poe2db.tw/tw/Exposure · 擷取 2026-12-23T19:43:00.043Z
+> 來源 https://poe2db.tw/tw/Exposure · 擷取 2026-12-24T04:04:22.990Z
 
 **說明:** 曝曬是一種會降低受影響敵人總元素抗性的減益效果。預設情況下，它會使抗性 -30%，持續 4 秒，不過部分的曝曬來源會覆蓋這些數值。與大部分降低抗性的來源一樣，這會使敵人的抗性變為負值。
 
@@ -107,7 +107,7 @@ Exposure Ref /49
  藍寶石 後綴: 若插槽中的鑲嵌紅寶石和綠寶石， 擊中 時施加 元素 曝曬 
  綠寶石 後綴: 若插槽中的鑲嵌紅寶石和藍寶石， 擊中 時 致盲 敵人
  煥彩合金 堆疊數量: 1 / 10 
- 移除一條隨機詞綴，且必定為一件 稀有 物品新增一條詞綴
+ 移除一條隨機詞綴，且必定為一件 稀有 物品新增 1 條詞綴
  手套: 傷害 穿透 (9 — 15) % 元素 抗性 
  軍用武器 : 增加 (20 — 30) %你所施加之 異常狀態 的 幅度 
  法器 、 長杖 或 法杖 : 增加 (40 — 50) % 曝曬 效果
@@ -160,7 +160,7 @@ Exposure Ref /49
  征服 
  輔助 , 增益效果 , 持續 
  階級: 5 (物品等級 55)
-輔助 鬥旗 技能，使其範圍內的目標減少 元素抗性 。
+輔助 鬥旗 技能，使位於你放置的 鬥旗 範圍內的敵人 元素抗性 降低。
  原始打擊 
  攻擊 , 近戰 , 打擊 , 範圍效果 , 閃電 , 遣散 
  階級: 9
@@ -310,7 +310,7 @@ Exposure Ref /49
  強力曝曬 
 輔助會對目標造成 曝曬 的技能，提高該施加 曝曬 的效果。
  征服 
-輔助 鬥旗 技能，使其範圍內的目標減少 元素抗性 。
+輔助 鬥旗 技能，使位於你放置的 鬥旗 範圍內的敵人 元素抗性 降低。
  暴露戰吼 
 輔助 戰吼 。被輔助的技能 擊中 時施加 曝曬 。
  物品 詞綴 /4 
@@ -389,7 +389,7 @@ Exposure Ref /49
  breach_desecration 1
  default 0
  - 季節循環 1 AssassinCoin 後綴 獲得 等同於 10 % 物理 傷害的隨機 元素 額外傷害
-增加 (10 — 20) % 曝曬 效果 default 1
+增加 (15 — 25) % 曝曬 效果 default 1
  物品 /4 
  高階崇高符文 堆疊數量: 1 / 10 
  軍用武器 : 此武器的 攻擊 有 10 %機率造成 曝曬 
@@ -412,7 +412,7 @@ Exposure Ref /49
  藍寶石 後綴: 若插槽中的鑲嵌紅寶石和綠寶石， 擊中 時施加 元素 曝曬 
  綠寶石 後綴: 若插槽中的鑲嵌紅寶石和藍寶石， 擊中 時 致盲 敵人
  煥彩合金 堆疊數量: 1 / 10 
- 移除一條隨機詞綴，且必定為一件 稀有 物品新增一條詞綴
+ 移除一條隨機詞綴，且必定為一件 稀有 物品新增 1 條詞綴
  手套: 傷害 穿透 (9 — 15) % 元素 抗性 
  軍用武器 : 增加 (20 — 30) %你所施加之 異常狀態 的 幅度 
  法器 、 長杖 或 法杖 : 增加 (40 — 50) % 曝曬 效果
@@ -682,7 +682,7 @@ Supports Skills which can inflict Exposure on targets, increasing the effect of 
  Subjugation 
  Support , Buff , Persistent 
  Tier: 5 (Item Level 55)
-Supports Banner Skills, causing enemies within their area to have lowered Elemental Resistances .
+Supports Banner Skills, causing enemies within the area of Banners you place to have lowered Elemental Resistances .
  Primal Strikes 
  Attack , Melee , Strike , AoE , Lightning , Payoff 
  Tier: 9
@@ -832,7 +832,7 @@ Supports any Skill that Hits , causing it to inflict Exposure when it inflicts F
  Potent Exposure 
 Supports Skills which can inflict Exposure on targets, increasing the effect of that Exposure .
  Subjugation 
-Supports Banner Skills, causing enemies within their area to have lowered Elemental Resistances .
+Supports Banner Skills, causing enemies within the area of Banners you place to have lowered Elemental Resistances .
  Exposing Cry 
 Supports Warcries , causing them to apply Exposure on Hit .
  Item mods /4 
@@ -911,7 +911,7 @@ Area contains 1 additional packs of Corrupted Vaal Monsters
  breach_desecration 1
  default 0
  - Turning of the Seasons 1 AssassinCoin Suffix Gain 10 % of Physical Damage as Extra Damage of a random Element 
- (10 — 20) % increased Exposure Effect default 1
+ (15 — 25) % increased Exposure Effect default 1
  Item /4 
  Greater Rune of Nobility Stack Size: 1 / 10 
  Martial Weapon : Attacks with this Weapon have 10 % chance to inflict Exposure 
@@ -946,7 +946,5 @@ new guaranteed Crafted modifier
  Requires: Level 4 , 11 Str 
  local weapon implicit hidden % base damage is fire [50] 
  Adds (4 — 6) to (8 — 10) Physical Damage
- Adds (4 — 6) to (8 — 10) Fire Damage
- +(10 — 20) to Strength 
- +(20 — 30)
+ Adds (4 — 6) to (8 — 10) Fire Damag
 ```

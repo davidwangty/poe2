@@ -1,6 +1,6 @@
 # 深秋密林 / Autumn Forest
 
-> 來源 https://poe2db.tw/tw/Autumn_Forest · 擷取 2026-12-21T01:09:38.829Z
+> 來源 https://poe2db.tw/tw/Autumn_Forest · 擷取 2026-12-24T04:02:33.819Z
 
 **說明:** 生命藥劑每秒獲得0.25充能
 增加20%植物技能的持續時間

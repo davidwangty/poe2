@@ -1,6 +1,6 @@
 # 神廟碑牌 / Temple Tablet
 
-> 來源 https://poe2db.tw/tw/Temple_Tablet · 擷取 2026-12-23T20:11:26.451Z
+> 來源 https://poe2db.tw/tw/Temple_Tablet · 擷取 2026-12-24T04:07:40.398Z
 
 ## 繁中內容
 

@@ -1,6 +1,6 @@
 # 偷取視覺 / Stolen Sight
 
-> 來源 https://poe2db.tw/tw/Stolen_Sight · 擷取 2026-12-23T19:43:07.691Z
+> 來源 https://poe2db.tw/tw/Stolen_Sight · 擷取 2026-12-24T04:07:29.271Z
 
 **說明:** 視覺是大盜最寶貴的工具。偷取視覺增益效果提供：
 • 20% 更多命中值。

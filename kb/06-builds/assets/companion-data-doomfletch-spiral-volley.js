@@ -13,8 +13,8 @@ window.COMPANION_DOOMFLETCH_SV = {
     5: {
       spirit: '精魂 100：<code>充能調節 (Charge Regulation)</code> 30 ＋ <code>風魔舞者 (Wind Dancer)</code> 30 ＋ <code>卡爾葛之痕 (Remnants of Kalguur)</code> 只留 清晰 II（20）和 活力 I（20）。1.0.1 之後卡爾葛之痕本身免費，但輔助要付精魂。',
       items: [
-        { name: '螺旋之弦 (Spiral Volley)', type: 'skill', tag: '武器組 I：滅世 · 18 級 · 滿狂怒球才放', sups: ['元素武裝 II [T2]', '能量球增強 [T2]', '撤退 III [T5]', '盛怒鍛造 II [T5]'], note: '撤退 III 的條件是近期以近戰擊中，先戳 無畏突刺 就會成立。盛怒鍛造 II 每發吃 10 層盛怒，由 無畏突刺 的盛怒 III 補。' },
-        { name: '無畏突刺 (Engage)', type: 'skill', tag: '武器組 II：雙綠獠牙 · 6 級就好', sups: ['充能滿盈 II [T5]', '疾速攻擊 II [T4]', '盛怒 III [T5]'], note: '戳 2–3 下拿滿狂怒球。6 級一下只要 22 魔力，14 級要 50。' },
+        { name: '螺旋之弦 (Spiral Volley)', type: 'skill', tag: '武器組 I：滅世 · 18 級 · 滿狂怒球才放', sups: ['元素武裝 II [T2]', '能量球增強 [T2]', '撤退 III [T5]', '沉重投射物 II [T3]'], note: '撤退 III 的條件是近期以近戰擊中，先戳 無畏突刺 就會成立。沉重投射物 II 站多遠都有效，箭會飛慢 30%。' },
+        { name: '無畏突刺 (Engage)', type: 'skill', tag: '武器組 II：雙綠獠牙 · 6 級就好', sups: ['充能滿盈 II [T5]', '盛怒 III [T5]', '先祖怒嚎 II [T5]', '疾速攻擊 II [T4]'], note: '兩把劍各打一下，戳 1–2 下就滿狂怒球。先祖怒嚎 II 每 3 秒讓一次突刺多打兩輪。6 級一下 27 魔力。' },
         { name: '風切突刺 (Rending Dash)', type: 'skill', tag: '武器組 II · 位移 · 14 級', sups: ['冷卻時間恢復 II [T4]', '充能滿盈 II [T5]'], note: '擊殺普通或魔法怪給 1 顆狂怒球，稀有 2 顆，傳奇 3 顆。' },
         { name: '冰凍印記 (Freezing Mark)', type: 'skill', tag: '打王先上，8 秒一次 · 9 級就好', sups: ['延長持續時間 II [T3]', '汲取印記 II [T4]'], note: '9 級一次 65 魔力，16 級要 105。洗點後 病痛印記 讓被印記的敵人多受 10% 傷害。' },
         { name: '替死鬼 (Scapegoat)', type: 'spirit', tag: '昇華 完美犯罪 給的，不用精魂', sups: ['冷卻時間恢復 II [T4]', '頑強幽影 II [T5]', '延長持續時間 II [T3]'], note: '被打中就生一個幽影，最多 3 個、各 6 秒，敵人會去打它。前 18 名玩家裡 16 人有插輔助。' },
@@ -24,15 +24,15 @@ window.COMPANION_DOOMFLETCH_SV = {
     6: {
       spirit: '精魂同上。胸甲或項鍊換到有精魂的之後，再補 活力 II 或 灰燼之捷 (Herald of Ash) 30。',
       items: [
-        { name: '螺旋之弦 (Spiral Volley)', type: 'skill', tag: '19 級：Lv 84、147 敏捷 · 20 級：Lv 90、157 敏捷', sups: ['元素武裝 II [T2]', '能量球增強 [T2]', '撤退 III [T5]', '盛怒鍛造 II [T5]'], note: '18 → 20 級傷害多 10%，每發魔力 66 → 80。' },
-        { name: '無畏突刺 (Engage)', type: 'skill', tag: '維持 6 級', sups: ['充能滿盈 II [T5]', '疾速攻擊 II [T4]', '盛怒 III [T5]'], note: '等級只影響它自己的傷害。' },
+        { name: '螺旋之弦 (Spiral Volley)', type: 'skill', tag: '19 級：Lv 84、147 敏捷 · 20 級：Lv 90、157 敏捷', sups: ['元素武裝 II [T2]', '能量球增強 [T2]', '撤退 III [T5]', '沉重投射物 II [T3]'], note: '18 → 20 級傷害多 10%，每發魔力 66 → 80。' },
+        { name: '無畏突刺 (Engage)', type: 'skill', tag: '維持 6 級', sups: ['充能滿盈 II [T5]', '盛怒 III [T5]', '先祖怒嚎 II [T5]', '疾速攻擊 II [T4]'], note: '等級只影響它自己的傷害。' },
         { name: '冰凍印記 (Freezing Mark)', type: 'skill', tag: '打王全程維持', sups: ['延長持續時間 II [T3]', '汲取印記 II [T4]'], note: '高貴之狼 讓你對被印記敵人的冰緩、感電、點燃更強。' },
       ],
     },
   },
   actGear: {
     5: {
-      summary: '照這個順序買，全部約 200–220 崇高。連結在本文的「裝備」一節。',
+      summary: '照這個順序買，全部約 230–250 崇高。連結在本文的「裝備」一節。',
       regex: '',
       slots: [
         { slot: '弓', mods: ['符鍛 滅世 (Doomfletch)：元素額外傷害 100% 以上，汙染的也可以', '插 塔普塔特靈魂核心 ＋ 費爾羅的狩獵符文'] },

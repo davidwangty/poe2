@@ -1,6 +1,6 @@
 # 力抗黑暗 時迭鑽石 / Against the Darkness Time-Lost Diamond
 
-> 來源 https://poe2db.tw/tw/Against_the_Darkness · 擷取 2026-12-20T01:35:21.600Z
+> 來源 https://poe2db.tw/tw/Against_the_Darkness · 擷取 2026-12-24T04:02:05.796Z
 
 **說明:** [2 Random Jewel Modifiers]
 

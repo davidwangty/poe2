@@ -1,6 +1,6 @@
 # 滅世 合成弓 / Doomfletch Composite Bow
 
-> 來源 https://poe2db.tw/tw/Doomfletch · 擷取 2026-12-21T17:10:35.329Z
+> 來源 https://poe2db.tw/tw/Doomfletch · 擷取 2026-12-24T04:03:53.562Z
 
 **說明:** 附加(5—7)至(10—12)物理傷害
 +10點敏捷
@@ -15,41 +15,6 @@ Attacks with this Weapon Gain 100% of Physical damage as extra damage of each El
 ## 繁中內容
 
 ```text
-滅世 合成弓 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 滅世
  滅世 
  合成弓 
@@ -109,8 +74,9 @@ Attacks with this Weapon Gain 100% of Physical damage as extra damage of each El
  物品等級 Global Weight 1 弓的 攻擊 額外發射 1 支箭矢 攻擊 1 
  Close 
  11 1 Total 
- Version history /2 
+ Version history /3 
  版本 Changes 
+ 1.0.1 * 滅世天切：現在於所有等級造成 15% 更多傷害，且在血腥強化時創造的血池現在於所有等級造成 40% 更多的傷害。
  1.0.0 - 全新技能： 滅世天切 ：
  - 現在賦予「滅世之語」。
  0.4.0 * 「 滅世 」現在具有「以該武器攻擊獲得相當於物理傷害 100% 的各種元素額外傷害」（原為50%）。
@@ -159,41 +125,6 @@ Attacks with this Weapon Gain 100% of Physical damage as extra damage of each El
 ## English
 
 ```text
-Doomfletch Composite Bow - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Doomfletch
  Doomfletch 
  Composite Bow 

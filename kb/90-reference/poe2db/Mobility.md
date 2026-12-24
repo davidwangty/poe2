@@ -1,6 +1,6 @@
 # 機動性 / Mobility
 
-> 來源 https://poe2db.tw/tw/Mobility · 擷取 2026-12-23T19:43:20.966Z
+> 來源 https://poe2db.tw/tw/Mobility · 擷取 2026-12-24T04:05:39.912Z
 
 **說明:** 輔助移動時可使用的技能，讓你在使用時移動得更快。
 
@@ -44,7 +44,7 @@ SupportGemMobility ">
  Version history /1 
  版本 Changes 
  0.2.0 現在「機動性」輔助具有「使用被輔助的技能時有 25% 更少移動速度懲罰（原為 30%）」。
- Supported Gem /240 
+ Supported Gem /249 
  煉獄戰吼 如果附近有敵人，使用 戰吼 會 賦能 接下來的 攻擊 。戰吼範圍內的敵人會變得不穩定，並會在死亡時觸發戰燃。消耗 耐力球 可略過此技能的冷卻時間。
  煉獄戰吼
  戰燃
@@ -90,8 +90,8 @@ SupportGemMobility ">
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
  電流印記 對一個目標施加 印記 ，使其更容易被 觸電 。當帶有印記的目標 觸電 時，印記會 啟動 ，賦予一個給予額外 閃電傷害 的 增益效果 並 消耗 該 印記 。當你持有該 增益效果 時， 標記 其他敵人會移除 增益效果 。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
  鮮血獵犬印記 對一個目標施加 印記 ，使他們 失血 ，並累積 沉重暈眩 。若目標在有 印記 時被 沉重暈眩 、或是承受足量 失血 並遭到擊殺時印記會 啟動 ， 消耗 自身以釋放一次鮮血爆炸。帶有 印記 的目標承受 失血 時， 印記 持續時間不會倒數。
@@ -119,7 +119,7 @@ SupportGemMobility ">
  力量抽取 嘗試剝奪一名敵人的生命力。位於 撲殺 範圍內的敵人會被重點標示，在被 擊中 時立即被擊殺，並賦予一顆 暴擊球 。只能以 撲殺 範圍內的敵人作為目標。
  電弧 從施放者向目標敵人延伸出一道 閃電 之弧，並對其他附近敵人 連鎖 。情況許可時，會 消耗 閃電 灌注 來造成更多傷害並進一步 連鎖 。
  元素要害 在短暫延遲後，對一片區域內的所有目標降下 詛咒 ，降低其 元素 抗性 。
- 燒毀 透過任何技能消耗魔力來獲得燃料，並使用累積的燃料施展一道 火焰 波浪，對你前方的敵人施加 點燃 。你 引導 的時間越長，火焰就越熾烈。情況許可時，會 消耗 一道 火焰 灌注 來產生 點燃地面 。使用此技能時無法獲得燃料。
+ 燒毀 透過任何技能消耗魔力來獲得燃料，接著使用累積的燃料從手中喚出一道 火焰 洪流，對你前方的敵人施加 點燃 。若允許，會 消耗 一個 火焰 灌注 來同時產生 點燃地面 。使用此技能時無法獲得燃料。
  製燭者的焚炎 從手中召喚出一道 火焰 洪流， 點燃 前方的敵人。火焰會隨著你持續 引導 而逐漸增強。如果允許，會 消耗 一個 火焰 灌注 ，以大幅提高射程並施加 曝曬 。
  靈魂抽取 向前伸出手臂 引導 並撕裂敵人的靈魂，造成 混沌 傷害。移除敵人身上的 衰敗 可巨幅增加造成的傷害。
  烈焰爆破 透過 引導 在你周圍積聚毀滅性能量。釋放能量時會引發毀滅性的爆炸， 引導 時間越長，爆炸的範圍和威力越大。
@@ -127,7 +127,7 @@ SupportGemMobility ">
  骸骨奉獻 使用骨刺刺穿一個骷髏以在骨刺存在的時間內為你的 召喚物 施加護盾，降低他們受到的 擊中 傷害。當受到的 擊中 傷害超過一定門檻，該 召喚物 的護盾會吸收那次 擊中 的所有傷害，然後護盾會引爆。骨刺屬於 召喚物 ，並且會為自己施加護盾。如果骨刺死亡，你其他 召喚物 身上的護盾會消失。
  寒霜爆 產生一顆脈動冰霜 球體 。每次脈動對附近敵人造成 元素 曝曬 。 球體 持續時間結束時會 引爆 ，對周圍敵人造成 冰冷 傷害，並留下一道 冰冷 灌注 。
  風暴漩渦 創造一個會對周圍敵人發射 連鎖 雷 彈的電能 球體 。 球體 在持續時間結束時會留下一道 閃電灌注 痕跡 。
- 瘟疫 使一名敵人受到 混沌 持續傷害的 減益效果 。如果該敵人在受到瘟疫影響時死亡，其會擴散目標上自身的效果、 詛咒 、和其他 混沌 持續傷害 減益效果 至附近的敵人身上。以此方式 擴散 的每個 中毒 會擴散至範圍內的單一目標，其他被擴散的 減益效果 則會擴散至所有目標。若復活或引爆受到瘟疫影響的屍體， 召喚物 或爆炸則會在擊中時散播瘟疫。
+ 瘟疫 使一名敵人受到 混沌 持續傷害的 減益效果 。如果該敵人在受到瘟疫影響時死亡，其會擴散目標上自身的效果、 詛咒 、和其他 混沌 持續傷害 減益效果 至附近的敵人身上。以此方式 擴散 的每個 中毒 會 擴散 至範圍內固定數量的目標，其他被擴散的 減益效果 則會 擴散 至所有目標。若復活或引爆受到瘟疫影響的屍體， 召喚物 或爆炸則會在[HitDamage|擊中]時散播瘟疫。
  靈魂吸取 發射一個 投射物 ，對擊中的敵人施加強力的 混沌 持續傷害減益效果。
  寒冰彈 發射一個緩慢移動、會 穿透 敵人的 投射物 ，有效對敵人造成 冰緩 ，並在碰撞到地形時爆炸。
  暗夜血契 犧牲一個 召喚物 的生命，對其周圍範圍內造成 混沌 傷害。如果你沒有 召喚物 ，則改為犧牲你自己的生命。
@@ -218,6 +218,7 @@ SupportGemMobility ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  蓄血儲備 啟動時，將你透過 偷取 恢復的生命按一定比例儲存為血液。使用此技能會劇烈噴出儲存的血液，在短時間內對你周圍的敵人造成傷害。
  蓄血儲備
  蓄血儲備
@@ -358,6 +359,7 @@ SupportGemMobility ">
  旋風斬 引導 以高速旋轉，對周圍目標造成傷害並向前移動。經過 元素地表 時會吸收該 元素 屬性，對 擊中 的敵人施加該 元素地面 的 減益效果 。在 血腥或沙戮姿態 下使用此技能時， 引導 的最初幾秒會向外飛出鮮血波浪或沙盤；而在 鮮血地面 上旋轉，則會使其轉化為 鮮血強化 狀態。
  極地冰旋 引導 並快速旋轉，對你周遭的目標造成傷害並向前移動。和 元素地面 重疊時會汲取該 元素 ，向被 擊中 的敵人施加該 元素地面 對應的 減益效果 。從 血腥或沙戮姿態 下使用此技能會在 引導 的前幾秒向外發射血浪或沙盤。
  迴響打擊 消耗所有 狂怒球 以超常的迅猛之態 賦能 你的下一次 打擊 。被 賦能 的 打擊 會創造你自身短暫的殘影，在額外地點 迴響 該 打擊 。需要至少一個 狂怒球 才可使用。
+ 動能過載 舉起你的 十字弓 以 格擋 所有來襲的 可格擋 擊中。舉起 十字弓 期間， 格擋 的 擊中 會對你造成 沉重暈眩 累積。在 格擋 一次 擊中 後不久鬆開會產生一道動能衝擊波，對你前方的敵人造成 物理 傷害。根據你的 沉重暈眩累積 造成更多傷害。
  霜火新星 消耗 符文保護 以釋放一道易變、可吞噬火焰的寒冰波浪。雖然波浪本身不會造成傷害，冰晶將會附著於 被點燃 的敵人，刷新 點燃 的持續時間並高速的累積 冰凍 ；但會使其在當前 點燃 持續時間結束前無法再次被點燃。
  駁斥 消耗你所有的 符文保護 以獲得一個短暫的 增益效果 ，使你 格擋 所有 可格擋 的 擊中 ，並對你曾 格擋 擊中 來源的敵人施加 受招架 。若你被 沉重暈眩 ，此 增益效果 將會解除。此 增益效果 生效期間，你不會 被輕微暈眩 ，但 格擋 過多傷害可能使你 沉重暈眩 。
  排斥 消耗 符文保護 以鎖定一個區域並以維里西姆符文 詛咒 範圍內的敵人，對其施加易碎。 擊中 這些敵人會使 詛咒 觸發 爆炸，在範圍內造成傷害，並對 受詛咒 目標附近的其他敵人施加強力 擊退 ，依據目標被 擊中 時的易碎程度累積更多 暈眩 。
@@ -385,20 +387,13 @@ SupportGemMobility ">
  威嚇 發出一聲 戰吼 ，使附近敵人受到 威嚇 ，並使接下來的 近戰 攻擊 獲得 賦能 ，在 擊中 時 觸發 一道造成傷害的衝擊波。消耗一顆 耐力球 可無視此技能的冷卻時間。
  威嚇
  震波
- 狂躁金屬 技能持續期間，位於你 存在範圍 內的[Buried Blade|埋藏之刃]會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
+ 狂躁金屬 技能持續期間，位於你 存在範圍 內的 埋藏之刃 會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
  狂躁金屬
  漂浮劍刃投射物
  [DNT] Imbued Attacks [DNT] Empower a number of attacks, improved by consuming infusions.
  雷刃聚導 以你的 劍 傳導 閃電 ，在你周遭呼喚一道奔騰的 新星 ，並留下 感電地面 。
  嗜血潛獵 鎖定你的獵物並逼近取其性命，進入 潛行 狀態並創造一個 幽影 。系統會隨機選擇附近一名敵人作為你的獵物，而附近所有其他敵人則會受到死神之觸影響，縮短其偵測範圍。擊殺你的獵物會治療你，並 觸發 一把浸血匕首在受死神之觸影響的敵人之間 連鎖 彈射。此技能可在使用其他技能期間施放以中斷當前技能。
- 鮮血狂怒 克服戰鬥的狂怒，消耗你當前所有的 盛怒 以獲得 狂怒球 。
- 拿馬乎之魂 當你使用 先祖強化 的 火焰 法術 擊中 敵人時，召喚一名拿馬乎之魂。拿馬乎之魂會尋找敵人並施放你的先祖怒炎法術。
- 拿馬乎之魂
- 先祖怒炎
- 支配 在短暫延遲後 詛咒 區域內的所有目標，並將短時間內被擊殺的任何怪物召喚至你的控制之下。
- 支配
- 支配召喚物
- 虛空匕首 向後空翻並扇形投擲一排匕首
+ 破片陷阱 投擲一個 陷阱 ，當 觸發 時會噴射
 ```
 
 ## English
@@ -439,7 +434,7 @@ using Supported Skills
  Version Changes 
  0.2.0 - Mobility Support now has 25% less Movement Speed penalty while using Supported Skills (previously 30%).
  0.1.0e * The Mobility Support no longer has a Damage Penalty, but applies 30% less Movement Speed Penalty (from 40%).
- Supported Gem /240 
+ Supported Gem /249 
  Infernal Cry Perform a Warcry , Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge .
  Infernal Cry
  Combust
@@ -485,8 +480,8 @@ using Supported Skills
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
  Voltaic Mark Mark a target, making them more susceptible to being Electrocuted . When the Marked target is Electrocuted , the Mark Activates , granting a Buff which gives extra Lightning damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff .
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
  Bloodhound's Mark Mark a target, making them suffer Heavy Stun build up from Blood Loss . The Mark will Activate , Consuming itself to Trigger Blood Explosion, when they are Heavy Stunned , or when they are killed if they suffered enough Blood Loss . The Mark 's duration does not expire while the Marked target is suffering Blood Loss .
@@ -514,7 +509,7 @@ using Supported Skills
  Power Siphon Attempt to rip the lifeforce from an enemy. Enemies within Culling range will be highlighted and instantly killed on Hit , granting a Power Charge . Can only target Enemies in Culling range.
  Arc An arc of Lightning stretches from the caster to a targeted enemy and Chains on to other nearby enemies. Consumes a Lightning Infusion if possible to deal more damage and Chain further.
  Elemental Weakness Curse all targets in an area after a short delay, lowering their Elemental Resistances .
- Incinerate Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel . Consumes a Fire Infusion if possible to also create Ignited Ground . Cannot gain fuel while using this skill.
+ Incinerate Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. Consumes a Fire Infusion if possible to also create Ignited Ground . Cannot gain fuel while using this skill.
  Candlemaker's Incinerate Conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel . Consumes a Fire Infusion if possible to gain massively increased Range and apply Exposure . 
  Soul Extraction Reach forward and Channel to tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy to do massively increased Damage.
  Flameblast Channel to build destructive energy around you. Releasing the energy causes a devastating explosion that is larger and more intense the longer you Channel for.
@@ -522,7 +517,7 @@ using Supported Skills
  Bone Offering Impale a Skeleton on a bone spike to shield your Minions while the spike remains, reducing the amount of damage taken from Hits . Taking a Hit that deals damage above a certain threshold will cause that Minion's shield to absorb all damage from that Hit , then explode. The bone spike is itself a Minion , and shields itself. If it dies, shields on your other Minions disappear.
  Frost Bomb Create a pulsing Orb of frost. Each pulse inflicts Elemental Exposure on nearby enemies. When the Orb 's duration ends, it Detonates , dealing Cold damage to surrounding enemies and leaving behind a Cold Infusion .
  Orb of Storms Create an Orb of electricity that fires Chaining Lightning bolts at nearby enemies. The Orb leaves behind a Lightning Infusion Remnant when it expires.
- Contagion Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses , and other Chaos damage over time Debuffs on the target to nearby enemies. Each Poison Spread this way is spread to one target in range, other spread Debuffs are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to spread Contagion on hit.
+ Contagion Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses , and other Chaos damage over time Debuffs on the target to nearby enemies. Each Poison Spread this way is Spread to a fixed number of targets in range, whereas other Debuffs are Spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to apply Contagion on [HitDamage|Hit].
  Essence Drain Fire a Projectile that applies a powerful Chaos damage over time debuff to enemies it hits.
  Frostbolt Fire a slow-moving Piercing Projectile that is effective at Chilling enemies and explodes on colliding with terrain.
  Dark Pact Sacrifice the life of a Minion to deal Chaos damage in an area around it. If you have no Minions , your own life is sacrificed instead.
@@ -547,5 +542,5 @@ using Supported Skills
  Skeletal Storm Mage Minion
  Command: {0} 
  Death Storm
- Skeletal Arsonist Activate to summon bomb-throwing, Reviving
+ Skeletal Arsonist Activate to summon bomb-throw
 ```

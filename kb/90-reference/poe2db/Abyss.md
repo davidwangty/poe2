@@ -1,6 +1,6 @@
 # 深淵 / Abyss
 
-> 來源 https://poe2db.tw/tw/Abyss · 擷取 2026-12-23T20:10:59.586Z
+> 來源 https://poe2db.tw/tw/Abyss · 擷取 2026-12-24T04:01:59.849Z
 
 **說明:** 深淵為一座通往地底深處的坑洞，其中有多道分支的裂縫。深淵附近生成的任何怪物會受其弱化。
 擊敗這些受弱化的怪物會導致裂縫關閉。
@@ -100,7 +100,7 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  小圖示 /9 
  AbyssChestInactive
  AbyssChestActive
- AbyssWellOfSouls 靈魂深井
+ AbyssWellOfSouls 靈魂之井
  AbyssPitInactive
  AbyssPitActive
  AbyssCrackInactive
@@ -197,7 +197,7 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  頭部 : 已裝備的頭盔每擁有1 物品閃避值 ， +1 命中 值
  手套 : 對 受招架 敵人的 暴擊 率視為 帶來幸運 
  胸甲 : 抵禦 偏斜 擊中 的 +3 %傷害
- ContainsAbyss Ref /50 
+ ContainsAbyss Ref /35 
  深淵 
 深淵為一座通往地底深處的坑洞，其中有多道分支的裂縫。深淵附近生成的任何怪物會受其弱化。
 擊敗這些受弱化的怪物會導致裂縫關閉。
@@ -217,66 +217,6 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  深淵碑牌 在地圖內加入一個 深淵 
 剩餘 10 次使用次數
  無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 無盡深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
- SubTree: Abyss 
- 數量: 17 
- 增加 10 % 深淵 通往 無盡深淵 的機率
- 深淵機率 
  SubTree: Abyss 
  數量: 17 
  增加 10 % 深淵 通往 無盡深淵 的機率
@@ -346,7 +286,10 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  邪惡軍備 
  需要封閉北側深淵裂傷 
  SubTree: Abyss 
- 深淵 怪物掉落的階級5 稀有 裝備 會擁有一條 褻瀆詞綴 
+ 升級一件由 深淵 怪物所掉落的階級5 稀有 裝備 
+ 新增一條 褻瀆詞綴 
+ 有 10 %機率添加2條 褻瀆詞綴 
+ 必定擁有最大數量的插槽
  無盡戰爭 
  需要封閉南側深淵裂傷 
  SubTree: Abyss 
@@ -419,7 +362,7 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  主線
  第 1 章
  獎勵: 100 Gold, 未切割的輔助寶石 
- 靈魂深井 
+ 靈魂之井 
  支線
  第 2 章
  尋找深淵裂縫的源頭。
@@ -526,7 +469,7 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  稀有終結特效：深淵碎魂 
  終結特效 , 深淵 
  為你的武器注入稀有終結特效：深淵碎魂。會增幅你擊殺稀有怪物的死亡效果。
- Abyss 宿敵詞綴 /24 
+ Abyss 宿敵詞綴 /34 
  噬魂者
  易爆靈魂
  靈魂吸收者
@@ -563,6 +506,16 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  20 %的 法術 傷害 偷取為生命 
  base life leech from any attack damage permyriad [2000] 
  opening strikes inflict up to permyriad target maximum life as corrupted blood [15] 
+ 吸血潮湧
+ 我即黑夜
+ 腥紅風暴
+ 赤潮
+ 最後一滴
+ 強制轉換
+ 無盡渴求
+ 催眠凝視 
+ 鮮血收割
+ 復仇
  Community Wiki
  Edit 
  深淵
@@ -978,7 +931,10 @@ Any of the modifiers stolen by Rare Abyssal can be upgraded to Abyssal Modifiers
  Armaments of Evil 
  Requires closing the Northern Abyssal Wounds 
  SubTree: Abyss 
- Tier 5 Rare Equipment dropped by Abyssal monsters have a Desecrated Modifier 
+ Upgrade Tier 5 Rare Equipment dropped by Abyssal monsters
+ Add a Desecrated Modifier 
+ 10 % chance to add 2 Desecrated Modifiers 
+ Guarantee maximum Sockets
  Endless War 
  Requires closing the Southern Abyssal Wounds 
  SubTree: Abyss 
@@ -1158,11 +1114,6 @@ Area contains (14 — 18) additional Abysses
  Abyssal Soulshatter Rare Finisher Effect 
  Finisher Effect , Abyss 
  Adds the Abyssal Soulshatter Rare Finisher Effect to any weapon. It amplifies the deaths of Rare Monsters you kill.
- Abyss Archnemesis Mods /24 
- Soul Eater
- Volatile Souls
- Soul Siphoner
- Kurgal's Last Gasp
- Undying Will
- ignor
+ Abyss Archnemesis Mods /34 
+ Sou
 ```

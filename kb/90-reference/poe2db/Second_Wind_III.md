@@ -1,6 +1,6 @@
 # 恢復 III / Second Wind III
 
-> 來源 https://poe2db.tw/tw/Second_Wind_III · 擷取 2026-12-21T18:44:58.506Z
+> 來源 https://poe2db.tw/tw/Second_Wind_III · 擷取 2026-12-24T04:07:10.100Z
 
 **說明:** 輔助會由你自己使用、非即時且具有冷卻時間的技能，賦予該冷卻時間額外的使用次數，並使該技能在使用且進入冷卻時恢復你的生命。
 
@@ -51,7 +51,7 @@ SupportGemSecondWindThree ">
  Version history /1 
  版本 Changes 
  0.4.0 - 修正了一個錯誤：「恢復 III」無法與「惡魔變身」正常互動。生命恢復現在會在「惡魔變身」進入冷卻時觸發。
- Supported Gem /122 
+ Supported Gem /124 
  煉獄戰吼 如果附近有敵人，使用 戰吼 會 賦能 接下來的 攻擊 。戰吼範圍內的敵人會變得不穩定，並會在死亡時觸發戰燃。消耗 耐力球 可略過此技能的冷卻時間。
  煉獄戰吼
  戰燃
@@ -72,7 +72,7 @@ SupportGemSecondWindThree ">
  彈幕 準備一波箭矢或長矛， 賦能 你下一次 可重複 的 弓 或 投射物 長矛 攻擊 ，使其 重複 多次。使用時消耗你的 狂怒球 ，以追加額外重複次數。
  脫離戰鬥 以長矛尖端崩裂正前方的地面，對敵人造成傷害，同時向後跳躍。 消耗 所 擊中 敵人帶有的 受招架減益效果 ，同時釋放一道震波，並賦予你一個 狂怒球 。這個技能可搭配其他技能使用，讓你在跳躍時可躲開 打擊 和 投射物 。這個技能無法受到 先祖強化 。
  電流印記 對一個目標施加 印記 ，使其更容易被 觸電 。當帶有印記的目標 觸電 時，印記會 啟動 ，賦予一個給予額外 閃電傷害 的 增益效果 並 消耗 該 印記 。當你持有該 增益效果 時， 標記 其他敵人會移除 增益效果 。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  幻影投射 啟動時，閃避翻滾會 觸發 一道幻影，在短時間內使用插槽中的 投射物 攻擊 ，之後消失。
  幻影投射
  幻影投射
@@ -134,6 +134,10 @@ SupportGemSecondWindThree ">
  恢復期
  恢復期
  鏡面折射 反射鏡面會在你的 存在 中週期性的出現。以 法術 投射物 擊中 鏡面時會使其碎裂，在被摧毀的鏡面處以新星狀環繞複製該投射物。被複製的 投射物 可以再透過碰撞其他鏡面被複製。
+ 迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
+ 迷霧渡鴉
+ 號令：{0} 
+ 狂鴉碎裂
  新生之儀 放置 1 個咒符於地面，給予在範圍內的你和友方強大的 增益效果 ，提供生命回復和增幅 護甲 、 閃避 、和 能量護盾 。當你站在咒符範圍內時，消耗越多的魔力，增益效果就會變得越強大。
  猛撲 變形 成 狼人型態 並跳躍至目標地點，對著地範圍內的敵人造成傷害。被 擊中 稀有度 最高的敵人會 觸發 掠食者印記，或是 觸發 任何此技能插槽中的 印記 技能。使用此技能會使你的任何惡狼 召喚物 立即跳躍。
  猛撲
@@ -146,6 +150,9 @@ SupportGemSecondWindThree ">
  燃油擲彈 發射一顆彈跳 擲彈 ，在引信燃盡或撞擊敵人時爆發出 油 ，造成少量傷害，但 油 會覆蓋在 地面 和附近的敵人身上。透過此方式製造的油可以被 引爆器 技能或 點燃地面 點燃 。
  電流擲彈 發射一顆彈跳 擲彈 ，在引信燃燒完畢時釋放出會施加 觸電 的 閃電 爆發，使得所有對敵人的 閃電 擊中 在一段時間內貢獻至 觸電 累積。
  風暴之鐘 以其他技能成功 打擊 敵人時累積 連擊 。 連擊 達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能 擊中 ，產生一道會造成傷害的震波。對鐘施加 元素異常狀態 後，會使震波造成對應類型的額外傷害，且能造成 擊退 的 擊中 會增加震波的效果範圍。
+ 風暴狩獵 引導 以使自身充滿 閃電 能量，並於釋放後向前躍出。在 完美時機 釋放時，會在落點 觸發 風暴籠罩，製造一場持續造成範圍傷害的 風暴 。身處 風暴 中時，你與 友軍 會造成更多 觸電 累積，且部分 物理 擊中 傷害會轉為承受 閃電 傷害。若未能在 完美時機 施放此技能，則會進入冷卻。
+ 風暴狩獵
+ 風暴籠罩
  祕法招架 啟動期間，隨時間為你的 招架 灌注祕法之力。當完全灌注時，你下一次成功的 招架 會 觸發 祕法波動，對所有 擊中 的敵人施加 招架減益 ，並在短時間內強化你的武器以賦予魔力 偷取 。
  祕法招架
  祕法波動
@@ -229,11 +236,11 @@ SupportGemSecondWindThree ">
  刀刃之雨 將你的 符文保護 傾瀉至凝聚的刀刃之中。在 增益效果 期間，這些刀刃會落於你的 投射物 攻擊 擊中 的敵人。
  刀刃之雨
  墜落刀刃
- 女王進軍 啟動時，衝刺會使你成為一陣蝗蟲群，在你周遭的區域內造成不基於 武器 傷害的 物理 攻擊 傷害。若此 擊中 任何目標，你會承受傷害並累積 沉重暈眩 ，但你衝刺期間不會受到來自其他來源的 沉重暈眩 累積或被中斷衝刺。
+ 女王進軍 啟動時，衝刺會使你成為一陣蝗蟲群，在你周遭的區域內造成 穿刺 攻擊 傷害。若此 擊中 任何目標，你會承受傷害並獲得 沉重暈眩 累積，但你衝刺期間來自其他來源的傷害不會施加 沉重暈眩 或中斷你的衝刺。
  威嚇 發出一聲 戰吼 ，使附近敵人受到 威嚇 ，並使接下來的 近戰 攻擊 獲得 賦能 ，在 擊中 時 觸發 一道造成傷害的衝擊波。消耗一顆 耐力球 可無視此技能的冷卻時間。
  威嚇
  震波
- 狂躁金屬 技能持續期間，位於你 存在範圍 內的[Buried Blade|埋藏之刃]會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
+ 狂躁金屬 技能持續期間，位於你 存在範圍 內的 埋藏之刃 會液化並重構成跟隨你移動的漂浮劍刃。從 預備姿態 使用技能時，會向你面前的目標發射所有累積的劍。
  狂躁金屬
  漂浮劍刃投射物
  完美拔刀 引導 以將你的 劍 收鞘，隨後釋放並向前衝刺穿過敵人。在 完美時機 釋放會使你在衝刺結束時拔刀斬擊一名目標敵人。 引導 期間對你造成的 擊中 都會被 格擋 ，並對敵人施加 受招架減益 。若未能在 完美時機 施放此技能，則會使其進入冷卻。
@@ -256,7 +263,7 @@ SupportGemSecondWindThree ">
  火焰陷阱 投擲一個 陷阱 ，當 觸發 時會造成 火焰 傷害，且特別擅長對目標施加 點燃 。
  火焰陷阱
  火焰陷阱
- 震盪陷阱 投擲一個 觸發 時會釋放一道強力的衝擊波的 陷阱 ，造成顯著的 重擊眩暈 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放一道將 點燃 擴散 為 點燃地面 的扇形餘燼；並使範圍內的毒霧擴張。
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
  震盪陷阱
  震盪陷阱
  急凍陷阱 投擲一個 陷阱 ，在 觸發 時釋放一道冰寒衝擊波，緊接著引發一連串小型爆炸，具有極高機率 冰凍 目標。從目標身上 抽取穿刺 會 觸發 寒冰碎片 。
@@ -280,8 +287,8 @@ SupportGemSecondWindThree ">
  集束陷阱 投擲一個在 觸發 時會發射大量小型炸彈 投射物 的 陷阱 。炸彈會在延遲後或被 引爆 時爆炸。陷阱與炸彈在爆炸時皆會以破片 穿刺 敵人。
  集束陷阱
  集束陷阱
- 詛亡低語 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的 混沌 傷害，會使其他所有連結目標 失去 等同於部分該 混沌 傷害的生命。此外，亦會 賦能 你後續的 攻擊 ，以造成額外 混沌 傷害。此效果不會打破 潛行 。
- 應急計畫 動用你的緊急儲備，獲得一個暫時性 增益 ，使你能投擲更多 陷阱 。每投擲一個 陷阱 都會消耗一次冷卻使用次數。
+ 詛亡低語 低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的 混沌 傷害，會使其他所有連結目標 失去 等同於部分該 混沌 傷害的生命。此外，亦會 賦能 你後續的 攻擊 或 觸發 ，以造成額外 混沌 傷害。此效果不會打破 潛行 。
+ 應急計畫 動用你的緊急儲備，獲得一個暫時性 增益 ，使你能投擲更多 陷阱 。
  風切突刺 穿過一名敵人或朝目標地點突刺，在移動路徑上造成傷害，並 撲殺 生命值夠低的敵人。 擊中 敵人時，其身上的 疾風刀刃 會立即啟動並造成額外傷害，而處於 失血 狀態的敵人則會失去額外生命。可在 準備姿態 中使用且不會解除該姿態。此突刺每擊殺一名敵人便會賦予一個 狂怒球 ，更高 稀有度 的怪物會賦予額外 能量球 。你周圍可被 撲殺 的敵人將會被高亮標示。
  雷霆震懾 透過施加 感電 來累積 榮耀 。當 榮耀 達到上限時，為你的武器賦予 閃電 增益 ，持續一段時間，在 近戰 擊中 時 觸發 蓄能雷彈，並使 攻擊 附加額外 閃電 傷害。
  雷霆震懾
@@ -351,7 +358,7 @@ SupportGemSecondWindThree ">
  Version Changes 
  0.4.0 - Second Wind III now has Restore 1% of maximum Life on use per one second cooldown of Supported Skills (previously 2%). Can no longer support Meta skills.
  - Fixed a bug where Second Wind III Support wasn't working with Demon Form. The life restoration now occurs when Demon Form is put on cooldown.
- Supported Gem /122 
+ Supported Gem /124 
  Infernal Cry Perform a Warcry , Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge .
  Infernal Cry
  Combust
@@ -372,7 +379,7 @@ SupportGemSecondWindThree ">
  Barrage Ready a volley of arrows or spears, Empowering your next Repeatable Bow or Projectile Spear Attack to Repeat multiple times. Consumes your Frenzy Charges on use to add additional repeats.
  Disengage Jump back as you rupture the earth in front of you with spearpoints, damaging enemies. Consumes the Parried Debuff on Hitting enemies to release a shockwave and grant you a Frenzy Charge . This skill can be used while using other skills, and causes Strikes and Projectiles to miss you while jumping. This skill cannot be Ancestrally Boosted .
  Voltaic Mark Mark a target, making them more susceptible to being Electrocuted . When the Marked target is Electrocuted , the Mark Activates , granting a Buff which gives extra Lightning damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff .
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Projected Mirage While active, dodge rolling will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.
  Projected Mirage
  Projected Mirage
@@ -434,6 +441,10 @@ SupportGemSecondWindThree ">
  Convalescence
  Convalescence
  Mirror of Refraction Mirrors of Refraction appear in your Presence periodically. Hitting a mirror with a Spell Projectile causes it to shatter, copying the projectiles in a nova around the destroyed mirror. Copied Projectiles may be copied again when colliding with other mirrors.
+ Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
+ Mist Raven
+ Command: {0} 
+ Mirror Breaker
  Rite of Restoration Place a Sigil on the ground, providing a powerful Buff to you and Allies standing in it which grants Life Regeneration and amplifies Armour , Evasion and Energy Shield . The Buff becomes more powerful the more mana you spend while standing in the Sigil. 
  Pounce Shapeshift into a Werewolf and leap to a target location, damaging enemies in an area around where you land. Predator's Mark will be Triggered targeting the highest Rarity enemy Hit , or if a Mark gem is socketed into this Skill, that Mark will be Triggered instead. Using this Skill allows any Wolf Minions you have to leap immediately.
  Pounce
@@ -446,6 +457,9 @@ SupportGemSecondWindThree ">
  Oil Grenade Fire a bouncing Grenade that bursts in a spray of Oil when the fuse expires or when it impacts an Enemy, dealing minimal damage but covering the ground and nearby enemies in Oil . Oil created this way can be Ignited by Detonator Skills or Ignited Ground .
  Voltaic Grenade Fire a bouncing Grenade that discharges an Electrocuting Lightning blast when its fuse expires, causing all Lightning Hits against enemies to contribute to Electrocution buildup for a duration.
  Tempest Bell Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo , use this skill to cause the Bell on your staff to grow to massive size as you drop it on the ground. The Bell damages enemies on impact and can be Hit by your skills, creating a damaging shockwave. Elemental Ailments applied to the Bell cause its shockwaves to deal extra damage of the corresponding type, and Hits which would have caused Knockback increase the area of effect of the shockwaves.
+ Stormhunt Channel to charge yourself with Lightning and release to leap forward. Releasing with Perfect Timing Triggers Stormshroud where you land which creates a Storm that deals damage in an area for a duration. While in the Storm you and Allies cause more Electrocute buildup and a portion of Physical Hit damage is taken as Lightning damage. Failing to Perfectly Time this skill causes it to go on cooldown.
+ Stormhunt
+ Stormshroud
  Arcane Parry While active, imbues your Parry with Arcane Force over time. When fully imbued, your next successful Parry will Trigger Arcane Wave, applying the Parried Debuff to all enemies Hit and enhancing your weapons with Mana Leech for a short duration.
  Arcane Parry
  Arcane Wave
@@ -490,13 +504,5 @@ SupportGemSecondWindThree ">
  Sand Blink While active, replaces your dodge roll with a short-cooldown Spell that lets you harness the sands of time, tunneling through space and instantly reappearing a medium distance away. Has multiple cooldown uses.
  Righteous Descent Leap into the air carried by divine wings, damaging enemies with your spear where you land. If there is a Fragment of Divinity near you or the targeted location, this attack will Consume it when you leap to become Empowered , dealing more damage and granting life and mana recovery. This skill does not use up its Cooldown when empowered.
  Wild Protector Call upon a Bear Spirit Companion to maul your foes. The Bear Spirit leaps at enemies to Maim them, Leeches Life with its slam, and periodically roars to Intimidate enemies. The Bear Spirit does not count toward your Companion limit.
- Hollow Focus While active, ethereal bells periodically appear near you. Your Hits immediately destroy the bells, creating a shockwave that damages nearby enemies and causes a Heavy Stun on enemies that are Primed for Stun . The bells are themselves always Primed for Stun , they can be Culled , and Hits against them are always Critical Hits .
- Mirage Deadeye While active, firing a Projectile Attack will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.
- Mirage Deadeye
- Mirage Deadeye
- Inevitable Agony Debuff all targets in an area, causing a portion of Damage they take from Hits to be tracked by the Debuff . When the debuff's duration expires or can kill the target, the target loses life equal to that tracked damage all at once.
- Supporting Fire Recruit artillery Minions that take up positions behind you. They will lie in wait for your Command , then fire volleys of arrows at the target location.
- Supporting Fire
- Command: {0} 
- Temper Weapon Channel to temper your main hand Melee Martial Weapon . Each hit of the 
+ Hollow Focus While active, ethereal bells periodically appear near you. Your Hits immediately destroy the bells, creating a shockwave that damages nearby enemies and causes a Heavy Stun on enemies that are Primed for Stun . The bells are themselves always Primed for Stun , they can be Culled , and Hits against them are al
 ```

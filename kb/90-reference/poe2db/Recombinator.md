@@ -1,6 +1,6 @@
 # 重組裝置 / Recombinator
 
-> 來源 https://poe2db.tw/tw/Recombinator · 擷取 2026-12-23T20:32:37.237Z
+> 來源 https://poe2db.tw/tw/Recombinator · 擷取 2026-12-24T04:06:39.481Z
 
 ## 繁中內容
 

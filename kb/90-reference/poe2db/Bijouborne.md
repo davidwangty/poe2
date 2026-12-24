@@ -1,6 +1,6 @@
 # 寶石之源 雙層腰帶 / Bijouborne Double Belt
 
-> 來源 https://poe2db.tw/tw/Bijouborne · 擷取 2026-12-20T01:35:39.663Z
+> 來源 https://poe2db.tw/tw/Bijouborne · 擷取 2026-12-24T04:02:35.930Z
 
 **說明:** +(50—100)最大魔力
 減少(50—10)%護符效果持續時間
@@ -17,41 +17,6 @@ Has +2 Charm Slots
 ## 繁中內容
 
 ```text
-寶石之源 雙層腰帶 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 寶石之源
  寶石之源 
  雙層腰帶 
@@ -140,7 +105,7 @@ Has +2 Charm Slots
  增加 (20 — 30) % 護符 充能獲取 
  Family BeltCharmChargesGained Domains 物品 (1) GenerationType 傳奇 (3) Stats charm charges gained +% 20 — 30 Global 
  Craft Tags 護符 
- Family GrantedSkill Domains 物品 (1) GenerationType 傳奇 (3) Craft Tags 護符 
+ Grants 賦予技能: 使用護符時施放 Family GrantedSkill Domains 物品 (1) GenerationType 傳奇 (3) Craft Tags 護符 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -163,41 +128,6 @@ Has +2 Charm Slots
 ## English
 
 ```text
-Bijouborne Double Belt - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Bijouborne
  Bijouborne 
  Double Belt 
@@ -285,7 +215,7 @@ in flagrant violation of the Third Pact.
  (20 — 30) % increased Charm Charges gained 
  Family BeltCharmChargesGained Domains Item (1) GenerationType Unique (3) Stats charm charges gained +% 20 — 30 Global 
  Craft Tags Charm 
- Family GrantedSkill Domains Item (1) GenerationType Unique (3) Craft Tags Charm 
+ Grants Grants Skill: Cast on Charm Use Family GrantedSkill Domains Item (1) GenerationType Unique (3) Craft Tags Charm 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites

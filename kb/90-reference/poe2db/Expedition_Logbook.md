@@ -1,6 +1,6 @@
 # 探險日誌 / Expedition Logbook
 
-> 來源 https://poe2db.tw/tw/Expedition_Logbook · 擷取 2026-12-23T20:23:55.841Z
+> 來源 https://poe2db.tw/tw/Expedition_Logbook · 擷取 2026-12-24T04:04:20.574Z
 
 **說明:** 在輿圖上揭露一個海洋生物群系
 
@@ -134,14 +134,14 @@ Uhtred, Covetous Traitor
  探險日誌 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 神聖石 5.34 探險日誌 907 
- 83.3 崇高石 1 探險日誌 632 
+ 1 神聖石 5.54 探險日誌 765 
+ 81.5 崇高石 1 探險日誌 633 
  6.75 混沌石 1 探險日誌 4 
  探險日誌 /3 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 神聖石 5.34 探險日誌 907 
- 83.3 崇高石 1 探險日誌 632 
+ 1 神聖石 5.54 探險日誌 765 
+ 81.5 崇高石 1 探險日誌 633 
  6.75 混沌石 1 探險日誌 4 
  探險日誌 Mod /24 
  等級 Description Weight 
@@ -324,17 +324,17 @@ Expedition Logbook — Expedition Logbook
  Expedition Logbook /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.67 Chaos Orb 1 Expedition Logbook 151,279 
- 1 Divine Orb 9.31 Expedition Logbook 43,414 
- 37.6 Exalted Orb 1 Expedition Logbook 35,515 
+ 2.64 Chaos Orb 1 Expedition Logbook 141,094 
+ 1 Divine Orb 9.42 Expedition Logbook 41,353 
+ 37 Exalted Orb 1 Expedition Logbook 33,150 
  Expedition Logbook /9 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.67 Chaos Orb 1 Expedition Logbook 151,279 
- 1 Divine Orb 9.31 Expedition Logbook 43,414 
- 37.6 Exalted Orb 1 Expedition Logbook 35,515 
- 1.93 Greater Chaos Orb 1 Expedition Logbook 189 
- 1 Orb of Annulment 1.41 Expedition Logbook 181 
+ 2.64 Chaos Orb 1 Expedition Logbook 141,094 
+ 1 Divine Orb 9.42 Expedition Logbook 41,353 
+ 37 Exalted Orb 1 Expedition Logbook 33,150 
+ 2 Greater Chaos Orb 1 Expedition Logbook 238 
+ 1 Orb of Annulment 1.54 Expedition Logbook 197 
  1 Perfect Exalted Orb 5.75 Expedition Logbook 23 
  8.43 Greater Exalted Orb 1 Expedition Logbook 21 
  30 Orb of Augmentation 1 Expedition Logbook 1 

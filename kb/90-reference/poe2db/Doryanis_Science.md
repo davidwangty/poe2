@@ -1,6 +1,6 @@
 # 多里亞尼的科學 / Doryani's Science
 
-> 來源 https://poe2db.tw/tw/Doryanis_Science · 擷取 2026-12-23T20:32:30.091Z
+> 來源 https://poe2db.tw/tw/Doryanis_Science · 擷取 2026-12-24T04:03:54.851Z
 
 ## 繁中內容
 
@@ -130,8 +130,8 @@ EndgameClassQuestDoryani ">
  完成地圖時有 10 %解鎖周遭一張地圖
  一切都是相連的。偉大計劃……我幾乎能看見它的意圖……
  截流攔河 多里亞尼的科學 T4 
- 阿茲莫里魂靈 可以 影響 稀有 怪物
  阿茲莫里魂靈 僅會在達到最大強化時 附身 至怪物
+ 阿茲莫里魂靈 可以 影響 稀有 怪物
  map tormented spirits touched rare monster +% power when slain [100] 
  現實之下有某種能量在流動。難道說……？
  偉大遺跡 多里亞尼的科學 T4 
@@ -288,8 +288,8 @@ Opening the Strongbox activates the Construct
  10 % chance when completing a Map to make nearby Maps accessible
  It's all connected. The Grand Project... I can almost see its intent...
  Dam the River Doryani's Science T4 
- Azmeri Spirits may Influence Rare monsters
  Azmeri Spirits only Possess monsters after reaching maximum empowerment
+ Azmeri Spirits may Influence Rare monsters
  map tormented spirits touched rare monster +% power when slain [100] 
  There's some sort of energy flow underneath reality. Could it be...?
  Remnants of Greatness Doryani's Science T4 

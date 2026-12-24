@@ -1,6 +1,6 @@
 # 毒蛇噬咬 / Viper's Bite
 
-> 來源 https://poe2db.tw/tw/Vipers_Bite · 擷取 2026-12-21T01:09:21.637Z
+> 來源 https://poe2db.tw/tw/Vipers_Bite · 擷取 2026-12-24T04:08:42.688Z
 
 **說明:** 向前猛衝並使用塗毒利刃刺擊目標。若目標處於中毒狀態，該目標身上所有的普通中毒都會轉化為壞死劇毒，並刷新其持續時間。處於重度中毒狀態的目標將被標記，刺擊這些目標時會引誘巨蛇攻擊牠們，施加更多壞死劇毒。巨蛇在現身時會造成傷害，並在巨顎猛然閉合時再次造成傷害。
 
@@ -30,8 +30,6 @@ SkillGemVipersBite ">
  base skill show average damage instead of dps [1] 
  is area damage [1] 
  melee conditional step distance [10] 
- 來自品質的額外效果： 
- 造成之 中毒 具有 (0 — 20) %更多 幅度 
  蝮蛇 
  攻擊傷害: (128 — 218)% 
  擊中 時施加 中毒 
@@ -113,8 +111,9 @@ SkillGemVipersBite ">
  Metadata/Items/Gems/SkillGemVipersBite
  ActiveSkillsCode
  vipers_bite
- Version history /2 
+ Version history /3 
  版本 Changes 
+ 1.0.1 * 修正了一個「 毒蛇噬咬 」的品質加成即使沒有效果，仍會顯示在打擊分頁中的問題。這純屬描述改動。
  1.0.0B * 修正了「毒蛇噬咬」沒有魔力消耗的問題。
  1.0.0 - 全新技能： 毒蛇噬咬 ：
  Supported By /273 
@@ -463,8 +462,8 @@ SkillGemVipersBite ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  毒蛇噬咬 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  毒蛇噬咬 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -569,7 +568,7 @@ SkillGemVipersBite ">
  輔助 近戰 攻擊 。若你在過去八秒內以 投射物 攻擊 擊中 ，被輔助的技能造成的 近戰 傷害便會提高，但自身不會造成 投射物 傷害。
  毒蛇噬咬 
  追擊 III 階級: 5 (物品等級 55)
- 輔助 近戰 攻擊 。若你在過去兩秒內以 投射物 攻擊 擊中 ，被輔助的技能造成的 近戰 傷害便會提高，但自身不會造成 投射物 傷害。
+ 輔助會 擊中 的 近戰 攻擊 。若你在過去四秒內以 投射物 攻擊 擊中 ，被輔助的技能會造成更多 近戰 傷害，但自身無法造成 投射物 傷害。
  毒蛇噬咬 
  無遠弗屆 輔助會在一定範圍造成傷害的 攻擊 技能。被輔助的技能會大幅增加範圍效果，但對附近目標擁有更少 命中 。
  毒蛇噬咬 
@@ -672,7 +671,7 @@ SkillGemVipersBite ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  毒蛇噬咬 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  毒蛇噬咬 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -774,8 +773,7 @@ SkillGemVipersBite ">
  毒蛇噬咬 
  全境瀆神 階級: 5 (物品等級 55)
  輔助由自身的技能。被輔助的技能在使用時會消耗一具 屍體 ，以造成更多 混沌 傷害。
- 毒蛇噬咬 
- 冰淞 階
+ 毒蛇
 ```
 
 ## English
@@ -802,8 +800,6 @@ less damage
  base skill show average damage instead of dps [1] 
  is area damage [1] 
  melee conditional step distance [10] 
- Additional Effects From Quality: 
- (0 — 20) % more Magnitude of Poison inflicted
  Serpent 
  Attack Damage: (128 — 218)% 
  Hits inflict Poison 
@@ -884,8 +880,9 @@ enemy it has killed in this area, up to 50%
  Metadata/Items/Gems/SkillGemVipersBite
  ActiveSkillsCode
  vipers_bite
- Version history /2 
+ Version history /3 
  Version Changes 
+ 1.0.1 * Fixed a bug where Viper's Bite 's quality bonus displayed in the Strike tab despite having no effect there. This is purely a description change.
  1.0.0B * Fixed a bug where Viper's Bite had no Mana cost.
  1.0.0 - New Skill: Viper's Bite .
  Supported By /273 
@@ -1147,5 +1144,5 @@ enemy it has killed in this area, up to 50%
  Viper's Bite 
  Uhtred's Omen Supports Skills which have levels, granting them many additional levels as long as exactly one other Support Gem is Supporting the Skill.
  Viper's Bite 
- Uhtred's Augury Supports Skills which have levels, granting them many additional levels
+ Uhtred's Augury
 ```

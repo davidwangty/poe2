@@ -1,6 +1,6 @@
 # 酸性靈藥 / Acidic Concoction
 
-> 來源 https://poe2db.tw/tw/Acidic_Concoction · 擷取 2026-12-21T00:45:00.702Z
+> 來源 https://poe2db.tw/tw/Acidic_Concoction · 擷取 2026-12-24T04:02:04.733Z
 
 **說明:** 消耗魔力藥劑的充能，投出一個爆炸瓶，對一片區域造成物理攻擊傷害，若擊中處於中毒狀態的目標則會創造一團易燃的毒性氣體雲霧。若該毒霧被引爆技能擊中則將會引爆，產生火焰爆炸。若擊中的目標處於中毒狀態，目標身上所有的普通中毒皆會轉化為壞死劇毒並刷新其持續時間。此傷害並不基於你的空手傷害，所以不視為空手攻擊。
 
@@ -150,7 +150,7 @@ SkillGemAscendancyPoisonousConcoction ">
  Version history /1 
  版本 Changes 
  0.4.0 * 「 酸性靈藥 」現在無法再消耗中毒，亦無法從非生命物體（如「藤箭」的植物）觸發「強酸爆發」。
- Supported By /252 
+ Supported By /253 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  酸性靈藥 
@@ -459,8 +459,8 @@ SkillGemAscendancyPoisonousConcoction ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  酸性靈藥 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  酸性靈藥 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -630,6 +630,9 @@ SkillGemAscendancyPoisonousConcoction ">
  毒蛇之霧 階級: 3 (物品等級 33)
  輔助會創造 毒霧 的技能，使氣雲中佈滿毒蛇，週期性地撕咬敵人並對其造成傷害與 緩速 。
  酸性靈藥 
+ 毒性殘留 階級: 3 (物品等級 33)
+ 輔助能產生 毒 霧的技能，使其為你或你的 友方 所發射且穿過毒霧的 投射物 附上一層 中毒 塗層。帶有塗層的 投射物 在 擊中 時會造成 中毒 。
+ 酸性靈藥 
  冰冷同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 冰冷 傷害，但造成更少 火焰 和 閃電 傷害。
  酸性靈藥 
@@ -645,7 +648,7 @@ SkillGemAscendancyPoisonousConcoction ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  酸性靈藥 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  酸性靈藥 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -754,8 +757,7 @@ SkillGemAscendancyPoisonousConcoction ">
  激怒 階級: 2 (物品等級 16)
  輔助 擊中 目標時可造成傷害的技能，使被輔助的技能的所有傷害 獲得 來源改為被視為 獲得 額外 冰冷 傷害。
  酸性靈藥 
- 仙饌蜜酒 I 階級: 2 (物品等級 16)
- 輔助由自身使用且會 擊中 的技能。被輔助的技能會消耗一定百分比的最大魔力 藥劑 充能，且每消耗一點魔力 藥劑 充能，便會 獲得 一定傷害百
+ 
 ```
 
 ## English
@@ -904,7 +906,7 @@ SkillGemAscendancyPoisonousConcoction ">
  - (NEW) Acidic Concoction: Now creates a Gas Cloud if at least one poisoned enemy is hit. The gas cloud deals 20% more damage and has 30% more area of effect per poison removed from the target with the most poisons.
  0.4.0 - Acidic Concoction can no longer Consume Poison nor trigger Acidic Burst from inanimate objects (like Vine Arrow's plant).
  0.3.0 - Poisonous Concoction, granted by the Poisonous Concoction Notable Passive Skill choice, has been renamed to Acidic Concoction. This Concoction Consumes charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area. The thrown flask Consumes Poison on Hit to cause an Acidic Burst which deals Damage based on the highest expected remaining Damage of Poison on the target. Acidic Concoction and Acidic Burst cannot Poison. Acidic Burst deals unscalable physical damage equal to 150% of the expected remaining damage of the consumed poison, and has 30% more area of effect per poison affecting the enemy.
- Supported By /252 
+ Supported By /253 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Acidic Concoction 

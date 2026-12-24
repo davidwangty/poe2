@@ -1,6 +1,6 @@
-# 易怒 I / Short Fuse I
+# 短引線 I / Short Fuse I
 
-> 來源 https://poe2db.tw/tw/Short_Fuse_I · 擷取 2026-12-15T08:44:47.788Z
+> 來源 https://poe2db.tw/tw/Short_Fuse_I · 擷取 2026-12-24T04:07:13.681Z
 
 **說明:** 輔助在經過一段時間後引爆的技能，縮短其引爆前的時間。
 
@@ -10,7 +10,7 @@
 
 ```text
 SupportGemExpedite "> 
- 易怒 I 
+ 短引線 I 
  輔助 
  階級: 2 (物品等級 16) 
  類別 : 易怒 
@@ -30,14 +30,14 @@ SupportGemExpedite ">
  9 冰鏃箭矢 , 燃油擲彈 
  13 毒素領域 , 集束擲彈 , 集束陷阱 
  Family
- 易怒 II 
+ 短引線 II 
  來自 /1
  未切割的輔助寶石（等級 2） 
  Level Effect /1 
  Id
  ShortFuseSupport
  BaseType 
- 易怒 I
+ 短引線 I
  Class 
  輔助寶石 
  ItemType

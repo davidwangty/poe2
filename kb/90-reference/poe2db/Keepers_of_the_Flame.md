@@ -1,6 +1,6 @@
 # 黯焰看守者 / Keepers of the Flame
 
-> 來源 https://poe2db.tw/tw/Keepers_of_the_Flame · 擷取 2026-12-23T20:33:54.177Z
+> 來源 https://poe2db.tw/tw/Keepers_of_the_Flame · 擷取 2026-12-24T04:05:23.863Z
 
 ## 繁中內容
 

@@ -1,6 +1,6 @@
 # 彈射 II / Ricochet II
 
-> 來源 https://poe2db.tw/tw/Ricochet_II · 擷取 2026-12-21T17:18:11.259Z
+> 來源 https://poe2db.tw/tw/Ricochet_II · 擷取 2026-12-24T04:06:49.229Z
 
 **說明:** 輔助所有會創造投射物的技能，讓這些投射物在擊中地形時，有機會造成連鎖。
 
@@ -49,7 +49,7 @@ SupportGemRicochetTwo ">
  1.0.0 - 彈射 II ：現在賦予「被輔助技能的投射物有 100% 機率從地形額外連鎖一次」（原為 50%），且現在擁有 120% 消耗倍率（原為 100%）。
  0.5.0 * 原先具有固定投射物數量的技能（例如：冰川之槍 ），現在也可以受到「將投射物數量詞綴轉化套用至其他效果」之機制的加成（例如：彈射 III 輔助）。
  0.4.0 * 「 彈射 III 」輔助寶石已被移除。
- Supported Gem /99 
+ Supported Gem /100 
  熔火爆破 刺穿地上的熔融岩石並投向目標。該 投射物 會在撞擊時爆炸，對敵人造成傷害，對其後方扇形範圍發散出破片。
  閃電箭矢 對目標射出一發充滿閃電能量的箭矢，擊中敵人或牆壁時，箭矢會向附近的敵人發射 連鎖 的 閃電 光束。
  閃電長矛 投出所持長矛的一個複製品。它會在擊中敵人時爆發，對大範圍內多個其他敵人射出第二發閃電箭 投射物 。在可能的情況下會消耗一個 狂怒球 ，使主要長矛在衝擊時分裂成多個複製品，隨後每個複製品都會爆炸。
@@ -117,6 +117,7 @@ SupportGemRicochetTwo ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  火山 從大地抬升出一座火山，對站立其中的一人造成傷害並噴發一陣熔岩 投射物 。當火山存在時， 重擊 它會造成額外的投射物噴發。 引導 此技能會使其在初次噴發時更加殘暴，但不影響後續的 投射物 。
  爆炸擲彈 發射一顆彈跳 擲彈 ，引信燃燒完畢後，會造成極具破壞性的猛烈爆炸。
  閃光擲彈 發射一顆彈跳 擲彈 ，引信燃燒完畢後引發會 致盲 且 擊暈 的爆炸。
@@ -185,7 +186,7 @@ SupportGemRicochetTwo ">
  裂碎
  寒冰碎片
  黯光懼靈 召喚一個會使被 擊中 的敵人陷入觀察者的凝視的無敵黯光懼靈 召喚物 。擊殺這些敵人，或是在敵人為 稀有 或 傳奇 時 擊中 它們，會[Triggers|觸發]汙穢之眼以召喚暫時的 召喚物 。
- 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在 準備姿態 下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
  午夜飛掠 將你的 盾牌 當作 投射物 擲出，其會於飛行至最大距離時 迴旋 。此技能在 盾牌 飛行途中會被夜殞之擁取代。以夜殞之擁破壞 冰晶 或接住 迴旋 的 盾牌 會無視此技能的冷卻時間。
  熔火噴濺 對擊中的目標發射熔岩 投射物 ，會於掉落在周遭時爆炸，在範圍內造成 攻擊 傷害。
  維里西姆顯化 啟動時，以 攻擊 擊中 會消耗 符文保護 以召喚一個維里西姆顯化，一個會迅速 攻擊 周遭敵人、無視號令的短暫 暫時召喚物 。敵人不會主動與這些 召喚物 交戰，並可穿越它們。
@@ -195,6 +196,9 @@ SupportGemRicochetTwo ">
  嗜血潛獵 鎖定你的獵物並逼近取其性命，進入 潛行 狀態並創造一個 幽影 。系統會隨機選擇附近一名敵人作為你的獵物，而附近所有其他敵人則會受到死神之觸影響，縮短其偵測範圍。擊殺你的獵物會治療你，並 觸發 一把浸血匕首在受死神之觸影響的敵人之間 連鎖 彈射。此技能可在使用其他技能期間施放以中斷當前技能。
  嗜血潛獵
  死神匕首
+ 震盪陷阱 投擲一個 觸發 時會釋放一道強力衝擊波的 陷阱 ，造成顯著的 沉重暈眩 累積。被 擊中 的 冰凍 目標其冰霜外殼會碎裂並引爆；被 點燃 的目標會釋放出在碰撞時爆炸，並將 點燃 擴散 為 點燃地面 的 投射物 ；且範圍內的任何毒霧都會擴張。
+ 震盪陷阱
+ 震盪陷阱
  急凍陷阱 投擲一個 陷阱 ，在 觸發 時釋放一道冰寒衝擊波，緊接著引發一連串小型爆炸，具有極高機率 冰凍 目標。從目標身上 抽取穿刺 會 觸發 寒冰碎片 。
  急凍陷阱
  急凍陷阱
@@ -208,7 +212,7 @@ SupportGemRicochetTwo ">
  集束陷阱 投擲一個在 觸發 時會發射大量小型炸彈 投射物 的 陷阱 。炸彈會在延遲後或被 引爆 時爆炸。陷阱與炸彈在爆炸時皆會以破片 穿刺 敵人。
  集束陷阱
  集束陷阱
- 毒蛇鞭笞 投擲一枚在 潛行 狀態下使用時會 連鎖 並吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會根據毒蛇鞭笞的傷害，將其身上的普通 中毒 替換為 壞死劇毒 。
+ 毒蛇鞭笞 投擲一枚會吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會在目標之間 連鎖 ，並將該目標身上的非 壞死 中毒 擴散 至每個後續被 擊中 的目標。
  飛鏢陷阱 此技能會在你的 危險 被啟動時 觸發 ，並朝十字方向發射可造成 癱瘓 與 中毒 的飛鏢。
  馬雷葛蘿的抽取 引導 馬雷葛蘿之力，伸出手臂將前方目標身上的 穿刺 強行扯出，把碎片吸入手中。釋放技能時會將這些碎片發射出去。
  雷霆震懾 透過施加 感電 來累積 榮耀 。當 榮耀 達到上限時，為你的武器賦予 閃電 增益 ，持續一段時間，在 近戰 擊中 時 觸發 蓄能雷彈，並使 攻擊 附加額外 閃電 傷害。
@@ -275,7 +279,7 @@ SupportGemRicochetTwo ">
  1.0.0 - Ricochet II :Now grants Projectiles from Supported Skills have 100% chance to Chain an additional time from terrain (previously 50%), and now has a Cost Multiplier of 120% (previously 100%).
  0.5.0 * Skills with a fixed number of projectiles (such as Glacial Lance ) can now benefit from effects that cause projectile count modifiers to apply to something else instead (such as Ricochet III Support).
  0.4.0 - Disabled the Ricochet III Support Gem.
- Supported Gem /99 
+ Supported Gem /100 
  Molten Blast Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.
  Lightning Arrow Fire a charged arrow at the target. On hitting an enemy or wall, the arrow will fire Chaining Lightning beams at nearby enemies.
  Lightning Spear Throw a single copy of your spear. When it hits an enemy it bursts, firing secondary lightning bolt Projectiles at multiple other enemies within a large area around it. Consumes a Frenzy Charge if possible to cause the main spear to split into multiple copies on impact, each of which then bursts.
@@ -343,6 +347,7 @@ SupportGemRicochetTwo ">
  Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
  Mist Raven
  Command: {0} 
+ Mirror Breaker
  Volcano Uplift a volcano from the earth, damaging enemies standing on it and releasing a spray of molten Projectiles . While the volcano persists, Slamming it will cause another Projectile spray. Channelling this Skill for longer makes the initial eruption more violent, but does not affect subsequent Projectile sprays.
  Explosive Grenade Fire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires.
  Flash Grenade Fire a bouncing Grenade that unleashes a Blinding , Stunning explosion when its fuse expires.
@@ -407,5 +412,5 @@ SupportGemRicochetTwo ">
  Ancestral Spirits This skill is Triggered each time you summon a Totem , summoning an Ancestral Spirit Minion to fight for you. If the Totem dies then the Ancestral Spirit triggered by it's summoning will die too.
  Cluster Grenade Fire a bouncing Grenade that explodes when its fuse expires, throwing out a ring of mini Grenades that explode when they come to a stop.
  Oil Barrage Shapeshift into a Wyvern and spit Oil at enemies, creating Oil Ground where the Projectiles land. Consumes Power Charges if possible to instead Channel a sustained barrage of electrified Oil that does not create Oil Ground . Projectiles are fired in sequence, allowing multiple Projectiles to Hit the same target.
- Shred Shapeshift into a Werewolf and lash out with a flurry of claw swipes. The first Attack can dash to faraway enemies a
+ Shred Shapeshift into a Werewolf and lash out with a flurry of claw swipes. The first Attack can dash to 
 ```

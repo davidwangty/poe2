@@ -1,6 +1,6 @@
 # 史瓦林 磨煉塔盾 / Svalinn Crucible Tower Shield
 
-> 來源 https://poe2db.tw/tw/Svalinn · 擷取 2026-12-20T01:35:30.026Z
+> 來源 https://poe2db.tw/tw/Svalinn · 擷取 2026-12-24T04:07:37.906Z
 
 **說明:** +(50—100)最大符文保護
 增加(200—300)%護甲值
@@ -112,7 +112,7 @@ You take (0—20)% of damage from Blocked Hits
  Family AdditionalBlock Domains 物品 (1) GenerationType 傳奇 (3) Stats base block % damage taken 0 — 20 Global 
  傷害 格擋 率會 帶來幸運 
  Family IncreasedBlockChance Domains 物品 (1) GenerationType 傳奇 (3) Stats base block chance luck 1 — 1 Global 
- Family GrantedSkill Domains 物品 (1) GenerationType 傳奇 (3) Craft Tags skill 
+ Grants 賦予技能: 格擋時施放 Family GrantedSkill Domains 物品 (1) GenerationType 傳奇 (3) Craft Tags skill 
  +(50 — 100) 最大 符文保護 
  Family LocalRunicWard Domains 物品 (1) GenerationType 傳奇 (3) Stats local ward 50 — 100 區域 
  Craft Tags runic_ward 
@@ -243,7 +243,7 @@ but it was the smiths who delved into the secrets it held.
  Family AdditionalBlock Domains Item (1) GenerationType Unique (3) Stats base block % damage taken 0 — 20 Global 
  Chance to Block Damage is Lucky 
  Family IncreasedBlockChance Domains Item (1) GenerationType Unique (3) Stats base block chance luck 1 — 1 Global 
- Family GrantedSkill Domains Item (1) GenerationType Unique (3) Craft Tags skill 
+ Grants Grants Skill: Cast on Block Family GrantedSkill Domains Item (1) GenerationType Unique (3) Craft Tags skill 
  +(50 — 100) to maximum Runic Ward 
  Family LocalRunicWard Domains Item (1) GenerationType Unique (3) Stats local ward 50 — 100 Local 
  Craft Tags runic_ward 

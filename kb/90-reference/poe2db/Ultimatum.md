@@ -1,6 +1,6 @@
 # 最後通牒 / Ultimatum
 
-> 來源 https://poe2db.tw/tw/Ultimatum · 擷取 2026-12-23T20:23:48.925Z
+> 來源 https://poe2db.tw/tw/Ultimatum · 擷取 2026-12-24T04:08:25.319Z
 
 ## 繁中內容
 

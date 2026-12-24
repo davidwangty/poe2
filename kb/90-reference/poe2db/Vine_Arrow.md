@@ -1,6 +1,6 @@
 # 藤蔓箭矢 / Vine Arrow
 
-> 來源 https://poe2db.tw/tw/Vine_Arrow · 擷取 2026-12-15T13:22:18.459Z
+> 來源 https://poe2db.tw/tw/Vine_Arrow · 擷取 2026-12-24T04:08:41.461Z
 
 **說明:** 朝空中發射一支箭矢，在短時間後落地，對敵人造成傷害，並在著地點生長出一株植物。該植物會生長出藤蔓並纏繞附近的敵人，緩速其移動速度並造成混沌持續傷害。植物可以被施加中毒，使其造成更多傷害。
 
@@ -135,7 +135,7 @@ SkillGemVineArrow ">
  * 修正透過教徒巨錘基礎類型上的固定詞綴造成擴散傷害時，部分物體（如藤蔓箭矢的植物）被錯誤地視為目標的錯誤。
  * 修正圍城爆發會鎖定藤蔓箭矢植物和冰牆冰晶的錯誤。
  * 修正藤蔓箭矢無法緩速敵人的錯誤。
- Supported By /250 
+ Supported By /249 
  火焰同調 階級: 1
  輔助任何會 擊中 的技能，使其 獲得 火焰 傷害，但造成更少 冰冷 和 閃電 傷害。
  藤蔓箭矢 
@@ -433,8 +433,8 @@ SkillGemVineArrow ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  藤蔓箭矢 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  藤蔓箭矢 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -520,8 +520,6 @@ SkillGemVineArrow ">
  藤蔓箭矢 
  破壞姿態 階級: 3 (物品等級 33)
  輔助 攻擊 ，使其對完全 護甲破壞 的目標造成 目眩 。
- 藤蔓箭矢 
- 狂暴 輔助由自身使用的技能。若有可消耗的狂怒球，在使用被輔助的技能時，會消耗一顆 狂怒球 並大幅提高 技能速度 。被輔助的技能不能產生 狂怒球 。無法輔助本身就已經會消耗 狂怒球 的技能。
  藤蔓箭矢 
  終止 階級: 2 (物品等級 16)
  輔助由自身使用的 攻擊 。每次使用被輔助的技能會提高其 攻擊 速度，但在短時間內過於頻繁使用，便無法使用該技能。 持續 技能則會改為在使用期間週期性的獲得 攻擊 速度。
@@ -617,7 +615,7 @@ SkillGemVineArrow ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  藤蔓箭矢 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  藤蔓箭矢 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -751,7 +749,10 @@ SkillGemVineArrow ">
  活體閃電 II 階級: 4 (物品等級 45)
  輔助會 擊中 的技能。當這些技能以 擊中 造成 閃電 傷害時，會 觸發 活體閃電以召喚數道活體閃電，並多次使用 對應 的活體電光技能。目標不會直接與這些閃電交戰，且可以穿過它們。無法輔助由 召喚物 使用的技能。
  藤蔓箭矢 
- 磁化電極 
+ 磁化電極 階級: 3 (物品等級 33)
+ 輔助會 擊中 的技能。當被輔助的技能 擊中 一名位於其他 被感電 或 觸電 目標周圍的目標時，會觸發電極裂隙，將周遭目標不斷吸入， 阻礙 他們並每隔一段時間造成 閃電 傷害。
+ 藤蔓箭矢 
+ 艾
 ```
 
 ## English
@@ -886,7 +887,7 @@ SkillGemVineArrow ">
  * Fixed a bug where Siege Cascade was targeting Vine Arrow plants and Frostwall Ice Crystals.
  * Fixed a bug where Vine Arrow was not slowing enemies.
  0.1.0e * Vine Arrow 's Damage over Time has been adjusted, it is now slightly higher at Lower Levels, and substantially lower at Higher Levels. The intention of this ability was that you poison it to spread poisons, as opposed to the vine itself dealing immense amounts of Damage.
- Supported By /250 
+ Supported By /249 
  Fire Attunement Tier: 1
  Supports any Skill that Hits , causing it to Gain Fire damage but deal less Cold and Lightning damage.
  Vine Arrow 

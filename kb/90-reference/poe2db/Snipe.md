@@ -1,6 +1,6 @@
 # 狙擊 / Snipe
 
-> 來源 https://poe2db.tw/tw/Snipe · 擷取 2026-12-21T18:44:57.314Z
+> 來源 https://poe2db.tw/tw/Snipe · 擷取 2026-12-24T04:07:23.393Z
 
 **說明:** 引導來為你的弓充能，接著放出一發強力射擊。在完美時機釋放會使箭矢在撞擊時爆炸，並在直接擊中時消耗冰凍。消耗冰凍會進一步強化爆炸。
 
@@ -145,7 +145,7 @@ SkillGemSnipe ">
  39 217 788% 788% 4934% 14293% 
  40 231 828% 828% 5262% 15722% 
  關鍵字
- Hit , Physical damage , Cold damage , 攻擊速度 , Freeze , 消耗 , 潛行 
+ Hit , Physical damage , Cold damage , 攻擊速度 , Freeze , 詞綴 , 消耗 , 潛行 
  Id
  Snipe
  BaseType 
@@ -498,8 +498,8 @@ SkillGemSnipe ">
  神經超載 階級: 3 (物品等級 33)
  輔助任何會 擊中 的技能。當附近目標 可觸電 時會被標記，以被輔助的技能擊中被標記的目標會對其造成 觸電 。
  狙擊 
- 衰敗 階級: 1
- 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 [ArmourBreak|完全 護甲 破壞的技能。
+ 腐蝕 階級: 1
+ 輔助任何會 擊中 的技能，造成 中毒 並且會 破壞 目標的 護甲 。無法輔助會 消耗 完全 護甲 破壞的技能。
  狙擊 
  爆裂瘟疫 階級: 2 (物品等級 16)
  輔助任何會 擊中 的技能，使其造成 中毒 的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由 召喚物 使用的技能。
@@ -702,7 +702,7 @@ SkillGemSnipe ">
  魔力偷取 階級: 2 (物品等級 16)
  輔助會 擊中 的 攻擊 ，使其 物理 傷害 偷取 魔力。
  狙擊 
- 歐辛的誓言 輔助會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
+ 歐辛的誓言 輔助任何會 擊中 敵人的技能，使其 魔力偷取 基於 元素 傷害而不是 物理 傷害。
  狙擊 
  混沌同調 階級: 3 (物品等級 33)
  輔助會 擊中 敵人的技能，使其 獲得 混沌 傷害，但消耗更多魔力。
@@ -716,7 +716,7 @@ SkillGemSnipe ">
  霜咬 II 階級: 3 (物品等級 33)
  輔助由你自身使用或 觸發 的傷害性技能與 戰吼 。使用被輔助技能 冰凍 目標時，會獲得一個短暫以 冰冷 灌注你傷害的 增益 。
  狙擊 
- 瓦特爾的復仇 輔助由自身使用或 觸發 、且可以 擊中 的 攻擊 和 戰吼 技能。以被輔助的技能 冰凍 一名敵人會短暫的以 冰冷 傷害強化自身和友方
+ 瓦特爾的復仇 輔助由自身使用或 觸發 、且可以 擊中 的 攻擊 和 戰吼 技能。以被輔助的技能 冰凍 一名敵人會短暫的以 冰冷 傷害強化自身和友方，持續一段時
 ```
 
 ## English
@@ -857,7 +857,7 @@ Deals (0 — 20) % more damage
  39 217 788% 788% 4934% 14293% 
  40 231 828% 828% 5262% 15722% 
  Acronym
- Hit , Physical damage , Cold damage , Attack speed , Freeze , Consume , Stealth 
+ Hit , Physical damage , Cold damage , Attack speed , Freeze , Modifiers , Consume , Stealth 
  Id
  Snipe
  BaseType 
@@ -1066,5 +1066,5 @@ Deals (0 — 20) % more damage
  Supports Attacks you use yourself that Hit . Hit damage from Supported Skills is Lucky if you are Surrounded .
  Snipe 
  Haemocrystals Tier: 2 (Item Level 16)
- Supports Attacks you use yourself that Hit . Supporte
+ Supports Attacks you use yourself that Hi
 ```

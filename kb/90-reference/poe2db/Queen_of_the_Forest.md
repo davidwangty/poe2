@@ -1,6 +1,6 @@
 # 森林之后 走私者外套 / Queen of the Forest Smuggler Coat
 
-> 來源 https://poe2db.tw/tw/Queen_of_the_Forest · 擷取 2026-12-20T01:35:37.249Z
+> 來源 https://poe2db.tw/tw/Queen_of_the_Forest · 擷取 2026-12-24T04:06:27.038Z
 
 **說明:** 增加(250—300)%閃避值
 (-15—-10)%火焰抗性
@@ -17,41 +17,6 @@ Increases Movement Speed by 25%, plus 1% per 600 Evasion Rating, up to a maximum
 ## 繁中內容
 
 ```text
-森林之后 走私者外套 - 流亡2編年史, Path of Exile Wiki tw 
- Update cookie preferences
- 流亡2 編年史 
- 物品 
- 物品 
- 寶石 
- 技能寶石 
- 輔助寶石 
- 精神寶石 
- Lineage Supports 
- 詞綴 
- 詞綴 
- Keywords 
- 褻瀆詞綴 
- 工藝 
- 任務 
- 任務 
- 昇華職業 
- 天賦樹 
- Act 
- 換界石 
- 贊助 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  傳奇 "> 森林之后
  森林之后 
  走私者外套 
@@ -159,41 +124,6 @@ Increases Movement Speed by 25%, plus 1% per 600 Evasion Rating, up to a maximum
 ## English
 
 ```text
-Queen of the Forest Smuggler Coat - PoE2DB, Path of Exile Wiki us 
- Update cookie preferences
- PoE2 DB 
- Item 
- Item 
- Gem 
- Skill Gems 
- Support Gems 
- Spirit Gems 
- Lineage Supports 
- Modifiers 
- Modifiers 
- Keywords 
- Desecrated Modifiers 
- Crafting 
- Quest 
- Quest 
- Ascendancy Classes 
- Passive Skill Tree 
- Act 
- Waystones 
- Patreon 
- PoE DB 
- TW 繁體中文 
- CN 简体中文 
- US English 
- KR 한국어 
- RU Русский 
- JP Japanese 
- FR Français 
- DE Deutsch 
- TH ภาษาไทย 
- PO Português 
- ES Spanish 
- TR Turkish 
  Unique "> Queen of the Forest
  Queen of the Forest 
  Smuggler Coat 

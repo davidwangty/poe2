@@ -1,6 +1,6 @@
 # 卓越維里西姆 / Exceptional Verisium
 
-> 來源 https://poe2db.tw/tw/Exceptional_Verisium · 擷取 2026-12-23T19:39:59.484Z
+> 來源 https://poe2db.tw/tw/Exceptional_Verisium · 擷取 2026-12-24T04:04:13.621Z
 
 ## 繁中內容
 
@@ -45,14 +45,14 @@ CurrencyVerisiumMetal2 ">
  卓越維里西姆 /2 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.25 崇高石 1 卓越維里西姆 3,091 
- 1 混沌石 1 卓越維里西姆 40 
+ 2.29 崇高石 1 卓越維里西姆 3,282 
+ 1 混沌石 1 卓越維里西姆 78 
  卓越維里西姆 /2 
  TW Realm Economy / Wiki 
  24h Value 24h volume traded 
- 2.25 崇高石 1 卓越維里西姆 3,091 
- 1 混沌石 1 卓越維里西姆 40 
- 符文鍛造 /94 
+ 2.29 崇高石 1 卓越維里西姆 3,282 
+ 1 混沌石 1 卓越維里西姆 78 
+ 符文鍛造 /103 
  符鍛獻祭法衣 護甲值 : 200 
  閃避值 : 182 
  能量護盾 : 56 
@@ -177,6 +177,13 @@ CurrencyVerisiumMetal2 ">
  需求: 等級 55 , 54 力量 , 54 敏捷 
  擲彈 技能發射額外 1 個 投射物 
  符文鍛造: [DNT] Sanson's Pillars 轟擊十字弓 , 維里西姆 1835 , 卓越維里西姆 9 , 烏特雷的聖杯之徽 1 
+ 符鍛穿刺十字弓 物理 傷害: 27-129 
+ 暴擊 率: 12% 
+ 每秒攻擊次數: 1.55 
+ 裝填 時間: 0.85 
+ 需求: 等級 65 , 74 力量 , 74 敏捷 
+ 弩箭會額外 穿透 1 名目標
+ 符文鍛造: 先祖鋼弩 穿刺十字弓 , 卓越維里西姆 15 , 烏特雷的聖杯之徽 1 
  符煉蕁麻魔符 物理 傷害: 62-104 
  暴擊 率: 11% 
  每秒攻擊次數: 1.25 
@@ -663,6 +670,46 @@ CurrencyVerisiumMetal2 ">
  可骰出戒指詞綴
  催化劑可使用於此物品
  符文鍛造: 符煉貪婪鎧甲 , 卓越維里西姆 20 
+ 符煉酋長胸甲 護甲值 : 297 
+ 基礎移動速度: -0.05 
+ 保護: 172 
+ 需求: 等級 65 , 103 力量 
+ +20 精魂 
+ 符文鍛造: 利維坦 酋長胸甲 , 卓越維里西姆 20 , 奧爾羅斯的烈陽之徽 1 
+ 符煉分層鎖甲 護甲值 : 177 
+ 閃避值 : 161 
+ 基礎移動速度: -0.04 
+ 保護: 202 
+ 需求: 等級 65 , 57 力量 , 57 敏捷 
+ 增加 (15 — 20) % 冷卻時間恢復率 
+ 符文鍛造: 殞落之形 分層鎖甲 , 卓越維里西姆 40 , 烏特雷的聖杯之徽 1 
+ 符煉緊閉之盔 護甲值 : 115 
+ 閃避值 : 104 
+ 保護: 86 
+ 需求: 等級 55 , 43 力量 , 43 敏捷 
+ 符文鍛造: 光榮死者 緊閉之盔 , 卓越維里西姆 30 , 烏特雷的聖杯之徽 1 
+ 符煉奢華之冠 護甲值 : 54 
+ 能量護盾 : 15 
+ 保護: 282 
+ 需求: 等級 65 , 50 力量 , 50 智慧 
+ 符文鍛造: 受祈聖君 奢華之冠 , 維里西姆 1000 , 卓越維里西姆 10 , 烏特雷的聖杯之徽 1 
+ 符煉殘毀手套 護甲值 : 195 
+ 保護: 35 
+ 需求: 等級 65 , 80 力量 
+ 符文鍛造: 眾星援護 殘毀手套 , 卓越維里西姆 20 , 奧爾羅斯的烈陽之徽 1 
+ 符煉豐碑脛甲 護甲值 : 49 
+ 保護: 211 
+ 需求: 等級 65 , 86 力量 
+ 符文鍛造: 岡姆的穩重之靴 豐碑脛甲 , 卓越維里西姆 20 , 烏特雷的聖杯之徽 1 
+ 符煉羽翼輕鞋 保護: 50 
+ 符文鍛造: 盟誓之跡 羽翼輕鞋 , 卓越維里西姆 40 , 奧爾羅斯的烈陽之徽 1 
+ 符煉神化紋章盾 護甲值 : 56 
+ 能量護盾 : 16 
+ 基礎移動速度: -0.015 
+ 保護: 150 
+ 需求: 等級 65 , 50 力量 , 50 智慧 
+ 賦予技能: 舉盾 
+ 符文鍛造: 幻芒聖盾 神化紋章盾 , 卓越維里西姆 30 , 奧爾羅斯的烈陽之徽 1 
  Edit 
  Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
  Sites
@@ -722,20 +769,21 @@ Shift click to unstack.
  Exceptional Verisium /3 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Chaos Orb 6.98 Exceptional Verisium 179,882 
- 1.9 Exalted Orb 1 Exceptional Verisium 108,955 
- 1 Divine Orb 112 Exceptional Verisium 47,414 
- Exceptional Verisium /7 
+ 1 Chaos Orb 6.34 Exceptional Verisium 183,850 
+ 2.03 Exalted Orb 1 Exceptional Verisium 106,734 
+ 1 Divine Orb 88.2 Exceptional Verisium 44,444 
+ Exceptional Verisium /8 
  US Realm Economy / Wiki 
  24h Value 24h volume traded 
- 1 Chaos Orb 6.98 Exceptional Verisium 179,882 
- 1.9 Exalted Orb 1 Exceptional Verisium 108,955 
- 1 Divine Orb 112 Exceptional Verisium 47,414 
- 516 Verisium 1 Exceptional Verisium 53 
- 1 Orb of Chance 1 Exceptional Verisium 12 
- 1.38 Orb of Augmentation 1 Exceptional Verisium 8 
+ 1 Chaos Orb 6.34 Exceptional Verisium 183,850 
+ 2.03 Exalted Orb 1 Exceptional Verisium 106,734 
+ 1 Divine Orb 88.2 Exceptional Verisium 44,444 
+ 461 Verisium 1 Exceptional Verisium 84 
+ 1 Orb of Augmentation 1 Exceptional Verisium 10 
+ 1 Uncut Support Gem (Level 5) 1 Exceptional Verisium 1 
+ 1 Regal Orb 1 Exceptional Verisium 1 
  8 Vaal Orb 1 Exceptional Verisium 1 
- Runeforging /94 
+ Runeforging /103 
  Runeforged Sacrificial Regalia Armour : 200 
  Evasion Rating : 182 
  Energy Shield : 56 
@@ -860,6 +908,13 @@ Fangs of Agnar inflicts Bleeding
  Requires: Level 55 , 54 Str , 54 Dex 
  Grenade Skills Fire 1 additional Projectiles 
  Runeforging: [DNT] Sanson's Pillars Bombard Crossbow , Verisium 1835 , Exceptional Verisium 9 , Uhtred's Crest of the Chalice 1 
+ Runeforged Piercing Crossbow Physical Damage: 27-129 
+ Critical Hit Chance: 12% 
+ Attacks per Second: 1.55 
+ Reload Time: 0.85 
+ Requires: Level 65 , 74 Str , 74 Dex 
+ Bolts Pierce 1 additional targets
+ Runeforging: Ancestral Arbalest Piercing Crossbow , Exceptional Verisium 15 , Uhtred's Crest of the Chalice 1 
  Runemastered Nettle Talisman Physical Damage: 62-104 
  Critical Hit Chance: 11% 
  Attacks per Second: 1.25 
@@ -1139,13 +1194,5 @@ Fangs of Agnar inflicts Bleeding
  Requires: Level 70 , 163 Str 
  (200 — 300) % increased Freeze Buildup
  Runeforging: Twisted Empyrean Aberrant Sledge , Exceptional Verisium 40 , Olroth's Crest of the Sun 1 
- Runemastered Aberrant Sledge Physical Damage: 27.2-56.4 
- Cold Damage: 108.8-225.6 
- Critical Hit Chance: 5% 
- Attacks per Second: 1.2 
- Weapon Range: 1.5 
- Requires: Level 70 , 163 Str 
- local weapon implicit hidden % base damage is cold [80] 
- Runeforging: Twisted Empyrean Aberrant Sledge , Exceptional Verisium 40 , Olroth's Crest of the Sun 1 
- Runemastered Venerable Defender
+ Runemastere
 ```

@@ -1,6 +1,6 @@
 # 先行者高塔 / Precursor Towers
 
-> 來源 https://poe2db.tw/tw/Precursor_Towers · 擷取 2026-12-23T20:23:41.398Z
+> 來源 https://poe2db.tw/tw/Precursor_Towers · 擷取 2026-12-24T04:06:17.397Z
 
 **說明:** 先行者高塔是散布於整個輿圖各處的遠古建築。完成先行者高塔地圖可以揭露其周圍大片區域，並獲得一個碑牌。
 

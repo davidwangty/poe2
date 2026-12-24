@@ -1,6 +1,6 @@
 # 烏特雷的徵兆 / Uhtred's Omen
 
-> 來源 https://poe2db.tw/tw/Uhtreds_Omen · 擷取 2026-12-21T18:44:55.078Z
+> 來源 https://poe2db.tw/tw/Uhtreds_Omen · 擷取 2026-12-24T04:08:23.097Z
 
 **說明:** 輔助可升級的技能，若被輔助的技能恰好搭配一顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
 
@@ -42,7 +42,7 @@ SupportGemUhtredsOmen ">
  Version history /1 
  版本 Changes 
  0.5.0 * 「 烏特雷的徵兆 」：現在當被輔助的技能恰好被一顆輔助寶石修改時，賦予該技能寶石等級 +2（原為 +3）。
- Supported Gem /567 
+ Supported Gem /569 
  躍擊 朝著目標區域躍起，並在落地時以你的武器重擊並 擊退 範圍內的敵人。被踩到的敵人將會
 被推出去。
  重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
@@ -112,8 +112,8 @@ SupportGemUhtredsOmen ">
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
  電流印記 對一個目標施加 印記 ，使其更容易被 觸電 。當帶有印記的目標 觸電 時，印記會 啟動 ，賦予一個給予額外 閃電傷害 的 增益效果 並 消耗 該 印記 。當你持有該 增益效果 時， 標記 其他敵人會移除 增益效果 。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
- 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
+ 燃焰漩渦 朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成 火焰 傷害並 阻礙 身處其中的敵人。朝漩渦發射的箭矢、投擲的 長矛 與 十字弓 矢會被吸入其中，使漩渦朝四周噴射出一圈複製的 投射物 。漩渦會持續一段時間，或直到複製了一定數量的 投射物 為止。複製的 投射物 可被其他漩渦再次複製。 返回 或 連鎖 的 投射物 無法被複製。
  煉金師恩惠 啟動時，被動給予你 藥劑 使用次數，並使你 藥劑 的生命和魔力恢復也會套用在你 存在範圍 內的 友方 身上。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
@@ -154,7 +154,7 @@ SupportGemUhtredsOmen ">
  電弧 從施放者向目標敵人延伸出一道 閃電 之弧，並對其他附近敵人 連鎖 。情況許可時，會 消耗 閃電 灌注 來造成更多傷害並進一步 連鎖 。
  極地裝甲 啟動時，召喚一道會隨時間增強的寒冰屏障。當屏障處於增強階段時，擊中你的 近戰 攻擊 會移除一個階段，引發冰霜爆發，對攻擊者造成 冰冷 法術 傷害。
  元素要害 在短暫延遲後，對一片區域內的所有目標降下 詛咒 ，降低其 元素 抗性 。
- 燒毀 透過任何技能消耗魔力來獲得燃料，並使用累積的燃料施展一道 火焰 波浪，對你前方的敵人施加 點燃 。你 引導 的時間越長，火焰就越熾烈。情況許可時，會 消耗 一道 火焰 灌注 來產生 點燃地面 。使用此技能時無法獲得燃料。
+ 燒毀 透過任何技能消耗魔力來獲得燃料，接著使用累積的燃料從手中喚出一道 火焰 洪流，對你前方的敵人施加 點燃 。若允許，會 消耗 一個 火焰 灌注 來同時產生 點燃地面 。使用此技能時無法獲得燃料。
  製燭者的焚炎 從手中召喚出一道 火焰 洪流， 點燃 前方的敵人。火焰會隨著你持續 引導 而逐漸增強。如果允許，會 消耗 一個 火焰 灌注 ，以大幅提高射程並施加 曝曬 。
  靈魂抽取 向前伸出手臂 引導 並撕裂敵人的靈魂，造成 混沌 傷害。移除敵人身上的 衰敗 可巨幅增加造成的傷害。
  火焰淨化 施放一個 光環 ，使你和你 存在範圍 內的 友方 獲得 火焰抗性 。
@@ -168,7 +168,7 @@ SupportGemUhtredsOmen ">
  瀆神 將所有插槽中的 詛咒 技能轉變為惡毒 光環 ，將效果套用於周圍所有敵人。
  寒霜爆 產生一顆脈動冰霜 球體 。每次脈動對附近敵人造成 元素 曝曬 。 球體 持續時間結束時會 引爆 ，對周圍敵人造成 冰冷 傷害，並留下一道 冰冷 灌注 。
  風暴漩渦 創造一個會對周圍敵人發射 連鎖 雷 彈的電能 球體 。 球體 在持續時間結束時會留下一道 閃電灌注 痕跡 。
- 瘟疫 使一名敵人受到 混沌 持續傷害的 減益效果 。如果該敵人在受到瘟疫影響時死亡，其會擴散目標上自身的效果、 詛咒 、和其他 混沌 持續傷害 減益效果 至附近的敵人身上。以此方式 擴散 的每個 中毒 會擴散至範圍內的單一目標，其他被擴散的 減益效果 則會擴散至所有目標。若復活或引爆受到瘟疫影響的屍體， 召喚物 或爆炸則會在擊中時散播瘟疫。
+ 瘟疫 使一名敵人受到 混沌 持續傷害的 減益效果 。如果該敵人在受到瘟疫影響時死亡，其會擴散目標上自身的效果、 詛咒 、和其他 混沌 持續傷害 減益效果 至附近的敵人身上。以此方式 擴散 的每個 中毒 會 擴散 至範圍內固定數量的目標，其他被擴散的 減益效果 則會 擴散 至所有目標。若復活或引爆受到瘟疫影響的屍體， 召喚物 或爆炸則會在[HitDamage|擊中]時散播瘟疫。
  死亡凋零 引導衰弱的咒術，讓範圍內的敵人受到 凋零 。
  靈魂吸取 發射一個 投射物 ，對擊中的敵人施加強力的 混沌 持續傷害減益效果。
  寒冰彈 發射一個緩慢移動、會 穿透 敵人的 投射物 ，有效對敵人造成 冰緩 ，並在碰撞到地形時爆炸。
@@ -216,7 +216,7 @@ SupportGemUhtredsOmen ">
  冰凍裂片 發射寒冰 投射物 掃射弧形範圍。同一敵人可能遭多個 投射物 擊中。
  凜冬裂片 召喚一枚懸浮在你頭頂的冰凍裂片，每次重新施放此法術都會使其變大。經過一小段時間後，裂片會朝一名敵人射出，優先鎖定最後指定為目標的敵人，並在撞擊時造成範圍 冰冷 傷害。裂片體積越大，撞擊的作用範圍就越大。若允許，會 消耗 一個 冰冷 灌注 以創造 冰緩地面 並 觸發 寒冰碎片 。冰凍裂片不會與敵人發生碰撞。
  分解 消耗一具 屍體 以創造出一片可燃毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會引爆毒霧，造成猛烈的火焰爆炸。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  瀆神祭祀 以粗陋符文標記一具 屍體 ，對周圍敵人造成 混沌 持續傷害。祭祀結束後會消耗該 屍體 ，而你會獲得一個 暴擊球 。
  靈魂獻祭 用骨刺穿透一具骷髏，在骨刺持續期間賦予你強力的 法術 傷害 增益效果 。無法影響你的 召喚物 。骨刺本身也被視為 召喚物 。如果它死亡，效果就會立即結束。
  黑暗雕像 召出一個 圖騰 ，對帶有 混沌 持續傷害 減益效果 的敵人進行猛烈攻擊。
@@ -246,7 +246,7 @@ SupportGemUhtredsOmen ">
  虹吸元素 啟動時，每當你對目標造成 冰凍 、 感電 或 點燃 ，有一定機率產生 灌注 痕跡 。
  寒霜之鏢 朝目標施放一定數量的寒冰 投射物 。 Projectiles|投射物 擊中 受 冰緩 或 冰凍 的目標時，會產生冰岩，在撞擊地面時造成額外傷害。情況許可時，會 消耗 一道 冰冷 灌注 ，使得每一個 投射物 卡入敵人體內，接著爆炸。
  鏡面折射 反射鏡面會在你的 存在 中週期性的出現。以 法術 投射物 擊中 鏡面時會使其碎裂，在被摧毀的鏡面處以新星狀環繞複製該投射物。被複製的 投射物 可以再透過碰撞其他鏡面被複製。
- 索拉萊之魂 啟動期間，由你自身使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
+ 索拉萊之魂 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
  熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
  閃現打擊 傳送到敵人身邊並對其進行 打擊 。消耗 暴擊球 來對附近敵人進行額外次數的傳送 打擊 。
  崩雷鳴 為你的 細杖 浸染電能，接著 重擊 地面，對前方大片扇形範圍內的敵人造成傷害。消耗你現有的 暴擊球 從撞擊中向前方發射 閃電 投射物 。
@@ -295,7 +295,6 @@ SupportGemUhtredsOmen ">
  毒氣擲彈 發射一顆會在引信燃燒完畢時爆發 毒性 氣體的彈跳 擲彈 ，對敵人造成傷害並留下不斷擴大的毒霧，對其中的敵人施加 壞死劇毒 。 引爆 技能會使毒霧引發猛烈的火焰爆炸。
  燃油擲彈 發射一顆彈跳 擲彈 ，在引信燃盡或撞擊敵人時爆發出 油 ，造成少量傷害，但 油 會覆蓋在 地面 和附近的敵人身上。透過此方式製造的油可以被 引爆器 技能或 點燃地面 點燃 。
  電流擲彈 發射一顆彈跳 擲彈 ，在引信燃燒完畢時釋放出會施加 觸電 的 閃電 爆發，使得所有對敵人的 閃電 擊中 在一段時間內貢獻至 觸電 累積。
- 暴風亂舞 施展猛烈的 打擊 。快速連續施展時，第三次 打擊 為三段攻擊，第四次則會使出一下 最終打擊 ，並召出強勁的 感電 打擊。
 
 ```
 
@@ -334,7 +333,7 @@ paranoid. Now, only two remained... Olroth and Vorana.
  Version history /1 
  Version Changes 
  0.5.0 * Uhtred's Omen : Now grants +2 to level of Supported Skills if exactly one other Support is modifying them (previously +3).
- Supported Gem /568 
+ Supported Gem /570 
  Leap Slam Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are
 pushed out of the way.
  Shield Charge Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.
@@ -404,8 +403,8 @@ pushed out of the way.
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
  Voltaic Mark Mark a target, making them more susceptible to being Electrocuted . When the Marked target is Electrocuted , the Mark Activates , granting a Buff which gives extra Lightning damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff .
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.
- Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
+ Blazing Vortex Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles . Vortices last for a duration, or until they have copied a number of Projectiles . Copied Projectiles can be copied by other Vortices. Returning or Chaining Projectile|Projectiles] cannot be copied.
  Alchemist's Boon While active, grants you Flask charges passively and causes Life and Mana recovery from your Flasks to also apply to Allies in your Presence .
  Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
  Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
@@ -413,5 +412,5 @@ pushed out of the way.
  Projected Mirage While active, dodge rolling will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.
  Combat Frenzy While active, grants you a Frenzy Charge when you Freeze , Electrocute or Pin an enemy. This can only occur once every few seconds.
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
- Primal Strikes Perform a Lightning -charged stab that can be chained into a combination of up to three attacks. The first two attacks conjure a charging
+ Primal Strikes Perform a Lightning -charged stab that can be chained into a combination of up to three attacks. The 
 ```

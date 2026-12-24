@@ -1,6 +1,6 @@
 # 狐毛鎧 襯墊背心 / Foxshade Quilted Vest
 
-> 來源 https://poe2db.tw/tw/Foxshade · 擷取 2026-12-15T08:41:51.918Z
+> 來源 https://poe2db.tw/tw/Foxshade · 擷取 2026-12-24T04:04:32.544Z
 
 **說明:** +(80—120)閃避值
 +(20—30)點敏捷
@@ -39,8 +39,8 @@
  1 1 1 閃避 增加 (15 — 25) % 閃避 值
  物品等級 區域 Weight 1 增加 (15 — 25) % 閃避 值 閃避 1 
  Close 
- 1 1 1 減少 (10 — 20) % 能力值 需求
- 物品等級 區域 Weight 1 減少 (10 — 20) % 能力值 需求 1 
+ 1 1 1 減少 (20 — 10) % 能力值 需求
+ 物品等級 區域 Weight 1 減少 (20 — 10) % 能力值 需求 1 
  Close 
  1 1 1 物理 額外 (3 — 5) % 物理 傷害減免
  物品等級 Global Weight 1 額外 (3 — 5) % 物理 傷害減免 物理 1 
@@ -69,7 +69,7 @@
  1.0.0 - 調整傳奇物品： 狐毛鎧 ：
  - 現在賦予「滿血時增加 20% 移動速度」（原為 10%），以及「+80-120 閃避值」（原為 +50-70）。可對現有物品使用神聖石更新為新數值。
  市集
- 市集 
+ US 市集 , TW 市集 , CN 市集 
  關鍵字
  閃避 , 生命 
  Icon
@@ -141,8 +141,8 @@ Unique "> Foxshade
  1 1 1 Evasion (15 — 25) % increased Evasion Rating
  Item Level Local Weight 1 (15 — 25) % increased Evasion Rating Evasion 1 
  Close 
- 1 1 1 (10 — 20) % reduced Attribute Requirements
- Item Level Local Weight 1 (10 — 20) % reduced Attribute Requirements 1 
+ 1 1 1 (20 — 10) % reduced Attribute Requirements
+ Item Level Local Weight 1 (20 — 10) % reduced Attribute Requirements 1 
  Close 
  1 1 1 Physical (3 — 5) % additional Physical Damage Reduction
  Item Level Global Weight 1 (3 — 5) % additional Physical Damage Reduction Physical 1 
@@ -171,7 +171,7 @@ Unique "> Foxshade
  1.0.0 - Rebalanced Unique item: Foxshade .
  - Now grants 20% increased Movement Speed when on Full Life (previously 10%), and +80-120 to Evasion Rating (previously +50-70). A Divine Orb can be used on existing items to update them to the new values.
  The Market
- The Market 
+ US The Market , TW The Market , CN The Market 
  Acronym
  Evasion , Life 
  Icon

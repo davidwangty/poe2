@@ -1,6 +1,6 @@
 # 凋落尖刺 / Blighted Barbs
 
-> 來源 https://poe2db.tw/tw/Blighted_Barbs · 擷取 2026-12-15T08:36:41.722Z
+> 來源 https://poe2db.tw/tw/Blighted_Barbs · 擷取 2026-12-24T04:02:38.624Z
 
 **說明:** 目標身上每有一層穿刺，即增加2%詛咒幅度，至多20%
 

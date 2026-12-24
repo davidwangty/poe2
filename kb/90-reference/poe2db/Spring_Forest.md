@@ -1,6 +1,6 @@
 # 暖秋密林 / Spring Forest
 
-> 來源 https://poe2db.tw/tw/Spring_Forest · 擷取 2026-12-21T01:09:36.413Z
+> 來源 https://poe2db.tw/tw/Spring_Forest · 擷取 2026-12-24T04:07:28.356Z
 
 **說明:** 魔力藥劑每秒獲得0.25充能
 當你使用藥劑時使你存在範圍內友方植物的過度生長

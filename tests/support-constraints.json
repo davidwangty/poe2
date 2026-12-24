@@ -1,5 +1,5 @@
 {
-  "_doc": "Support / skill mechanic constraints verified against PoE2DB 1.0 gem text (see kb/04-mechanics/support-constraints-1.0.md). Used by tests/validate-guides.mjs. Add a rule here whenever a support has a hidden precondition or a downside.",
+  "_doc": "Support / skill mechanic constraints verified against the PoE2DB 1.0.1 gem text in data/dict/gems.json (see kb/04-mechanics/support-constraints-1.0.md). Used by tests/validate-guides.mjs. Add a rule here whenever a support has a hidden precondition or a downside.",
   "rules": [
     {
       "id": "calculated-traps-needs-detonator",
@@ -20,7 +20,7 @@
         "en": "Chain Reaction"
       },
       "requiresContext": "潛行|破隱|Stealth|引爆",
-      "reason": "連鎖反應 (Chain Reaction)：先 25% 更少陷阱傷害，只有「離開潛行時依序觸發」才每個 +10% 更多傷害；一般跑圖是純扣傷。同一列/同一技能必須寫明潛行用法。"
+      "reason": "連鎖反應 (Chain Reaction)：陷阱傷害少 25%，只有「破除潛行時依序觸發」才每個多 10%；一般跑圖是純扣傷。同一列/同一技能必須寫明潛行用法。"
     },
     {
       "id": "impale-support-blocks-extraction",
@@ -43,9 +43,9 @@
         "zh": "多重陷阱",
         "en": "Multitrap"
       },
-      "requiresContext": "冷卻|次數|更少|-30%|30%",
+      "requiresContext": "冷卻|次數|更少|20%",
       "severity": "warn",
-      "reason": "多重陷阱 (Multitrap)：多丟 1 個陷阱但 30% 更少傷害，且每個陷阱都消耗 1 次冷卻使用次數。請寫明代價。"
+      "reason": "多重陷阱 (Multitrap)：一次多丟 2 個陷阱，但傷害少 20%、魔力消耗變 150%、冷卻使用次數少 1 次。請寫明代價。"
     },
     {
       "id": "magnified-area-not-on-herald-of-plague",
@@ -57,7 +57,7 @@
         "瘟疫之捷",
         "Herald of Plague"
       ],
-      "reason": "瘟疫之捷 (Herald of Plague) 沒有 AoE 標籤，無法插 增幅光環 (Magnified Area)；僅支援持續增益輔助（清晰/活力/食人/精準）或 混沌專精。"
+      "reason": "瘟疫之捷 (Herald of Plague) 沒有「範圍效果」標籤，無法插 增幅光環 (Magnified Area)；頂尖玩家多半插 混沌專精。"
     },
     {
       "id": "loyalty-only-on-companions",
@@ -74,18 +74,6 @@
         "憤怒狂靈"
       ],
       "reason": "忠誠 (Loyalty) 僅支援具 盟友 (Companion) 標籤的技能（如 召喚惡狼 Wolf Pack、恐喙鳥坐騎）；1.0 召喚獄炎獵犬無 Companion 標籤，不可插忠誠。"
-    },
-    {
-      "id": "ancestral-call-not-on-engage",
-      "support": {
-        "zh": "先祖怒嚎",
-        "en": "Ancestral Call"
-      },
-      "forbiddenOnSkills": [
-        "無畏突刺",
-        "Engage"
-      ],
-      "reason": "無畏突刺 (Engage) 寶石文字寫明「此技能無法被先祖強化」，先祖怒嚎 (Ancestral Call) 插在無畏突刺上沒有效果（PoE2DB 1.0；poe.ninja 上 5/8 滅世螺旋弓角色仍有插，⚠️待遊戲內驗證）。"
     },
     {
       "id": "elemental-focus-no-ailments",
@@ -140,6 +128,46 @@
       },
       "requiresContext": "精魂|保留|Spirit",
       "reason": "藥草學 II (Herbalism II)：持續增益輔助，額外保留 30 精魂（PoE2DB）。插在哪個技能上都要寫出精魂成本，或說明該技能沒有保留。"
+    },
+    {
+      "id": "rageforged-eats-rage",
+      "support": {
+        "zh": "盛怒鍛造",
+        "en": "Rageforged"
+      },
+      "requiresContext": "盛怒 III|10 層|吃|消耗",
+      "severity": "warn",
+      "reason": "盛怒鍛造 (Rageforged)：每次使用消耗 10 層盛怒，盛怒每 0.5 秒最多獲得一次。PoB 的盛怒固定不變，所以紙面 +35% 會偏高。請寫明盛怒來源。"
+    },
+    {
+      "id": "close-combat-distance",
+      "support": {
+        "zh": "近身戰",
+        "en": "Close Combat"
+      },
+      "requiresContext": "公尺|貼",
+      "severity": "warn",
+      "reason": "近身戰 (Close Combat)：1 公尺內才有全部加成，3.5 公尺外完全沒有。請寫明距離。"
+    },
+    {
+      "id": "danse-macabre-second-skeleton",
+      "support": {
+        "zh": "骷髏之舞",
+        "en": "Danse Macabre"
+      },
+      "requiresContext": "第二|兩隻|另一隻|額外",
+      "severity": "warn",
+      "reason": "骷髏之舞 (Danse Macabre)：獻祭時旁邊要有第二隻骷髏召喚物，否則沒有 30% 加成。"
+    },
+    {
+      "id": "execute-low-life",
+      "support": {
+        "zh": "處刑",
+        "en": "Execute"
+      },
+      "requiresContext": "貧血|低血|35%",
+      "severity": "warn",
+      "reason": "處刑 (Execute)：只對生命 35% 以下（貧血）的目標有效，III 另外在自己貧血時有效。請寫明。"
     }
   ],
   "skillFacts": [

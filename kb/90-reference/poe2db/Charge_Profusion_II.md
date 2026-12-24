@@ -1,6 +1,6 @@
 # 充能滿盈 II / Charge Profusion II
 
-> 來源 https://poe2db.tw/tw/Charge_Profusion_II · 擷取 2026-12-21T17:18:06.328Z
+> 來源 https://poe2db.tw/tw/Charge_Profusion_II · 擷取 2026-12-24T04:03:06.311Z
 
 **說明:** 輔助可產生能量球的技能，使其在產生能量球時，有一定機率產生一顆額外的能量球。同時有一定機率生成額外一顆隨機類型的能量球。
 
@@ -59,13 +59,14 @@ SupportGemProfusionTwo ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  摧命之掌 衝向一名敵人並對其進行 打擊 ，若敵人的生命夠低則將其 撲殺 。如果你的目標被 撲殺 ，則額外衝刺並 打擊 至周遭範圍內 可撲殺 的敵人。打擊每擊殺一名敵人即賦予一個 暴擊球 ， 稀有度 越高的怪物會賦予額外的 能量球 。你周圍的可 撲殺 敵人會被重點標示。
  死懼碎擊 衝向一名敵人並對其進行 打擊 ，若敵人的生命夠低則將其 撲殺 。當此技能擊殺敵人時，你將會抽取他們臨終的恐懼，將其粉碎並釋放一道震波。你周圍的可 撲殺 的敵人會被重點標示。
  殘留幻象 啟動時，每當你閃避翻滾，會創造出一個自己的幻影分身，持續一小段時間。該分身可由敵人造成傷害，並在遭敵人摧毀時給你一個 暴擊球 。
  虹吸打擊 衝向一名目標，以你的 細杖 進行 打擊 。目標帶有 感電 時， 消耗 其 感電 效果向周圍釋放 閃電 震波，並賦予你一個 暴擊球 。這個技能無法受到 先祖強化 。
  翅翼猛襲 變形 成 飛龍型態 並煽動雙翼向後移動，發射強大的氣流 擊退 敵人。 可 沉重暈眩 的敵人會被暈眩並發出一道衝擊波，並且有機率給予你一顆 暴擊球 .。此技能可以在其他技能施放期間使用來中斷它們。
  吞噬 變形 成 飛龍型態 並吞噬一具 屍體 或 可撲殺 的敵人，以及額外的周遭 屍體 。根據每一吞噬的敵人或屍體數量回復自身生命並獲得一顆 暴擊球 。如果目標距離夠遠，則會跳躍至目標並對著地位置周遭敵人造成傷害。當以周遭敵人或屍體做為目標時並不會跳躍或 重擊 。
- 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。此技能無法被 先祖強化 。
+ 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。
  風切突刺 穿過一名敵人或朝目標地點突刺，在移動路徑上造成傷害，並 撲殺 生命值夠低的敵人。 擊中 敵人時，其身上的 疾風刀刃 會立即啟動並造成額外傷害，而處於 失血 狀態的敵人則會失去額外生命。可在 準備姿態 中使用且不會解除該姿態。此突刺每擊殺一名敵人便會賦予一個 狂怒球 ，更高 稀有度 的怪物會賦予額外 能量球 。你周圍可被 撲殺 的敵人將會被高亮標示。
  注能靈脈 啟用期間，大地會將自身的生命力賦予你，揭示潛藏力量的區域。站在該區域上直到效果完整持續時間結束，能量便會消散，並使你獲得一顆暴擊 球 。
  鮮血狂怒 克服戰鬥的狂怒，消耗你當前所有的 盛怒 以獲得 狂怒球 。
@@ -141,6 +142,7 @@ grant an additional random Charge
  Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
  Mist Raven
  Command: {0} 
+ Mirror Breaker
  Killing Palm Dash to an enemy and Strike them, Culling enemies if their life is low enough and performing additional dashing Strikes to other Cullable targets in range if your target was Culled . Each enemy killed by this strike grants a Power Charge , with higher Rarity monsters granting additional Charges . Enemies around you that can be Culled will be highlighted.
  Crushing Fear Dash to an enemy and Strike them, Culling enemies if their life is low enough. When this skill kills an enemy you draw out their final fears, crushing them to create a shockwave. Enemies around you that can be Culled will be highlighted.
  Lingering Illusion While active, creates a short-lived illusory copy of yourself whenever you dodge roll. The copy can be damaged by enemies, and copies that are destroyed by an enemy will drop a Remnant that grants you a Power Charge on pickup.

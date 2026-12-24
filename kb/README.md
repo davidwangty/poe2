@@ -42,8 +42,11 @@
 
 ## 機制與規則
 
-- [核心機制](04-mechanics/core-mechanics-and-crafting.md)
-- [輔助寶石的隱藏條件](04-mechanics/support-constraints-1.0.md)
+- [核心機制](04-mechanics/core-mechanics-and-crafting.md)：想知道「為什麼打不痛、為什麼會死」的人
+- [機制字典（官方提示字）](04-mechanics/keywords-1.0.md)
+- [技能寶石：在哪切、幾級能用](04-mechanics/gems-skills-1.0.md)
+- [輔助寶石一覽](04-mechanics/gems-supports-1.0.md)
+- [輔助寶石的隱藏條件](04-mechanics/support-constraints-1.0.md)：照攻略插了輔助，卻沒效果、技能不能用，或精魂不夠的人
 - [1.0 改版重點](01-patch-1.0/conquerors-of-wraeclast.md)
 - [1.0 之後的更新](01-patch-1.0/patch-notes-1.0.x.md)：上次玩是幾天前，想知道什麼變了的人
 - [職業與昇華](02-classes/README.md)
@@ -51,7 +54,7 @@
 ## 交易與工具
 
 - [國際服交易](07-economy/trade-guide-1.0.md)：第一次在國際服買裝，或想知道英文介面怎麼搜的人
-- [通貨價格快照](07-economy/prices-conquerors-of-wraeclast.md)
+- [通貨與傳奇價格](07-economy/prices-conquerors-of-wraeclast.md)
 - [工具與擴充套件](07-economy/plugins-and-tools-1.0.md)：想讓查價、買裝、看攻略更順手的人
 - [物品過濾器](../filters/README.md)：想讓地上只亮出該撿的東西的人
 
@@ -87,4 +90,4 @@
 
 ## 原始資料
 
-- [PoE2DB 參考頁](90-reference/poe2db/)：460 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+- [PoE2DB 參考頁](90-reference/poe2db/)：487 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據

@@ -1,6 +1,6 @@
 # 打帶跑 / Hit and Run
 
-> 來源 https://poe2db.tw/tw/Hit_and_Run · 擷取 2026-12-21T19:08:16.247Z
+> 來源 https://poe2db.tw/tw/Hit_and_Run · 擷取 2026-12-24T04:05:03.051Z
 
 **說明:** 輔助由自身使用的攻擊技能。被輔助的技能只能在你移動一定距離後使用，但大幅增加技能速度。無法輔助具有冷卻時間或已擁有使用條件的技能。
 
@@ -44,7 +44,7 @@ SupportGemHitAndRun ">
  輔助寶石 
  ItemType
  Metadata/Items/Gem/SupportGemHitAndRun
- Supported Gem /194 
+ Supported Gem /195 
  躍擊 朝著目標區域躍起，並在落地時以你的武器重擊並 擊退 範圍內的敵人。被踩到的敵人將會
 被推出去。
  重盾衝鋒 引導 並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起 盾牌 並 格擋 所有來襲的 可格擋 擊中。
@@ -89,7 +89,7 @@ SupportGemHitAndRun ">
  雷霆跳躍 躍向空中，並把 長矛 刺入目標地面，釋放一道 閃電 衝擊波。
  電鍊箭矢 發射一支帶有 閃電 能量的箭矢，會自動追蹤受到 閃電異常狀態 的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並 連鎖 至附近目標。若這些 連鎖 的箭矢 擊中 另一名受到 閃電異常狀態 的敵人，會重複此過程。在最後 連鎖 後，箭矢會掉落至地面並形成雷霆之杖。此技能會 消耗 敵人身上的 感電 ，但不會消耗 觸電 。
  冰霜射擊 射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
- 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。
+ 龍捲射擊 朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成 物理 傷害並 阻礙 身處其中的敵人。射向龍捲風的箭矢、投出 長矛 和 十字弓 弩箭會被吸入，使龍捲風朝外射出環狀的複製 投射物 。複製 投射物 無法再次被複製，即使是其他的龍捲風。 返回 或 連鎖 的 投射物 無法被複製。
  電磁齊射 瞄準天空並對你前方由你其他的 閃電 攻擊 所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
  凍結齊射 被動地隨時間獲得 封印 。使用此技能時會發射一個投射物並破除 封印 ，每有一個 封印 便 重複 一次，且此技能每獲得一個額外投射物也會 重複 一次。每次此技能正常 重複 時，若可行，也會額外 重複 一次，以效果範圍內另一個 寒冰碎片 為目標，並立即 引爆 那些 寒冰碎片 。
  旋風之槍 以足夠的力道投擲一把 長矛 ，在其落地處掀起一道 旋風 ，使其效果範圍內的敵人 緩速 和 致盲 。進入 旋風 會使其瓦解，造成傷害和 擊退 。在可能的情況下會消耗一個 狂怒球 ，創造出比平常最大疊層數還要多一層的 旋風 。
@@ -122,7 +122,7 @@ SupportGemHitAndRun ">
  號令：{0} 
  爆炸之亡
  屍術矢 從你前方的大地升起骨刺，對敵人造成傷害。範圍內的 屍體 與死亡的 復甦 召喚物 會被扯出並重新組合成存在時間短暫的骨骼構裝體 不死族 召喚物 為你而戰。較大的 屍體 會產生多個骨骼構裝體。
- 憤怒狂靈 啟動期間，你自己施放的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
+ 憤怒狂靈 啟動期間，由你或你的 主要 召喚物 所使用的 火焰 法術 也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速 攻擊 ，但會無視號令。敵人不會直接與這些 召喚物 交戰，並可穿過他們。
  貪婪蟲群 啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的 召喚物 ，會 攻擊 敵人，使其 中毒 並 破壞 其 護甲 。
  熔岩破滅 變形 成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊， 重擊 兩次並創造 熔岩裂縫 。 消耗 盛怒 以創造額外 熔岩裂縫 。
  閃現打擊 傳送到敵人身邊並對其進行 打擊 。消耗 暴擊球 來對附近敵人進行額外次數的傳送 打擊 。
@@ -134,6 +134,7 @@ SupportGemHitAndRun ">
  迷霧渡鴉 召喚一隻神秘、且不可受傷的迷霧渡鴉。被 號令 時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每 撲殺 一名敵人即會賦予你一顆 狂怒球 。
  迷霧渡鴉
  號令：{0} 
+ 狂鴉碎裂
  迴旋擊 向前旋轉 打擊 ，揮掃周圍的敵人。
  破風爆裂 揮擊時產生一道強風，打擊範圍內的敵人，依據與敵人之間的距離使其 目眩 並 擊退 。
  寒冰波 向後翻並朝你前方釋放一道 冰凍 波，將 可冰凍 的敵人立即 冰凍 。
@@ -249,9 +250,9 @@ SupportGemHitAndRun ">
  準備姿態
  旋風斬 引導 以高速旋轉，對周圍目標造成傷害並向前移動。經過 元素地表 時會吸收該 元素 屬性，對 擊中 的敵人施加該 元素地面 的 減益效果 。在 血腥或沙戮姿態 下使用此技能時， 引導 的最初幾秒會向外飛出鮮血波浪或沙盤；而在 鮮血地面 上旋轉，則會使其轉化為 鮮血強化 狀態。
  極地冰旋 引導 並快速旋轉，對你周遭的目標造成傷害並向前移動。和 元素地面 重疊時會汲取該 元素 ，向被 擊中 的敵人施加該 元素地面 對應的 減益效果 。從 血腥或沙戮姿態 下使用此技能會在 引導 的前幾秒向外發射血浪或沙盤。
- 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。此技能無法被 先祖強化 。
+ 無畏突刺 以你的武器向前突刺。 擊中 受招架 的敵人時會 消耗 減益效果 以在其周遭造成一陣爆炸，且賦予你一顆 狂怒球 。可於使用其他技能時使用此技能以中斷它們。
  裂地刺穿 快速連續向前刺擊三次。連擊的 最終打擊 會向前鑽刺，快速造成額外 擊中 並施加 流血 。在 準備姿態 下使用此技能時，會立即施放 最終打擊 ；此外，若你處於 血腥姿態 ，鑽刺第一次 擊中 每個敵人時會釋放鮮血新星；若你處於 沙戮姿態 ，則會釋放沙盤。
- 充能斬 向你的前方劈斬，造成 感電 擊中 。若在[ReadiedWeapon|準備姿態]下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
+ 充能斬 向你的前方劈斬，造成 感電 擊中 。若在 準備姿態 下使用，則向前旋轉並生成會 連鎖 的電能 投射物 。會於 擊中 時充能埋藏之刃。
  弒血連斬 施展一連串的三次連續斬擊，撕裂目標身上的傷口。被 擊中 的 流血 目標會使其 流血 撕裂 ，使該 流血 傷害被更快地造成。 最終打擊 的攻擊距離更長，會 撕裂 更多 流血 ，且若你在 準備姿態 下使用此技能，將會立即施放。 擊中 一名 流血 的目標時會使其鮮血爆裂，形成一場血肉飛濺的爆炸。
  阿茲莫里群落 啟動時，在擊殺受 元素異常狀態 影響的敵人、或擊中受 元素異常狀態 影響的稀有和傳奇敵人時，會召喚短暫存活的阿茲莫里群落。這些群集為無法被指定的 召喚物 ，且會追捕並 攻擊 周遭的敵人，在 擊中 時施加 仙靈之火 。
  午夜飛掠 將你的 盾牌 當作 投射物 擲出，其會於飛行至最大距離時 迴旋 。此技能在 盾牌 飛行途中會被夜殞之擁取代。以夜殞之擁破壞 冰晶 或接住 迴旋 的 盾牌 會無視此技能的冷卻時間。
@@ -263,6 +264,7 @@ SupportGemHitAndRun ">
  風切居合 消耗所有 狂怒球 以疾風包覆你的 劍 ，附加 物理 傷害，使你的 劍 攻擊 施加 疾風刀刃 ，並為你的 劍 攻擊 附加一道 物理 風浪。在該 增益效果 作用期間再次使用此技能會增加該 增益效果 的持續時間與傷害。
  風切居合
  疾風之波
+ 動能過載 舉起你的 十字弓 以 格擋 所有來襲的 可格擋 擊中。舉起 十字弓 期間， 格擋 的 擊中 會對你造成 沉重暈眩 累積。在 格擋 一次 擊中 後不久鬆開會產生一道動能衝擊波，對你前方的敵人造成 物理 傷害。根據你的 沉重暈眩累積 造成更多傷害。
  天墜 透過消耗 符文保護 以累積 榮耀 。當你達到最大 榮耀 時，你可以從天穹之上呼喚一團質量巨大的維里西姆，在目標位置造成高額傷害並召喚一名 暫時召喚物 。以距離你較近的位置為目標時，則會使你施法時向後跳躍。若允許，則會 消耗 一個 維里西姆灌注 以增加召喚的 召喚物 數量。
  維里西姆顯化 啟動時，以 攻擊 擊中 會消耗 符文保護 以召喚一個維里西姆顯化，一個會迅速 攻擊 周遭敵人、無視號令的短暫 暫時召喚物 。敵人不會主動與這些 召喚物 交戰，並可穿越它們。
  往昔碎片 消耗 符文保護 以創造一座維里西姆火山，在初始噴發時造成傷害並 觸發 寒冰碎片 。
@@ -292,9 +294,9 @@ SupportGemHitAndRun ">
  迴旋之刃 向前旋轉並朝周圍以螺旋軌跡投擲出一排飛刀，對 擊中 的目標造成 穿刺 。多把飛刀可擊中同一名目標。處於 伏擊 狀態時，會根據消耗的 黑暗 量投擲額外飛刀。
  飛刃風暴 引導 以週期性地從你周圍大範圍內的目標身上抽取 穿刺 ，並創造出被拉向你身邊繞行旋轉的刀刃。這些刀刃在 擊中 敵人達固定次數後會碎裂消散，但若你停止 引導 則會繼續繞行。你的武器在 引導 期間也會化為一把刀刃繞行旋轉，但在你停止時會返回手中。
  毒蛇噬咬 向前猛衝並使用塗毒利刃刺擊目標。若目標處於 中毒 狀態，該目標身上所有的普通 中毒 都會轉化為 壞死劇毒 ，並刷新其持續時間。處於重度 中毒 狀態的目標將被標記，刺擊這些目標時會引誘巨蛇攻擊牠們，施加更多 壞死劇毒 。巨蛇在現身時會造成傷害，並在巨顎猛然閉合時再次造成傷害。
- 毒蛇鞭笞 投擲一枚在 潛行 狀態下使用時會 連鎖 並吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會根據毒蛇鞭笞的傷害，將其身上的普通 中毒 替換為 壞死劇毒 。
+ 毒蛇鞭笞 投擲一枚會吞噬 中毒 的蛇形 投射物 。若該 投射物 擊中 處於 中毒 狀態的目標，便會在目標之間 連鎖 ，並將該目標身上的非 壞死 中毒 擴散 至每個後續被 擊中 的目標。
  招架 [DNT] Ready your Quarterstaff to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.
- 複影瞬身 準備誘使敵人發動攻擊並藉此佔據優勢。下一次當附近的敵人即將 擊中 你時，將該敵人及周圍的其他敵人[EngulfInDarkness|吞沒於黑暗]，並在 潛行 狀態下傳送至其身後，同時在原位留下一具 幽影 代為承受該次 擊中 並發動反擊。以此方式迴避傷害會使你累積 沉重暈眩 值；若該次 擊中 使你遭受 沉重暈眩 ，則此技能的其他效果皆不會發生。
+ 複影瞬身 準備誘使敵人發動攻擊並藉此佔據優勢。下一次當附近的敵人即將 擊中 你時，使該敵人及周圍的所有敵人 沒於影中 ，並在 潛行 狀態下傳送至其身後，同時在原位留下一具 幽影 代為承受該次 擊中 並發動反擊。以此方式迴避傷害會使你累積 沉重暈眩 累積值；若該次 擊中 使你遭受 沉重暈眩 ，則此技能的其他效果皆不會發生。
  複影瞬身
  黑暗抓握
  馬雷葛蘿的抽取 引導 馬雷葛蘿之力，伸出手臂將前方目標身上的 穿刺 強行扯出，把碎片吸入手中。釋放技能時會將這些碎片發射出去。
@@ -356,7 +358,7 @@ Supported Skills become unusable again after use
  Support Gems 
  ItemType
  Metadata/Items/Gem/SupportGemHitAndRun
- Supported Gem /195 
+ Supported Gem /196 
  Leap Slam Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are
 pushed out of the way.
  Shield Charge Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.
@@ -401,7 +403,7 @@ pushed out of the way.
  Thunderous Leap Leap into the air and plunge your Spear into the ground at the target location, emitting a Lightning -charged shockwave.
  Shockchain Arrow Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution .
  Ice Shot Fire an icy arrow that sprays a cone of ice shards when it hits a target.
- Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.
+ Tornado Shot Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles . Copied Projectiles cannot be copied again, even by further Tornados. Returning or Chaining Projectiles cannot be copied.
  Magnetic Salvo Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.
  Freezing Salvo Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals , Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. 
  Whirlwind Lance Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
@@ -446,6 +448,7 @@ pushed out of the way.
  Mist Raven Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls .
  Mist Raven
  Command: {0} 
+ Mirror Breaker
  Whirling Assault Advance while hitting enemies around you with a series of spinning Strikes .
  Wind Blast Batter enemies at range by generating a gust of wind as you swing. Enemies will be Dazed and Knocked Back based on how close they are to you.
  Wave of Frost Flip backwards and send forth a Freezing wave in front of you, immediately Freezing enemies which are Primed for Freeze .
@@ -456,5 +459,5 @@ pushed out of the way.
  Virulent Burst
  Killing Palm Dash to an enemy and Strike them, Culling enemies if their life is low enough and performing additional dashing Strikes to other Cullable targets in range if your target was Culled . Each enemy killed by this strike grants a Power Charge , with higher Rarity monsters granting additional Charges . Enemies around you that can be Culled will be highlighted.
  Crushing Fear Dash to an enemy and Strike them, Culling enemies if their life is low enough. When this skill kills an enemy you draw out their final fears, crushing them to create a shockwave. Enemies around you that can be Culled will be highlighted.
- Shattering Palm Dash to an enemy and Strike them with an Attack that manifests a wave of cold, coating nearby enemies in shards
+ Shattering Palm Dash to an enemy and Strike them with an Attack that manifests a wave of cold, coat
 ```
