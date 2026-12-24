@@ -10,7 +10,7 @@
 | [Conquest Capped – Shrapnel Trap Infiltrator](https://conquestcapped.com/guides/path-of-exile-2/shrapnel-trap-infiltrator-build/) | 昇華：迷宮 → 馬雷葛蘿 → 專業規劃 → 偷取視覺。飛鏢陷阱必定中毒，抽取中毒敵人的穿刺才會爆炸。施加穿刺的那一擊不能抽取穿刺。集束陷阱很耗魔。引爆 (Detonate) 從潛行引爆陷阱。 |
 | [Conquest Capped – Trap Infiltrator（冰凍流）](https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/) | 昇華：專業規劃 → 迷宮 → 宏偉劫盜 / 馬雷葛蘿。天賦有 Concussive Attack、Killer Instinct、Heavy Frost、Thin Ice。Lv 31 引爆、Lv 52 空無陷阱。 |
 | [Conquest Capped – Shadow Leveling](https://conquestcapped.com/guides/path-of-exile-2/shadow-leveling/) | 天賦依等級：Flow Like Water、Essence of the Storm、Concussive Attack、Flow State → Killer Instinct、Engineering Enigma、Specialty Sapper、Catalytic Trigger…。 |
-| [PoE Source – Shrapnel & Dart Trap（Goratha / Maxroll）](https://poe2source.com/build-guides/shrapnel-dart-trap-infiltrator) | 昇華：迷宮 → 馬雷葛蘿 → 專業規劃 → 偷取視覺。集束陷阱「太耗魔」，需要效率 (Efficiency) 或擊殺回魔。 |
+| [PoE Source – Shrapnel & Dart Trap（Goratha / Maxroll）](https://poe2source.com/build-guides/shrapnel-dart-trap-infiltrator) | 昇華：迷宮 → 馬雷葛蘿 → 專業規劃 → 偷取視覺。集束陷阱「太耗魔」，需要效用 (Efficiency) 或擊殺回魔。 |
 | [poe-vault – Freezing & Concussive Trap Leveling](https://www.poe-vault.com/poe2/shadow/infiltrator/concussive-trap-leveling-build) | 從潛行開戰，先放 3–4 個破片陷阱 → 寒霜爆 → 急凍陷阱 → 震盪陷阱。天賦：Weak Points、Concussive Attack、陷阱冷卻群、Heavy Frost、Thin Ice。 |
 | [Raiddex – Trap Infiltrator League Starter](https://raiddex.com/en/path-of-exile-2/builds/trap-infiltrator-league-starter) | Lv 38 飛鏢陷阱串 Chain II、Excision、Ricochet I。Lv 41 空無陷阱，Lv 52 集束陷阱。 |
 | Mobalytics | 403 拒絕連線，未讀到。 |

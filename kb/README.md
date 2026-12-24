@@ -26,7 +26,8 @@
 - [合金、符鍛、珠寶、塗油](05-endgame/runeforging-jewels-charms-1.0.md)：裝備看起來都有了，但傷害或血量卡住的人
 - [符文與靈魂核心對照表](04-mechanics/runes-and-soul-cores-1.0.md)：想知道某個部位該插什麼的人
 - [合金、情感、精髓對照表](04-mechanics/emotions-and-essences-1.0.md)：想自己做珠寶或裝備的人
-- [終局傳奇選購](07-economy/endgame-uniques-buying-guide-1.0.md)
+- [終局傳奇選購](07-economy/endgame-uniques-buying-guide-1.0.md)：身上有幾崇高到幾十神聖，想知道先買哪件傳奇的人
+- [親和一覽（蒼白君主的號令）](05-endgame/affinity-jewel-1.0.md)
 
 ## 流派攻略
 
@@ -47,7 +48,7 @@
 - [技能寶石：在哪切、幾級能用](04-mechanics/gems-skills-1.0.md)
 - [輔助寶石一覽](04-mechanics/gems-supports-1.0.md)
 - [輔助寶石的隱藏條件](04-mechanics/support-constraints-1.0.md)：照攻略插了輔助，卻沒效果、技能不能用，或精魂不夠的人
-- [1.0 改版重點](01-patch-1.0/conquerors-of-wraeclast.md)
+- [1.0 改版重點](01-patch-1.0/conquerors-of-wraeclast.md)：玩過搶先體驗，想知道 1.0 變了什麼的人
 - [1.0 之後的更新](01-patch-1.0/patch-notes-1.0.x.md)：上次玩是幾天前，想知道什麼變了的人
 - [職業與昇華](02-classes/README.md)
 

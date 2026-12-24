@@ -33,6 +33,7 @@ export const NAV = [
     [K + 'runes-and-soul-cores-1.0.md', '符文與靈魂核心對照表'],
     [K + 'emotions-and-essences-1.0.md', '合金、情感、精髓對照表'],
     [E + 'endgame-uniques-buying-guide-1.0.md', '終局傳奇選購'],
+    [M + 'affinity-jewel-1.0.md', '親和一覽（蒼白君主的號令）'],
   ] },
   { id: 'builds', title: '流派攻略', pages: [
     [B + 'README.md', '流派總覽'],

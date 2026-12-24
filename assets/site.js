@@ -55,6 +55,8 @@
     const h = add(zh, 'term-name'); const type = { g: /^精魂/.test(sub) ? 'n-spirit' : /輔助/.test(sub) ? 'n-support' : 'n-skill', u: 'n-unique', c: 'n-item' }[kind]; if (type) h.classList.add(type); const en = document.createElement('small'); en.textContent = en0; h.append(' ', en);
     add(sub, 'term-sub'); add(facts, 'term-facts'); for (const line of body) add(line); add(foot, 'term-sub'); add(price, 'term-price');
     const more = document.createElement('a'); more.href = a.getAttribute('href'); if (kind) { more.target = '_blank'; more.rel = 'noopener'; } more.textContent = kind ? '在 PoE2DB 看完整資料' : '在機制字典裡看'; card.append(more);
+    if (kind === 'u' && window.POE_TRADE) { // uniques: the trade site, cheapest first (lineage supports and currency are sold on the in-game exchange)
+      const m = document.createElement('a'); m.target = '_blank'; m.rel = 'noopener'; m.textContent = '在市集找'; m.href = window.POE_TRADE + encodeURIComponent(JSON.stringify({ query: { status: { option: 'securable' }, name: en0, stats: [{ type: 'and', filters: [] }] }, sort: { price: 'asc' } })); card.append(m); }
     document.body.append(card); a.setAttribute('aria-describedby', 'term-card');
     const r = a.getClientRects()[0] || a.getBoundingClientRect(); const w = card.offsetWidth; const H = card.offsetHeight; const below = r.bottom + H + 12 < innerHeight || r.top < H + 70;
     card.style.left = Math.max(12, Math.min(r.left, document.documentElement.clientWidth - w - 12)) + scrollX + 'px'; card.style.top = (below ? r.bottom + 8 : r.top - H - 8) + scrollY + 'px';

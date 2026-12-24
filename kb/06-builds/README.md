@@ -33,19 +33,3 @@ node tools/cli.mjs pob-import https://pobb.in/你的代碼 --name 2026-starter-i
 - **穩健開荒:** [遊俠 (Ranger — 銳眼 Deadeye)](../02-classes/ranger.md)、[女巫 (Witch — 獄火師 Infernalist)](../02-classes/witch.md)、[傭兵 (Mercenary — 智勇軍師 Tactician)](../02-classes/mercenary.md)、[僧侶 (Monk — 夏烏拉侍僧／祈靈者)](../02-classes/monk.md)。
 - 全部 10 大職業與 27 昇華節點總覽：[職業與昇華目錄](../02-classes/README.md)。
 
----
-
-## 我的流派紀錄模板 (可複製新增到 `kb/06-builds/`)
-
-```markdown
-# 流派名稱 (職業 / 昇華)
-
-- 來源連結 / PoB2:
-- 核心技能: 繁中名稱 (English Name)
-- 關鍵傳奇:
-- 精魂配置 (總計 XX):
-- 升級重點與待改善裝備:
-  - [ ] 武器:
-  - [ ] 防禦與抗性缺口:
-  - [ ] 下一個關鍵昇華／天賦:
-```

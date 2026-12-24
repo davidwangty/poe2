@@ -767,7 +767,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 賽塔的長矛 (Saitha's Spear)<br><small>符鍛鉤刺長矛</small> | 1 神聖<br><small>25 件在賣</small> | +56% | 傳奇武器 |
 | 布魯特斯的刑具 (Brutus' Lead Sprinkler)<br><small>符鍛晨星</small> | 1 神聖<br><small>140 件在賣</small> | -75% | 傳奇武器 |
 | 畸變星穹 (Twisted Empyrean)<br><small>符煉怪異攻城錘</small> | 1 神聖<br><small>168 件在賣</small> | 0% | 傳奇武器 |
-| Splinter of Lorrata<br><small>符鍛硬木長矛</small> | 1 神聖<br><small>5 件在賣</small> | -67% | 傳奇武器 |
+| 蘿拉塔裂片 (Splinter of Lorrata)<br><small>符鍛硬木長矛</small> | 1 神聖<br><small>5 件在賣</small> | -67% | 傳奇武器 |
 | 壕溝之音 (Trenchtimbre)<br><small>符鍛鈍釘木棒</small> | 0.94 神聖<br><small>68 件在賣</small> | +10% | 傳奇武器 |
 | 摩蹉 (Matsya)<br><small>符鍛新月細杖</small> | 0.87 神聖<br><small>12 件在賣</small> | +104% | 傳奇武器 |
 | 壁壘猛禽 (Rampart Raptor)<br><small>符煉緊繃十字弓</small> | 0.86 神聖<br><small>218 件在賣</small> | -42% | 傳奇武器 |
@@ -850,7 +850,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 贖罪 (Penance) | 9.2 崇高<br><small>1,704 件在賣</small> | -29% | 傳奇武器 |
 | 時間之砂 (The Sands of Time) | 8.2 崇高<br><small>588 件在賣</small> | -37% | 傳奇武器 |
 | 艾多尼亞的自負 (Adonia's Ego) | 7 崇高<br><small>2,745 件在賣</small> | -46% | 傳奇武器 |
-| Splinter of Lorrata<br><small>硬木長矛</small> | 6.1 崇高<br><small>400 件在賣</small> | -53% | 傳奇武器 |
+| 蘿拉塔裂片 (Splinter of Lorrata)<br><small>硬木長矛</small> | 6.1 崇高<br><small>400 件在賣</small> | -53% | 傳奇武器 |
 | 二元性 (Duality)<br><small>庇護細杖</small> | 6.1 崇高<br><small>4,598 件在賣</small> | +126% | 傳奇武器 |
 | 魔暴之痕 (Voltaxic Rift) | 5.1 崇高<br><small>2,593 件在賣</small> | -61% | 傳奇武器 |
 | 壕溝之音 (Trenchtimbre)<br><small>鈍釘木棒</small> | 5.1 崇高<br><small>2,815 件在賣</small> | -61% | 傳奇武器 |
@@ -915,7 +915,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 不敗亡者 (Morior Invictus)<br><small>宏偉華服</small> | 4 神聖<br><small>3,274 件在賣</small> | +33% | 傳奇防具 |
 | 背信忘義 (Perfidy)<br><small>符煉騎士護甲</small> | 4 神聖<br><small>3 件在賣</small> | +60% | 傳奇防具 |
 | 馬雷葛蘿的血染手套 (Maligaro's Virtuosity)<br><small>符煉精良護腕</small> | 3 神聖<br><small>21 件在賣</small> | +490% | 傳奇防具 |
-| 轟天雷 (Thunderfist)<br><small>符煉實用裹手</small> | 3 神聖<br><small>1 件在賣</small> | 0% | 傳奇防具 |
+| 雷拳 (Thunderfist)<br><small>符煉實用裹手</small> | 3 神聖<br><small>1 件在賣</small> | 0% | 傳奇防具 |
 | 五芒屏障 (Chernobog's Pillar)<br><small>符煉黑鋼塔盾</small> | 3 神聖<br><small>34 件在賣</small> | +43% | 傳奇防具 |
 | 烈日碎片 (Sunsplinter)<br><small>符煉排列輕盾</small> | 3 神聖<br><small>14 件在賣</small> | +61% | 傳奇防具 |
 | 澤佛伊披肩 (Zerphi's Serape)<br><small>符煉苦難外衣</small> | 2.7 神聖<br><small>8 件在賣</small> | +35% | 傳奇防具 |
@@ -958,14 +958,14 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 混沌一瞥 (Glimpse of Chaos)<br><small>符煉部落之面</small> | 1 神聖<br><small>13 件在賣</small> | +967% | 傳奇防具 |
 | 雷霆步伐 (Thunderstep)<br><small>符煉鉚釘長靴</small> | 1 神聖<br><small>34 件在賣</small> | -35% | 傳奇防具 |
 | 烏勒爾之骨 (Bones of Ullr)<br><small>符煉格子便鞋</small> | 1 神聖<br><small>82 件在賣</small> | -22% | 傳奇防具 |
-| Reverie<br><small>符煉薩滿披肩</small> | 0.99 神聖<br><small>59 件在賣</small> | +44% | 傳奇防具 |
+| 綺夢 (Reverie)<br><small>符煉薩滿披肩</small> | 0.99 神聖<br><small>59 件在賣</small> | +44% | 傳奇防具 |
 | 災難臨頭 (The Coming Calamity)<br><small>符煉英雄護甲</small> | 0.93 神聖<br><small>124 件在賣</small> | -77% | 傳奇防具 |
 | 烈炎之袍 (Cloak of Flame)<br><small>符煉絲質之袍</small> | 0.89 神聖<br><small>12 件在賣</small> | +2% | 傳奇防具 |
 | 怨恨鍛造 (Hateforge)<br><small>符煉鑄模長手套</small> | 0.88 神聖<br><small>17 件在賣</small> | -77% | 傳奇防具 |
 | 阿茲里的捷思 (Atziri's Acuity)<br><small>符煉鑄模長手套</small> | 0.83 神聖<br><small>12 件在賣</small> | +4% | 傳奇防具 |
 | 緋紅訂製服 (Couture of Crimson)<br><small>符煉鍍金法衣</small> | 242 崇高<br><small>24 件在賣</small> | +250% | 傳奇防具 |
 | 獻祭之心 (Rathpith Globe)<br><small>符煉羽飾法器</small> | 231 崇高<br><small>2 件在賣</small> | 0% | 傳奇防具 |
-| 荊棘叢 (Briarpatch)<br><small>符煉飾帶長靴</small> | 225 崇高<br><small>19 件在賣</small> | +31% | 傳奇防具 |
+| 薔薇眼罩 (Briarpatch)<br><small>符煉飾帶長靴</small> | 225 崇高<br><small>19 件在賣</small> | +31% | 傳奇防具 |
 | 漆黑徽章 (The Black Insignia)<br><small>符煉海盜便帽</small> | 225 崇高<br><small>11 件在賣</small> | -41% | 傳奇防具 |
 | 降伏 (The Surrender)<br><small>符煉瓦爾塔盾</small> | 225 崇高<br><small>8 件在賣</small> | -26% | 傳奇防具 |
 | 受祈聖君 (The Hallowed Monarch) | 225 崇高<br><small>1,733 件在賣</small> | +21% | 傳奇防具 |
@@ -979,7 +979,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 暗雷 (Darkray Vectors)<br><small>符煉加固鎧靴</small> | 186 崇高<br><small>26 件在賣</small> | -40% | 傳奇防具 |
 | 樹木之指 (Treefingers)<br><small>符煉鉚接長手套</small> | 180 崇高<br><small>66 件在賣</small> | -13% | 傳奇防具 |
 | 蝮吻 (Snakebite)<br><small>符煉棘刺護腕</small> | 176 崇高<br><small>7 件在賣</small> | +128% | 傳奇防具 |
-| Pledge of Absolution<br><small>符煉拋光護手</small> | 173 崇高<br><small>5 件在賣</small> | -43% | 傳奇防具 |
+| 赦免宣言 (Pledge of Absolution)<br><small>符煉拋光護手</small> | 173 崇高<br><small>5 件在賣</small> | -43% | 傳奇防具 |
 | 多里亞尼之型 (Doryani's Prototype)<br><small>符煉鱗片鎖甲</small> | 172 崇高<br><small>14 件在賣</small> | -43% | 傳奇防具 |
 | 幽墓束縛 (Gravebind)<br><small>符煉繩索腕帶</small> | 169 崇高<br><small>6 件在賣</small> | -31% | 傳奇防具 |
 | 鮮血屏障 (Bloodbarrier)<br><small>符煉鍛鐵輕盾</small> | 169 崇高<br><small>26 件在賣</small> | -38% | 傳奇防具 |
@@ -1085,8 +1085,8 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 埃狄恩的曲牙 (Edyrn's Tusks)<br><small>符煉鍛鐵胸甲</small> | 34 崇高<br><small>110 件在賣</small> | -51% | 傳奇防具 |
 | 囚犯的鐐銬 (The Prisoner's Manacles)<br><small>符煉維里西姆腕帶</small> | 34 崇高<br><small>16 件在賣</small> | +9% | 傳奇防具 |
 | 銀白索恩 (Silverthorne)<br><small>符煉尖刺輕盾</small> | 34 崇高<br><small>11 件在賣</small> | -75% | 傳奇防具 |
-| Horns of Brynden<br><small>符煉鏽蝕巨盔</small> | 34 崇高<br><small>17 件在賣</small> | -74% | 傳奇防具 |
-| Vow of Naoma<br><small>符煉旅人外衣</small> | 34 崇高<br><small>14 件在賣</small> | -27% | 傳奇防具 |
+| 賓登之角 (Horns of Brynden)<br><small>符煉鏽蝕巨盔</small> | 34 崇高<br><small>17 件在賣</small> | -74% | 傳奇防具 |
+| 納歐瑪之誓 (Vow of Naoma)<br><small>符煉旅人外衣</small> | 34 崇高<br><small>14 件在賣</small> | -27% | 傳奇防具 |
 | 雅恩格利佩爾 (Jarngreipr)<br><small>符煉環鎖護手</small> | 33 崇高<br><small>29 件在賣</small> | -70% | 傳奇防具 |
 | 智行之手 (Hand of Wisdom and Action)<br><small>盤繞裹手</small> | 30 崇高<br><small>643 件在賣</small> | -4% | 傳奇防具 |
 | 遊手好閒 (Idle Hands)<br><small>符煉分段護腕</small> | 29 崇高<br><small>17 件在賣</small> | -12% | 傳奇防具 |
@@ -1124,7 +1124,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 三龍戰紀 (The Three Dragons)<br><small>符煉堅固之面</small> | 19 崇高<br><small>9 件在賣</small> | -83% | 傳奇防具 |
 | 冰霜之鏡 (Kaltenhalt)<br><small>符煉脊狀輕盾</small> | 18 崇高<br><small>18 件在賣</small> | -73% | 傳奇防具 |
 | 銅鬚 (Bronzebeard)<br><small>符煉犄角之冠</small> | 18 崇高<br><small>17 件在賣</small> | -19% | 傳奇防具 |
-| The Biting Gale<br><small>符煉連身鎧甲</small> | 17 崇高<br><small>16 件在賣</small> | -69% | 傳奇防具 |
+| 噬咬狂風 (The Biting Gale)<br><small>符煉連身鎧甲</small> | 17 崇高<br><small>16 件在賣</small> | -69% | 傳奇防具 |
 | 黑辮 (Blackbraid)<br><small>毛皮鎧甲</small> | 16 崇高<br><small>4,028 件在賣</small> | +7% | 傳奇防具 |
 | 烈炎之袍 (Cloak of Flame)<br><small>絲質之袍</small> | 15 崇高<br><small>2,672 件在賣</small> | -4% | 傳奇防具 |
 | 惡劣騎士 (The Vile Knight)<br><small>符煉庇護之盔</small> | 15 崇高<br><small>9 件在賣</small> | -87% | 傳奇防具 |
@@ -1139,7 +1139,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 源於永恆 (Ab Aeterno) | 12 崇高<br><small>300 件在賣</small> | -24% | 傳奇防具 |
 | 翔天敕令 (Decree of Flight)<br><small>遠古護腿</small> | 12 崇高<br><small>3,457 件在賣</small> | -24% | 傳奇防具 |
 | 夜墜 (Nightfall)<br><small>冰川堡壘</small> | 12 崇高<br><small>1,482 件在賣</small> | -62% | 傳奇防具 |
-| Pledge of Absolution<br><small>拋光護手</small> | 12 崇高<br><small>758 件在賣</small> | +235% | 傳奇防具 |
+| 赦免宣言 (Pledge of Absolution)<br><small>拋光護手</small> | 12 崇高<br><small>758 件在賣</small> | +235% | 傳奇防具 |
 | 西里的戰衣 (Hyrri's Ire)<br><small>飾裝大衣</small> | 12 崇高<br><small>3,465 件在賣</small> | -62% | 傳奇防具 |
 | 光榮死者 (The Honoured Dead) | 12 崇高<br><small>5,120 件在賣</small> | -24% | 傳奇防具 |
 | 深淵之喚 (Abyssus) | 12 崇高<br><small>2,642 件在賣</small> | +101% | 傳奇防具 |
@@ -1147,7 +1147,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 阿茲里的捷思 (Atziri's Acuity)<br><small>鑄模長手套</small> | 11 崇高<br><small>2,156 件在賣</small> | -27% | 傳奇防具 |
 | 樹木之指 (Treefingers)<br><small>鉚接長手套</small> | 11 崇高<br><small>4,658 件在賣</small> | -76% | 傳奇防具 |
 | 烏勒爾之骨 (Bones of Ullr)<br><small>格子便鞋</small> | 11 崇高<br><small>一萬件以上在賣</small> | -64% | 傳奇防具 |
-| Reverie<br><small>薩滿披肩</small> | 11 崇高<br><small>4,144 件在賣</small> | -27% | 傳奇防具 |
+| 綺夢 (Reverie)<br><small>薩滿披肩</small> | 11 崇高<br><small>4,144 件在賣</small> | -27% | 傳奇防具 |
 | 共鳴之面 (Leer Cast)<br><small>符煉風帽之面</small> | 11 崇高<br><small>8 件在賣</small> | -86% | 傳奇防具 |
 | 疫鼠囚籠 (The Rat Cage)<br><small>符煉斥侯背心</small> | 11 崇高<br><small>14 件在賣</small> | -65% | 傳奇防具 |
 | 閃爍步伐 (Luminous Pace)<br><small>符煉乾草便鞋</small> | 11 崇高<br><small>19 件在賣</small> | -82% | 傳奇防具 |
@@ -1193,7 +1193,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 錫耶拉的遺產 (Sierran Inheritance)<br><small>修士裝束</small> | 3 崇高<br><small>798 件在賣</small> | +33% | 傳奇防具 |
 | 覆滅之兆 (Wake of Destruction)<br><small>牢固護腿</small> | 3 崇高<br><small>9,082 件在賣</small> | -37% | 傳奇防具 |
 | 蝮吻 (Snakebite)<br><small>棘刺護腕</small> | 3 崇高<br><small>3,958 件在賣</small> | -81% | 傳奇防具 |
-| 轟天雷 (Thunderfist)<br><small>實用裹手</small> | 3 崇高<br><small>2,958 件在賣</small> | +26% | 傳奇防具 |
+| 雷拳 (Thunderfist)<br><small>實用裹手</small> | 3 崇高<br><small>2,958 件在賣</small> | +26% | 傳奇防具 |
 | 降伏 (The Surrender)<br><small>瓦爾塔盾</small> | 3 崇高<br><small>1,712 件在賣</small> | +26% | 傳奇防具 |
 | 寒焰 (Heatshiver)<br><small>天鵝絨便帽</small> | 3 崇高<br><small>2,124 件在賣</small> | -37% | 傳奇防具 |
 | 幽暗殘餘 (Vestige of Darkness)<br><small>幽暗寶冠</small> | 3 崇高<br><small>6,833 件在賣</small> | -49% | 傳奇防具 |
@@ -1213,7 +1213,7 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 陰暗通道 (Murkshaft) | 2 崇高<br><small>3,815 件在賣</small> | -16% | 傳奇防具 |
 | 苦行之履 (Wanderlust)<br><small>裹腳便鞋</small> | 2 崇高<br><small>3,974 件在賣</small> | -58% | 傳奇防具 |
 | 釋放者 (The Unleashed)<br><small>尊敬法衣</small> | 2 崇高<br><small>498 件在賣</small> | -42% | 傳奇防具 |
-| Horns of Brynden<br><small>鏽蝕巨盔</small> | 2 崇高<br><small>2,049 件在賣</small> | -16% | 傳奇防具 |
+| 賓登之角 (Horns of Brynden)<br><small>鏽蝕巨盔</small> | 2 崇高<br><small>2,049 件在賣</small> | -16% | 傳奇防具 |
 | 奇術凝矢 (The Thaumic Draw) | 2 崇高<br><small>5,208 件在賣</small> | -16% | 傳奇防具 |
 | 獸腹 (Belly of the Beast)<br><small>探索者護甲</small> | 1.9 崇高<br><small>5,870 件在賣</small> | -87% | 傳奇防具 |
 | 觀鳥者 (The Auspex)<br><small>精美背心</small> | 1.9 崇高<br><small>1,486 件在賣</small> | -45% | 傳奇防具 |
@@ -1228,9 +1228,9 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 獵首 (Headhunter) | 299 神聖<br><small>278 件在賣</small> | -16% | 傳奇飾品 |
 | 卡蘭德之觸 (Kalandra's Touch) | 54 神聖<br><small>208 件在賣</small> | +42% | 傳奇飾品 |
 | 爆發腐蝕 (Bursting Decay) | 5 神聖<br><small>69 件在賣</small> | -19% | 傳奇飾品 |
-| Safrin's Resolve | 5 神聖<br><small>56 件在賣</small> | -17% | 傳奇飾品 |
-| Eshtera's Path | 5 神聖<br><small>98 件在賣</small> | -29% | 傳奇飾品 |
-| Zaida's Longevity | 2 神聖<br><small>101 件在賣</small> | +0% | 傳奇飾品 |
+| 薩弗林的決心 (Safrin's Resolve) | 5 神聖<br><small>56 件在賣</small> | -17% | 傳奇飾品 |
+| 艾許特拉之路 (Eshtera's Path) | 5 神聖<br><small>98 件在賣</small> | -29% | 傳奇飾品 |
+| 扎伊達的長壽 (Zaida's Longevity) | 2 神聖<br><small>101 件在賣</small> | +0% | 傳奇飾品 |
 | 元素之章 (The Taming) | 1.35 神聖<br><small>1,189 件在賣</small> | -38% | 傳奇飾品 |
 | 均衡之符 (Astramentis) | 217 崇高<br><small>1,859 件在賣</small> | +65% | 傳奇飾品 |
 | 腰閥 (Waistgate)<br><small>符煉重革腰帶</small> | 205 崇高<br><small>41 件在賣</small> | -45% | 傳奇飾品 |
@@ -1252,10 +1252,10 @@ poe.ninja 在 **2026-12-24 12:20** 的行情。價格每小時都在變，賣之
 | 貝雷克的火與雷之樂 (Berek's Respite) | 20 崇高<br><small>3,423 件在賣</small> | -48% | 傳奇飾品 |
 | 穩健印記 (Surefooted Sigil) | 20 崇高<br><small>1,662 件在賣</small> | +666% | 傳奇飾品 |
 | 群魔殿 (The Pandemonius) | 12 崇高<br><small>2,583 件在賣</small> | -8% | 傳奇飾品 |
-| Byrnabas | 12 崇高<br><small>5,443 件在賣</small> | -8% | 傳奇飾品 |
+| 布萊納巴斯 (Byrnabas) | 12 崇高<br><small>5,443 件在賣</small> | -8% | 傳奇飾品 |
 | 完美契合 (Immaculate Adherence) | 12 崇高<br><small>790 件在賣</small> | -81% | 傳奇飾品 |
 | 暮色瓣落 (Eventide Petals)<br><small>幻象鎖鏈</small> | 10 崇高<br><small>4,878 件在賣</small> | -74% | 傳奇飾品 |
-| Molten Tenet | 10 崇高<br><small>一萬件以上在賣</small> | -59% | 傳奇飾品 |
+| 熔火信條 (Molten Tenet) | 10 崇高<br><small>一萬件以上在賣</small> | -59% | 傳奇飾品 |
 | 邪掠 (Fellflight) | 10 崇高<br><small>4,618 件在賣</small> | +670% | 傳奇飾品 |
 | 薛朗的背包 (Shavronne's Satchel) | 9.2 崇高<br><small>6,652 件在賣</small> | -30% | 傳奇飾品 |
 | 德瑞的魔具 (Doedre's Damning) | 9.2 崇高<br><small>2,151 件在賣</small> | -30% | 傳奇飾品 |

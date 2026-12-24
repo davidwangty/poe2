@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { keywordList } from './gen-keywords.mjs';
+import { tradeUrl } from './trade.mjs';
 
 export const cardKey = (s) => String(s).toLowerCase().replace(/&#39;|’/g, "'").trim();
 const CJK = '\\u4e00-\\u9fff';
@@ -26,6 +27,13 @@ const LATE = new Map([
   ['擊殺敵人時，每一影響的中毒都會擴散至(1.6—1.8)公尺範圍內的一名敵人', ''],
 ]);
 export const gemText = (s) => (/\[DNT/.test(s) ? '' : tidy(LATE.has(s) ? LATE.get(s) : s));
+
+/** Unique items: internal lines ("... visuals [1]") go, placeholders for random modifiers become words. */
+const RANDOM = [[/^Has (\d+) Augment Sockets? \(Hidden\)$/, '固定 $1 個鑲嵌孔'], [/^Has (\d+) Jewel Sockets? \(Hidden\)$/, '有 $1 個珠寶插槽'], [/^\[(\d+) Random Jewel Modifiers\]$/, '隨機 $1 條珠寶詞綴'], [/^\[(\d+) Random Socket Modifiers\]$/, '隨機 $1 條詞綴，依已鑲嵌的孔數計算'],
+  [/^\[(?:Custom|Lich's) Desecrated (prefix|suffix)\]$/, (_, x) => `隨機一條褻瀆${x === 'prefix' ? '前綴' : '後綴'}`], [/^Mage's Legacy之遺$/, '隨機一種魔遺'], [/^Grants a random (Lesser|Moderate) Affinity$/, (_, x) => `賦予一種隨機的${x === 'Lesser' ? '低階' : '中階'}親和`], [/^Grants \(0-1\) random Greater Affinity$/, '可能再賦予一種隨機的高階親和'],
+  [/^Random 1 Keystone Passive Skill.*$/, '隨機一個關鍵天賦'], [/^\(20-10\)% less \[random stat\]$/, '隨機一項數值少 20–10%'], [/^Random (\d+) Unique Ring Modifiers$/, '隨機 $1 條傳奇戒指的詞綴'], [/^\+(\d+) to Level of \[Random Curse\] Skills$/, '隨機一種詛咒技能的等級 +$1'], [/^全部技能\+\(1—3\)等級$/, '隨機一種技能的等級 +(1—3)'],
+  [/^This item gains bonuses from Socketed Soul Cores as though.*$/, '鑲嵌的靈魂核心，會把此物品也視為隨機一種其他裝備'], [/^Incubating a New Modifier$/, '正在孕育一條新詞綴'], [/^Possessed by Spirit Of The \[Azmeri Spirit\] for \(10–20\) seconds on use$/, '使用時被隨機一種阿茲莫里魂靈附身 10–20 秒'], [/^範圍Passive Skill內的天賦/, '隨機一個關鍵天賦範圍內的天賦'], [/^配置Passive Skill$/, '配置隨機一個核心天賦']];
+export const uniqueText = (s) => { if (/^[a-z][^\u4e00-\u9fff]*\[-?\d+\]$/.test(s.trim())) return ''; for (const [re, to] of RANDOM) if (re.test(s)) return tidy(s.replace(re, to)); return tidy(s); };
 
 const read = (root, p) => { const f = path.join(root, p); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; };
 const KIND = { support: '輔助寶石', lineage: '族裔輔助', skill: '技能寶石', spirit: '精魂寶石' };
@@ -50,7 +58,7 @@ export function loadCards(root) {
   const map = new Map(); const add = (c) => { const k = cardKey(c.en); (map.get(k) || map.set(k, []).get(k)).push(c); };
   const itemZh = new Map((read(root, 'data/dict/items.json') || []).map((x) => [x.en, x.zh]));
   for (const g of read(root, 'data/dict/gems.json') || []) add({ id: 'g:' + g.slug, kind: 'gem', zh: g.zh, en: g.en, ...gemCard(g) });
-  for (const u of read(root, 'data/dict/uniques.json') || []) add({ id: 'u:' + u.slug, kind: 'unique', zh: u.zh, en: u.en, sub: `傳奇、${u.baseZh}、${u.kind}`, facts: u.req ? tidy('需求：' + u.req.replace(/,\s*/g, '，')) : '', lines: [...u.implicit, ...u.mods].map(tidy) });
+  for (const u of read(root, 'data/dict/uniques.json') || []) add({ id: 'u:' + u.slug, kind: 'unique', zh: u.zh, en: u.en, sub: `傳奇、${u.baseZh}、${u.kind}`, facts: u.req ? tidy('需求：' + u.req.replace(/,\s*/g, '，')) : '', lines: [...u.implicit, ...u.mods].map(uniqueText).filter(Boolean) });
   const SHOW = ['需求', '僅限', '最小詞綴等級', '最大物品等級'];
   for (const c of read(root, 'data/dict/currency.json') || []) add({ id: 'c:' + c.slug, kind: 'item', zh: c.zh, en: c.en, sub: c.kind, facts: tidy(SHOW.filter((k) => c.props[k]).map((k) => `${k}：${c.props[k]}`).join(' · ')), lines: c.lines.map(tidy) });
   // passives with the same name (two "Careful Planning") share one card
@@ -78,7 +86,8 @@ export const cardIndex = (cards) => all(cards).map((c) => ['@' + c.id, TITLE[c.k
 /** One script per kind; the id without its first two letters is the PoE2DB page. prices: loadPrices() */
 export function cardScripts(cards, prices) {
   const files = { g: {}, u: {}, n: {}, c: {} };
-  const price = (c) => { const x = c.kind !== 'passive' && prices?.find(c.en); if (!x || x.value == null) return ''; const many = x.listings != null; return `參考價 ${prices.text(x)}${x.change7d != null ? `，7 天 ${x.change7d > 0 ? '+' : ''}${x.change7d.toFixed(0)}%` : ''}${many ? `，${x.listings >= 10000 ? '一萬件以上' : x.listings + ' 件'}在賣` : ''}（${prices.date.slice(5)}）`; };
+  const price = (c) => { const x = c.kind !== 'passive' && prices?.find(c.en); if (!x || x.value == null) return ''; const many = x.listings != null; const where = many ? '' : '，在通貨交易所買'; /* counted offers = sold on the trade site: uniques, tablets */ return `參考價 ${prices.text(x)}${x.change7d != null ? `，7 天 ${x.change7d > 0 ? '+' : ''}${x.change7d.toFixed(0)}%` : ''}${many ? `，${x.listings >= 10000 ? '一萬件以上' : x.listings + ' 件'}在賣` : ''}${where}（${prices.date.slice(5)}）`; };
+  const trade = `window.POE_TRADE=${JSON.stringify(tradeUrl({}).replace(/q=.*/, 'q='))};`; // site.js adds the search for one unique
   for (const c of all(cards)) files[c.id[0]][c.id.slice(2)] = [c.zh, c.en, c.sub, c.facts, c.lines, c.foot || '', price(c)];
-  return Object.entries(files).map(([k, v]) => [`assets/cards-${k}.js`, `window.POE_CARDS_${k}=${JSON.stringify(v)};\n`]);
+  return Object.entries(files).map(([k, v]) => [`assets/cards-${k}.js`, `${k === 'u' ? trade : ''}window.POE_CARDS_${k}=${JSON.stringify(v)};\n`]);
 }

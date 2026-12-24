@@ -133,7 +133,8 @@ export function render(md, ctx) {
         const kind = next || ''; next = null; const names = head.map((h) => plain(h));
         const td = (c, k) => { const t = c.match(/^\[( |x|X)\]\s*(.*)$/); return `<td${align[k] ? ` class="${align[k]}"` : ''}${names[k] ? ` data-label="${esc(names[k])}"` : ''}>${t ? task(t[1] !== ' ', t[2]) : inl(c)}</td>`; };
         const hasHead = names.some(Boolean);
-        out.push(`<div${kind === 'filter' && nextArg ? ` data-cats="${esc(nextArg)}"` : ''} class="table ${kind}${kind === 'filter' && align.filter((a) => a === 'r').length > 1 ? ' nums' : head.length > 2 && !/compact|wide/.test(kind) ? ' stack' : ''}"><table>${hasHead ? `<thead><tr>${head.map((h, k) => `<th${align[k] ? ` class="${align[k]}"` : ''}>${inl(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr>${head.map((_, k) => td(r[k] ?? '', k)).join('')}</tr>`).join('')}</tbody></table></div>`);
+        const nums = kind === 'filter' && align.filter((a) => a === 'r').length > 1; const long = rows.some((r) => head.some((_, k) => k > 0 && k < head.length - 1 && align[k] !== 'r' && plain(r[k] ?? '').length > 36)); // numbers plus a sentence: cards on a phone
+        out.push(`<div${kind === 'filter' && nextArg ? ` data-cats="${esc(nextArg)}"` : ''} class="table ${kind}${nums ? ' nums' : ''}${nums ? (long ? ' stack' : '') : head.length > 2 && !/compact|wide/.test(kind) ? ' stack' : ''}"><table>${hasHead ? `<thead><tr>${head.map((h, k) => `<th${align[k] ? ` class="${align[k]}"` : ''}>${inl(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr>${head.map((_, k) => td(r[k] ?? '', k)).join('')}</tr>`).join('')}</tbody></table></div>`);
         continue;
       }
 

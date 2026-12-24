@@ -1,0 +1,2917 @@
+[
+ {
+  "en": "Greater Aegis Affinity",
+  "zh": "高階神盾親和",
+  "stat": "explicit.stat_2541588780|11",
+  "tier": "greater",
+  "tag": "energy_shield",
+  "lines": [
+   {
+    "en": "15% of Elemental Damage taken Recouped as Energy Shield",
+    "zh": "承受元素傷害的15%補償為能量護盾"
+   },
+   {
+    "en": "+100 to maximum Energy Shield",
+    "zh": "+100最大能量護盾"
+   },
+   {
+    "en": "20% increased Energy Shield Recharge Rate",
+    "zh": "增加20%能量護盾充能率"
+   },
+   {
+    "en": "16% faster start of Energy Shield Recharge",
+    "zh": "能量護盾開始充能速度加快16%"
+   },
+   {
+    "en": "-0.3 seconds to Energy Shield Recharge delay if all Equipped Armour Items grant Energy Shield",
+    "zh": "若裝備的護甲全部提供能量護盾，能量護盾充能延遲 -0.3 秒",
+    "own": true
+   },
+   {
+    "en": "70% increased Energy Shield from Equipped Body Armour",
+    "zh": "增加70%已裝備身體護甲的能量護盾"
+   },
+   {
+    "en": "3% increased Energy Shield Recharge Rate per 5% missing Energy Shield",
+    "zh": "每失去5%能量護盾，增加3%能量護盾充能率",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Agility Affinity",
+  "zh": "高階敏捷親和",
+  "stat": "explicit.stat_2541588780|13",
+  "tier": "greater",
+  "tag": "speed",
+  "lines": [
+   {
+    "en": "15% increased Slowing Potency of Debuffs on You",
+    "zh": "增加15%你身上的減益效果緩速程度"
+   },
+   {
+    "en": "Debuffs on you expire 20% faster",
+    "zh": "你身上的減益效果加快20%失效"
+   },
+   {
+    "en": "4% increased Movement Speed",
+    "zh": "4% 增加移動速度"
+   },
+   {
+    "en": "Buffs on you expire 20% faster",
+    "zh": "你身上的增益效果快20%到期",
+    "own": true
+   },
+   {
+    "en": "Ignore all Movement Penalties from Armour",
+    "zh": "無視穿著護甲所帶來的護甲移動懲罰"
+   },
+   {
+    "en": "6% increased Skill Speed",
+    "zh": "增加6%技能速度"
+   },
+   {
+    "en": "When you stop Sprinting, gain Onslaught for 4 seconds if you were Sprinting for at least 4 seconds",
+    "zh": "衝刺至少4秒後停止衝刺時，獲得猛攻，持續4秒",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Anima Affinity",
+  "zh": "高階靈魂親和",
+  "stat": "explicit.stat_2541588780|8",
+  "tier": "greater",
+  "tag": "mana",
+  "lines": [
+   {
+    "en": "+60 to maximum Mana",
+    "zh": "+60最大魔力"
+   },
+   {
+    "en": "20% of Damage taken Recouped as Mana",
+    "zh": "承受的20%傷害補償為魔力"
+   },
+   {
+    "en": "12% of Damage is taken from Mana before Life",
+    "zh": "生命值所受的12%傷害由魔力扣除"
+   },
+   {
+    "en": "3% increased Mana Regeneration Rate per 10% missing Mana",
+    "zh": "每失去10%魔力，增加3%魔力回復率",
+    "own": true
+   },
+   {
+    "en": "6% increased maximum Mana",
+    "zh": "增加6%最大魔力"
+   },
+   {
+    "en": "20% increased Mana Recovery rate",
+    "zh": "增加20%魔力恢復率"
+   },
+   {
+    "en": "Gain Arcane Surge for 8 seconds after spending a total of 100% of your maximum Mana",
+    "zh": "累計消耗等同100%最大魔力後，獲得秘能波動，持續8秒",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Arcana Affinity",
+  "zh": "高階奧術親和",
+  "stat": "explicit.stat_2541588780|16",
+  "tier": "greater",
+  "tag": "caster",
+  "lines": [
+   {
+    "en": "16% increased Spell Damage",
+    "zh": "增加16%法術傷害"
+   },
+   {
+    "en": "16% increased Cost Efficiency of Spells",
+    "zh": "增加16%法術消耗效用",
+    "own": true
+   },
+   {
+    "en": "8% increased Cast Speed",
+    "zh": "增加8%施法速度"
+   },
+   {
+    "en": "16% increased Skill Effect Duration",
+    "zh": "增加16%技能效果持續時間"
+   },
+   {
+    "en": "4% increased Cast Speed for each different Spell you've Cast in the last eight seconds",
+    "zh": "過去8秒內每施放過一種不同法術，增加4%施法速度",
+    "own": true
+   },
+   {
+    "en": "Every 7 seconds the next Spell you cast yourself ignores upfront Costs",
+    "zh": "每7秒，下一個你自己施放的法術不用付前期消耗",
+    "own": true
+   },
+   {
+    "en": "+1 to Level of all Spell Skills",
+    "zh": "+1全部法術技能等級"
+   }
+  ]
+ },
+ {
+  "en": "Greater Assault Affinity",
+  "zh": "高階突襲親和",
+  "stat": "explicit.stat_2541588780|15",
+  "tier": "greater",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "16% increased Attack Damage",
+    "zh": "增加16%攻擊傷害"
+   },
+   {
+    "en": "16% increased Cost Efficiency of Attacks",
+    "zh": "增加16%攻擊消耗效用"
+   },
+   {
+    "en": "20% increased Accuracy Rating",
+    "zh": "增加20%命中值"
+   },
+   {
+    "en": "12% increased Area of Effect for Attacks",
+    "zh": "攻擊增加12%範圍效果"
+   },
+   {
+    "en": "1% increased Attack per Attack used Recently, up to a maximum of 12%",
+    "zh": "近期每使用一次攻擊，增加1%攻擊，最多12%（官方原文漏字）",
+    "own": true
+   },
+   {
+    "en": "Cannot be Light Stunned while Attacking",
+    "zh": "攻擊時不會被輕微暈眩",
+    "own": true
+   },
+   {
+    "en": "+1 to Level of all Attack Skills",
+    "zh": "+1全部攻擊技能等級"
+   }
+  ]
+ },
+ {
+  "en": "Greater Bewitchment Affinity",
+  "zh": "高階巫幻親和",
+  "stat": "explicit.stat_2541588780|19",
+  "tier": "greater",
+  "tag": "curse",
+  "lines": [
+   {
+    "en": "15% increased Mana Cost Efficiency of Curses",
+    "zh": "增加15%詛咒的魔力消耗效用"
+   },
+   {
+    "en": "35% reduced effect of Curses on you",
+    "zh": "減少35%你身上的詛咒效果"
+   },
+   {
+    "en": "12% increased Curse Magnitudes",
+    "zh": "增加12%詛咒幅度"
+   },
+   {
+    "en": "Corpses of enemies you Curse are Destroyed on kill",
+    "zh": "擊殺被你詛咒的敵人時，摧毀其屍體",
+    "own": true
+   },
+   {
+    "en": "18% increased Area of Effect of Curses",
+    "zh": "增加18%詛咒範圍效果"
+   },
+   {
+    "en": "Curses have no Activation Delay while you are on Low Mana",
+    "zh": "你處於貧魔狀態時，詛咒沒有啟動延遲",
+    "own": true
+   },
+   {
+    "en": "+1 to Level of all Curse Skills",
+    "zh": "+1全部詛咒技能等級"
+   }
+  ]
+ },
+ {
+  "en": "Greater Defiance Affinity",
+  "zh": "高階不屈親和",
+  "stat": "explicit.stat_2541588780|17",
+  "tier": "greater",
+  "tag": "resistance",
+  "lines": [
+   {
+    "en": "+12% to all Elemental Resistances",
+    "zh": "+12%全元素抗性"
+   },
+   {
+    "en": "20% increased Elemental Ailment Threshold",
+    "zh": "增加20%元素異常狀態門檻"
+   },
+   {
+    "en": "+1% to all maximum Resistances",
+    "zh": "+1%最大全部抗性"
+   },
+   {
+    "en": "30% reduced duration of Ailments on you",
+    "zh": "減少30%你身上的異常狀態持續時間"
+   },
+   {
+    "en": "Your Elemental Resistances cannot be lowered by Curses",
+    "zh": "你的元素抗性不會被詛咒降低",
+    "own": true
+   },
+   {
+    "en": "33% increased Elemental Resistances",
+    "zh": "增加33%元素抗性",
+    "own": true
+   },
+   {
+    "en": "5% of Physical Damage from Hits taken as Damage of a Random Element",
+    "zh": "擊中你的物理傷害，5%視為隨機一種元素傷害承受",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Elusion Affinity",
+  "zh": "高階閃避親和",
+  "stat": "explicit.stat_2541588780|10",
+  "tier": "greater",
+  "tag": "evasion",
+  "lines": [
+   {
+    "en": "30% increased Blind Effect",
+    "zh": "增加30%致盲效果"
+   },
+   {
+    "en": "+200 to Evasion Rating",
+    "zh": "+200閃避值"
+   },
+   {
+    "en": "10% increased Deflection Rating",
+    "zh": "增加10%偏斜值"
+   },
+   {
+    "en": "Prevent +2% of Damage from Deflected Hits",
+    "zh": "抵禦偏斜擊中的+2%傷害"
+   },
+   {
+    "en": "5% increased Movement Speed if all Equipped Armour Items grant Evasion Rating",
+    "zh": "若裝備的護甲全部提供閃避值，增加5%移動速度",
+    "own": true
+   },
+   {
+    "en": "50% increased Evasion Rating from Equipped Body Armour",
+    "zh": "來自已裝備身體護甲的閃避值增加50%"
+   },
+   {
+    "en": "+400 to Evasion Rating if you've Deflected a Hit Recently",
+    "zh": "若你近期偏斜過一次擊中，+400閃避值",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Entropy Affinity",
+  "zh": "高階熵滅親和",
+  "stat": "explicit.stat_2541588780|4",
+  "tier": "greater",
+  "tag": "chaos",
+  "lines": [
+   {
+    "en": "11% increased Withered Magnitude",
+    "zh": "增加11%凋零幅度"
+   },
+   {
+    "en": "+17% to Chaos Resistance",
+    "zh": "+17%混沌抗性"
+   },
+   {
+    "en": "+1% to Maximum Chaos Resistance",
+    "zh": "+1%最大混沌抗性"
+   },
+   {
+    "en": "Gain 11% of Damage as Extra Chaos Damage",
+    "zh": "獲得等同於傷害11%的額外混沌傷害"
+   },
+   {
+    "en": "37% increased Decay inflicted",
+    "zh": "增加37%施加的腐蝕"
+   },
+   {
+    "en": "Chaos Resistance of Enemies in your Presence is 0",
+    "zh": "你存在範圍內的敵人混沌抗性為0"
+   },
+   {
+    "en": "+1 to Level of all Chaos Skills",
+    "zh": "+1全部混沌技能等級"
+   }
+  ]
+ },
+ {
+  "en": "Greater Fulmination Affinity",
+  "zh": "高階雷鳴親和",
+  "stat": "explicit.stat_2541588780|3",
+  "tier": "greater",
+  "tag": "lightning",
+  "lines": [
+   {
+    "en": "+20% to Lightning Resistance",
+    "zh": "+20%閃電抗性"
+   },
+   {
+    "en": "33% reduced effect of Shock on you",
+    "zh": "減少33%你身上的感電效果"
+   },
+   {
+    "en": "+1% to Maximum Lightning Resistance",
+    "zh": "+1%最大閃電抗性"
+   },
+   {
+    "en": "Gain 10% of Damage as Extra Lightning Damage",
+    "zh": "獲得等同於傷害10%的額外閃電傷害"
+   },
+   {
+    "en": "Hits Ignore enemy Lightning Resistance",
+    "zh": "擊中無視敵人的閃電抗性",
+    "own": true
+   },
+   {
+    "en": "Lightning Damage is Lucky against Electrocuted targets",
+    "zh": "對觸電的目標，閃電傷害是幸運的",
+    "own": true
+   },
+   {
+    "en": "+1 to Level of all Lightning Skills",
+    "zh": "+1全部閃電技能等級"
+   }
+  ]
+ },
+ {
+  "en": "Greater Glacial Affinity",
+  "zh": "高階冰川親和",
+  "stat": "explicit.stat_2541588780|2",
+  "tier": "greater",
+  "tag": "cold",
+  "lines": [
+   {
+    "en": "+20% to Cold Resistance",
+    "zh": "+20%冰冷抗性"
+   },
+   {
+    "en": "33% reduced Freeze Duration on you",
+    "zh": "減少33%你身上的冰凍持續時間"
+   },
+   {
+    "en": "+1% to Maximum Cold Resistance",
+    "zh": "+1%最大冰冷抗性"
+   },
+   {
+    "en": "Gain 10% of Damage as Extra Cold Damage",
+    "zh": "獲得等同於傷害10%的額外冰冷傷害"
+   },
+   {
+    "en": "Hits Ignore enemy Cold Resistance",
+    "zh": "擊中無視敵人的冰冷抗性",
+    "own": true
+   },
+   {
+    "en": "Enemies Frozen by you take 12% increased Damage",
+    "zh": "增加12%被你冰凍的敵人所受到的傷害"
+   },
+   {
+    "en": "+1 to Level of all Cold Skills",
+    "zh": "+1全部冰冷技能等級"
+   }
+  ]
+ },
+ {
+  "en": "Greater Impact Affinity",
+  "zh": "高階衝擊親和",
+  "stat": "explicit.stat_2541588780|5",
+  "tier": "greater",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "50% increased Duration of Bleeding on You",
+    "zh": "增加50%你身上的流血持續時間"
+   },
+   {
+    "en": "40% increased Stun Buildup",
+    "zh": "增加40%暈眩累積"
+   },
+   {
+    "en": "20% increased Global Physical Damage",
+    "zh": "增加20%全域物理傷害"
+   },
+   {
+    "en": "Gain 10% of Damage as Extra Physical Damage",
+    "zh": "獲得等同於傷害10%的額外物理傷害"
+   },
+   {
+    "en": "Hits have 20% chance to ignore Enemy Monster Physical Damage Reduction",
+    "zh": "擊中有20%機率無視敵人的物理傷害減免"
+   },
+   {
+    "en": "30% increased Stun Threshold",
+    "zh": "增加30%暈眩門檻"
+   },
+   {
+    "en": "+1 to Level of all Physical Skills",
+    "zh": "全部物理技能的等級+1",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Influence Affinity",
+  "zh": "高階影響親和",
+  "stat": "explicit.stat_2541588780|14",
+  "tier": "greater",
+  "tag": "aura",
+  "lines": [
+   {
+    "en": "Allies in your Presence have 50% reduced duration of Ailments on them",
+    "zh": "你存在範圍內的友方，身上的異常狀態持續時間減少50%",
+    "own": true
+   },
+   {
+    "en": "20% increased Presence Area of Effect",
+    "zh": "增加20%存在範圍的範圍效果"
+   },
+   {
+    "en": "Allies in your Presence have 50% increased Stun and Ailment Threshold",
+    "zh": "你存在範圍內的友方，增加50%暈眩和異常狀態門檻",
+    "own": true
+   },
+   {
+    "en": "8% increased Reservation Efficiency of Aura Skills",
+    "zh": "增加8%光環技能的保留效用",
+    "own": true
+   },
+   {
+    "en": "Allies in your Presence have +2% to maximum Elemental Resistances",
+    "zh": "你存在範圍內的友方，全部元素抗性上限+2%",
+    "own": true
+   },
+   {
+    "en": "Aura Skills have 16% increased Magnitudes",
+    "zh": "光環技能增加16%幅度"
+   },
+   {
+    "en": "+1 to Level of all Aura Skills",
+    "zh": "全部光環技能的等級+1",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Leadership Affinity",
+  "zh": "高階領導親和",
+  "stat": "explicit.stat_2541588780|6",
+  "tier": "greater",
+  "tag": "minion",
+  "lines": [
+   {
+    "en": "Minions have +20% to all Elemental Resistances",
+    "zh": "召喚物+20%全部元素抗性"
+   },
+   {
+    "en": "Minions have 16% increased maximum Life",
+    "zh": "召喚物增加16%最大生命"
+   },
+   {
+    "en": "Minions deal 18% increased Damage",
+    "zh": "增加18%召喚物造成的傷害"
+   },
+   {
+    "en": "Minions Revive 12% faster",
+    "zh": "召喚物的復甦速度加快12%"
+   },
+   {
+    "en": "Minions don't die until 4 seconds after their Life is reduced to 0",
+    "zh": "召喚物生命歸零後，4秒後才死亡",
+    "own": true
+   },
+   {
+    "en": "6% increased Reservation Efficiency of Minion Skills",
+    "zh": "召喚物技能增加6%保留效用"
+   },
+   {
+    "en": "Your Minions are Gigantic",
+    "zh": "你的召喚物為極大狀態"
+   }
+  ]
+ },
+ {
+  "en": "Greater Menace Affinity",
+  "zh": "高階威脅親和",
+  "stat": "explicit.stat_2541588780|12",
+  "tier": "greater",
+  "tag": "critical",
+  "lines": [
+   {
+    "en": "Hits against you have 25% reduced Critical Damage Bonus",
+    "zh": "對你的擊中減少25%暴擊傷害加成"
+   },
+   {
+    "en": "12% increased Critical Hit Chance",
+    "zh": "增加12%暴擊率"
+   },
+   {
+    "en": "20% increased Accuracy Rating",
+    "zh": "增加20%命中值"
+   },
+   {
+    "en": "12% increased Critical Damage Bonus",
+    "zh": "增加12%暴擊傷害加成"
+   },
+   {
+    "en": "1% increased Critical Damage Bonus per 333 Accuracy Rating",
+    "zh": "每333命中值，增加1%暴擊傷害加成",
+    "own": true
+   },
+   {
+    "en": "+2% to Critical Hit Chance",
+    "zh": "+2%暴擊率"
+   },
+   {
+    "en": "Critical Strikes have Culling Strike",
+    "zh": "暴擊打擊具有撲殺"
+   }
+  ]
+ },
+ {
+  "en": "Greater Molten Affinity",
+  "zh": "高階熔火親和",
+  "stat": "explicit.stat_2541588780|1",
+  "tier": "greater",
+  "tag": "fire",
+  "lines": [
+   {
+    "en": "+20% to Fire Resistance",
+    "zh": "+20%火焰抗性"
+   },
+   {
+    "en": "33% reduced Magnitude of Ignite on you",
+    "zh": "減少33%你身上的點燃效果"
+   },
+   {
+    "en": "+1% to Maximum Fire Resistance",
+    "zh": "+1%最大火焰抗性"
+   },
+   {
+    "en": "Gain 10% of Damage as Extra Fire Damage",
+    "zh": "獲得等同於傷害10%的額外火焰傷害"
+   },
+   {
+    "en": "",
+    "zh": ""
+   },
+   {
+    "en": "Fire Skills Cover Enemies in Ash for 4 seconds on Hit",
+    "zh": "火焰技能擊中時，使敵人餘燼纏身，持續4秒",
+    "own": true
+   },
+   {
+    "en": "+1 to Level of all Fire Skills",
+    "zh": "所有火焰技能的等級+1"
+   }
+  ]
+ },
+ {
+  "en": "Greater Resilience Affinity",
+  "zh": "高階韌性親和",
+  "stat": "explicit.stat_2541588780|9",
+  "tier": "greater",
+  "tag": "armour",
+  "lines": [
+   {
+    "en": "+20% of Armour also applies to Chaos Damage",
+    "zh": "+20%的護甲值也會套用至混沌傷害"
+   },
+   {
+    "en": "+200 to Armour",
+    "zh": "+200護甲值"
+   },
+   {
+    "en": "Ignore all Movement Penalties from Armour",
+    "zh": "無視穿著護甲所帶來的護甲移動懲罰"
+   },
+   {
+    "en": "+300 to Stun Threshold",
+    "zh": "暈眩門檻+300"
+   },
+   {
+    "en": "20% of Armour also applies to Elemental Damage for each of your Elemental Resistances which is below 50%",
+    "zh": "你每有一種元素抗性低於50%，20%護甲值也套用至元素傷害",
+    "own": true
+   },
+   {
+    "en": "50% increased Armour from Equipped Body Armour",
+    "zh": "來自已裝備身體護甲的護甲值增加50%"
+   },
+   {
+    "en": "Gain 6% of the total Armour on your Equipped Items as Guard for 8 seconds every 8 seconds",
+    "zh": "每8秒，獲得等同裝備總護甲值6%的守護，持續8秒",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Vitae Affinity",
+  "zh": "高階生命親和",
+  "stat": "explicit.stat_2541588780|7",
+  "tier": "greater",
+  "tag": "life",
+  "lines": [
+   {
+    "en": "+60 to maximum Life",
+    "zh": "+60最大生命"
+   },
+   {
+    "en": "12% of Damage taken Recouped as Life",
+    "zh": "承受的12%傷害補償為生命"
+   },
+   {
+    "en": "Regenerate 1% of maximum Life per second",
+    "zh": "每秒回復1%生命"
+   },
+   {
+    "en": "3% increased Life Recovery rate per 5% missing Unreserved Life",
+    "zh": "每損失5%未保留生命，增加3%生命回復率"
+   },
+   {
+    "en": "6% increased maximum Life",
+    "zh": "增加6%最大生命"
+   },
+   {
+    "en": "2% chance to Recover all Life when you Kill an Enemy",
+    "zh": "當你擊殺敵人時，有2%機率恢復全部生命"
+   },
+   {
+    "en": "Recover 100% of your maximum Life on reaching Low Life, no more than once every 30 seconds",
+    "zh": "進入貧血狀態時，恢復100%最大生命，每30秒最多一次",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Greater Wasting Affinity",
+  "zh": "高階凋零親和",
+  "stat": "explicit.stat_2541588780|18",
+  "tier": "greater",
+  "tag": "ailment",
+  "lines": [
+   {
+    "en": "18% reduced duration of Ailments on you",
+    "zh": "減少18%你身上的異常狀態持續時間"
+   },
+   {
+    "en": "Damaging Ailments deal damage 10% faster",
+    "zh": "傷害型異常狀態造成傷害加速10%"
+   },
+   {
+    "en": "12% increased Duration of Damaging Ailments on Enemies",
+    "zh": "增加12%敵人身上的傷害型異常狀態持續時間"
+   },
+   {
+    "en": "20% increased chance to inflict Ailments against Rare or Unique Enemies",
+    "zh": "增加20%對稀有或傳奇敵人造成異常狀態的機率"
+   },
+   {
+    "en": "33% increased Magnitude of Damaging Ailments you inflict with Opening Blows",
+    "zh": "起手打擊造成的傷害型異常狀態，增加33%幅度",
+    "own": true
+   },
+   {
+    "en": "Remove all Damaging Ailments when you reach Low Life",
+    "zh": "進入貧血狀態時，移除所有傷害型異常狀態",
+    "own": true
+   },
+   {
+    "en": "33% increased Magnitude of Damaging Ailments you inflict on targets which are on Low Life",
+    "zh": "對貧血目標造成的傷害型異常狀態，增加33%幅度",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Lesser Aegis Affinity",
+  "zh": "低階神盾親和",
+  "stat": "explicit.stat_1867001943|11",
+  "tier": "lesser",
+  "tag": "energy_shield",
+  "lines": [
+   {
+    "en": "12% increased maximum Energy Shield",
+    "zh": "增加12%最大能量護盾"
+   },
+   {
+    "en": "+50 to maximum Energy Shield",
+    "zh": "+50最大能量護盾"
+   },
+   {
+    "en": "8% faster start of Energy Shield Recharge",
+    "zh": "能量護盾開始充能速度加快8%"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Agility Affinity",
+  "zh": "低階敏捷親和",
+  "stat": "explicit.stat_1867001943|13",
+  "tier": "lesser",
+  "tag": "speed",
+  "lines": [
+   {
+    "en": "4% increased Skill Speed",
+    "zh": "增加4%技能速度"
+   },
+   {
+    "en": "2% increased Movement Speed",
+    "zh": "2% 增加移動速度"
+   },
+   {
+    "en": "8% increased Cooldown Recovery Rate",
+    "zh": "增加8%冷卻時間恢復率"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Anima Affinity",
+  "zh": "低階靈魂親和",
+  "stat": "explicit.stat_1867001943|8",
+  "tier": "lesser",
+  "tag": "mana",
+  "lines": [
+   {
+    "en": "+30 to maximum Mana",
+    "zh": "+30最大魔力"
+   },
+   {
+    "en": "8% of Damage taken Recouped as Mana",
+    "zh": "承受的8%傷害補償為魔力"
+   },
+   {
+    "en": "20% increased Mana Regeneration Rate",
+    "zh": "增加20%魔力回復率"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Arcana Affinity",
+  "zh": "低階奧術親和",
+  "stat": "explicit.stat_1867001943|16",
+  "tier": "lesser",
+  "tag": "caster",
+  "lines": [
+   {
+    "en": "2% increased Cast Speed",
+    "zh": "增加2%施法速度"
+   },
+   {
+    "en": "8% increased Spell Damage",
+    "zh": "增加8%法術傷害"
+   },
+   {
+    "en": "8% increased Cost Efficiency of Spells",
+    "zh": "增加8%法術消耗效用",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Lesser Assault Affinity",
+  "zh": "低階突襲親和",
+  "stat": "explicit.stat_1867001943|15",
+  "tier": "lesser",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "8% increased Attack Damage",
+    "zh": "增加8%攻擊傷害"
+   },
+   {
+    "en": "2% increased Attack Speed",
+    "zh": "增加2%攻擊速度"
+   },
+   {
+    "en": "8% increased Cost Efficiency of Attacks",
+    "zh": "增加8%攻擊消耗效用"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Bewitchment Affinity",
+  "zh": "低階巫幻親和",
+  "stat": "explicit.stat_1867001943|19",
+  "tier": "lesser",
+  "tag": "curse",
+  "lines": [
+   {
+    "en": "25% reduced effect of Curses on you",
+    "zh": "減少25%你身上的詛咒效果"
+   },
+   {
+    "en": "8% faster Curse Activation",
+    "zh": "詛咒啟動速度加快8%"
+   },
+   {
+    "en": "10% increased Area of Effect of Curses",
+    "zh": "增加10%詛咒範圍效果"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Defiance Affinity",
+  "zh": "低階不屈親和",
+  "stat": "explicit.stat_1867001943|17",
+  "tier": "lesser",
+  "tag": "resistance",
+  "lines": [
+   {
+    "en": "+8% to all Elemental Resistances",
+    "zh": "+8%全元素抗性"
+   },
+   {
+    "en": "14% increased Elemental Ailment Threshold",
+    "zh": "增加14%元素異常狀態門檻"
+   },
+   {
+    "en": "+11% to Chaos Resistance",
+    "zh": "+11%混沌抗性"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Elusion Affinity",
+  "zh": "低階閃避親和",
+  "stat": "explicit.stat_1867001943|10",
+  "tier": "lesser",
+  "tag": "evasion",
+  "lines": [
+   {
+    "en": "12% increased Evasion Rating",
+    "zh": "增加12%閃避值"
+   },
+   {
+    "en": "+100 to Evasion Rating",
+    "zh": "+100閃避值"
+   },
+   {
+    "en": "Gain Deflection Rating equal to 12% of Evasion Rating",
+    "zh": "獲得等同12%閃避值的偏斜值"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Entropy Affinity",
+  "zh": "低階熵滅親和",
+  "stat": "explicit.stat_1867001943|4",
+  "tier": "lesser",
+  "tag": "chaos",
+  "lines": [
+   {
+    "en": "+11% to Chaos Resistance",
+    "zh": "+11%混沌抗性"
+   },
+   {
+    "en": "+1% to Maximum Chaos Resistance",
+    "zh": "+1%最大混沌抗性"
+   },
+   {
+    "en": "5% of Physical Damage from Hits taken as Chaos Damage",
+    "zh": "承受5%的擊中物理傷害視為混沌傷害"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Fulmination Affinity",
+  "zh": "低階雷鳴親和",
+  "stat": "explicit.stat_1867001943|3",
+  "tier": "lesser",
+  "tag": "lightning",
+  "lines": [
+   {
+    "en": "10% increased Lightning Damage",
+    "zh": "增加10%閃電傷害"
+   },
+   {
+    "en": "+12% to Lightning Resistance",
+    "zh": "+12%閃電抗性"
+   },
+   {
+    "en": "+1% to Maximum Lightning Resistance",
+    "zh": "+1%最大閃電抗性"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Glacial Affinity",
+  "zh": "低階冰川親和",
+  "stat": "explicit.stat_1867001943|2",
+  "tier": "lesser",
+  "tag": "cold",
+  "lines": [
+   {
+    "en": "10% increased Cold Damage",
+    "zh": "增加10%冰冷傷害"
+   },
+   {
+    "en": "+12% to Cold Resistance",
+    "zh": "+12%冰冷抗性"
+   },
+   {
+    "en": "+1% to Maximum Cold Resistance",
+    "zh": "+1%最大冰冷抗性"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Impact Affinity",
+  "zh": "低階衝擊親和",
+  "stat": "explicit.stat_1867001943|5",
+  "tier": "lesser",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "12% increased Global Physical Damage",
+    "zh": "增加12%全域物理傷害"
+   },
+   {
+    "en": "20% increased Stun Buildup",
+    "zh": "增加20%暈眩累積"
+   },
+   {
+    "en": "Opening Blows Crush targets",
+    "zh": "起手打擊會壓碎目標",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Lesser Influence Affinity",
+  "zh": "低階影響親和",
+  "stat": "explicit.stat_1867001943|14",
+  "tier": "lesser",
+  "tag": "aura",
+  "lines": [
+   {
+    "en": "12% increased Presence Area of Effect",
+    "zh": "增加12%存在範圍的範圍效果"
+   },
+   {
+    "en": "4% increased Reservation Efficiency of Aura Skills",
+    "zh": "增加4%光環技能的保留效用",
+    "own": true
+   },
+   {
+    "en": "Aura Skills have 8% increased Magnitudes",
+    "zh": "光環技能增加8%幅度"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Leadership Affinity",
+  "zh": "低階領導親和",
+  "stat": "explicit.stat_1867001943|6",
+  "tier": "lesser",
+  "tag": "minion",
+  "lines": [
+   {
+    "en": "Minions have +12% to all Elemental Resistances",
+    "zh": "召喚物+12%全部元素抗性"
+   },
+   {
+    "en": "Minions deal 12% increased Damage",
+    "zh": "增加12%召喚物造成的傷害"
+   },
+   {
+    "en": "Minions Revive 8% faster",
+    "zh": "召喚物的復甦速度加快8%"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Menace Affinity",
+  "zh": "低階威脅親和",
+  "stat": "explicit.stat_1867001943|12",
+  "tier": "lesser",
+  "tag": "critical",
+  "lines": [
+   {
+    "en": "10% increased Critical Damage Bonus",
+    "zh": "增加10%暴擊傷害加成"
+   },
+   {
+    "en": "Hits against you have 15% reduced Critical Damage Bonus",
+    "zh": "對你的擊中減少15%暴擊傷害加成"
+   },
+   {
+    "en": "8% increased Critical Hit Chance",
+    "zh": "增加8%暴擊率"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Molten Affinity",
+  "zh": "低階熔火親和",
+  "stat": "explicit.stat_1867001943|1",
+  "tier": "lesser",
+  "tag": "fire",
+  "lines": [
+   {
+    "en": "10% increased Fire Damage",
+    "zh": "增加10%火焰傷害"
+   },
+   {
+    "en": "+12% to Fire Resistance",
+    "zh": "+12%火焰抗性"
+   },
+   {
+    "en": "+1% to Maximum Fire Resistance",
+    "zh": "+1%最大火焰抗性"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Resilience Affinity",
+  "zh": "低階韌性親和",
+  "stat": "explicit.stat_1867001943|9",
+  "tier": "lesser",
+  "tag": "armour",
+  "lines": [
+   {
+    "en": "12% increased Armour",
+    "zh": "增加12%護甲值"
+   },
+   {
+    "en": "+100 to Armour",
+    "zh": "+100護甲值"
+   },
+   {
+    "en": "2% of Physical Damage prevented Recouped as Life",
+    "zh": "抵禦物理傷害時，其2%補償為生命"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Vitae Affinity",
+  "zh": "低階生命親和",
+  "stat": "explicit.stat_1867001943|7",
+  "tier": "lesser",
+  "tag": "life",
+  "lines": [
+   {
+    "en": "+30 to maximum Life",
+    "zh": "+30最大生命"
+   },
+   {
+    "en": "8% of Damage taken Recouped as Life",
+    "zh": "承受的8%傷害補償為生命"
+   },
+   {
+    "en": "Regenerate 0.2% of maximum Life per second",
+    "zh": "每秒回復0.2%生命"
+   }
+  ]
+ },
+ {
+  "en": "Lesser Wasting Affinity",
+  "zh": "低階凋零親和",
+  "stat": "explicit.stat_1867001943|18",
+  "tier": "lesser",
+  "tag": "ailment",
+  "lines": [
+   {
+    "en": "12% increased Duration of Damaging Ailments on Enemies",
+    "zh": "增加12%敵人身上的傷害型異常狀態持續時間"
+   },
+   {
+    "en": "8% increased chance to inflict Ailments",
+    "zh": "增加8%造成異常狀態的機率"
+   },
+   {
+    "en": "Damaging Ailments deal damage 6% faster",
+    "zh": "傷害型異常狀態造成傷害加速6%"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Adjuration Affinity",
+  "zh": "中階懇求親和",
+  "stat": "explicit.stat_3850797892|20",
+  "tier": "moderate",
+  "tag": "minion",
+  "lines": [
+   {
+    "en": "Minions deal 20% increased Damage with Command Skills",
+    "zh": "增加20%召喚物的號令技能造成的傷害"
+   },
+   {
+    "en": "20% increased Duration of each Puppet Master stack",
+    "zh": "增加20%每個傀儡大師層數的持續時間"
+   },
+   {
+    "en": "35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill",
+    "zh": "每當你使用號令技能時，有35%滿溢機率獲得一層傀儡大師"
+   },
+   {
+    "en": "Minions deal 12% increased Damage with Command Skills",
+    "zh": "增加12%召喚物的號令技能造成的傷害"
+   },
+   {
+    "en": "+1 maximum stacks of Puppet Master",
+    "zh": "+1最大魁儡大師層數"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Aegis Affinity",
+  "zh": "中階神盾親和",
+  "stat": "explicit.stat_3850797892|30",
+  "tier": "moderate",
+  "tag": "energy_shield",
+  "lines": [
+   {
+    "en": "12% faster start of Energy Shield Recharge",
+    "zh": "能量護盾開始充能速度加快12%"
+   },
+   {
+    "en": "16% increased maximum Energy Shield",
+    "zh": "增加16%最大能量護盾"
+   },
+   {
+    "en": "Add 20% of maximum Energy Shield to your Ailment Threshold",
+    "zh": "增加等同於你20%最大能量護盾的異常狀態門檻"
+   },
+   {
+    "en": "Add 20% of maximum Energy Shield to your Stun Threshold",
+    "zh": "增加等同於你20%最大能量護盾的暈眩門檻"
+   },
+   {
+    "en": "10% of Physical Damage taken Recouped as Energy Shield",
+    "zh": "承受物理傷害的10%補償為能量護盾",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Agility Affinity",
+  "zh": "中階敏捷親和",
+  "stat": "explicit.stat_3850797892|35",
+  "tier": "moderate",
+  "tag": "speed",
+  "lines": [
+   {
+    "en": "3% increased Movement Speed",
+    "zh": "3% 增加移動速度"
+   },
+   {
+    "en": "Buffs on you expire 10% faster",
+    "zh": "你身上的增益效果快10%到期",
+    "own": true
+   },
+   {
+    "en": "Remove a random Ailment when you start Sprinting",
+    "zh": "開始衝刺時，移除一種隨機異常狀態",
+    "own": true
+   },
+   {
+    "en": "8% increased Movement Speed while Sprinting",
+    "zh": "衝刺時增加8%移動速度"
+   },
+   {
+    "en": "Cannot be Heavy Stunned while Sprinting if you've been Hit Recently",
+    "zh": "若你近期被擊中過，衝刺時不會被沉重暈眩",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Alacrity Affinity",
+  "zh": "中階迅捷親和",
+  "stat": "explicit.stat_3850797892|37",
+  "tier": "moderate",
+  "tag": "speed",
+  "lines": [
+   {
+    "en": "3% increased Movement Speed",
+    "zh": "3% 增加移動速度"
+   },
+   {
+    "en": "10% increased Slowing Potency of Debuffs on You",
+    "zh": "增加10%你身上的減益效果緩速程度"
+   },
+   {
+    "en": "10% increased Cooldown Recovery Rate",
+    "zh": "增加10%冷卻時間恢復率"
+   },
+   {
+    "en": "5% increased Cooldown Recovery Rate per different Skill with a Cooldown you've used Recently",
+    "zh": "近期每使用過一種有冷卻時間的技能，增加5%冷卻時間恢復率",
+    "own": true
+   },
+   {
+    "en": "10% increased Damage with Hits per different Skill on Cooldown",
+    "zh": "每有一種技能在冷卻中，增加10%擊中傷害",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Anemia Affinity",
+  "zh": "中階貧血親和",
+  "stat": "explicit.stat_3850797892|56",
+  "tier": "moderate",
+  "tag": "ailment",
+  "lines": [
+   {
+    "en": "Bleeding you inflict deals damage 8% faster",
+    "zh": "你造成的流血傷害加速8%"
+   },
+   {
+    "en": "12% increased Bleeding Duration",
+    "zh": "增加12%流血持續時間"
+   },
+   {
+    "en": "8% increased Magnitude of Bleeding you inflict",
+    "zh": "增加8%你所施加之流血的幅度"
+   },
+   {
+    "en": "12% reduced duration of Ailments on you",
+    "zh": "減少12%你身上的異常狀態持續時間"
+   },
+   {
+    "en": "20% chance to Aggravate Bleeding on targets you Hit with Attacks",
+    "zh": "你的攻擊擊中時，有20%機率加劇目標身上的流血"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Anima Affinity",
+  "zh": "中階靈魂親和",
+  "stat": "explicit.stat_3850797892|25",
+  "tier": "moderate",
+  "tag": "mana",
+  "lines": [
+   {
+    "en": "12% increased Mana Cost Efficiency",
+    "zh": "增加12%魔力消耗效用"
+   },
+   {
+    "en": "4% increased maximum Mana",
+    "zh": "增加4%最大魔力"
+   },
+   {
+    "en": "8% of Damage is taken from Mana before Life",
+    "zh": "生命值所受的8%傷害由魔力扣除"
+   },
+   {
+    "en": "8% increased Mana Recovery rate",
+    "zh": "增加8%魔力恢復率"
+   },
+   {
+    "en": "You count as on Full Mana while you are on Low Mana",
+    "zh": "你處於貧魔狀態時，視為魔力全滿",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Arctic Affinity",
+  "zh": "中階極地親和",
+  "stat": "explicit.stat_3850797892|5",
+  "tier": "moderate",
+  "tag": "cold",
+  "lines": [
+   {
+    "en": "+1% to Maximum Cold Resistance",
+    "zh": "+1%最大冰冷抗性"
+   },
+   {
+    "en": "20% reduced Effect of Chill on you",
+    "zh": "減少20%你所承受的冰緩效果"
+   },
+   {
+    "en": "20% increased Chill Duration on Enemies",
+    "zh": "增加20%敵人身上的冰緩持續時間"
+   },
+   {
+    "en": "30% increased Magnitude of Chill you inflict",
+    "zh": "增加30%你所施加之冰緩的幅度"
+   },
+   {
+    "en": "Enemies permanently take 2% increased Damage for each second they've ever been Chilled by you, up to a maximum of 10%",
+    "zh": "敵人每被你冰緩過1秒，永久增加2%承受傷害，最多10%",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Bastion Affinity",
+  "zh": "中階堡壘親和",
+  "stat": "explicit.stat_3850797892|42",
+  "tier": "moderate",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "15% increased Block chance",
+    "zh": "增加15%格擋機率"
+   },
+   {
+    "en": "Your Heavy Stun buildup empties 25% faster",
+    "zh": "你的沉重暈眩累積消退速度加快25%"
+   },
+   {
+    "en": "4% increased Attack Speed",
+    "zh": "增加4%攻擊速度"
+   },
+   {
+    "en": "+1% to maximum Block chance",
+    "zh": "+1%至最大格擋機率"
+   },
+   {
+    "en": "30% increased Attack Damage if you've Blocked a Hit with a Blocking Skill Recently",
+    "zh": "若你近期用格擋技能格擋過一次擊中，增加30%攻擊傷害",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Berserk Affinity",
+  "zh": "中階狂暴親和",
+  "stat": "explicit.stat_3850797892|43",
+  "tier": "moderate",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "Gain 5 Rage when Hit by an Enemy",
+    "zh": "遭敵人擊中時，獲得5層盛怒"
+   },
+   {
+    "en": "Gain 2 Rage on Hit",
+    "zh": "擊中時獲得2層盛怒"
+   },
+   {
+    "en": "6% chance that if you would gain Rage on Hit, you instead gain up to your maximum Rage",
+    "zh": "擊中時有6%機率不會獲得盛怒，而是獲得最大盛怒"
+   },
+   {
+    "en": "+3 to Maximum Rage",
+    "zh": "+3層最大盛怒"
+   },
+   {
+    "en": "6% increased Skill Speed while at maximum Rage",
+    "zh": "盛怒達到上限時，增加6%技能速度",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Bewitchment Affinity",
+  "zh": "中階巫幻親和",
+  "stat": "explicit.stat_3850797892|57",
+  "tier": "moderate",
+  "tag": "curse",
+  "lines": [
+   {
+    "en": "12% increased Mana Cost Efficiency of Curses",
+    "zh": "增加12%詛咒的魔力消耗效用"
+   },
+   {
+    "en": "Curse Skills have 12% increased Cast Speed",
+    "zh": "增加12%詛咒技能的施法速度"
+   },
+   {
+    "en": "Enemies you Curse have -5% to all Resistances",
+    "zh": "被你詛咒的敵人，全部抗性-5%",
+    "own": true
+   },
+   {
+    "en": "12% increased Curse Magnitudes",
+    "zh": "增加12%詛咒幅度"
+   },
+   {
+    "en": "You can apply an additional Curse",
+    "zh": "你可以套用一個額外詛咒"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Boast Affinity",
+  "zh": "中階誇耀親和",
+  "stat": "explicit.stat_3850797892|45",
+  "tier": "moderate",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "Empowered Attacks deal 20% increased Damage",
+    "zh": "增加20%強化攻擊造成的傷害"
+   },
+   {
+    "en": "12% increased total Power counted by Warcries",
+    "zh": "增加12%戰吼計算的總強度"
+   },
+   {
+    "en": "Warcries Empower an additional Attack",
+    "zh": "戰吼賦能額外1次攻擊"
+   },
+   {
+    "en": "Warcry Skills have 20% increased Area of Effect",
+    "zh": "戰吼技能增加20%範圍效果"
+   },
+   {
+    "en": "Empowered Attacks Gain 8% of Damage as Extra Physical Damage",
+    "zh": "受賦能的攻擊，獲得等同8%傷害的額外物理傷害",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Bond Affinity",
+  "zh": "中階羈絆親和",
+  "stat": "explicit.stat_3850797892|19",
+  "tier": "moderate",
+  "tag": "minion",
+  "lines": [
+   {
+    "en": "Companions have 5% increased Movement Speed",
+    "zh": "增加5%盟友移動速度"
+   },
+   {
+    "en": "Companions have +22% to all Elemental Resistances",
+    "zh": "盟友具有+22%全元素抗性"
+   },
+   {
+    "en": "Companions have 30% increased maximum Life",
+    "zh": "增加30%盟友的最大生命"
+   },
+   {
+    "en": "18% increased Reservation Efficiency of Companion Skills",
+    "zh": "盟友技能增加18%保留效用"
+   },
+   {
+    "en": "Recover 15% of your maximum Life over 4 seconds when a Companion Revives",
+    "zh": "盟友復活時，在4秒內恢復你15%最大生命",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Charged Affinity",
+  "zh": "中階充能親和",
+  "stat": "explicit.stat_3850797892|9",
+  "tier": "moderate",
+  "tag": "lightning",
+  "lines": [
+   {
+    "en": "+1% to Maximum Lightning Resistance",
+    "zh": "+1%最大閃電抗性"
+   },
+   {
+    "en": "20% reduced effect of Shock on you",
+    "zh": "減少20%你身上的感電效果"
+   },
+   {
+    "en": "20% increased Elemental Infusion duration",
+    "zh": "增加20%元素灌注持續時間"
+   },
+   {
+    "en": "12% increased Lightning Damage",
+    "zh": "增加12%閃電傷害"
+   },
+   {
+    "en": "+1 to maximum Lightning Infusions",
+    "zh": "+1最大閃電灌注"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Conduction Affinity",
+  "zh": "中階傳導親和",
+  "stat": "explicit.stat_3850797892|53",
+  "tier": "moderate",
+  "tag": "resistance",
+  "lines": [
+   {
+    "en": "+15% to Lightning Resistance",
+    "zh": "+15%閃電抗性"
+   },
+   {
+    "en": "+1% to Maximum Lightning Resistance",
+    "zh": "+1%最大閃電抗性"
+   },
+   {
+    "en": "30% reduced effect of Shock on you",
+    "zh": "減少30%你身上的感電效果"
+   },
+   {
+    "en": "16% increased Elemental Ailment Threshold",
+    "zh": "增加16%元素異常狀態門檻"
+   },
+   {
+    "en": "5% of Fire and Cold Damage taken as Lightning",
+    "zh": "承受的火焰和冰冷傷害，5%視為閃電傷害",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Crushing Affinity",
+  "zh": "中階粉碎親和",
+  "stat": "explicit.stat_3850797892|14",
+  "tier": "moderate",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "Break 30% increased Armour",
+    "zh": "增加30%護甲值破壞"
+   },
+   {
+    "en": "12% increased Global Physical Damage",
+    "zh": "增加12%全域物理傷害"
+   },
+   {
+    "en": "30% increased Stun Buildup",
+    "zh": "增加30%暈眩累積"
+   },
+   {
+    "en": "20% increased effect of Fully Broken Armour",
+    "zh": "增加20%完全破甲的效果"
+   },
+   {
+    "en": "Break 33% of Armour on Heavy Stunning an Enemy",
+    "zh": "對一個敵人造成沉重暈眩時，破壞其33%護甲值"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Dispersion Affinity",
+  "zh": "中階消散親和",
+  "stat": "explicit.stat_3850797892|51",
+  "tier": "moderate",
+  "tag": "resistance",
+  "lines": [
+   {
+    "en": "+15% to Fire Resistance",
+    "zh": "+15%火焰抗性"
+   },
+   {
+    "en": "+1% to Maximum Fire Resistance",
+    "zh": "+1%最大火焰抗性"
+   },
+   {
+    "en": "30% reduced Magnitude of Ignite on you",
+    "zh": "減少30%你身上的點燃效果"
+   },
+   {
+    "en": "16% increased Elemental Ailment Threshold",
+    "zh": "增加16%元素異常狀態門檻"
+   },
+   {
+    "en": "5% of Cold and Lightning Damage taken as Fire",
+    "zh": "承受的冰冷和閃電傷害，5%視為火焰傷害",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Elusion Affinity",
+  "zh": "中階閃避親和",
+  "stat": "explicit.stat_3850797892|29",
+  "tier": "moderate",
+  "tag": "evasion",
+  "lines": [
+   {
+    "en": "Gain Deflection Rating equal to 16% of Evasion Rating",
+    "zh": "獲得等同16%閃避值的偏斜值"
+   },
+   {
+    "en": "16% increased Evasion Rating",
+    "zh": "增加16%閃避值"
+   },
+   {
+    "en": "Prevent +1% of Damage from Deflected Hits",
+    "zh": "抵禦偏斜擊中的+1%傷害"
+   },
+   {
+    "en": "30% increased Evasion Rating from Equipped Body Armour",
+    "zh": "來自已裝備身體護甲的閃避值增加30%"
+   },
+   {
+    "en": "Recover 2% of the total Evasion Rating on your Equipped Items as Life over 4 seconds when you Deflect a Hit",
+    "zh": "偏斜一次擊中時，在4秒內恢復等同裝備總閃避值2%的生命",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Enhancement Affinity",
+  "zh": "中階強化親和",
+  "stat": "explicit.stat_3850797892|41",
+  "tier": "moderate",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "14% increased Attack Damage",
+    "zh": "增加14%攻擊傷害"
+   },
+   {
+    "en": "+0.1 metres to Melee Strike Range",
+    "zh": "+0.1公尺近戰打擊範圍"
+   },
+   {
+    "en": "4% increased Attack Speed",
+    "zh": "增加4%攻擊速度"
+   },
+   {
+    "en": "+0.2 metres to Melee Strike Range",
+    "zh": "+0.2公尺近戰打擊範圍"
+   },
+   {
+    "en": "Strikes deal Splash Damage",
+    "zh": "打擊造成擴散傷害"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Entropy Affinity",
+  "zh": "中階熵滅親和",
+  "stat": "explicit.stat_3850797892|10",
+  "tier": "moderate",
+  "tag": "chaos",
+  "lines": [
+   {
+    "en": "+1% to Maximum Chaos Resistance",
+    "zh": "+1%最大混沌抗性"
+   },
+   {
+    "en": "+13% to Chaos Resistance",
+    "zh": "+13%混沌抗性"
+   },
+   {
+    "en": "23% increased Decay inflicted",
+    "zh": "增加23%施加的腐蝕"
+   },
+   {
+    "en": "11% increased Withered Magnitude",
+    "zh": "增加11%凋零幅度"
+   },
+   {
+    "en": "Withered you inflict has infinite Duration",
+    "zh": "你造成的凋零有無限的持續時間"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Flow Affinity",
+  "zh": "中階流動親和",
+  "stat": "explicit.stat_3850797892|44",
+  "tier": "moderate",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "Skills lose Combo 20% faster",
+    "zh": "技能快20%失去連擊",
+    "own": true
+   },
+   {
+    "en": "20% chance to build an additional Combo on Hit",
+    "zh": "擊中時有20%機率額外累積一個連擊"
+   },
+   {
+    "en": "4% increased Attack Speed",
+    "zh": "增加4%攻擊速度"
+   },
+   {
+    "en": "Skills deal 4% increased Damage per Combo consumed",
+    "zh": "每消耗1連擊，技能增加4%傷害",
+    "own": true
+   },
+   {
+    "en": "Recover 1% of maximum Life over 4 seconds per Combo expended for skill use",
+    "zh": "使用技能每花費1連擊，在4秒內恢復1%最大生命",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Fulmination Affinity",
+  "zh": "中階雷鳴親和",
+  "stat": "explicit.stat_3850797892|7",
+  "tier": "moderate",
+  "tag": "lightning",
+  "lines": [
+   {
+    "en": "+1% to Maximum Lightning Resistance",
+    "zh": "+1%最大閃電抗性"
+   },
+   {
+    "en": "20% reduced effect of Shock on you",
+    "zh": "減少20%你身上的感電效果"
+   },
+   {
+    "en": "5% increased Attack and Cast Speed with Lightning Skills",
+    "zh": "閃電技能增加5%攻擊和施法速度"
+   },
+   {
+    "en": "12% increased Lightning Damage",
+    "zh": "增加12%閃電傷害"
+   },
+   {
+    "en": "+5 to Evasion Rating per 50 Lightning Damage taken from Hits Recently",
+    "zh": "近期每從擊中承受50閃電傷害，+5閃避值",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Gelid Affinity",
+  "zh": "中階冰冷親和",
+  "stat": "explicit.stat_3850797892|6",
+  "tier": "moderate",
+  "tag": "cold",
+  "lines": [
+   {
+    "en": "+1% to Maximum Cold Resistance",
+    "zh": "+1%最大冰冷抗性"
+   },
+   {
+    "en": "20% reduced Freeze Duration on you",
+    "zh": "減少20%你身上的冰凍持續時間"
+   },
+   {
+    "en": "20% increased Elemental Infusion duration",
+    "zh": "增加20%元素灌注持續時間"
+   },
+   {
+    "en": "12% increased Cold Damage",
+    "zh": "增加12%冰冷傷害"
+   },
+   {
+    "en": "+1 to maximum Cold Infusions",
+    "zh": "+1最大冰冷灌注"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Glacial Affinity",
+  "zh": "中階冰川親和",
+  "stat": "explicit.stat_3850797892|4",
+  "tier": "moderate",
+  "tag": "cold",
+  "lines": [
+   {
+    "en": "+1% to Maximum Cold Resistance",
+    "zh": "+1%最大冰冷抗性"
+   },
+   {
+    "en": "20% reduced Freeze Duration on you",
+    "zh": "減少20%你身上的冰凍持續時間"
+   },
+   {
+    "en": "20% increased Freeze Buildup",
+    "zh": "增加20%冰凍累積"
+   },
+   {
+    "en": "12% increased Freeze Duration on Enemies",
+    "zh": "增加12%敵人身上的冰凍持續時間"
+   },
+   {
+    "en": "Recover 1% of maximum Mana per second if you've Frozen a target in the past 8 seconds",
+    "zh": "若你過去8秒內冰凍過目標，每秒恢復1%最大魔力",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Horde Affinity",
+  "zh": "中階群體親和",
+  "stat": "explicit.stat_3850797892|18",
+  "tier": "moderate",
+  "tag": "minion",
+  "lines": [
+   {
+    "en": "20% increased Minion Duration",
+    "zh": "增加20%召喚物持續時間"
+   },
+   {
+    "en": "Minions have 12% increased Movement Speed",
+    "zh": "增加12%召喚物移動速度"
+   },
+   {
+    "en": "Temporary Minion Skills have +1 to Limit of Minions summoned",
+    "zh": "暫時召喚物技能具有 +1 召出召喚物上限"
+   },
+   {
+    "en": "Minions deal 20% increased Damage",
+    "zh": "增加20%召喚物造成的傷害"
+   },
+   {
+    "en": "Temporary Minion Skills have +2 to Limit of Minions summoned",
+    "zh": "暫時召喚物技能具有 +2 召出召喚物上限"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Hunger Affinity",
+  "zh": "中階飢餓親和",
+  "stat": "explicit.stat_3850797892|23",
+  "tier": "moderate",
+  "tag": "life",
+  "lines": [
+   {
+    "en": "33% increased amount of Life Leeched",
+    "zh": "增加33%生命偷取量"
+   },
+   {
+    "en": "4% increased maximum Life",
+    "zh": "增加4%最大生命"
+   },
+   {
+    "en": "Recover 2% of maximum Life on Kill",
+    "zh": "擊殺時恢復2%生命"
+   },
+   {
+    "en": "30% increased Damage while Leeching Life",
+    "zh": "偷取生命時，增加30%傷害"
+   },
+   {
+    "en": "Leech Life 12% faster",
+    "zh": "加快12%生命偷取速度"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Idolatry Affinity",
+  "zh": "中階偶像親和",
+  "stat": "explicit.stat_3850797892|49",
+  "tier": "moderate",
+  "tag": "caster",
+  "lines": [
+   {
+    "en": "12% increased Cost Efficiency of Spells",
+    "zh": "增加12%法術消耗效用",
+    "own": true
+   },
+   {
+    "en": "Spells Cast by Totems have 6% increased Cast Speed",
+    "zh": "增加6%圖騰施放法術的施法速度"
+   },
+   {
+    "en": "6% increased Cast Speed while you have a Totem",
+    "zh": "場上有圖騰時，增加6%施法速度",
+    "own": true
+   },
+   {
+    "en": "12% increased Spell Damage while you have a Totem",
+    "zh": "場上有圖騰時，增加12%法術傷害",
+    "own": true
+   },
+   {
+    "en": "+1 to maximum number of Summoned Totems which cast Spells",
+    "zh": "+1個已召喚施放法術的圖騰上限"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Infernal Affinity",
+  "zh": "中階煉獄親和",
+  "stat": "explicit.stat_3850797892|3",
+  "tier": "moderate",
+  "tag": "fire",
+  "lines": [
+   {
+    "en": "+1% to Maximum Fire Resistance",
+    "zh": "+1%最大火焰抗性"
+   },
+   {
+    "en": "20% reduced Magnitude of Ignite on you",
+    "zh": "減少20%你身上的點燃效果"
+   },
+   {
+    "en": "20% increased Elemental Infusion duration",
+    "zh": "增加20%元素灌注持續時間"
+   },
+   {
+    "en": "12% increased Fire Damage",
+    "zh": "增加12%火焰傷害"
+   },
+   {
+    "en": "+1 to maximum Fire Infusions",
+    "zh": "+1最大火焰灌注"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Influence Affinity",
+  "zh": "中階影響親和",
+  "stat": "explicit.stat_3850797892|38",
+  "tier": "moderate",
+  "tag": "aura",
+  "lines": [
+   {
+    "en": "6% increased Reservation Efficiency of Aura Skills",
+    "zh": "增加6%光環技能的保留效用",
+    "own": true
+   },
+   {
+    "en": "Aura Skills have 12% increased Magnitudes",
+    "zh": "光環技能增加12%幅度"
+   },
+   {
+    "en": "Allies in your Presence have +11% to Chaos Resistance",
+    "zh": "你存在範圍內的友方，+11%混沌抗性",
+    "own": true
+   },
+   {
+    "en": "16% increased Presence Area of Effect",
+    "zh": "增加16%存在範圍的範圍效果"
+   },
+   {
+    "en": "Allies in your Presence have +12% to all Elemental Resistances",
+    "zh": "+12%處於你存在範圍中的友方全元素抗性"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Initiative Affinity",
+  "zh": "中階先手親和",
+  "stat": "explicit.stat_3850797892|31",
+  "tier": "moderate",
+  "tag": "critical",
+  "lines": [
+   {
+    "en": "Opening Blows have 15% increased Critical Damage Bonus",
+    "zh": "增加15%起手打擊的暴擊傷害加成"
+   },
+   {
+    "en": "Hits against you have 20% reduced Critical Damage Bonus",
+    "zh": "對你的擊中減少20%暴擊傷害加成"
+   },
+   {
+    "en": "Opening Blows have 12% increased Critical Hit Chance",
+    "zh": "起手打擊增加12%暴擊率",
+    "own": true
+   },
+   {
+    "en": "15% increased Critical Damage Bonus",
+    "zh": "增加15%暴擊傷害加成"
+   },
+   {
+    "en": "Opening Blows have +2% to Critical Hit Chance",
+    "zh": "起手打擊+2%暴擊率",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Insulation Affinity",
+  "zh": "中階絕緣親和",
+  "stat": "explicit.stat_3850797892|52",
+  "tier": "moderate",
+  "tag": "resistance",
+  "lines": [
+   {
+    "en": "+15% to Cold Resistance",
+    "zh": "+15%冰冷抗性"
+   },
+   {
+    "en": "+1% to Maximum Cold Resistance",
+    "zh": "+1%最大冰冷抗性"
+   },
+   {
+    "en": "30% reduced Effect of Chill on you",
+    "zh": "減少30%你所承受的冰緩效果"
+   },
+   {
+    "en": "16% increased Elemental Ailment Threshold",
+    "zh": "增加16%元素異常狀態門檻"
+   },
+   {
+    "en": "5% of Fire and Lightning Damage taken as Cold",
+    "zh": "承受的火焰和閃電傷害，5%視為冰冷傷害",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Lancing Affinity",
+  "zh": "中階貫穿親和",
+  "stat": "explicit.stat_3850797892|12",
+  "tier": "moderate",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "Maim targets you Extract Impale from for 0 seconds",
+    "zh": "抽取穿刺時，使目標癱瘓",
+    "own": true
+   },
+   {
+    "en": "12% increased Global Physical Damage",
+    "zh": "增加12%全域物理傷害"
+   },
+   {
+    "en": "12% increased Impale Magnitude",
+    "zh": "增加12%穿刺幅度"
+   },
+   {
+    "en": "You can apply +3 Maximum Impales on targets",
+    "zh": "+3你可以在目標身上施加的最大穿刺數量"
+   },
+   {
+    "en": "50% Surpassing chance to extract an additional Impale",
+    "zh": "50%滿溢機率穿刺可以被額外抽取一次"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Leadership Affinity",
+  "zh": "中階領導親和",
+  "stat": "explicit.stat_3850797892|17",
+  "tier": "moderate",
+  "tag": "minion",
+  "lines": [
+   {
+    "en": "Minions have 12% increased maximum Life",
+    "zh": "召喚物增加12%最大生命"
+   },
+   {
+    "en": "Minions have 15% additional Physical Damage Reduction",
+    "zh": "召喚物有15%額外物理傷害減免"
+   },
+   {
+    "en": "Minions Regenerate 0.05% of maximum Life per second",
+    "zh": "召喚物每秒回復0.05%最大生命"
+   },
+   {
+    "en": "Minions have +11% to Chaos Resistance",
+    "zh": "召喚物+11%混沌抗性"
+   },
+   {
+    "en": "12% increased Reservation Efficiency of Minion Skills",
+    "zh": "召喚物技能增加12%保留效用"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Liturgy Affinity",
+  "zh": "中階禮儀親和",
+  "stat": "explicit.stat_3850797892|59",
+  "tier": "moderate",
+  "tag": "curse",
+  "lines": [
+   {
+    "en": "12% increased Mana Cost Efficiency of Curses",
+    "zh": "增加12%詛咒的魔力消耗效用"
+   },
+   {
+    "en": "12% increased Area of Effect of Curses",
+    "zh": "增加12%詛咒範圍效果"
+   },
+   {
+    "en": "Curse Skills have +1 to Limit",
+    "zh": "詛咒技能的上限+1",
+    "own": true
+   },
+   {
+    "en": "12% increased Curse Magnitudes",
+    "zh": "增加12%詛咒幅度"
+   },
+   {
+    "en": "You have Arcane Surge while on Cursed Ground",
+    "zh": "站在詛咒地面上時，擁有秘能波動",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Marksman Affinity",
+  "zh": "中階射手親和",
+  "stat": "explicit.stat_3850797892|32",
+  "tier": "moderate",
+  "tag": "critical",
+  "lines": [
+   {
+    "en": "15% increased Effect of your Mark Skills",
+    "zh": "增加15%你的印記技能效果"
+   },
+   {
+    "en": "Hits against you have 20% reduced Critical Damage Bonus",
+    "zh": "對你的擊中減少20%暴擊傷害加成"
+   },
+   {
+    "en": "15% increased Critical Damage Bonus",
+    "zh": "增加15%暴擊傷害加成"
+   },
+   {
+    "en": "+1% to Critical Hit Chance against Marked enemies",
+    "zh": "對被印記的敵人，+1%暴擊率",
+    "own": true
+   },
+   {
+    "en": "Your Marked targets take 7% increased Damage from Critical Hits",
+    "zh": "被你印記的目標，承受的暴擊傷害增加7%",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Molten Affinity",
+  "zh": "中階熔火親和",
+  "stat": "explicit.stat_3850797892|1",
+  "tier": "moderate",
+  "tag": "fire",
+  "lines": [
+   {
+    "en": "+1% to Maximum Fire Resistance",
+    "zh": "+1%最大火焰抗性"
+   },
+   {
+    "en": "20% reduced Magnitude of Ignite on you",
+    "zh": "減少20%你身上的點燃效果"
+   },
+   {
+    "en": "5% increased Attack and Cast Speed with Fire Skills",
+    "zh": "火焰技能增加5%攻擊和施法速度",
+    "own": true
+   },
+   {
+    "en": "12% increased Fire Damage",
+    "zh": "增加12%火焰傷害"
+   },
+   {
+    "en": "1% of Fire Damage prevented Recouped as Life",
+    "zh": "被避免的1%火焰傷害會補償為生命"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Monument Affinity",
+  "zh": "中階豐碑親和",
+  "stat": "explicit.stat_3850797892|46",
+  "tier": "moderate",
+  "tag": "attack",
+  "lines": [
+   {
+    "en": "12% increased Cost Efficiency of Attacks",
+    "zh": "增加12%攻擊消耗效用"
+   },
+   {
+    "en": "Attacks used by Totems have 6% increased Attack Speed",
+    "zh": "增加6%圖騰使用攻擊的攻擊速度"
+   },
+   {
+    "en": "",
+    "zh": ""
+   },
+   {
+    "en": "12% increased Attack Damage while you have a Totem",
+    "zh": "場上有圖騰時，增加12%攻擊傷害",
+    "own": true
+   },
+   {
+    "en": "+1 to maximum number of Summoned Totems which use Attacks",
+    "zh": "使用攻擊的圖騰，召喚數量上限+1",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Morale Affinity",
+  "zh": "中階士氣親和",
+  "stat": "explicit.stat_3850797892|40",
+  "tier": "moderate",
+  "tag": "aura",
+  "lines": [
+   {
+    "en": "6% increased Reservation Efficiency of Aura Skills",
+    "zh": "增加6%光環技能的保留效用",
+    "own": true
+   },
+   {
+    "en": "Aura Skills have 12% increased Magnitudes",
+    "zh": "光環技能增加12%幅度"
+   },
+   {
+    "en": "50% increased Mana Regeneration Rate while an Ally is in your Presence",
+    "zh": "存在範圍內有友方時，增加50%魔力回復率",
+    "own": true
+   },
+   {
+    "en": "16% increased Presence Area of Effect",
+    "zh": "增加16%存在範圍的範圍效果"
+   },
+   {
+    "en": "Allies in your Presence have 50% increased Mana Regeneration Rate",
+    "zh": "你存在範圍內的友方，增加50%魔力回復率",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Order Affinity",
+  "zh": "中階秩序親和",
+  "stat": "explicit.stat_3850797892|54",
+  "tier": "moderate",
+  "tag": "resistance",
+  "lines": [
+   {
+    "en": "+13% to Chaos Resistance",
+    "zh": "+13%混沌抗性"
+   },
+   {
+    "en": "+1% to Maximum Chaos Resistance",
+    "zh": "+1%最大混沌抗性"
+   },
+   {
+    "en": "30% reduced effect of Withered on you",
+    "zh": "減少30%你身上的凋零效果"
+   },
+   {
+    "en": "16% increased Elemental Ailment Threshold",
+    "zh": "增加16%元素異常狀態門檻"
+   },
+   {
+    "en": "5% of Chaos Damage from Hits taken as Damage of a random Element",
+    "zh": "承受擊中5%的混沌傷害會改為承受一種隨機元素傷害"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Osteomancy Affinity",
+  "zh": "中階骨術親和",
+  "stat": "explicit.stat_3850797892|15",
+  "tier": "moderate",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "10% increased Defiler Magnitude",
+    "zh": "增加10%褻瀆者幅度",
+    "own": true
+   },
+   {
+    "en": "12% increased Global Physical Damage",
+    "zh": "增加12%全域物理傷害"
+   },
+   {
+    "en": "12% increased Damage with Bone Skills",
+    "zh": "增加12%骸骨法術傷害",
+    "own": true
+   },
+   {
+    "en": "+2 to maximum Defiler",
+    "zh": "褻瀆者上限+2",
+    "own": true
+   },
+   {
+    "en": "10% chance to gain 1 Defiler when you Hit a Rare or Unique target with a Bone Skill",
+    "zh": "以骸骨法術擊中稀有或傳奇目標時，有10%機率獲得1層褻瀆者",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Principle Affinity",
+  "zh": "中階原則親和",
+  "stat": "explicit.stat_3850797892|50",
+  "tier": "moderate",
+  "tag": "caster",
+  "lines": [
+   {
+    "en": "Meta Skills gain 12% increased Energy",
+    "zh": "增加12%主要技能獲得能量"
+   },
+   {
+    "en": "Invocation Spells have 12% increased Critical Damage Bonus",
+    "zh": "祈願法術增加12%暴擊傷害加成"
+   },
+   {
+    "en": "Invocated Spells have 20% chance to consume half as much Energy",
+    "zh": "祈願法術有20%機率消耗一半的能量"
+   },
+   {
+    "en": "Invocated Spells deal 12% increased Damage",
+    "zh": "祈願法術增加12%造成的傷害"
+   },
+   {
+    "en": "Invocated skills have 20% increased Maximum Energy",
+    "zh": "增加20%祈願技能的最大能量"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Reaper Affinity",
+  "zh": "中階收割親和",
+  "stat": "explicit.stat_3850797892|33",
+  "tier": "moderate",
+  "tag": "critical",
+  "lines": [
+   {
+    "en": "15% increased Critical Damage Bonus if you have Culled an Enemy Recently",
+    "zh": "若你近期撲殺過敵人，增加15%暴擊傷害加成",
+    "own": true
+   },
+   {
+    "en": "Hits against you have 20% reduced Critical Damage Bonus",
+    "zh": "對你的擊中減少20%暴擊傷害加成"
+   },
+   {
+    "en": "15% increased Critical Hit Chance if you have Culled an Enemy Recently",
+    "zh": "若你近期撲殺過敵人，增加15%暴擊率",
+    "own": true
+   },
+   {
+    "en": "12% increased Culling Strike Threshold",
+    "zh": "增加12%撲殺門檻"
+   },
+   {
+    "en": "1% increased Critical Damage Bonus per 5% increased Culling Strike Threshold",
+    "zh": "每增加5%撲殺門檻，增加1%暴擊傷害加成",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Resilience Affinity",
+  "zh": "中階韌性親和",
+  "stat": "explicit.stat_3850797892|28",
+  "tier": "moderate",
+  "tag": "armour",
+  "lines": [
+   {
+    "en": "+12% of Armour also applies to Elemental Damage",
+    "zh": "+12%的護甲值也會套用至元素傷害"
+   },
+   {
+    "en": "16% increased Armour",
+    "zh": "增加16%護甲值"
+   },
+   {
+    "en": "30% increased Stun Threshold",
+    "zh": "增加30%暈眩門檻"
+   },
+   {
+    "en": "30% increased Armour from Equipped Body Armour",
+    "zh": "來自已裝備身體護甲的護甲值增加30%"
+   },
+   {
+    "en": "Defend with 150% of Armour while on Low Life",
+    "zh": "處於貧血狀態時，以150%護甲值防禦",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Root Affinity",
+  "zh": "中階根源親和",
+  "stat": "explicit.stat_3850797892|16",
+  "tier": "moderate",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "12% increased Skill Effect Duration for Plant Skills",
+    "zh": "增加12%植物技能的持續時間"
+   },
+   {
+    "en": "12% increased Global Physical Damage",
+    "zh": "增加12%全域物理傷害"
+   },
+   {
+    "en": "12% increased Damage with Plant Skills",
+    "zh": "植物技能增加12%傷害"
+   },
+   {
+    "en": "Plants have a 12% chance to immediately Overgrow",
+    "zh": "植物有12%機率立即過度生長"
+   },
+   {
+    "en": "Physical Damage with Plant Skills is Pinning",
+    "zh": "植物技能的物理傷害會累積釘身",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Ruination Affinity",
+  "zh": "中階毀滅親和",
+  "stat": "explicit.stat_3850797892|58",
+  "tier": "moderate",
+  "tag": "curse",
+  "lines": [
+   {
+    "en": "15% faster Curse Activation",
+    "zh": "詛咒啟動速度加快15%"
+   },
+   {
+    "en": "Curse Skills have 12% increased Cast Speed",
+    "zh": "增加12%詛咒技能的施法速度"
+   },
+   {
+    "en": "20% less Curse Duration",
+    "zh": "20%更少詛咒持續時間",
+    "own": true
+   },
+   {
+    "en": "12% increased Curse Magnitudes",
+    "zh": "增加12%詛咒幅度"
+   },
+   {
+    "en": "Recover 1% of your maximum Mana per second if you inflicted a Curse Recently",
+    "zh": "若你近期施加過詛咒，每秒恢復1%最大魔力",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Sanguimancy Affinity",
+  "zh": "中階血術親和",
+  "stat": "explicit.stat_3850797892|24",
+  "tier": "moderate",
+  "tag": "life",
+  "lines": [
+   {
+    "en": "25% of Spell Mana Cost Converted to Life Cost",
+    "zh": "25%法術魔力消耗轉換為生命消耗"
+   },
+   {
+    "en": "4% increased maximum Life",
+    "zh": "增加4%最大生命"
+   },
+   {
+    "en": "10% of Damage taken Recouped as Life",
+    "zh": "承受的10%傷害補償為生命"
+   },
+   {
+    "en": "25% increased Life Regeneration rate",
+    "zh": "增加25%生命回復率"
+   },
+   {
+    "en": "20% increased Life Cost Efficiency",
+    "zh": "增加20%生命消耗效用"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Satiety Affinity",
+  "zh": "中階飽足親和",
+  "stat": "explicit.stat_3850797892|27",
+  "tier": "moderate",
+  "tag": "mana",
+  "lines": [
+   {
+    "en": "33% increased amount of Mana Leeched",
+    "zh": "增加33%魔力偷取量"
+   },
+   {
+    "en": "4% increased maximum Mana",
+    "zh": "增加4%最大魔力"
+   },
+   {
+    "en": "Recover 2% of maximum Mana on Kill",
+    "zh": "擊殺時恢復2%魔力"
+   },
+   {
+    "en": "30% increased Damage while Leeching Mana",
+    "zh": "偷取魔力時，增加30%傷害",
+    "own": true
+   },
+   {
+    "en": "Leech Mana 12% faster",
+    "zh": "加快12%魔力偷取速度"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Scorching Affinity",
+  "zh": "中階灼熱親和",
+  "stat": "explicit.stat_3850797892|2",
+  "tier": "moderate",
+  "tag": "fire",
+  "lines": [
+   {
+    "en": "+1% to Maximum Fire Resistance",
+    "zh": "+1%最大火焰抗性"
+   },
+   {
+    "en": "20% reduced Magnitude of Ignite on you",
+    "zh": "減少20%你身上的點燃效果"
+   },
+   {
+    "en": "Ignites you inflict deal Damage 12% faster",
+    "zh": "加快12%你造成的點燃造成傷害的速度"
+   },
+   {
+    "en": "12% increased Ignite Duration on Enemies",
+    "zh": "增加12%敵人點燃持續時間"
+   },
+   {
+    "en": "Enemies Ignited by you have -5% to Fire Resistance",
+    "zh": "被你點燃的敵人-5%火焰抗性"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Siege Affinity",
+  "zh": "中階攻城親和",
+  "stat": "explicit.stat_3850797892|47",
+  "tier": "moderate",
+  "tag": "caster",
+  "lines": [
+   {
+    "en": "Spell Skills have 12% increased Area of Effect",
+    "zh": "法術技能增加12%範圍效果"
+   },
+   {
+    "en": "4% increased Cast Speed",
+    "zh": "增加4%施法速度"
+   },
+   {
+    "en": "Area Skills have 20% chance to Knock Enemies Back on Hit",
+    "zh": "範圍技能擊中敵人時有20%機率擊退敵人"
+   },
+   {
+    "en": "12% increased Spell Area Damage",
+    "zh": "增加12%法術範圍傷害"
+   },
+   {
+    "en": "Spells have 30% increased Area of Effect if you haven't Cast a Spell Recently",
+    "zh": "若你近期沒有施放過法術，法術增加30%範圍效果",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Skulking Affinity",
+  "zh": "中階潛行親和",
+  "stat": "explicit.stat_3850797892|34",
+  "tier": "moderate",
+  "tag": "critical",
+  "lines": [
+   {
+    "en": "15% increased Critical Damage Bonus with Ambushing Skills",
+    "zh": "伏擊技能增加15%暴擊傷害加成"
+   },
+   {
+    "en": "Hits against you have 20% reduced Critical Damage Bonus",
+    "zh": "對你的擊中減少20%暴擊傷害加成"
+   },
+   {
+    "en": "15% increased Critical Hit chance with Ambushing Skills",
+    "zh": "伏擊技能增加15%暴擊率"
+   },
+   {
+    "en": "12% increased Critical Damage Bonus",
+    "zh": "增加12%暴擊傷害加成"
+   },
+   {
+    "en": "+2% to Critical Hit chance with Ambushing Skills",
+    "zh": "伏擊技能+2%暴擊率",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Slinger Affinity",
+  "zh": "中階投擲親和",
+  "stat": "explicit.stat_3850797892|48",
+  "tier": "moderate",
+  "tag": "caster",
+  "lines": [
+   {
+    "en": "15% increased Projectile Speed for Spell Skills",
+    "zh": "增加15%法術技能的投射物速度"
+   },
+   {
+    "en": "4% increased Cast Speed",
+    "zh": "增加4%施法速度"
+   },
+   {
+    "en": "15% chance for Spell Skills to fire 2 additional Projectiles",
+    "zh": "法術技能有15%機率發射額外2個投射物"
+   },
+   {
+    "en": "12% increased Spell Damage",
+    "zh": "增加12%法術傷害"
+   },
+   {
+    "en": "Projectiles from Spells Chain +1 times",
+    "zh": "來自法術的投射物額外+1連鎖"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Static Affinity",
+  "zh": "中階靜電親和",
+  "stat": "explicit.stat_3850797892|8",
+  "tier": "moderate",
+  "tag": "lightning",
+  "lines": [
+   {
+    "en": "+1% to Maximum Lightning Resistance",
+    "zh": "+1%最大閃電抗性"
+   },
+   {
+    "en": "20% reduced effect of Shock on you",
+    "zh": "減少20%你身上的感電效果"
+   },
+   {
+    "en": "20% increased chance to Shock",
+    "zh": "增加20%感電機率"
+   },
+   {
+    "en": "20% increased Magnitude of Shock you inflict",
+    "zh": "增加20%你所施加之感電的幅度"
+   },
+   {
+    "en": "Enemies you Shock are Blinded for 4 seconds",
+    "zh": "被你感電的敵人會被致盲，持續4秒",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Subdual Affinity",
+  "zh": "中階制服親和",
+  "stat": "explicit.stat_3850797892|13",
+  "tier": "moderate",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "Enemies are Maimed for 4 seconds after becoming Unpinned",
+    "zh": "敵人釘身結束時會癱瘓4秒"
+   },
+   {
+    "en": "12% increased Global Physical Damage",
+    "zh": "增加12%全域物理傷害"
+   },
+   {
+    "en": "33% increased Pin Buildup",
+    "zh": "增加33%釘身累積"
+   },
+   {
+    "en": "12% increased Pin Duration",
+    "zh": "增加12%釘身持續時間"
+   },
+   {
+    "en": "Damage with Critical Hits against Pinned targets is Lucky",
+    "zh": "對被釘身的目標，暴擊傷害是幸運的",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Thirst Affinity",
+  "zh": "中階渴望親和",
+  "stat": "explicit.stat_3850797892|22",
+  "tier": "moderate",
+  "tag": "life",
+  "lines": [
+   {
+    "en": "20% increased Life Recovery from Flasks",
+    "zh": "增加20%藥劑的生命恢復"
+   },
+   {
+    "en": "4% increased maximum Life",
+    "zh": "增加4%最大生命"
+   },
+   {
+    "en": "33% increased Life Flask Charges gained",
+    "zh": "增加33%生命藥劑充能獲取"
+   },
+   {
+    "en": "25% increased Life Regeneration rate",
+    "zh": "增加25%生命回復率"
+   },
+   {
+    "en": "Life Flasks gain 1 charges per Second",
+    "zh": "生命藥劑每秒獲得1充能"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Tumble Affinity",
+  "zh": "中階翻滾親和",
+  "stat": "explicit.stat_3850797892|36",
+  "tier": "moderate",
+  "tag": "speed",
+  "lines": [
+   {
+    "en": "3% increased Movement Speed",
+    "zh": "3% 增加移動速度"
+   },
+   {
+    "en": "12% faster Dodge Roll if you haven't Dodge Rolled Recently",
+    "zh": "若你近期沒有閃避翻滾過，閃避翻滾加快12%",
+    "own": true
+   },
+   {
+    "en": "Remove a random Ailment when you Dodge Roll if you haven't Dodge Rolled Recently",
+    "zh": "若你近期沒有閃避翻滾過，翻滾時移除一種隨機異常狀態",
+    "own": true
+   },
+   {
+    "en": "+1 metre to Dodge Roll distance if you haven't Dodge Rolled Recently",
+    "zh": "若你近期沒有使用過閃避翻滾，閃避翻滾距離+1公尺"
+   },
+   {
+    "en": "Your speed is unaffected by Slows while Dodge Rolling",
+    "zh": "閃避翻滾時，速度不受緩速影響",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Vigour Affinity",
+  "zh": "中階活力親和",
+  "stat": "explicit.stat_3850797892|39",
+  "tier": "moderate",
+  "tag": "aura",
+  "lines": [
+   {
+    "en": "6% increased Reservation Efficiency of Aura Skills",
+    "zh": "增加6%光環技能的保留效用",
+    "own": true
+   },
+   {
+    "en": "Aura Skills have 12% increased Magnitudes",
+    "zh": "光環技能增加12%幅度"
+   },
+   {
+    "en": "Regenerate 1% of maximum Life per second while an Ally is in your Presence",
+    "zh": "存在範圍內有友方時，每秒回復1%最大生命",
+    "own": true
+   },
+   {
+    "en": "16% increased Presence Area of Effect",
+    "zh": "增加16%存在範圍的範圍效果"
+   },
+   {
+    "en": "Allies in your Presence Regenerate 1% of their Maximum Life per second",
+    "zh": "處於你的存在範圍中的友方每秒回復1%最大生命"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Virulence Affinity",
+  "zh": "中階劇毒親和",
+  "stat": "explicit.stat_3850797892|55",
+  "tier": "moderate",
+  "tag": "ailment",
+  "lines": [
+   {
+    "en": "20% chance to Poison on Hit",
+    "zh": "擊中時有20%機率造成中毒"
+   },
+   {
+    "en": "12% increased Poison Duration",
+    "zh": "增加12%中毒持續時間"
+   },
+   {
+    "en": "8% increased Magnitude of Poison you inflict",
+    "zh": "增加8%你所施加之中毒的幅度"
+   },
+   {
+    "en": "12% reduced duration of Ailments on you",
+    "zh": "減少12%你身上的異常狀態持續時間"
+   },
+   {
+    "en": "Targets can be affected by +1 of your Poisons at the same time",
+    "zh": "目標可同時受到你的+1個中毒影響"
+   }
+  ]
+ },
+ {
+  "en": "Moderate Viscera Affinity",
+  "zh": "中階內臟親和",
+  "stat": "explicit.stat_3850797892|11",
+  "tier": "moderate",
+  "tag": "physical",
+  "lines": [
+   {
+    "en": "25% chance for Attacks to Maim on Hit against Bleeding Enemies",
+    "zh": "攻擊擊中流血的敵人時，有25%的機率造成癱瘓"
+   },
+   {
+    "en": "12% increased Global Physical Damage",
+    "zh": "增加12%全域物理傷害"
+   },
+   {
+    "en": "12% increased Magnitude of Bleeding you inflict",
+    "zh": "增加12%你所施加之流血的幅度"
+   },
+   {
+    "en": "Bleeding you inflict deals damage 12% faster",
+    "zh": "你造成的流血傷害加速12%"
+   },
+   {
+    "en": "Bleeding you inflict on Low Life targets is Aggravated",
+    "zh": "你對貧血目標造成的流血會加劇",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Vitae Affinity",
+  "zh": "中階生命親和",
+  "stat": "explicit.stat_3850797892|21",
+  "tier": "moderate",
+  "tag": "life",
+  "lines": [
+   {
+    "en": "Regenerate 0.5% of maximum Life per second",
+    "zh": "每秒回復0.5%生命"
+   },
+   {
+    "en": "4% increased maximum Life",
+    "zh": "增加4%最大生命"
+   },
+   {
+    "en": "10% of Damage taken Recouped as Life",
+    "zh": "承受的10%傷害補償為生命"
+   },
+   {
+    "en": "25% increased Life Regeneration rate",
+    "zh": "增加25%生命回復率"
+   },
+   {
+    "en": "You count as on Full Life while you are on Low Life",
+    "zh": "你處於貧血狀態時，視為生命全滿",
+    "own": true
+   }
+  ]
+ },
+ {
+  "en": "Moderate Welling Affinity",
+  "zh": "中階湧動親和",
+  "stat": "explicit.stat_3850797892|26",
+  "tier": "moderate",
+  "tag": "mana",
+  "lines": [
+   {
+    "en": "20% increased Mana Recovery from Flasks",
+    "zh": "增加20%藥劑的魔力恢復"
+   },
+   {
+    "en": "4% increased maximum Mana",
+    "zh": "增加4%最大魔力"
+   },
+   {
+    "en": "33% increased Mana Flask Charges gained",
+    "zh": "增加33%魔力藥劑充能獲取"
+   },
+   {
+    "en": "30% increased Mana Regeneration Rate",
+    "zh": "增加30%魔力回復率"
+   },
+   {
+    "en": "Mana Flasks gain 1 charges per Second",
+    "zh": "魔力藥劑每秒獲得1充能"
+   }
+  ]
+ }
+]

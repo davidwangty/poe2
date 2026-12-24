@@ -2,7 +2,7 @@
 
 > 所有匯入碼皆經 **Path of Building 2 (v0.26.0 · PoE2 1.0)** 實跑驗證（設定：巔峰頭目 Pinnacle Boss）。可直接複製下方代碼貼進 PoB2「Import/Export Build → Import from code」，或用本專案 CLI `node tools/cli.mjs pob-import "<代碼>"` 檢視。
 
-## 女巫獄火師召喚軍團 (Infernalist Minion)
+## 女巫獄火師召喚軍團
 
 ### 🟢 低價位（≤5 神聖 · Lv 90）
 - **PoB2 實測強度：** FullDPS **23,369** · 生命 **1,234** / ES **3,952** / 總 EHP **14,933** · 精魂 **295** · 格擋 **26%** / 閃避 **0%** · 移速 **+6%** · 珠寶洞 **2 洞**（85 點天賦＋8 點昇華）
@@ -98,7 +98,7 @@ eJzVWVtz2zYWfuevwHCm0weja9wBZux0fKvjrtN1Lad97CDikYQNSagEZMf_fgekZFEXe51sZrp98RDA
 
 </details>
 
-## 遊俠追獵者毒爆箭矢 (Pathfinder Poisonburst Arrow)
+## 遊俠追獵者毒爆箭矢
 
 ### 🟢 低價位（≤5 神聖 · Lv 90）
 - **PoB2 實測強度：** FullDPS **26,813** · 生命 **2,016** / ES **0** / 總 EHP **8,594** · 精魂 **180** · 格擋 **0%** / 閃避 **40%** · 移速 **+29%** · 珠寶洞 **2 洞**（102 點天賦＋8 點昇華）

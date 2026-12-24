@@ -2,7 +2,7 @@
 import path from 'node:path';
 import { DATA, KB, http, writeJson, writeText, readJson, loadConfig, slugLeague, mdTable, today } from './core.mjs';
 import { toZh } from './dict.mjs';
-import { fmt as fmtPrice } from './live-prices.mjs';
+import { fmt as fmtPrice, uniqueNames } from './live-prices.mjs';
 
 const NINJA = 'https://poe.ninja/poe2/api';
 // type on poe.ninja -> Chinese group name on the price page
@@ -56,7 +56,7 @@ export async function syncEconomy(league = loadConfig().league) {
       console.log('FAILED ' + e.message);
     }
   }
-  const snapshot = { league, fetchedAt: new Date().toISOString(), primary: core?.primary, rates: core?.rates, types: all };
+  const snapshot = { league, fetchedAt: new Date().toISOString(), primary: core?.primary, rates: core?.rates, types: uniqueNames(all) };
   writeJson(path.join(DATA, 'economy', slug, 'latest.json'), snapshot);
   writeJson(path.join(DATA, 'economy', slug, 'history', `${today()}.json`), snapshot, false);
   writeEconomyMd(snapshot);
@@ -68,7 +68,7 @@ const VARIANT = { Normal: '普通', Magic: '魔法', Rare: '稀有' };
 export const variantOf = (r) => (r.variant ? VARIANT[r.variant] ?? r.variant : /^Rune(forged|mastered) /.test(r.base ?? '') ? r.baseZh ?? r.base : '');
 
 /** kb/07-economy/prices-<league>.md from the saved snapshot. */
-export const writePricePage = (league = loadConfig().league) => writeEconomyMd(readJson(path.join(DATA, 'economy', slugLeague(league), 'latest.json')));
+export function writePricePage(league = loadConfig().league) { const s = readJson(path.join(DATA, 'economy', slugLeague(league), 'latest.json')); uniqueNames(s.types); writeEconomyMd(s); }
 
 function writeEconomyMd(s) {
   const u = unitRates(s); const money = (r) => fmtPrice(r.value * u.ex, u.ex / u.div); const pct = (v) => (v == null ? '' : `${v > 0 ? '+' : ''}${v.toFixed(0)}%`);
@@ -135,7 +135,7 @@ ${shown.sort((x, y) => cats.indexOf(x.cat) - cats.indexOf(y.cat) || y.ex - x.ex)
 }
 
 export function priceLookup(q, league = loadConfig().league) {
-  const s = readJson(path.join(DATA, 'economy', slugLeague(league), 'latest.json'));
+  const s = readJson(path.join(DATA, 'economy', slugLeague(league), 'latest.json')); uniqueNames(s.types);
   const n = q.toLowerCase();
   const u = unitRates(s);
   const hits = [];
