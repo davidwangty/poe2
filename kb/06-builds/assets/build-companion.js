@@ -237,7 +237,7 @@ window.initBuildCompanion = function initBuildCompanion(input) {
       data.slots.map(s => `
         <div class="td-skill-card">
           <div class="td-skill-head"><strong style="color:var(--comp-gold);font-size:13.5px;">${s.slot}</strong></div>
-          <div>${s.mods.map((m, idx) => `<span class="td-gem ${idx === 0 ? 'core' : 'extra'}">${CIRCLED[idx] || ''} ${m}</span>`).join(' ')}</div>
+          <div>${s.mods.map((m, idx) => `<span class="td-gem ${idx === 0 ? 'core' : 'extra'}">${s.mods.length > 1 ? (CIRCLED[idx] || "") + " " : ""}${m}</span>`).join(' ')}</div>
         </div>
       `).join('');
     const btn = document.getElementById('td-copy-regex');

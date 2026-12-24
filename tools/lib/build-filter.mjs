@@ -34,14 +34,14 @@ const OVERLAYS = {
     rules: `# ==============================================================================
 # [CUSTOM OVERLAY] PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder)
 # 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
-# 翡翠毒綠框 = 本流派專屬裝備（毒弓 / 箭袋 / 移速鞋 / 純閃避裝 / 鐵符文 / 核心傳奇）
-# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# 綠色框 = 這個流派會用到的裝備（弓、箭袋、移速鞋、閃避防具、鍛鐵符文、傳奇）
+# 其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [PF-1] 流派核心傳奇基底 (裂舌 / 瘟疫之指 / 蝮吻 / 明恩 / 鰥寡 / 驟雨 / 屍骨之靴)
+# [PF-1] 會用到的傳奇基底：瘟疫之指、裂舌、滅世、致命抽取、契機、希望之火、嗜血英雄
 Show
     Rarity Unique
-    BaseType "Zealot Bow" "Gauze Wraps" "Spined Bracers" "Amethyst Ring" "Crude Bow" "Shortbow" "Dualstring Bow" "Iron Greaves"
+    BaseType "Gauze Wraps" "Zealot Bow" "Composite Bow" "Sacral Quiver" "Ultimate Life Flask" "Tribal Bow" "Staunching Charm"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 74 222 128 255
@@ -50,7 +50,7 @@ Show
     PlayEffect Green
     MinimapIcon 0 Green Star
 
-# [PF-2] 毒弓神級符文：鐵符文 (+20% 武器物理傷)
+# [PF-2] 鍛鐵符文：插在弓上，增加物理傷害
 Show
     BaseType "Iron Rune"
     SetFontSize 40
@@ -61,7 +61,7 @@ Show
     PlayEffect Green
     MinimapIcon 1 Green Diamond
 
-# [PF-3] 稀有弓 (黃弓一律毒綠亮框＋綠光柱，拓荒每 10-15 級必換弓！)
+# [PF-3] 稀有弓：物理傷害比手上的高就換
 Show
     Class == "Bows"
     Rarity Rare
@@ -73,7 +73,7 @@ Show
     PlayEffect Green Temp
     MinimapIcon 1 Green Hexagon
 
-# [PF-4] 高物理／雙弦藍弓基底 (拓荒隱藏一般白弓，保留藍弓檢視詞綴)
+# [PF-4] 魔法弓：看物理傷害
 Show
     Class == "Bows"
     Rarity Magic
@@ -83,7 +83,7 @@ Show
     SetBorderColor 74 222 128 230
     SetBackgroundColor 10 30 18 225
 
-# [PF-5] 毒弓核心箭袋 (黃箭袋＋優質白藍基底)
+# [PF-5] 箭袋：弓技能的傷害、攻擊速度。Lv 39 起找劇毒箭袋
 Show
     Class == "Quivers"
     Rarity Rare
@@ -103,7 +103,7 @@ Show
     SetBorderColor 74 222 128 200
     SetBackgroundColor 10 28 18 215
 
-# [PF-6] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
+# [PF-6] 鞋子：看移動速度
 Show
     Class == "Boots"
     Rarity Rare
@@ -122,7 +122,7 @@ Show
     SetBorderColor 74 222 128 180
     SetBackgroundColor 12 24 22 210
 
-# [PF-7] 純閃避 / EV-ES 稀有防具 (胸甲/頭/手，自動避開純護甲重裝)
+# [PF-7] 閃避或閃避混護盾的稀有防具
 Show
     Class == "Body Armours" "Helmets" "Gloves"
     Rarity Rare
@@ -133,7 +133,7 @@ Show
     SetBorderColor 74 222 128 240
     SetBackgroundColor 14 32 20 230
 
-# [PF-8] 精魂項鍊基底 (Solar Amulet) & 紫晶混抗戒 (Amethyst Ring)
+# [PF-8] 日耀項鍊（精魂）、紫晶戒指（混沌抗性）
 Show
     Class == "Amulets" "Rings"
     Rarity <= Rare
@@ -157,12 +157,13 @@ ${CLEAN_CAMPAIGN_WHITES}
     rules: `# ==============================================================================
 # [CUSTOM OVERLAY] PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder)
 # 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 綠色框 = 這個流派會用到的裝備。弓和箭袋用傳奇，所以不標稀有弓
 # ==============================================================================
 
-# [PF-1] 流派核心傳奇基底 (裂舌 / 瘟疫之指 / 蝮吻 / 明恩 / 屍骨之靴)
+# [PF-1] 會用到的傳奇基底：瘟疫之指、滅世、致命抽取、契機、希望之火、嗜血英雄
 Show
     Rarity Unique
-    BaseType "Zealot Bow" "Gauze Wraps" "Spined Bracers" "Amethyst Ring" "Iron Greaves" "Dualstring Bow"
+    BaseType "Gauze Wraps" "Composite Bow" "Sacral Quiver" "Ultimate Life Flask" "Tribal Bow" "Staunching Charm"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 74 222 128 255
@@ -171,61 +172,20 @@ Show
     PlayEffect Green
     MinimapIcon 0 Green Star
 
-# [PF-2] 鐵符文 (高階/完美優先高亮)
+# [PF-2] 綠寶石：你施加中毒的幅度、投射物傷害
 Show
-    BaseType "Iron Rune"
-    SetFontSize 38
-    SetTextColor 74 222 128 255
-    SetBorderColor 250 204 21 255
-    SetBackgroundColor 12 42 22 240
-    PlayAlertSound 2 220
-    PlayEffect Green
-    MinimapIcon 1 Green Diamond
-
-# [PF-3] 異界高階黃弓 & ilvl 75+ 頂級弓做裝胚子
-Show
-    Class == "Bows"
-    Rarity Rare
-    SetFontSize 41
-    SetTextColor 74 222 128 255
-    SetBorderColor 74 222 128 255
-    SetBackgroundColor 10 38 22 245
-    PlayEffect Green Temp
-    MinimapIcon 1 Green Hexagon
-
-Show
-    Class == "Bows"
-    Rarity <= Magic
-    ItemLevel >= 75
-    BaseType "Gemini Bow" "Twin Bow" "Dualstring Bow" "Zealot Bow" "Warmonger Bow" "Obliterator Bow" "Artillery Bow"
-    SetFontSize 37
-    SetTextColor 165 243 190 255
-    SetBorderColor 74 222 128 240
-    SetBackgroundColor 10 30 18 230
-
-# [PF-4] 異界高階箭袋 & ilvl 75+ 頂級箭袋基底
-Show
-    Class == "Quivers"
-    Rarity Rare
+    Class == "Jewels"
+    BaseType == "Emerald"
+    Rarity <= Rare
     SetFontSize 40
     SetTextColor 74 222 128 255
-    SetBorderColor 74 222 128 255
-    SetBackgroundColor 10 35 20 240
-    MinimapIcon 2 Green Hexagon
+    SetBorderColor 74 222 128 245
+    SetBackgroundColor 10 35 20 235
+    MinimapIcon 2 Green Diamond
 
+# [PF-3] 閃避稀有防具：胸甲看精魂和生命，鞋子看移動速度（手套用瘟疫之指，不用撿）
 Show
-    Class == "Quivers"
-    Rarity <= Magic
-    ItemLevel >= 75
-    BaseType "Toxic Quiver" "Broadhead Quiver" "Volant Quiver" "Penetrating Quiver" "Primed Quiver"
-    SetFontSize 35
-    SetTextColor 165 243 190 255
-    SetBorderColor 74 222 128 210
-    SetBackgroundColor 10 28 18 215
-
-# [PF-5] 純閃避 / EV-ES 稀有防具
-Show
-    Class == "Boots" "Body Armours" "Helmets" "Gloves"
+    Class == "Body Armours" "Helmets" "Boots"
     Rarity Rare
     BaseEvasion > 0
     BaseArmour == 0
@@ -234,17 +194,27 @@ Show
     SetBorderColor 74 222 128 240
     SetBackgroundColor 14 32 20 230
 
-# [PF-6] ilvl 72+ 精魂項鍊 & 紫晶混抗戒
+# [PF-4] 日耀項鍊（精魂）、紫晶戒指（攻擊附加物理傷害）、實用腰帶（護符欄）
 Show
-    Class == "Amulets" "Rings"
+    Class == "Amulets" "Rings" "Belts"
     Rarity <= Rare
-    ItemLevel >= 72
-    BaseType "Solar Amulet" "Amethyst Ring"
+    BaseType "Solar Amulet" "Amethyst Ring" "Utility Belt"
     SetFontSize 40
     SetTextColor 250 204 21 255
     SetBorderColor 74 222 128 255
     SetBackgroundColor 35 28 10 240
     MinimapIcon 2 Yellow Circle
+
+# [PF-5] 防具插的符文：肉體符文（生命）、鍛鐵符文（閃避）
+Show
+    BaseType "Body Rune" "Iron Rune"
+    SetFontSize 38
+    SetTextColor 74 222 128 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 12 42 22 240
+    PlayAlertSound 2 220
+    PlayEffect Green
+    MinimapIcon 1 Green Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
@@ -258,13 +228,14 @@ Show
     stageTitle: '階段 3：異界後期 T11–T15+ (NeverSink 1.0 Very-Strict + 毒爆追獵者置頂客製層)',
     rules: `# ==============================================================================
 # [CUSTOM OVERLAY] PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder)
-# 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 階段 3：異界後期 T11–T15+ — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 綠色框 = 這個流派會用到的裝備。弓和箭袋用傳奇，所以不標稀有弓
 # ==============================================================================
 
-# [PF-1] 流派核心傳奇基底
+# [PF-1] 會用到的傳奇基底：瘟疫之指、滅世、致命抽取、契機、希望之火、嗜血英雄
 Show
     Rarity Unique
-    BaseType "Zealot Bow" "Gauze Wraps" "Spined Bracers" "Amethyst Ring" "Iron Greaves" "Dualstring Bow"
+    BaseType "Gauze Wraps" "Composite Bow" "Sacral Quiver" "Ultimate Life Flask" "Tribal Bow" "Staunching Charm"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 74 222 128 255
@@ -273,48 +244,21 @@ Show
     PlayEffect Green
     MinimapIcon 0 Green Star
 
-# [PF-2] ilvl 80+ 頂級毒弓做裝胚子 (Gemini / Twin / Dualstring / Zealot / Warmonger / Obliterator)
+# [PF-2] 綠寶石：你施加中毒的幅度、投射物傷害
 Show
-    Class == "Bows"
+    Class == "Jewels"
+    BaseType == "Emerald"
     Rarity <= Rare
-    ItemLevel >= 80
-    BaseType "Gemini Bow" "Twin Bow" "Dualstring Bow" "Zealot Bow" "Warmonger Bow" "Obliterator Bow"
-    SetFontSize 42
-    SetTextColor 74 222 128 255
-    SetBorderColor 74 222 128 255
-    SetBackgroundColor 10 40 22 245
-    PlayAlertSound 2 220
-    PlayEffect Green
-    MinimapIcon 1 Green Hexagon
-
-# [PF-3] ilvl 80+ 頂級箭袋胚子
-Show
-    Class == "Quivers"
-    Rarity <= Rare
-    ItemLevel >= 80
-    BaseType "Toxic Quiver" "Broadhead Quiver" "Volant Quiver" "Penetrating Quiver" "Primed Quiver"
+    ItemLevel >= 75
     SetFontSize 40
     SetTextColor 74 222 128 255
-    SetBorderColor 74 222 128 255
-    SetBackgroundColor 10 36 20 240
-    MinimapIcon 2 Green Hexagon
+    SetBorderColor 74 222 128 245
+    SetBackgroundColor 10 35 20 235
+    MinimapIcon 2 Green Diamond
 
-# [PF-4] ilvl 80+ 精魂項鍊 & 紫晶混抗戒
+# [PF-3] 閃避稀有防具：胸甲看精魂和生命，鞋子看移動速度（手套用瘟疫之指，不用撿）
 Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
-    ItemLevel >= 80
-    BaseType "Solar Amulet" "Amethyst Ring"
-    SetFontSize 41
-    SetTextColor 250 204 21 255
-    SetBorderColor 74 222 128 255
-    SetBackgroundColor 35 28 10 245
-    PlayEffect Yellow Temp
-    MinimapIcon 1 Yellow Circle
-
-# [PF-5] ilvl 80+ 頂級閃避 / EV-ES 稀有防具
-Show
-    Class == "Boots" "Body Armours" "Helmets" "Gloves"
+    Class == "Body Armours" "Helmets" "Boots"
     Rarity Rare
     ItemLevel >= 80
     BaseEvasion > 0
@@ -322,7 +266,19 @@ Show
     SetFontSize 38
     SetTextColor 255 230 110 255
     SetBorderColor 74 222 128 240
-    SetBackgroundColor 14 32 20 235
+    SetBackgroundColor 14 32 20 230
+
+# [PF-4] 日耀項鍊（精魂）、紫晶戒指（攻擊附加物理傷害）、實用腰帶（護符欄）
+Show
+    Class == "Amulets" "Rings" "Belts"
+    Rarity <= Rare
+    ItemLevel >= 80
+    BaseType "Solar Amulet" "Amethyst Ring" "Utility Belt"
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 74 222 128 255
+    SetBackgroundColor 35 28 10 240
+    MinimapIcon 2 Yellow Circle
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

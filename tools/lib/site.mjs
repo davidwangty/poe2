@@ -47,7 +47,8 @@ export const NAV = [
     [B + 'meta-conquerors-of-wraeclast.md', '職業人氣'],
   ] },
   { id: 'rules', title: '機制與規則', pages: [
-    [K + 'core-mechanics-and-crafting.md', '核心機制'],
+    [K + 'core-mechanics-and-crafting.md', '核心規則'],
+    [K + 'how-builds-work-1.0.md', '流派運作細節'],
     [K + 'keywords-1.0.md', '機制字典（官方提示字）'],
     [K + 'gems-skills-1.0.md', '技能寶石：在哪切、幾級能用'],
     [K + 'gems-supports-1.0.md', '輔助寶石一覽'],
@@ -73,7 +74,7 @@ export const EXTRA = [
 const STAGES = [['kb/03-campaign/acts-1-to-6-checklist.html', '戰役'], [M + 'mapping-roadmap-1.0.html', '輿圖路線'], [M + 'pinnacle-bosses-1.0.html', '頂級頭目'], [B + 'doomfletch-spiral-volley-infiltrator-1.0.html', '我的流派'], [M + 'loot-and-selling-1.0.html', '撿寶與賣錢']];
 const HOME = 'kb/home.md';
 // Pages whose .html is still written by hand (not generated yet).
-export const HAND_MADE = new Set(['infiltrator-trap-1.0', 'poisonburst-arrow-pathfinder-1.0', 'acidic-concoction-pathfinder-1.0', 'shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html'));
+export const HAND_MADE = new Set(['infiltrator-trap-1.0', 'acidic-concoction-pathfinder-1.0', 'shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html'));
 
 const outOf = (src) => (src === HOME ? 'index.html' : src.replace(/README\.md$/, 'index.html').replace(/\.md$/, '.html'));
 

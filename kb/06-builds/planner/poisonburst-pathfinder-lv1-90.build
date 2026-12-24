@@ -1,0 +1,1349 @@
+{
+ "name": "毒爆箭追獵者 Lv 1-90",
+ "link": "https://davidwangty.github.io/poe2/kb/06-builds/poisonburst-arrow-pathfinder-1.0.html",
+ "description": "從 1 級開始用毒爆箭矢，14 級加毒素植栽，22 級加毒氣箭矢。55 級換符鍛滅世。Lv 90 共 114 點。",
+ "ascendancy": "Ranger3",
+ "passives": [
+  {
+   "id": "projectiles15",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹"
+  },
+  {
+   "id": "projectiles22",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹"
+  },
+  {
+   "id": "projectiles8",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹"
+  },
+  {
+   "id": "projectiles14",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹"
+  },
+  {
+   "id": "ranger_huntress_notable2",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹\n增加 10% 投射物速度\n增加 6% 攻擊速度\n+10 敏捷"
+  },
+  {
+   "id": "exploiting_elemental_ailments8",
+   "level_interval": [
+    6,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 惡性創傷} 主樹"
+  },
+  {
+   "id": "exploiting_elemental_ailments10",
+   "level_interval": [
+    6,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 惡性創傷} 主樹\n增加 33% 對受異常狀態影響的敵人的擊中傷害"
+  },
+  {
+   "id": "projectiles16",
+   "level_interval": [
+    8,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 俐落射擊} 主樹"
+  },
+  {
+   "id": "projectiles23",
+   "level_interval": [
+    8,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 俐落射擊} 主樹\n增加 15% 投射物傷害\n額外 15% 機率穿透目標"
+  },
+  {
+   "id": "projectiles17",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹"
+  },
+  {
+   "id": "ranged6",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹"
+  },
+  {
+   "id": "dexterity19",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity20",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes29",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity34",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes36",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity12_",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity54",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attack6",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹"
+  },
+  {
+   "id": "attack2",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹"
+  },
+  {
+   "id": "attack5",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 癱瘓打擊} 主樹\n增加 25% 攻擊傷害\n攻擊擊中時有 25% 機率造成癱瘓"
+  },
+  {
+   "id": "poison3",
+   "level_interval": [
+    18,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 疊加毒素} 主樹"
+  },
+  {
+   "id": "poison19",
+   "level_interval": [
+    18,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 疊加毒素} 主樹"
+  },
+  {
+   "id": "poison37",
+   "level_interval": [
+    18,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 疊加毒素} 主樹"
+  },
+  {
+   "id": "poison30",
+   "level_interval": [
+    18,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 疊加毒素} 主樹\n目標可同時受到你的+1 個中毒影響\n減少 20% 你所施加之中毒的幅度"
+  },
+  {
+   "id": "poison28",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 持久毒素} 主樹\n增加 10% 技能效果持續時間\n增加 40% 中毒持續時間"
+  },
+  {
+   "id": "dexterity36",
+   "level_interval": [
+    23,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 致殘毒素} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "poison17",
+   "level_interval": [
+    23,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 致殘毒素} 主樹"
+  },
+  {
+   "id": "poison13",
+   "level_interval": [
+    23,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 致殘毒素} 主樹"
+  },
+  {
+   "id": "poison14",
+   "level_interval": [
+    23,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 致殘毒素} 主樹"
+  },
+  {
+   "id": "poison18",
+   "level_interval": [
+    23,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 致殘毒素} 主樹\n攻擊擊中中毒的敵人時，有 25% 的機率造成癱瘓\n增加 25% 你所施加之中毒的幅度"
+  },
+  {
+   "id": "ailments42",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 劇烈劑量} 主樹"
+  },
+  {
+   "id": "ailments41_",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 劇烈劑量} 主樹"
+  },
+  {
+   "id": "ailments43",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 劇烈劑量} 主樹\n增加 20% 造成異常狀態的機率\n增加 15% 敵人身上的傷害型異常狀態持續時間"
+  },
+  {
+   "id": "ailments44",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 虛耗} 主樹"
+  },
+  {
+   "id": "ailments45",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 虛耗} 主樹"
+  },
+  {
+   "id": "ailments39_",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 虛耗} 主樹\n增加 15% 敵人身上的傷害型異常狀態持續時間\n增加 30% 對受異常狀態影響的敵人的擊中傷害"
+  },
+  {
+   "id": "ailments36",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 速效毒素} 主樹"
+  },
+  {
+   "id": "ailments35",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 速效毒素} 主樹"
+  },
+  {
+   "id": "ailments23",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 速效毒素} 主樹"
+  },
+  {
+   "id": "ailments25",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 速效毒素} 主樹"
+  },
+  {
+   "id": "ailments22",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 速效毒素} 主樹"
+  },
+  {
+   "id": "ailments38",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 速效毒素} 主樹\n傷害型異常狀態造成傷害加速 12%"
+  },
+  {
+   "id": "dexterity55",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity52",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity51",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes10",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity50",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes34",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity48",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "poison7",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹"
+  },
+  {
+   "id": "poison10",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹"
+  },
+  {
+   "id": "poison12",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹"
+  },
+  {
+   "id": "poison11",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹"
+  },
+  {
+   "id": "poison16",
+   "level_interval": [
+    36,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 蓄積毒素} 主樹\n減少 20% 中毒持續時間\n目標可同時受到你的+1 個中毒影響"
+  },
+  {
+   "id": "poison39_",
+   "level_interval": [
+    44,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 遞增毒素} 主樹"
+  },
+  {
+   "id": "poison2",
+   "level_interval": [
+    44,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 遞增毒素} 主樹"
+  },
+  {
+   "id": "poison4",
+   "level_interval": [
+    44,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 遞增毒素} 主樹"
+  },
+  {
+   "id": "poison9",
+   "level_interval": [
+    44,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 遞增毒素} 主樹\n你近期每造成一個中毒，增加 10% 中毒持續時間，最高 100%"
+  },
+  {
+   "id": "jewel_slot1958",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 珠寶插槽 ①} 主樹\n插綠寶石：你施加中毒的幅度、投射物傷害"
+  },
+  {
+   "id": "jewel_slot1960",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 珠寶插槽 ②} 主樹\n插綠寶石：你施加中毒的幅度、投射物傷害"
+  },
+  {
+   "id": "attributes27",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 砥礪之刃} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes26",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 砥礪之刃} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attack18",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 砥礪之刃} 主樹"
+  },
+  {
+   "id": "mana_leech2",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 砥礪之刃} 主樹"
+  },
+  {
+   "id": "accuracy30",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 砥礪之刃} 主樹\n增加 15% 命中值\n擊中對稀有和傳奇增加 50% 傷害"
+  },
+  {
+   "id": "evasion17_",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 逃逸速度} 主樹"
+  },
+  {
+   "id": "evasion31",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 逃逸速度} 主樹\n增加 3% 移動速度\n增加 30% 閃避值"
+  },
+  {
+   "id": "dexterity82_",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 野貓} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "azmerianimals38",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 野貓} 主樹"
+  },
+  {
+   "id": "azmerianimals39",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 野貓} 主樹"
+  },
+  {
+   "id": "azmerianimals42",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 野貓} 主樹\n獲得等同 12% 閃避值的偏斜值\n移動時增加 40% 閃避值\n+10 敏捷"
+  },
+  {
+   "id": "elemental_attacks6",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 催化} 主樹"
+  },
+  {
+   "id": "elemental_attacks8",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 催化} 主樹\n增加 20% 攻擊元素傷害\n承受的 5% 擊中物理傷害視為 1 種隨機元素傷害"
+  },
+  {
+   "id": "evasion24_",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 野獸皮膚} 主樹"
+  },
+  {
+   "id": "evasion21",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 野獸皮膚} 主樹"
+  },
+  {
+   "id": "evasion28",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 野獸皮膚} 主樹"
+  },
+  {
+   "id": "evasion33",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 野獸皮膚} 主樹\n來自已裝備身體護甲的閃避值增加 100%"
+  },
+  {
+   "id": "unarmed1",
+   "level_interval": [
+    59,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 衝擊脈輪} 主樹"
+  },
+  {
+   "id": "unarmed3",
+   "level_interval": [
+    59,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 衝擊脈輪} 主樹"
+  },
+  {
+   "id": "unarmed4_",
+   "level_interval": [
+    59,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 衝擊脈輪} 主樹"
+  },
+  {
+   "id": "unarmed5",
+   "level_interval": [
+    59,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 衝擊脈輪} 主樹\n增加 20% 攻擊傷害\n每消耗 1 個連擊，增加 8% 技能造成的傷害，最高 40%"
+  },
+  {
+   "id": "jewel_slot2002_",
+   "level_interval": [
+    63,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 珠寶插槽 ③} 主樹\n插綠寶石：你施加中毒的幅度、投射物傷害"
+  },
+  {
+   "id": "evasion27",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 強化反應} 主樹"
+  },
+  {
+   "id": "evasion22",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 強化反應} 主樹"
+  },
+  {
+   "id": "evasion32",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 強化反應} 主樹\n增加 20% 閃避值\n獲得等同 5% 閃避值的偏斜值\n增加 8% 敏捷"
+  },
+  {
+   "id": "dexterity41",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 低容忍} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity42",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 低容忍} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "poison33",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 低容忍} 主樹"
+  },
+  {
+   "id": "poison32",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 低容忍} 主樹"
+  },
+  {
+   "id": "poison29",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 低容忍} 主樹\n對未中毒目標增加 60% 你施加中毒的幅度"
+  },
+  {
+   "id": "poison31",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#24 羽毛箭羽} 主樹"
+  },
+  {
+   "id": "bow5",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#24 羽毛箭羽} 主樹"
+  },
+  {
+   "id": "bow8",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#24 羽毛箭羽} 主樹"
+  },
+  {
+   "id": "bow13",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#24 羽毛箭羽} 主樹\n投射物速度增減也會套用於弓的傷害"
+  },
+  {
+   "id": "jewel_slot1957",
+   "level_interval": [
+    72,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 珠寶插槽 ④} 主樹\n插綠寶石：你施加中毒的幅度、投射物傷害"
+  },
+  {
+   "id": "attributes22_",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes35",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes75",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity43",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "projectiles13",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹"
+  },
+  {
+   "id": "projectiles12",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹"
+  },
+  {
+   "id": "projectiles10",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹"
+  },
+  {
+   "id": "ranged30_",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 風箏高手} 主樹\n增加 3% 移動速度\n增加 15% 投射物速度\n增加 15% 投射物傷害"
+  },
+  {
+   "id": "jewel_slot2005",
+   "level_interval": [
+    81,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 珠寶插槽 ⑤} 主樹\n插綠寶石：你施加中毒的幅度、投射物傷害"
+  },
+  {
+   "id": "poison24_",
+   "level_interval": [
+    82,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 偷取毒素} 主樹"
+  },
+  {
+   "id": "poison22",
+   "level_interval": [
+    82,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 偷取毒素} 主樹"
+  },
+  {
+   "id": "poison25",
+   "level_interval": [
+    82,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 偷取毒素} 主樹"
+  },
+  {
+   "id": "poison27",
+   "level_interval": [
+    82,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 偷取毒素} 主樹\n增加 30% 你所施加之中毒的幅度\n擊殺一個中毒的敵人時，恢復 3% 最大生命"
+  },
+  {
+   "id": "poison23",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 虛空的第一準則} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield30",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 虛空的第一準則} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield36",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 虛空的第一準則} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield32",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 虛空的第一準則} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield31",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 虛空的第一準則} 主樹\n增加 20% 閃避值\n增加 20% 最大能量護盾\n+5% 冰冷抗性\n+5% 閃電抗性"
+  },
+  {
+   "id": "AscendancyRanger3Small1",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 1 次試煉"
+  },
+  {
+   "id": "AscendancyRanger3Notable4",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "懾人劇毒：中毒上限變兩倍，持續時間少 50%"
+  },
+  {
+   "id": "AscendancyRanger3Small5",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 2 次試煉"
+  },
+  {
+   "id": "AscendancyRanger3Notable5",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "永續實踐：閃避值的 60% 也會減少元素傷害"
+  },
+  {
+   "id": "AscendancyRanger3Small4",
+   "level_interval": [
+    60,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 3 次試煉"
+  },
+  {
+   "id": "AscendancyRanger3Notable2",
+   "level_interval": [
+    60,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "無情追獵：速度不受緩速影響"
+  },
+  {
+   "id": "AscendancyRanger3Small3",
+   "level_interval": [
+    75,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 4 次試煉"
+  },
+  {
+   "id": "AscendancyRanger3Notable1_",
+   "level_interval": [
+    75,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "衝刺突擊：邊走邊用技能時，移動懲罰少 40%"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemPoisonBurstArrow",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "清地圖的主力。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemComorbidity"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFork"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemToxicGrowth",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "打稀有怪和頭目的主力。先射一發毒氣箭矢，再把這個連射進毒霧。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemArakaalisLust"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemLongFuseTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemGasArrow",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "膿包在毒霧裡約 0.3 秒就爆。毒霧 4 秒就消失，插持續地面 II 變 6 秒。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDomainTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSuffuse"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemVineArrow",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "種在稀有怪和頭目旁邊，12 秒。減速 40%；植物中毒後，每秒再打出那份毒 50–67% 的傷害。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "30 精魂。擊殺中毒的怪，會把毒傳給旁邊的怪。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemChaosMastery"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "30 精魂。最多 3 層，每層多 10% 閃避。被擊中就全部用掉。",
+   "support_skills": []
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "30 精魂。6 級就夠，要 35 智慧。4 公尺內的敵人受到的持續傷害變高。",
+   "support_skills": []
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEternalRage",
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "100 精魂、103 力量。兩個武器組都要開。",
+   "support_skills": []
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Doomfletch",
+   "additional_text": "符鍛版本，55 級。額外元素傷害 100%"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "The Lethal Draw",
+   "additional_text": "和契機一起用，60 級"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Plaguefinger",
+   "additional_text": "4 級就能戴。和滅世一起用"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Opportunity",
+   "additional_text": "致命抽取的彈藥，自己不能喝"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "閃避、生命、抗性"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "閃避、生命、精魂 45"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "移動速度 30%、閃避、生命、抗性"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "日耀項鍊：精魂 40 以上、生命、抗性、敏捷"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "攻擊附加物理傷害、生命、抗性"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "攻擊附加物理傷害、生命、抗性、敏捷"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "生命、抗性。要開無盡怒火再找力量"
+  }
+ ]
+}

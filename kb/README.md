@@ -34,7 +34,7 @@
 - [流派總覽](06-builds/README.md)：還沒選流派，或想換流派的人
 - [滅世螺旋弓 潛伏者（你的角色）](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)：已經有滅世和兩把綠獠牙、Lv 80 上下的潛伏者
 - [陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)
-- [毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)
+- [毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)：想從 Lv 1 玩中毒弓，或剛帶遊俠進輿圖的人
 - [酸液調和 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)
 - [召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)：想從 Lv 1 玩召喚，或剛帶女巫進輿圖的人
 - [召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)
@@ -43,7 +43,8 @@
 
 ## 機制與規則
 
-- [核心機制](04-mechanics/core-mechanics-and-crafting.md)：想知道「為什麼打不痛、為什麼會死」的人
+- [核心規則](04-mechanics/core-mechanics-and-crafting.md)：想知道「為什麼打不痛、為什麼會死」的人
+- [流派運作細節](04-mechanics/how-builds-work-1.0.md)：照著攻略玩，但想知道「為什麼要這樣按」的人
 - [機制字典（官方提示字）](04-mechanics/keywords-1.0.md)
 - [技能寶石：在哪切、幾級能用](04-mechanics/gems-skills-1.0.md)
 - [輔助寶石一覽](04-mechanics/gems-supports-1.0.md)
@@ -75,7 +76,7 @@
 - [研究紀錄：滅世螺旋弓 潛伏者](06-builds/research/doomfletch-spiral-volley-sources.md)
 - [研究紀錄：召喚軍團 獄火師](06-builds/research/infernalist-sources.md)
 - [潛伏者陷阱流 (Infiltrator Trap) — 國內外來源研究紀錄](06-builds/research/infiltrator-sources.md)
-- [毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) — 國內外來源研究紀錄](06-builds/research/pathfinder-sources.md)
+- [研究紀錄：毒爆箭 追獵者](06-builds/research/pathfinder-sources.md)
 - [德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) — 國內外來源研究紀錄](06-builds/research/shaman-sources.md)
 - [輿圖天賦研究紀錄](05-endgame/research/atlas-1.0-sources.md)：想查證輿圖頁內容、或下次改版要重做的人
 
