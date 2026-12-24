@@ -1,19 +1,28 @@
-# 傳奇物品對照 Unique Items (821)
+# 傳奇物品對照 Unique Items (900)
 
-> 自動產生 by `npm run sync:db` · 2026-12-12 · 國際服交易站請用英文名稱搜尋，或用 `npm run trade -- <繁中名稱>`
+> 自動產生 by `npm run sync:db` · 2026-12-23 · 國際服交易站請用英文名稱搜尋，或用 `npm run trade -- <繁中名稱>`
 
 | 繁中 | English | 基底 Base |
 | --- | --- | --- |
 | 源於永恆 | Ab Aeterno | Grand Cuisses |
 | 源於永恆 | Ab Aeterno | Runemastered Grand Cuisses |
+| 深淵之喚 | Abyssus | Goliath Greathelm |
 | 艾多尼亞的自負 | Adonia's Ego | Siphoning Wand |
+| 幻芒聖盾 | Aegis Aurora | Deified Crest Shield |
 | 力抗黑暗 | Against the Darkness | Time-Lost Diamond |
+| 艾格納 | Agnar | Vampiric Longsword |
+| 艾格納 | Agnar | Runemastered Vampiric Longsword |
+| 艾格納 | Agnar | Runemastered Vampiric Longsword |
+| 艾格納 | Agnar | Runemastered Vampiric Longsword |
+| 艾格納 | Agnar | Runemastered Vampiric Longsword |
+| 艾寇的答案 | Ako's Answer | Barrier Quarterstaff |
 | 神諭 | Alkem Eira | Blazon Crest Shield |
 | 神諭 | Alkem Eira | Runemastered Blazon Crest Shield |
 | 極地之嗥 | Alpha's Howl | Plumed Cap |
 | 極地之嗥 | Alpha's Howl | Runemastered Plumed Cap |
 | 阿莫爾．曼德拉戈拉 | Amor Mandragora | Changeling Talisman |
 | 阿莫爾．曼德拉戈拉 | Amor Mandragora | Runeforged Changeling Talisman |
+| 先祖鋼弩 | Ancestral Arbalest | Piercing Crossbow |
 | 貪慾之記 | Andvarius | Gold Ring |
 | 艾普霸權 | Apep's Supremacy | Voodoo Focus |
 | 艾普霸權 | Apep's Supremacy | Runemastered Voodoo Focus |
@@ -22,6 +31,7 @@
 | 艾爾卡莉的贈禮 | Arakaali's Gift | Antidote Charm |
 | 阿瓦爾之輪 | Arvil's Wheel | Hardwood Targe |
 | 阿瓦爾之輪 | Arvil's Wheel | Runemastered Hardwood Targe |
+| 灰燼行者 | Ashcaller | Searing Wand |
 | 拂燼 | Ashrend | Pathfinder Coat |
 | 拂燼 | Ashrend | Runemastered Pathfinder Coat |
 | 冰靈之吼 | Asphyxia's Wrath | Broadhead Quiver |
@@ -42,11 +52,16 @@
 | 富貴之運 | Aurseize | Layered Gauntlets |
 | 富貴之運 | Aurseize | Runemastered Layered Gauntlets |
 | 阿基斯的信標 | Beacon of Azis | Solar Amulet |
+| 甲蟲噬咬 | Beetlebite | Threaded Shoes |
+| 甲蟲噬咬 | Beetlebite | Runemastered Threaded Shoes |
 | 甲蟲噬咬 | Beetlebite | Velour Shoes |
 | 甲蟲噬咬 | Beetlebite | Runemastered Velour Shoes |
 | 貝伊拉的悲痛 | Beira's Anguish | Dousing Charm |
 | 獸腹 | Belly of the Beast | Explorer Armour |
 | 獸腹 | Belly of the Beast | Runemastered Explorer Armour |
+| 貝爾蒙德的彈袋 | Belmund's Bandolier | Loaded Belt |
+| 貝爾蒙德之災 | Belmund's Bane | Winged Dagger |
+| 仁 | Benevolence | Commander Sword |
 | 貝雷克的冰與雷之曲 | Berek's Grip | Two-Stone Ring |
 | 貝雷克的冰與雷之曲 | Berek's Grip | Two-Stone Ring |
 | 貝雷克的冰與雷之曲 | Berek's Grip | Two-Stone Ring |
@@ -81,11 +96,12 @@
 | 藍焰護腕 | Blueflame Bracers | Goldcast Cuffs |
 | 藍焰護腕 | Blueflame Bracers | Runemastered Goldcast Cuffs |
 | 藍舌 | Bluetongue | Shortsword |
+| 骨融 | Bonemeld | Gold Amulet |
 | 烏勒爾之骨 | Bones of Ullr | Lattice Sandals |
 | 烏勒爾之骨 | Bones of Ullr | Runemastered Lattice Sandals |
 | 腦亂者 | Brain Rattler | Studded Greatclub |
-| 腦亂者 | Brain Rattler | Runeforged Studded Greatclub |
 | 腦亂者 | Brain Rattler | Runemastered Studded Greatclub |
+| 腦亂者 | Brain Rattler | Runeforged Studded Greatclub |
 | 刺棘寶甲 | Bramblejack | Rusted Cuirass |
 | 刺棘寶甲 | Bramblejack | Runemastered Rusted Cuirass |
 | 山地之息 | Breath of the Mountains | Sapphire Charm |
@@ -107,6 +123,7 @@
 | 突襲 | Bushwhack | Lizardscale Boots |
 | 突襲 | Bushwhack | Runemastered Lizardscale Boots |
 | 卡迪羅的詭計 | Cadiro's Gambit | Primed Quiver |
+| 囚籠猛獸 | Caged Mammoth | Titan Mitts |
 | 凱爾捷拉之弧 | Calgyra's Arc | Ornate Buckler |
 | 凱爾捷拉之弧 | Calgyra's Arc | Ornate Buckler |
 | 凱爾捷拉之弧 | Calgyra's Arc | Runemastered Ornate Buckler |
@@ -147,6 +164,7 @@
 | 緋紅訂製服 | Couture of Crimson | Runemastered Gilded Vestments |
 | 懦夫的遺產 | Coward's Legacy | Mail Belt |
 | 裂紋怪客 | Cracklecreep | Ruby Ring |
+| 鮮血搖籃 | Cradle of Blood | Anemic Flask |
 | 阿杜拉之冠 | Crest of Ardura | Jingling Crest Shield |
 | 阿杜拉之冠 | Crest of Ardura | Runemastered Jingling Crest Shield |
 | 邪眼之冠 | Crown of Eyes | Vermeil Circlet |
@@ -161,11 +179,13 @@
 | 咒刻者 | Cursecarver | Acrid Wand |
 | 德瓦塔之風 | Daevata's Wind | War Spear |
 | 德瓦塔之風 | Daevata's Wind | Runeforged War Spear |
+| 德瑞索的衛衣 | Daresso's Defiance | Gladiator Armour |
 | 夜惡降臨 | Darkness Enthroned | Fine Belt |
 | 暗雷 | Darkray Vectors | Braced Sabatons |
 | 暗雷 | Darkray Vectors | Runemastered Braced Sabatons |
 | 死亡之聲 | Death Articulated | Ornate Gauntlets |
 | 亡者呼喚 | Death Rush | Emerald Ring |
+| 死神之手 | Death's Hand | Clasped Sceptre |
 | 冥使之琴 | Death's Harp | Dualstring Bow |
 | 冥使之琴 | Death's Harp | Runeforged Dualstring Bow |
 | 致命一擊 | Deathblow | Doubled Gauntlets |
@@ -201,7 +221,9 @@
 | 雙重視界 | Double Vision | Runeforged Dyad Crossbow |
 | 驚懼之拳 | Dreadfist | Bolstered Mitts |
 | 驚懼之拳 | Dreadfist | Runemastered Bolstered Mitts |
+| 懼吼 | Dreadroar | Bloodstone Amulet |
 | 夢語之痕 | Dream Fragments | Sapphire Ring |
+| 幻夢者之賜福 | Dreamer's Benediction | Spiral Wraps |
 | 穿心 | Drillneck | Penetrating Quiver |
 | 二元性 | Duality | Warding Quarterstaff |
 | 二元性 | Duality | Runemastered Warding Quarterstaff |
@@ -210,15 +232,18 @@
 | 唐克哈特 | Dunkelhalt | Leather Buckler |
 | 唐克哈特 | Dunkelhalt | Runemastered Leather Buckler |
 | 暗暮守夜 | Dusk Vigil | Ashen Staff |
+| 日落破滅 | Duskblight | Bold Sabatons |
 | 塵土之花 | Dustbloom | Studded Vest |
 | 塵土之花 | Dustbloom | Runemastered Studded Vest |
 | 地縛者 | Earthbound | Voltaic Staff |
+| 匯流之刃 | Edge of Confluence | Arced Blade |
 | 埃狄恩的曲牙 | Edyrn's Tusks | Iron Cuirass |
 | 埃狄恩的曲牙 | Edyrn's Tusks | Runemastered Iron Cuirass |
 | 殘酷塑像 | Effigy of Cruelty | Antler Focus |
 | 殘酷塑像 | Effigy of Cruelty | Runemastered Antler Focus |
 | 愛勒弗 | Elevore | Hunter Hood |
 | 愛勒弗 | Elevore | Runemastered Hunter Hood |
+| 至福樂土 | Elysium | Sickle Sword |
 | 帝國之掌 | Empire's Grasp | Titan Mitts |
 | 帝國之掌 | Empire's Grasp | Runemastered Titan Mitts |
 | 艾尼尊的衝鋒 | Enezun's Charge | Volatile Wand |
@@ -226,6 +251,7 @@
 | 晨曦之擁 | Enfolding Dawn | Runemastered Pilgrim Vestments |
 | 埃里安的鵝卵石 | Erian's Cobble | Guarded Helm |
 | 埃里安的鵝卵石 | Erian's Cobble | Runemastered Guarded Helm |
+| 厄維格之杖 | Ervig's Cane | Druidic Staff |
 | 精華收割器 | Essentia Sanguis | Furtive Wraps |
 | 精華收割器 | Essentia Sanguis | Runemastered Furtive Wraps |
 | 暮色瓣落 | Eventide Petals | Veridical Chain |
@@ -246,6 +272,8 @@
 | 費爾的詛咒 | Fairgraves' Curse | Artillery Bow |
 | 羽毛堡壘 | Feathered Fortress | Crescent Targe |
 | 羽毛堡壘 | Feathered Fortress | Runemastered Crescent Targe |
+| 邪掠 | Fellflight | Stellar Amulet |
+| 費德里歐 | Fidelio | Shaded Mask |
 | 火焰之花 | Fireflower | Solar Amulet |
 | 伊克斯的依戀 | Fixation of Yix | Stellar Amulet |
 | 血肉坩堝 | Flesh Crucible | Diamond |
@@ -284,10 +312,12 @@
 | 巨光譜 | Grand Spectrum | Ruby |
 | 巨光譜 | Grand Spectrum | Emerald |
 | 巨光譜 | Grand Spectrum | Sapphire |
+| 不死之握 | Grasp of Undeath | Galvanic Wand |
 | 幽墓束縛 | Gravebind | Rope Cuffs |
 | 幽墓束縛 | Gravebind | Runemastered Rope Cuffs |
 | 貪婪之擁 | Greed's Embrace | Vaal Cuirass |
 | 貪婪之擁 | Greed's Embrace | Runemastered Vaal Cuirass |
+| 綠獠牙 | Greentusk | Sanctuary Sword |
 | 灰製 | Greymake | Brimmed Helm |
 | 灰製 | Greymake | Runemastered Brimmed Helm |
 | 骷髏馬克的掌握 | Grip of Kulemak | Abyssal Signet |
@@ -309,6 +339,7 @@
 | 引導之掌：靈 | Guiding Palm of the Mind | Shrine Sceptre |
 | 引導之掌：靈 | Guiding Palm of the Mind | Shrine Sceptre |
 | 引導之掌：靈 | Guiding Palm of the Mind | Shrine Sceptre |
+| 潸黯之手 | Hand of Weeping Black | Rattling Sceptre |
 | 智行之手 | Hand of Wisdom and Action | Spiral Wraps |
 | 智行之手 | Hand of Wisdom and Action | Runemastered Spiral Wraps |
 | 智行之手 | Hand of Wisdom and Action | Furtive Wraps |
@@ -320,14 +351,17 @@
 | 寒焰 | Heatshiver | Velvet Cap |
 | 寒焰 | Heatshiver | Runemastered Velvet Cap |
 | 英雄悲劇 | Heroic Tragedy | Timeless Jewel |
+| 長卷 | Hiltless | Arced Blade |
+| 長卷 | Hiltless | Runeforged Arced Blade |
 | 悉妮蔻拉之眼 | Hinekora's Sight | Stellar Amulet |
+| 悉妮蔻拉之志 | Hinekora's Will | Stellar Amulet |
 | 獵豬 | Hoghunt | Felled Greatclub |
 | 獵豬 | Hoghunt | Runeforged Felled Greatclub |
 | 獵豬 | Hoghunt | Runemastered Felled Greatclub |
 | 驚懼飛掠 | Horror's Flight | Engraved Bracers |
 | 雷姆諾的奪命樂具 | Hrimnor's Hymn | Oak Greathammer |
-| 雷姆諾的奪命樂具 | Hrimnor's Hymn | Runeforged Oak Greathammer |
 | 雷姆諾的奪命樂具 | Hrimnor's Hymn | Runemastered Oak Greathammer |
+| 雷姆諾的奪命樂具 | Hrimnor's Hymn | Runeforged Oak Greathammer |
 | 西里的戰衣 | Hyrri's Ire | Adorned Coat |
 | 西里的戰衣 | Hyrri's Ire | Runemastered Adorned Coat |
 | 希塞格之爪 | Hysseg's Claw | Familial Talisman |
@@ -353,8 +387,8 @@
 | 未完成 | INCOMPLETE | Simple Dagger |
 | 未完成 | INCOMPLETE | Broadsword |
 | 未完成 | INCOMPLETE | Bastard Sword |
-| 未完成 | INCOMPLETE | Splintered Flail |
 | 未完成 | INCOMPLETE | Bearded Axe |
+| 未完成 | INCOMPLETE | Splintered Flail |
 | 未完成 | INCOMPLETE | Arched Greataxe |
 | 未完成 | INCOMPLETE | Moon Dagger |
 | 未完成 | INCOMPLETE | Holy Flail |
@@ -377,6 +411,8 @@
 | 印斯茅斯 | Innsmouth | Runemastered Shabby Hood |
 | 鐵縛者 | Ironbound | Warden Bow |
 | 鐵縛者 | Ironbound | Runeforged Warden Bow |
+| 鐵握 | Irongrasp | Knight Armour |
+| 鐵握 | Irongrasp | Runemastered Knight Armour |
 | 鐵握 | Irongrasp | Vagabond Armour |
 | 鐵握 | Irongrasp | Runemastered Vagabond Armour |
 | 鐵騎 | Ironride | Visored Helm |
@@ -388,11 +424,14 @@
 | 冰霜之鏡 | Kaltenhalt | Runemastered Ridged Buckler |
 | 岡姆的壯志 | Kaom's Heart | Conqueror Plate |
 | 岡姆的壯志 | Kaom's Heart | Runeforged Conqueror Plate |
+| 岡姆的穩重之靴 | Kaom's Roots | Monument Greaves |
 | 船拖刑 | Keelhaul | Linen Belt |
 | 弧之守護者 | Keeper of the Arc | Spiritbone Crown |
 | 弧之守護者 | Keeper of the Arc | Runemastered Spiritbone Crown |
 | 弧之守護者 | Keeper of the Arc | Runemastered Spiritbone Crown |
 | 弧之守護者 | Keeper of the Arc | Runemastered Spiritbone Crown |
+| 掃興之人 | Killjoy | Buckled Wraps |
+| 掃興之人 | Killjoy | Runemastered Buckled Wraps |
 | 掃興之人 | Killjoy | Linen Wraps |
 | 掃興之人 | Killjoy | Runemastered Linen Wraps |
 | 奇多可之流 | Kitoko's Current | Jewelled Gloves |
@@ -421,6 +460,7 @@
 | 狼蛛 | Lycosidae | Runemastered Rampart Tower Shield |
 | 魔血 | Mageblood | Utility Belt |
 | 瑪哈薩多的陰謀 | Mahuxotl's Machination | Omen Crest Shield |
+| 誠 | Makoto | Cursed Blade |
 | 馬雷葛蘿的血染手套 | Maligaro's Virtuosity | Fine Bracers |
 | 馬雷葛蘿的血染手套 | Maligaro's Virtuosity | Runemastered Fine Bracers |
 | 爾奇的巨靈之錘 | Marohi Erqi | Totemic Greatclub |
@@ -435,6 +475,7 @@
 | 梅吉諾德的力量泉源 | Meginord's Girdle | Rawhide Belt |
 | 融解漩渦 | Melting Maelstrom | Ultimate Mana Flask |
 | 服役功績 | Merit of Service | Pelage Targe |
+| 午夜護鏈 | Midnight Braid | Linen Belt |
 | 午夜護鏈 | Midnight Braid | Rawhide Belt |
 | 議會之心 | Mind of the Council | Death Mask |
 | 議會之心 | Mind of the Council | Runemastered Death Mask |
@@ -462,8 +503,10 @@
 | 拿瑪乎之選 | Ngamahu's Chosen | Ruby Charm |
 | 夜墜 | Nightfall | Glacial Fortress |
 | 夜墜 | Nightfall | Runemastered Glacial Fortress |
+| 夜嚎 | Nighthowl | Lunar Amulet |
 | 夜鱗 | Nightscale | Pauascale Gloves |
 | 夜鱗 | Nightscale | Runemastered Pauascale Gloves |
+| 夜行者 | Nightwalker | Frayed Shoes |
 | 夜曲 | Nocturne | Wooden Buckler |
 | 夜曲 | Nocturne | Runemastered Wooden Buckler |
 | 北方之爪 | Northpaw | Suede Bracers |
@@ -482,14 +525,17 @@
 | 歐洛瓦沙拉 | Olrovasara | Runemastered Torment Club |
 | 契機 | Opportunity | Ultimate Life Flask |
 | 原罪 | Original Sin | Amethyst Ring |
+| 歐羅的貢品 | Oro's Sacrifice | Twilight Longsword |
 | 畫家的侍從 | Painter's Servant | Torn Gloves |
 | 畫家的侍從 | Painter's Servant | Runemastered Torn Gloves |
+| 蒼白君主的號令 | Pale Sovereign's Demand | Diamond |
 | 幻夢者之掌 | Palm of the Dreamer | Shrine Sceptre |
 | 幻夢者之掌 | Palm of the Dreamer | Shrine Sceptre |
 | 幻夢者之掌 | Palm of the Dreamer | Shrine Sceptre |
 | 幻夢者之掌 | Palm of the Dreamer | Shrine Sceptre |
 | 草民之擁 | Pariah's Embrace | Cloaked Mail |
 | 草民之擁 | Pariah's Embrace | Runemastered Cloaked Mail |
+| 贖罪 | Penance | Conscripted Instrument |
 | 普蘭德斯之印 | Perandus Seal | Gold Ring |
 | 背信忘義 | Perfidy | Knight Armour |
 | 背信忘義 | Perfidy | Runemastered Knight Armour |
@@ -502,6 +548,7 @@
 | 極圈 | Polcirkeln | Sapphire Ring |
 | 動力圖樣 | Powertread | Hunting Shoes |
 | 動力圖樣 | Powertread | Runemastered Hunting Shoes |
+| 務實主義 | Pragmatism | Maji Platemail |
 | 務實主義 | Pragmatism | Runemastered Explorer Armour |
 | 務實主義 | Pragmatism | Explorer Armour |
 | 祈雨禱言 | Prayers for Rain | Keth Raiment |
@@ -522,8 +569,8 @@
 | 聖光哀痛 | Radiant Grief | Lace Hood |
 | 聖光哀痛 | Radiant Grief | Runemastered Lace Hood |
 | 壁壘猛禽 | Rampart Raptor | Tense Crossbow |
-| 壁壘猛禽 | Rampart Raptor | Runemastered Tense Crossbow |
 | 壁壘猛禽 | Rampart Raptor | Runeforged Tense Crossbow |
+| 壁壘猛禽 | Rampart Raptor | Runemastered Tense Crossbow |
 | 獻祭之心 | Rathpith Globe | Sacred Focus |
 | 獻祭之心 | Rathpith Globe | Runemastered Plumed Focus |
 | 寒鋒之衛 | Rearguard | Blunt Quiver |
@@ -533,7 +580,9 @@
 | 救贖 | Redemption | Trarthan Cannon |
 | 紅焰導體 | Redflare Conduit | Anchorite Garb |
 | 紅焰導體 | Redflare Conduit | Runemastered Anchorite Garb |
+| 君主之韁 | Reins of the Lord | Scarlet Pendant |
 | 崇敬樹脂 | Revered Resin | Amber Amulet |
+| 碎浪 | Riptide | Seaglass Spear |
 | 烈炎之翼 | Rise of the Phoenix | Omen Crest Shield |
 | 烈炎之翼 | Rise of the Phoenix | Runemastered Omen Crest Shield |
 | 儀式通道 | Rite of Passage | Golden Charm |
@@ -545,6 +594,7 @@
 | 符文探求者之喚 | Runeseeker's Call | Runemastered Runic Fork |
 | 符文探求者之喚 | Runeseeker's Call | Runic Fork |
 | 瑞斯拉薩之纏 | Ryslatha's Coil | Ornate Belt |
+| 漆黑之刃 | Sable Edge | Covetous Blade |
 | 神聖烈焰 | Sacred Flame | Shrine Sceptre |
 | 神聖烈焰 | Sacred Flame | Shrine Sceptre |
 | 神聖烈焰 | Sacred Flame | Shrine Sceptre |
@@ -564,6 +614,7 @@
 | 嗜血英雄 | Sanguis Heroum | Staunching Charm |
 | 禁語 | Scold's Bridle | Jade Tiara |
 | 禁語 | Scold's Bridle | Runemastered Jade Tiara |
+| 捕嘯者 | Screamcatcher | Roaring Staff |
 | 雕刻苦難 | Sculpted Suffering | Warpick |
 | 雕刻苦難 | Sculpted Suffering | Runeforged Warpick |
 | 狩獵季節 | Season of the Hunt | Overseer Tablet |
@@ -579,13 +630,19 @@
 | 毒蛇之卵 | Serpent's Egg | Gold Amulet |
 | 巨蛇教誨 | Serpent's Lesson | Tonal Focus |
 | 巨蛇教誨 | Serpent's Lesson | Runemastered Tonal Focus |
+| 瑟絲可的湯匙 | Seske's Spoon | Crone Knife |
+| 盟誓之跡 | Seven-League Step | Featherweight Boots |
 | 悲運之縛 | Shackles of the Wretched | Aged Cuffs |
 | 悲運之縛 | Shackles of the Wretched | Runemastered Aged Cuffs |
 | 香克戈涅 | Shankgonne | Covered Sabatons |
 | 香克戈涅 | Shankgonne | Runemastered Covered Sabatons |
+| 破碎之月 | Shattered Moon | Frigid Wand |
 | 薛朗的背包 | Shavronne's Satchel | Fine Belt |
+| 寒光劍 | Shiversting | Bastard Sword |
+| 寒光劍 | Shiversting | Runeforged Bastard Sword |
 | 沙阿巴 | Shyaba | Temple Maul |
 | 沙阿巴 | Shyaba | Runeforged Temple Maul |
+| 突圍 | Siegebreaker | Ornate Belt |
 | 錫耶拉的遺產 | Sierran Inheritance | Marabout Garb |
 | 錫耶拉的遺產 | Sierran Inheritance | Runemastered Marabout Garb |
 | 敬重絲綢 | Silks of Veneration | Arcane Raiment |
@@ -604,11 +661,15 @@
 | 蝮吻 | Snakebite | Spined Bracers |
 | 蝮吻 | Snakebite | Runemastered Spined Bracers |
 | 蛇巢 | Snakepit | Pearl Ring |
+| 索拉萊的輝耀 | Solerai's Radiance | Plate Belt |
 | 唯我論 | Solus Ipse | Grand Visage |
 | 唯我論 | Solus Ipse | Runemastered Grand Visage |
+| 哀傷幽影 | Sorrowshroud | Ascetic Garb |
+| 哀傷幽影 | Sorrowshroud | Ascetic Garb |
 | 祖靈之約 | Soul Mantle | Sacrificial Mantle |
 | 祖靈之約 | Soul Mantle | Runemastered Sacrificial Mantle |
 | 靈魂束縛 | Soul Tether | Long Belt |
+| 脊雹 | Spinehail | Penetrating Quiver |
 | 怒火之塔 | Spire of Ire | Helix Spear |
 | 決恨花簇 | Spiteful Floret | Nettle Talisman |
 | 決恨花簇 | Spiteful Floret | Runeforged Nettle Talisman |
@@ -618,6 +679,7 @@
 | 裂心 | Splinterheart | Recurve Bow |
 | 裂心 | Splinterheart | Runeforged Recurve Bow |
 | 人格分裂 | Split Personality | Ruby |
+| 堅毅頌歌 | Stalwart Ode | Laminate Buckler |
 | 斯塔空加之首 | Starkonja's Head | Leatherbound Hood |
 | 斯塔空加之首 | Starkonja's Head | Runemastered Leatherbound Hood |
 | 拉茲瓦的靈石 | Stone of Lazhwar | Lapis Amulet |
@@ -661,6 +723,7 @@
 | 領袖的重擔 | The Burden of Leadership | Tapestry Relic |
 | 暗影重擔 | The Burden of Shadows | Chiming Staff |
 | 掘地者 | The Burrower | Topaz Ring |
+| 眾星援護 | The Celestial Brace | Destroyer Mitts |
 | 流轉的季節 | The Changing Seasons | Seal Relic |
 | 災難臨頭 | The Coming Calamity | Heroic Armour |
 | 災難臨頭 | The Coming Calamity | Runemastered Heroic Armour |
@@ -679,13 +742,16 @@
 | 永恆凝視 | The Everlasting Gaze | Azure Amulet |
 | 斧頭之隕 | The Fall of the Axe | Silver Charm |
 | 殞落之形 | The Fallen Formation | Lamellar Mail |
+| 希望之火 | The Flame of Hope | Tribal Bow |
 | 血肉傀儡 | The Flesh Poppet | Vicious Talisman |
 | 血肉傀儡 | The Flesh Poppet | Runeforged Vicious Talisman |
 | 憤恨飾帶 | The Gnashing Sash | Wide Belt |
 | 偉大計劃 | The Grand Project | Irradiated Tablet |
+| 受祈聖君 | The Hallowed Monarch | Lavish Crown |
 | 信仰之錘 | The Hammer of Faith | Giant Maul |
 | 聖潔面具 | The Hollow Mask | Hewn Mask |
 | 聖潔面具 | The Hollow Mask | Runemastered Hewn Mask |
+| 光榮死者 | The Honoured Dead | Closed Helm |
 | 無畏戰士 | The Immortan | Raider Plate |
 | 無盡之距 | The Infinite Pursuit | Bronze Greaves |
 | 無盡之距 | The Infinite Pursuit | Runemastered Bronze Greaves |
@@ -694,6 +760,7 @@
 | 終焉烈焰 | The Last Flame | Incense Relic |
 | 臨終悲歌 | The Last Lament | Desolate Crossbow |
 | 致命抽取 | The Lethal Draw | Sacral Quiver |
+| 利維坦 | The Leviathan | Chieftain Cuirass |
 | 主宰之觸 | The Master's Reach | Tethering Bands |
 | 多變之星 | The Mutable Star | Cleric Vestments |
 | 多變之星 | The Mutable Star | Runemastered Cleric Vestments |
@@ -706,6 +773,7 @@
 | 疫鼠囚籠 | The Rat Cage | Runemastered Scout's Vest |
 | 渡鴉集束 | The Raven's Flock | Perching Staff |
 | 被銘記的故事 | The Remembered Tales | Coffer Relic |
+| 時間之砂 | The Sands of Time | Chronal Sceptre |
 | 熾炎之使 | The Searing Touch | Pyrophyte Staff |
 | 哨兵 | The Sentry | Gothic Quarterstaff |
 | 哨兵 | The Sentry | Runeforged Gothic Quarterstaff |
@@ -718,6 +786,7 @@
 | 降伏 | The Surrender | Runemastered Vaal Tower Shield |
 | 降伏 | The Surrender | Stone Tower Shield |
 | 元素之章 | The Taming | Prismatic Ring |
+| 奇術凝矢 | The Thaumic Draw | Volant Quiver |
 | 三龍戰紀 | The Three Dragons | Solid Mask |
 | 三龍戰紀 | The Three Dragons | Runemastered Solid Mask |
 | 未誕生的巫妖 | The Unborn Lich | Ravenous Staff |
@@ -730,6 +799,8 @@
 | 惡劣騎士 | The Vile Knight | Shielded Helm |
 | 惡劣騎士 | The Vile Knight | Runemastered Shielded Helm |
 | 哀嚎之牆 | The Wailing Wall | Effigial Tower Shield |
+| 漂泊旅者 | The Wanderer | Leather Vest |
+| 黑暗中的看守者 | The Watcher in the Dark | Rotwood Oar |
 | 冰點低語 | The Whispering Ice | Permafrost Staff |
 | 邪惡羽毛 | The Wicked Quill | Withered Wand |
 | 竊罪 | Thief's Torment | Emerald Ring |
@@ -741,10 +812,12 @@
 | 轟天雷 | Thunderfist | Runemastered Utility Wraps |
 | 雷霆步伐 | Thunderstep | Studded Boots |
 | 雷霆步伐 | Thunderstep | Studded Boots |
+| 雷霆步伐 | Thunderstep | Runemastered Studded Boots |
 | 破浪者 | Tidebreaker | Pointed Maul |
 | 破浪者 | Tidebreaker | Runeforged Pointed Maul |
 | 泰坦腐化重騎兵 | Titanrot Cataphract | Maraketh Cuirass |
 | 泰坦腐化重騎兵 | Titanrot Cataphract | Runemastered Maraketh Cuirass |
+| 火柳之步 | Torchoak Step | Reefsteel Greaves |
 | 踐踏之鞋 | Trampletoe | Trimmed Greaves |
 | 踐踏之鞋 | Trampletoe | Runemastered Trimmed Greaves |
 | 樹木之指 | Treefingers | Riveted Mitts |
@@ -762,6 +835,7 @@
 | 暴政之握 | Tyranny's Grip | Runemastered Ironhead Spear |
 | 暴政之握 | Tyranny's Grip | Runeforged Ironhead Spear |
 | 烏特雷的聖杯 | Uhtred's Chalice | Transcendent Mana Flask |
+| 不朽繫命 | Umbilicus Immortalis | Rawhide Belt |
 | 不朽繫命 | Umbilicus Immortalis | Linen Belt |
 | 不朽恨意 | Undying Hate | Timeless Jewel |
 | 始料未及的後果 | Unforeseen Consequences | Abyss Tablet |
@@ -777,6 +851,8 @@
 | 幽暗殘餘 | Vestige of Darkness | Tenebrous Crown |
 | 幽暗殘餘 | Vestige of Darkness | Runemastered Tenebrous Crown |
 | 警戒之視 | Vigilant View | Emerald Ring |
+| 穢惡聖餐 | Vile Communion | Lapis Amulet |
+| 毒蛇之誓 | Viper's Pledge | Bloodletting Dagger |
 | 兀鳴 | Vis Mortis | Scholar's Raiment |
 | 兀鳴 | Vis Mortis | Runemastered Scholar's Raiment |
 | 艾雅面紗 | Visage of Ayah | Beaded Circlet |
@@ -807,6 +883,7 @@
 | 鰥寡之托 | Widowhail | Runeforged Crude Bow |
 | 通往天堂之窗 | Window to Paradise | Barricade Tower Shield |
 | 通往天堂之窗 | Window to Paradise | Runemastered Barricade Tower Shield |
+| 裂風 | Windripper | Greatbow |
 | 惡風足跡 | Windscream | Feathered Sandals |
 | 惡風足跡 | Windscream | Runemastered Feathered Sandals |
 | 凱林之翼 | Wings of Caelyn | Rusted Greathelm |
@@ -823,5 +900,7 @@
 | 伊瑞的栽培 | Yriel's Fostering | Strider Vest |
 | 伊瑞的栽培 | Yriel's Fostering | Runemastered Strider Vest |
 | 澤佛伊的創世紀 | Zerphi's Genesis | Heavy Belt |
+| 澤佛伊披肩 | Zerphi's Serape | Reckoner Jacket |
+| 澤佛伊披肩 | Zerphi's Serape | Runemastered Torment Jacket |
 | 澤佛伊披肩 | Zerphi's Serape | Scalper's Jacket |
 | 澤佛伊披肩 | Zerphi's Serape | Runemastered Scalper's Jacket |

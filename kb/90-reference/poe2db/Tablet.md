@@ -1,4 +1,4 @@
-# Tablet / Tablet
+# 碑牌 / Tablet
 
 > 來源 https://poe2db.tw/tw/Tablet · 擷取 2026-12-23T20:11:07.269Z
 

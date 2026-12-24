@@ -3,7 +3,7 @@
 - 起始屬性: 力量 Str 7 / 敏捷 Dex 11 / 智慧 Int 11
 - PoE2DB: https://poe2db.tw/tw/Shadow
 
-> 自動產生 · 2026-12-12 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
+> 自動產生 · 2026-12-23 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
 
 ## 刺客 (Assassin)
 
@@ -23,13 +23,13 @@
 - 繁中詳細: [poe2db 參考](../90-reference/poe2db/Infiltrator.md) · https://poe2db.tw/tw/Infiltrator
 
 - **Perfect Crime**: 20% of Damage from Hits is taken from your nearest Shade's Life before you · Grants Skill: <underline>{Scapegoat}
-- **Target: Cadigan's Forge**: You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging: · • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour · • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour · • Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation
+- **Target: Cadigan's Forge**: You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging: · • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour · • +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour · • Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation
 - **Stolen Sight**: Enemies Blinded by you have 30% reduced Critical Hit Chance · You have Stolen Sight while a Blinded enemy is in your Presence
 - **Target: Maligaro's Workshop**: You discovered Maligaro's Workshop and stole the Black Venom, granting: · • Impales inflicted are Spectral · • Chaos area damage dealt when Extracting Impales inflicts Neurotoxin
 - **Target: The Lord's Labyrinth**: You secretly entered the Lord's Labyrinth, taking its defences for your own: · • Trigger Dart Traps when one of your Hazards detonate · Grants Skill: <underline>{Dart Traps}
 - **The Grand Heist**: 
 - **Leave No Trace**: Non-Persistent Area Fire Skills are Detonators · Skills detonated by Detonators deal 20% more Damage
-- **Expert Planning**: Non-Instant Skills with Cooldowns have +1 Cooldown Use · 30% increased Cooldown Recovery Rate
+- **Expert Planning**: Non-Instant Skills with Cooldowns have +1 Cooldown use · 30% increased Cooldown Recovery Rate
 
 ## 我的筆記 My Notes
 

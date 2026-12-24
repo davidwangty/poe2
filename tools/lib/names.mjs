@@ -33,6 +33,9 @@ export function loadNames(root) {
   }
   // currency names from the price snapshot and alloys (both official item names)
   const eco = path.join(root, 'data/economy'); for (const d of fs.existsSync(eco) ? fs.readdirSync(eco) : []) { const p = `data/economy/${d}/latest.json`; if (fs.existsSync(path.join(root, p))) for (const l of Object.values(read(p).types || {})) for (const x of l) if (x.zh) add(x.en || x.name, x.zh, 'item', dbSlug(x.en || x.name)); }
+  // runes, soul cores and idols (crafting.json) and names checked by hand (effects-zh.json)
+  if (fs.existsSync(path.join(root, 'data/dict/crafting.json'))) for (const x of read('data/dict/crafting.json').augments || []) add(x.en, x.zh, 'item', dbSlug(x.en));
+  if (fs.existsSync(path.join(root, 'data/dict/effects-zh.json'))) for (const [en, zh] of Object.entries(read('data/dict/effects-zh.json').names || {})) add(en, zh, 'item', dbSlug(en));
   const terms = path.join(root, 'data/dict/terms.json'); if (fs.existsSync(terms)) for (const t of read('data/dict/terms.json')) add(t.en, t.zh, t.type || 'term', t.slug);
   const dir = path.join(root, 'kb/90-reference/poe2db');
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
@@ -55,7 +58,7 @@ function matchZh(entry, before) { let best = ''; for (const z of entry.zh) if (b
 /** Wrap 「繁中 (English)」 pairs in already escaped text. */
 export function markNames(text, names) {
   return text.replace(PAIR, (all, zhRaw, enRaw) => {
-    const en = enRaw.replace(/&#39;/g, "'").replace(/&amp;/g, '&'); const e = names.get(norm(en)); const enHtml = `<span class="en">${enRaw}</span>`;
+    const en = enRaw.replace(/&#39;/g, "'").replace(/&amp;/g, '&'); const e = names.get(norm(en)); const enHtml = `<span class="en"> ${enRaw}</span>`; // the space is inside, so it disappears at a line break and in 只看中文 mode
     if (!e) return /^[A-Z]{1,4}$/.test(en) ? all : `${zhRaw}${/^(Act|Lv|Tier|T\d)/.test(en) ? ` (${enRaw})` : enHtml}`;
     const zhText = zhRaw.replace(/\s+$/, ''); const zh = matchZh(e, zhText) || zhText.split(/[\s・．·：]+/).pop(); const head = zhText.slice(0, zhText.length - zh.length);
     const t = e.type === 'lineage' ? 'support' : e.type;

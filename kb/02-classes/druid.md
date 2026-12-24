@@ -3,7 +3,7 @@
 - 起始屬性: 力量 Str 11 / 敏捷 Dex 7 / 智慧 Int 11
 - PoE2DB: https://poe2db.tw/tw/Druid
 
-> 自動產生 · 2026-12-12 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
+> 自動產生 · 2026-12-23 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
 
 ## 天啟先知 (Oracle)
 
@@ -12,7 +12,7 @@
 - **Converging Paths**: Grants Skill: <underline>{Moment of Vulnerability}
 - **The Unseen Path**: Walk the Paths Not Taken
 - **Harmony Within**: Hit damage is taken from Mana before Life if your current Mana is higher than your current Life · 15% less maximum Life · 15% less maximum Mana
-- **Entwined Realities**: Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree
+- **Entwined Realities**: Non-Keystone Passive Skills in Very Large Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree
 - **The Lesser Harm**: Enemy Critical Hit Chance against you is Unlucky · Damage of Enemies Hitting you is Unlucky
 - **Fateful Vision**: Grants Skill: <underline>{Align Fate}
 - **Unnamed Heartwood**: +1 to maximum number of Summoned Totems · Totems die 6 seconds after their Life is reduced to 0 · 50% increased Cost Efficiency of Skills used by Totems

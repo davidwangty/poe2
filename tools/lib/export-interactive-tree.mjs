@@ -6,6 +6,7 @@ import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
 import { BUILDS } from './build-specs.mjs';
 import { isUnallocatableMastery, routeTargets } from './tree-route.mjs';
+import { statsZh } from './stat-zh.mjs';
 
 const onlySlug = process.argv[2];
 
@@ -14,6 +15,7 @@ const notables = readJson(path.join(DATA, 'tree', 'notables.json'));
 const keystones = fs.existsSync(path.join(DATA, 'tree', 'keystones.json')) ? readJson(path.join(DATA, 'tree', 'keystones.json')) : [];
 const arcs = fs.existsSync(path.join(DATA, 'tree', 'arcs.json')) ? readJson(path.join(DATA, 'tree', 'arcs.json')) : {};
 const classOverrides = fs.existsSync(path.join(DATA, 'tree', 'class-overrides.json')) ? readJson(path.join(DATA, 'tree', 'class-overrides.json')) : {};
+const smallStats = fs.existsSync(path.join(DATA, 'tree', 'small-stats.json')) ? readJson(path.join(DATA, 'tree', 'small-stats.json')) : {};
 const rawStatMap = new Map([...notables, ...keystones].map((x) => [x.name.toLowerCase(), x.stats || []]));
 const tradeStats = fs.existsSync(path.join(DATA, 'dict', 'trade-stats.json')) ? readJson(path.join(DATA, 'dict', 'trade-stats.json')) : [];
 const allocZhName = new Map();
@@ -104,7 +106,7 @@ function translateSmall(name) {
   let zh = name;
   for (const [re, rep] of pairs) zh = zh.replace(re, rep);
   zh = zh.replace(/\s+/g, '').trim();
-  if (/[A-Za-z]{4,}/.test(zh)) return { zhName: '過路強化點', zhStats: [`強化：${zh}`] };
+  if (/[A-Za-z]{2,}/.test(zh)) return { zhName: '小點', zhStats: [name] }; // no official Chinese name in our data: show the effect only
   return { zhName: zh, zhStats: [`過路小點：${zh}`] };
 }
 
@@ -173,7 +175,8 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
         const key = effName.toLowerCase();
         const isNot = ov ? ov.isNotable : n.k > 0;
         const zhN = allocZhName.get(key) || (!isNot ? translateSmall(effName).zhName : effName || '天賦節點');
-        const st = ov?.stats?.length ? ov.stats : (n.k > 0 ? (rawStatMap.get(key) || []) : translateSmall(effName).zhStats);
+        const own = ov?.stats?.length ? ov.stats : n.k > 0 ? rawStatMap.get(key) : smallStats[id];
+        const st = own?.length && !/any attribute/i.test(own[0]) ? statsZh(own) : (n.k > 0 ? [] : translateSmall(effName).zhStats);
         bgNodes.push({ id, x: Math.round(n.x), y: Math.round(n.y), k: isNot ? 1 : n.k, n: zhN, s: st });
       }
     }
@@ -197,11 +200,12 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
       return { id: a.id, x: Math.round(n.x), y: Math.round(n.y), k: 3, n: cfg.startZh, s: SMALL_MAP[n.n?.toUpperCase()]?.zhStats || ['職業起始節點'], st: 0, act: 1, step: 0, ord: 0 };
     }
     const ov = ovMap[a.id];
-    const sm = translateSmall(ov?.name || n.n);
+    const pick = cfg.attrs?.[a.id] && { str: '力量', dex: '敏捷', int: '智慧' }[cfg.attrs[a.id]];
+    const sm = pick ? { zhName: `屬性點：選${pick}`, zhStats: [`+5 ${pick}（點下去時自己選）`] } : translateSmall(ov?.name || n.n);
     return {
       id: a.id, x: Math.round(n.x), y: Math.round(n.y), k: ov ? (ov.isNotable ? 1 : 0) : n.k,
       n: t?.zhName || sm.zhName,
-      s: t?.zhStats || (ov?.stats?.length ? ov.stats : sm.zhStats),
+      s: t?.zhStats || (ov?.stats?.length ? statsZh(ov.stats) : pick || !smallStats[a.id] || /any attribute/i.test(smallStats[a.id][0]) ? sm.zhStats : statsZh(smallStats[a.id])),
       st: a.stage, act: a.act, step: a.step, ord: t?.order || 0,
       ...(a.ws ? { ws: a.ws } : {}),
     };

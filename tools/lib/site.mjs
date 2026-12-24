@@ -54,7 +54,7 @@ export const NAV = [
     [E + 'international-trade-guide.md', '搜尋語法與 CLI'],
     [E + 'prices-conquerors-of-wraeclast.md', '通貨價格快照'],
     [E + 'plugins-and-tools-1.0.md', '工具與外掛'],
-    ['filters/README.md', '掉落過濾器'],
+    ['filters/README.md', '物品過濾器'],
   ] },
 ];
 // Built, but reached through another page instead of the menu.
@@ -67,7 +67,7 @@ export const EXTRA = [
 const STAGES = [['kb/03-campaign/acts-1-to-6-checklist.html', '戰役'], [M + 'mapping-roadmap-1.0.html', '輿圖路線'], [M + 'pinnacle-bosses-1.0.html', '頂級頭目'], [B + 'doomfletch-spiral-volley-infiltrator-1.0.html', '我的流派'], [M + 'loot-and-selling-1.0.html', '撿寶與賣錢']];
 const HOME = 'kb/home.md';
 // Pages whose .html is still written by hand (not generated yet).
-export const HAND_MADE = new Set(['doomfletch-spiral-volley-infiltrator-1.0', 'infiltrator-trap-1.0', 'poisonburst-arrow-pathfinder-1.0', 'acidic-concoction-pathfinder-1.0', 'infernalist-minion-army-1.0', 'shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html').concat([M + 'atlas-and-waystones.html', M + 'delirium-guide-1.0.html', E + 'trade-guide-1.0.html', E + 'plugins-and-tools-1.0.html']));
+export const HAND_MADE = new Set(['infiltrator-trap-1.0', 'poisonburst-arrow-pathfinder-1.0', 'acidic-concoction-pathfinder-1.0', 'infernalist-minion-army-1.0', 'shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html').concat([M + 'atlas-and-waystones.html', M + 'delirium-guide-1.0.html', E + 'trade-guide-1.0.html', E + 'plugins-and-tools-1.0.html']));
 
 const outOf = (src) => (src === HOME ? 'index.html' : src.replace(/README\.md$/, 'index.html').replace(/\.md$/, '.html'));
 

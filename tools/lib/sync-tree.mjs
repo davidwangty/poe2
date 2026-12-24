@@ -24,7 +24,8 @@ export async function syncTree() {
   writeJson(path.join(DATA, 'tree', 'notables.json'), notables);
   writeJson(path.join(DATA, 'tree', 'ascendancy-nodes.json'), ascNodes);
   // Compact graph for offline SVG passive tree rendering (main tree only, no ascendancy islands)
-  const mainNodes = nodes.filter((n) => !n.ascendancyId && typeof n.x === 'number' && typeof n.y === 'number');
+  // campaign reward nodes (Candlemass' Essence, Uhtred's Boon…) have coordinates but no connections: they are not part of the tree
+  const mainNodes = nodes.filter((n) => !n.ascendancyId && typeof n.x === 'number' && typeof n.y === 'number' && (n.out?.length || n.in?.length));
   const mainSet = new Set(mainNodes.map((n) => n.key));
   const graph = {};
   for (const n of mainNodes) {
@@ -57,7 +58,11 @@ export async function syncTree() {
     }
   }
   writeJson(path.join(DATA, 'tree', 'graph.json'), graph, false);
+  // official text of the small passives (notables and keystones have their own files)
+  writeJson(path.join(DATA, 'tree', 'small-stats.json'), Object.fromEntries(mainNodes.filter((n) => !n.isNotable && !n.isKeystone && n.stats?.length).map((n) => [n.key, n.stats.map(clean)])), false);
   writeJson(path.join(DATA, 'tree', 'arcs.json'), arcs, false);
+  // string ids: the in-game Build Planner names passives by these (tools/lib/export-build-planner.mjs)
+  writeJson(path.join(DATA, 'tree', 'string-ids.json'), Object.fromEntries(nodes.filter((n) => n.id && (mainSet.has(n.key) || n.ascendancyId)).map((n) => [n.key, n.id])), false);
   console.log(`  -> ${classes.length} classes, ${keystones.length} keystones, ${notables.length} notables, ${ascNodes.length} ascendancy nodes, ${mainNodes.length} graph nodes, ${Object.keys(arcs).length} curved arcs`);
   return { classes, keystones, notables, ascNodes };
 }

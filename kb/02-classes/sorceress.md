@@ -3,7 +3,7 @@
 - 起始屬性: 力量 Str 7 / 敏捷 Dex 7 / 智慧 Int 15
 - PoE2DB: https://poe2db.tw/tw/Sorceress
 
-> 自動產生 · 2026-12-12 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
+> 自動產生 · 2026-12-23 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
 
 ## 風暴編織者 (Stormweaver)
 
@@ -12,10 +12,9 @@
 - **Strike Twice**: Targets can be affected by two of your Shocks at the same time · 25% less Magnitude of Shock you inflict
 - **Constant Gale**: You have Arcane Surge
 - **Tempest Caller**: Trigger Elemental Storm on Critical Hit with Spells · Grants Skill: <underline>{Elemental Storm}
-- **Shaper of Winter**: All Damage from Hits Contributes to Chill Magnitude
 - **Multiplying Squalls**: +2 to Limit for Elemental Skills
 - **Force of Will**: 20% of Damage is taken from Mana before Life · 20% increased Effect of Arcane Surge on you per ten percent missing Mana
-- **Shaper of Storms**: All Damage from Hits Contributes to Shock Chance
+- **Shaper of Storms**: All Damage from Hits Contributes to Chill Magnitude · All Damage from Hits Contributes to Shock Chance
 - **Refracted Infusion**: When collecting an Elemental Infusion, gain another different Elemental Infusion
 - **Storm's Recollection**: Remnants can be collected from 50% further away · Remnants you create reappear once, 3 seconds after being collected
 - **Heavy Snows**: Targets can be affected by two of your Chills at the same time · Your Chills can Slow targets by up to a maximum of 35% · 25% less Magnitude of Chill you inflict

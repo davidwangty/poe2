@@ -1,6 +1,6 @@
-# 通貨與可交易物品對照 Currency & Stackables (673)
+# 通貨與可交易物品對照 Currency & Stackables (683)
 
-> 自動產生 by `npm run sync:db` · 2026-12-12 · 國際服交易站請用英文名稱搜尋，或用 `npm run trade -- <繁中名稱>`
+> 自動產生 by `npm run sync:db` · 2026-12-23 · 國際服交易站請用英文名稱搜尋，或用 `npm run trade -- <繁中名稱>`
 
 ## Currency
 
@@ -32,6 +32,7 @@
 | 卡蘭德的魔鏡 | Mirror of Kalandra | mirror |
 | 悉妮蔻拉的髮絲 | Hinekora's Lock | hinekoras-lock |
 | 晦澀之鑰 | Cryptic Key | cryptic-key |
+| 賽拉斯之印 | Mark of Silas | mark-of-silas |
 |  |  | sep |
 | 低階工匠石 | Lesser Jeweller's Orb | lesser-jewellers-orb |
 | 高階工匠石 | Greater Jeweller's Orb | greater-jewellers-orb |
@@ -68,7 +69,10 @@
 | 第三災厄碎片 | Tertiary Calamity Fragment | tertiary-calamity-fragment |
 | 原初光輝 | Origin Spark | origin-spark |
 | 原初搖籃 | Origin Cradle | origin-cradle |
+| 渡鴉之映 | Raven's Reflection | ravens-reflection |
 | 原初核心 | Origin Core | origin-core |
+| 破碎三曲 | Shattered Triskelion | shattered-triskelion |
+| 再鑄三曲 | The Triskelion Reforged | the-triskelion-reforged |
 | 瑟薇拉的第一圖印 | Sevira's First Signet | seviras-first-signet |
 | 瑟薇拉的第二圖印 | Sevira's Second Signet | seviras-second-signet |
 | 瑟薇拉的第三圖印 | Sevira's Third Signet | seviras-third-signet |
@@ -94,15 +98,15 @@
 | 腥紅鐵錠 | Crimson Iron | crimson-iron |
 | 緋紅鐵錠 | Sanguine Iron | sanguine-iron |
 | 君王鐵錠 | Sovereign Iron | sovereign-iron |
-| 腥紅銅錠 | Crimson Copper | crimson-copper |
+| 腥紅樹脂 | Sanguar Resin | sanguar-resin |
 | 鮮紅皮革 | Scarlet Hide | scarlet-hide |
 | 無救皮革 | Incurable Hide | incurable-hide |
 | 不死皮革 | Undying Hide | undying-hide |
-| 腥紅皮革 | Crimson Leather | crimson-leather |
+| 腥紅絲綢 | Sanguar Thread | sanguar-thread |
 | 朱紅金錠 | Vermilion Gold | vermilion-gold |
 | 燦燿金錠 | Auric Gold | auric-gold |
 | 永恆金錠 | Eternal Gold | eternal-gold |
-| 腥紅銀錠 | Crimson Silver | crimson-silver |
+| 腥紅潤油 | Sanguar Oil | sanguar-oil |
 | 粗劣血石 | Raw Bloodstone | raw-bloodstone |
 | 科馬凱的血瓶 | Bloodvial of Komaki | bloodvial-of-komaki |
 | 艾爾德拉的血瓶 | Bloodvial of Eldra | bloodvial-of-eldra |
@@ -546,6 +550,10 @@
 | 公牛魔偶 | Ox Idol | ox-idol |
 | 狐狸魔偶 | Fox Idol | fox-idol |
 | 狡兔魔偶 | Rabbit Idol | rabbit-idol |
+| 花豹魔偶 | Panther Idol | panther-idol |
+| 翔鷹魔偶 | Hawk Idol | hawk-idol |
+| 白鼬魔偶 | Stoat Idol | stoat-idol |
+| 蝙蝠魔偶 | Bat Idol | bat-idol |
 | 席里斯魔偶 | Idol of Sirrius | idol-of-sirrius |
 | 特盧達納魔偶 | Idol of Thruldana | idol-of-thruldana |
 | 格羅德魔偶 | Idol of Grold | idol-of-grold |
@@ -673,6 +681,8 @@
 | 錯亂精髓 | Essence of Insanity | essence-of-insanity |
 | 深淵精髓 | Essence of the Abyss | essence-of-the-abyss |
 | 裂痕精髓 | Essence of the Breach | essence-of-the-breach |
+| 桑古爾精髓  | Essence of the Sanguar | essence-of-the-sanguar |
+| 血縛精髓 | Bloodbound Essence | bloodbound-essence |
 
 ## UncutGems
 

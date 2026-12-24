@@ -1,6 +1,6 @@
 # 職業與昇華 Classes & Ascendancies
 
-> 自動產生 by `npm run cli -- gen-classes` · 資料來源: GGG 官方天賦樹匯出 + PoE2DB 繁中 · 2026-12-12
+> 自動產生 by `npm run cli -- gen-classes` · 資料來源: GGG 官方天賦樹匯出 + PoE2DB 繁中 · 2026-12-23
 > 昇華節點為英文原文（官方資料）；繁中完整描述請看各昇華的 PoE2DB 參考頁 (`kb/90-reference/poe2db/`)。
 
 | 職業 Class | 起始屬性 | 昇華 Ascendancies |

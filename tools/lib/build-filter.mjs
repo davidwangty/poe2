@@ -1,5 +1,5 @@
 // Fetch official NeverSink PoE2 1.0 filters from GitHub and prepend
-// custom build highlight overlays (Poisonburst Arrow Pathfinder & Infernalist Minion Army).
+// custom build highlight overlays (one group of files per build guide).
 import path from 'node:path';
 import { ROOT, http, writeText } from './core.mjs';
 
@@ -1183,6 +1183,206 @@ Show
     SetTextColor 255 230 130 255
     SetBorderColor 168 85 247 235
     SetBackgroundColor 26 14 42 235
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+  // ---- 滅世螺旋弓潛伏者 (Doomfletch): starts at Lv 80, so there is no campaign file ----
+  doomfletchEarlyMaps: {
+    match: /3-strict/i,
+    out: 'filters/13-Infiltrator-Doomfletch-EarlyMaps.filter',
+    stageTitle: '輿圖前期 T1–T10 (NeverSink 1.0 Strict + 滅世螺旋弓置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 滅世螺旋弓潛伏者 (Doomfletch Spiral Volley Infiltrator)
+# 輿圖前期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 冰藍框 = 本流派會用到，或拿去賣給同流派玩家的東西
+# ==============================================================================
+
+# [DF-1] 流派傳奇基底 (滅世 / 致命抽取 / 綠獠牙 / 契機 / 腰閥 / 磨難之軛 / 不敗亡者 / 里歐波德的掌聲 / 懦夫的遺產 / 斧頭之隕 / 萌芽希望 / 魔血)
+Show
+    Rarity Unique
+    BaseType "Composite Bow" "Sacral Quiver" "Sanctuary Sword" "Ultimate Life Flask" "Heavy Belt" "Bloodstone Amulet" "Grand Regalia" "Explorer Armour" "Embroidered Gloves" "Mail Belt" "Utility Belt" "Silver Charm" "Thawing Charm" "Gargantuan Mana Flask" "Transcendent Mana Flask"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 12 74 110 255
+    PlayAlertSound 6 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+
+# [DF-2] 稀有珠寶：全部撿起來鑑定。「擊中時虛弱／致盲／施加曝曬」三種後綴自己要用，也很好賣
+Show
+    Class == "Jewels"
+    Rarity Rare
+    BaseType == "Emerald" "Ruby" "Sapphire"
+    SetFontSize 45
+    SetTextColor 224 242 254 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 8 47 73 255
+    PlayAlertSound 2 260
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Diamond
+
+# [DF-3] 稀有手套與戒指 (要攻擊附加物理 14 以上：物品等級 65 起就會出現、生命、抗性)
+Show
+    Class == "Gloves"
+    Rarity Rare
+    ItemLevel >= 65
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 41
+    SetTextColor 186 230 253 255
+    SetBorderColor 56 189 248 245
+    SetBackgroundColor 12 38 58 240
+    MinimapIcon 2 Cyan Hexagon
+
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 41
+    SetTextColor 186 230 253 255
+    SetBorderColor 56 189 248 245
+    SetBackgroundColor 12 38 58 240
+    MinimapIcon 2 Cyan Circle
+
+# [DF-4] 稀有閃避鞋 (物品等級 65 起有 30% 移動速度)
+Show
+    Class == "Boots"
+    Rarity Rare
+    ItemLevel >= 65
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 40
+    SetTextColor 254 240 138 255
+    SetBorderColor 56 189 248 235
+    SetBackgroundColor 20 34 48 235
+    MinimapIcon 2 Cyan Triangle
+
+# [DF-5] 稀有閃避胸甲與頭盔
+Show
+    Class == "Body Armours" "Helmets"
+    Rarity Rare
+    ItemLevel >= 65
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 130 255
+    SetBorderColor 56 189 248 225
+    SetBackgroundColor 18 28 40 230
+
+# [DF-6] 稀有項鍊 (看精魂、生命、全抗)
+Show
+    Class == "Amulets"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 56 189 248 240
+    SetBackgroundColor 38 32 16 240
+    MinimapIcon 2 Yellow Circle
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  doomfletchEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/14-Infiltrator-Doomfletch-Endgame.filter',
+    stageTitle: '輿圖後期 T11 以上 (NeverSink 1.0 Very-Strict + 滅世螺旋弓置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 滅世螺旋弓潛伏者 (Doomfletch Spiral Volley Infiltrator)
+# 輿圖後期 T11 以上 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 冰藍框 = 本流派會用到，或拿去賣給同流派玩家的東西
+# ==============================================================================
+
+# [DF-1] 流派傳奇基底 (滅世 / 致命抽取 / 綠獠牙 / 契機 / 腰閥 / 磨難之軛 / 不敗亡者 / 里歐波德的掌聲 / 懦夫的遺產 / 斧頭之隕 / 萌芽希望 / 魔血)
+Show
+    Rarity Unique
+    BaseType "Composite Bow" "Sacral Quiver" "Sanctuary Sword" "Ultimate Life Flask" "Heavy Belt" "Bloodstone Amulet" "Grand Regalia" "Explorer Armour" "Embroidered Gloves" "Mail Belt" "Utility Belt" "Silver Charm" "Thawing Charm" "Gargantuan Mana Flask" "Transcendent Mana Flask"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 12 74 110 255
+    PlayAlertSound 6 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+
+# [DF-2] 稀有珠寶：全部撿起來鑑定。「擊中時虛弱／致盲／施加曝曬」三種後綴自己要用，也很好賣
+Show
+    Class == "Jewels"
+    Rarity Rare
+    BaseType == "Emerald" "Ruby" "Sapphire"
+    SetFontSize 45
+    SetTextColor 224 242 254 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 8 47 73 255
+    PlayAlertSound 2 260
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Diamond
+
+# [DF-3] 稀有手套與戒指 (要攻擊附加物理 14 以上：物品等級 75 起最高階、生命、抗性)
+Show
+    Class == "Gloves"
+    Rarity Rare
+    ItemLevel >= 75
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 42
+    SetTextColor 186 230 253 255
+    SetBorderColor 56 189 248 245
+    SetBackgroundColor 12 38 58 240
+    MinimapIcon 2 Cyan Hexagon
+
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 75
+    SetFontSize 42
+    SetTextColor 186 230 253 255
+    SetBorderColor 56 189 248 245
+    SetBackgroundColor 12 38 58 240
+    MinimapIcon 2 Cyan Circle
+
+# [DF-4] 稀有閃避鞋 (物品等級 80 起有 30% 移動速度)
+Show
+    Class == "Boots"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 40
+    SetTextColor 254 240 138 255
+    SetBorderColor 56 189 248 235
+    SetBackgroundColor 20 34 48 235
+    MinimapIcon 2 Cyan Triangle
+
+# [DF-5] 稀有閃避胸甲與頭盔
+Show
+    Class == "Body Armours" "Helmets"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseEvasion > 0
+    BaseArmour == 0
+    SetFontSize 38
+    SetTextColor 255 230 130 255
+    SetBorderColor 56 189 248 225
+    SetBackgroundColor 18 28 40 230
+
+# [DF-6] 稀有項鍊 (看精魂、生命、全抗)
+Show
+    Class == "Amulets"
+    Rarity Rare
+    ItemLevel >= 75
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 56 189 248 240
+    SetBackgroundColor 38 32 16 240
+    MinimapIcon 2 Yellow Circle
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

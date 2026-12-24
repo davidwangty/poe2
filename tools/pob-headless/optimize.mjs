@@ -2,6 +2,7 @@
 //   const best = await optimizeTree(pob, { graph, start, budget: 104, seed: [ids], ws2: [ids], keep: [ids], ban: [ids], weight: 0.5 });
 // The pob worker must already hold the gear, gems and config, with its passives removed by { op: 'strip' }.
 // Score = ln(DPS) + weight * ln(EHP): a 1% DPS gain and a (1/weight)% EHP gain count the same.
+// Hard limits (attribute requirements, resistances…): keys = more outputs to read, adjust = ({ key: value }) => number added to the score.
 
 export function treeModel(nodes, startId) {
   const byId = new Map(nodes.map((n) => [n.id, n]));
@@ -45,17 +46,18 @@ export async function optimizeTree(pob, o) {
   const maxLen = o.maxLen ?? 8, log = o.log || (() => {}), rand = rnd(o.rand ?? 1);
   // minSockets: the build needs that many jewel sockets from the list (e.g. for a set of jewels that only work together)
   const penalty = (s) => { if (!o.minSockets) return 0; const have = o.sockets.filter((x) => s.has(x)).length; return Math.max(0, o.minSockets - have) * (o.socketValue ?? 0.12); };
+  const keys = ['TotalDPS', 'TotalEHP', ...(o.keys || [])];
   const cache = new Map(); let evals = 0;
   const key = (s) => [...s].sort((a, b) => a - b).join(',');
   const evalMany = async (sets) => {
-    const miss = []; const keys = sets.map(key);
-    keys.forEach((k, i) => { if (!cache.has(k)) { cache.set(k, null); miss.push([k, sets[i]]); } });
+    const miss = []; const ids = sets.map(key);
+    ids.forEach((k, i) => { if (!cache.has(k)) { cache.set(k, null); miss.push([k, sets[i]]); } });
     for (let i = 0; i < miss.length; i += 200) {
       const part = miss.slice(i, i + 200);
-      const r = await pob.ask({ op: 'trees', trees: part.map(([, s]) => ({ main: [...s], ws2 })), keys: ['TotalDPS', 'TotalEHP'] });
+      const r = await pob.ask({ op: 'trees', trees: part.map(([, s]) => ({ main: [...s], ws2 })), keys });
       r.list.forEach((x, j) => cache.set(part[j][0], x)); evals += part.length;
     }
-    return keys.map((k, i) => { const [d, e] = cache.get(k); return { dps: d, ehp: e, s: Math.log(Math.max(d, 1)) + w * Math.log(Math.max(e, 1)) - penalty(sets[i]) }; });
+    return ids.map((k, i) => { const v = cache.get(k), [d, e] = v; const extra = o.adjust ? o.adjust(Object.fromEntries(keys.map((x, j) => [x, v[j]]))) : 0; return { dps: d, ehp: e, s: Math.log(Math.max(d, 1)) + w * Math.log(Math.max(e, 1)) - penalty(sets[i]) + extra }; });
   };
   const one = async (s) => (await evalMany([s]))[0];
   const minus = (s, l) => { const r = new Set(s); for (const x of l) r.delete(x); return r; };

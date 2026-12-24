@@ -1,6 +1,6 @@
-# 基底物品對照 Base Items (2360)
+# 基底物品對照 Base Items (2635)
 
-> 自動產生 by `npm run sync:db` · 2026-12-12 · 國際服交易站請用英文名稱搜尋，或用 `npm run trade -- <繁中名稱>`
+> 自動產生 by `npm run sync:db` · 2026-12-23 · 國際服交易站請用英文名稱搜尋，或用 `npm run trade -- <繁中名稱>`
 
 | 繁中 | English | 分類 Category |
 | --- | --- | --- |
@@ -24,17 +24,21 @@
 | 符煉幻象鎖鏈 | Runemastered Veridical Chain | Amulet |
 | 符煉幻象鎖鏈 | Runemastered Veridical Chain | Amulet |
 | 符煉幻象鎖鏈 | Runemastered Veridical Chain | Amulet |
+| 緋紅吊墜 | Scarlet Pendant | Amulet |
 | 日耀項鍊 | Solar Amulet | Amulet |
 | 恆星項鍊 | Stellar Amulet | Amulet |
 | 黑暗項鍊 | Tenebrous Amulet | Amulet |
 | 扭曲項鍊 | Twisted Amulet | Amulet |
 | 幻象鎖鏈 | Veridical Chain | Amulet |
+| 普洛斯彼羅之幣 | Prospero's Coin | AssassinCoin |
+| 普洛斯彼羅之幣 | Prospero's Coin | AssassinCoin |
 | 雙層腰帶 | Double Belt | Belt |
 | 精良腰帶 | Fine Belt | Belt |
 | 歧路腰帶 | Forking Belt | Belt |
 | 重革腰帶 | Heavy Belt | Belt |
 | 祈喚腰帶 | Invoking Belt | Belt |
 | 麻布腰帶 | Linen Belt | Belt |
+| 負載重腰 | Loaded Belt | Belt |
 | 長腰帶 | Long Belt | Belt |
 | 鎖甲腰帶 | Mail Belt | Belt |
 | 華麗腰帶 | Ornate Belt | Belt |
@@ -48,6 +52,7 @@
 | 獵跡腰帶 | Stalking Belt | Belt |
 | 實用腰帶 | Utility Belt | Belt |
 | 寬大腰帶 | Wide Belt | Belt |
+| 深淵胸甲 | Abyssal Cuirass | Body Armour |
 | 信徒之衣 | Adherent's Raiment | Body Armour |
 | 飾裝大衣 | Adorned Coat | Body Armour |
 | 祭壇長袍 | Altar Robe | Body Armour |
@@ -62,14 +67,17 @@
 | 飛羽長袍 | Avian Robe | Body Armour |
 | 野蠻人鎧甲 | Barbarian Plate | Body Armour |
 | 熊皮披肩 | Bearskin Mantle | Body Armour |
+| 束帶外套 | Belted Coat | Body Armour |
 | 骸骨之衣 | Bone Raiment | Body Armour |
 | 儀式長袍 | Ceremonial Robe | Body Armour |
 | 鎖鍊鎖甲 | Chain Mail | Body Armour |
 | 鎖鏈法衣 | Chain Vestments | Body Armour |
 | 冠軍胸甲 | Champion Cuirass | Body Armour |
 | 酋長胸甲 | Chieftain Cuirass | Body Armour |
+| 隱蔽外衣 | Clandestine Jacket | Body Armour |
 | 教士法衣 | Cleric Vestments | Body Armour |
 | 斗篷鎖甲 | Cloaked Mail | Body Armour |
+| 決鬥之鎧 | Colosseum Plate | Body Armour |
 | 巫術師披肩 | Conjurer Mantle | Body Armour |
 | 征服者鎧甲 | Conqueror Plate | Body Armour |
 | 海盜外套 | Corsair Coat | Body Armour |
@@ -81,6 +89,7 @@
 | 死亡披肩 | Death Mantle | Body Armour |
 | 優雅鎧甲 | Elegant Plate | Body Armour |
 | 元素使長袍 | Elementalist Robe | Body Armour |
+| 啟蒙長袍 | Enlightened Robe | Body Armour |
 | 傳道者裝束 | Evangelist Garb | Body Armour |
 | 探索者護甲 | Explorer Armour | Body Armour |
 | 精美背心 | Exquisite Vest | Body Armour |
@@ -92,9 +101,12 @@
 | 毛皮鎧甲 | Fur Plate | Body Armour |
 | 服裝 | Garment | Body Armour |
 | 鍍金法衣 | Gilded Vestments | Body Armour |
+| 衛士護甲 | Gladiator Armour | Body Armour |
+| 榮耀戰鎧 | Glorious Plate | Body Armour |
 | 耀金鎖甲 | Golden Mail | Body Armour |
 | 宏偉華服 | Grand Regalia | Body Armour |
 | 貪婪鎧甲 | Grasping Mail | Body Armour |
+| 硬皮外套 | Hardleather Coat | Body Armour |
 | 靈語者裝束 | Hatungo Garb | Body Armour |
 | 禍害之衣 | Havoc Raiment | Body Armour |
 | 飼鷹者外衣 | Hawker's Jacket | Body Armour |
@@ -104,6 +116,7 @@
 | 英雄護甲 | Heroic Armour | Body Armour |
 | 咒術師長袍 | Hexer's Robe | Body Armour |
 | 狩獵外套 | Hunting Coat | Body Armour |
+| 帝國長袍 | Imperial Robe | Body Armour |
 | 鍛鐵胸甲 | Iron Cuirass | Body Armour |
 | 鐵甲法衣 | Ironclad Vestments | Body Armour |
 | 遊歷者外衣 | Itinerant Jacket | Body Armour |
@@ -116,14 +129,17 @@
 | 蜥蜴鱗外套 | Lizardscale Coat | Body Armour |
 | 奢華長袍 | Luxurious Robe | Body Armour |
 | 鎖甲法衣 | Mail Vestments | Body Armour |
+| 聖賢重鎧 | Maji Platemail | Body Armour |
 | 披風鎖甲 | Mantled Mail | Body Armour |
 | 修士裝束 | Marabout Garb | Body Armour |
 | 馬拉克斯胸甲 | Maraketh Cuirass | Body Armour |
+| 僧侶裝束 | Monastic Garb | Body Armour |
 | 神秘之衣 | Mystic Raiment | Body Armour |
 | 秘術披肩 | Occultist Mantle | Body Armour |
 | 上油外衣 | Oiled Jacket | Body Armour |
 | 華麗鎧甲 | Ornate Plate | Body Armour |
 | 華貴環甲 | Ornate Ringmail | Body Armour |
+| 超載護甲 | Overclad Armour | Body Armour |
 | 拼湊背心 | Patchwork Vest | Body Armour |
 | 追獵者外套 | Pathfinder Coat | Body Armour |
 | 堅皮披肩 | Pelt Mantle | Body Armour |
@@ -133,6 +149,7 @@
 | 襯墊背心 | Quilted Vest | Body Armour |
 | 俠客鎧甲 | Raider Plate | Body Armour |
 | 漫步者外衣 | Rambler Jacket | Body Armour |
+| 制裁者外衣 | Reckoner Jacket | Body Armour |
 | 尊敬法衣 | Revered Vestments | Body Armour |
 | 恐喙鳥皮外套 | Rhoahide Coat | Body Armour |
 | 騎乘外套 | Riding Coat | Body Armour |
@@ -141,29 +158,39 @@
 | 盜賊護甲 | Rogue Armour | Body Armour |
 | 堅實胸甲 | Rugged Cuirass | Body Armour |
 | 符文之父的貪婪鎧甲 | Runefather's Grasping Mail | Body Armour |
+| 符鍛深淵胸甲 | Runeforged Abyssal Cuirass | Body Armour |
 | 符鍛信徒之衣 | Runeforged Adherent's Raiment | Body Armour |
+| 符鍛飾裝大衣 | Runeforged Adorned Coat | Body Armour |
 | 符鍛祭壇長袍 | Runeforged Altar Robe | Body Armour |
 | 符鍛先祖鎖甲 | Runeforged Ancestral Mail | Body Armour |
 | 符鍛隱者裝束 | Runeforged Anchorite Garb | Body Armour |
+| 符鍛奧術之衣 | Runeforged Arcane Raiment | Body Armour |
 | 符鍛苦行者裝束 | Runeforged Ascetic Garb | Body Armour |
+| 符鍛刺客裝束 | Runeforged Assassin Garb | Body Armour |
 | 符鍛樸素裝束 | Runeforged Austere Garb | Body Armour |
+| 符鍛束帶外套 | Runeforged Belted Coat | Body Armour |
 | 符鍛骸骨之衣 | Runeforged Bone Raiment | Body Armour |
 | 符鍛儀式長袍 | Runeforged Ceremonial Robe | Body Armour |
 | 符鍛鎖鍊鎖甲 | Runeforged Chain Mail | Body Armour |
 | 符鍛冠軍胸甲 | Runeforged Champion Cuirass | Body Armour |
 | 符鍛酋長胸甲 | Runeforged Chieftain Cuirass | Body Armour |
+| 符鍛隱蔽外衣 | Runeforged Clandestine Jacket | Body Armour |
 | 符鍛教士法衣 | Runeforged Cleric Vestments | Body Armour |
 | 符鍛斗篷鎖甲 | Runeforged Cloaked Mail | Body Armour |
+| 符鍛決鬥之鎧 | Runeforged Colosseum Plate | Body Armour |
 | 符鍛巫術師披肩 | Runeforged Conjurer Mantle | Body Armour |
 | 符鍛征服者鎧甲 | Runeforged Conqueror Plate | Body Armour |
 | 符鍛海盜外套 | Runeforged Corsair Coat | Body Armour |
 | 符鍛海盜背心 | Runeforged Corsair Vest | Body Armour |
+| 符鍛烏鴉披肩 | Runeforged Corvus Mantle | Body Armour |
 | 符鍛惡徒護甲 | Runeforged Dastard Armour | Body Armour |
 | 符鍛死亡鎖甲 | Runeforged Death Mail | Body Armour |
 | 符鍛死亡披肩 | Runeforged Death Mantle | Body Armour |
 | 符鍛優雅鎧甲 | Runeforged Elegant Plate | Body Armour |
 | 符鍛元素使長袍 | Runeforged Elementalist Robe | Body Armour |
+| 符鍛啟蒙長袍 | Runeforged Enlightened Robe | Body Armour |
 | 符鍛探索者護甲 | Runeforged Explorer Armour | Body Armour |
+| 符鍛精美背心 | Runeforged Exquisite Vest | Body Armour |
 | 符鍛訓鷹者外衣 | Runeforged Falconer's Jacket | Body Armour |
 | 符鍛羽絨之衣 | Runeforged Feathered Raiment | Body Armour |
 | 符鍛羽毛長袍 | Runeforged Feathered Robe | Body Armour |
@@ -172,23 +199,31 @@
 | 符鍛毛皮鎧甲 | Runeforged Fur Plate | Body Armour |
 | 符鍛毛皮鎧甲 | Runeforged Fur Plate | Body Armour |
 | 符鍛服裝 | Runeforged Garment | Body Armour |
+| 符鍛鍍金法衣 | Runeforged Gilded Vestments | Body Armour |
+| 符鍛衛士護甲 | Runeforged Gladiator Armour | Body Armour |
+| 符鍛榮耀戰鎧 | Runeforged Glorious Plate | Body Armour |
 | 符鍛耀金鎖甲 | Runeforged Golden Mail | Body Armour |
 | 符鍛貪婪鎧甲 | Runeforged Grasping Mail | Body Armour |
 | 符鍛貪婪鎧甲 | Runeforged Grasping Mail | Body Armour |
 | 符鍛貪婪鎧甲 | Runeforged Grasping Mail | Body Armour |
 | 符鍛貪婪鎧甲 | Runeforged Grasping Mail | Body Armour |
+| 符鍛硬皮外套 | Runeforged Hardleather Coat | Body Armour |
 | 符鍛靈語者裝束 | Runeforged Hatungo Garb | Body Armour |
+| 符鍛禍害之衣 | Runeforged Havoc Raiment | Body Armour |
 | 符鍛飼鷹者外衣 | Runeforged Hawker's Jacket | Body Armour |
 | 符鍛雕心者披肩 | Runeforged Heartcarver Mantle | Body Armour |
 | 符鍛重型鎧甲 | Runeforged Heavy Plate | Body Armour |
 | 符鍛隱士裝束 | Runeforged Hermit Garb | Body Armour |
+| 符鍛英雄護甲 | Runeforged Heroic Armour | Body Armour |
 | 符鍛咒術師長袍 | Runeforged Hexer's Robe | Body Armour |
+| 符鍛帝國長袍 | Runeforged Imperial Robe | Body Armour |
 | 符鍛鍛鐵胸甲 | Runeforged Iron Cuirass | Body Armour |
 | 符鍛鐵甲法衣 | Runeforged Ironclad Vestments | Body Armour |
 | 符鍛遊歷者外衣 | Runeforged Itinerant Jacket | Body Armour |
 | 符鍛勇士鎧甲 | Runeforged Juggernaut Plate | Body Armour |
 | 符鍛凱斯之衣 | Runeforged Keth Raiment | Body Armour |
 | 符鍛騎士護甲 | Runeforged Knight Armour | Body Armour |
+| 符鍛分層鎖甲 | Runeforged Lamellar Mail | Body Armour |
 | 符鍛分層背心 | Runeforged Layered Vest | Body Armour |
 | 符鍛皮革背心 | Runeforged Leather Vest | Body Armour |
 | 符鍛蜥蜴鱗外套 | Runeforged Lizardscale Coat | Body Armour |
@@ -196,9 +231,11 @@
 | 符鍛披風鎖甲 | Runeforged Mantled Mail | Body Armour |
 | 符鍛修士裝束 | Runeforged Marabout Garb | Body Armour |
 | 符鍛馬拉克斯胸甲 | Runeforged Maraketh Cuirass | Body Armour |
+| 符鍛僧侶裝束 | Runeforged Monastic Garb | Body Armour |
 | 符鍛神秘之衣 | Runeforged Mystic Raiment | Body Armour |
 | 符鍛秘術披肩 | Runeforged Occultist Mantle | Body Armour |
 | 符鍛華麗鎧甲 | Runeforged Ornate Plate | Body Armour |
+| 符鍛超載護甲 | Runeforged Overclad Armour | Body Armour |
 | 符鍛追獵者外套 | Runeforged Pathfinder Coat | Body Armour |
 | 符鍛堅皮披肩 | Runeforged Pelt Mantle | Body Armour |
 | 符鍛朝聖者法衣 | Runeforged Pilgrim Vestments | Body Armour |
@@ -206,6 +243,8 @@
 | 符鍛襯墊背心 | Runeforged Quilted Vest | Body Armour |
 | 符鍛俠客鎧甲 | Runeforged Raider Plate | Body Armour |
 | 符鍛漫步者外衣 | Runeforged Rambler Jacket | Body Armour |
+| 符鍛制裁者外衣 | Runeforged Reckoner Jacket | Body Armour |
+| 符鍛尊敬法衣 | Runeforged Revered Vestments | Body Armour |
 | 符鍛恐喙鳥皮外套 | Runeforged Rhoahide Coat | Body Armour |
 | 符鍛河流之衣 | Runeforged River Raiment | Body Armour |
 | 符鍛盜賊護甲 | Runeforged Rogue Armour | Body Armour |
@@ -219,6 +258,7 @@
 | 符鍛獻祭法衣 | Runeforged Sacrificial Regalia | Body Armour |
 | 符鍛鱗片鎖甲 | Runeforged Scale Mail | Body Armour |
 | 符鍛投機者外衣 | Runeforged Scalper's Jacket | Body Armour |
+| 符鍛學士法衣 | Runeforged Scholar's Raiment | Body Armour |
 | 符鍛流氓外衣 | Runeforged Scoundrel Jacket | Body Armour |
 | 符鍛斥侯背心 | Runeforged Scout's Vest | Body Armour |
 | 符鍛海洋風暴披肩 | Runeforged Seastorm Mantle | Body Armour |
@@ -235,15 +275,21 @@
 | 符鍛士兵胸甲 | Runeforged Soldier Cuirass | Body Armour |
 | 符鍛堅鋼鎧甲 | Runeforged Steel Plate | Body Armour |
 | 符鍛岩石胸甲 | Runeforged Stone Cuirass | Body Armour |
+| 符鍛疾行者背心 | Runeforged Strider Vest | Body Armour |
 | 符鍛鑲釘背心 | Runeforged Studded Vest | Body Armour |
 | 符鍛迅疾潛獵者外套 | Runeforged Swiftstalker Coat | Body Armour |
 | 符鍛殘破長袍 | Runeforged Tattered Robe | Body Armour |
 | 符鍛領主鎖甲 | Runeforged Thane Mail | Body Armour |
 | 符鍛潮汐先知披肩 | Runeforged Tideseer Mantle | Body Armour |
+| 符鍛競技鎖甲 | Runeforged Tournament Mail | Body Armour |
+| 符鍛競技鎖甲 | Runeforged Tournament Mail | Body Armour |
+| 符鍛競技鎖甲 | Runeforged Tournament Mail | Body Armour |
 | 符鍛開拓者護甲 | Runeforged Trailblazer Armour | Body Armour |
+| 符鍛虔誠裝束 | Runeforged Umbral Garb | Body Armour |
 | 符鍛奧札爾胸甲 | Runeforged Utzaal Cuirass | Body Armour |
 | 符鍛瓦爾胸甲 | Runeforged Vaal Cuirass | Body Armour |
 | 符鍛流浪者護甲 | Runeforged Vagabond Armour | Body Armour |
+| 符鍛崇敬披肩 | Runeforged Venerated Mantle | Body Armour |
 | 符鍛惡毒長袍 | Runeforged Vile Robe | Body Armour |
 | 符鍛還願之衣 | Runeforged Votive Raiment | Body Armour |
 | 符鍛總督胸甲 | Runeforged Warlord Cuirass | Body Armour |
@@ -251,6 +297,7 @@
 | 符鍛旅人外衣 | Runeforged Wayfarer Jacket | Body Armour |
 | 符鍛狼皮披肩 | Runeforged Wolfskin Mantle | Body Armour |
 | 符鍛龍鱗外套 | Runeforged Wyrmscale Coat | Body Armour |
+| 符鍛極盛法衣 | Runeforged Zenith Vestments | Body Armour |
 | 符煉飾裝大衣 | Runemastered Adorned Coat | Body Armour |
 | 符煉祭壇長袍 | Runemastered Altar Robe | Body Armour |
 | 符煉先祖鎖甲 | Runemastered Ancestral Mail | Body Armour |
@@ -313,6 +360,7 @@
 | 符煉鑲釘背心 | Runemastered Studded Vest | Body Armour |
 | 符煉殘破長袍 | Runemastered Tattered Robe | Body Armour |
 | 符煉潮汐先知披肩 | Runemastered Tideseer Mantle | Body Armour |
+| 符煉苦難外衣 | Runemastered Torment Jacket | Body Armour |
 | 符煉瓦爾胸甲 | Runemastered Vaal Cuirass | Body Armour |
 | 符煉流浪者護甲 | Runemastered Vagabond Armour | Body Armour |
 | 符煉還願之衣 | Runemastered Votive Raiment | Body Armour |
@@ -351,10 +399,15 @@
 | 聖騎士法衣 | Templar Vestments | Body Armour |
 | 領主鎖甲 | Thane Mail | Body Armour |
 | 潮汐先知披肩 | Tideseer Mantle | Body Armour |
+| 競技鎖甲 | Tournament Mail | Body Armour |
+| 競技鎖甲 | Tournament Mail | Body Armour |
+| 競技鎖甲 | Tournament Mail | Body Armour |
 | 開拓者護甲 | Trailblazer Armour | Body Armour |
+| 虔誠裝束 | Umbral Garb | Body Armour |
 | 奧札爾胸甲 | Utzaal Cuirass | Body Armour |
 | 瓦爾胸甲 | Vaal Cuirass | Body Armour |
 | 流浪者護甲 | Vagabond Armour | Body Armour |
+| 崇敬披肩 | Venerated Mantle | Body Armour |
 | 惡毒長袍 | Vile Robe | Body Armour |
 | 還願之衣 | Votive Raiment | Body Armour |
 | 漫遊者護甲 | Wanderer Armour | Body Armour |
@@ -363,12 +416,15 @@
 | 旅人外衣 | Wayfarer Jacket | Body Armour |
 | 狼皮披肩 | Wolfskin Mantle | Body Armour |
 | 龍鱗外套 | Wyrmscale Coat | Body Armour |
+| 極盛法衣 | Zenith Vestments | Body Armour |
 | 信徒護腿 | Adherent Leggings | Boots |
 | 遠古護腿 | Ancient Leggings | Boots |
 | 使徒護腿 | Apostle Leggings | Boots |
 | 鐲子便鞋 | Bangled Sandals | Boots |
 | 堅堡鎧靴 | Bastion Sabatons | Boots |
 | 烏鋼鎧靴 | Blacksteel Sabatons | Boots |
+| 片狀輕鞋 | Bladed Shoes | Boots |
+| 醒目鎧靴 | Bold Sabatons | Boots |
 | 綑綁長靴 | Bound Boots | Boots |
 | 綑綁護腿 | Bound Leggings | Boots |
 | 綑綁便鞋 | Bound Sandals | Boots |
@@ -385,15 +441,20 @@
 | 龍鱗長靴 | Dragonscale Boots | Boots |
 | 龍膚長靴 | Drakeskin Boots | Boots |
 | 沙丘行者便鞋 | Dunerunner Sandals | Boots |
+| 精美便鞋 | Elaborate Sandals | Boots |
 | 優雅脛甲 | Elegant Greaves | Boots |
 | 優雅便鞋 | Elegant Slippers | Boots |
 | 浮雕長靴 | Embossed Boots | Boots |
+| 刺繡長靴 | Embroidered Boots | Boots |
 | 信仰護腿 | Faithful Leggings | Boots |
 | 羽毛便鞋 | Feathered Sandals | Boots |
+| 羽翼輕鞋 | Featherweight Boots | Boots |
 | 閃耀長靴 | Flared Boots | Boots |
 | 亞麻便鞋 | Flax Sandals | Boots |
+| 易曲鎧靴 | Flexile Sabatons | Boots |
 | 要塞鎧靴 | Fortress Sabatons | Boots |
 | 磨損輕鞋 | Frayed Shoes | Boots |
+| 鍍金護腿 | Gilt Leggings | Boots |
 | 金刺繡鎧靴 | Goldwork Sabatons | Boots |
 | 宏偉腿甲 | Grand Cuisses | Boots |
 | 狩獵輕鞋 | Hunting Shoes | Boots |
@@ -401,14 +462,17 @@
 | 飾帶長靴 | Laced Boots | Boots |
 | 飾帶便鞋 | Laced Sandals | Boots |
 | 格子便鞋 | Lattice Sandals | Boots |
+| 皮甲長靴 | Leatherplate Boots | Boots |
 | 獅心脛甲 | Lionheart Greaves | Boots |
 | 蜥蜴鱗長靴 | Lizardscale Boots | Boots |
 | 奢華便鞋 | Luxurious Slippers | Boots |
 | 鎖甲鎧靴 | Mail Sabatons | Boots |
+| 豐碑脛甲 | Monument Greaves | Boots |
 | 高貴鎧靴 | Noble Sabatons | Boots |
 | 華麗脛甲 | Ornate Greaves | Boots |
 | 襯墊護腿 | Padded Leggings | Boots |
 | 堅皮護腿 | Pelt Leggings | Boots |
+| 虔誠護腿 | Pious Leggings | Boots |
 | 鎧甲脛甲 | Plated Greaves | Boots |
 | 速行輕鞋 | Quickslip Shoes | Boots |
 | 生皮長靴 | Rawhide Boots | Boots |
@@ -417,6 +481,8 @@
 | 符鍛使徒護腿 | Runeforged Apostle Leggings | Boots |
 | 符鍛堅堡鎧靴 | Runeforged Bastion Sabatons | Boots |
 | 符鍛烏鋼鎧靴 | Runeforged Blacksteel Sabatons | Boots |
+| 符鍛片狀輕鞋 | Runeforged Bladed Shoes | Boots |
+| 符鍛醒目鎧靴 | Runeforged Bold Sabatons | Boots |
 | 符鍛綑綁便鞋 | Runeforged Bound Sandals | Boots |
 | 符鍛加固鎧靴 | Runeforged Braced Sabatons | Boots |
 | 符鍛青銅脛甲 | Runeforged Bronze Greaves | Boots |
@@ -431,26 +497,33 @@
 | 符鍛龍鱗長靴 | Runeforged Dragonscale Boots | Boots |
 | 符鍛龍膚長靴 | Runeforged Drakeskin Boots | Boots |
 | 符鍛沙丘行者便鞋 | Runeforged Dunerunner Sandals | Boots |
+| 符鍛精美便鞋 | Runeforged Elaborate Sandals | Boots |
 | 符鍛優雅脛甲 | Runeforged Elegant Greaves | Boots |
 | 符鍛優雅便鞋 | Runeforged Elegant Slippers | Boots |
 | 符鍛浮雕長靴 | Runeforged Embossed Boots | Boots |
+| 符鍛刺繡長靴 | Runeforged Embroidered Boots | Boots |
 | 符鍛信仰護腿 | Runeforged Faithful Leggings | Boots |
 | 符鍛羽毛便鞋 | Runeforged Feathered Sandals | Boots |
 | 符鍛閃耀長靴 | Runeforged Flared Boots | Boots |
 | 符鍛亞麻便鞋 | Runeforged Flax Sandals | Boots |
+| 符鍛易曲鎧靴 | Runeforged Flexile Sabatons | Boots |
 | 符鍛要塞鎧靴 | Runeforged Fortress Sabatons | Boots |
 | 符鍛磨損輕鞋 | Runeforged Frayed Shoes | Boots |
+| 符鍛鍍金護腿 | Runeforged Gilt Leggings | Boots |
 | 符鍛狩獵輕鞋 | Runeforged Hunting Shoes | Boots |
 | 符鍛鐵鍛脛甲 | Runeforged Iron Greaves | Boots |
 | 符鍛飾帶長靴 | Runeforged Laced Boots | Boots |
 | 符鍛格子便鞋 | Runeforged Lattice Sandals | Boots |
+| 符鍛皮甲長靴 | Runeforged Leatherplate Boots | Boots |
 | 符鍛蜥蜴鱗長靴 | Runeforged Lizardscale Boots | Boots |
 | 符鍛奢華便鞋 | Runeforged Luxurious Slippers | Boots |
 | 符鍛鎖甲鎧靴 | Runeforged Mail Sabatons | Boots |
+| 符鍛豐碑脛甲 | Runeforged Monument Greaves | Boots |
 | 符鍛高貴鎧靴 | Runeforged Noble Sabatons | Boots |
 | 符鍛華麗脛甲 | Runeforged Ornate Greaves | Boots |
 | 符鍛襯墊護腿 | Runeforged Padded Leggings | Boots |
 | 符鍛堅皮護腿 | Runeforged Pelt Leggings | Boots |
+| 符鍛虔誠護腿 | Runeforged Pious Leggings | Boots |
 | 符鍛速行輕鞋 | Runeforged Quickslip Shoes | Boots |
 | 符鍛生皮長靴 | Runeforged Rawhide Boots | Boots |
 | 符鍛礁鋼脛甲 | Runeforged Reefsteel Greaves | Boots |
@@ -467,11 +540,14 @@
 | 符鍛乾草便鞋 | Runeforged Straw Sandals | Boots |
 | 符鍛鉚釘長靴 | Runeforged Studded Boots | Boots |
 | 符鍛鑲釘長靴 | Runeforged Studded Boots | Boots |
+| 符鍛鑲釘便鞋 | Runeforged Studded Sandals | Boots |
 | 符鍛塔薩里奧脛甲 | Runeforged Tasalian Greaves | Boots |
 | 符鍛縫紉輕鞋 | Runeforged Threaded Shoes | Boots |
+| 符鍛圖騰脛甲 | Runeforged Totemic Greaves | Boots |
 | 符鍛樹行者輕鞋 | Runeforged Treerunner Shoes | Boots |
 | 符鍛鑲邊脛甲 | Runeforged Trimmed Greaves | Boots |
 | 符鍛瓦爾脛甲 | Runeforged Vaal Greaves | Boots |
+| 符鍛絲絨輕鞋 | Runeforged Velour Shoes | Boots |
 | 符鍛老兵鎧靴 | Runeforged Veteran Sabatons | Boots |
 | 符鍛漫遊者輕鞋 | Runeforged Wanderer Shoes | Boots |
 | 符鍛術士護腿 | Runeforged Warlock Leggings | Boots |
@@ -497,6 +573,7 @@
 | 符煉疊層鎧靴 | Runemastered Stacked Sabatons | Boots |
 | 符煉岩石脛甲 | Runemastered Stone Greaves | Boots |
 | 符煉乾草便鞋 | Runemastered Straw Sandals | Boots |
+| 符煉鉚釘長靴 | Runemastered Studded Boots | Boots |
 | 符煉縫紉輕鞋 | Runemastered Threaded Shoes | Boots |
 | 符煉鑲邊脛甲 | Runemastered Trimmed Greaves | Boots |
 | 符煉絲絨輕鞋 | Runemastered Velour Shoes | Boots |
@@ -516,8 +593,10 @@
 | 乾草便鞋 | Straw Sandals | Boots |
 | 鉚釘長靴 | Studded Boots | Boots |
 | 鑲釘長靴 | Studded Boots | Boots |
+| 鑲釘便鞋 | Studded Sandals | Boots |
 | 塔薩里奧脛甲 | Tasalian Greaves | Boots |
 | 縫紉輕鞋 | Threaded Shoes | Boots |
+| 圖騰脛甲 | Totemic Greaves | Boots |
 | 樹行者輕鞋 | Treerunner Shoes | Boots |
 | 鑲邊脛甲 | Trimmed Greaves | Boots |
 | 瓦爾脛甲 | Vaal Greaves | Boots |
@@ -531,12 +610,15 @@
 | 信徒之弓 | Adherent Bow | Bow |
 | 砲火弓 | Artillery Bow | Bow |
 | 騎兵之弓 | Cavalry Bow | Bow |
+| 酋長長弓 | Chieftain Bow | Bow |
 | 合成弓 | Composite Bow | Bow |
 | 粗製弓 | Crude Bow | Bow |
 | 教徒之弓 | Cultist Bow | Bow |
+| 巨弓 | Double Limb Bow | Bow |
 | 雙弦弓 | Dualstring Bow | Bow |
 | 盲信之弓 | Fanatic Bow | Bow |
 | 雙子之弓 | Gemini Bow | Bow |
+| 雙肢弓 | Greatbow | Bow |
 | 防衛者之弓 | Guardian Bow | Bow |
 | 赤木之弓 | Heartwood Shortbow | Bow |
 | 重弓 | Heavy Bow | Bow |
@@ -558,6 +640,7 @@
 | 蛇木短弓 | Snakewood Shortbow | Bow |
 | 部落弓 | Tribal Bow | Bow |
 | 雙生之弓 | Twin Bow | Bow |
+| 戰弓 | Warbow | Bow |
 | 守護者之弓 | Warden Bow | Bow |
 | 狂戰者之弓 | Warmonger Bow | Bow |
 | 狂熱者之弓 | Zealot Bow | Bow |
@@ -567,6 +650,7 @@
 | 華麗之胎贈 | Ornate Wombgift | BrequelFruit |
 | 啟示之胎贈 | Revelatory Wombgift | BrequelFruit |
 | 圖章之胎贈 | Signet Wombgift | BrequelFruit |
+| 神禦輕盾 | Aegis Buckler | Buckler |
 | 遠古輕盾 | Ancient Buckler | Buckler |
 | 排列輕盾 | Array Buckler | Buckler |
 | 刃衛輕盾 | Bladeguard Buckler | Buckler |
@@ -586,6 +670,7 @@
 | 鋼板輕盾 | Plated Buckler | Buckler |
 | 脊狀輕盾 | Ridged Buckler | Buckler |
 | 環紋輕盾 | Ringed Buckler | Buckler |
+| 符鍛神禦輕盾 | Runeforged Aegis Buckler | Buckler |
 | 符鍛遠古輕盾 | Runeforged Ancient Buckler | Buckler |
 | 符鍛刃衛輕盾 | Runeforged Bladeguard Buckler | Buckler |
 | 符鍛沙漠輕盾 | Runeforged Desert Buckler | Buckler |
@@ -629,9 +714,11 @@
 | 黃玉護符 | Topaz Charm | Charm |
 | 烏鋼紋章盾 | Blacksteel Crest Shield | CrestShield |
 | 家徽紋章盾 | Blazon Crest Shield | CrestShield |
+| 神化紋章盾 | Deified Crest Shield | CrestShield |
 | 部下紋章盾 | Dekharan Crest Shield | CrestShield |
 | 遠見紋章盾 | Descry Crest Shield | CrestShield |
 | 徽印紋章盾 | Emblem Crest Shield | CrestShield |
+| 蒼天紋章盾 | Empyreal Crest Shield | CrestShield |
 | 紋刻紋章盾 | Engraved Crest Shield | CrestShield |
 | 怒視紋章盾 | Glowering Crest Shield | CrestShield |
 | 錯綜紋章盾 | Intricate Crest Shield | CrestShield |
@@ -641,8 +728,10 @@
 | 四分紋章盾 | Quartered Crest Shield | CrestShield |
 | 符鍛烏鋼紋章盾 | Runeforged Blacksteel Crest Shield | CrestShield |
 | 符鍛家徽紋章盾 | Runeforged Blazon Crest Shield | CrestShield |
+| 符鍛神化紋章盾 | Runeforged Deified Crest Shield | CrestShield |
 | 符鍛部下紋章盾 | Runeforged Dekharan Crest Shield | CrestShield |
 | 符鍛徽印紋章盾 | Runeforged Emblem Crest Shield | CrestShield |
+| 符鍛蒼天紋章盾 | Runeforged Empyreal Crest Shield | CrestShield |
 | 符鍛怒視紋章盾 | Runeforged Glowering Crest Shield | CrestShield |
 | 符鍛錯綜紋章盾 | Runeforged Intricate Crest Shield | CrestShield |
 | 符鍛響聲紋章盾 | Runeforged Jingling Crest Shield | CrestShield |
@@ -652,6 +741,7 @@
 | 符鍛先知紋章盾 | Runeforged Seer Crest Shield | CrestShield |
 | 符鍛絲克瑪紋章盾 | Runeforged Sekheman Crest Shield | CrestShield |
 | 符鍛符印紋章盾 | Runeforged Sigil Crest Shield | CrestShield |
+| 符鍛堅忍紋章盾 | Runeforged Stoic Crest Shield | CrestShield |
 | 符鍛瓦爾紋章盾 | Runeforged Vaal Crest Shield | CrestShield |
 | 符鍛剛愎紋章盾 | Runeforged Wayward Crest Shield | CrestShield |
 | 符煉家徽紋章盾 | Runemastered Blazon Crest Shield | CrestShield |
@@ -664,6 +754,7 @@
 | 先知紋章盾 | Seer Crest Shield | CrestShield |
 | 絲克瑪紋章盾 | Sekheman Crest Shield | CrestShield |
 | 符印紋章盾 | Sigil Crest Shield | CrestShield |
+| 堅忍紋章盾 | Stoic Crest Shield | CrestShield |
 | 瓦爾紋章盾 | Vaal Crest Shield | CrestShield |
 | 剛愎紋章盾 | Wayward Crest Shield | CrestShield |
 | 合金十字弓 | Alloy Crossbow | Crossbow |
@@ -671,13 +762,20 @@
 | 無情十字弓 | Bleak Crossbow | Crossbow |
 | 轟擊十字弓 | Bombard Crossbow | Crossbow |
 | 砲擊十字弓 | Cannonade Crossbow | Crossbow |
+| 徵召樂器 | Conscripted Instrument | Crossbow |
 | 絕命十字弓 | Construct Crossbow | Crossbow |
+| 笨重十字弓 | Cumbrous Crossbow | Crossbow |
+| 精巧十字弓 | Dedalian Crossbow | Crossbow |
 | 蒼涼十字弓 | Desolate Crossbow | Crossbow |
 | 雙生十字弓 | Dyad Crossbow | Crossbow |
 | 優雅十字弓 | Elegant Crossbow | Crossbow |
 | 紋刻十字弓 | Engraved Crossbow | Crossbow |
+| 秘傳十字弓 | Esoteric Crossbow | Crossbow |
+| 奢華十字弓 | Extravagant Crossbow | Crossbow |
 | 屈曲十字弓 | Flexed Crossbow | Crossbow |
 | 雙子十字弓 | Gemini Crossbow | Crossbow |
+| 煉獄十字弓 | Infernal Crossbow | Crossbow |
+| 錯綜十字弓 | Intricate Crossbow | Crossbow |
 | 臨時十字弓 | Makeshift Crossbow | Crossbow |
 | 彩繪十字弓 | Painted Crossbow | Crossbow |
 | 穿刺十字弓 | Piercing Crossbow | Crossbow |
@@ -727,9 +825,14 @@
 | 護甲片 | Armourer's Scrap | Currency |
 | 巧匠石 | Artificer's Orb | Currency |
 | 工匠碎片 | Artificer's Shard | Currency |
+| 燦燿金錠 | Auric Gold | Currency |
 | 黑暗血鐮文物 | Black Scythe Artifact | Currency |
 | 磨刀石 | Blacksmith's Whetstone | Currency |
 | 烈火熔劑 | Blazing Flux | Currency |
+| 艾爾德拉的血瓶 | Bloodvial of Eldra | Currency |
+| 科馬凱的血瓶 | Bloodvial of Komaki | Currency |
+| 瑞瑟瓦的血瓶 | Bloodvial of Rithva | Currency |
+| 瑟薇拉的血瓶 | Bloodvial of Sevira | Currency |
 | 裂痕斷片 | Breach Splinter | Currency |
 | 破碎之環文物 | Broken Circle Artifact | Currency |
 | 甲殼催化劑 | Carapace Catalyst | Currency |
@@ -743,6 +846,7 @@
 | 濃縮液態苦難 | Concentrated Liquid Suffering | Currency |
 | 核心擾亂器 | Core Destabiliser | Currency |
 | 碎雷熔劑 | Crackling Flux | Currency |
+| 腥紅鐵錠 | Crimson Iron | Currency |
 | 晦澀之鑰 | Cryptic Key | Currency |
 | 結晶腐化 | Crystallised Corruption | Currency |
 | 氣旋合金 | Cyclonic Alloy | Currency |
@@ -776,6 +880,7 @@
 | 裂痕精髓 | Essence of the Breach | Currency |
 | 無限精髓 | Essence of the Infinite | Currency |
 | 心智精髓 | Essence of the Mind | Currency |
+| 永恆金錠 | Eternal Gold | Currency |
 | 崇高石 | Exalted Orb | Currency |
 | 卓越維里西姆 | Exceptional Verisium | Currency |
 | 異域幣鑄 | Exotic Coinage | Currency |
@@ -813,6 +918,7 @@
 | 高階蛻變石 | Greater Orb of Transmutation | Currency |
 | 高階富豪石 | Greater Regal Orb | Currency |
 | 悉妮蔻拉的髮絲 | Hinekora's Lock | Currency |
+| 無救皮革 | Incurable Hide | Currency |
 | 卡瑪薩奉獻寶珠 | Kamasa's Orb of Sacrifice | Currency |
 | 科佩克奉獻寶珠 | Kopec's Orb of Sacrifice | Currency |
 | 低階磨礪精髓 | Lesser Essence of Abrasion | Currency |
@@ -891,6 +997,7 @@
 | 保存良好的脊椎 | Preserved Vertebrae | Currency |
 | 煥彩合金 | Prismatic Alloy | Currency |
 | 防護合金 | Protective Alloy | Currency |
+| 粗劣血石 | Raw Bloodstone | Currency |
 | 掠奪催化劑 | Reaver Catalyst | Currency |
 | 精製適性催化劑 | Refined Adaptive Catalyst | Currency |
 | 精製甲殼催化劑 | Refined Carapace Catalyst | Currency |
@@ -911,12 +1018,19 @@
 | 盜賊之印 | Rogue's Marker | Currency |
 | 符文合金 | Runic Alloy | Currency |
 | 符文斷片 | Runic Splinter | Currency |
+| 腥紅銀錠 | Sanguar Oil | Currency |
+| 腥紅銅錠 | Sanguar Resin | Currency |
+| 腥紅銅錠 | Sanguar Resin | Currency |
+| 腥紅皮革 | Sanguar Thread | Currency |
+| 緋紅鐵錠 | Sanguine Iron | Currency |
+| 鮮紅皮革 | Scarlet Hide | Currency |
 | 知識卷軸 | Scroll of Wisdom | Currency |
 | 破碎三曲 | Shattered Triskelion | Currency |
 | 嘶鳴催化劑 | Sibilant Catalyst | Currency |
 | 幻像斷片 | Simulacrum Splinter | Currency |
 | 飛掠催化劑 | Skittering Catalyst | Currency |
 | 君主合金 | Sovereign Alloy | Currency |
+| 君王鐵錠 | Sovereign Iron | Currency |
 | 豔陽文物 | Sun Artifact | Currency |
 | 迅捷合金 | Swift Alloy | Currency |
 | 奇術熔劑（等級10） | Thaumaturgic Flux (Level 10) | Currency |
@@ -938,6 +1052,7 @@
 | 蛻變石碎片 | Transmutation Shard | Currency |
 | 托沃的催化劑 | Tul's Catalyst | Currency |
 | 烏特雷的聖杯之徽 | Uhtred's Crest of the Chalice | Currency |
+| 不死皮革 | Undying Hide | Currency |
 | 烏爾尼多的催化劑 | Uul-Netol's Catalyst | Currency |
 | 瓦爾奧術師的灌注器 | Vaal Arcanist's Infuser | Currency |
 | 瓦爾護甲鍛造師的灌注器 | Vaal Armourer's Infuser | Currency |
@@ -948,6 +1063,7 @@
 | 古老星耀礦石 | Venerable Starlit Ore | Currency |
 | 真切星耀礦石 | Veridical Starlit Ore | Currency |
 | 維里西姆 | Verisium | Currency |
+| 朱紅金錠 | Vermilion Gold | Currency |
 | 虛空熔劑 | Void Flux | Currency |
 | 沃拉娜的鐮刀之徽 | Vorana's Crest of the Scythe | Currency |
 | 庇護星耀礦石 | Warding Starlit Ore | Currency |
@@ -957,16 +1073,26 @@
 | 出血匕首 | Bloodletting Dagger | Dagger |
 | 充能短劍 | Charged Dirk | Dagger |
 | 五指短劍 | Cinquedea | Dagger |
+| 新月匕首 | Crescent Dagger | Dagger |
 | 巫婆小刀 | Crone Knife | Dagger |
 | 紋刻小刀 | Engraved Knife | Dagger |
 | 玻璃利片 | Glass Shank | Dagger |
+| 詛咒之刃 | Hexed Blade | Dagger |
+| 砥鋒匕首 | Honed Dagger | Dagger |
 | 鎖甲破壞者 | Mail Breaker | Dagger |
+| 午夜短劍 | Midnight Dirk | Dagger |
 | 月之匕首 | Moon Dagger | Dagger |
 | 黑曜石匕首 | Obsidian Dagger | Dagger |
+| 華麗獵刀 | Ornate Knife | Dagger |
 | 格擋匕首 | Parrying Dagger | Dagger |
 | 幻影曲刃 | Phantom Kris | Dagger |
+| 穿甲匕首 | Plate Piercer | Dagger |
+| 儀式匕首 | Ritual Dagger | Dagger |
 | 簡易匕首 | Simple Dagger | Dagger |
 | 剝皮刀 | Skinning Knife | Dagger |
+| 靈體曲刃 | Spectral Kris | Dagger |
+| 風暴匕首 | Storm Dagger | Dagger |
+| 羽翼匕首 | Winged Dagger | Dagger |
 | 探險日誌 | Expedition Logbook | ExpeditionLogbook |
 | 深淵鏈錘 | Abyssal Flail | Flail |
 | 鎖鏈鏈錘 | Chain Flail | Flail |
@@ -981,6 +1107,7 @@
 | 岩石鏈錘 | Stone Flail | Flail |
 | 撕裂鏈錘 | Tearing Flail | Flail |
 | 雙生鏈錘 | Twin Flail | Flail |
+| 貧血藥劑 | Anemic Flask | Flask |
 | 高階生命藥劑 | Colossal Life Flask | Flask |
 | 高階魔力藥劑 | Colossal Mana Flask | Flask |
 | 巨大生命藥劑 | Gargantuan Life Flask | Flask |
@@ -1001,6 +1128,7 @@
 | 終極魔力藥劑 | Ultimate Mana Flask | Flask |
 | 靈鹿法器 | Antler Focus | Focus |
 | 陣列法器 | Arrayed Focus | Focus |
+| 調和法器 | Attuned Focus | Focus |
 | 水晶法器 | Crystal Focus | Focus |
 | 教徒法器 | Cultist Focus | Focus |
 | 德魯伊法器 | Druidic Focus | Focus |
@@ -1008,16 +1136,21 @@
 | 聖潔法器 | Hallowed Focus | Focus |
 | 響聲法器 | Jingling Focus | Focus |
 | 地脈法器 | Leyline Focus | Focus |
+| 神諭法器 | Oracular Focus | Focus |
 | 羽飾法器 | Plumed Focus | Focus |
+| 輝耀法器 | Radiant Focus | Focus |
 | 符文法器 | Runed Focus | Focus |
 | 符鍛靈鹿法器 | Runeforged Antler Focus | Focus |
 | 符鍛陣列法器 | Runeforged Arrayed Focus | Focus |
+| 符鍛調和法器 | Runeforged Attuned Focus | Focus |
 | 符鍛水晶法器 | Runeforged Crystal Focus | Focus |
 | 符鍛教徒法器 | Runeforged Cultist Focus | Focus |
 | 符鍛德魯伊法器 | Runeforged Druidic Focus | Focus |
+| 符鍛高雅法器 | Runeforged Elegant Focus | Focus |
 | 符鍛紋刻法器 | Runeforged Engraved Focus | Focus |
 | 符鍛聖潔法器 | Runeforged Hallowed Focus | Focus |
 | 符鍛地脈法器 | Runeforged Leyline Focus | Focus |
+| 符鍛瑪格思法器 | Runeforged Magus Focus | Focus |
 | 符鍛羽飾法器 | Runeforged Plumed Focus | Focus |
 | 符鍛符文法器 | Runeforged Runed Focus | Focus |
 | 符鍛神聖法器 | Runeforged Sacred Focus | Focus |
@@ -1045,6 +1178,7 @@
 | 編織法器 | Woven Focus | Focus |
 | 花環法器 | Wreath Focus | Focus |
 | 追隨者腕帶 | Adherent Cuffs | Gloves |
+| 奢華手套 | Adorned Gloves | Gloves |
 | 裝飾裹手 | Adorned Wraps | Gloves |
 | 陳舊腕帶 | Aged Cuffs | Gloves |
 | 遠古腕帶 | Ancient Cuffs | Gloves |
@@ -1063,6 +1197,7 @@
 | 隊長護手 | Captain Gauntlets | Gloves |
 | 指揮官護手 | Commander Gauntlets | Gloves |
 | 教徒護手 | Cultist Gauntlets | Gloves |
+| 殘毀手套 | Destroyer Mitts | Gloves |
 | 精細長手套 | Detailed Mitts | Gloves |
 | 雙層護手 | Doubled Gauntlets | Gloves |
 | 優雅長手套 | Elegant Mitts | Gloves |
@@ -1081,6 +1216,7 @@
 | 宏偉護腕 | Grand Bracers | Gloves |
 | 宏偉手鐲 | Grand Manchettes | Gloves |
 | 冷酷手套 | Grim Gloves | Gloves |
+| 硬化護腕 | Hardened Bracers | Gloves |
 | 家傳腕帶 | Heirloom Cuffs | Gloves |
 | 狩獵護腕 | Hunting Bracers | Gloves |
 | 精妙手套 | Intricate Gloves | Gloves |
@@ -1102,10 +1238,12 @@
 | 鎧甲長手套 | Plated Mitts | Gloves |
 | 亮澤護腕 | Polished Bracers | Gloves |
 | 精製護腕 | Refined Bracers | Gloves |
+| 正義腕帶 | Righteous Cuffs | Gloves |
 | 環鎖護手 | Ringmail Gauntlets | Gloves |
 | 鉚接長手套 | Riveted Mitts | Gloves |
 | 繩索腕帶 | Rope Cuffs | Gloves |
 | 符鍛追隨者腕帶 | Runeforged Adherent Cuffs | Gloves |
+| 符鍛奢華手套 | Runeforged Adorned Gloves | Gloves |
 | 符鍛裝飾裹手 | Runeforged Adorned Wraps | Gloves |
 | 符鍛陳舊腕帶 | Runeforged Aged Cuffs | Gloves |
 | 符鍛遠古腕帶 | Runeforged Ancient Cuffs | Gloves |
@@ -1117,20 +1255,26 @@
 | 符鍛緊縛護腕 | Runeforged Bound Bracers | Gloves |
 | 符鍛綑綁腕帶 | Runeforged Bound Cuffs | Gloves |
 | 符鍛帶扣裹手 | Runeforged Buckled Wraps | Gloves |
+| 符鍛拋光護手 | Runeforged Burnished Gauntlets | Gloves |
 | 符鍛指揮官護手 | Runeforged Commander Gauntlets | Gloves |
 | 符鍛教徒護手 | Runeforged Cultist Gauntlets | Gloves |
+| 符鍛殘毀手套 | Runeforged Destroyer Mitts | Gloves |
 | 符鍛精細長手套 | Runeforged Detailed Mitts | Gloves |
 | 符鍛雙層護手 | Runeforged Doubled Gauntlets | Gloves |
 | 符鍛優雅裹手 | Runeforged Elegant Wraps | Gloves |
+| 符鍛刺繡手套 | Runeforged Embroidered Gloves | Gloves |
+| 符鍛紋刻護腕 | Runeforged Engraved Bracers | Gloves |
 | 符鍛羽毛長手套 | Runeforged Feathered Mitts | Gloves |
 | 符鍛精良護腕 | Runeforged Fine Bracers | Gloves |
 | 符鍛穩固護腕 | Runeforged Firm Bracers | Gloves |
+| 符鍛隱秘裹手 | Runeforged Furtive Wraps | Gloves |
 | 符鍛紗布裹手 | Runeforged Gauze Wraps | Gloves |
 | 符鍛輝光腕帶 | Runeforged Gleaming Cuffs | Gloves |
 | 符鍛黃金手套 | Runeforged Gold Gloves | Gloves |
 | 符鍛金鑄腕帶 | Runeforged Goldcast Cuffs | Gloves |
 | 符鍛宏偉護腕 | Runeforged Grand Bracers | Gloves |
 | 符鍛冷酷手套 | Runeforged Grim Gloves | Gloves |
+| 符鍛硬化護腕 | Runeforged Hardened Bracers | Gloves |
 | 符鍛精妙手套 | Runeforged Intricate Gloves | Gloves |
 | 符鍛寶石手套 | Runeforged Jewelled Gloves | Gloves |
 | 符鍛卡爾葛腕帶 | Runeforged Kalguuran Cuffs | Gloves |
@@ -1141,16 +1285,19 @@
 | 符鍛鑄模長手套 | Runeforged Moulded Mitts | Gloves |
 | 符鍛奢靡手套 | Runeforged Opulent Gloves | Gloves |
 | 符鍛華麗腕帶 | Runeforged Ornate Cuffs | Gloves |
+| 符鍛華麗護手 | Runeforged Ornate Gauntlets | Gloves |
 | 符鍛華麗長手套 | Runeforged Ornate Mitts | Gloves |
 | 符鍛海靈鱗手套 | Runeforged Pauascale Gloves | Gloves |
 | 符鍛鎧甲護手 | Runeforged Plate Gauntlets | Gloves |
 | 符鍛亮澤護腕 | Runeforged Polished Bracers | Gloves |
 | 符鍛精製護腕 | Runeforged Refined Bracers | Gloves |
+| 符鍛正義腕帶 | Runeforged Righteous Cuffs | Gloves |
 | 符鍛環鎖護手 | Runeforged Ringmail Gauntlets | Gloves |
 | 符鍛鉚接長手套 | Runeforged Riveted Mitts | Gloves |
 | 符鍛繩索腕帶 | Runeforged Rope Cuffs | Gloves |
 | 符鍛分段護腕 | Runeforged Sectioned Bracers | Gloves |
 | 符鍛牢固裹手 | Runeforged Secured Wraps | Gloves |
+| 符鍛徽印腕帶 | Runeforged Signet Cuffs | Gloves |
 | 符鍛海妖鱗手套 | Runeforged Sirenscale Gloves | Gloves |
 | 符鍛暗淡手套 | Runeforged Sombre Gloves | Gloves |
 | 符鍛尖刺護腕 | Runeforged Spiked Bracers | Gloves |
@@ -1162,7 +1309,9 @@
 | 符鍛結實長手套 | Runeforged Stocky Mitts | Gloves |
 | 符鍛麂皮護腕 | Runeforged Suede Bracers | Gloves |
 | 符鍛淬鍊長手套 | Runeforged Tempered Mitts | Gloves |
+| 符鍛泰坦長手套 | Runeforged Titan Mitts | Gloves |
 | 符鍛撕裂手套 | Runeforged Torn Gloves | Gloves |
+| 符鍛實用裹手 | Runeforged Utility Wraps | Gloves |
 | 符鍛瓦爾手套 | Runeforged Vaal Gloves | Gloves |
 | 符鍛瓦爾長手套 | Runeforged Vaal Mitts | Gloves |
 | 符鍛瓦爾裹手 | Runeforged Vaal Wraps | Gloves |
@@ -1170,6 +1319,7 @@
 | 符鍛狂熱護手 | Runeforged Zealot Gauntlets | Gloves |
 | 符煉陳舊腕帶 | Runemastered Aged Cuffs | Gloves |
 | 符煉加固長手套 | Runemastered Bolstered Mitts | Gloves |
+| 符煉帶扣裹手 | Runemastered Buckled Wraps | Gloves |
 | 符煉拋光護手 | Runemastered Burnished Gauntlets | Gloves |
 | 符煉雙層護手 | Runemastered Doubled Gauntlets | Gloves |
 | 符煉刺繡手套 | Runemastered Embroidered Gloves | Gloves |
@@ -1203,6 +1353,7 @@
 | 符煉維里西姆腕帶 | Runemastered Verisium Cuffs | Gloves |
 | 分段護腕 | Sectioned Bracers | Gloves |
 | 牢固裹手 | Secured Wraps | Gloves |
+| 徽印腕帶 | Signet Cuffs | Gloves |
 | 海妖鱗手套 | Sirenscale Gloves | Gloves |
 | 暗淡手套 | Sombre Gloves | Gloves |
 | 尖刺護腕 | Spiked Bracers | Gloves |
@@ -1226,6 +1377,7 @@
 | 狂熱護手 | Zealot Gauntlets | Gloves |
 | 先祖頭冠 | Ancestral Tiara | Helmet |
 | 遠古護面盔 | Ancient Visor | Helmet |
+| 統治者之冠 | Archon Crown | Helmet |
 | 飛羽之面 | Avian Mask | Helmet |
 | 飛羽頭冠 | Avian Tiara | Helmet |
 | 盜賊之面 | Bandit Mask | Helmet |
@@ -1264,13 +1416,16 @@
 | 兇猛巨盔 | Fierce Greathelm | Helmet |
 | 森林之冠 | Forest Crown | Helmet |
 | 劫掠者便帽 | Freebooter Cap | Helmet |
+| 無畏之盔 | Gallant Helm | Helmet |
 | 衛士之盔 | Gladiatorial Helm | Helmet |
 | 黃金頭環 | Gold Circlet | Helmet |
 | 黃金面紗 | Golden Visage | Helmet |
 | 黃金面紗 | Golden Visage | Helmet |
+| 巨靈巨盔 | Goliath Greathelm | Helmet |
 | 宏偉面紗 | Grand Visage | Helmet |
 | 獰笑之面 | Grinning Mask | Helmet |
 | 警惕之盔 | Guarded Helm | Helmet |
+| 守護者巨盔 | Guardian Greathelm | Helmet |
 | 聖潔之冠 | Hallowed Crown | Helmet |
 | 沉重之冠 | Heavy Crown | Helmet |
 | 粗製之面 | Hewn Mask | Helmet |
@@ -1285,6 +1440,7 @@
 | 叢林頭冠 | Jungle Tiara | Helmet |
 | 卡瑪薩頭冠 | Kamasan Tiara | Helmet |
 | 綁帶兜帽 | Lace Hood | Helmet |
+| 奢華之冠 | Lavish Crown | Helmet |
 | 皮革兜帽 | Leatherbound Hood | Helmet |
 | 瑪格思頭冠 | Magus Tiara | Helmet |
 | 鎖甲之冠 | Mailed Crown | Helmet |
@@ -1292,6 +1448,7 @@
 | 假面巨盔 | Masked Greathelm | Helmet |
 | 傭兵巨盔 | Mercenary Greathelm | Helmet |
 | 狹窄兜帽 | Narrow Hood | Helmet |
+| 貴族頭環 | Noble Circlet | Helmet |
 | 高貴巨盔 | Noble Greathelm | Helmet |
 | 橡木之面 | Oak Mask | Helmet |
 | 楷模巨盔 | Paragon Greathelm | Helmet |
@@ -1299,6 +1456,7 @@
 | 羽毛便帽 | Plumed Cap | Helmet |
 | 破爛兜帽 | Rotted Hood | Helmet |
 | 符鍛先祖頭冠 | Runeforged Ancestral Tiara | Helmet |
+| 符鍛統治者之冠 | Runeforged Archon Crown | Helmet |
 | 符鍛飛羽之面 | Runeforged Avian Mask | Helmet |
 | 符鍛串珠頭環 | Runeforged Beaded Circlet | Helmet |
 | 符鍛強盜之面 | Runeforged Brigand Mask | Helmet |
@@ -1309,10 +1467,13 @@
 | 符鍛緊閉之盔 | Runeforged Closed Helm | Helmet |
 | 符鍛指揮官巨盔 | Runeforged Commander Greathelm | Helmet |
 | 符鍛海盜便帽 | Runeforged Corsair Cap | Helmet |
+| 符鍛隱蔽兜帽 | Runeforged Covert Hood | Helmet |
 | 符鍛斗篷之盔 | Runeforged Cowled Helm | Helmet |
 | 符鍛隱祕之冠 | Runeforged Cryptic Crown | Helmet |
 | 符鍛隱秘之盔 | Runeforged Cryptic Helm | Helmet |
 | 符鍛教徒之冠 | Runeforged Cultist Crown | Helmet |
+| 符鍛死亡之面 | Runeforged Death Mask | Helmet |
+| 符鍛裝飾之盔 | Runeforged Decorated Helm | Helmet |
 | 符鍛獵鹿者之兜 | Runeforged Deerstalker Hood | Helmet |
 | 符鍛沙漠便帽 | Runeforged Desert Cap | Helmet |
 | 符鍛神聖之冠 | Runeforged Divine Crown | Helmet |
@@ -1325,11 +1486,14 @@
 | 符鍛毛氈便帽 | Runeforged Felt Cap | Helmet |
 | 符鍛兇猛巨盔 | Runeforged Fierce Greathelm | Helmet |
 | 符鍛符鍛劫掠者便帽 | Runeforged Freebooter Cap | Helmet |
+| 符鍛無畏之盔 | Runeforged Gallant Helm | Helmet |
 | 符鍛衛士之盔 | Runeforged Gladiatorial Helm | Helmet |
 | 符鍛衛士之盔 | Runeforged Gladiatorial Helm | Helmet |
 | 符鍛黃金頭環 | Runeforged Gold Circlet | Helmet |
+| 符鍛巨靈巨盔 | Runeforged Goliath Greathelm | Helmet |
 | 符鍛獰笑之面 | Runeforged Grinning Mask | Helmet |
 | 符鍛警惕之盔 | Runeforged Guarded Helm | Helmet |
+| 符鍛守護者巨盔 | Runeforged Guardian Greathelm | Helmet |
 | 符鍛聖潔之冠 | Runeforged Hallowed Crown | Helmet |
 | 符鍛沉重之冠 | Runeforged Heavy Crown | Helmet |
 | 符鍛粗製之面 | Runeforged Hewn Mask | Helmet |
@@ -1343,16 +1507,22 @@
 | 符鍛叢林頭冠 | Runeforged Jungle Tiara | Helmet |
 | 符鍛卡瑪薩頭冠 | Runeforged Kamasan Tiara | Helmet |
 | 符鍛綁帶兜帽 | Runeforged Lace Hood | Helmet |
+| 符鍛奢華之冠 | Runeforged Lavish Crown | Helmet |
 | 符鍛皮革兜帽 | Runeforged Leatherbound Hood | Helmet |
+| 符鍛瑪格思頭冠 | Runeforged Magus Tiara | Helmet |
 | 符鍛殉難之冠 | Runeforged Martyr Crown | Helmet |
 | 符鍛假面巨盔 | Runeforged Masked Greathelm | Helmet |
+| 符鍛貴族頭環 | Runeforged Noble Circlet | Helmet |
 | 符鍛高貴巨盔 | Runeforged Noble Greathelm | Helmet |
 | 符鍛楷模巨盔 | Runeforged Paragon Greathelm | Helmet |
 | 符鍛輕蔑之面 | Runeforged Pariah Mask | Helmet |
+| 符鍛羽毛便帽 | Runeforged Plumed Cap | Helmet |
 | 符鍛鏽蝕巨盔 | Runeforged Rusted Greathelm | Helmet |
 | 符鍛聖徒之冠 | Runeforged Saintly Crown | Helmet |
 | 符鍛沙誓頭冠 | Runeforged Sandsworn Tiara | Helmet |
+| 符鍛守望巨盔 | Runeforged Sentinel Greathelm | Helmet |
 | 符鍛破舊兜帽 | Runeforged Shabby Hood | Helmet |
+| 符鍛陰影之面 | Runeforged Shaded Mask | Helmet |
 | 符鍛庇護之盔 | Runeforged Shielded Helm | Helmet |
 | 符鍛天冠頭冠 | Runeforged Skycrown Tiara | Helmet |
 | 符鍛翱翔之面 | Runeforged Soaring Mask | Helmet |
@@ -1365,7 +1535,9 @@
 | 符鍛符鍛捕獵者之兜 | Runeforged Trapper Hood | Helmet |
 | 符鍛部落之面 | Runeforged Tribal Mask | Helmet |
 | 符鍛嫩枝頭環 | Runeforged Twig Circlet | Helmet |
+| 符鍛暮光頭冠 | Runeforged Twilight Tiara | Helmet |
 | 符鍛隱匿之面 | Runeforged Veiled Mask | Helmet |
+| 符鍛天鵝絨便帽 | Runeforged Velvet Cap | Helmet |
 | 符鍛鍍金頭環 | Runeforged Vermeil Circlet | Helmet |
 | 符鍛毒蛇便帽 | Runeforged Viper Cap | Helmet |
 | 符鍛假面之盔 | Runeforged Visored Helm | Helmet |
@@ -1429,7 +1601,9 @@
 | 鏽蝕巨盔 | Rusted Greathelm | Helmet |
 | 聖徒之冠 | Saintly Crown | Helmet |
 | 沙誓頭冠 | Sandsworn Tiara | Helmet |
+| 守望巨盔 | Sentinel Greathelm | Helmet |
 | 破舊兜帽 | Shabby Hood | Helmet |
+| 陰影之面 | Shaded Mask | Helmet |
 | 庇護之盔 | Shielded Helm | Helmet |
 | 潛伏之面 | Skulking Mask | Helmet |
 | 天冠頭冠 | Skycrown Tiara | Helmet |
@@ -1445,6 +1619,7 @@
 | 捕獵者之兜 | Trapper Hood | Helmet |
 | 部落之面 | Tribal Mask | Helmet |
 | 嫩枝頭環 | Twig Circlet | Helmet |
+| 暮光頭冠 | Twilight Tiara | Helmet |
 | 隱匿之面 | Veiled Mask | Helmet |
 | 天鵝絨便帽 | Velvet Cap | Helmet |
 | 鍍金頭環 | Vermeil Circlet | Helmet |
@@ -1585,6 +1760,7 @@
 | 強化之錘 | Fortified Hammer | One Hand Mace |
 | 玉製棍棒 | Jade Club | One Hand Mace |
 | 卡爾葛鍛造錘 | Kalguuran Forgehammer | One Hand Mace |
+| 流明之錘 | Lumen Mace | One Hand Mace |
 | 劫掠之錘 | Marauding Mace | One Hand Mace |
 | 行軍之錘 | Marching Mace | One Hand Mace |
 | 熔火之錘 | Molten Hammer | One Hand Mace |
@@ -1619,15 +1795,25 @@
 | 焦黑短劍 | Charred Shortsword | One Hand Sword |
 | 指揮官劍 | Commander Sword | One Hand Sword |
 | 軍用長刃 | Cutlass | One Hand Sword |
+| 黑暗劍 | Dark Blade | One Hand Sword |
 | 厚背刀 | Falchion | One Hand Sword |
+| 歌德長劍 | Gothic Sword | One Hand Sword |
+| 帝國之劍 | Imperial Sword | One Hand Sword |
+| 卡爾葛短劍 | Kalguuran Shortsword | One Hand Sword |
 | 柯庇斯彎刀 | Kopis | One Hand Sword |
+| 彎刀 | Machete | One Hand Sword |
+| 梅瑟劍 | Messer | One Hand Sword |
+| 熔火短劍 | Molten Shortsword | One Hand Sword |
+| 哀悼長劍 | Mortuary Sword | One Hand Sword |
 | 符文短劍 | Runic Shortsword | One Hand Sword |
+| 軍刀 | Sabre | One Hand Sword |
 | 聖域之劍 | Sanctuary Sword | One Hand Sword |
 | 短彎刀 | Scimitar | One Hand Sword |
 | 短劍 | Shortsword | One Hand Sword |
 | 鐮劍 | Sickle Sword | One Hand Sword |
 | 殘暴之刃 | Slaughter Blade | One Hand Sword |
 | 貴重刀刃 | Treasured Blade | One Hand Sword |
+| 血族長劍 | Vampiric Sword | One Hand Sword |
 | 遠古危機碎片 | Ancient Crisis Fragment | PinnacleKey |
 | 遠古危機碎片 | Ancient Crisis Fragment | PinnacleKey |
 | 闇影呼喚 | Call of the Shadows | PinnacleKey |
@@ -1640,6 +1826,9 @@
 | 第一災厄碎片 | Primary Calamity Fragment | PinnacleKey |
 | 第二血禍碎片 | Secondary Calamity Fragment | PinnacleKey |
 | 第二災厄碎片 | Secondary Calamity Fragment | PinnacleKey |
+| 瑟薇拉的第一圖印 | Sevira's First Signet | PinnacleKey |
+| 瑟薇拉的第二圖印 | Sevira's Second Signet | PinnacleKey |
+| 瑟薇拉的第三圖印 | Sevira's Third Signet | PinnacleKey |
 | 第三血禍碎片 | Tertiary Calamity Fragment | PinnacleKey |
 | 第三災厄碎片 | Tertiary Calamity Fragment | PinnacleKey |
 | 風化危機碎片 | Weathered Crisis Fragment | PinnacleKey |
@@ -1655,6 +1844,10 @@
 | 原初搖籃 | Origin Cradle | QuestItem |
 | 原初光輝 | Origin Spark | QuestItem |
 | 渡鴉之映 | Raven's Reflection | QuestItem |
+| 腥紅銅錠 | Sanguar Resin | QuestItem |
+| 瑟薇拉的第一圖印 | Sevira's First Signet | QuestItem |
+| 瑟薇拉的第二圖印 | Sevira's Second Signet | QuestItem |
+| 瑟薇拉的第三圖印 | Sevira's Third Signet | QuestItem |
 | 破碎三曲 | Shattered Triskelion | QuestItem |
 | 再鑄三曲 | The Triskelion Reforged | QuestItem |
 | 風化危機碎片 | Weathered Crisis Fragment | QuestItem |
@@ -1704,6 +1897,8 @@
 | 雙玉戒指 | Two-Stone Ring | Ring |
 | 潛能之戒 | Unset Ring | Ring |
 | 維生之戒 | Vitalic Ring | Ring |
+| 時序權杖 | Chronal Sceptre | Sceptre |
+| 握扣權杖 | Clasped Sceptre | Sceptre |
 | 徵兆權杖 | Omen Sceptre | Sceptre |
 | 雜響權杖 | Rattling Sceptre | Sceptre |
 | 神殿權杖 | Shrine Sceptre | Sceptre |
@@ -1720,6 +1915,7 @@
 | 守護塔盾 | Bulwark Tower Shield | Shield |
 | 磨煉塔盾 | Crucible Tower Shield | Shield |
 | 教徒塔盾 | Cultist Tower Shield | Shield |
+| 忤逆塔盾 | Defiant Tower Shield | Shield |
 | 靈像塔盾 | Effigial Tower Shield | Shield |
 | 要塞塔盾 | Fortress Tower Shield | Shield |
 | 冰川堡壘 | Glacial Fortress | Shield |
@@ -1728,19 +1924,23 @@
 | 金屬塔盾 | Metalworked Tower Shield | Shield |
 | 高貴塔盾 | Noble Tower Shield | Shield |
 | 彩繪塔盾 | Painted Tower Shield | Shield |
+| 方陣塔盾 | Phalanx Tower Shield | Shield |
 | 壁壘塔盾 | Rampart Tower Shield | Shield |
 | 皇族塔盾 | Royal Tower Shield | Shield |
 | 符鍛先祖塔盾 | Runeforged Ancestor Tower Shield | Shield |
 | 符鍛障壁塔盾 | Runeforged Barricade Tower Shield | Shield |
+| 符鍛黑鋼塔盾 | Runeforged Blacksteel Tower Shield | Shield |
 | 符鍛加固塔盾 | Runeforged Braced Tower Shield | Shield |
 | 符鍛守護塔盾 | Runeforged Bulwark Tower Shield | Shield |
 | 符鍛磨煉塔盾 | Runeforged Crucible Tower Shield | Shield |
+| 符鍛忤逆塔盾 | Runeforged Defiant Tower Shield | Shield |
 | 符鍛靈像塔盾 | Runeforged Effigial Tower Shield | Shield |
 | 符鍛要塞塔盾 | Runeforged Fortress Tower Shield | Shield |
 | 符鍛黃金塔盾 | Runeforged Goldworked Tower Shield | Shield |
 | 符鍛紋章塔盾 | Runeforged Heraldric Tower Shield | Shield |
 | 符鍛高貴塔盾 | Runeforged Noble Tower Shield | Shield |
 | 符鍛彩繪塔盾 | Runeforged Painted Tower Shield | Shield |
+| 符鍛方陣塔盾 | Runeforged Phalanx Tower Shield | Shield |
 | 符鍛壁壘塔盾 | Runeforged Rampart Tower Shield | Shield |
 | 符鍛皇族塔盾 | Runeforged Royal Tower Shield | Shield |
 | 符鍛朽木塔盾 | Runeforged Splintered Tower Shield | Shield |
@@ -1768,11 +1968,14 @@
 | 阿德爾的傳承 | Aldur's Legacy | SoulCore |
 | 阿姆那姆的邪眼 | Amanamu's Gaze | SoulCore |
 | 遠古敵意符文 | Ancient Rune of Animosity | SoulCore |
+| 遠古刀刃符文 | Ancient Rune of Blades | SoulCore |
 | 遠古控制符文 | Ancient Rune of Control | SoulCore |
 | 遠古腐朽符文 | Ancient Rune of Decay | SoulCore |
 | 遠古引爆符文 | Ancient Rune of Detonation | SoulCore |
 | 遠古探索符文 | Ancient Rune of Discovery | SoulCore |
 | 遠古決鬥符文 | Ancient Rune of Dueling | SoulCore |
+| 遠古榨取符文 | Ancient Rune of Extraction | SoulCore |
+| 遠古機關符文 | Ancient Rune of Mechanism | SoulCore |
 | 遠古卓越符文 | Ancient Rune of Prowess | SoulCore |
 | 遠古復仇符文 | Ancient Rune of Retaliation | SoulCore |
 | 遠古粉碎符文 | Ancient Rune of Shattering | SoulCore |
@@ -1882,10 +2085,12 @@
 | 柯戈的邪眼 | Kurgal's Gaze | SoulCore |
 | 赫絲緹菈女士的寒冬符文 | Lady Hestra's Rune of Winter | SoulCore |
 | 傳承．艾多尼亞的自負 | Legacy of Adonia's Ego | SoulCore |
+| 傳承．幻芒聖盾 | Legacy of Aegis Aurora | SoulCore |
 | 傳承．神諭 | Legacy of Alkem Eira | SoulCore |
 | 傳承．阿莫爾．曼德拉戈拉 | Legacy of Amor Mandragora | SoulCore |
 | 傳承．拂燼 | Legacy of Ashrend | SoulCore |
 | 傳承．黑辮 | Legacy of Blackbraid | SoulCore |
+| 傳承．藍舌 | Legacy of Bluetongue | SoulCore |
 | 傳承．腦亂者 | Legacy of Brain Rattler | SoulCore |
 | 傳承．刺棘寶甲 | Legacy of Bramblejack | SoulCore |
 | 傳承．薔薇眼罩 | Legacy of Briarpatch | SoulCore |
@@ -1906,10 +2111,13 @@
 | 傳承．埃狄恩的曲牙 | Legacy of Edyrn's Tusks | SoulCore |
 | 傳承．愛勒弗 | Legacy of Elevore | SoulCore |
 | 傳承．埃里安的鵝卵石 | Legacy of Erian's Cobble | SoulCore |
+| 傳承．厄維格之杖 | Legacy of Ervig's Cane | SoulCore |
 | 傳承．符文之父的視界 | Legacy of Eyes of the Runefather | SoulCore |
 | 傳承．艾茲麥的榮光 | Legacy of Ezomyte Peak | SoulCore |
 | 傳承．毀面者 | Legacy of Facebreaker | SoulCore |
 | 傳承．狐毛鎧 | Legacy of Foxshade | SoulCore |
+| 傳承．破門者 | Legacy of Gatecrasher | SoulCore |
+| 傳承．綠獠牙 | Legacy of Greentusk | SoulCore |
 | 傳承．灰製 | Legacy of Greymake | SoulCore |
 | 傳承．獵豬 | Legacy of Hoghunt | SoulCore |
 | 傳承．賓登之角 | Legacy of Horns of Brynden | SoulCore |
@@ -1925,13 +2133,17 @@
 | 傳承．歐伯恩的壁壘 | Legacy of Obern's Bastion | SoulCore |
 | 傳承．歐洛瓦沙拉 | Legacy of Olrovasara | SoulCore |
 | 傳承．驟雨之弦 | Legacy of Quill Rain | SoulCore |
+| 傳承．赤紅短刃 | Legacy of Redbeak | SoulCore |
 | 傳承．隆德爾．德．艾佐 | Legacy of Rondel de Ezo | SoulCore |
 | 傳承．符文探求者之喚 | Legacy of Runeseeker's Call | SoulCore |
 | 傳承．瑟雷之握 | Legacy of Serle's Grit | SoulCore |
+| 傳承．瑟絲可的湯匙 | Legacy of Seske's Spoon | SoulCore |
+| 傳承．寒光劍 | Legacy of Shiversting | SoulCore |
 | 傳承．怨毒花蕊 | Legacy of Spiteful Floret | SoulCore |
 | 傳承．斯塔空加之首 | Legacy of Starkonja's Head | SoulCore |
 | 傳承．史瓦林 | Legacy of Svalinn | SoulCore |
 | 傳承．血棘 | Legacy of The Blood Thorn | SoulCore |
+| 傳承．殞落之形 | Legacy of The Fallen Formation | SoulCore |
 | 傳承．漂泊騎士 | Legacy of The Knight-errant | SoulCore |
 | 傳承．哨兵 | Legacy of The Sentry | SoulCore |
 | 傳承．微笑騎士 | Legacy of The Smiling Knight | SoulCore |
@@ -1943,6 +2155,7 @@
 | 傳承．暴政之握 | Legacy of Tyranny's Grip | SoulCore |
 | 傳承．苦行之履 | Legacy of Wanderlust | SoulCore |
 | 傳承．凱林之翼 | Legacy of Wings of Caelyn | SoulCore |
+| 傳承．寒冬嚙蝕 | Legacy of Winter's Bite | SoulCore |
 | 傳承．狼之禍 | Legacy of Wulfsbane | SoulCore |
 | 低階嫻熟符文 | Lesser Adept Rune | SoulCore |
 | 低階肉體符文 | Lesser Body Rune | SoulCore |
@@ -2099,10 +2312,12 @@
 | 鋼尖長矛 | Steelhead Spear | Spear |
 | 突擊長矛 | Striking Spear | Spear |
 | 迅疾長矛 | Swift Spear | Spear |
+| 神廟長矛 | Temple Spear | Spear |
 | 戰爭長矛 | War Spear | Spear |
 | 羽翅長矛 | Winged Spear | Spear |
 | 灰燼長杖 | Ashen Staff | Staff |
 | 鳴響長杖 | Chiming Staff | Staff |
+| 德魯伊長杖 | Druidic Staff | Staff |
 | 極寒長杖 | Gelid Staff | Staff |
 | 麻木長杖 | Paralysing Staff | Staff |
 | 棲羽長杖 | Perching Staff | Staff |
@@ -2111,13 +2326,16 @@
 | 貪婪長杖 | Ravenous Staff | Staff |
 | 死神長杖 | Reaping Staff | Staff |
 | 映像長杖 | Reflecting Staff | Staff |
+| 撕裂長杖 | Rending Staff | Staff |
 | 咆哮長杖 | Roaring Staff | Staff |
+| 腐木槳 | Rotwood Oar | Staff |
 | 神化長杖 | Sanctified Staff | Staff |
 | 電流長杖 | Voltaic Staff | Staff |
 | 統領魔符 | Alpha Talisman | Talisman |
 | 燼木魔符 | Ashbark Talisman | Talisman |
 | 變形魔符 | Changeling Talisman | Talisman |
 | 灰樹皮魔符 | Cinderbark Talisman | Talisman |
+| 譴責魔符 | Condemned Talisman | Talisman |
 | 殘酷魔符 | Cruel Talisman | Talisman |
 | 家族魔符 | Familial Talisman | Talisman |
 | 銳爪魔符 | Fang Talisman | Talisman |
@@ -2131,6 +2349,7 @@
 | 蕁麻魔符 | Nettle Talisman | Talisman |
 | 原始魔符 | Primal Talisman | Talisman |
 | 狂暴魔符 | Rabid Talisman | Talisman |
+| 咆哮魔符 | Roaring Talisman | Talisman |
 | 符鍛變形魔符 | Runeforged Changeling Talisman | Talisman |
 | 符鍛家族魔符 | Runeforged Familial Talisman | Talisman |
 | 符鍛蕁麻魔符 | Runeforged Nettle Talisman | Talisman |
@@ -2142,6 +2361,8 @@
 | 惡毒魔符 | Vicious Talisman | Talisman |
 | 伏特之牙魔符 | Voltfang Talisman | Talisman |
 | 荒林魔符 | Wildwood Talisman | Talisman |
+| 振翼魔符 | Wingbeat Talisman | Talisman |
+| 鍍金圓盾 | Aureate Targe | Targe |
 | 飛羽圓盾 | Avian Targe | Targe |
 | 巴洛克圓盾 | Baroque Targe | Targe |
 | 雕刻圓盾 | Carved Targe | Targe |
@@ -2150,12 +2371,15 @@
 | 羽毛圓盾 | Feathered Targe | Targe |
 | 皮襯圓盾 | Fur-lined Targe | Targe |
 | 耀金圓盾 | Golden Targe | Targe |
+| 宏偉圓盾 | Grand Targe | Targe |
 | 硬木圓盾 | Hardwood Targe | Targe |
 | 鐵木圓盾 | Ironwood Targe | Targe |
 | 猛獁圓盾 | Mammoth Targe | Targe |
 | 傭兵圓盾 | Mercenary Targe | Targe |
+| 鑲嵌圓盾 | Mosaic Targe | Targe |
 | 毛皮圓盾 | Pelage Targe | Targe |
 | 拋光圓盾 | Polished Targe | Targe |
+| 符鍛鍍金圓盾 | Runeforged Aureate Targe | Targe |
 | 符鍛飛羽圓盾 | Runeforged Avian Targe | Targe |
 | 符鍛巴洛克圓盾 | Runeforged Baroque Targe | Targe |
 | 符鍛雕刻圓盾 | Runeforged Carved Targe | Targe |
@@ -2163,8 +2387,10 @@
 | 符鍛新月圓盾 | Runeforged Crescent Targe | Targe |
 | 符鍛羽毛圓盾 | Runeforged Feathered Targe | Targe |
 | 符鍛耀金圓盾 | Runeforged Golden Targe | Targe |
+| 符鍛宏偉圓盾 | Runeforged Grand Targe | Targe |
 | 符鍛硬木圓盾 | Runeforged Hardwood Targe | Targe |
 | 符鍛猛獁圓盾 | Runeforged Mammoth Targe | Targe |
+| 符鍛鑲嵌圓盾 | Runeforged Mosaic Targe | Targe |
 | 符鍛毛皮圓盾 | Runeforged Pelage Targe | Targe |
 | 符鍛拋光圓盾 | Runeforged Polished Targe | Targe |
 | 符鍛翱翔圓盾 | Runeforged Soaring Targe | Targe |
@@ -2190,6 +2416,28 @@
 | 總督碑牌 | Overseer Tablet | TowerAugment |
 | 祭祀碑牌 | Ritual Tablet | TowerAugment |
 | 神廟碑牌 | Temple Tablet | TowerAugment |
+| 陶罐陷阱 | Amphora Trap | TrapTool |
+| 縱火陷阱 | Arsonist's Trap | TrapTool |
+| 編籠陷阱 | Basket Trap | TrapTool |
+| 刀刃陷阱 | Bladed Trap | TrapTool |
+| 火盆陷阱 | Brazier Trap | TrapTool |
+| 鉗咬陷阱 | Clamping Trap | TrapTool |
+| 陶泥陷阱 | Clay Trap | TrapTool |
+| 發條陷阱 | Clockwork Trap | TrapTool |
+| 導能陷阱 | Conduit Trap | TrapTool |
+| 重型陷阱 | Heavy Trap | TrapTool |
+| 鉤索陷阱 | Hook Trap | TrapTool |
+| 捕獸陷阱 | Jaw Trap | TrapTool |
+| 誘導陷阱 | Lead Trap | TrapTool |
+| 致命陷阱 | Lethal Trap | TrapTool |
+| 傑作陷阱 | Masterwork Trap | TrapTool |
+| 機械陷阱 | Mechanised Trap | TrapTool |
+| 獎章陷阱 | Medallion Trap | TrapTool |
+| 精製陷阱 | Refined Trap | TrapTool |
+| 絆索陷阱 | Snare Trap | TrapTool |
+| 尖刺陷阱 | Spike Trap | TrapTool |
+| 甕陷阱 | Urn Trap | TrapTool |
+| 電流陷阱 | Voltaic Trap | TrapTool |
 | 拱形巨斧 | Arched Greataxe | Two Hand Axe |
 | 儀式斧槍 | Ceremonial Halberd | Two Hand Axe |
 | 優雅長柄刀 | Elegant Glaive | Two Hand Axe |
@@ -2213,12 +2461,14 @@
 | 伐倒巨棍棒 | Felled Greatclub | Two Hand Mace |
 | 鍛造重錘 | Forge Maul | Two Hand Mace |
 | 巨型重錘 | Giant Maul | Two Hand Mace |
+| 巨釘錘 | Greatmace | Two Hand Mace |
 | 重型巨錘 | Heavy Greathammer | Two Hand Mace |
 | 鐵木巨錘 | Ironwood Greathammer | Two Hand Mace |
 | 麻木巨錘 | Leaden Greathammer | Two Hand Mace |
 | 巨型巨錘 | Massive Greathammer | Two Hand Mace |
 | 橡木巨錘 | Oak Greathammer | Two Hand Mace |
 | 尖銳重錘 | Pointed Maul | Two Hand Mace |
+| 精準巨錘 | Precise Greathammer | Two Hand Mace |
 | 毀滅重錘 | Ruination Maul | Two Hand Mace |
 | 符鍛崩毀重錘 | Runeforged Crumbling Maul | Two Hand Mace |
 | 符鍛教徒巨錘 | Runeforged Cultist Greathammer | Two Hand Mace |
@@ -2244,19 +2494,39 @@
 | 神殿重錘 | Temple Maul | Two Hand Mace |
 | 圖騰巨棍棒 | Totemic Greatclub | Two Hand Mace |
 | 狂熱巨錘 | Zealot Greathammer | Two Hand Mace |
+| 先祖之劍 | Ancestral Sword | Two Hand Sword |
 | 弧形彎刀 | Arced Blade | Two Hand Sword |
 | 武裝長劍 | Arming Longsword | Two Hand Sword |
+| 平衡長劍 | Balanced Longsword | Two Hand Sword |
 | 半手劍 | Bastard Sword | Two Hand Sword |
 | 酋長長劍 | Chieftain Sword | Two Hand Sword |
 | 雙手大劍 | Claymore | Two Hand Sword |
 | 腐蝕長劍 | Corroded Longsword | Two Hand Sword |
+| 貪婪之劍 | Covetous Blade | Two Hand Sword |
+| 詛咒之刃 | Cursed Blade | Two Hand Sword |
+| 恐懼長劍 | Dread Longsword | Two Hand Sword |
+| 焰形巨劍 | Flamberge | Two Hand Sword |
 | 華飾長劍 | Flourished Longsword | Two Hand Sword |
+| 宏偉巨劍 | Greatsword | Two Hand Sword |
+| 神聖長劍 | Holy Longsword | Two Hand Sword |
+| 饑渴長劍 | Hungering Longsword | Two Hand Sword |
+| 坎達劍 | Khanda | Two Hand Sword |
+| 輕盈之刃 | Lithe Blade | Two Hand Sword |
 | 蒙坦特大劍 | Montante | Two Hand Sword |
 | 蒙坦特大劍 | Montante | Two Hand Sword |
+| 華貴長劍 | Ornate Longsword | Two Hand Sword |
+| 王權長劍 | Regalia Longsword | Two Hand Sword |
 | 波紋長劍 | Rippled Longsword | Two Hand Sword |
 | 祭儀長劍 | Ritual Sword | Two Hand Sword |
+| 符鍛弧形彎刀 | Runeforged Arced Blade | Two Hand Sword |
+| 符鍛半手劍 | Runeforged Bastard Sword | Two Hand Sword |
+| 符鍛吸血長劍 | Runemastered Vampiric Longsword | Two Hand Sword |
+| 符煉吸血長劍 | Runemastered Vampiric Longsword | Two Hand Sword |
+| 符煉吸血長劍 | Runemastered Vampiric Longsword | Two Hand Sword |
+| 符煉吸血長劍 | Runemastered Vampiric Longsword | Two Hand Sword |
 | 鋸齒大劍 | Saw Blade | Two Hand Sword |
 | 暮光長劍 | Twilight Longsword | Two Hand Sword |
+| 暴君重劍 | Tyrant Blade | Two Hand Sword |
 | 吸血長劍 | Vampiric Longsword | Two Hand Sword |
 | 未切割的技能寶石 | Uncut Skill Gem | UncutSkillGem |
 | 未切割的技能寶石 | Uncut Skill Gem | UncutSkillGem |
@@ -2319,17 +2589,20 @@
 | 調和法杖 | Attuned Wand | Wand |
 | 骸骨法杖 | Bone Wand | Wand |
 | 單挑法杖 | Dueling Wand | Wand |
+| 冰冷法杖 | Frigid Wand | Wand |
 | 電能法杖 | Galvanic Wand | Wand |
 | 符煉符文尖叉 | Runemastered Runic Fork | Wand |
 | 符煉符文尖叉 | Runemastered Runic Fork | Wand |
 | 符煉符文尖叉 | Runemastered Runic Fork | Wand |
 | 符文尖叉 | Runic Fork | Wand |
+| 熾炎法杖 | Searing Wand | Wand |
 | 虹吸法杖 | Siphoning Wand | Wand |
 | 扭曲法杖 | Twisted Wand | Wand |
 | 失衡法杖 | Volatile Wand | Wand |
 | 凋零法杖 | Withered Wand | Wand |
 | 神禦細杖 | Aegis Quarterstaff | Warstaff |
 | 亙古細杖 | Aeonic Quarterstaff | Warstaff |
+| 靈魂細杖 | Anima Quarterstaff | Warstaff |
 | 電弧細杖 | Arcing Quarterstaff | Warstaff |
 | 野蠻細杖 | Barbarous Quarterstaff | Warstaff |
 | 屏障細杖 | Barrier Quarterstaff | Warstaff |
@@ -2339,10 +2612,12 @@
 | 新月細杖 | Crescent Quarterstaff | Warstaff |
 | 夢境細杖 | Dreaming Quarterstaff | Warstaff |
 | 歌德細杖 | Gothic Quarterstaff | Warstaff |
+| 優雅細杖 | Graceful Quarterstaff | Warstaff |
 | 守護細杖 | Guardian Quarterstaff | Warstaff |
 | 堅固細杖 | Hefty Quarterstaff | Warstaff |
 | 加長細杖 | Long Quarterstaff | Warstaff |
 | 月神細杖 | Lunar Quarterstaff | Warstaff |
+| 虔誠細杖 | Pious Quarterstaff | Warstaff |
 | 剃刃細杖 | Razor Quarterstaff | Warstaff |
 | 延伸細杖 | Reaching Quarterstaff | Warstaff |
 | 符鍛新月細杖 | Runeforged Crescent Quarterstaff | Warstaff |

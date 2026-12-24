@@ -3,7 +3,7 @@
 - 起始屬性: 力量 Str 11 / 敏捷 Dex 11 / 智慧 Int 7
 - PoE2DB: https://poe2db.tw/tw/Duelist
 
-> 自動產生 · 2026-12-12 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
+> 自動產生 · 2026-12-23 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
 
 ## 萬兵之主 (Master at Arms)
 
@@ -12,7 +12,7 @@
 - **Lessons in War**: Select a Skill learned from your time with a Warband · Enables a set of passives associated with the selected Skill
 - **Deadly Current**: Brinerot Arc Chains an additional time · Conduit of the Stormy Seas creates two Conduits
 - **Warband: Training**: Select a Warband to reveal new Passive Skills
-- **Lightning Strikes**: Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius
+- **Lightning Strikes**: Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within its radius
 - **Weapon Mastery: Malice**: Hits with Empowered Attacks Impale · Ambushing Hits inflict Corrupted Blood equal to 30% of Damage · +5 to Maximum Darkness
 - **The Storm Lord**: Lightning damage from Hits does not Contribute to Shock Chance · Lightning damage from Hits Contributes to Electrocution Buildup · Targets you Electrocute are Shocked
 - **Weapon Mastery: Conviction**: 20% of Blood Loss on enemies Leeched as Life on Killing Blow · Physical Damage with Hits is Lucky · Final Strikes can be performed twice in succession

@@ -7,7 +7,7 @@ import { findItem, findStat, hasCJK, toZh } from './dict.mjs';
  * @param {string[]} statSpecs  e.g. ["最大生命", "火焰抗性>=30", "+# to maximum Life>=80"]
  */
 export function buildQuery(name, statSpecs = [], opts = {}) {
-  const query = { status: { option: opts.status ?? 'online' }, stats: [{ type: 'and', filters: [] }] };
+  const query = { status: { option: opts.status ?? 'securable' }, stats: [{ type: 'and', filters: [] }] };
   const notes = [];
   if (name) {
     const hits = findItem(name);

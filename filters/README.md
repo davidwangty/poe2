@@ -1,55 +1,53 @@
-# PoE2 1.0 客製化分階段物品篩選器 (Custom Loot Filters)
+<!-- meta: updated=2026-12-24; version=1.0.1（NeverSink 1.0.3）; time=2 分鐘; for=想讓地上只亮出該撿的東西的人 -->
 
-採用 **「官方 NeverSink PoE2 1.0.1a 完整底座 ＋ 流派專屬置頂客製層」** 架構：
-- **不漏掉任何 1.0 天價掉落：** 下方保留完整 NeverSink 1.0.1a（約 5,600 行），涵蓋全遊戲即時經濟分層、1.0 新賽季 Xeno-Tierlist、神聖／魔鏡／高價傳奇與全部終局道具。
-- **本流派裝備優先高亮：** 頂部置入專屬規則，在 NeverSink 規則前優先命中。
+# 物品過濾器
 
-## 1. 暗影刺客・潛伏者破片穿刺飛鏢陷阱 (Infiltrator Trap) — 幽影紫框 `RGB 168 85 247`
+底座是完整的 **NeverSink 1.0.3**，最上面加一層你的流派要用的裝備，框成一種顏色。通貨、傳奇、賽季物品的分級都照 NeverSink 原本的設定。
 
-| 檔案 | 底座版本 | 適用階段與客製重點 |
-| --- | --- | --- |
-| [10-Infiltrator-Trap-Campaign.filter](10-Infiltrator-Trap-Campaign.filter) | NeverSink 1.0.1a **Semi-Strict** | **第 1–6 章劇情拓荒：** 幽影紫框高亮所有稀有／白藍 **陷阱武器 (`Class == "Traps"`)**、副手匕首 (`Daggers`)、高 ES 頭盔（吃 `Subterfuge Mask`）、移速鞋、閃避/EV-ES 防具、`Solar Amulet`、`Amethyst Ring` 與核心傳奇基底（`苦行之履 / 迴光之跡 / 鬧鬼 / 阿茲里的蔑視 / 阿茲里的金履 / 明恩的慧心`）。 |
-| [11-Infiltrator-Trap-EarlyMaps.filter](11-Infiltrator-Trap-EarlyMaps.filter) | NeverSink 1.0.1a **Strict** | **異界初期 (T1–T10)：** 高亮黃陷阱武器、`ilvl 75+` 頂級陷阱做裝胚子、ES 頭盔、EV/EV-ES 胸甲與鞋、`ilvl 72+` 精魂項鍊／紫晶戒與核心傳奇。 |
-| [12-Infiltrator-Trap-Endgame.filter](12-Infiltrator-Trap-Endgame.filter) | NeverSink 1.0.1a **Very-Strict** | **異界後期高速刷圖 (T11–T15+)：** 僅高亮核心傳奇與 `ilvl 80+` 頂級陷阱武器（洗 +4/+5 陷阱等級＋冷卻恢復）、精魂項鍊／紫晶戒、ES 頭盔與 EV/EV-ES 稀有防具，其餘全交由 NeverSink Very-Strict 過濾。 |
+> [!KEY] 三個步驟
+> 1. 下載你的流派、目前階段的那一個檔案。
+> 2. 放進 `文件\My Games\Path of Exile 2` 資料夾。
+> 3. 遊戲裡按 `ESC` → 選項 → 遊戲 → 物品過濾器，選那個檔案。
 
-## 2. 德魯伊・薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) — 靈翠青金框 `RGB 45 212 191`
+## 選哪一個
 
-| 檔案 | 底座版本 | 適用階段與客製重點 |
-| --- | --- | --- |
-| [07-Shaman-Minion-Campaign.filter](07-Shaman-Minion-Campaign.filter) | NeverSink 1.0.1a **Semi-Strict** | **第 1–6 章劇情拓荒：** 靈翠青金框高亮所有黃權杖、白藍權杖基底 (`Rattling/Omen/Shrine/Stoic Sceptre`)、**稀有腰帶（翻多護符欄位衝 +240 精魂！）**、ES 頭盔（洗 +召喚物等級）、紋章盾、移速鞋、ES 防具、`Solar Amulet`、`Amethyst Ring`、`Unset Ring` 與核心傳奇基底（`橡誓者 / 晨曦之擁 / 鬧鬼 / 烏勒爾之骨`）。 |
-| [08-Shaman-Minion-EarlyMaps.filter](08-Shaman-Minion-EarlyMaps.filter) | NeverSink 1.0.1a **Strict** | **異界初期 (T1–T10)：** 高亮黃權杖、`ilvl 75+` 頂級權杖胚子、`ilvl 65+` 稀有腰帶、ES 頭盔／紋章盾／防具、`ilvl 72+` 精魂項鍊／紫晶戒／無鑲嵌戒與核心傳奇。 |
-| [09-Shaman-Minion-Endgame.filter](09-Shaman-Minion-Endgame.filter) | NeverSink 1.0.1a **Very-Strict** | **異界後期高速刷圖 (T11–T15+)：** 僅高亮核心傳奇與 `ilvl 80+` 頂級權杖（洗 +4/+5 召喚物等級）、頂級腰帶、精魂項鍊／紫晶戒／無鑲嵌戒、ES 頭盔與防具，其餘全交由 NeverSink Very-Strict 過濾。 |
+階段照你現在打的地方換：劇情用 **劇情**，T1–T10 用 **輿圖初期**，T11 以上用 **輿圖後期**。愈後面顯示的東西愈少。
 
-## 3. 女巫・獄火師召喚軍團 (Infernalist Minion Army) — 熾焰橘框 `RGB 251 146 60`
+| 流派 | 框的顏色 | 劇情 | 輿圖初期 | 輿圖後期 |
+| --- | --- | --- | --- | --- |
+| **滅世螺旋弓 潛伏者** | 冰藍 | — | [13 下載](13-Infiltrator-Doomfletch-EarlyMaps.filter) | [14 下載](14-Infiltrator-Doomfletch-Endgame.filter) |
+| **陷阱 潛伏者** | 紫 | [10 下載](10-Infiltrator-Trap-Campaign.filter) | [11 下載](11-Infiltrator-Trap-EarlyMaps.filter) | [12 下載](12-Infiltrator-Trap-Endgame.filter) |
+| **召喚軍團 薩滿** | 青綠 | [07 下載](07-Shaman-Minion-Campaign.filter) | [08 下載](08-Shaman-Minion-EarlyMaps.filter) | [09 下載](09-Shaman-Minion-Endgame.filter) |
+| **召喚軍團 獄火師** | 橘 | [04 下載](04-Infernalist-Minion-Campaign.filter) | [05 下載](05-Infernalist-Minion-EarlyMaps.filter) | [06 下載](06-Infernalist-Minion-Endgame.filter) |
+| **毒爆箭、酸液調和 追獵者** | 綠 | [01 下載](01-Pathfinder-Poison-Campaign.filter) | [02 下載](02-Pathfinder-Poison-EarlyMaps.filter) | [03 下載](03-Pathfinder-Poison-Endgame.filter) |
 
-| 檔案 | 底座版本 | 適用階段與客製重點 |
-| --- | --- | --- |
-| [04-Infernalist-Minion-Campaign.filter](04-Infernalist-Minion-Campaign.filter) | NeverSink 1.0.1a **Semi-Strict** | **第 1–6 章劇情拓荒：** 熾焰橘框高亮所有黃權杖、白藍權杖基底 (`Rattling/Omen/Shrine/Stoic Sceptre`)、ES 頭盔（洗 +召喚物等級）、紋章盾、移速鞋、ES 防具、`Solar Amulet`、`Amethyst Ring`、`Unset Ring`（多 1 技能孔）與核心傳奇基底（`橡誓者 / 晨曦之擁 / 鬧鬼 / 烏勒爾之骨 / 壕溝之音`）。 |
-| [05-Infernalist-Minion-EarlyMaps.filter](05-Infernalist-Minion-EarlyMaps.filter) | NeverSink 1.0.1a **Strict** | **異界初期 (T1–T10)：** 高亮黃權杖、`ilvl 75+` 頂級權杖胚子、ES 頭盔／紋章盾／防具、`ilvl 72+` 精魂項鍊／紫晶戒／無鑲嵌戒與核心傳奇。 |
-| [06-Infernalist-Minion-Endgame.filter](06-Infernalist-Minion-Endgame.filter) | NeverSink 1.0.1a **Very-Strict** | **異界後期高速刷圖 (T11–T15+)：** 僅高亮核心傳奇與 `ilvl 80+` 頂級權杖（洗 +4/+5 召喚物等級）、精魂項鍊／紫晶戒／無鑲嵌戒、ES 頭盔與防具，其餘全交由 NeverSink Very-Strict 過濾。 |
+滅世螺旋弓沒有劇情版，因為攻略從 Lv 80 開始。
 
-## 4. 遊俠・毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) — 翡翠毒綠框 `RGB 74 222 128`
+## 有框的是什麼
 
-| 檔案 | 底座版本 | 適用階段與客製重點 |
-| --- | --- | --- |
-| [01-Pathfinder-Poison-Campaign.filter](01-Pathfinder-Poison-Campaign.filter) | NeverSink 1.0.1a **Semi-Strict** | **第 1–6 章劇情拓荒：** 毒綠高亮所有黃弓、物理/雙弦白藍弓基底、箭袋、移速鞋、純閃避/EV-ES 黃裝、`Iron Rune`、`Solar Amulet`、`Amethyst Ring` 與核心傳奇基底。 |
-| [02-Pathfinder-Poison-EarlyMaps.filter](02-Pathfinder-Poison-EarlyMaps.filter) | NeverSink 1.0.1a **Strict** | **異界初期 (T1–T10)：** 毒綠高亮黃弓/黃箭袋、`ilvl 75+` 頂級弓與箭袋胚子、`ilvl 72+` 精魂項鍊／紫晶戒、純閃避/EV-ES 黃裝與 `Iron Rune`。 |
-| [03-Pathfinder-Poison-Endgame.filter](03-Pathfinder-Poison-Endgame.filter) | NeverSink 1.0.1a **Very-Strict** | **異界後期高速刷圖 (T11–T15+)：** 僅高亮流派核心傳奇與 `ilvl 80+` 頂級弓／箭袋／精魂項鍊／紫晶戒／閃避黃裝胚子，其餘全交由 NeverSink Very-Strict 過濾。 |
+| 流派 | 劇情 | 輿圖初期 | 輿圖後期 |
+| --- | --- | --- | --- |
+| 滅世螺旋弓 | — | 核心傳奇、**所有稀有珠寶**、稀有手套和戒指、閃避鞋、胸甲、頭盔、項鍊 | 同左，只留高等級的 |
+| 陷阱 | 陷阱武器、匕首、能量護盾頭盔、鞋子 | 稀有陷阱、75 級以上的陷阱基底、項鍊、戒指 | 80 級以上的陷阱、項鍊、戒指 |
+| 薩滿 | 權杖、**稀有腰帶**、頭盔、鞋子 | 稀有權杖、75 級以上的權杖基底、65 級以上的稀有腰帶 | 80 級以上的權杖、腰帶、項鍊、戒指 |
+| 獄火師 | 權杖、能量護盾頭盔、紋章盾、鞋子 | 稀有權杖、75 級以上的權杖基底、防具 | 80 級以上的權杖、項鍊、戒指、防具 |
+| 追獵者 | 稀有弓、箭袋、鞋子、閃避防具、鐵符文 | 稀有弓和箭袋、75 級以上的弓基底 | 80 級以上的弓、箭袋、項鍊、戒指 |
 
-## 一鍵安裝到 PoE2 資料夾 (Windows PowerShell)
+> [!NOTE] 有框不等於值錢
+> 框只代表「你的流派用得到」。值錢的東西由 NeverSink 的光柱和聲音提醒，價格看 [撿什麼、怎麼賣](../kb/05-endgame/loot-and-selling-1.0.md)。
 
-```powershell
-# 一般 Documents 路徑
+## 一次全部裝好
+
+在這個資料夾打開 PowerShell：
+
+```powershell 複製全部過濾器到遊戲資料夾
 Copy-Item filters\*.filter "$env:USERPROFILE\Documents\My Games\Path of Exile 2\" -Force
-
-# 若電腦開啟了 OneDrive 同步「文件」資料夾，改用這行：
-Copy-Item filters\*.filter "$env:USERPROFILE\OneDrive\Documents\My Games\Path of Exile 2\" -Force
 ```
 
-進遊戲按 **`ESC → 選項 (Options) → 遊戲 (Game) → 物品篩選器 (Item Filters)`** 選擇對應階段即可。
+如果「文件」有用 OneDrive 同步，路徑改成 `$env:USERPROFILE\OneDrive\Documents\My Games\Path of Exile 2\`。
 
-## 之後 NeverSink 更新怎麼同步？
-只要跑一行指令，工具會自動從 GitHub (`NeverSinkDev/NeverSink-Filter-for-PoE2`) 抓最新底座並重新把你的毒爆追獵者客製層合進去：
-```powershell
-node tools/cli.mjs build-filter
-```
+## 常見問題
+
+- **畫面上有粉紅配青色的標籤：** 過濾器不認得這個物品，代表它太舊了，重新下載。
+- **換了檔案但沒有變：** 在選項裡先選別的，再選回來。
+- **NeverSink 出新版：** 執行 `node tools/cli.mjs build-filter`，會抓最新底座，再把流派的部分加回去。

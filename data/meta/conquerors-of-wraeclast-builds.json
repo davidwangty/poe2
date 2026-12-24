@@ -1,7 +1,7 @@
 {
   "leagueName": "Conquerors of Wraeclast",
   "leagueUrl": "conquerorsofwraeclast",
-  "total": 124073,
+  "total": 124053,
   "status": 0,
   "category": 0,
   "hardcore": false,
@@ -9,52 +9,52 @@
   "statistics": [
     {
       "class": "Master at Arms",
-      "percentage": 23.352328139986618,
-      "trend": 1
-    },
-    {
-      "class": "Acolyte of Chayula",
-      "percentage": 13.870507540159105,
-      "trend": 1
-    },
-    {
-      "class": "Infiltrator",
-      "percentage": 9.638185203394885,
+      "percentage": 23.142654456339482,
       "trend": -1
     },
     {
-      "class": "Deadeye",
-      "percentage": 6.134489679130162,
+      "class": "Acolyte of Chayula",
+      "percentage": 14.011511672900811,
+      "trend": -1
+    },
+    {
+      "class": "Infiltrator",
+      "percentage": 8.507996904424093,
       "trend": -1
     },
     {
       "class": "Gemling Legionnaire",
-      "percentage": 5.799998387993777,
+      "percentage": 5.557526118921708,
+      "trend": -1
+    },
+    {
+      "class": "Knight",
+      "percentage": 5.534148071714175,
       "trend": 1
     },
     {
+      "class": "Deadeye",
+      "percentage": 5.485779698181349,
+      "trend": -1
+    },
+    {
       "class": "Infernalist",
-      "percentage": 5.785490331992682,
+      "percentage": 5.409196440087708,
       "trend": -1
     },
     {
       "class": "Titan",
-      "percentage": 4.387880937220418,
+      "percentage": 4.52002450664259,
       "trend": 1
     },
     {
       "class": "Assassin",
-      "percentage": 4.20814224342906,
-      "trend": -1
-    },
-    {
-      "class": "Blood Mage",
-      "percentage": 3.014451635783314,
+      "percentage": 4.502289436347221,
       "trend": 1
     },
     {
-      "class": "Knight",
-      "percentage": 2.9830175144476057,
+      "class": "Ritualist",
+      "percentage": 3.5163807558364506,
       "trend": 1
     }
   ]

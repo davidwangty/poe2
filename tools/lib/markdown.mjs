@@ -133,7 +133,7 @@ export function render(md, ctx) {
         const kind = next || ''; next = null; const names = head.map((h) => plain(h));
         const td = (c, k) => { const t = c.match(/^\[( |x|X)\]\s*(.*)$/); return `<td${align[k] ? ` class="${align[k]}"` : ''}${names[k] ? ` data-label="${esc(names[k])}"` : ''}>${t ? task(t[1] !== ' ', t[2]) : inl(c)}</td>`; };
         const hasHead = names.some(Boolean);
-        out.push(`<div class="table ${kind}${head.length > 2 ? ' stack' : ''}"><table>${hasHead ? `<thead><tr>${head.map((h, k) => `<th${align[k] ? ` class="${align[k]}"` : ''}>${inl(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr>${head.map((_, k) => td(r[k] ?? '', k)).join('')}</tr>`).join('')}</tbody></table></div>`);
+        out.push(`<div class="table ${kind}${head.length > 2 && !/compact|wide/.test(kind) ? ' stack' : ''}"><table>${hasHead ? `<thead><tr>${head.map((h, k) => `<th${align[k] ? ` class="${align[k]}"` : ''}>${inl(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr>${head.map((_, k) => td(r[k] ?? '', k)).join('')}</tr>`).join('')}</tbody></table></div>`);
         continue;
       }
 

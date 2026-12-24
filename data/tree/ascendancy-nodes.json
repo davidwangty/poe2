@@ -209,7 +209,7 @@
     "id": "5252",
     "name": "Lightning Strikes",
     "stats": [
-      "Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius"
+      "Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within its radius"
     ],
     "ascendancy": "Master at Arms"
   },
@@ -559,7 +559,7 @@
       "You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:",
       "• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour",
       "• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour",
-      "• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation"
+      "• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation"
     ],
     "ascendancy": "Infiltrator"
   },
@@ -678,14 +678,6 @@
       "Grants Skill: <underline>{Keeper of the Flame}"
     ],
     "ascendancy": "Acolyte of Chayula"
-  },
-  {
-    "id": "18849",
-    "name": "Shaper of Winter",
-    "stats": [
-      "All Damage from Hits Contributes to Chill Magnitude"
-    ],
-    "ascendancy": "Stormweaver"
   },
   {
     "id": "19370",
@@ -1106,7 +1098,7 @@
     "id": "32905",
     "name": "Entwined Realities",
     "stats": [
-      "Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree"
+      "Non-Keystone Passive Skills in Very Large Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree"
     ],
     "ascendancy": "Oracle"
   },
@@ -1392,6 +1384,7 @@
     "id": "39640",
     "name": "Shaper of Storms",
     "stats": [
+      "All Damage from Hits Contributes to Chill Magnitude",
       "All Damage from Hits Contributes to Shock Chance"
     ],
     "ascendancy": "Stormweaver"
@@ -1896,7 +1889,7 @@
     "id": "58418",
     "name": "Expert Planning",
     "stats": [
-      "Non-Instant Skills with Cooldowns have +1 Cooldown Use",
+      "Non-Instant Skills with Cooldowns have +1 Cooldown use",
       "30% increased Cooldown Recovery Rate"
     ],
     "ascendancy": "Infiltrator"

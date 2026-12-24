@@ -16,10 +16,11 @@ const CLASS_START_ALIAS = {
 };
 
 const STAGE_STYLE = {
-  1: { name: '階段 1：早期 Lv1–25', color: '#38bdf8', glow: 'rgba(56,189,248,0.22)', fill: '#0c2436' },
-  2: { name: '階段 2：中期 Lv26–45', color: '#4ade80', glow: 'rgba(74,222,128,0.22)', fill: '#0b2919' },
-  3: { name: '階段 3：後期 Lv46–70+', color: '#f59e0b', glow: 'rgba(245,158,11,0.22)', fill: '#2e1d06' },
+  1: { name: '階段 1：早期 Lv1–25', color: '#6fb7d6', glow: 'rgba(111,183,214,0.24)', fill: '#1a2830' },
+  2: { name: '階段 2：中期 Lv26–45', color: '#93cc7c', glow: 'rgba(147,204,124,0.24)', fill: '#1f2a1a' },
+  3: { name: '階段 3：後期 Lv46–70+', color: '#e39a4c', glow: 'rgba(227,154,76,0.24)', fill: '#33230f' },
 };
+const CLASS_ZH = { shadow: '暗影刺客', witch: '女巫', ranger: '遊俠', druid: '德魯伊' };
 
 function findStartId(graph, className) {
   const want = CLASS_START_ALIAS[(className || 'ranger').toLowerCase()] || className.toUpperCase();
@@ -77,7 +78,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     const t = targets[idx];
     if (t.nodeId && graph[String(t.nodeId)]) {
       const stage = t.stage || 3;
-      resolvedTargets.push({ id: String(t.nodeId), ws: t.ws, order: resolvedTargets.length + 1, stage, name: graph[String(t.nodeId)].n, label: t.label || t.zhName || graph[String(t.nodeId)].n });
+      resolvedTargets.push({ id: String(t.nodeId), ws: t.ws, nodes: t.nodes, order: resolvedTargets.length + 1, stage, name: graph[String(t.nodeId)].n, label: t.label || t.zhName || graph[String(t.nodeId)].n });
       continue;
     }
     const ids = nameToIds.get(t.name.toLowerCase()) || [];
@@ -85,7 +86,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     const s = graph[startId];
     ids.sort((a, b) => Math.hypot(graph[a].x - s.x, graph[a].y - s.y) - Math.hypot(graph[b].x - s.x, graph[b].y - s.y));
     const stage = t.stage || (idx < Math.ceil(targets.length / 3) ? 1 : idx < Math.ceil((targets.length * 2) / 3) ? 2 : 3);
-    resolvedTargets.push({ id: ids[0], ws: t.ws, order: resolvedTargets.length + 1, stage, name: graph[ids[0]].n, label: t.label || graph[ids[0]].n });
+    resolvedTargets.push({ id: ids[0], ws: t.ws, nodes: t.nodes, order: resolvedTargets.length + 1, stage, name: graph[ids[0]].n, label: t.label || graph[ids[0]].n });
   }
 
   // Ordered routing: connect targets in exact leveling sequence (1 -> 2 -> 3 ...)
@@ -98,11 +99,15 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   for (const { id, t } of R.order) { allocated.add(id); if (!nodeStage.has(id)) nodeStage.set(id, t.stage); }
   for (const e of R.edges) {
     const k = e.a < e.b ? `${e.a}|${e.b}` : `${e.b}|${e.a}`;
-    if (!allocEdges.has(k)) allocEdges.set(k, { a: e.a, b: e.b, stage: e.t.stage });
+    if (!allocEdges.has(k)) allocEdges.set(k, { a: e.a, b: e.b, stage: e.t.stage, ws: e.ws });
   }
 
   // Layout: left map canvas (unobstructed) + right side legend panel
-  const W = 1360, H = 840, HEADER = 74, PANEL_W = 360;
+  // more than 14 targets: two legend columns, and the picture grows until every entry fits
+  const dense = resolvedTargets.length > 14, ROW = dense ? 37 : 43, COLS = dense ? 2 : 1;
+  const W = 1360, HEADER = 74, PANEL_W = dense ? 500 : 360, COL_W = PANEL_W / COLS;
+  const groups = [1, 2, 3].filter((st) => resolvedTargets.some((t) => t.stage === st)).length;
+  const H = Math.max(840, HEADER + 130 + Math.ceil((resolvedTargets.length * ROW + groups * 34) / COLS) + 60);
   const MAP_W = W - PANEL_W;
 
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
@@ -165,10 +170,10 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   // 2. Allocated edges (two-layer crisp curved arcs / lines, zero SVG filter so edges never disappear)
   const fgGlow = [];
   const fgCore = [];
-  for (const { a, b, stage } of allocEdges.values()) {
+  for (const { a, b, stage, ws } of allocEdges.values()) {
     const st = STAGE_STYLE[stage] || STAGE_STYLE[2];
     fgGlow.push(edgeSvg(a, b, ` stroke="${st.glow}" stroke-width="6.5" stroke-linecap="round"`));
-    fgCore.push(edgeSvg(a, b, ` stroke="${st.color}" stroke-width="2.6" stroke-linecap="round"`));
+    fgCore.push(edgeSvg(a, b, ` stroke="${st.color}" stroke-width="2.6" stroke-linecap="round"${ws === 2 ? ' stroke-dasharray="2 6"' : ws === 1 ? ' stroke-dasharray="9 5"' : ''}`));
   }
 
   // 3. Nodes: compact circles so inner cluster wheels stay 100% clear!
@@ -188,8 +193,8 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     if (id === startId) {
       targetNodesSvg.push(
         `<circle cx="${cx}" cy="${cy}" r="10.5" fill="rgba(223,184,107,0.28)" />` +
-        `<circle cx="${cx}" cy="${cy}" r="7.5" fill="#dfb86b" stroke="#ffffff" stroke-width="1.8" />` +
-        `<text x="${cx}" y="${cy + 3.5}" text-anchor="middle" fill="#0b0d10" font-size="9.5" font-weight="900">起</text>`
+        `<circle cx="${cx}" cy="${cy}" r="7.5" fill="#d4b679" stroke="#ffffff" stroke-width="1.8" />` +
+        `<text x="${cx}" y="${cy + 3.5}" text-anchor="middle" fill="#161412" font-size="9.5" font-weight="900">起</text>`
       );
     } else if (targetMap.has(id)) {
       const t = targetMap.get(id);
@@ -197,63 +202,63 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
       // Compact numbered dot right on the notable (r=7.2) — never hides neighboring cluster dots!
       targetNodesSvg.push(
         `<circle cx="${cx}" cy="${cy}" r="9.5" fill="${st.glow}" />` +
-        `<circle cx="${cx}" cy="${cy}" r="7.2" fill="${st.color}" stroke="#0b0d10" stroke-width="1.6" />` +
-        `<text x="${cx}" y="${cy + 3.5}" text-anchor="middle" fill="#0b0d10" font-size="10" font-weight="900">${t.order}</text>`
+        `<circle cx="${cx}" cy="${cy}" r="7.2" fill="${st.color}" stroke="#161412" stroke-width="1.6" />` +
+        `<text x="${cx}" y="${cy + 3.5}" text-anchor="middle" fill="#161412" font-size="10" font-weight="900">${t.order}</text>`
       );
     } else {
       const st = STAGE_STYLE[nodeStage.get(id)] || STAGE_STYLE[2];
       const r = n.k === 1 ? 4.8 : 3.2;
-      allocSmallNodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${st.color}" stroke="#0b0d10" stroke-width="1.1" />`);
+      allocSmallNodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${st.color}" stroke="#161412" stroke-width="1.1" />`);
     }
   }
 
   // 4. Right-hand side legend panel (clean, ordered, ZERO overlap on the passive tree!)
   const panelX = MAP_W;
   const panelItems = [];
-  let py = HEADER + 26;
+  const top = HEADER + 76, bottom = H - 84;
+  let col = 0, py = top;
+  const colX = () => panelX + col * COL_W;
+  const room = (h) => { if (py + h > bottom && col < COLS - 1) { col++; py = top; } };
 
-  panelItems.push(`<text x="${panelX + 18}" y="${py}" fill="#dfb86b" font-size="15" font-weight="700">建議點法順序（照編號點）</text>`);
-  py += 24;
+  panelItems.push(`<text x="${panelX + 18}" y="${HEADER + 26}" fill="#d4b679" font-size="15" font-weight="700">點法順序（照編號）</text>`);
   panelItems.push(
-    `<circle cx="${panelX + 26}" cy="${py - 4}" r="7.5" fill="#dfb86b" stroke="#fff" stroke-width="1.4" />` +
-    `<text x="${panelX + 26}" y="${py - 0.5}" text-anchor="middle" fill="#0b0d10" font-size="9" font-weight="900">起</text>` +
-    `<text x="${panelX + 42}" y="${py}" fill="#fde68a" font-size="13" font-weight="700">${esc(className)} 職業起點 (Lv 1)</text>`
+    `<circle cx="${panelX + 26}" cy="${HEADER + 46}" r="7.5" fill="#d4b679" stroke="#ded7cb" stroke-width="1.2" />` +
+    `<text x="${panelX + 26}" y="${HEADER + 49.5}" text-anchor="middle" fill="#161412" font-size="9" font-weight="900">起</text>` +
+    `<text x="${panelX + 42}" y="${HEADER + 50}" fill="#ded7cb" font-size="13">${esc(CLASS_ZH[className?.toLowerCase()] || className)}起點</text>`
   );
-  py += 26;
 
   for (const stNum of [1, 2, 3]) {
     const group = resolvedTargets.filter((t) => t.stage === stNum);
     if (!group.length) continue;
     const st = STAGE_STYLE[stNum];
+    room(34 + ROW);
     panelItems.push(
-      `<rect x="${panelX + 14}" y="${py - 14}" width="${PANEL_W - 28}" height="24" rx="5" fill="${st.fill}" stroke="${st.color}" stroke-width="1" />` +
-      `<line x1="${panelX + 22}" y1="${py - 2}" x2="${panelX + 40}" y2="${py - 2}" stroke="${st.color}" stroke-width="3.5" stroke-linecap="round" />` +
-      `<text x="${panelX + 48}" y="${py + 2}" fill="${st.color}" font-size="12.5" font-weight="700">${esc(stageNames?.[stNum] || st.name)}</text>`
+      `<rect x="${colX() + 12}" y="${py - 14}" width="${COL_W - 24}" height="24" fill="${st.fill}" stroke="${st.color}" stroke-width="1" />` +
+      `<text x="${colX() + 22}" y="${py + 3}" fill="${st.color}" font-size="12.5" font-weight="700">${esc(stageNames?.[stNum] || st.name)}</text>`
     );
-    py += 30;
+    py += 32;
     for (const t of group) {
       const m = t.label.match(/^([^(]+?)\s*\(([^)]+)\)$/);
       const mainName = m ? m[1].trim() : t.label;
       const subDesc = m ? m[2].trim() : '';
+      room(ROW - 8);
       panelItems.push(
-        `<circle cx="${panelX + 26}" cy="${py - 4}" r="8" fill="${st.color}" stroke="#0b0d10" stroke-width="1.4" />` +
-        `<text x="${panelX + 26}" y="${py - 0.5}" text-anchor="middle" fill="#0b0d10" font-size="10.5" font-weight="900">${t.order}</text>` +
-        `<text x="${panelX + 42}" y="${py - 1}" fill="#f1f5f9" font-size="13" font-weight="700">${esc(mainName)}</text>`
+        `<circle cx="${colX() + 26}" cy="${py - 4}" r="8.5" fill="${st.color}" stroke="#161412" stroke-width="1.2" />` +
+        `<text x="${colX() + 26}" y="${py - 0.3}" text-anchor="middle" fill="#161412" font-size="10.5" font-weight="900">${t.order}</text>` +
+        `<text x="${colX() + 42}" y="${py}" fill="#ded7cb" font-size="13" font-weight="700">${esc(mainName)}</text>` +
+        (subDesc ? `<text x="${colX() + 42}" y="${py + 15}" fill="#9a9082" font-size="11.5">${esc(subDesc)}</text>` : '')
       );
-      if (subDesc) {
-        py += 17;
-        panelItems.push(`<text x="${panelX + 42}" y="${py - 1}" fill="#9aa7b8" font-size="11.5">${esc(subDesc)}</text>`);
-      }
-      py += 26;
+      py += ROW;
     }
-    py += 8;
+    py += 4;
   }
 
   // Footnote inside panel
+  const wsNote = resolvedTargets.some((t) => t.ws) ? '長虛線＝武器組 I 的點，短虛線＝武器組 II 的點' : '小圓點＝路過必點的小點（依階段分色）';
   panelItems.push(
-    `<line x1="${panelX + 16}" y1="${H - 64}" x2="${W - 16}" y2="${H - 64}" stroke="#2a3342" stroke-width="1" />` +
-    `<text x="${panelX + 18}" y="${H - 42}" fill="#94a3b8" font-size="11.5">小圓點＝過路必點節點（依階段分色）</text>` +
-    `<text x="${panelX + 18}" y="${H - 22}" fill="#94a3b8" font-size="11.5">編號 1–${resolvedTargets.length}＝核心大點（完全無框遮擋圈內節點）</text>`
+    `<line x1="${panelX + 16}" y1="${H - 56}" x2="${W - 16}" y2="${H - 56}" stroke="#3d342b" stroke-width="1" />` +
+    `<text x="${panelX + 18}" y="${H - 35}" fill="#9a9082" font-size="11.5">${wsNote}</text>` +
+    `<text x="${panelX + 18}" y="${H - 16}" fill="#9a9082" font-size="11.5">編號 1–${resolvedTargets.length}＝大點；沒有編號的小圓點是路上的小點</text>`
   );
 
   const pts = R.points;
@@ -261,22 +266,22 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <defs>
     <radialGradient id="bgGrad" cx="45%" cy="45%" r="75%">
-      <stop offset="0%" stop-color="#13221a" />
-      <stop offset="100%" stop-color="#0b0d10" />
+      <stop offset="0%" stop-color="#1e1b18" />
+      <stop offset="100%" stop-color="#161412" />
     </radialGradient>
     <clipPath id="mapClip"><rect x="0" y="${HEADER}" width="${MAP_W}" height="${H - HEADER}" /></clipPath>
   </defs>
   <style>
     text { font-family: "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif; }
-    .bg-edge line, .bg-edge path { stroke: #202938; stroke-width: 1.1; fill: none; }
-    .bg-small { fill: #2c3748; }
-    .bg-notable { fill: #465872; }
+    .bg-edge line, .bg-edge path { stroke: #2f2822; stroke-width: 1.1; fill: none; }
+    .bg-small { fill: #453b31; }
+    .bg-notable { fill: #6b5c4a; }
   </style>
-  <rect width="${W}" height="${H}" fill="url(#bgGrad)" rx="10" />
-  <rect x="0" y="0" width="${W}" height="${HEADER}" fill="#11161f" />
-  <line x1="0" y1="${HEADER}" x2="${W}" y2="${HEADER}" stroke="#2a3342" stroke-width="1" />
-  <text x="22" y="32" fill="#dfb86b" font-size="19" font-weight="700">${esc(title || `${className} 天賦樹路線圖 (PoE2 1.0)`)}</text>
-  <text x="22" y="56" fill="#9aa7b8" font-size="12.5">依點選順序連接：起 → 1 → 2 → … → ${resolvedTargets.length}（共 ${pts} 點 · 資料來源：GGG 官方 1.0 天賦樹真實座標 · 文字移至右側避免遮擋節點）</text>
+  <rect width="${W}" height="${H}" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="${W}" height="${HEADER}" fill="#1e1b18" />
+  <line x1="0" y1="${HEADER}" x2="${W}" y2="${HEADER}" stroke="#3d342b" stroke-width="1" />
+  <text x="22" y="32" fill="#d4b679" font-size="19" font-weight="700">${esc(title || `${className} 天賦樹路線圖 (PoE2 1.0)`)}</text>
+  <text x="22" y="56" fill="#9a9082" font-size="12.5">依點選順序連接：起 → 1 → 2 → … → ${resolvedTargets.length}（共 ${pts} 點 · 座標來自 GGG 官方天賦樹）</text>
 
   <g clip-path="url(#mapClip)">
     <g class="bg-edge">${bgEdges.join('')}</g>
@@ -287,8 +292,8 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     <g>${targetNodesSvg.join('')}</g>
   </g>
 
-  <rect x="${panelX}" y="${HEADER}" width="${PANEL_W}" height="${H - HEADER}" fill="#10151e" />
-  <line x1="${panelX}" y1="${HEADER}" x2="${panelX}" y2="${H}" stroke="#2a3342" stroke-width="1.2" />
+  <rect x="${panelX}" y="${HEADER}" width="${PANEL_W}" height="${H - HEADER}" fill="#1b1815" />
+  <line x1="${panelX}" y1="${HEADER}" x2="${panelX}" y2="${H}" stroke="#3d342b" stroke-width="1.2" />
   <g>${panelItems.join('')}</g>
 </svg>
 `;

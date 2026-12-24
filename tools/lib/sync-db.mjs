@@ -115,6 +115,10 @@ export async function fetchPoe2dbPage(slug) {
     const main = html.match(/<div[^>]+class="[^"]*tab-content[^"]*"[\s\S]*/)?.[0] ?? html;
     return htmlToText(main).slice(0, 20000);
   };
-  return { slug, tw: { ...meta(tw), text: body(tw) }, us: { ...meta(us), text: body(us) } };
+  const page = { slug, tw: { ...meta(tw), text: body(tw) }, us: { ...meta(us), text: body(us) } };
+  // passive pages have no name in <title>: the official Chinese name is the first text line, the English one is the slug
+  if (!/[\u4e00-\u9fff]/.test(page.tw.title ?? '')) page.tw.title = page.tw.text.split('\n').map((l) => l.trim()).find((l) => /[\u4e00-\u9fff]/.test(l) && l.length < 24)?.replace(/ \S+ \/\d+$/, '') || page.tw.title;
+  if (/_/.test(page.us.title ?? '') || !page.us.title) page.us.title = slug.replace(/_/g, ' ');
+  return page;
 }
 

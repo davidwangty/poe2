@@ -1,4 +1,4 @@
-# Omen / Omen
+# 預兆 / Omen
 
 > 來源 https://poe2db.tw/tw/Omen · 擷取 2026-12-23T20:12:28.184Z
 

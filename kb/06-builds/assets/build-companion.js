@@ -1,35 +1,45 @@
-// Reusable PoE2 1.0 Floating Build Companion (Interactive Chinese Passive Tree + Priority Skills + Act Gear Affixes)
-window.initBuildCompanion = function initBuildCompanion(cfg) {
+// Side panel shared by all build guides: interactive passive tree, skills with supports, gear per stage.
+// initBuildCompanion({ treeData, companion }) or initBuildCompanion({ ...companion, treeData }).
+// companion.stages (optional): [{ label, short, act, pts }]. act = which actSkills/actGear entry to show, pts = points taken at the end of the stage.
+window.initBuildCompanion = function initBuildCompanion(input) {
+  const cfg = { ...(input?.companion || {}), ...(input || {}) };
   const {
     buildId = 'default',
-    accent = '#fb923c',
+    accent = '#d4b679',
     treeData: TREE = null,
     actSkills: ACT_SKILLS = {},
     actGear: ACT_GEAR = {},
-  } = cfg || {};
+    title: PANEL_TITLE = '拓荒速查',
+  } = cfg;
+  const STAGES = cfg.stages || [
+    { label: 'Act 1 (T1)', short: 'Act 1', act: 1 }, { label: 'Act 2 (T1–T2)', short: 'Act 2', act: 2 }, { label: 'Act 3 (T1–T3)', short: 'Act 3', act: 3 },
+    { label: 'Act 4 (T1–T4)', short: 'Act 4', act: 4 }, { label: 'Act 5–6 ／ 輿圖前期', short: 'Act 5–6', act: 5 }, { label: '最終成形', short: '最終成形', act: 6 },
+  ];
+  const stagePts = (st) => st.pts ?? TREE?.actMaxStep?.[String(st.act)] ?? (TREE ? TREE.totalPoints : 0);
+  const stageOfStep = (step) => STAGES.find((st) => step <= stagePts(st)) || STAGES[STAGES.length - 1];
 
   document.documentElement.style.setProperty('--comp-accent', accent);
 
-  // Inject back-to-portal link if missing
+  // Old hand-made pages have no site header: add a link back to the homepage
   const mainWrap = document.querySelector('.wrap');
-  if (mainWrap && !mainWrap.querySelector('.back-link')) {
+  if (mainWrap && !document.querySelector('.shell') && !mainWrap.querySelector('.back-link')) {
     const a = document.createElement('a');
     a.className = 'back-link';
     a.href = '../../index.html';
-    a.textContent = '← 回 PoE2 1.0 流派總覽首頁';
+    a.textContent = '← 回首頁';
     mainWrap.insertBefore(a, mainWrap.firstChild);
   }
 
   const totalPts = TREE ? TREE.totalPoints : 70;
-  const initAct1Pts = TREE?.actMaxStep?.['1'] ?? Math.min(20, totalPts);
+  const initAct1Pts = TREE ? stagePts(STAGES[0]) : 0;
 
   // Inject floating button, drawer, and tooltip DOM
   const host = document.createElement('div');
   host.innerHTML = `
-    <button id="tree-fab" title="開啟天賦樹、當下技能輔助與裝備詞條速查">◆ 拓荒法典 · Act 1 (${initAct1Pts}/${totalPts})</button>
-    <aside id="tree-drawer" aria-label="拓荒天賦、技能與裝備速查面板">
+    <button id="tree-fab" title="開啟天賦樹、技能與裝備速查"></button>
+    <aside id="tree-drawer" aria-label="天賦、技能與裝備速查面板">
       <div class="td-header">
-        <div class="td-title">◆ 拓荒速查法典</div>
+        <div class="td-title">${PANEL_TITLE}</div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
           <button class="td-btn td-tree-only" id="td-zoom-in" title="放大天賦樹">＋ 放大</button>
           <button class="td-btn td-tree-only" id="td-zoom-out" title="縮小天賦樹">－ 縮小</button>
@@ -41,27 +51,22 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
         </div>
       </div>
       <div class="td-mode-tabs">
-        <button class="td-mode-btn active" data-mode="tree">I. 天賦樹</button>
-        <button class="td-mode-btn" data-mode="skills">II. 技能與輔助</button>
-        <button class="td-mode-btn" data-mode="gear">III. 裝備詞條</button>
+        <button class="td-mode-btn active" data-mode="tree">天賦樹</button>
+        <button class="td-mode-btn" data-mode="skills">技能與輔助</button>
+        <button class="td-mode-btn" data-mode="gear">裝備</button>
       </div>
       <div class="td-controls">
-        <button class="td-btn td-act active" data-act="1">Act 1 (T1)</button>
-        <button class="td-btn td-act" data-act="2">Act 2 (T1–T2)</button>
-        <button class="td-btn td-act" data-act="3">Act 3 (T1–T3)</button>
-        <button class="td-btn td-act" data-act="4">Act 4 (T1–T4)</button>
-        <button class="td-btn td-act" data-act="5">Act 5–6 / T1–T15 (≤5D)</button>
-        <button class="td-btn td-act" data-act="6" style="border-color:#f59e0b;color:#fde68a;">★ 最終完全體 (T16/巔峰王 100D+)</button>
+        ${STAGES.map((st, i) => `<button class="td-btn td-act" data-stage="${i}">${st.label}</button>`).join('')}
         <div class="td-tree-only" style="display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--comp-gold);">
-          <span id="td-zoom-label" style="color:#94a3b8;">縮放 100%</span>
-          <input type="range" id="td-zoom-slider" min="40" max="800" value="150" style="width:78px;accent-color:#38bdf8;cursor:pointer;" />
+          <span id="td-zoom-label" style="color:#9a9082;">縮放 100%</span>
+          <input type="range" id="td-zoom-slider" min="40" max="800" value="150" style="width:78px;accent-color:#806843;cursor:pointer;" />
           <span id="td-pts-label">${initAct1Pts} / ${totalPts} 點</span>
           <input type="range" id="td-pts-slider" min="0" max="${totalPts}" value="${initAct1Pts}" style="width:88px;accent-color:var(--comp-accent);cursor:pointer;" />
         </div>
       </div>
       <div class="td-canvas-wrap" id="td-canvas-wrap">
         <canvas id="poe-tree-canvas"></canvas>
-        <div class="td-hint">拖曳平移 · 滾輪/雙指縮放 · 移到或點擊節點看中文詞綴（亮色＝已點、暗虛線＝後續目標）</div>
+        <div class="td-hint">拖曳移動，滾輪或雙指縮放，點節點看效果。實線＝這個階段已點，虛線＝之後才點。</div>
       </div>
       <div id="td-skills-pane"></div>
       <div id="td-gear-pane"></div>
@@ -96,14 +101,15 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
   const modeBtns = drawer.querySelectorAll('.td-mode-btn');
   const treeOnlyEls = drawer.querySelectorAll('.td-tree-only');
 
-  const STAGE_COLORS = { 0: '#fbbf24', 1: '#38bdf8', 2: '#4ade80', 3: '#f59e0b' };
+  const STAGE_COLORS = { 0: '#d4b679', 1: '#6fb7d6', 2: '#93cc7c', 3: '#e39a4c' };
   const CIRCLED = ['①', '②', '③', '④', '⑤', '⑥'];
   const MIN_SCALE = 0.035, MAX_SCALE = 0.85;
 
   let drawerMode = 'tree';
   let showLabels = false;
-  let curAct = Number(localStorage.getItem('poe2_comp_act_' + buildId)) || 1;
-  let curMaxStep = TREE?.actMaxStep?.[String(curAct)] ?? initAct1Pts;
+  const STORE = 'poe2_comp_stage_' + buildId;
+  let curStage = Math.min(STAGES.length - 1, Math.max(0, Number(localStorage.getItem(STORE) ?? (Number(localStorage.getItem('poe2_comp_act_' + buildId)) || 1) - 1) || 0));
+  let curMaxStep = TREE ? stagePts(STAGES[curStage]) : initAct1Pts;
   let camX = 0, camY = 0, camScale = 0.12;
   let dragging = false, dragStartX = 0, dragStartY = 0, camStartX = 0, camStartY = 0;
   let hoveredNode = null, selectedNode = null;
@@ -205,11 +211,11 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
   modeBtns.forEach(b => b.addEventListener('click', () => setDrawerMode(b.dataset.mode)));
 
   function renderSkills() {
-    const data = ACT_SKILLS[curAct] || ACT_SKILLS[5];
-    if (!data) return;
+    const data = ACT_SKILLS[STAGES[curStage].act] || ACT_SKILLS[5];
+    if (!data) { skillsPane.innerHTML = '<div class="td-spirit-bar">這篇攻略沒有技能速查資料。</div>'; return; }
     skillsPane.innerHTML =
-      `<div class="td-spirit-bar">◆ ${data.spirit}</div>` +
-      `<div class="td-prio-legend"><strong>輔助插孔順位（由左到右重要性遞減）：</strong> <span class="td-gem core">①② 基礎 2 孔必插</span> <span class="td-gem extra">③ 低階工匠石</span> <span class="td-gem extra">④ 高階工匠石</span> <span class="td-gem extra">⑤ 完美工匠石</span></div>` +
+      `<div class="td-spirit-bar">${data.spirit}</div>` +
+      `<div class="td-prio-legend"><strong>輔助照順序插：</strong> <span class="td-gem core">①② 寶石自帶 2 孔</span> <span class="td-gem extra">③ 低階工匠石</span> <span class="td-gem extra">④ 高階工匠石</span> <span class="td-gem extra">⑤ 完美工匠石</span></div>` +
       data.items.map(it => `
         <div class="td-skill-card">
           <div class="td-skill-head">
@@ -223,11 +229,11 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
   }
 
   function renderGear() {
-    const data = ACT_GEAR[curAct] || ACT_GEAR[5];
-    if (!data) return;
+    const data = ACT_GEAR[STAGES[curStage].act] || ACT_GEAR[5];
+    if (!data) { gearPane.innerHTML = '<div class="td-spirit-bar">這篇攻略沒有裝備速查資料。</div>'; return; }
     gearPane.innerHTML =
-      `<div class="td-spirit-bar">◆ ${data.summary}</div>` +
-      `<div class="td-regex-box"><code>${data.regex}</code><button class="td-btn" id="td-copy-regex">複製商店 Regex</button></div>` +
+      `<div class="td-spirit-bar">${data.summary}</div>` +
+      (data.regex ? `<div class="td-regex-box"><code>${data.regex}</code><button class="td-btn" id="td-copy-regex">複製商店搜尋字</button></div>` : '') +
       data.slots.map(s => `
         <div class="td-skill-card">
           <div class="td-skill-head"><strong style="color:var(--comp-gold);font-size:13.5px;">${s.slot}</strong></div>
@@ -237,22 +243,18 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
     const btn = document.getElementById('td-copy-regex');
     if (btn) btn.addEventListener('click', async () => {
       await navigator.clipboard.writeText(data.regex);
-      btn.textContent = '已複製!';
-      setTimeout(() => btn.textContent = '複製商店 Regex', 1200);
+      btn.textContent = '已複製';
+      setTimeout(() => btn.textContent = '複製商店搜尋字', 1200);
     });
   }
 
-  function setProgress(pts, act) {
+  function setProgress(pts, stage) {
     curMaxStep = Math.max(0, Math.min(totalPts, pts));
-    if (act) { curAct = act; localStorage.setItem('poe2_comp_act_' + buildId, String(act)); }
+    if (stage != null) { curStage = stage; localStorage.setItem(STORE, String(stage)); }
     ptsSlider.value = curMaxStep;
     ptsLabel.textContent = `${curMaxStep} / ${totalPts} 點`;
-    fab.textContent = curAct === 6
-      ? `◆ 拓荒法典 · 最終完全體 (${curMaxStep}/${totalPts})`
-      : curAct === 5
-      ? `◆ 拓荒法典 · T1–T15 (${curMaxStep}/${totalPts})`
-      : `◆ 拓荒法典 · Act ${curAct} (${curMaxStep}/${totalPts})`;
-    actBtns.forEach(b => b.classList.toggle('active', Number(b.dataset.act) === curAct));
+    fab.textContent = `${PANEL_TITLE} · ${STAGES[curStage].short || STAGES[curStage].label}`;
+    actBtns.forEach(b => b.classList.toggle('active', Number(b.dataset.stage) === curStage));
     chipsBox.querySelectorAll('.td-chip').forEach(ch => ch.classList.toggle('lit', Number(ch.dataset.step) <= curMaxStep));
     if (drawerMode === 'skills') renderSkills();
     else if (drawerMode === 'gear') renderGear();
@@ -292,20 +294,17 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
   });
   document.getElementById('td-wide').addEventListener('click', (e) => {
     drawer.classList.toggle('wide');
-    e.target.textContent = drawer.classList.contains('wide') ? '⤡ 窄欄' : '⤢ 寬屏';
+    e.target.textContent = drawer.classList.contains('wide') ? '窄欄' : '寬屏';
     setTimeout(() => { resizeCanvas(); focusActiveProgress(); }, 220);
   });
   actBtns.forEach(b => b.addEventListener('click', () => {
-    const a = Number(b.dataset.act);
-    const pts = TREE?.actMaxStep?.[String(a)] ?? totalPts;
-    setProgress(pts, a);
+    const i = Number(b.dataset.stage);
+    setProgress(stagePts(STAGES[i]), i);
     if (drawerMode === 'tree') focusActiveProgress();
   }));
   ptsSlider.addEventListener('input', () => {
     const pts = Number(ptsSlider.value);
-    let a = 1;
-    if (TREE?.actMaxStep) for (const k of [1, 2, 3, 4, 5]) if (pts > (TREE.actMaxStep[String(k - 1)] || 0)) a = k;
-    setProgress(pts, a);
+    setProgress(pts, STAGES.indexOf(stageOfStep(pts)));
   });
 
   function drawEdge(ctx, n1, n2, arc) {
@@ -332,7 +331,7 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
     ctx.clearRect(0, 0, w, h);
 
     ctx.lineWidth = Math.max(0.8, 14 * camScale);
-    ctx.strokeStyle = '#1f2937';
+    ctx.strokeStyle = '#2f2822';
     for (const [a, b, arc] of TREE.bgEdges) {
       const n1 = nodeById.get(a), n2 = nodeById.get(b);
       if (n1 && n2) drawEdge(ctx, n1, n2, arc);
@@ -344,10 +343,10 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
       const rad = Math.max(1.8, (n.k === 1 ? 54 : n.k === 2 ? 68 : 30) * camScale);
       const isFocus = (hoveredNode && hoveredNode.id === n.id) || (selectedNode && selectedNode.id === n.id);
       ctx.beginPath(); ctx.arc(sx, sy, rad, 0, Math.PI * 2);
-      ctx.fillStyle = isFocus ? '#475569' : (n.k === 1 ? '#334155' : n.k === 2 ? '#475569' : '#1e293b');
+      ctx.fillStyle = isFocus ? '#806843' : (n.k === 1 ? '#5a4c3d' : n.k === 2 ? '#806843' : '#3d342b');
       ctx.fill();
       if (isFocus) {
-        ctx.lineWidth = 2; ctx.strokeStyle = '#fbbf24'; ctx.stroke();
+        ctx.lineWidth = 2; ctx.strokeStyle = '#d4b679'; ctx.stroke();
       }
     }
 
@@ -373,7 +372,7 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
       const [sx, sy] = worldToScreen(n.x, n.y);
       if (sx < -40 || sx > w + 40 || sy < -40 || sy > h + 40) continue;
       const active = n.step <= curMaxStep;
-      const col = STAGE_COLORS[n.st] || '#fbbf24';
+      const col = STAGE_COLORS[n.st] || '#d4b679';
       const isStart = n.k === 3, isNotable = n.ord > 0 || n.k === 1;
       const baseR = isStart ? 80 : isNotable ? 62 : 34;
       const rad = Math.max(isStart ? 9.5 : isNotable ? 7.5 : 3.2, baseR * camScale);
@@ -382,11 +381,11 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
       ctx.save();
       if (active || isFocus) {
         ctx.beginPath(); ctx.arc(sx, sy, rad + (isFocus ? 4 : 2), 0, Math.PI * 2);
-        ctx.fillStyle = isFocus ? 'rgba(255,255,255,0.28)' : 'rgba(251,146,60,0.20)';
+        ctx.fillStyle = isFocus ? 'rgba(222,215,203,0.30)' : 'rgba(212,182,121,0.20)';
         ctx.fill();
       }
       ctx.beginPath(); ctx.arc(sx, sy, rad, 0, Math.PI * 2);
-      ctx.fillStyle = active ? (isStart ? '#3b1d06' : isNotable ? '#131d29' : '#0f172a') : '#0b0e14';
+      ctx.fillStyle = active ? (isStart ? '#561a1a' : isNotable ? '#2a231c' : '#211c17') : '#161412';
       ctx.fill();
       ctx.lineWidth = isFocus ? 2.4 : isNotable || isStart ? 1.8 : 1.3;
       ctx.strokeStyle = isFocus ? '#ffffff' : col;
@@ -394,17 +393,17 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
       ctx.stroke();
 
       if (isStart || n.ord > 0) {
-        ctx.fillStyle = active ? '#ffffff' : '#94a3b8';
+        ctx.fillStyle = active ? '#ffffff' : '#9a9082';
         ctx.font = `800 ${Math.max(9.5, Math.min(15, rad * 1.1))}px "Microsoft JhengHei", sans-serif`;
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.fillText(isStart ? '起' : String(n.ord), sx, sy + 0.5);
         if (showLabels && camScale >= 0.085) {
           ctx.font = `700 ${Math.max(10, Math.min(13, rad * 0.9))}px "Microsoft JhengHei", sans-serif`;
           const lbl = n.n;
-          ctx.fillStyle = 'rgba(10,12,16,0.82)';
+          ctx.fillStyle = 'rgba(22,20,18,0.86)';
           const tw = ctx.measureText(lbl).width + 8;
           ctx.fillRect(sx - tw / 2, sy + rad + 3, tw, 16);
-          ctx.fillStyle = active ? '#fde68a' : '#94a3b8';
+          ctx.fillStyle = active ? '#d4b679' : '#9a9082';
           ctx.fillText(lbl, sx, sy + rad + 11);
         }
       }
@@ -441,16 +440,16 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
     document.getElementById('tt-sub').textContent = isStart
       ? '職業起始節點'
       : isNotable
-        ? (n.ord ? `核心大點 #${n.ord} · Act ${n.act}` : '周圍天賦大點（未配置）')
-        : (isAlloc ? `過路小點 · 第 ${n.step} 點` : '過路小點（未配置）');
+        ? (n.ord ? `第 ${n.ord} 個大點 · ${stageOfStep(n.step).short || stageOfStep(n.step).label}` : '這條路線不點的大點')
+        : (isAlloc ? `路上的小點 · 第 ${n.step} 點` : '這條路線不點的小點');
     document.getElementById('tt-stats').innerHTML = (n.s && n.s.length)
       ? n.s.map(s => `<div>• ${s}</div>`).join('')
-      : '<div>• 周圍非核心路線節點（可依終局缺口自行補點）</div>';
+      : '<div>• 沒有中文敘述，請在遊戲內查看</div>';
     document.getElementById('tt-meta').innerHTML = isAlloc
       ? (n.step <= curMaxStep
-        ? `<span style="color:#4ade80;">✓ 目前進度已點出（第 ${n.step} / ${totalPts} 點）</span>`
-        : `<span style="color:#f59e0b;">○ 後續預定點出（第 ${n.step} / ${totalPts} 點 · Act ${n.act}）</span>`)
-      : '非本流派核心路線節點';
+        ? `<span style="color:#93cc7c;">這個階段已點（第 ${n.step} / ${totalPts} 點）</span>`
+        : `<span style="color:#e39a4c;">之後才點（第 ${n.step} / ${totalPts} 點，${stageOfStep(n.step).label}）</span>`)
+      : '不在路線上';
     tooltip.style.display = 'block';
     const tw = tooltip.offsetWidth || 260, th = tooltip.offsetHeight || 110;
     tooltip.style.left = Math.min(window.innerWidth - tw - 12, Math.max(12, cx + 16)) + 'px';
@@ -515,7 +514,7 @@ window.initBuildCompanion = function initBuildCompanion(cfg) {
   canvas.addEventListener('touchend', () => { dragging = false; lastTouchDist = 0; });
   window.addEventListener('resize', resizeCanvas);
 
-  setProgress(curMaxStep, curAct);
+  setProgress(curMaxStep, curStage);
 
   // Force clean .filter file downloads (prevents browsers opening raw text in tab)
   if (!window.__poe2FilterDownloadBound) {

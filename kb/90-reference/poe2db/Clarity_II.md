@@ -1,8 +1,10 @@
-# 清晰 II / Clarity_II
+# 清晰 II / Clarity II
 
-> 來源 https://poe2db.tw/tw/Clarity_II · 擷取 2026-12-22T01:19:15.675Z
+> 來源 https://poe2db.tw/tw/Clarity_II · 擷取 2026-12-23T22:40:27.387Z
 
 **說明:** 輔助持續的增益效果技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
+
+**Description:** Supports Persistent Buff Skills, causing you to gain increased Mana Regeneration while the Skill is active.
 
 ## 繁中內容
 
@@ -410,9 +412,11 @@ SupportGemClarityTwo ">
  Fire Spell on Hit While active, gains Energy when you Hit enemies with Melee Attacks and triggers socketed Fire spells on reaching maximum Energy .
  Void Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit .
  Void Illusion
- Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The same explosion is also Triggered if you are Hit while Sprinting .
+ Shadow Illusion While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit . The similar explosion is also Triggered if you are Hit while Sprinting .
  Shadow Illusion
+ Create Shade
+ Shade Explosion
+ Sprint Explosion
  Crackling Palm When you Hit with Unarmed Melee Attacks , calls down lightning bolts which deal Unarmed Attack damage to all surrounding enemies.
- Future-Past Hinekora observes your Future-Past granting you the opportunity to subvert a lesser fate. After a period of Hindsight, she will grant you her Foresight, which prevents you from avoiding Hits while Dodge Rolling. When you are Hit while Dodge Rolling, Hinekora restores you to full Life immediately before taking damage from the Hit, and grants you Sight Beyond Sight, which prevents you from dying.
- Briarpatch While active, a portion o
+ Future-Past Hinekora observes your Future-Past granting you the opportunity to subvert a lesser fate. After a period of Hindsight, she will grant you her Foresight, which prevents you from avoiding Hits while Dodge Rolling. When you are Hit while Dodge Rolling, Hinekora restores you to full Life immediately before taking damage from the Hit, and grants you Sight Beyond Sight, which prevents y
 ```

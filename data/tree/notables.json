@@ -554,7 +554,7 @@
     "id": "4534",
     "name": "Piercing Shot",
     "stats": [
-      "50% chance to Pierce an Enemy"
+      "+50% Surpassing chance to Pierce a target"
     ]
   },
   {
@@ -704,7 +704,7 @@
     "id": "5284",
     "name": "Shredding Force",
     "stats": [
-      "10% increased Critical Damage Bonus for each Enemy you've Pinned in the past 8 seconds"
+      "10% increased Critical Damage Bonus for each Enemy you've Pinned in the past 8 seconds, up to 50%"
     ]
   },
   {
@@ -1327,6 +1327,13 @@
     ]
   },
   {
+    "id": "9609",
+    "name": "Prospero's Pact",
+    "stats": [
+      "Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:\n•First Trap: 11% chance for Damage with Hits to be Lucky\n•Second Trap: 33% chance for Damage with Hits to be Lucky\n•Third Trap: 66% chance for Damage with Hits to be Lucky"
+    ]
+  },
+  {
     "id": "9642",
     "name": "Dampening Shield",
     "stats": [
@@ -1583,7 +1590,7 @@
     "id": "11366",
     "name": "Volcanic Skin",
     "stats": [
-      "Gain 8% of Damage as Extra Fire Damage",
+      "Gain 10% of Damage as Extra Fire Damage",
       "+20% to Fire Resistance"
     ]
   },
@@ -1812,6 +1819,7 @@
     "name": "Stormwalker",
     "stats": [
       "Gain 15% of Damage as Extra Lightning Damage while on Shocked Ground",
+      "5% reduced Movement Speed Penalty from using Lightning Skills while moving",
       "40% reduced effect of Shock on you"
     ]
   },
@@ -2148,6 +2156,14 @@
     ]
   },
   {
+    "id": "16395",
+    "name": "Harmony of Elements",
+    "stats": [
+      "+1% to all Maximum Elemental Resistances",
+      "25% increased Exposure Effect"
+    ]
+  },
+  {
     "id": "16466",
     "name": "Mental Alacrity",
     "stats": [
@@ -2398,6 +2414,7 @@
     "id": "18086",
     "name": "Breath of Ice",
     "stats": [
+      "15% increased Cold Damage",
       "Damage Penetrates 15% Cold Resistance",
       "+10 to Intelligence"
     ]
@@ -2503,8 +2520,8 @@
     "id": "19125",
     "name": "Potent Incantation",
     "stats": [
-      "30% increased Spell Damage",
-      "5% reduced Cast Speed"
+      "25% increased Spell Damage",
+      "25% increased Mana Cost Efficiency while on Low Mana"
     ]
   },
   {
@@ -3127,6 +3144,7 @@
     "id": "24655",
     "name": "Breath of Fire",
     "stats": [
+      "15% increased Fire Damage",
       "Damage Penetrates 15% Fire Resistance",
       "+10 to Strength"
     ]
@@ -3455,9 +3473,10 @@
   },
   {
     "id": "27417",
-    "name": "Prospero's Pact",
+    "name": "Explosives Expert",
     "stats": [
-      "Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:\n•First Trap: 11% chance for Damage with Hits to be Lucky\n•Second Trap: 33% chance for Damage with Hits to be Lucky\n•Third Trap: 66% chance for Damage with Hits to be Lucky"
+      "15% reduced Trap Detonation Time",
+      "40% increased Critical Damage Bonus with Traps"
     ]
   },
   {
@@ -4420,6 +4439,7 @@
     "id": "35324",
     "name": "Burnout",
     "stats": [
+      "+1 to Level of all Fire Skills",
       "Ignites you inflict deal Damage 15% faster"
     ]
   },
@@ -5367,7 +5387,7 @@
     "id": "42781",
     "name": "Clean Shot",
     "stats": [
-      "15% chance to Pierce an Enemy",
+      "+15% Surpassing chance to Pierce a target",
       "15% increased Projectile Damage"
     ]
   },
@@ -5436,7 +5456,7 @@
     "id": "43250",
     "name": "Adaptive Skin",
     "stats": [
-      "+1% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently"
+      "+2% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently"
     ]
   },
   {
@@ -6151,7 +6171,8 @@
     "name": "Frostwalker",
     "stats": [
       "Gain 15% of Damage as Extra Cold Damage while on Chilled Ground",
-      "40% reduced Effect of Chill on you"
+      "40% reduced Effect of Chill on you",
+      "5% reduced Movement Speed Penalty from using Cold Skills while moving"
     ]
   },
   {
@@ -6797,7 +6818,7 @@
     "id": "53287",
     "name": "Engineering Enigma",
     "stats": [
-      "Skills which Throw Traps have +1 Cooldown Use"
+      "Skills which Throw Traps have +1 Cooldown use"
     ]
   },
   {
@@ -6971,7 +6992,7 @@
     "name": "Firestarter",
     "stats": [
       "80% increased Flammability Magnitude",
-      "Enemies Ignited by you have -5% to Fire Resistance"
+      "Enemies Ignited by you have -15% to Fire Resistance"
     ]
   },
   {
@@ -7002,7 +7023,7 @@
     "id": "55060",
     "name": "Shrapnel",
     "stats": [
-      "30% chance to Pierce an Enemy",
+      "+30% Surpassing chance to Pierce a target",
       "Projectiles have 10% chance to Chain an additional time from terrain"
     ]
   },
@@ -7818,6 +7839,7 @@
     "id": "61338",
     "name": "Breath of Lightning",
     "stats": [
+      "15% increased Lightning Damage",
       "Damage Penetrates 15% Lightning Resistance",
       "+10 to Dexterity"
     ]
@@ -7987,7 +8009,8 @@
     "name": "Flamewalker",
     "stats": [
       "Gain 15% of Damage as Extra Fire Damage while on Ignited Ground",
-      "40% reduced Magnitude of Ignite on you"
+      "40% reduced Magnitude of Ignite on you",
+      "5% reduced Movement Speed Penalty from using Fire Skills while moving"
     ]
   },
   {
@@ -8119,6 +8142,13 @@
     "stats": [
       "Enemies you Mark have 10% reduced Accuracy Rating",
       "Enemies you Mark take 10% increased Damage"
+    ]
+  },
+  {
+    "id": "64037",
+    "name": "Infinite Incantation",
+    "stats": [
+      "6% increased Cast Speed per Spell Echoed Recently, up to 30%"
     ]
   },
   {
