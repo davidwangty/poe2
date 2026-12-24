@@ -1,723 +1,98 @@
 <!DOCTYPE html>
+<!-- 由 kb/05-endgame/atlas-and-waystones.md 產生。請改 .md，再執行 node tools/cli.mjs build-site -->
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 1.0《瓦爾克拉斯征服者》異界輿圖完整攻略（天賦／大師／陣營／高收益農法）</title>
-  <link rel="stylesheet" href="../06-builds/assets/poe2-theme.css" />
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; line-height: 1.68; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 18px 84px; }
-    .back-link {
-      display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px;
-      color: var(--gold, #d4b679); text-decoration: none; font-size: 13px; font-weight: 700;
-      padding: 5px 12px; border: 1px solid rgba(212,182,121,0.35); background: rgba(212,182,121,0.08);
-    }
-    .back-link:hover { border-color: #d4b679; }
-    header.hero { padding: 26px 30px; margin-bottom: 18px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-    .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border: 1px solid var(--border, #35302a); color: var(--muted, #9a9184); }
-    .badge.gold { color: var(--gold, #d4b679); border-color: rgba(212,182,121,0.45); background: rgba(212,182,121,0.12); }
-    .badge.green { color: #4ade80; border-color: rgba(74,222,128,0.4); background: rgba(74,222,128,0.1); }
-    .badge.purple { color: #c084fc; border-color: rgba(192,132,252,0.4); background: rgba(192,132,252,0.12); }
-    h1 { margin: 0 0 8px; font-size: 27px; }
-    .subtitle { margin: 0; font-size: 14.5px; color: var(--muted, #9a9184); }
-    nav.toc {
-      position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 7px;
-      padding: 10px 0; margin-bottom: 20px; background: rgba(17, 15, 13, 0.95);
-      border-bottom: 1px solid var(--border, #35302a);
-    }
-    nav.toc a {
-      color: var(--text, #cbc3b6); text-decoration: none; font-size: 12.8px; font-weight: 600;
-      padding: 5px 10px; border: 1px solid var(--border, #35302a); background: var(--panel, #1e1b18);
-    }
-    nav.toc a:hover { border-color: var(--gold, #d4b679); color: var(--gold, #d4b679); }
-    section { padding: 22px 24px; margin-bottom: 20px; }
-    h2 { margin: 0 0 14px; font-size: 20px; padding-bottom: 8px; }
-    h3 { margin: 18px 0 8px; font-size: 16px; color: var(--gold, #d4b679); }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
-    th, td { border: 1px solid var(--border, #35302a); padding: 9px 10px; text-align: left; vertical-align: top; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
-    .card { padding: 15px 17px; border: 1px solid var(--border, #35302a); background: rgba(255,255,255,0.02); }
-    .card.accent-gold { border-top: 3px solid #d4b679; }
-    .card.accent-green { border-top: 3px solid #4ade80; }
-    .card.accent-purple { border-top: 3px solid #c084fc; }
-    .card.accent-fire { border-top: 3px solid #fb923c; }
-    .card.accent-teal { border-top: 3px solid #2dd4bf; }
-    .card-title { font-weight: 700; margin-bottom: 6px; font-size: 15.5px; color: var(--gold, #d4b679); }
-    .callout {
-      padding: 13px 16px; margin: 14px 0; font-size: 13.8px;
-      border: 1px solid var(--border, #35302a); border-left: 4px solid var(--gold, #d4b679);
-      background: rgba(212,182,121,0.06);
-    }
-    .callout.danger { border-left-color: #f87171; background: rgba(248,113,113,0.08); }
-    .callout.tip { border-left-color: #4ade80; background: rgba(74,222,128,0.07); }
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 14px; }
-    .tab-btn {
-      cursor: pointer; font-size: 13px; font-weight: 700; padding: 7px 14px;
-      border: 1px solid var(--border, #35302a); background: var(--panel, #1e1b18); color: var(--muted, #9a9184);
-      font-family: inherit;
-    }
-    .tab-btn.active {
-      color: #0b0d10; background: var(--gold, #d4b679); border-color: var(--gold, #d4b679);
-    }
-    .tab-pane { display: none; }
-    .tab-pane.active { display: block; }
-    .step-list { counter-reset: st; list-style: none; padding: 0; margin: 10px 0; }
-    .step-list li {
-      counter-increment: st; position: relative; padding: 10px 14px 10px 44px; margin-bottom: 10px;
-      background: rgba(255,255,255,0.02); border: 1px solid var(--border, #35302a); border-left: 3px solid var(--gold, #d4b679);
-    }
-    .step-list li::before {
-      content: counter(st); position: absolute; left: 12px; top: 10px; width: 22px; height: 22px;
-      display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12.5px;
-      background: rgba(212,182,121,0.16); color: var(--gold, #d4b679); border: 1px solid rgba(212,182,121,0.45);
-    }
-    .checklist { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 8px; margin-top: 10px; }
-    .check-item {
-      display: flex; align-items: flex-start; gap: 9px; padding: 9px 11px; cursor: pointer;
-      border: 1px solid var(--border, #35302a); background: rgba(255,255,255,0.02); font-size: 13.3px;
-    }
-    .check-item input { margin-top: 3px; accent-color: #d4b679; }
-    .check-item.done { opacity: 0.62; text-decoration: line-through; border-color: rgba(74,222,128,0.35); }
-    .progress-bar-wrap {
-      display: flex; align-items: center; gap: 12px; margin: 10px 0 6px; font-size: 13px; color: var(--gold, #d4b679);
-    }
-    .progress-track { flex: 1; height: 8px; background: #141210; border: 1px solid var(--border, #35302a); overflow: hidden; }
-    .progress-fill { height: 100%; background: linear-gradient(90deg, #d4b679, #4ade80); width: 0%; transition: width 0.2s; }
-    .beam-dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
-    .beam-blue { background: #60a5fa; box-shadow: 0 0 8px #60a5fa; }
-    .beam-orange { background: #fb923c; box-shadow: 0 0 8px #fb923c; }
-    .beam-red { background: #f87171; box-shadow: 0 0 8px #f87171; }
-    .beam-crimson { background: #dc2626; box-shadow: 0 0 8px #dc2626; }
-    .price-pill {
-      display: inline-block; font-family: Consolas, monospace; font-size: 12px; font-weight: 700;
-      padding: 1px 6px; margin: 1px 2px; border: 1px solid rgba(212,182,121,0.45);
-      background: rgba(212,182,121,0.1); color: #fde68a;
-    }
-    .tier-badge {
-      display: inline-block; font-size: 11.5px; font-weight: 800; padding: 2px 7px; border-radius: 4px; margin-bottom: 4px;
-    }
-    .tier-s { background: rgba(251,146,60,0.2); color: #fb923c; border: 1px solid rgba(251,146,60,0.5); }
-    .tier-a { background: rgba(192,132,252,0.2); color: #c084fc; border: 1px solid rgba(192,132,252,0.5); }
-    .tier-sp { background: rgba(45,212,191,0.2); color: #2dd4bf; border: 1px solid rgba(45,212,191,0.5); }
-    .trade-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .trade-btn {
-      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
-      font-size: 12.8px; font-weight: 700; padding: 7px 12px;
-      border: 1px solid rgba(212,182,121,0.5); color: var(--gold, #d4b679); background: rgba(212,182,121,0.09);
-    }
-    .trade-btn:hover { background: rgba(212,182,121,0.2); }
-    .reset-btn {
-      cursor: pointer; font-size: 12px; padding: 3px 9px; font-family: inherit;
-      background: transparent; color: var(--muted, #9a9184); border: 1px solid var(--border, #35302a);
-    }
-    .reset-btn:hover { color: #f87171; border-color: #f87171; }
-    .tree-box {
-      margin: 14px 0 18px; border: 1px solid var(--border, #35302a); background: #0b0d11; padding: 10px;
-    }
-    .tree-box img {
-      width: 100%; height: auto; display: block; border: 1px solid #242b38; cursor: zoom-in;
-    }
-    .tree-caption {
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
-      margin-top: 8px; font-size: 12.5px; color: var(--muted, #9a9184);
-    }
-    .tree-caption a { color: var(--gold, #d4b679); text-decoration: none; font-weight: 700; }
-    .tree-caption a:hover { text-decoration: underline; }
-    footer { text-align: center; color: var(--muted, #9a9184); font-size: 12.5px; margin-top: 28px; }
-    @media (max-width: 640px) {
-      section { padding: 16px 14px; }
-      header.hero { padding: 18px 16px; }
-      h1 { font-size: 22px; }
-      table { font-size: 12.5px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>輿圖天賦｜PoE2 法典</title>
+<meta name="description" content="核心輿圖天賦只有 75 點，最後會全部點滿，所以不用煩惱「選哪一套」，只要決定 先後順序。這頁把前 30 點排好了，照編號點就行。">
+<meta name="theme-color" content="#161412">
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
-<body>
-  <div class="wrap">
-    <a class="back-link" href="../../index.html">← 回到 PoE2 1.0 攻略總覽首頁</a>
-
-    <header class="hero">
-      <div class="badges">
-        <span class="badge gold">Patch 1.0.0 — Conquerors of Wraeclast（瓦爾克拉斯征服者）</span>
-        <span class="badge green">PoE2DB 1.0 數值實測核校</span>
-        <span class="badge purple">整合 YouTube / Fubgun / 巴哈 / poe.ninja 市價</span>
-        <span class="badge">更新日期：2026-12-22</span>
-      </div>
-      <h1>PoE2 1.0 異界輿圖完全攻略：起手路線、75 點天賦、三大師、陣營與高收益農法</h1>
-      <p class="subtitle">打完六章劇情不再迷茫！一次整合 YouTube 終局教學（<code>hgZ-Y_zqnkE</code> / Fubgun / Zizaran）、PoE2DB 1.0 精確天賦數據、三大征服者陣營實測與 2026-12-21 國際服實時市價，從 T1 順利推進到 T15+ 穩定印神聖石。</p>
-    </header>
-
-    <nav class="toc">
-      <a href="#changes">一、1.0 輿圖新制速覽</a>
-      <a href="#starter">二、剛進異界 SOP ＆ 進度清單</a>
-      <a href="#tree">三、75 點主樹點法順序</a>
-      <a href="#masters">四、三大輿圖大師切換</a>
-      <a href="#factions">五、三大陣營與指揮官</a>
-      <a href="#farming">六、五大高收益刷通貨農法</a>
-      <a href="#party">七、組隊規則 ＆ 碑牌直購</a>
-    </nav>
-
-    <!-- 一、1.0 新制速覽 -->
-    <section id="changes">
-      <h2>一、先搞懂 1.0 輿圖 6 大核心規則（跟舊版搶先體驗完全不同！）</h2>
-      <p>如果你看過早期 0.1–0.2 的舊教學，請先忘掉「找 2–3 座高塔重疊插碑牌」的舊觀念——1.0 正式版已全面簡化並改成更靈活的地圖裝置機制：</p>
-      <table>
-        <thead>
-          <tr><th style="width:20%;">核心機制</th><th style="width:45%;">PoE2 1.0 正式版現行規則</th><th style="width:35%;">實戰最重要的影響</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>先驅碑牌<br>(Precursor Tablets)</strong></td>
-            <td><strong>直接放進地圖裝置 (Map Device)</strong> 與換界石一起開圖（不再插在高塔上）；每顆碑牌自帶使用次數，開 1 張圖耗 1 次。</td>
-            <td>每張圖都能自由切換想農的機制，不再受限於高塔覆蓋半徑。</td>
-          </tr>
-          <tr>
-            <td><strong>碑牌格數規則</strong></td>
-            <td>由換界石顯式詞綴數決定：<code>0–2 詞 = 1 格</code>、<code>3–5 詞 = 2 格</code>、<code>6+ 詞 = 3 格</code>。</td>
-            <td>點出 <strong>先行者的歷史</strong> 可額外再多用 1 枚（最高 <strong>4 格碑牌</strong>）。</td>
-          </tr>
-          <tr>
-            <td><strong>復活次數 (Revives)</strong></td>
-            <td>換界石詞綴越多獎勵越高，但<strong>復活次數越少</strong>（低詞最多 6 條命，滿 6 詞高階圖容錯大幅縮減）。</td>
-            <td>拓荒機體未穩別每張都點到滿詞；怕暴斃先切多里亞尼 <code>血肉縫補 (+1 復活)</code>。</td>
-          </tr>
-          <tr>
-            <td><strong>先行者之塔<br>(Precursor Tower)</strong></td>
-            <td>驅散大片戰爭迷霧 ＋ 必掉 1 顆碑牌 ＋ 第一座塔解鎖中央 <strong>先行者堡壘</strong>。</td>
-            <td>清完高塔王後<strong>務必點擊後方的信標 (Precursor Beacon)</strong> 才算完成！</td>
-          </tr>
-          <tr>
-            <td><strong>輿圖天賦樹結構</strong></td>
-            <td><strong>1 棵 75 點主樹</strong> ＋ <strong>6 棵聯盟機制獨立小樹</strong>（各 24–36 點）。主樹點數由堡壘標記圖與任務獲得。</td>
-            <td>主樹已點不可退點，但<strong>75 點可整棵全部點滿</strong>，且「多選一節點」隨時可免費切換。</td>
-          </tr>
-          <tr>
-            <td><strong>三大輿圖大師<br>(Atlas Masters)</strong></td>
-            <td><strong>多里亞尼 / 希爾妲 / 賈多</strong>，各自 4 排 × 3 選 1（最多同時啟用 4 點），<strong>開圖前免費切換</strong>。</td>
-            <td>等同「輿圖昇華」，拓荒爬階、防暴斃、後期打寶各有最佳人選。</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <!-- 二、起手 SOP + 互動清單 -->
-    <section id="starter">
-      <h2>二、剛打完主線怎麼開始？（T1 → T15 完整起手 SOP）</h2>
-
-      <div class="callout tip">
-        <strong>進 T1 前 4 項體檢（未達標先補裝）：</strong>
-        ① <strong>火／冰／電三抗補滿 75%</strong>（通關主線扣 -60% 抗性） ·
-        ② <strong>鞋子 25–30% 移速</strong> ·
-        ③ <strong>啟用半嚴格 (Semi-Strict) 篩選器</strong> ·
-        ④ 進城 <strong>齊古拉避難所</strong> 找 <strong>多里亞尼</strong> 領專精之書＋免費換界石，並找 <strong>瓦雷克 (Varek)</strong> 開啟 1.0 陣營最後堡壘。
-      </div>
-
-      <ol class="step-list">
-        <li><strong>直奔最近的第一座「先行者之塔」：</strong>清完塔王後<strong>一定要點後方信標 (Precursor Beacon)</strong>，驅散大片迷霧並升起中央核心主線 <strong>先行者堡壘 (Precursor Fortress)</strong>。</li>
-        <li><strong>順手解鎖起點旁兩位開荒大師：</strong>往<strong>西南方營地</strong>解鎖 <strong>希爾妲</strong>（衝強力頭目與換界石）；往<strong>東南方腐化區</strong>淨化腐化聖域解鎖 <strong>多里亞尼</strong>（拿 +1 復活救命）。</li>
-        <li><strong>沿堡壘主線推階拿滿 75 點（別盲目亂逛外圍！）：</strong><br>
-          <strong>T1–T5 (白圖)</strong> 切入 <code>遠古閘門 (Ancient Gateway)</code> →
-          <strong>T6–T10 (黃圖)</strong> 清東西閘門邁向 <code>燃燒豐碑 (Burning Monolith)</code> →
-          <strong>T11–T14 (紅圖)</strong> 擊敗 <code>灰燼仲裁者 (Arbiter of Ash)</code> →
-          <strong>T15+ (終局)</strong> 推至 <code>起源高塔 (Origin Tower)</code> 擊敗 <code>神聖仲裁者 (Arbiter of Divinity)</code>。</li>
-        <li><strong>換界石不卡圖 4 技巧：</strong>優先打帶<strong>骷髏頭圖示（強力地圖頭目）</strong>的圖（必掉高一階換界石）；無圖示過路圖用藍圖速衝、頭目／紅圖再點金；卡階直接找 <strong>多里亞尼</strong> 金幣買（賣你最高通關階 -1 的圖）或重鑄台 <strong>3 換 1</strong>；<strong>T16 僅能靠瓦爾寶珠腐化 T15 取得</strong>。</li>
-        <li><strong>機體卡關自救法：</strong>用 <strong>PoB2</strong> 查抗性與輔助衝突（如物理輔助搭元素武器），再開 <strong>poe.ninja 時光機切回 Day 1–3</strong> 看同昇華低造價過渡配裝，別盲抄百神聖終局榜。</li>
-      </ol>
-
-      <div class="callout danger">
-        <strong>⚠️ 1.0 兩大防坑警告（社群最多人中招）：</strong><br>
-        1. <strong>打完神聖仲裁者別秒回城！</strong> 首次擊敗 <code>神聖仲裁者 (Arbiter of Divinity)</code> 後，<strong>千萬不要立刻照任務追蹤傳回齊古拉</strong>，務必先互動場地周圍的 <strong>遠古機關 (Ancient Mechanisms)</strong> 一次領完約 40 點輿圖天賦點！<br>
-        2. <strong>賈多異常圖為「一命高危圖」：</strong><code>封印的寶庫 (Sealed Vault)</code>、<code>翠玉群島 (The Jade Isles)</code>、<code>神聖水源地 (Sacred Reservoir)</code>、<code>廢棄宅邸 (Derelict Mansion)</code> 只要死一次就<strong>永久失去該張地圖</strong>，裝備未穩勿單闖（建議找朋友組隊互助或蹭點）。
-      </div>
-
-      <h3>迷霧「光束顏色」辨識表（刷圖遠處必看）</h3>
-      <table>
-        <thead>
-          <tr><th>光柱／區域顏色</th><th>對應終局地點</th><th>頭目與核心掉落</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><span class="beam-dot beam-blue"></span><strong>淡藍／亮藍光柱</strong></td><td><strong>鋼鐵城塞 (Iron Citadel)</strong></td><td>葛諾伯爵 → <code>遠古危機碎片 (Ancient Crisis Fragment)</code>（需 T15+）</td></tr>
-          <tr><td><span class="beam-dot beam-orange"></span><strong>橘色光柱</strong></td><td><strong>青銅城塞 (Copper Citadel)</strong></td><td>畸形者亞曼拉 → <code>褪色危機碎片 (Faded Crisis Fragment)</code>（需 T15+）</td></tr>
-          <tr><td><span class="beam-dot beam-red"></span><strong>紅色光柱</strong></td><td><strong>岩石城塞 (Stone Citadel)</strong></td><td>皇家秘術師多里亞尼 → <code>風化危機碎片 (Weathered Crisis Fragment)</code>（需 T15+）</td></tr>
-          <tr><td><span class="beam-dot beam-crimson"></span><strong>深紅血光／紅暈區</strong></td><td><strong>腐化聖域 (Corrupted Nexus)</strong></td><td>淨化取得輿圖天賦點 ＋ 解鎖多里亞尼大師</td></tr>
-        </tbody>
-      </table>
-      <p style="font-size:12.8px;color:var(--muted);margin-top:6px;">※ 推路走到城塞旁邊、進入可挑戰狀態時，光柱會統一轉變為可互動的藍色。</p>
-
-      <h3>異界開荒互動進度清單（自動儲存於本機瀏覽器）</h3>
-      <div class="progress-bar-wrap">
-        <span id="prog-text">完成度：0 / 10</span>
-        <div class="progress-track"><div class="progress-fill" id="prog-fill"></div></div>
-        <button class="reset-btn" id="reset-checks" type="button">重設勾選</button>
-      </div>
-      <div class="checklist" id="atlas-checklist">
-        <label class="check-item" data-key="c1"><input type="checkbox" /><span>進齊古拉找多里亞尼領專精之書＋三抗撐滿 75%</span></label>
-        <label class="check-item" data-key="c2"><input type="checkbox" /><span>找瓦雷克 (Varek) 開啟最後堡壘並選定 1.0 陣營</span></label>
-        <label class="check-item" data-key="c3"><input type="checkbox" /><span>打通第一座先行者之塔並點亮後方信標（升起堡壘）</span></label>
-        <label class="check-item" data-key="c4"><input type="checkbox" /><span>西南營地解鎖希爾妲大師（開啟強力頭目爬階）</span></label>
-        <label class="check-item" data-key="c5"><input type="checkbox" /><span>東南腐化區淨化腐化聖域，解鎖多里亞尼 (+1 復活)</span></label>
-        <label class="check-item" data-key="c6"><input type="checkbox" /><span>完成最後堡壘前置三城＋瑟薇拉，啟用指揮官自動刷圖</span></label>
-        <label class="check-item" data-key="c7"><input type="checkbox" /><span>推過遠古閘門 → 燃燒豐碑擊敗灰燼仲裁者</span></label>
-        <label class="check-item" data-key="c8"><input type="checkbox" /><span>解鎖核心 2 巨頭：卓越之境 ＋ 先行者的歷史</span></label>
-        <label class="check-item" data-key="c9"><input type="checkbox" /><span>起源高塔擊敗神聖仲裁者 → <strong>先點四座遠古機關領 40 點！</strong></span></label>
-        <label class="check-item" data-key="c10"><input type="checkbox" /><span>點出神性之力、補滿 75 點主樹並開刷主力通貨機制</span></label>
-      </div>
-    </section>
-
-    <!-- 三、75 點主輿圖天賦樹 -->
-    <section id="tree">
-      <h2>三、75 點主輿圖天賦樹點法圖解（官方 1.0 座標實圖）</h2>
-      <div class="callout">
-        <strong>1.0 天賦樹核心真相：</strong>主樹共 79 顆正式節點，透過先行者堡壘與仲裁者拿滿 <strong>75 點</strong> 幾乎可整棵全滿（僅須略過少數傳奇圖小分支）。雖然已點的主樹節點<strong>不能退點</strong>，但樹上的 <strong>多選一節點 (Choice Nodes) 可隨時免費切換</strong>：前期一律選「物品稀有度／怪群規模」，T15 畢業再切「怪物強度 (Effectiveness)」。
-      </div>
-
-      <div class="tree-box">
-        <a href="assets/atlas-core-tree-1.0.svg" target="_blank" rel="noopener" title="點擊開啟全尺寸高解析天賦樹圖片">
-          <img src="assets/atlas-core-tree-1.0.svg" alt="PoE2 1.0 75 點主輿圖天賦樹官方座標推薦點法圖" loading="lazy" />
-        </a>
-        <div class="tree-caption">
-          <span>📌 圖中 <strong>起 → 1–10（藍）→ 11–17（綠）→ 18–21（橘）</strong> 皆按 1.0 官方座標與連線繪製（共標註 27 點核心骨幹，其餘點數隨進度補滿整棵樹）。</span>
-          <a href="assets/atlas-core-tree-1.0.svg" target="_blank" rel="noopener">🔍 新分頁開啟原圖大圖 →</a>
-        </div>
-      </div>
-
-      <div class="tabs" data-tab-group="atlas-tree">
-        <button class="tab-btn active" data-tab="t1" type="button">階段 1：編號 1–10（開荒神殿＋換界石＋稀有怪）</button>
-        <button class="tab-btn" data-tab="t2" type="button">階段 2：編號 11–17（直衝終局三大核心＆雙柱）</button>
-        <button class="tab-btn" data-tab="t3" type="button">階段 3：編號 18–21 ＆ 補滿全樹</button>
-      </div>
-
-      <div class="tab-pane active" data-tab-group="atlas-tree" data-pane="t1">
-        <div class="grid-2">
-          <div class="card accent-gold">
-            <div class="card-title">①–③ 神殿加速線 → 億萬年的汙染</div>
-            <ul>
-              <li><strong>① 散落的聖物 (Scattered Relics)：</strong>神殿機率 <strong>+300%</strong>、神殿膜拜者稀有度 +15%（Fubgun 拓荒首推免費 Buff 加速保命）。</li>
-              <li><strong>② 季節賜福 (Seasonal Blessing)：</strong>神殿持續時間與效果各 <strong>+50%</strong>。</li>
-              <li><strong>③ 億萬年的汙染 (Eons of Contamination)：</strong><strong>魔法怪 +110%</strong>、可掉<strong>輻照碑牌</strong>、頭目換界石 <strong>+10%</strong>。</li>
-            </ul>
-          </div>
-          <div class="card accent-green">
-            <div class="card-title">④–⑩ 精髓外快 → 億萬年的惡化 ＋ 雙稀有怪引擎</div>
-            <ul>
-              <li><strong>④ 戒律的餘波 → ⑤ 多維格點：</strong>精髓機率 <strong>+300%</strong>，開荒零成本賺精髓。</li>
-              <li><strong>⑥ 億萬年的惡化 (Eons of Escalation) ★：</strong><strong>稀有怪 +75%</strong>、每圖複製 1 稀有怪、碑牌稀有度 +10%、頭目換界石 +10%。</li>
-              <li><strong>⑦ 適應性生物學 ＋ ⑧ 突變怪物 ★：</strong>稀有怪 <strong>+1 最大詞綴</strong>（每條詞綴至少 +100% 稀有度）、頭目換界石各 +10%。</li>
-              <li><strong>⑨ 死敵崛起 ＋ ⑩ 前途旅程 [多選一]：</strong>開荒先選物品稀有度／怪群規模，畢業再切怪物強度。</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="tab-pane" data-tab-group="atlas-tree" data-pane="t2">
-        <p>影片 <code>hgZ-Y_zqnkE</code> 與終局攻略一致鎖定的 <strong>三大核心碑牌節點 ＋ 聖母／聖祖雙柱（Lv 75+ 生效）</strong>：</p>
-        <div class="grid-3">
-          <div class="card accent-gold">
-            <div class="card-title">⑫ 卓越之境<br>(Environment of the Exceptional)</div>
-            <p style="font-size:12.5px;color:var(--muted);margin:0 0 8px;">解鎖：完成燃燒豐碑（經 ⑪ 療癒大地 過路可掉破裂石）</p>
-            <ul>
-              <li>碑牌可升級為<strong>稀有</strong>並 <strong>+1 最大詞綴數</strong></li>
-              <li>可掉落<strong>卓越武器與護甲基底</strong></li>
-              <li>地圖頭目掉落換界石 <strong>+15%</strong></li>
-            </ul>
-          </div>
-          <div class="card accent-fire">
-            <div class="card-title">⑭ 先行者的歷史<br>(History of the Precursors)</div>
-            <p style="font-size:12.5px;color:var(--muted);margin:0 0 8px;">解鎖：完成燃燒豐碑（經 ⑬ 民間動亂 城市雙稀有怪）</p>
-            <ul>
-              <li>為城市區域選一項先行者能量加成</li>
-              <li><strong>可額外多插 1 枚碑牌（共 4 格）</strong>（碑牌顯式詞綴效果 -25%）</li>
-              <li>每完成 2 張圖凝聚碎片，打城塞王為周圍非城市圖塞滿聯盟詞綴</li>
-            </ul>
-          </div>
-          <div class="card accent-purple">
-            <div class="card-title">⑮ 聖母 · ⑯ 神性之力 · ⑰ 聖祖<br>(Matriarch / Divine Power / Patriarch)</div>
-            <p style="font-size:12.5px;color:var(--muted);margin:0 0 8px;">頂端必拿終局三連星（擊敗要塞巔峰頭目解鎖神性之力）</p>
-            <ul>
-              <li><strong>⑮ 聖母之力：</strong>頭目掉量 +15%、稀有度 +12%、每碑牌 +5% 碑牌效果</li>
-              <li><strong>⑯ 神性之力 (Divine Power)：</strong>開圖 <strong>8% 不消耗碑牌</strong>、異常王 <strong>15% 掉他圖族裔輔助</strong></li>
-              <li><strong>⑰ 聖祖之力：</strong>每碑牌 +3% 換界石詞綴效果、傳奇怪稀有度 +18%</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="tab-pane" data-tab-group="atlas-tree" data-pane="t3">
-        <div class="grid-2">
-          <div class="card accent-fire">
-            <div class="card-title">⑱ 億萬年的宰制 ＋ ⑲ 浩劫覺醒</div>
-            <ul>
-              <li><strong>⑱ 億萬年的宰制 (Eons of Domination)：</strong>頭目稀有度 +20%、強力頭目可掉 <strong>總督碑牌</strong>、頭目換界石 +10%。</li>
-              <li><strong>⑲ 浩劫覺醒 (Cataclysm's Wake)：</strong>頭目圖 20% 含腐化、腐化區稀有怪詞綴 +65%。</li>
-            </ul>
-          </div>
-          <div class="card accent-teal">
-            <div class="card-title">⑳ 民生安樂 ＋ ㉑ 宿敵的寶藏 ＆ 補滿全樹</div>
-            <ul>
-              <li><strong>⑳ 民生安樂 (Civil Contentment)：</strong>城市城塞入侵、人形怪卓越物品掉落 +30%。</li>
-              <li><strong>㉑ 宿敵的寶藏 (Adversary's Hoard)：</strong>20% 嚴密保險箱、保險箱每條詞綴 +2% 物品數量。</li>
-              <li>後續點數把其餘生物群系精通與強化節點補齊即可，只需略過不打算刷的傳奇圖小葉節點。</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 四、三大輿圖大師 -->
-    <section id="masters">
-      <h2>四、三大輿圖大師 (Atlas Masters)：免費切換的「輿圖昇華」</h2>
-      <p>每位大師都有 <strong>4 排 × 3 選 1（共 12 個節點，隨任務解鎖最多同時開 4 點）</strong>，且<strong>每次開圖前都可以免費切換大師與節點</strong>：</p>
-      <div class="grid-3">
-        <div class="card accent-green">
-          <div class="card-title">🏹 希爾妲的狩獵 (Hilda's Hunting)</div>
-          <p style="font-size:12.8px;color:var(--muted);"><strong>定位：</strong>爬階衝換界石 ／ 稀有怪數量首選<br><strong>解鎖：</strong>起點西南營地（打野獸與 T5/T10/T15 頭目，最快拿滿）</p>
-          <ul>
-            <li><strong>T1 強悍獵物 (Mighty Prey)：</strong><strong>25% 機率將地圖頭目升級為強力頭目</strong>（必掉高一階換界石）</li>
-            <li><strong>T1 繁殖季節 (Breeding Season)：</strong><strong>+15% 稀有怪數量</strong>、+25% 稀有怪詞綴機率</li>
-            <li><strong>T1 瘡痍之地：</strong>精髓 25% 機率轉移至傳奇怪物</li>
-          </ul>
-          <p style="font-size:12.8px;color:#4ade80;margin:8px 0 0;"><strong>何時切她：</strong>T1–T15 拓荒爬階、Alch &amp; Go 順刷、農深淵疊稀有怪。</p>
-        </div>
-
-        <div class="card accent-gold">
-          <div class="card-title">⚗️ 多里亞尼的科學 (Doryani's Science)</div>
-          <p style="font-size:12.8px;color:var(--muted);"><strong>定位：</strong>防暴斃救命 ／ 滿詞高壓圖推進<br><strong>解鎖：</strong>起點東南腐化聖域（淨化腐化區）</p>
-          <ul>
-            <li><strong>T1 血肉縫補 (Stitch the Flesh)：</strong><strong>地圖復活次數 +1（上限 6）</strong> — 1.0 拓荒神點！</li>
-            <li><strong>T1 進化壓力 (Evolutionary Pressure)：</strong>每條地圖顯式詞綴給 +1% 稀有度 / +2% 怪物強度 / +3% 稀有怪詞綴機率</li>
-            <li><strong>T1 古代腐化 (Archaic Corruption)：</strong>腐化精髓 13% 機率額外腐化一次</li>
-          </ul>
-          <p style="font-size:12.8px;color:#fde68a;margin:8px 0 0;"><strong>何時切他：</strong>剛上紅圖怕死、開 6 詞滿碑牌高難圖、或點精髓外快。</p>
-        </div>
-
-        <div class="card accent-purple">
-          <div class="card-title">🗝️ 賈多的諜報活動 (Jado's Spycraft)</div>
-          <p style="font-size:12.8px;color:var(--muted);"><strong>定位：</strong>終局打寶 ／ 卓越基底 ／ 百神聖族裔輔助<br><strong>解鎖：</strong>起點北方封印寶庫＆異常圖（⚠️一命高危）</p>
-          <ul>
-            <li><strong>T3 傳奇保險箱／碑牌增幅：</strong>強化保險箱掉落（含落日祕寶鑰匙）與隨機碑牌增效</li>
-            <li><strong>T4 敏銳鑑定 (Keen Appraisal)：</strong><strong>+50% 卓越物品掉落</strong></li>
-            <li><strong>T4 未述歷史 (Untold Histories)：</strong><strong>+35% 族裔輔助掉落機率</strong></li>
-          </ul>
-          <p style="font-size:12.8px;color:#c084fc;margin:8px 0 0;"><strong>何時切他：</strong>T15 畢業後專精打寶、做裝基底與農族裔輔助大獎。</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 五、三大陣營與指揮官 -->
-    <section id="factions">
-      <h2>五、1.0 賽季《瓦爾克拉斯征服者》陣營選擇、指揮官與寶庫做裝</h2>
-
-      <div class="callout">
-        <strong>先看最重要的實測真相：</strong>三大陣營<strong>不會直接提供角色本身的傷害、生命或抗性面板</strong>！差異在於<strong>要塞風格、招募兵種、產兵後勤效率，以及全服百座城堡國戰歸屬</strong>。如果選錯，點最後堡壘介面<strong>左上角驚嘆號即可「叛變」重選</strong>（會有冷卻且需重建專屬建築）；跟朋友一起玩建議選同陣營共享城堡加成。
-      </div>
-
-      <div class="grid-3">
-        <div class="card accent-fire">
-          <div class="card-title">🏜️ 馬拉克斯 (Maraketh) ★巴哈／華語最推</div>
-          <ul>
-            <li><strong>要塞與起手：</strong>沙漠壁壘 · 標槍靶場 I（法里頓標槍手）</li>
-            <li><strong>核心優勢：</strong>蓋 <strong>貿易站 (Trading Post)</strong> 最高可疊到 <strong>+70% 產兵速度</strong>，兵源補最快、指揮官幾乎不斷糧。</li>
-            <li><strong>適合玩家：</strong>新手拓荒、想無腦維持指揮官後台印資源、重視全服快速擴張。</li>
-          </ul>
-        </div>
-        <div class="card accent-gold">
-          <div class="card-title">🏰 艾茲麥 (Ezomyte) ★國際獨狼首推</div>
-          <ul>
-            <li><strong>要塞與起手：</strong>河畔堡壘 · 兵營 I（艾茲麥士兵）</li>
-            <li><strong>核心優勢：</strong>均衡混編（可補弓箭場／法師學院），騎士對<strong>不死族有高額增傷</strong>（打終局前期不死主線超順）；人數多、城堡全體<strong>物品稀有度加成</strong>穩。</li>
-            <li><strong>適合玩家：</strong>獨狼平滑通關、想要高人氣陣營稀有度增益。</li>
-          </ul>
-        </div>
-        <div class="card accent-teal">
-          <div class="card-title">🏝️ 卡魯 (Karui) ★頂級硬坦精英流</div>
-          <ul>
-            <li><strong>要塞與起手：</strong>島嶼要塞 · 漁村 I ＋ 翠玉採石場 I</li>
-            <li><strong>核心優勢：</strong>用 <strong>翠玉 (Jade)</strong> 升級高階單位（如翠玉長矛女戰士），全遊戲最硬前排且抗暈眩 (Daze)，攻城戰損最低。</li>
-            <li><strong>適合玩家：</strong>打高壓城堡攻城想省兵損、或跟隨卡魯大團。</li>
-          </ul>
-        </div>
-      </div>
-
-      <h3>指揮官自動刷圖 (Commanders) ＋ 城堡寶庫印鈔 SOP</h3>
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title">🤖 最多 3 位指揮官：離線也在幫你刷</div>
-          <ul>
-            <li><strong>拓圖省兵鐵則：</strong>前期讓指揮官往外開路一律塞 <strong>T1 白圖</strong>，高收益紅圖留給自己手打！</li>
-            <li><strong>碑牌配置：</strong>把平常用不到但帶 <strong>「換界石掉落率」</strong> 的碑牌塞給指揮官，讓他自給自足不斷圖。</li>
-            <li><strong>蓋建築順序：</strong>優先解鎖 <strong>新兵種建築</strong> → 再升 <strong>加速產兵／補給上限</strong> → 存夠兵力再統一升階。</li>
-            <li><strong>刷補給訣竅：</strong>補給箱獎勵吃地圖難度，缺補給時打 <strong>T15 滿詞＋滿碑牌</strong> 把全圖補給箱開完。</li>
-            <li><strong>無限刷軍閥：</strong>解完三城＋瑟薇拉後打「雙劍圖」，獎勵房選 <strong>召喚軍閥</strong> 可重開任務城堡重複刷材料。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <div class="card-title">🔨 城堡寶庫破裂重鑄 (Forgemarks) 實時市價</div>
-          <p style="font-size:13.2px;margin:0 0 8px;">攻下城堡開寶庫掉落限定重鑄材料：可把裝備上<strong>不要的詞綴</strong>標記重鑄為永久鎖定的 <strong>破裂詞綴 (Fractured Mod)</strong>；不做裝直接上交易所秒換神聖石（<code>2026-12-21 poe.ninja</code>）：</p>
-          <ul>
-            <li><strong>永恆金錠 (Eternal Gold)</strong> <span class="price-pill">4.36D / 107C</span></li>
-            <li><strong>君王鐵錠 (Sovereign Iron)</strong> <span class="price-pill">4.33D / 107C</span></li>
-            <li><strong>不死皮革 (Undying Hide)</strong> <span class="price-pill">3.82D / 94C</span></li>
-            <li><strong>燦燿金錠 (Auric Gold)</strong> <span class="price-pill">1.59D / 39C</span> · <strong>緋紅鐵錠</strong> <span class="price-pill">0.75D</span></li>
-            <li><strong>科馬凱的血瓶 (Bloodvial of Komaki)</strong> <span class="price-pill">0.52D</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 六、五大高收益刷通貨農法 -->
-    <section id="farming">
-      <h2>六、1.0 五大高收益刷通貨農法比較（2026-12-21 實時市價佐證）</h2>
-      <p style="font-size:13.3px;color:var(--muted);">匯率基準（<code>poe.ninja 2026-12-21</code>）：<code>1 神聖石 (Divine) = 24.6 混沌石 (Chaos) = 323.5 崇高石 (Exalted)</code></p>
-
-      <div class="tabs" data-tab-group="farm-stage">
-        <button class="tab-btn active" data-tab="f1" type="button">全部五大農法完整表</button>
-        <button class="tab-btn" data-tab="f2" type="button">🟢 拓荒起步 (0–5D)</button>
-        <button class="tab-btn" data-tab="f3" type="button">🟠 紅圖印鈔 (5–30D)</button>
-        <button class="tab-btn" data-tab="f4" type="button">🟣 畢業極限 (100D+)</button>
-      </div>
-
-      <div class="tab-pane active" data-tab-group="farm-stage" data-pane="f1">
-        <table>
-          <thead>
-            <tr><th style="width:16%;">評級與機制</th><th style="width:18%;">解鎖位置＆碑牌</th><th style="width:14%;">機體門檻</th><th style="width:27%;">核心變現產出（實時市價）</th><th style="width:25%;">小樹點法與操作重點</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="tier-badge tier-s">S 級・最穩高收益</span><br><strong>深淵 (Abyss) ＋ 輻照</strong></td>
-              <td>堡壘東南方<br><code>深淵碑牌</code>＋<code>輻照碑牌</code></td>
-              <td>中～高機體<br>低～中投資</td>
-              <td>
-                特克羅德的邪眼 <span class="price-pill">20.70D</span><br>
-                阿姆那姆的邪眼 <span class="price-pill">6.51D</span><br>
-                古老的顎骨 <span class="price-pill">3.94D</span> · 烏拉曼的邪眼 <span class="price-pill">3.60D</span><br>
-                古老的鎖骨 <span class="price-pill">2.43D</span> · 原始神聖／崇高
-              </td>
-              <td>點滿深淵稀有怪與邪眼／徵兆掉落，搭主樹 <code>億萬年的惡化</code> 與希爾妲疊爆稀有怪密度（避開減少稀有怪的沙漠反協同點）。</td>
-            </tr>
-            <tr>
-              <td><span class="tier-badge tier-s">S 級・零門檻首選</span><br><strong>大型探險 (Expedition) ＋ 精髓</strong></td>
-              <td>東南海域國王港<br><code>探險碑牌</code></td>
-              <td><strong>低機體／低成本</strong><br>剛上紅圖即刷</td>
-              <td>
-                完美熔劑 <span class="price-pill">16.34D</span><br>
-                探險日誌 <span class="price-pill">3.1C</span> · 虛空熔劑 <span class="price-pill">3.8C</span><br>
-                浮誇精髓 <span class="price-pill">0.68D</span> · 極恐精髓 <span class="price-pill">7.1C</span><br>
-                圖金穩定換崇高／混沌／寶石
-              </td>
-              <td>Fubgun 拓荒首推！點爆破範圍與殘餘詞綴（追 5/6/7 符文詞綴）；機體不夠硬時專炸寶箱也能零翻車穩賺第一桶金。</td>
-            </tr>
-            <tr>
-              <td><span class="tier-badge tier-a">A 級・樂透大獎</span><br><strong>祭祀 (Ritual) 徵兆</strong></td>
-              <td>堡壘西方 Caer Tarth<br><code>祭祀碑牌</code></td>
-              <td>中等機體<br><strong>不吃打寶裝</strong></td>
-              <td>
-                混沌數量之兆 <span class="price-pill">30.50D</span><br>
-                光明之兆 <span class="price-pill">12.89D</span> · 混沌效用 <span class="price-pill">12.14D</span><br>
-                機會之兆 <span class="price-pill">9.83D</span> · 混沌怪物 <span class="price-pill">7.86D</span><br>
-                左旋抺除之兆 <span class="price-pill">4.30D</span>
-              </td>
-              <td>收益完全不吃身上物品稀有度！點滿貢品量、重骰次數與延期折扣，看到高價徵兆或神聖石務必先延期 (Defer)。</td>
-            </tr>
-            <tr>
-              <td><span class="tier-badge tier-a">A 級・清圖＋金幣</span><br><strong>裂痕 (Breach)</strong></td>
-              <td>起點西南修道院<br><code>裂痕碑牌</code>＋<code>輻照碑牌</code></td>
-              <td>中～高機體<br>需大範圍清怪</td>
-              <td>
-                裂痕領主囊腫 <span class="price-pill">5.39D</span><br>
-                裂痕石 <span class="price-pill">10.9C</span> · 掠奪催化劑 <span class="price-pill">6.9C</span><br>
-                <strong>全遊戲最高金幣產出</strong>
-              </td>
-              <td>點裂痕手擴散速度與稀有怪倍增；避開打斷清圖節奏的陷阱節點（如 Reactive Hiveseeding），適合高速清圖流派。</td>
-            </tr>
-            <tr>
-              <td><span class="tier-badge tier-sp">S+ 級・畢業放大</span><br><strong>譫妄 (Delirium) ＋ 賈多異常圖</strong></td>
-              <td>堡壘南方枯柳<br><code>譫妄碑牌</code>＋賈多 T4</td>
-              <td><strong>畢業高投資</strong><br>爆發防禦皆滿</td>
-              <td>
-                幻像異界 <span class="price-pill">9.26D</span> · 液態孤立 <span class="price-pill">8.28D</span><br>
-                液態苦難 <span class="price-pill">2.48D</span> · 液態蔑視 <span class="price-pill">1.62D</span><br>
-                族裔輔助：阿茲里的共融 <span class="price-pill">177.7D</span><br>
-                達拉的渴望 <span class="price-pill">87.08D</span>
-              </td>
-              <td>譫妄迷霧會放大圖內<strong>所有其他機制</strong>的掉落，疊在深淵／裂痕上做終局極限印鈔；切賈多 T4 賭破百神聖族裔輔助與卓越基底。</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="tab-pane" data-tab-group="farm-stage" data-pane="f2">
-        <div class="card accent-green">
-          <div class="card-title">🟢 拓荒起步（T1–T14 · 預算 0–5D）：零風險滾出第一桶金</div>
-          <ul>
-            <li><strong>大師：</strong>爬階用 <strong>希爾妲 (強悍獵物)</strong>；剛進黃紅圖怕暴斃改切 <strong>多里亞尼 (血肉縫補 +1 復活)</strong>。</li>
-            <li><strong>主力機制：</strong><strong>大型探險 (Expedition) ＋ 精髓 (Essences)</strong>（不吃高價碑牌與打寶裝，穩出探險日誌、熔劑與精髓換崇高）。</li>
-            <li><strong>被動收入：</strong>解完最後堡壘三城後立刻開 <strong>指揮官跑 T1 白圖</strong>（塞換界石碑牌自給自足），把寶庫開到的金錠／鐵錠直接掛交易所變現。</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tab-pane" data-tab-group="farm-stage" data-pane="f3">
-        <div class="card accent-fire">
-          <div class="card-title">🟠 紅圖穩定印鈔（T15 站穩 · 預算 5–30D）：時薪起飛期</div>
-          <ul>
-            <li><strong>前置條件：</strong>已點出 <strong>卓越之境 ＋ 先行者的歷史 ＋ 億萬年的惡化</strong>，每次穩定塞 3–4 顆碑牌。</li>
-            <li><strong>雙路線任選：</strong>
-              ① 清怪快、坦度夠 → <strong>深淵碑牌 ＋ 輻照碑牌 ＋ 希爾妲</strong>（穩定收割邪眼 3–20D、古老顎骨與原石神聖）；<br>
-              ② 不想堆打寶裝、喜歡開獎 → <strong>祭祀碑牌</strong> 專賭 10–30D 高價徵兆（混沌數量之兆 30.5D、光明之兆 12.89D）。</li>
-            <li><strong>必搭外快：</strong>順路刷 <strong>征服者雙劍圖「召喚軍閥」</strong> 農永恆金錠／君王鐵錠（每顆 ~4.3D）。</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tab-pane" data-tab-group="farm-stage" data-pane="f4">
-        <div class="card accent-purple">
-          <div class="card-title">🟣 畢業極限印鈔（100D+ 完全體）：四碑牌疊層 ＋ 百神聖大獎</div>
-          <ul>
-            <li><strong>前置條件：</strong>主樹 75 點全滿（含 <strong>神性之力 8% 不耗碑牌</strong>），6 詞滿改 T15/T16 換界石 ＋ 4 格稀有碑牌。</li>
-            <li><strong>終局組合：</strong>切 <strong>賈多 T4（敏銳鑑定 +50% 卓越基底 ＋ 未述歷史 +35% 族裔輔助）</strong> 或 <strong>多里亞尼（進化壓力）</strong>，地圖裝置疊 <strong>深淵／裂痕 ＋ 譫妄 ＋ 輻照碑牌</strong>，同步追三大城塞與異常圖抽破百神聖族裔輔助。</li>
-          </ul>
-        </div>
-      </div>
-
-      <h3>五大高收益聯盟機制小樹點法實圖（點頁籤切換看官方座標圖）</h3>
-      <div class="tabs" data-tab-group="league-trees">
-        <button class="tab-btn active" data-tab="lt-abyss" type="button">🟢 深淵 (Abyss · S 級)</button>
-        <button class="tab-btn" data-tab="lt-exp" type="button">🔵 死境探險 (Expedition · S 級)</button>
-        <button class="tab-btn" data-tab="lt-ritual" type="button">🟣 祭祀 (Ritual · A 級)</button>
-        <button class="tab-btn" data-tab="lt-breach" type="button">🟠 裂痕 (Breach · A 級)</button>
-        <button class="tab-btn" data-tab="lt-deli" type="button">🩵 譫妄 (Delirium · S+ 級)</button>
-      </div>
-
-      <div class="tab-pane active" data-tab-group="league-trees" data-pane="lt-abyss">
-        <div class="tree-box">
-          <a href="assets/atlas-abyss-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-abyss-1.0.svg" alt="PoE2 1.0 深淵機制小樹推薦點法圖" loading="lazy" /></a>
-          <div class="tree-caption"><span>深淵小樹核心：來自地底 → 黑暗深淵（+2~4 坑洞）＋ 卑劣珍寶 (+50% 深淵物品) ＋ 腐敗枯骨 (+25% 遠古褻瀆通貨) ＋ 邪穢影響。</span><a href="assets/atlas-abyss-1.0.svg" target="_blank" rel="noopener">🔍 開啟原圖大圖 →</a></div>
-        </div>
-      </div>
-      <div class="tab-pane" data-tab-group="league-trees" data-pane="lt-exp">
-        <div class="tree-box">
-          <a href="assets/atlas-expedition-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-expedition-1.0.svg" alt="PoE2 1.0 死境探險機制小樹推薦點法圖" loading="lazy" /></a>
-          <div class="tree-caption"><span>死境探險核心：領土擴張 → 戰略優勢（炸藥強化）＋ 任務繼續 (+1 區等＆3 詞) ＋ 播種 (+50% 日誌機率) ＋ 孤注一擲。</span><a href="assets/atlas-expedition-1.0.svg" target="_blank" rel="noopener">🔍 開啟原圖大圖 →</a></div>
-        </div>
-      </div>
-      <div class="tab-pane" data-tab-group="league-trees" data-pane="lt-ritual">
-        <div class="tree-box">
-          <a href="assets/atlas-ritual-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-ritual-1.0.svg" alt="PoE2 1.0 祭祀機制小樹推薦點法圖" loading="lazy" /></a>
-          <div class="tree-caption"><span>祭祀小樹核心：誘人提案（額外重骰 1 次）＋ 生於影中（拉高貢禮）＋ 神祕儀式（8% 王后的祭祀直接給 10 個預兆！）。</span><a href="assets/atlas-ritual-1.0.svg" target="_blank" rel="noopener">🔍 開啟原圖大圖 →</a></div>
-        </div>
-      </div>
-      <div class="tab-pane" data-tab-group="league-trees" data-pane="lt-breach">
-        <div class="tree-box">
-          <a href="assets/atlas-breach-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-breach-1.0.svg" alt="PoE2 1.0 裂痕機制小樹推薦點法圖" loading="lazy" /></a>
-          <div class="tree-caption"><span>裂痕小樹核心：育種計畫 → 風險時刻（胎贈升階）＋ 現實之殤（延遲 10 秒崩塌）＋ 腫脹巢穴 ＋ 枷鎖研習（避開反應性巢種）。</span><a href="assets/atlas-breach-1.0.svg" target="_blank" rel="noopener">🔍 開啟原圖大圖 →</a></div>
-        </div>
-      </div>
-      <div class="tab-pane" data-tab-group="league-trees" data-pane="lt-deli">
-        <div class="tree-box">
-          <a href="assets/atlas-delirium-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-delirium-1.0.svg" alt="PoE2 1.0 譫妄機制小樹推薦點法圖" loading="lazy" /></a>
-          <div class="tree-caption"><span>譫妄小樹核心：你不能就這樣醒來（-30% 消散速度）＋ 我知道你童年的恐懼（+25% 液態情感）＋ 這是關於我……還是你？（幻像斷片）。</span><span><a href="delirium-guide-1.0.html" style="color:#2dd4bf;margin-right:12px;">📖 譫妄機制完整專題解說 →</a><a href="assets/atlas-delirium-1.0.svg" target="_blank" rel="noopener">🔍 開啟原圖大圖 →</a></span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 七、組隊規則與碑牌直購 -->
-    <section id="party">
-      <h2>七、多人組隊刷圖規則 ＆ 國際服碑牌一鍵直購</h2>
-
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title">👥 進輿圖後可以組隊嗎？4 條必記規則</div>
-          <ul>
-            <li><strong>可以組隊（最多 6 人）：</strong>進開圖者藏身處點地圖傳送門即可一起打。</li>
-            <li><strong>開路與天賦「只算開圖者」：</strong>誰放換界石就推進誰的輿圖節點、只套用他的天賦與大師。</li>
-            <li><strong>復活次數全隊共用、無法原地救人：</strong>死了回藏身處扣共用次數（+10% 經驗懲罰）。</li>
-            <li><strong>最順分工法：</strong>拓荒期<strong>輪流開圖</strong>一起推堡壘；遇到<strong>賈多一命異常圖、腐化聖域、城塞王、仲裁者</strong>務必組隊互助或蹭大師點數；組隊前設好 <strong>永久分配 (Permanent Allocation)</strong>。</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <div class="card-title">🛒 國際服即時直購（Instant Buyout · 價低→高）</div>
-          <p style="font-size:12.8px;color:var(--muted);margin:0 0 6px;">點擊直接開啟官方 Trade2 非同步直購搜尋，免密語秒買：</p>
-          <div class="trade-links">
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Abyss%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">深淵碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Expedition%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">探險碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Ritual%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">祭祀碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Breach%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">裂痕碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Delirium%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">譫妄碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Irradiated%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">輻照碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Overseer%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">總督碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Temple%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">神廟碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22map.waystone%22%7D%7D%7D%2C%22map_filters%22%3A%7B%22filters%22%3A%7B%22map_tier%22%3A%7B%22min%22%3A15%2C%22max%22%3A15%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">T15 換界石</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22map.logbook%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">探險日誌</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      PoE2 1.0《瓦爾克拉斯征服者》個人知識庫 · 所有數據經 PoE2DB 1.0 與 2026-12-21 poe.ninja 市價驗證 ·
-      <a href="../../index.html" style="color:var(--gold,#d4b679);">返回首頁</a>
-    </footer>
-  </div>
-
-  <script>
-    (function () {
-      // Tabs
-      document.querySelectorAll('.tabs').forEach((groupEl) => {
-        const g = groupEl.dataset.tabGroup;
-        groupEl.querySelectorAll('.tab-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            groupEl.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
-            btn.classList.add('active');
-            document.querySelectorAll(`.tab-pane[data-tab-group="${g}"]`).forEach((p) => {
-              p.classList.toggle('active', p.dataset.pane === btn.dataset.tab);
-            });
-          });
-        });
-      });
-
-      // Persistent Checklist
-      const STORE_KEY = 'poe2_atlas_1_0_checklist_v1';
-      let saved = {};
-      try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch (e) {}
-      const items = document.querySelectorAll('#atlas-checklist .check-item');
-      const progText = document.getElementById('prog-text');
-      const progFill = document.getElementById('prog-fill');
-
-      function renderProgress() {
-        let done = 0;
-        items.forEach((el) => {
-          const cb = el.querySelector('input');
-          el.classList.toggle('done', cb.checked);
-          if (cb.checked) done++;
-        });
-        progText.textContent = `完成度：${done} / ${items.length}`;
-        progFill.style.width = `${Math.round((done / items.length) * 100)}%`;
-      }
-
-      items.forEach((el) => {
-        const key = el.dataset.key;
-        const cb = el.querySelector('input');
-        cb.checked = !!saved[key];
-        cb.addEventListener('change', () => {
-          saved[key] = cb.checked;
-          try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch (e) {}
-          renderProgress();
-        });
-      });
-      document.getElementById('reset-checks').addEventListener('click', () => {
-        saved = {};
-        try { localStorage.removeItem(STORE_KEY); } catch (e) {}
-        items.forEach((el) => { el.querySelector('input').checked = false; });
-        renderProgress();
-      });
-      renderProgress();
-    })();
-  </script>
+<body class="" data-root="../../" data-page="kb/05-endgame/atlas-and-waystones">
+<a class="skip" href="#main">跳到內文</a>
+<header class="top">
+<button class="btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="side">目錄</button>
+<a class="brand" href="../../index.html">PoE2 法典<small>1.0 征服者聯盟</small></a>
+<ul class="stages"><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役</a></li><li><a href="mapping-roadmap-1.0.html">輿圖路線</a></li><li><a href="pinnacle-bosses-1.0.html">頂級頭目</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">我的流派</a></li><li><a href="loot-and-selling-1.0.html">撿寶與賣錢</a></li></ul>
+<div class="top-tools"><div class="search"><input type="search" placeholder="搜尋（按 / 開始）" aria-label="搜尋全站"><div class="hits"></div></div><button class="btn" type="button" data-lang aria-pressed="false">只看中文</button></div>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="全站目錄"><ul><li><a href="../../index.html">首頁</a></li></ul><details><summary>戰役 第 1–6 章</summary><ul><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役檢查清單（永久獎勵）</a></li></ul></details><details open><summary>輿圖階段</summary><ul><li><a href="mapping-roadmap-1.0.html">路線圖：T1 到頂級頭目</a></li><li><a href="waystones-and-tablets-1.0.html">換界石與碑牌</a></li><li><a href="atlas-and-waystones.html" aria-current="page">輿圖天賦樹</a></li><li><a href="league-mechanics-1.0.html">地圖機制手冊</a></li><li><a href="delirium-guide-1.0.html">譫妄與塗油</a></li><li><a href="conquerors-league-1.0.html">征服者聯盟：城堡與部隊</a></li><li><a href="pinnacle-bosses-1.0.html">城塞與頂級頭目</a></li><li><a href="ascendancy-trials-1.0.html">第 3、4 次昇華</a></li></ul></details><details><summary>裝備與製作</summary><ul><li><a href="loot-and-selling-1.0.html">撿什麼、賣什麼</a></li><li><a href="endgame-crafting-1.0.html">輿圖期製作</a></li><li><a href="runeforging-jewels-charms-1.0.html">合金、符鍛、珠寶、塗油</a></li><li><a href="../04-mechanics/runes-and-soul-cores-1.0.html">符文與靈魂核心對照表</a></li><li><a href="../04-mechanics/emotions-and-essences-1.0.html">合金、情感、精髓對照表</a></li><li><a href="../07-economy/endgame-uniques-buying-guide-1.0.html">終局傳奇選購</a></li></ul></details><details><summary>流派攻略</summary><ul><li><a href="../06-builds/index.html">流派總覽</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">滅世螺旋弓 潛伏者（你的角色）</a></li><li><a href="../06-builds/infiltrator-trap-1.0.html">陷阱 潛伏者</a></li><li><a href="../06-builds/poisonburst-arrow-pathfinder-1.0.html">毒爆箭 追獵者</a></li><li><a href="../06-builds/acidic-concoction-pathfinder-1.0.html">酸液調和 追獵者</a></li><li><a href="../06-builds/infernalist-minion-army-1.0.html">召喚軍團 獄火師</a></li><li><a href="../06-builds/shaman-spirit-minion-army-1.0.html">召喚軍團 薩滿</a></li><li><a href="../06-builds/pob-codes-1.0.html">PoB2 代碼</a></li><li><a href="../06-builds/meta-conquerors-of-wraeclast.html">職業人氣</a></li></ul></details><details><summary>機制與規則</summary><ul><li><a href="../04-mechanics/core-mechanics-and-crafting.html">核心機制</a></li><li><a href="../04-mechanics/support-constraints-1.0.html">輔助寶石的隱藏條件</a></li><li><a href="../01-patch-1.0/conquerors-of-wraeclast.html">1.0 改版重點</a></li><li><a href="../01-patch-1.0/patch-notes-1.0.x.html">1.0 之後的更新</a></li><li><a href="../02-classes/index.html">職業與昇華</a></li></ul></details><details><summary>交易與工具</summary><ul><li><a href="../07-economy/trade-guide-1.0.html">國際服交易</a></li><li><a href="../07-economy/prices-conquerors-of-wraeclast.html">通貨價格快照</a></li><li><a href="../07-economy/plugins-and-tools-1.0.html">工具與擴充套件</a></li><li><a href="../../filters/index.html">物品過濾器</a></li></ul></details></nav>
+<main id="main">
+<p class="crumb"><a href="../../index.html">首頁</a> ／ 輿圖階段</p>
+<h1 id="輿圖天賦">輿圖天賦</h1>
+<ul class="meta"><li>適用版本 <b>1.0.1</b></li><li>更新 <b>2026-12-24</b></li><li>閱讀 <b>7 分鐘</b></li><li>適合 <b>剛拿到輿圖天賦點，不知道先點哪裡的人</b></li></ul>
+<p>核心輿圖天賦只有 <strong>75 點，最後會全部點滿</strong>，所以不用煩惱「選哪一套」，只要決定 <strong>先後順序</strong>。這頁把前 30 點排好了，照編號點就行。</p>
+<div class="callout key" role="note"><p class="callout-title">先記住這三件事</p><ol><li><strong>先點會增加換界石的節點</strong>，才不會沒圖可打。前 30 點裡有 6 個，清單裡用粗體標出來。</li><li><strong>普通節點點了不能退。菱形節點是多選一，隨時免費換</strong>，所以放心先選安全的。</li><li><strong>輿圖大師先找希爾妲</strong>，她的任務越早做越近。</li></ol></div>
+<details class="toc-inline"><summary>本頁目錄</summary><ol><li class="l2"><a href="#點數從哪來">點數從哪來</a></li><li class="l2"><a href="#前-30-點照這個順序">前 30 點照這個順序</a></li><li class="l3"><a href="#第-115-點">第 1–15 點</a></li><li class="l3"><a href="#第-1630-點">第 16–30 點</a></li><li class="l3"><a href="#剩下的-45-點">剩下的 45 點</a></li><li class="l2"><a href="#多選一怎麼選">多選一怎麼選</a></li><li class="l2"><a href="#輿圖大師">輿圖大師</a></li><li class="l2"><a href="#機制小樹">機制小樹</a></li><li class="l2"><a href="#常見問題">常見問題</a></li><li class="l2"><a href="#接下來">接下來</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></details>
+<h2 id="點數從哪來">點數從哪來<a class="anchor" href="#點數從哪來" aria-label="連結到這一段">#</a></h2>
+<div class="table  stack"><table><thead><tr><th>來源</th><th>點數</th><th>說明</th></tr></thead><tbody><tr><td data-label="來源">有圖示的地圖</td><td data-label="點數">每張 1 點</td><td data-label="說明">多半在先行者要塞裡，外面也有；城市區域不會出現。普通地圖不給點</td></tr><tr><td data-label="來源">知識之結晶核心</td><td data-label="點數">每個 5 點</td><td data-label="說明">要塞任務線的獎勵，<strong>要右鍵使用</strong>才算</td></tr><tr><td data-label="來源">要塞城牆邊的先行者高塔</td><td data-label="點數">每座 3 點</td><td data-label="說明">順路就打，還能照亮周圍</td></tr><tr><td data-label="來源">灰燼、神性仲裁者</td><td data-label="點數">每次 3 點</td><td data-label="說明">重複擊敗也給</td></tr></tbody></table></div>
+<p>主線任務做完大約有 25–30 點，剛好就是下面這 30 個節點。剩下的靠有圖示的地圖慢慢補，不用特地去刷。</p>
+<h2 id="前-30-點照這個順序">前 30 點照這個順序<a class="anchor" href="#前-30-點照這個順序" aria-label="連結到這一段">#</a></h2>
+<p>圓形是一般節點，<strong>菱形是多選一</strong>。每一步都接著前面點過的節點，不會多花路費。</p>
+<h3 id="第-115-點">第 1–15 點<a class="anchor" href="#第-115-點" aria-label="連結到這一段">#</a></h3>
+<figure><a href="assets/atlas-core-early-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-core-early-1.0.svg" alt="核心輿圖天賦第 1 到 15 點的位置" loading="lazy"></a><figcaption>核心輿圖天賦第 1 到 15 點的位置</figcaption></figure>
+<p>灰色小字是還不用點的節點：精＝精髓、箱＝保險箱、殿＝神殿、流＝盜賊流亡者、陣＝召喚法陣、魂＝阿茲莫里魂靈、地＝地形。</p>
+<p><strong>一開始就能點</strong></p>
+<ul class="tasks"><li class="has-task"><label class="task"><input type="checkbox" data-task="1y1zxwa"><span><strong>1. <a class="nm n-atlas" href="https://poe2db.tw/tw/Scattered_Relics" target="_blank" rel="noopener">散落的聖物</a><span class="en"> Scattered Relics</span></strong>：神殿機率增加 300%，幾乎每張圖都有增益</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="9k83n7"><span><strong>2. <a class="nm n-atlas" href="https://poe2db.tw/tw/Seasonal_Blessing" target="_blank" rel="noopener">季節賜福</a><span class="en"> Seasonal Blessing</span></strong>：神殿的增益時間與效果都增加 50%，一直保持衝速</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1dz4d67"><span><strong>3. <a class="nm n-atlas" href="https://poe2db.tw/tw/Eons_of_Contamination" target="_blank" rel="noopener">億萬年的汙染</a><span class="en"> Eons of Contamination</span></strong>：<strong>換界石 +10%</strong>，魔法怪物增加 110%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1hxf6en"><span><strong>4. <a class="nm n-atlas" href="https://poe2db.tw/tw/Fellow_Outcasts" target="_blank" rel="noopener">同道流亡者</a><span class="en"> Fellow Outcasts</span></strong>：盜賊流亡者機率增加 300%，每個有 10% 機率多掉一個換界石</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="bcw3mu"><span><strong>5. <a class="nm n-atlas" href="https://poe2db.tw/tw/Dressed_in_Fineries" target="_blank" rel="noopener">衣著華麗</a><span class="en"> Dressed in Fineries</span></strong>：往上的必經點，流亡者掉的裝備更好</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="ubs1l8"><span><strong>6. <a class="nm n-atlas" href="https://poe2db.tw/tw/Eons_of_Domination" target="_blank" rel="noopener">億萬年的宰制</a><span class="en"> Eons of Domination</span></strong>：<strong>換界石 +10%</strong>，地圖頭目掉落稀有度增加 20%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1vdp4cv"><span><strong>7. <a class="nm n-atlas" href="https://poe2db.tw/tw/Mountain_Adept" target="_blank" rel="noopener">山地嫻熟</a><span class="en"> Mountain Adept</span></strong>：山地區域找到的物品數量增加 20%</span></label></li></ul>
+<p><strong>打完東側或西側閘門之後</strong>（在 T6 以上的圖生效）</p>
+<ul class="tasks"><li class="has-task"><label class="task"><input type="checkbox" data-task="mzaapa"><span><strong>8. <a class="nm n-atlas" href="https://poe2db.tw/tw/Adaptive_Biology" target="_blank" rel="noopener">適應性生物學</a><span class="en"> Adaptive Biology</span></strong>：<strong>換界石 +10%</strong>、碑牌 +10%；稀有怪物多一條詞綴，也更危險</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1ychnd0"><span><strong>9. <a class="nm n-atlas" href="https://poe2db.tw/tw/Grass_Adept" target="_blank" rel="noopener">草原嫻熟</a><span class="en"> Grass Adept</span></strong>：草原區域怪物群大小增加 6%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1hbyrrs"><span><strong>10. <a class="nm n-atlas" href="https://poe2db.tw/tw/Eons_of_Escalation" target="_blank" rel="noopener">億萬年的惡化</a><span class="en"> Eons of Escalation</span></strong>：<strong>換界石 +10%</strong>、稀有怪物增加 75%，每張圖複製 1 隻</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1iassl3"><span><strong>11. <a class="nm n-atlas" href="https://poe2db.tw/tw/Nemesis_Rising" target="_blank" rel="noopener">死敵崛起</a><span class="en"> Nemesis Rising</span></strong>：多選一：先選稀有度，強了改成 75% 機率多一隻稀有怪物</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1jwnhvo"><span><strong>12. <a class="nm n-atlas" href="https://poe2db.tw/tw/Mutating_Monsters" target="_blank" rel="noopener">突變怪物</a><span class="en"> Mutating Monsters</span></strong>：<strong>換界石 +10%</strong>、碑牌 +10%；稀有怪物再多一條詞綴</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1vfnrf6"><span><strong>13. <a class="nm n-atlas" href="https://poe2db.tw/tw/The_Journey_Ahead" target="_blank" rel="noopener">前途旅程</a><span class="en"> The Journey Ahead</span></strong>：多選一：先選 10% 怪物群大小</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="m3gp2t"><span><strong>14. <a class="nm n-atlas" href="https://poe2db.tw/tw/Crystalline_Overgrowth" target="_blank" rel="noopener">晶化生長</a><span class="en"> Crystalline Overgrowth</span></strong>：找到完美精髓的機率增加 30%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1et7yab"><span><strong>15. <a class="nm n-atlas" href="https://poe2db.tw/tw/Overlords_Domain" target="_blank" rel="noopener">領主界域</a><span class="en"> Overlord's Domain</span></strong>：多選一：有強大地圖頭目的圖多一個精髓</span></label></li></ul>
+<div class="callout warning" role="note"><p class="callout-title">稀有怪物常常打死你的話</p><p><strong>適應性生物學</strong>和<strong>突變怪物</strong>會讓每隻稀有怪物多一條詞綴。先不要點，改走中間這條路：德爾溫的追蹤 → 魔幻之光 → 億萬年的惡化。等角色強了再回來補。</p></div>
+<h3 id="第-1630-點">第 16–30 點<a class="anchor" href="#第-1630-點" aria-label="連結到這一段">#</a></h3>
+<figure><a href="assets/atlas-core-late-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-core-late-1.0.svg" alt="核心輿圖天賦第 16 到 30 點的位置" loading="lazy"></a><figcaption>核心輿圖天賦第 16 到 30 點的位置</figcaption></figure>
+<p>城＝城市、腐＝腐化區域、淨＝淨化區域。</p>
+<p><strong>打完灰燼仲裁者之後</strong>（在 T11 以上的圖生效）</p>
+<ul class="tasks"><li class="has-task"><label class="task"><input type="checkbox" data-task="1ju3kb9"><span><strong>16. <a class="nm n-atlas" href="https://poe2db.tw/tw/Cataclysms_Wake" target="_blank" rel="noopener">浩劫覺醒</a><span class="en"> Cataclysm's Wake</span></strong>：有頭目的圖 20% 機率帶腐化</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1oclyc3"><span><strong>17. <a class="nm n-atlas" href="https://poe2db.tw/tw/Environment_of_the_Exceptional" target="_blank" rel="noopener">卓越之境</a><span class="en"> Environment of the Exceptional</span></strong>：<strong>換界石 +15%</strong>，碑牌能升成稀有並多一條詞綴，開始掉卓越裝備</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="76tays"><span><strong>18. <a class="nm n-atlas" href="https://poe2db.tw/tw/Swamp_Mastery" target="_blank" rel="noopener">沼澤精通</a><span class="en"> Swamp Mastery</span></strong>：多選一：沼澤的崇高石有 15% 變成混沌石</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="3ivx8t"><span><strong>19. <a class="nm n-atlas" href="https://poe2db.tw/tw/Civil_Contentment" target="_blank" rel="noopener">民生安樂</a><span class="en"> Civil Contentment</span></strong>：城市區域 20% 機率被另一個勢力入侵，有機會多一個城塞頭目</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="nsmrfc"><span><strong>20. <a class="nm n-atlas" href="https://poe2db.tw/tw/Precursor_Influence" target="_blank" rel="noopener">先行者勢力</a><span class="en"> Precursor Influence</span></strong>：完成帶圖示的地圖後，50% 機率讓旁邊一張也帶圖示</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="13mzd3u"><span><strong>21. <a class="nm n-atlas" href="https://poe2db.tw/tw/Healing_the_Land" target="_blank" rel="noopener">療癒大地</a><span class="en"> Healing the Land</span></strong>：淨化怪物有機率掉破裂石</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1mlb629"><span><strong>22. <a class="nm n-atlas" href="https://poe2db.tw/tw/Mountain_Mastery" target="_blank" rel="noopener">山地精通</a><span class="en"> Mountain Mastery</span></strong>：多選一：山地區域碑牌增加 60%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="xbw8yf"><span><strong>23. <a class="nm n-atlas" href="https://poe2db.tw/tw/Civil_Turmoil" target="_blank" rel="noopener">民間動亂</a><span class="en"> Civil Turmoil</span></strong>：城市區域怪物群大小增加 6%，稀有怪物群更常多一隻</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1ccr2xu"><span><strong>24. <a class="nm n-atlas" href="https://poe2db.tw/tw/Spires_of_the_Precursors" target="_blank" rel="noopener">先行者尖塔</a><span class="en"> Spires of the Precursors</span></strong>：高塔揭露範圍增加 33%；完成烽塔時讓周圍 3 張圖帶圖示</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="79jj01"><span><strong>25. <a class="nm n-atlas" href="https://poe2db.tw/tw/History_of_the_Precursors" target="_blank" rel="noopener">先行者的歷史</a><span class="en"> History of the Precursors</span></strong>：多選一：城市區域的先行者能量</span></label></li></ul>
+<p><strong>打完兩座殿堂與神性仲裁者之後</strong></p>
+<ul class="tasks"><li class="has-task"><label class="task"><input type="checkbox" data-task="1h87drh"><span><strong>26. <a class="nm n-atlas" href="https://poe2db.tw/tw/Adversarys_Hoard" target="_blank" rel="noopener">宿敵的寶藏</a><span class="en"> Adversary's Hoard</span></strong>：保險箱 20% 機率變成嚴密保險箱</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1sohe58"><span><strong>27. <a class="nm n-atlas" href="https://poe2db.tw/tw/Matriarchs_Power" target="_blank" rel="noopener">聖母之力</a><span class="en"> Matriarch's Power</span></strong>：地圖頭目掉落數量增加 15%，稀有度增加 12%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="tflxnc"><span><strong>28. <a class="nm n-atlas" href="https://poe2db.tw/tw/Intensifying_Energies" target="_blank" rel="noopener">激化能量</a><span class="en"> Intensifying Energies</span></strong>：精髓怪物多掉一個精髓</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1b4ot8u"><span><strong>29. <a class="nm n-atlas" href="https://poe2db.tw/tw/Patriarchs_Power" target="_blank" rel="noopener">聖祖之力</a><span class="en"> Patriarch's Power</span></strong>：每個影響這張圖的碑牌，讓換界石詞綴效果增加 3%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1163lmt"><span><strong>30. <a class="nm n-atlas" href="https://poe2db.tw/tw/Divine_Power" target="_blank" rel="noopener">神性之力</a><span class="en"> Divine Power</span></strong>：開圖時 8% 機率不消耗碑牌</span></label></li></ul>
+<h3 id="剩下的-45-點">剩下的 45 點<a class="anchor" href="#剩下的-45-點" aria-label="連結到這一段">#</a></h3>
+<p>照類型一組一組點，順序是：</p>
+<ol class="steps"><li><strong>神殿</strong>：季節賜福旁邊與上方的「殿」。增益變多，衝圖最舒服。</li><li><strong>精髓或保險箱</strong>：看你比較常遇到哪一種，選一邊先點完。</li><li><strong>盜賊流亡者與地形</strong>：「流」和「地」，順路補。</li><li><strong>城市、腐化與淨化</strong>：打完灰燼仲裁者才會開。</li><li><strong>召喚法陣與阿茲莫里魂靈</strong>：對推圖幫助最小，最後點。</li></ol>
+<div class="callout note" role="note"><p class="callout-title">多維格點先別碰</p><p>它讓精髓怪物多詞綴、多同伴。等你能快速解決精髓怪物再點。</p></div>
+<h2 id="多選一怎麼選">多選一怎麼選<a class="anchor" href="#多選一怎麼選" aria-label="連結到這一段">#</a></h2>
+<p>剛開始都選安全的那一欄。角色強了以後點同一個節點就能換，不用花錢。</p>
+<div class="table  stack"><table><thead><tr><th>節點</th><th>還在補裝備</th><th>角色強了以後</th></tr></thead><tbody><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Nemesis_Rising" target="_blank" rel="noopener">死敵崛起</a><span class="en"> Nemesis Rising</span></strong></td><td data-label="還在補裝備">稀有怪物掉落稀有度 15%</td><td data-label="角色強了以後">75% 機率多一隻稀有怪物</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/The_Journey_Ahead" target="_blank" rel="noopener">前途旅程</a><span class="en"> The Journey Ahead</span></strong></td><td data-label="還在補裝備">怪物群大小 10%</td><td data-label="角色強了以後">怪物效用 25%</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Evolving_Throngs" target="_blank" rel="noopener">人群演變</a><span class="en"> Evolving Throngs</span></strong></td><td data-label="還在補裝備">魔法怪物群大小 30%</td><td data-label="角色強了以後">同左</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Overlords_Domain" target="_blank" rel="noopener">領主界域</a><span class="en"> Overlord's Domain</span></strong></td><td data-label="還在補裝備">多一個精髓</td><td data-label="角色強了以後">盜賊流亡者或召喚法陣，看你刷什麼</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Overlords_Influence" target="_blank" rel="noopener">領主影響</a><span class="en"> Overlord's Influence</span></strong></td><td data-label="還在補裝備">多一座神殿</td><td data-label="角色強了以後">多一個保險箱</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/The_Chosen_Path" target="_blank" rel="noopener">所選之道</a><span class="en"> The Chosen Path</span></strong></td><td data-label="還在補裝備">神殿</td><td data-label="角色強了以後">你主刷的機制</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Swamp_Mastery" target="_blank" rel="noopener">沼澤精通</a><span class="en"> Swamp Mastery</span></strong></td><td data-label="還在補裝備">15% 崇高石改掉混沌石</td><td data-label="角色強了以後">同左。混沌石一顆 <span class="price">12 崇高</span></td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Grass_Mastery" target="_blank" rel="noopener">草原精通</a><span class="en"> Grass Mastery</span></strong></td><td data-label="還在補裝備">6% 高階通貨升級成完美通貨</td><td data-label="角色強了以後">同左</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Water_Mastery" target="_blank" rel="noopener">水域精通</a><span class="en"> Water Mastery</span></strong></td><td data-label="還在補裝備">寶箱通貨 20%</td><td data-label="角色強了以後">同左</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Mountain_Mastery" target="_blank" rel="noopener">山地精通</a><span class="en"> Mountain Mastery</span></strong></td><td data-label="還在補裝備">碑牌 60%</td><td data-label="角色強了以後">同左</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Forest_Mastery" target="_blank" rel="noopener">森林精通</a><span class="en"> Forest Mastery</span></strong></td><td data-label="還在補裝備">未切割寶石 60%</td><td data-label="角色強了以後">血脈輔助機率 60%</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Desert_Mastery" target="_blank" rel="noopener">沙漠精通</a><span class="en"> Desert Mastery</span></strong></td><td data-label="還在補裝備">富豪石 20% 改掉點金石</td><td data-label="角色強了以後">怪物效用 10%</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/History_of_the_Precursors" target="_blank" rel="noopener">先行者的歷史</a><span class="en"> History of the Precursors</span></strong></td><td data-label="還在補裝備">多放一枚碑牌</td><td data-label="角色強了以後">同左。碑牌效果會少 25%，賺的是多一種機制</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Essence_Dowsing" target="_blank" rel="noopener">精髓探測</a><span class="en"> Essence Dowsing</span>、<a class="nm n-atlas" href="https://poe2db.tw/tw/Crystalline_Patterns" target="_blank" rel="noopener">晶化模塊</a><span class="en"> Crystalline Patterns</span></strong></td><td data-label="還在補裝備">選當天最貴的精髓</td><td data-label="角色強了以後"><a href="../07-economy/prices-conquerors-of-wraeclast.html">價格表</a> 查得到</td></tr><tr><td data-label="節點"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/History_of_the_Faridun" target="_blank" rel="noopener">法里登的歷史</a><span class="en"> History of the Faridun</span></strong></td><td data-label="還在補裝備">山地</td><td data-label="角色強了以後">同左，會吃到山地嫻熟和山地精通</td></tr></tbody></table></div>
+<p>「怪物效用」會讓怪物更硬、更痛，掉落也更多。打得輕鬆才選。</p>
+<h2 id="輿圖大師">輿圖大師<a class="anchor" href="#輿圖大師" aria-label="連結到這一段">#</a></h2>
+<p>三位大師各有 4 排天賦，每排選 1 個。<strong>每張圖開始前可以免費換大師、換天賦</strong>，但一張圖只算一位的效果。</p>
+<div class="tabs" data-tabs="832w1s"><div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="0">希爾妲（先做）</button><button type="button" role="tab" aria-selected="false" data-tab="1">多里亞尼</button><button type="button" role="tab" aria-selected="false" data-tab="2">賈多（最後做）</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><p class="tab-name">希爾妲（先做）</p><p><strong>怎麼解鎖</strong>：起點西南方有她的營地。之後獵殺 4 隻猛獸，後三隻要用 T5、T10、T15 換界石。在輿圖上搜尋「猛獸」就找得到，<strong>越晚開始，猛獸離得越遠</strong>。</p>
+<div class="table  stack"><table><thead><tr><th>排</th><th>補裝備時</th><th>強了以後</th></tr></thead><tbody><tr><td data-label="排">1</td><td data-label="補裝備時"><strong>強悍獵物</strong>：25% 機率把頭目升級成強大地圖頭目</td><td data-label="強了以後">同左</td></tr><tr><td data-label="排">2</td><td data-label="補裝備時"><strong>魔幻之志</strong>：魂靈不會附身稀有怪物，比較安全</td><td data-label="強了以後"><strong>噬魂者</strong>：殺得越多，地圖頭目效用越高</td></tr><tr><td data-label="排">3</td><td data-label="補裝備時"><strong>遠古銘文</strong>：每一種碑牌讓碑牌效果增加 8%</td><td data-label="強了以後">同左</td></tr><tr><td data-label="排">4</td><td data-label="補裝備時"><strong>宣示領地</strong>：領主影響和領主界域 45% 機率給兩倍</td><td data-label="強了以後"><strong>耐心圍獵</strong>：25% 稀有怪物被地圖頭目取代</td></tr></tbody></table></div></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><p class="tab-name">多里亞尼</p><p><strong>怎麼解鎖</strong>：淨化 3 處腐化聖域（T6 以上），再打倒禁錮之怒。它可以在輿圖上搜尋；頭目通常藏在半路的白色水晶地板附近。</p>
+<div class="table  stack"><table><thead><tr><th>排</th><th>補裝備時</th><th>強了以後</th></tr></thead><tbody><tr><td data-label="排">1</td><td data-label="補裝備時"><strong>血肉縫補</strong>：每張圖多 1 次復活，最多 6 次</td><td data-label="強了以後"><strong>演化壓力</strong>：地圖詞綴越多，掉落越好</td></tr><tr><td data-label="排">2</td><td data-label="補裝備時"><strong>進階校準</strong>：換界石的前綴或後綴效果多 25%</td><td data-label="強了以後"><strong>解除安全鎖</strong>：地圖被輻照</td></tr><tr><td data-label="排">3</td><td data-label="補裝備時"><strong>隱藏規律</strong>：10% 機率直接解鎖旁邊一張圖</td><td data-label="強了以後"><strong>不穩定連結</strong>：15% 機率變成淨化或汙染區域</td></tr><tr><td data-label="排">4</td><td data-label="補裝備時"><strong>偉大遺跡</strong>：頭目可能看守先行者改造器，能改變地形</td><td data-label="強了以後"><strong>蛇首</strong>：頂級頭目 25% 機率多一件傳奇，<strong>但打頭目時不能復活</strong></td></tr></tbody></table></div></div><div class="tab-panel" role="tabpanel" data-panel="2" hidden><p class="tab-name">賈多（最後做）</p><p><strong>怎麼解鎖</strong>：先完成異常地圖封印的寶庫，再打翠玉群島、神聖水源地、廢棄宅邸。<strong>這幾張圖死一次就失敗</strong>，等角色穩了再去。</p>
+<div class="table  stack"><table><thead><tr><th>排</th><th>建議</th><th>效果</th></tr></thead><tbody><tr><td data-label="排">1</td><td data-label="建議"><strong>落入敵手</strong></td><td data-label="效果">強大地圖頭目多掉一件傳奇</td></tr><tr><td data-label="排">2</td><td data-label="建議"><strong>未知威脅</strong></td><td data-label="效果">完成地圖時 5% 機率發現一張異常地圖</td></tr><tr><td data-label="排">3</td><td data-label="建議"><strong>漫長時日</strong></td><td data-label="效果">隨機額外內容多 20%</td></tr><tr><td data-label="排">4</td><td data-label="建議"><strong>未述歷史</strong></td><td data-label="效果">血脈輔助機率增加 35%；頂級頭目承受傷害少 35%，換成掉血脈輔助的機率增加 50%</td></tr></tbody></table></div>
+<p>想掉可以拿去做裝的底子，第 4 排改 <strong>敏銳鑑定</strong>：卓越物品增加 50%。</p></div></div>
+<h2 id="機制小樹">機制小樹<a class="anchor" href="#機制小樹" aria-label="連結到這一段">#</a></h2>
+<p>六種機制各有自己的天賦樹，點數也各算各的：</p>
+<ul><li>打 <strong>該機制樞紐周圍的地圖</strong> 會拿到點數，每張圖的說明會寫。</li><li>該機制的頂級頭目每打贏一次給 <strong>3 點</strong>。探險例外，只有頭目給點，每次 6 點。</li><li>路上每個大節點都要先經過 1 個小節點，所以 <strong>每個目標花 2 點</strong>。</li></ul>
+<div class="callout tip" role="note"><p class="callout-title">還在做某個機制的任務時</p><p>先跳過「怪物更多、更強」的節點，也別放那個機制的碑牌。任務圖本來就會出現它，太早加難度只會卡住自己。</p></div>
+<div class="tabs" data-tabs="1tiriw8"><div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="0">深淵</button><button type="button" role="tab" aria-selected="false" data-tab="1">譫妄</button><button type="button" role="tab" aria-selected="false" data-tab="2">祭祀</button><button type="button" role="tab" aria-selected="false" data-tab="3">裂痕</button><button type="button" role="tab" aria-selected="false" data-tab="4">探險</button><button type="button" role="tab" aria-selected="false" data-tab="5">瓦爾神廟</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><p class="tab-name">深淵</p><figure><a href="assets/atlas-abyss-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-abyss-1.0.svg" alt="深淵輿圖天賦路線" loading="lazy"></a><figcaption>深淵輿圖天賦路線</figcaption></figure>
+<div class="table compact"><table><thead><tr><th>順序</th><th>天賦</th><th>為什麼</th><th>累計</th></tr></thead><tbody><tr><td data-label="順序">1</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/From_Below" target="_blank" rel="noopener">來自地底</a><span class="en"> From Below</span></strong></td><td data-label="為什麼">每條深淵多 1 個坑洞，獎勵直接變多</td><td data-label="累計">2 點</td></tr><tr><td data-label="順序">2</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Dark_Depths" target="_blank" rel="noopener">黑暗深淵</a><span class="en"> Dark Depths</span></strong></td><td data-label="為什麼">30% 機率再多 2 個坑洞、20% 多 3 個、10% 多 4 個</td><td data-label="累計">4 點</td></tr><tr><td data-label="順序">3</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Strange_Aversions" target="_blank" rel="noopener">詭譎嫌忌</a><span class="en"> Strange Aversions</span></strong></td><td data-label="為什麼">坑洞會出現指定寶箱：烏拉曼有通貨、柯戈有武器、阿姆那姆有護甲</td><td data-label="累計">6 點</td></tr><tr><td data-label="順序">4</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Rotting_Bones" target="_blank" rel="noopener">腐敗枯骨</a><span class="en"> Rotting Bones</span></strong></td><td data-label="為什麼">找到遠古褻瀆通貨（各種古老骨頭）的機率增加 25%</td><td data-label="累計">8 點</td></tr><tr><td data-label="順序">5</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Vile_Treasures" target="_blank" rel="noopener">卑劣珍寶</a><span class="en"> Vile Treasures</span></strong></td><td data-label="為什麼">多選一：深淵之眼機率增加 50%，邪眼是這個機制最貴的掉落之一</td><td data-label="累計">10 點</td></tr><tr><td data-label="順序">6</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Ghastly_Relics" target="_blank" rel="noopener">慘白遺物</a><span class="en"> Ghastly Relics</span></strong></td><td data-label="為什麼">大型深淵寶箱改成深淵保險箱</td><td data-label="累計">12 點</td></tr><tr><td data-label="順序">7</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Lord_of_the_Pit" target="_blank" rel="noopener">坑洞之主</a><span class="en"> Lord of the Pit</span></strong></td><td data-label="為什麼">多選一：深淵 20% 機率多一條，最安全的選項</td><td data-label="累計">14 點</td></tr><tr><td data-label="順序">8</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Sprawling_Rupture" target="_blank" rel="noopener">蔓延裂縫</a><span class="en"> Sprawling Rupture</span></strong></td><td data-label="為什麼">深淵怪物數量增加 25%</td><td data-label="累計">16 點</td></tr><tr><td data-label="順序">9</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Abyssal_Ire" target="_blank" rel="noopener">深淵之怒</a><span class="en"> Abyssal Ire</span></strong></td><td data-label="為什麼">地圖頭目旁 25% 機率出現有培育之后的坑洞</td><td data-label="累計">18 點</td></tr><tr><td data-label="順序">10</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Close_to_the_Surface" target="_blank" rel="noopener">接近地表</a><span class="en"> Close to the Surface</span></strong></td><td data-label="為什麼">換界石的變動詞綴也套用到無盡深淵</td><td data-label="累計">20 點</td></tr><tr><td data-label="順序">11</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Unholy_Influence" target="_blank" rel="noopener">邪穢影響</a><span class="en"> Unholy Influence</span></strong></td><td data-label="為什麼">深淵詞綴與巫妖詞綴的機率增加 100%，怪物明顯變強<br><small>需要封閉北側深淵裂傷後才能點</small></td><td data-label="累計">22 點</td></tr><tr><td data-label="順序">12</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Armaments_of_Evil" target="_blank" rel="noopener">邪惡軍備</a><span class="en"> Armaments of Evil</span></strong></td><td data-label="為什麼">多選一：升級一件深淵怪物掉落的階級 5 稀有裝備<br><small>需要封閉北側深淵裂傷後才能點</small></td><td data-label="累計">24 點</td></tr></tbody></table></div>
+<p>1.0.1 起邪惡軍備改成多選一。怎麼玩看 <a href="league-mechanics-1.0.html#深淵">深淵</a>。</p></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><p class="tab-name">譫妄</p><figure><a href="assets/atlas-delirium-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-delirium-1.0.svg" alt="譫妄輿圖天賦路線" loading="lazy"></a><figcaption>譫妄輿圖天賦路線</figcaption></figure>
+<div class="table compact"><table><thead><tr><th>順序</th><th>天賦</th><th>為什麼</th><th>累計</th></tr></thead><tbody><tr><td data-label="順序">1</td><td data-label="天賦"><strong>你不能就這樣醒來。 (You can't just wake up from this one.)</strong></td><td data-label="為什麼">迷霧消散速度減少 30%；幻像異界波次之間多一次獎勵選擇</td><td data-label="累計">2 點</td></tr><tr><td data-label="順序">2</td><td data-label="天賦"><strong>鏡子……鏡子！ (The mirrors... the mirrors!)</strong></td><td data-label="為什麼">迷霧裡的破裂之鏡數量增加 50%</td><td data-label="累計">4 點</td></tr><tr><td data-label="順序">3</td><td data-label="天賦"><strong>無處可藏…… (There's nowhere to hide...)</strong></td><td data-label="為什麼">迷霧總是擴散到幻像異界周圍的所有地圖</td><td data-label="累計">6 點</td></tr><tr><td data-label="順序">4</td><td data-label="天賦"><strong>我知道你童年的恐懼…… (I know your childhood fears...)</strong></td><td data-label="為什麼">液態情感數量增加 25%，20% 機率是遠古液態情感</td><td data-label="累計">8 點</td></tr><tr><td data-label="順序">5</td><td data-label="天賦"><strong>這些惡魔是你的了... (These demons are all your own...)</strong></td><td data-label="為什麼">迷霧裡的稀有怪物一定會放出譫妄惡魔</td><td data-label="累計">10 點</td></tr><tr><td data-label="順序">6</td><td data-label="天賦"><strong>你以為你自由了嗎？ (You thought you were free?)</strong></td><td data-label="為什麼">迷霧達到 100% 時，25% 機率多一座幻像異界<br><small>需要完成一場幻象異界後才能點</small></td><td data-label="累計">12 點</td></tr><tr><td data-label="順序">7</td><td data-label="天賦"><strong>這是關於我……還是你？ (Is this about me... or you?)</strong></td><td data-label="為什麼">75 級以上的譫妄怪物會掉幻像斷片；妄想症珠寶 10% 機率有 3 個核心天賦<br><small>需要完成一場幻象異界後才能點</small></td><td data-label="累計">14 點</td></tr><tr><td data-label="順序">8</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Recurring_Nightmares" target="_blank" rel="noopener">夢魘重現</a><span class="en"> Recurring Nightmares</span></strong></td><td data-label="為什麼">多選一：迷霧多擴散到 4 張圖，或譫妄程度 +30%<br><small>需要擊敗譫妄巔峰頭目後才能點</small></td><td data-label="累計">16 點</td></tr></tbody></table></div>
+<p>詳細玩法看 <a href="delirium-guide-1.0.html">譫妄完整攻略</a>。</p></div><div class="tab-panel" role="tabpanel" data-panel="2" hidden><p class="tab-name">祭祀</p><figure><a href="assets/atlas-ritual-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-ritual-1.0.svg" alt="祭祀輿圖天賦路線" loading="lazy"></a><figcaption>祭祀輿圖天賦路線</figcaption></figure>
+<div class="table compact"><table><thead><tr><th>順序</th><th>天賦</th><th>為什麼</th><th>累計</th></tr></thead><tbody><tr><td data-label="順序">1</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Tempting_Offers" target="_blank" rel="noopener">誘人提案</a><span class="en"> Tempting Offers</span></strong></td><td data-label="為什麼">每座祭壇多一次重骰</td><td data-label="累計">2 點</td></tr><tr><td data-label="順序">2</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Reborn_in_Shadow" target="_blank" rel="noopener">生於影中</a><span class="en"> Reborn in Shadow</span></strong></td><td data-label="為什麼">復活的怪物更常是魔法與稀有，貢禮更多</td><td data-label="累計">4 點</td></tr><tr><td data-label="順序">3</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Patient_Devotion" target="_blank" rel="noopener">耐心奉獻</a><span class="en"> Patient Devotion</span></strong></td><td data-label="為什麼">推遲恩惠只要一半貢禮，而且更快再出現</td><td data-label="累計">6 點</td></tr><tr><td data-label="順序">4</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/From_the_Mists" target="_blank" rel="noopener">來自迷霧</a><span class="en"> From the Mists</span></strong></td><td data-label="為什麼">每場祭祀多 1 群荒林怪物</td><td data-label="累計">8 點</td></tr><tr><td data-label="順序">5</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Travellers_Woe" target="_blank" rel="noopener">旅者之禮</a><span class="en"> Traveller's Woe</span></strong></td><td data-label="為什麼">多選一：讓指定的祭祀種類更常出現</td><td data-label="累計">10 點</td></tr><tr><td data-label="順序">6</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Royal_Tithe" target="_blank" rel="noopener">皇家什一稅</a><span class="en"> Royal Tithe</span></strong></td><td data-label="為什麼">獻上貢禮時，覲見國王的進度增加 15%<br><small>需要開始無名之儀後才能點</small></td><td data-label="累計">12 點</td></tr><tr><td data-label="順序">7</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Ongoing_Chants" target="_blank" rel="noopener">詠唱不絕</a><span class="en"> Ongoing Chants</span></strong></td><td data-label="為什麼">無名之儀多持續 1 張圖<br><small>需要開始無名之儀後才能點</small></td><td data-label="累計">14 點</td></tr><tr><td data-label="順序">8</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Magnanimous_Offerings" target="_blank" rel="noopener">慷慨奉獻</a><span class="en"> Magnanimous Offerings</span></strong></td><td data-label="為什麼">重骰 20% 機率免費<br><small>需要擊敗祭祀巔峰頭目後才能點</small></td><td data-label="累計">16 點</td></tr><tr><td data-label="順序">9</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Mysterious_Rites" target="_blank" rel="noopener">神祕儀式</a><span class="en"> Mysterious Rites</span></strong></td><td data-label="為什麼">祭祀 8% 機率變成王后的祭祀，第一組恩惠多 10 個預兆<br><small>需要擊敗祭祀巔峰頭目後才能點</small></td><td data-label="累計">18 點</td></tr><tr><td data-label="順序">10</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Invigorated_Sacrifices" target="_blank" rel="noopener">重振活力的獻祭</a><span class="en"> Invigorated Sacrifices</span></strong></td><td data-label="為什麼">多選一：先選懲罰減少 5% 的安全選項<br><small>需要擊敗祭祀巔峰頭目後才能點</small></td><td data-label="累計">20 點</td></tr></tbody></table></div>
+<p>怎麼玩看 <a href="league-mechanics-1.0.html#祭祀">祭祀</a>。</p></div><div class="tab-panel" role="tabpanel" data-panel="3" hidden><p class="tab-name">裂痕</p><figure><a href="assets/atlas-breach-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-breach-1.0.svg" alt="裂痕輿圖天賦路線" loading="lazy"></a><figcaption>裂痕輿圖天賦路線</figcaption></figure>
+<div class="table compact"><table><thead><tr><th>順序</th><th>天賦</th><th>為什麼</th><th>累計</th></tr></thead><tbody><tr><td data-label="順序">1</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Breeding_Program" target="_blank" rel="noopener">育種計畫</a><span class="en"> Breeding Program</span></strong></td><td data-label="為什麼">多選一：指定一種胎贈，找到的機率增加 100%</td><td data-label="累計">2 點</td></tr><tr><td data-label="順序">2</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Diverse_Control" target="_blank" rel="noopener">多樣控制</a><span class="en"> Diverse Control</span></strong></td><td data-label="為什麼">創生之樹每個母胎多 2 點天賦</td><td data-label="累計">4 點</td></tr><tr><td data-label="順序">3</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Growing_Wealth" target="_blank" rel="noopener">增長財富</a><span class="en"> Growing Wealth</span></strong></td><td data-label="為什麼">創生之樹的通貨母胎多 5 點天賦</td><td data-label="累計">6 點</td></tr><tr><td data-label="順序">4</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Moment_of_Risk" target="_blank" rel="noopener">風險時刻</a><span class="en"> Moment of Risk</span></strong></td><td data-label="為什麼">地圖詞綴越多，胎贈越容易高一等級；穩定後多 2 隻稀有怪物</td><td data-label="累計">8 點</td></tr><tr><td data-label="順序">5</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Reality_Wound" target="_blank" rel="noopener">現實之殤</a><span class="en"> Reality Wound</span></strong></td><td data-label="為什麼">計時器填滿後再撐 10 秒才崩塌</td><td data-label="累計">10 點</td></tr><tr><td data-label="順序">6</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Shape_the_Chains" target="_blank" rel="noopener">鎖鏈塑形</a><span class="en"> Shape the Chains</span></strong></td><td data-label="為什麼">多選一：裂痕怪物群大小增加 15%，或改成怪物更強</td><td data-label="累計">12 點</td></tr><tr><td data-label="順序">7</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Frantic_Invasion" target="_blank" rel="noopener">瘋狂入侵</a><span class="en"> Frantic Invasion</span></strong></td><td data-label="為什麼">烈許的統領．弗倫出現機率增加 100%</td><td data-label="累計">14 點</td></tr><tr><td data-label="順序">8</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Study_the_Chains" target="_blank" rel="noopener">枷鎖研習</a><span class="en"> Study the Chains</span></strong></td><td data-label="為什麼">弗倫掉落血脈輔助的機率增加 50%</td><td data-label="累計">16 點</td></tr><tr><td data-label="順序">9</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Swelling_Hives" target="_blank" rel="noopener">腫脹巢穴</a><span class="en"> Swelling Hives</span></strong></td><td data-label="為什麼">裂痕巢穴多 1 波巢裔怪物<br><small>需要揭露裂痕據點後才能點</small></td><td data-label="累計">18 點</td></tr></tbody></table></div>
+<p>怎麼玩看 <a href="league-mechanics-1.0.html#裂痕">裂痕</a>。</p></div><div class="tab-panel" role="tabpanel" data-panel="4" hidden><p class="tab-name">探險</p><figure><a href="assets/atlas-expedition-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-expedition-1.0.svg" alt="探險輿圖天賦路線" loading="lazy"></a><figcaption>探險輿圖天賦路線</figcaption></figure>
+<div class="table compact"><table><thead><tr><th>順序</th><th>天賦</th><th>為什麼</th><th>累計</th></tr></thead><tbody><tr><td data-label="順序">1</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Steady_Development" target="_blank" rel="noopener">穩定開發</a><span class="en"> Steady Development</span></strong></td><td data-label="為什麼">多選一：多一個炸藥，或多一個維里西姆遺物</td><td data-label="累計">2 點</td></tr><tr><td data-label="順序">2</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Sown_Seeds" target="_blank" rel="noopener">播種</a><span class="en"> Sown Seeds</span></strong></td><td data-label="為什麼">怪物每有一條符文詞綴，掉探險日誌的機率增加 50%</td><td data-label="累計">4 點</td></tr><tr><td data-label="順序">3</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Expanding_Territory" target="_blank" rel="noopener">領土擴張</a><span class="en"> Expanding Territory</span></strong></td><td data-label="為什麼">多選一：探險遭遇機率增加 25%</td><td data-label="累計">6 點</td></tr><tr><td data-label="順序">4</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Gaining_Traction" target="_blank" rel="noopener">站穩腳跟</a><span class="en"> Gaining Traction</span></strong></td><td data-label="為什麼">每完成一個遺物，怪物稀有度增加 50%</td><td data-label="累計">8 點</td></tr><tr><td data-label="順序">5</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Strategic_Advantage" target="_blank" rel="noopener">戰略優勢</a><span class="en"> Strategic Advantage</span></strong></td><td data-label="為什麼">多選一：符文怪物生成時少 20% 生命</td><td data-label="累計">10 點</td></tr><tr><td data-label="順序">6</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/The_Quest_Continues" target="_blank" rel="noopener">任務繼續</a><span class="en"> The Quest Continues</span></strong></td><td data-label="為什麼">大型探險最多 3 條詞綴，區域等級 +1</td><td data-label="累計">12 點</td></tr><tr><td data-label="順序">7</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Double_or_Nothing" target="_blank" rel="noopener">孤注一擲</a><span class="en"> Double or Nothing</span></strong></td><td data-label="為什麼">多選一：遺物 25% 機率多加一條符文詞綴</td><td data-label="累計">14 點</td></tr><tr><td data-label="順序">8</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Calculated_Investment" target="_blank" rel="noopener">精算投資</a><span class="en"> Calculated Investment</span></strong></td><td data-label="為什麼">多選一：每條符文詞綴讓掉落數量增加 1%</td><td data-label="累計">16 點</td></tr><tr><td data-label="順序">9</td><td data-label="天賦"><strong>好手氣 (Feeling Lucky?)</strong></td><td data-label="為什麼">法羅開始用液態維里西姆交換維里西姆</td><td data-label="累計">18 點</td></tr><tr><td data-label="順序">10</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Buried_Ambition" target="_blank" rel="noopener">深埋野心</a><span class="en"> Buried Ambition</span></strong></td><td data-label="為什麼">探險可能出現維里西姆守望</td><td data-label="累計">20 點</td></tr><tr><td data-label="順序">11</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Face_the_Past" target="_blank" rel="noopener">直面過往</a><span class="en"> Face the Past</span></strong></td><td data-label="為什麼">可能找到殞落騎士之墓</td><td data-label="累計">22 點</td></tr><tr><td data-label="順序">12</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Cultivate_the_Sea" target="_blank" rel="noopener">海洋栽培</a><span class="en"> Cultivate the Sea</span></strong></td><td data-label="為什麼">多選一：海洋與島嶼同時算成另一種地形</td><td data-label="累計">24 點</td></tr></tbody></table></div>
+<p>全部 24 點，擊敗頭目 4 次就滿。怎麼玩看 <a href="league-mechanics-1.0.html#探險">探險</a>。</p></div><div class="tab-panel" role="tabpanel" data-panel="5" hidden><p class="tab-name">瓦爾神廟</p><figure><a href="assets/atlas-temple-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-temple-1.0.svg" alt="神廟輿圖天賦路線" loading="lazy"></a><figcaption>神廟輿圖天賦路線</figcaption></figure>
+<div class="table compact"><table><thead><tr><th>順序</th><th>天賦</th><th>為什麼</th><th>累計</th></tr></thead><tbody><tr><td data-label="順序">1</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Protected_Treasures" target="_blank" rel="noopener">受保護的寶藏</a><span class="en"> Protected Treasures</span></strong></td><td data-label="為什麼">限制房間 50% 機率多一個寶箱或掉落</td><td data-label="累計">2 點</td></tr><tr><td data-label="順序">2</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Training_and_Preparation" target="_blank" rel="noopener">訓練和準備</a><span class="en"> Training and Preparation</span></strong></td><td data-label="為什麼">神廟區域等級 +1</td><td data-label="累計">4 點</td></tr><tr><td data-label="順序">3</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Efficient_Arteries" target="_blank" rel="noopener">高效動脈</a><span class="en"> Efficient Arteries</span></strong></td><td data-label="為什麼">四面都有相鄰房間時，該房間詞綴效果增加 15%</td><td data-label="累計">6 點</td></tr><tr><td data-label="順序">4</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Power_Relays" target="_blank" rel="noopener">電力中繼器</a><span class="en"> Power Relays</span></strong></td><td data-label="為什麼">房間詞綴效果增加 10%</td><td data-label="累計">8 點</td></tr><tr><td data-label="順序">5</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Stolen_Authority" target="_blank" rel="noopener">竊取的權威</a><span class="en"> Stolen Authority</span></strong></td><td data-label="為什麼">找到的聖徽增加 35%</td><td data-label="累計">10 點</td></tr><tr><td data-label="順序">6</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Expanded_Designs" target="_blank" rel="noopener">擴充設計</a><span class="en"> Expanded Designs</span></strong></td><td data-label="為什麼">擊敗建築師後能多放一個限制房間</td><td data-label="累計">12 點</td></tr><tr><td data-label="順序">7</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Transcendent_Progress" target="_blank" rel="noopener">超凡進展</a><span class="en"> Transcendent Progress</span></strong></td><td data-label="為什麼">房間能升到階級 4</td><td data-label="累計">14 點</td></tr><tr><td data-label="順序">8</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Xipocados_Machinations" target="_blank" rel="noopener">賽匹卡托的機謀</a><span class="en"> Xipocado's Machinations</span></strong></td><td data-label="為什麼">每種不同的房間，讓詞綴效果增加 1%</td><td data-label="累計">16 點</td></tr><tr><td data-label="順序">9</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Bloodrite_Vestments" target="_blank" rel="noopener">血儀法衣</a><span class="en"> Bloodrite Vestments</span></strong></td><td data-label="為什麼">寶庫多掉一件獻祭法衣<br><small>需要在神殿中擊敗阿茲里後才能點</small></td><td data-label="累計">18 點</td></tr><tr><td data-label="順序">10</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Atziris_Assets" target="_blank" rel="noopener">阿茲里的資產</a><span class="en"> Atziri's Assets</span></strong></td><td data-label="為什麼">寶庫多一個獎勵<br><small>需要在神殿中擊敗阿茲里後才能點</small></td><td data-label="累計">20 點</td></tr></tbody></table></div>
+<p>怎麼玩看 <a href="league-mechanics-1.0.html#瓦爾神廟">瓦爾神廟</a>。</p></div></div>
+<h2 id="常見問題">常見問題<a class="anchor" href="#常見問題" aria-label="連結到這一段">#</a></h2>
+<details class="fold"><summary>點錯了可以重置嗎？</summary><div class="fold-body"><p>普通節點不行，沒有金幣或後悔石的退點方式。菱形的多選一節點可以隨時換選項，免費。反正 75 點最後都會點滿，點錯只是順序不完美。</p></div></details>
+<details class="fold"><summary>節點點了卻沒有效果？</summary><div class="fold-body"><p>很多節點有等級門檻：閘門後開放的節點在 <strong>區域等級 70（T6）</strong> 以上才生效，灰燼仲裁者後開放的要 <strong>75（T11）</strong> 以上。滑鼠指著節點，第一行就會寫「適用於等級…以上的區域」。</p></div></details>
+<details class="fold"><summary>樹上有 5 個點不到的節點？</summary><div class="fold-body"><p>進階獎勵、蒼翠生長、沉默秘辛、碎裂提問和一個沒有名字的節點不算在 75 點裡，看起來屬於特殊地圖。目前查不到取得方式 ⚠️待遊戲內驗證。</p></div></details>
+<details class="fold"><summary>需要打仲裁者刷點數嗎？</summary><div class="fold-body"><p>不需要。一次 3 點，等於三張有圖示的地圖。入場鑰匙留著賣，或為了掉落再打。</p></div></details>
+<h2 id="接下來">接下來<a class="anchor" href="#接下來" aria-label="連結到這一段">#</a></h2>
+<ul class="cards"><li><strong><a href="mapping-roadmap-1.0.html">輿圖階段路線圖</a></strong> 閘門、仲裁者、殿堂怎麼一步步打</li><li><strong><a href="waystones-and-tablets-1.0.html">換界石與碑牌</a></strong> 哪些詞綴不能打、碑牌怎麼放</li><li><strong><a href="league-mechanics-1.0.html">地圖機制手冊</a></strong> 先玩哪個機制、怎麼賺</li><li><strong><a href="pinnacle-bosses-1.0.html">頂級頭目</a></strong> 鑰匙該自己打還是賣</li></ul>
+<h2 id="資料來源">資料來源<a class="anchor" href="#資料來源" aria-label="連結到這一段">#</a></h2>
+<p>節點位置、中文名稱、效果、等級門檻與解鎖條件取自 <a href="https://poe2db.tw/tw/atlas-skill-tree/" target="_blank" rel="noopener" class="ext">PoE2DB 輿圖天賦樹</a> 與各節點頁面，大師天賦取自 <a href="https://poe2db.tw/tw/Atlas_Masters" target="_blank" rel="noopener" class="ext">輿圖大師</a>。順序的想法綜合 <a href="https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html" target="_blank" rel="noopener" class="ext">Domistae 終局指南</a>、<a href="https://outputlag.com/guides/path-of-exile-2-atlas-passive-points/" target="_blank" rel="noopener" class="ext">Outputlag 輿圖點數</a> 與 <a href="https://outputlag.com/guides/path-of-exile-2-1-0-endgame-atlas-guide-waystones/" target="_blank" rel="noopener" class="ext">Outputlag 輿圖指南</a>。不同來源的說法差異記在 <a href="research/atlas-1.0-sources.html">研究紀錄</a>。</p>
+<p><button class="btn" type="button" data-reset>清除本頁勾選</button></p>
+<nav class="pager" aria-label="上一篇與下一篇"><a class="prev" href="waystones-and-tablets-1.0.html"><small>← 上一篇</small>換界石與碑牌</a><a class="next" href="league-mechanics-1.0.html"><small>下一篇 →</small>地圖機制手冊</a></nav>
+</main>
+<aside class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ol><li class="l2"><a href="#點數從哪來">點數從哪來</a></li><li class="l2"><a href="#前-30-點照這個順序">前 30 點照這個順序</a></li><li class="l3"><a href="#第-115-點">第 1–15 點</a></li><li class="l3"><a href="#第-1630-點">第 16–30 點</a></li><li class="l3"><a href="#剩下的-45-點">剩下的 45 點</a></li><li class="l2"><a href="#多選一怎麼選">多選一怎麼選</a></li><li class="l2"><a href="#輿圖大師">輿圖大師</a></li><li class="l2"><a href="#機制小樹">機制小樹</a></li><li class="l2"><a href="#常見問題">常見問題</a></li><li class="l2"><a href="#接下來">接下來</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></aside>
+</div>
+<footer class="foot">個人整理的非官方攻略。遊戲名稱、圖示與資料屬於 Grinding Gear Games；數值依 PoE2DB 與 PoB2 查證。</footer>
+<script src="../../assets/site.js"></script>
 </body>
 </html>

@@ -113,7 +113,7 @@ export async function fetchPoe2dbPage(slug) {
   });
   const body = (html) => {
     const main = html.match(/<div[^>]+class="[^"]*tab-content[^"]*"[\s\S]*/)?.[0] ?? html;
-    return htmlToText(main).slice(0, 20000);
+    return htmlToText(main).replace(/^[\s\S]*?\n[ \t]*TR Turkish[ \t]*\n/, '').slice(0, 20000); // drop the site menu when the page has no tabs
   };
   const page = { slug, tw: { ...meta(tw), text: body(tw) }, us: { ...meta(us), text: body(us) } };
   // passive pages have no name in <title>: the official Chinese name is the first text line, the English one is the slug

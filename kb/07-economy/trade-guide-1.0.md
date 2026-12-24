@@ -1,83 +1,135 @@
-# PoE2 1.0 國際服市集交易與非同步直購完整指南 (Trade & Instant Buyout Guide)
+<!-- meta: updated=2026-12-24; version=1.0.1; time=5 分鐘; for=第一次在國際服買裝，或想知道英文介面怎麼搜的人 -->
 
-> 適用版本：**Patch 1.0.0 — Conquerors of Wraeclast（瓦爾克拉斯征服者）** · 國際服 + 繁體中文對照  
-> 適用對象：拓荒期想用崇高石買裝起飛、第一次使用國際服市集、或想知道怎麼不組隊直接買裝的新手與回鍋玩家。
+# 國際服買裝指南
 
----
+現在買東西幾乎不用跟人說話。裝備走 **即時直購**，賣家不在線也能買；通貨走 **通貨交易所**，掛單自動成交。這頁教你怎麼找到對的東西、不多付錢。
 
-## 一、PoE2 1.0 三種交易方式總覽（免組隊秒買！）
+> [!KEY] 記住這三件事
+> 1. **可堆疊的東西一律用通貨交易所**：通貨、符文、精髓、催化劑、碎片、未切割寶石。
+> 2. **裝備、珠寶、換界石、碑牌用市集**，狀態選「即時直購 (Instant Buyout)」。
+> 3. **付錢前再看一次數字和通貨圖示。** 崇高石和神聖石差 <!--p:@div-->319<!--/p--> 倍。
 
-現在在 PoE2 1.0 **大多數買裝備與換通貨都不再需要組隊面交**：
+## 兩個地方，買不同的東西
 
-| 交易方式 | 適用物品 | 是否需要賣家在線 / 組隊？ | 額外費用與特色 |
-| --- | --- | --- | --- |
-| **1. 非同步即時直購 (`Instant Buyout`) ★最推薦** | 武器、防具、傳奇、珠寶、地圖等裝備 | **不用！賣家離線也能秒買** | 賣家把裝備放進 **商人倉庫頁 (`Merchant Tab`)** 後，買家點 **前往藏身處 (`Travel to Hideout`)** 跟商店 NPC 對話即可直接付通貨＋少量**金幣手續費 (`Gold Fee`)** 帶走！ |
-| **2. 通貨交易所 (`Currency Exchange`) ★必用** | 崇高石、混沌石、點金石、工匠石、符文、催化劑等可堆疊通貨 | **不用！像股票一樣自動撮合** | 在城鎮找交易所 NPC（如法烏斯特 / Ange）直接掛單秒換通貨（需付少量金幣）。**拓荒神器：把 1 顆崇高石換成 ~3 顆點金石，就能直接買 2–3 件 1 點金神裝！** |
-| **3. 傳統密語面交 (`Direct Whisper`)** | 賣家還沒轉成商人頁的舊倉庫裝備 | 需要賣家在線、邀你組隊、傳去藏身處手動交易 | 前幾筆極低價容易遇到釣魚掛單不回密語，建議優先篩選 **即時直購**！ |
-
----
-
-## 二、拓荒市集買裝 5 步實戰流程（30 秒內安全買到！）
-
-1. **開啟國際服官方市集並確認聯賽**
-   - 網址：`https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast`（或直接點各流派攻略裡的「市集查價」按鈕，已幫你填好條件！）。
-   - 右上角務必確認聯賽是 **`Conquerors of Wraeclast`**（不要選到 `Standard` 標準服）。
-2. **優先篩選「即時直購 (`Instant Buyout`)」**
-   - 在搜尋條件中的 `Trade Filters → Sale Type` 選擇 **Instant Buyout Only**（或認明列表中有紫色外框／「Travel to Hideout」按鈕的商品）。
-   - 價格由低到高排序（點任意價格即可切換排序）。
-3. **設好「等級需求上限 (`Level Requirement Max`)」**
-   - 在 `Requirements → Level` 的 `Max` 填入你目前的等級（例如 Lv 25），避免花崇高買到要 Lv 55 才能穿的裝備！
-4. **檢查 3 個關鍵細節再傳送**
-   - **金幣夠不夠？** 非同步直購會向買家收一筆金幣手續費（依物品等級與詞綴數決定），身上先留一點金幣。
-   - **屬性需求（力／敏／智）穿得上嗎？** 特別注意純 ES 裝吃智慧、權杖／盾牌吃力＋智。
-   - **有沒有「已腐化 (`Corrupted`)」？** 已腐化裝備無法再打符文孔、無法改品質也無法塗油（若已經打滿孔或你不需要改動則沒關係，往往更便宜）。
-5. **點「前往藏身處 (`Travel to Hideout`)」秒買**
-   - 點按鈕後遊戲內會自動把你傳送到賣家藏身處，與商人 NPC 對話 → 確認商品與標價正確 → 點擊購買直接入包！
-
----
-
-## 三、省錢技巧與防詐騙避坑 5 大原則
-
-1. **1 顆崇高拆成點金石用（購買力翻 3 倍！）**
-   - 1.0 國際服拓荒行情大約為 **`1 混沌石 (Chaos) ≈ 2.3 崇高石 (Exalted)`**、**`1 崇高石 ≈ 3 點金石 (Alchemy)`**。
-   - 許多拓荒神裝（`晨曦之擁`、`苦行之履`、`鰥寡之托`、`狐毛鎧`、`+2 召喚/陷阱武器`）在市集只要 **1–3 點金石**！先去城鎮 **通貨交易所** 把 1 崇高換成點金，就能一次買 2–3 件。
-2. **認清通貨圖示與單位，小心把神聖看成崇高**
-   - 常見縮寫：`alch` = 點金石、`ex` / `exalted` = 崇高石、`chaos` = 混沌石、`div` / `divine` = 神聖石（天價！）。
-   - 傳統面交時，務必把滑鼠移到對方放上來的裝備上確認**詞綴與等級沒被調包**再按接受。
-3. **遠離傳統面交頁前幾筆「釣魚價 (`Price Fixer`)」**
-   - 如果某件裝大家都賣 5 崇高，最上面卻有 3 個人掛 1 點金且密了永遠不回，那就是炒價釣魚單。直接改看 **即時直購 (`Instant Buyout`)** 就能徹底杜絕釣魚！
-4. **買特定機制裝務必核對基底／關鍵詞綴**
-   - 薩滿買 **`寶石之源 (Bijouborne)`**：務必看上方基底詞綴是 **`Has 2 Charm Slots`**（2+2 = 4 空欄 = +160 精魂），不要誤買成 1 護符欄基底！
-   - 買雙手／單手武器：確認符文孔數（或未腐化可以自己打孔塞符文）。
-5. **怎麼把打到的好裝賣掉賺崇高？（賣家指南）**
-   - **Act 4 解鎖藏身處**後，在官網或商城將高級倉庫頁轉為 **商人倉庫頁 (`Merchant Tab`)**。
-   - 把要賣的裝備拖進去**單獨定價**（上架後有 30 秒反悔寬限期），之後就算你下線睡覺或正在刷圖，買家也會自動傳來跟 NPC 買走；收益會安全存在 NPC 的領取頁裡隨時領！
-
----
-
-## 四、國際服市集常用中英詞綴速查表
-
-在國際服市集（英文介面）搜尋裝備時，可以直接輸入右側英文關鍵字：
-
-| 繁中詞綴 | 英文市集搜尋關鍵字 | 常用流派 |
+| | 通貨交易所 | 市集 |
 | --- | --- | --- |
-| 全部召喚物技能等級 +# | `# to Level of all Minion Skills` | 女巫獄火師、德魯伊薩滿 |
-| 全部陷阱技能寶石的等級 +# | `# to Level of all Trap Skills` | 暗影潛伏者陷阱 |
-| 全部投射物技能等級 +# | `# to Level of all Projectile Skills` | 遊俠追獵者毒爆箭 |
-| 精魂 +# / 增加 #% 精魂 | `# to Spirit` / `#% increased Spirit` | 召喚師、全流派光環 |
-| 擁有 # 護符欄位（外顯 +2） | `Has # Charm Slot` | 德魯伊薩滿（`寶石之源`） |
-| 移動速度 +#% | `#% increased Movement Speed` | 全流派鞋子 |
-| 冷卻時間恢復率 +#% | `#% increased Cooldown Recovery Rate` | 暗影潛伏者陷阱 |
-| 擊殺回復 # 魔力 | `Gain # Mana per Enemy Killed` | 遊俠毒爆箭、法系拓荒 |
-| 全部元素抗性 +#% | `#% to all Elemental Resistances` | 全流派補抗 |
-| 混沌抗性 +#% | `#% to Chaos Resistance` | 全流派中後期防禦 |
+| **買什麼** | 所有可堆疊物品 | 裝備、珠寶、換界石、碑牌、寶石 |
+| **在哪裡** | 城鎮或藏身處找 **安潔 (Ange)** | 遊戲內按 <kbd>/</kbd>，或開 [官方交易站](https://pathofexile2.com/trade) |
+| **賣家要在線嗎** | 不用，自動撮合 | 即時直購不用；「面交」要 |
+| **額外費用** | 每張單付一點金幣 | 買家付金幣手續費，好東西可能要兩萬以上 |
 
----
+## 買一件裝備，五步
 
-## 五、回到各流派攻略（含一鍵市集連結）
+<!-- steps -->
+1. **選對聯盟。** 左上角要是 `Conquerors of Wraeclast`。`Standard` 是標準服，另一個經濟圈，價格不能參考。
+2. **先縮小範圍。** 傳奇直接打名字；稀有裝備選部位，再設 **等級需求上限**，免得買到還不能穿的。
+3. **狀態選「即時直購」。** 價格單位選崇高石或神聖石，奇怪的通貨標價就不會排到最前面。
+4. **加兩到三條詞綴。** 下限比你想要的低一點，例如想要 30% 移動速度就填 25。結果在 10–40 筆之間最準。
+5. **按「傳送到藏身處」。** 你會站在賣家的商人前面，物品有紫色外框。**先指著它看價格**，再付款。
 
-- [回到總覽首頁](../../index.html)
-- [女巫・獄火師召喚軍團 (Infernalist Minion Army)](../06-builds/infernalist-minion-army-1.0.md)
-- [德魯伊・狂徒薩滿海量精魂召喚 (Shaman Spirit Minion)](../06-builds/shaman-spirit-minion-army-1.0.md)
-- [遊俠・毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder)](../06-builds/poisonburst-arrow-pathfinder-1.0.md)
-- [暗影刺客・潛伏者破片穿刺飛鏢陷阱 (Infiltrator Trap)](../06-builds/infiltrator-trap-1.0.md)
+> [!TIP] 抗性用「總計」來搜
+> 三種抗性分開搜會漏掉很多好東西。改用虛擬詞綴 `+#% total Elemental Resistance`，把火、冰、電加在一起算。生命和能量護盾也有同樣的總計詞綴。
+
+> [!TIP] 已經有類似的裝備
+> 指著身上或倉庫裡的東西按 <kbd>Shift</kbd> + <kbd>Alt</kbd> + 左鍵，市集會自動帶入它的詞綴，再把數字往上調，就是在找升級。
+
+## 不要踩的坑
+
+| 狀況 | 怎麼判斷 | 怎麼做 |
+| --- | --- | --- |
+| **釣魚價** | 只有一兩筆特別便宜，或只能面交、密了不回 | 看第 5–10 筆的價格才是行情；只買即時直購 |
+| **傳送後漲價** | 跳出「價格與你前來時不同」的提示 | 重新看數字和通貨，不對就離開 |
+| **已汙染 (Corrupted)** | 物品底部紅字 | 不能再用一般通貨改造、也不能提升品質；但 **符文還是能換**。不打算改就沒關係，通常便宜很多 |
+| **能力值不夠** | 需求寫在名稱下方 | 先算自己的力量、敏捷、智慧，缺的話要另外補 |
+| **同名傳奇價差很大** | 詞綴的數值範圍很廣 | 看價格最高的幾筆多了什麼，例如 100% 的滅世弓和 85% 的傷害差很多 |
+| **金幣不夠** | 頁面會寫金幣手續費 | 進輿圖後手續費明顯變高，身上留幾萬金幣 |
+
+## 英文介面對照
+
+<!-- tabs: trade-words -->
+<!-- tab: 常用詞綴 -->
+
+交易站可以直接貼右邊的英文搜尋。
+
+<!-- compact -->
+| 想找 | 英文詞綴 |
+| --- | --- |
+| 最大生命（總計） | `+# total maximum Life` |
+| 元素抗性（總計） | `+#% total Elemental Resistance` |
+| 全能力（總計） | `+# total to all Attributes` |
+| 能量護盾（總計） | `+# total maximum Energy Shield` |
+| 混沌抗性 | `#% to Chaos Resistance` |
+| 移動速度 | `#% increased Movement Speed` |
+| 精魂 | `# to Spirit` |
+| 物品稀有度 | `#% increased Rarity of Items found` |
+| 攻擊速度 | `#% increased Attack Speed` |
+| 暴擊率 | `#% increased Critical Hit Chance` |
+| 暴擊傷害 | `#% increased Critical Damage Bonus` |
+| 投射物技能等級 | `# to Level of all Projectile Skills` |
+| 召喚物技能等級 | `# to Level of all Minion Skills` |
+| 陷阱技能等級 | `# to Level of all Trap Skills` |
+| 冷卻恢復 | `#% increased Cooldown Recovery Rate` |
+| 擊殺回魔 | `Gain # Mana per enemy killed` |
+| 護符欄位 | `Has # Charm Slot` |
+| 還有空前綴／空後綴 | `# Empty Prefix Modifiers`、`# Empty Suffix Modifiers` |
+
+其他詞綴在這個專案裡用 `node tools/cli.mjs stat "中文詞綴"` 查得到官方英文。
+
+<!-- tab: 聊天縮寫 -->
+
+<!-- compact -->
+| 縮寫 | 意思 |
+| --- | --- |
+| `ex` | 崇高石 (Exalted Orb) |
+| `div` | 神聖石 (Divine Orb) |
+| `c`、`chaos` | 混沌石 (Chaos Orb) |
+| `alch` | 點金石 (Orb of Alchemy) |
+| `vaal` | 瓦爾寶珠 (Vaal Orb) |
+| `annul` | 無效石 (Orb of Annulment) |
+| `ilvl` | 物品等級，決定能出現哪些詞綴 |
+| `t1`、`t2` | 頂階、次階詞綴 |
+| `WTB`／`WTS` | 收購／出售 |
+| `ho` | 藏身處 |
+| `sec`、`in map` | 等一下、正在打地圖 |
+| `ty`、`gl` | 謝謝、祝好運 |
+
+<!-- /tabs -->
+
+想讓交易站直接顯示中文，看 [工具與擴充套件](plugins-and-tools-1.0.md#交易站中文化)。
+
+## 換通貨怎麼換比較好
+
+- **先看行情再掛單。** 選好兩種通貨，在比例上按住 <kbd>Alt</kbd>，會看到其他人的掛單。
+- **不急就掛好一點的比例。** 掛單會留著，成交後到安潔那裡領。
+- **大筆存成神聖石。** 價格漲跌比零散通貨小，倉庫也省空間。
+- 目前的價格在 [國際服物價表](prices-conquerors-of-wraeclast.md)，1 神聖 = <!--p:@div-->319<!--/p--> 崇高（<!--p:@date-->2026-12-24<!--/p--> 快照）。
+
+## 要賣東西
+
+定價、上架和商人倉庫頁的用法都在 [撿什麼、怎麼賣](../05-endgame/loot-and-selling-1.0.md)。一句話版本：可堆疊的丟通貨交易所，裝備放進商人倉庫頁，參考最便宜的 5–10 筆定價。
+
+<!-- details: 用這個專案的指令查價、產生搜尋連結 -->
+
+需要在電腦上打開這個專案的資料夾，執行 Node 指令。中文名稱和詞綴會自動轉成交易站的英文代號。
+
+```powershell 查價格
+node tools/cli.mjs price 神聖石
+```
+
+```powershell 產生搜尋連結，加 --live 會直接列出最便宜的幾筆
+node tools/cli.mjs trade 紅玉戒指 --stat "火焰抗性>=20" --max-price 50
+```
+
+```powershell 查詞綴的官方英文與代號
+node tools/cli.mjs stat "移動速度"
+```
+
+```powershell 更新行情
+node tools/cli.mjs economy
+```
+
+<!-- /details -->
+
+## 資料來源
+
+市集與通貨交易所的操作參考 [Outputlag 查價指南](https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/) 與 [Almost 賣裝指南](https://almost.trade/articles/how-to-sell-items-in-poe2)。詞綴的英文取自官方交易站資料。汙染物品可以更換符文見 [poe2wiki Corrupted](https://poe2wiki.net/wiki/Corrupted) 與 [Item socket](https://poe2wiki.net/wiki/Item_socket)。

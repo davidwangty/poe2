@@ -1,34 +1,90 @@
-# 流亡黯道 2 (Path of Exile 2) 知識庫總目錄
+<!-- 由 node tools/cli.mjs build-site 產生，請改 tools/lib/site.mjs 的 NAV -->
 
-> 適用版本：**Patch 1.0.0 — Conquerors of Wraeclast（瓦爾克拉斯征服者）** · 國際服 + 繁體中文
+# PoE2 知識庫目錄
 
-## 目錄導覽
+網頁版：<https://davidwangty.github.io/poe2/>。這份目錄和網站選單用同一份資料產生。
 
-1. **1.0 版本與賽季機制**
-   - [瓦爾克拉斯征服者 (Conquerors of Wraeclast) 完整指南](01-patch-1.0/conquerors-of-wraeclast.md)
-2. **職業與昇華 (10 大職業 / 27 個昇華)**
-   - [職業與昇華總覽](02-classes/README.md)（含各職業起始屬性與昇華節點）
-3. **劇情攻略與永久獎勵 (Acts 1–6)**
-   - [第 1–6 章永久獎勵與昇華試煉檢查清單](03-campaign/acts-1-to-6-checklist.md)
-4. **核心機制與工藝**
-   - [PoE2 核心戰鬥機制、防禦與裝備工藝指南](04-mechanics/core-mechanics-and-crafting.md)
-5. **異界終局 (Endgame & Atlas)**
-   - [PoE2 1.0 異界輿圖完整攻略（75 點天賦／三大師／三大陣營／五大高收益農法）](05-endgame/atlas-and-waystones.md)（[互動網頁版](05-endgame/atlas-and-waystones.html) · [來源研究對照](05-endgame/research/atlas-1.0-sources.md)）
-   - [PoE2 1.0 譫妄 (Delirium) 機制專題解說](05-endgame/delirium-guide-1.0.md)（[互動網頁版](05-endgame/delirium-guide-1.0.html)）
-6. **流派與 PoB2 管理**
-   - [毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1.0 1 級到異界完整攻略](06-builds/poisonburst-arrow-pathfinder-1.0.md)
-   - [流派筆記與 PoB2 匯入教學](06-builds/README.md)
-   - [1.0 熱門職業／昇華統計 (poe.ninja)](06-builds/meta-conquerors-of-wraeclast.md)
-7. **國際服交易、插件與經濟行情**
-   - [PoE2 1.0 國際服繁中必備插件與工具懶人包](07-economy/plugins-and-tools-1.0.md)（遊戲內查價 ＋ 市集中文化）
-   - [PoE2 1.0 國際服市集交易與非同步直購完整指南](07-economy/trade-guide-1.0.md)
-   - [國際服繁中玩家交易與查價完全指南](07-economy/international-trade-guide.md)
-   - [Conquerors of Wraeclast 最新物價表](07-economy/prices-conquerors-of-wraeclast.md)
-8. **繁中 ↔ 英文雙語對照表（自動同步）**
-   - [傳奇物品對照 (Unique Items)](08-glossary/uniques.md)
-   - [技能與輔助寶石對照 (Gems)](08-glossary/gems.md)
-   - [裝備基底對照 (Base Items)](08-glossary/base-items.md)
-   - [通貨、符文、精髓與碎片對照 (Currency & Stackables)](08-glossary/currency.md)
-   - [PoE2DB 雙語索引](08-glossary/poe2db-index.md)
-9. **原始資料參考**
-   - `90-reference/poe2db/` — 已快取的所有昇華、任務、章節、換界石與工藝雙語原文頁面
+## 戰役 第 1–6 章
+
+- [戰役檢查清單（永久獎勵）](03-campaign/acts-1-to-6-checklist.md)：剛打完第 6 章、想確認永久獎勵有沒有漏拿的人
+
+## 輿圖階段
+
+- [路線圖：T1 到頂級頭目](05-endgame/mapping-roadmap-1.0.md)：剛打完第 6 章，或卡在 T5–T15 不知道下一步的人
+- [換界石與碑牌](05-endgame/waystones-and-tablets-1.0.md)：不確定換界石該點幾條詞綴、哪些詞綴不能打的人
+- [輿圖天賦樹](05-endgame/atlas-and-waystones.md)：剛拿到輿圖天賦點，不知道先點哪裡的人
+- [地圖機制手冊](05-endgame/league-mechanics-1.0.md)：開始打 T6 以上，想選一種機制來練裝備和賺錢的人
+- [譫妄與塗油](05-endgame/delirium-guide-1.0.md)
+- [征服者聯盟：城堡與部隊](05-endgame/conquerors-league-1.0.md)：完成第六章，想用指揮官與城堡賺錢、做裝的人
+- [城塞與頂級頭目](05-endgame/pinnacle-bosses-1.0.md)：打完東西側閘門，準備挑戰頂級頭目的人
+- [第 3、4 次昇華](05-endgame/ascendancy-trials-1.0.md)：還沒拿滿 8 點昇華的人
+
+## 裝備與製作
+
+- [撿什麼、賣什麼](05-endgame/loot-and-selling-1.0.md)：剛進輿圖，不知道什麼該撿、怎麼換成錢的人
+- [輿圖期製作](05-endgame/endgame-crafting-1.0.md)：想自己改裝備，又不想把錢燒光的人
+- [合金、符鍛、珠寶、塗油](05-endgame/runeforging-jewels-charms-1.0.md)：裝備看起來都有了，但傷害或血量卡住的人
+- [符文與靈魂核心對照表](04-mechanics/runes-and-soul-cores-1.0.md)：想知道某個部位該插什麼的人
+- [合金、情感、精髓對照表](04-mechanics/emotions-and-essences-1.0.md)：想自己做珠寶或裝備的人
+- [終局傳奇選購](07-economy/endgame-uniques-buying-guide-1.0.md)
+
+## 流派攻略
+
+- [流派總覽](06-builds/README.md)
+- [滅世螺旋弓 潛伏者（你的角色）](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)：已經有滅世和兩把綠獠牙、Lv 80 上下的潛伏者
+- [陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)
+- [毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)
+- [酸液調和 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)
+- [召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)
+- [召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)
+- [PoB2 代碼](06-builds/pob-codes-1.0.md)
+- [職業人氣](06-builds/meta-conquerors-of-wraeclast.md)
+
+## 機制與規則
+
+- [核心機制](04-mechanics/core-mechanics-and-crafting.md)
+- [輔助寶石的隱藏條件](04-mechanics/support-constraints-1.0.md)
+- [1.0 改版重點](01-patch-1.0/conquerors-of-wraeclast.md)
+- [1.0 之後的更新](01-patch-1.0/patch-notes-1.0.x.md)：上次玩是幾天前，想知道什麼變了的人
+- [職業與昇華](02-classes/README.md)
+
+## 交易與工具
+
+- [國際服交易](07-economy/trade-guide-1.0.md)：第一次在國際服買裝，或想知道英文介面怎麼搜的人
+- [通貨價格快照](07-economy/prices-conquerors-of-wraeclast.md)
+- [工具與擴充套件](07-economy/plugins-and-tools-1.0.md)：想讓查價、買裝、看攻略更順手的人
+- [物品過濾器](../filters/README.md)：想讓地上只亮出該撿的東西的人
+
+## 職業與研究紀錄
+
+- [德魯伊 (Druid)](02-classes/druid.md)
+- [決鬥者 (Duelist)](02-classes/duelist.md)
+- [女獵人 (Huntress)](02-classes/huntress.md)
+- [傭兵 (Mercenary)](02-classes/mercenary.md)
+- [僧侶 (Monk)](02-classes/monk.md)
+- [遊俠 (Ranger)](02-classes/ranger.md)
+- [暗影刺客 (Shadow)](02-classes/shadow.md)
+- [女術者 (Sorceress)](02-classes/sorceress.md)
+- [戰士 (Warrior)](02-classes/warrior.md)
+- [女巫 (Witch)](02-classes/witch.md)
+- [研究紀錄：Ky 1.0 酸性靈藥 → 毒 BV 飛刃風暴追獵者（Acidic Concoction → Poison Blade Vortex Pathfinder）](06-builds/research/acidic-concoction-sources.md)
+- [研究紀錄：滅世螺旋弓 潛伏者](06-builds/research/doomfletch-spiral-volley-sources.md)
+- [女巫獄火師召喚軍團 (Infernalist Minion Army) — 國內外來源研究紀錄](06-builds/research/infernalist-sources.md)
+- [潛伏者陷阱流 (Infiltrator Trap) — 國內外來源研究紀錄](06-builds/research/infiltrator-sources.md)
+- [毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) — 國內外來源研究紀錄](06-builds/research/pathfinder-sources.md)
+- [德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) — 國內外來源研究紀錄](06-builds/research/shaman-sources.md)
+- [PoE2 1.0 異界輿圖攻略研究紀錄 (Atlas 1.0 Research Sources)](05-endgame/research/atlas-1.0-sources.md)
+
+## 中英對照表
+
+這些檔案由同步指令產生，查名稱用 `node tools/cli.mjs search <名稱>` 比較快。
+
+- [基底物品對照 Base Items (2635)](08-glossary/base-items.md)
+- [通貨與可交易物品對照 Currency & Stackables (683)](08-glossary/currency.md)
+- [技能寶石對照 Gems (1025)](08-glossary/gems.md)
+- [PoE2DB 索引 (技能 / 輔助 / 精魂 / 血統輔助 / 昇華)](08-glossary/poe2db-index.md)
+- [傳奇物品對照 Unique Items (900)](08-glossary/uniques.md)
+
+## 原始資料
+
+- [PoE2DB 參考頁](90-reference/poe2db/)：444 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據

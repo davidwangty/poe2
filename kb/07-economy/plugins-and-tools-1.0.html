@@ -1,261 +1,63 @@
 <!DOCTYPE html>
+<!-- 由 kb/07-economy/plugins-and-tools-1.0.md 產生。請改 .md，再執行 node tools/cli.mjs build-site -->
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 1.0 國際服繁中必備插件與工具懶人包</title>
-  <link rel="stylesheet" href="../06-builds/assets/poe2-theme.css" />
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; line-height: 1.68; }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 18px 80px; }
-    .back-link {
-      display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px;
-      color: var(--gold, #d4b679); text-decoration: none; font-size: 13px; font-weight: 700;
-      padding: 4px 10px; border: 1px solid rgba(212,182,121,0.35); background: rgba(212,182,121,0.08);
-    }
-    .back-link:hover { border-color: #d4b679; }
-    header.hero { padding: 24px 28px; margin-bottom: 18px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-    .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border: 1px solid var(--border, #35302a); color: var(--muted, #9a9184); }
-    .badge.gold { color: var(--gold, #d4b679); border-color: rgba(212,182,121,0.45); background: rgba(212,182,121,0.1); }
-    h1 { margin: 0 0 8px; font-size: 27px; }
-    .subtitle { margin: 0; font-size: 14.5px; color: var(--muted, #9a9184); }
-    nav.toc {
-      position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 8px;
-      padding: 10px 0; margin-bottom: 20px; background: rgba(22, 20, 18, 0.94);
-      border-bottom: 1px solid var(--border, #35302a);
-    }
-    nav.toc a {
-      color: var(--text, #cbc3b6); text-decoration: none; font-size: 13px; font-weight: 600;
-      padding: 5px 11px; border: 1px solid var(--border, #35302a); background: var(--panel, #1e1b18);
-    }
-    nav.toc a:hover { border-color: var(--gold, #d4b679); color: var(--gold, #d4b679); }
-    section { padding: 22px 24px; margin-bottom: 20px; }
-    h2 { margin: 0 0 14px; font-size: 20px; padding-bottom: 8px; }
-    h3 { margin: 18px 0 8px; font-size: 16px; color: var(--gold, #d4b679); }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
-    th, td { border: 1px solid var(--border, #35302a); padding: 9px 10px; text-align: left; vertical-align: top; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-    .card {
-      padding: 16px 18px;
-      border: 1px solid var(--border, #35302a);
-      background: rgba(255,255,255,0.02);
-    }
-    .card-title { font-weight: 700; margin-bottom: 6px; font-size: 15.5px; color: var(--gold, #d4b679); }
-    .tag {
-      display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px; margin-left: 6px;
-      border: 1px solid rgba(212,182,121,0.4); color: var(--gold, #d4b679); background: rgba(212,182,121,0.1);
-    }
-    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .ext-btn {
-      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
-      font-size: 13px; font-weight: 700; padding: 6px 13px;
-      border: 1px solid rgba(212,182,121,0.5); color: var(--gold, #d4b679); background: rgba(212,182,121,0.09);
-    }
-    .ext-btn:hover { background: rgba(212,182,121,0.18); }
-    .callout {
-      margin-top: 14px; padding: 12px 15px;
-      border: 1px solid var(--border, #35302a); border-left: 3px solid var(--gold, #d4b679);
-      background: rgba(212,182,121,0.05); font-size: 13.8px;
-    }
-    .callout.warn { border-left-color: #f87171; background: rgba(248,113,113,0.06); }
-    kbd {
-      display: inline-block; padding: 1px 6px; font-family: Consolas, monospace; font-size: 12px;
-      color: #fde68a; background: #0d1016; border: 1px solid #4b5563; border-radius: 4px;
-    }
-    ul { margin: 8px 0; padding-left: 20px; }
-    li { margin: 5px 0; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工具與擴充套件｜PoE2 法典</title>
+<meta name="description" content="裝三樣就很夠用：查價工具、交易站中文化、掉落過濾器。其他等有需要再裝。">
+<meta name="theme-color" content="#161412">
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
-<body>
-  <div class="wrap">
-    <a class="back-link" href="../../index.html">← 回到攻略知識庫首頁</a>
-
-    <header class="hero">
-      <div class="badges">
-        <span class="badge gold">Patch 1.0.0 — Conquerors of Wraeclast</span>
-        <span class="badge">國際服 + 繁體中文必備</span>
-        <span class="badge">開源安全工具精選</span>
-      </div>
-      <h1>PoE2 1.0 國際服繁中必備插件與工具懶人包</h1>
-      <p class="subtitle">專為國際服繁體中文玩家整理：遊戲內懸停即時查價（<code>Ctrl + D</code> / <code>Ctrl + Alt + C</code>）、官方市集網頁繁體中文化、流派模擬器與避坑設定一次搞定。</p>
-    </header>
-
-    <nav class="toc">
-      <a href="#quickstart">一、新手黃金 3 件組</a>
-      <a href="#pricecheck">二、遊戲內即時查價</a>
-      <a href="#tradezh">三、市集網頁繁體中文化</a>
-      <a href="#sites">四、流派規劃與必備網站</a>
-      <a href="#safety">五、帳號安全紅線</a>
-    </nav>
-
-    <section id="quickstart">
-      <h2>一、新手 3 分鐘「黃金組合」（裝這 3 個就涵蓋 95% 需求）</h2>
-      <table>
-        <thead>
-          <tr><th>使用情境</th><th>首選工具</th><th>核心亮點</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>遊戲內即時查價</strong></td>
-            <td><strong>Exiled Exchange 2 (EE2)</strong></td>
-            <td>滑鼠指著裝備按 <kbd>Ctrl</kbd>+<kbd>D</kbd> 直接彈出國際服即時行情，開源免裝 Overwolf</td>
-          </tr>
-          <tr>
-            <td><strong>市集網頁繁體中文化</strong></td>
-            <td><strong>poe-market-zh</strong> 或 <strong>PoeXD</strong>（二選一）</td>
-            <td>把英文國際服市集直接變成繁體中文，支援中英混搜（PoeXD 另附雙欄排版與盯盤）</td>
-          </tr>
-          <tr>
-            <td><strong>掉落物過濾</strong></td>
-            <td><strong>NeverSink 1.0 流派篩選器</strong></td>
-            <td>高亮貴重通貨與基底，直接回<a href="../../index.html" style="color:var(--gold,#d4b679);">首頁</a>下載各流派專屬 <code>.filter</code></td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="pricecheck">
-      <h2>二、遊戲內即時查價插件（懸停按快捷鍵直接查價）</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title">Exiled Exchange 2 (EE2)<span class="tag">★最推薦</span></div>
-          <p>PoE1 經典 <em>Awakened PoE Trade</em> 的 PoE2 繼承版，由 Kvan7 維護，開源、極輕量、<strong>免裝 Overwolf</strong>。</p>
-          <ul>
-            <li><strong>查價熱鍵：</strong>預設 <kbd>Ctrl</kbd>+<kbd>D</kbd>（底層自動呼叫遊戲的 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> 複製進階詞綴），可於設定自由改鍵。</li>
-            <li><strong>工具面板：</strong><kbd>Shift</kbd>+<kbd>Space</kbd> 開啟快捷列（可自訂一鍵 <code>/hideout</code>）。</li>
-            <li><strong>繁中支援：</strong>設定裡將語言切為 <code>cmn-Hant</code> 即可直接解析繁中裝備；若遇少數新詞綴未識別，可另尋社群 <code>Exiled-Exchange-2-zh-TW</code> 修正版。</li>
-          </ul>
-          <div class="btn-row">
-            <a class="ext-btn" href="https://github.com/Kvan7/Exiled-Exchange-2/releases" target="_blank" rel="noopener">GitHub 下載頁 ↗</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-title">Sidekick<span class="tag">開源備選＋換界石檢查</span></div>
-          <p>介面現代化、同樣免 Overwolf 的開源查價工具，非常適合刷異界時順便檢查換界石詞綴。</p>
-          <ul>
-            <li><strong>查價熱鍵：</strong>預設 <kbd>Ctrl</kbd>+<kbd>D</kbd>（同樣讀取 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> 進階物品資訊）。</li>
-            <li><strong>換界石檢查：</strong>內建 Waystone 危險詞綴標紅，避免誤開無法打的地圖。</li>
-            <li><strong>便利指令：</strong>支援快捷回藏身處、離隊等常用指令。</li>
-          </ul>
-          <div class="btn-row">
-            <a class="ext-btn" href="https://sidekick-poe.github.io/" target="_blank" rel="noopener">官網下載 ↗</a>
-            <a class="ext-btn" href="https://github.com/Sidekick-Poe/Sidekick" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="callout">
-        <strong>💡 關於 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> 與 90% 查價沒反應的 3 大排雷：</strong>
-        <ul>
-          <li><strong>快捷鍵原理：</strong><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> 是 PoE2 內建的「複製進階詞綴（含 T 階與區間）」熱鍵，EE2 / Sidekick 按 <kbd>Ctrl</kbd>+<kbd>D</kbd> 時會自動幫你觸發它；你也可以在軟體設定 → Hotkeys 改成直接用 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> 喚出查價窗。</li>
-          <li><strong>1. 顯示模式必改：</strong>遊戲內 <code>選項 → 圖形 → 顯示模式</code> 必須選 <strong>「視窗化全螢幕 (Windowed Fullscreen)」</strong> 或 <strong>「視窗化」</strong>，選獨佔全螢幕會完全看不到查價浮動視窗！</li>
-          <li><strong>2. 管理員權限一致：</strong>如果 PoE2 是以管理員身分執行，查價軟體也必須右鍵 <strong>「以系統管理員身分執行」</strong>。</li>
-          <li><strong>3. 確認聯盟與語系：</strong>首次啟動務必確認聯盟為 <code>Conquerors of Wraeclast</code>、語言為繁體中文。</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="tradezh">
-      <h2>三、國際服市集網頁「繁體中文化」瀏覽器擴充</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title">poe-market-zh (PoE Market Zh)<span class="tag">★純淨繁中首選</span></div>
-          <p>台灣開發者（熊少愆）維護，專注把英文國際服市集轉為<strong>台服官方繁體中文</strong>，輕量不卡頓。</p>
-          <ul>
-            <li>完整翻譯篩選器、下拉選單、裝備與詞綴，支援<strong>中英混搜</strong>與雙語對照。</li>
-            <li>內建<strong>兩層資料夾書籤側邊欄</strong>，常用買裝條件一鍵存取。</li>
-            <li>可選配翻譯 <code>pobb.in</code> 配裝頁與 <code>poe.ninja</code> 角色頁。</li>
-          </ul>
-          <div class="btn-row">
-            <a class="ext-btn" href="https://chromewebstore.google.com/detail/poe-market-zh/ipnmbepaghlkapopikbpcchblhfkieed" target="_blank" rel="noopener">Chrome 商店安裝 ↗</a>
-            <a class="ext-btn" href="https://github.com/Hsiung-Shao/poe-market-zh" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-title">PoeXD (PoE 1 &amp; 2 市集全家桶)<span class="tag">★進階掃貨／盯盤</span></div>
-          <p>巴哈高人氣開源市集強化擴充，除繁中翻譯外還內建各種實戰買賣神器。</p>
-          <ul>
-            <li><strong>寬螢幕雙欄排版：</strong>左調詞綴、右看結果，免反覆上下捲動。</li>
-            <li><strong>Live Search 主控台：</strong>單一分頁同時監聽多組低價，防休眠且斷線自動重連。</li>
-            <li><strong>進階功能：</strong>找相似裝備、PoE2 符文覆寫試算、T 階快捷鈕、匯入 PoB 產生購物清單。</li>
-          </ul>
-          <div class="btn-row">
-            <a class="ext-btn" href="https://yehshune.github.io/poexd/" target="_blank" rel="noopener">官方教學與下載 ↗</a>
-            <a class="ext-btn" href="https://github.com/yehshune/PoeXD-Extension" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="callout">
-        <strong>⚠️ 市集中文化擴充避坑提醒：</strong>
-        <ul>
-          <li><strong>請只啟用一款！</strong>同時開 <code>poe-market-zh</code> 和 <code>PoeXD</code> 會互相衝突導致翻譯錯亂或網頁卡死。</li>
-          <li><strong>網址一定要有 <code>www.</code>：</strong>請開 <code>https://www.pathofexile.com/trade2/</code>，少掉 <code>www.</code> 可能無法觸發翻譯。</li>
-          <li>另有編年史系開源腳本 <a href="https://github.com/Chuanhsing/poe2-trade-zh" target="_blank" rel="noopener" style="color:var(--gold,#d4b679);">Chuanhsing/poe2-trade-zh ↗</a>，可下載 ZIP 後於 <code>chrome://extensions/</code> 開啟開發人員模式手動載入。</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="sites">
-      <h2>四、流派規劃、過濾器與必備網站</h2>
-      <table>
-        <thead>
-          <tr><th>工具 / 網站</th><th>性質</th><th>核心用途</th><th>連結</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Path of Building 2 (PoB2)</strong></td>
-            <td>PC 軟體</td>
-            <td>離線流派模擬器，匯入攻略碼、精算實際 DPS／防禦與換裝提升</td>
-            <td><a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases" target="_blank" rel="noopener" style="color:var(--gold,#d4b679);">GitHub 下載 ↗</a></td>
-          </tr>
-          <tr>
-            <td><strong>PoE2DB（流亡編年史）</strong></td>
-            <td>網站</td>
-            <td>最權威繁中／英文雙語資料庫（技能、輔助階級、詞綴權重、暗金）</td>
-            <td><a href="https://poe2db.tw/tw/" target="_blank" rel="noopener" style="color:var(--gold,#d4b679);">前往編年史 ↗</a></td>
-          </tr>
-          <tr>
-            <td><strong>FilterBlade (NeverSink)</strong></td>
-            <td>網站</td>
-            <td>線上自訂物品篩選器，可連動官方帳號直接同步至遊戲</td>
-            <td><a href="https://www.filterblade.xyz/?game=Poe2" target="_blank" rel="noopener" style="color:var(--gold,#d4b679);">前往 FilterBlade ↗</a></td>
-          </tr>
-          <tr>
-            <td><strong>poe.ninja (PoE2)</strong></td>
-            <td>網站</td>
-            <td>即時通貨匯率、賽季熱門昇華統計與頂尖玩家配裝趨勢</td>
-            <td><a href="https://poe.ninja/poe2/" target="_blank" rel="noopener" style="color:var(--gold,#d4b679);">前往 poe.ninja ↗</a></td>
-          </tr>
-          <tr>
-            <td><strong>Craft of Exile</strong></td>
-            <td>網站</td>
-            <td>裝備工藝模擬與機率試算，砸高價通貨前先算期望值</td>
-            <td><a href="https://www.craftofexile.com/" target="_blank" rel="noopener" style="color:var(--gold,#d4b679);">前往 CoE ↗</a></td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="safety">
-      <h2>五、帳號安全紅線（防鎖號必看）</h2>
-      <div class="callout warn">
-        <strong>官方規範原則：允許「讀取公開資訊／單鍵單動作」，嚴禁「自動化操作」。</strong>
-        <ul>
-          <li>✅ <strong>可安心使用：</strong>讀取剪貼簿查價（EE2、Sidekick）、市集網頁翻譯排版（poe-market-zh、PoeXD）、單鍵輸入 <code>/hideout</code>、物品篩選器、PoB2。</li>
-          <li>❌ <strong>絕對不要碰：</strong>自動喝水巨集、一鍵連續點通貨洗詞綴、自動施放多技能循環、修改遊戲記憶體或開圖外掛——GGG 偵測極嚴，抓到直接永久封鎖帳號。</li>
-        </ul>
-      </div>
-      <div class="btn-row" style="margin-top:16px;">
-        <a class="ext-btn" href="trade-guide-1.0.html">延伸閱讀：PoE2 1.0 國際服市集與非同步直購指南 →</a>
-        <a class="ext-btn" href="../../index.html">回到知識庫首頁 →</a>
-      </div>
-    </section>
-  </div>
+<body class="" data-root="../../" data-page="kb/07-economy/plugins-and-tools-1.0">
+<a class="skip" href="#main">跳到內文</a>
+<header class="top">
+<button class="btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="side">目錄</button>
+<a class="brand" href="../../index.html">PoE2 法典<small>1.0 征服者聯盟</small></a>
+<ul class="stages"><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役</a></li><li><a href="../05-endgame/mapping-roadmap-1.0.html">輿圖路線</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">頂級頭目</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">我的流派</a></li><li><a href="../05-endgame/loot-and-selling-1.0.html">撿寶與賣錢</a></li></ul>
+<div class="top-tools"><div class="search"><input type="search" placeholder="搜尋（按 / 開始）" aria-label="搜尋全站"><div class="hits"></div></div><button class="btn" type="button" data-lang aria-pressed="false">只看中文</button></div>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="全站目錄"><ul><li><a href="../../index.html">首頁</a></li></ul><details><summary>戰役 第 1–6 章</summary><ul><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役檢查清單（永久獎勵）</a></li></ul></details><details><summary>輿圖階段</summary><ul><li><a href="../05-endgame/mapping-roadmap-1.0.html">路線圖：T1 到頂級頭目</a></li><li><a href="../05-endgame/waystones-and-tablets-1.0.html">換界石與碑牌</a></li><li><a href="../05-endgame/atlas-and-waystones.html">輿圖天賦樹</a></li><li><a href="../05-endgame/league-mechanics-1.0.html">地圖機制手冊</a></li><li><a href="../05-endgame/delirium-guide-1.0.html">譫妄與塗油</a></li><li><a href="../05-endgame/conquerors-league-1.0.html">征服者聯盟：城堡與部隊</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">城塞與頂級頭目</a></li><li><a href="../05-endgame/ascendancy-trials-1.0.html">第 3、4 次昇華</a></li></ul></details><details><summary>裝備與製作</summary><ul><li><a href="../05-endgame/loot-and-selling-1.0.html">撿什麼、賣什麼</a></li><li><a href="../05-endgame/endgame-crafting-1.0.html">輿圖期製作</a></li><li><a href="../05-endgame/runeforging-jewels-charms-1.0.html">合金、符鍛、珠寶、塗油</a></li><li><a href="../04-mechanics/runes-and-soul-cores-1.0.html">符文與靈魂核心對照表</a></li><li><a href="../04-mechanics/emotions-and-essences-1.0.html">合金、情感、精髓對照表</a></li><li><a href="endgame-uniques-buying-guide-1.0.html">終局傳奇選購</a></li></ul></details><details><summary>流派攻略</summary><ul><li><a href="../06-builds/index.html">流派總覽</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">滅世螺旋弓 潛伏者（你的角色）</a></li><li><a href="../06-builds/infiltrator-trap-1.0.html">陷阱 潛伏者</a></li><li><a href="../06-builds/poisonburst-arrow-pathfinder-1.0.html">毒爆箭 追獵者</a></li><li><a href="../06-builds/acidic-concoction-pathfinder-1.0.html">酸液調和 追獵者</a></li><li><a href="../06-builds/infernalist-minion-army-1.0.html">召喚軍團 獄火師</a></li><li><a href="../06-builds/shaman-spirit-minion-army-1.0.html">召喚軍團 薩滿</a></li><li><a href="../06-builds/pob-codes-1.0.html">PoB2 代碼</a></li><li><a href="../06-builds/meta-conquerors-of-wraeclast.html">職業人氣</a></li></ul></details><details><summary>機制與規則</summary><ul><li><a href="../04-mechanics/core-mechanics-and-crafting.html">核心機制</a></li><li><a href="../04-mechanics/support-constraints-1.0.html">輔助寶石的隱藏條件</a></li><li><a href="../01-patch-1.0/conquerors-of-wraeclast.html">1.0 改版重點</a></li><li><a href="../01-patch-1.0/patch-notes-1.0.x.html">1.0 之後的更新</a></li><li><a href="../02-classes/index.html">職業與昇華</a></li></ul></details><details open><summary>交易與工具</summary><ul><li><a href="trade-guide-1.0.html">國際服交易</a></li><li><a href="prices-conquerors-of-wraeclast.html">通貨價格快照</a></li><li><a href="plugins-and-tools-1.0.html" aria-current="page">工具與擴充套件</a></li><li><a href="../../filters/index.html">物品過濾器</a></li></ul></details></nav>
+<main id="main">
+<p class="crumb"><a href="../../index.html">首頁</a> ／ 交易與工具</p>
+<h1 id="工具與擴充套件">工具與擴充套件</h1>
+<ul class="meta"><li>適用版本 <b>1.0.1</b></li><li>更新 <b>2026-12-24</b></li><li>閱讀 <b>4 分鐘</b></li><li>適合 <b>想讓查價、買裝、看攻略更順手的人</b></li></ul>
+<p>裝三樣就很夠用：<strong>查價工具、交易站中文化、掉落過濾器</strong>。其他等有需要再裝。</p>
+<div class="callout key" role="note"><p class="callout-title">只裝三個的話</p><ol><li><strong>Exiled Exchange 2</strong>：遊戲裡指著裝備按 <kbd>Ctrl</kbd> + <kbd>D</kbd> 查價</li><li><strong>Poe Market Zh</strong>：把官方交易站變成繁體中文</li><li><strong>過濾器</strong>：直接下載 <a href="../../filters/index.html">本站流派版</a></li></ol></div>
+<details class="toc-inline"><summary>本頁目錄</summary><ol><li class="l2"><a href="#先用遊戲內建的">先用遊戲內建的</a></li><li class="l2"><a href="#查價工具">查價工具</a></li><li class="l3"><a href="#按了熱鍵沒有視窗">按了熱鍵沒有視窗</a></li><li class="l2"><a href="#交易站中文化">交易站中文化</a></li><li class="l2"><a href="#查資料與規劃">查資料與規劃</a></li><li class="l2"><a href="#哪些工具會害帳號被鎖">哪些工具會害帳號被鎖</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></details>
+<h2 id="先用遊戲內建的">先用遊戲內建的<a class="anchor" href="#先用遊戲內建的" aria-label="連結到這一段">#</a></h2>
+<p>不裝任何東西也能查價。</p>
+<ul><li>指著背包或倉庫裡的東西，按 <kbd>Shift</kbd> + <kbd>Alt</kbd> + 左鍵，市集會自動帶入它的詞綴。</li><li>按 <kbd>/</kbd> 打開市集，可以直接在遊戲裡搜尋和購買。</li><li>按住 <kbd>Alt</kbd> 指著裝備，可以看每條詞綴的階級與數值範圍。</li></ul>
+<div class="callout tip" role="note"><p class="callout-title">按了沒反應</p><p>如果衝刺設在 <kbd>Shift</kbd>，查價可能會先觸發衝刺。離開商人視窗再按，或把衝刺換到別的鍵。</p></div>
+<h2 id="查價工具">查價工具<a class="anchor" href="#查價工具" aria-label="連結到這一段">#</a></h2>
+<div class="table  stack"><table><thead><tr><th>工具</th><th>適合誰</th><th>下載</th></tr></thead><tbody><tr><td data-label="工具"><strong>Exiled Exchange 2</strong></td><td data-label="適合誰">大多數人。免費、開源、不用 Overwolf</td><td data-label="下載"><a href="https://github.com/Kvan7/Exiled-Exchange-2/releases" target="_blank" rel="noopener" class="ext">GitHub 發行頁</a></td></tr><tr><td data-label="工具"><strong>Sidekick</strong></td><td data-label="適合誰">想同時檢查換界石危險詞綴的人</td><td data-label="下載"><a href="https://sidekick-poe.github.io/" target="_blank" rel="noopener" class="ext">官方網站</a></td></tr></tbody></table></div>
+<p>Exiled Exchange 2 的常用按鍵：</p>
+<div class="table compact"><table><thead><tr><th>按鍵</th><th>作用</th></tr></thead><tbody><tr><td data-label="按鍵"><kbd>Ctrl</kbd> + <kbd>D</kbd></td><td data-label="作用">查滑鼠指著的東西</td></tr><tr><td data-label="按鍵"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd></td><td data-label="作用">查價視窗停住，移動滑鼠也不會關</td></tr><tr><td data-label="按鍵"><kbd>Shift</kbd> + <kbd>Space</kbd></td><td data-label="作用">打開工具列，齒輪裡可以改聯盟、語言與熱鍵</td></tr></tbody></table></div>
+<div class="callout warning" role="note"><p class="callout-title">只從上面的連結下載</p><p>作者說明其他網站都不是官方版本，其中有一個名字很像的 <code>.com</code> 網站。安裝檔沒有數位簽章，Windows 會跳警告，這是正常的。</p></div>
+<h3 id="按了熱鍵沒有視窗">按了熱鍵沒有視窗<a class="anchor" href="#按了熱鍵沒有視窗" aria-label="連結到這一段">#</a></h3>
+<ol class="steps"><li><strong>改顯示模式。</strong> 遊戲設定裡選「視窗化全螢幕」或「視窗化」，獨佔全螢幕會蓋住查價視窗。</li><li><strong>權限要一樣。</strong> 遊戲用系統管理員身分執行的話，查價工具也要。</li><li><strong>檢查聯盟與語言。</strong> 聯盟選 <code>Conquerors of Wraeclast</code>，語言選繁體中文。</li><li><strong>更新版本。</strong> 改版後新的詞綴要等工具更新才認得。</li></ol>
+<h2 id="交易站中文化">交易站中文化<a class="anchor" href="#交易站中文化" aria-label="連結到這一段">#</a></h2>
+<p><strong>擇一安裝就好</strong>，兩個同時開會互相干擾。</p>
+<div class="tabs" data-tabs="9jfign"><div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="0">Poe Market Zh（簡單）</button><button type="button" role="tab" aria-selected="false" data-tab="1">PoeXD（功能多）</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><p class="tab-name">Poe Market Zh（簡單）</p><ul><li>篩選器、詞綴、搜尋結果都變成繁體中文，<strong>中文英文都能搜</strong>，也認得「移速」「火抗」這種簡稱。</li><li>滑鼠停在詞綴上會顯示英文原文。</li><li>附兩層資料夾的搜尋書籤。</li><li>另外可以把 pobb.in 的配裝頁顯示成中文，並在 poe.ninja 角色頁附上中英對照。</li></ul>
+<p><a href="https://chromewebstore.google.com/detail/poe-market-zh/ipnmbepaghlkapopikbpcchblhfkieed" target="_blank" rel="noopener" class="ext">從 Chrome 線上應用程式商店安裝</a>｜<a href="https://github.com/Hsiung-Shao/poe-market-zh" target="_blank" rel="noopener" class="ext">GitHub</a></p></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><p class="tab-name">PoeXD（功能多）</p><ul><li>繁體中文與中英並列，加上寬螢幕雙欄：左邊調條件、右邊看結果。</li><li>在一個分頁裡同時盯好幾組即時搜尋，斷線會自動重連。</li><li>詞綴階級篩選、找相似裝備、匯入 PoB 產生購物清單。</li></ul>
+<p><a href="https://chromewebstore.google.com/detail/fbbkaeekjalfecgjfcephaiopffeobjg" target="_blank" rel="noopener" class="ext">Chrome 商店</a>｜<a href="https://microsoftedge.microsoft.com/addons/detail/hnnpgpcnmgjbmmhgogcljbnfoklblgmb" target="_blank" rel="noopener" class="ext">Edge 附加元件</a>｜<a href="https://yehshune.github.io/poexd/" target="_blank" rel="noopener" class="ext">圖文教學</a></p></div></div>
+<div class="callout note" role="note"><p class="callout-title">交易站換網址了</p><p>1.0 之後 PoE2 的官方交易站是 <code>pathofexile2.com/trade</code>。舊網址 <code>pathofexile.com/trade2</code> 還能用，查到的是同一個市集。這個網站的一鍵搜尋連結目前用舊網址；兩個中文化套件都支援新舊兩邊。</p></div>
+<h2 id="查資料與規劃">查資料與規劃<a class="anchor" href="#查資料與規劃" aria-label="連結到這一段">#</a></h2>
+<div class="table "><table><thead><tr><th>網站或軟體</th><th>用來做什麼</th></tr></thead><tbody><tr><td data-label="網站或軟體"><a href="https://poe2db.tw/tw/" target="_blank" rel="noopener" class="ext">PoE2DB 流亡編年史</a></td><td data-label="用來做什麼">繁中與英文對照的資料庫：技能、詞綴、傳奇、任務</td></tr><tr><td data-label="網站或軟體"><a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases" target="_blank" rel="noopener" class="ext">Path of Building 2</a></td><td data-label="用來做什麼">計算換一件裝備或改一條天賦差多少傷害</td></tr><tr><td data-label="網站或軟體"><a href="https://poe.ninja/poe2/" target="_blank" rel="noopener" class="ext">poe.ninja</a></td><td data-label="用來做什麼">通貨行情，以及同流派玩家都在用什麼</td></tr><tr><td data-label="網站或軟體"><a href="https://www.filterblade.xyz/?game=Poe2" target="_blank" rel="noopener" class="ext">FilterBlade</a></td><td data-label="用來做什麼">自己調整掉落過濾器，可以同步到遊戲</td></tr><tr><td data-label="網站或軟體"><a href="https://www.craftofexile.com/" target="_blank" rel="noopener" class="ext">Craft of Exile</a></td><td data-label="用來做什麼">做裝前先算機率和花費</td></tr></tbody></table></div>
+<p>遊戲內建的流派規劃也很方便：把 <code>.build</code> 檔放進 <code>文件\My Games\Path of Exile 2\BuildPlanner</code>，天賦盤上就會直接標出要點哪裡。用法看 <a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">滅世弓攻略</a>。</p>
+<h2 id="哪些工具會害帳號被鎖">哪些工具會害帳號被鎖<a class="anchor" href="#哪些工具會害帳號被鎖" aria-label="連結到這一段">#</a></h2>
+<p>官方沒有「認證」任何第三方工具，但規則寫得很清楚：</p>
+<div class="cols"><div><p><strong>可以用</strong></p>
+<ul><li>讀剪貼簿或畫面、而且每次都由你按鍵觸發的查價工具</li><li>改變網頁外觀的瀏覽器擴充</li><li>過濾器檔案、離線的 PoB</li><li>按一次鍵只做一個動作的熱鍵</li></ul></div><div><p><strong>不要用</strong></p>
+<ul><li>按一次鍵做好幾個動作的巨集，例如自動喝藥、連續洗詞綴</li><li>幫你自動點擊、購買或上架的程式</li><li>任何讀取或修改遊戲記憶體、封包的東西，包括全圖外掛</li></ul></div></div>
+<h2 id="資料來源">資料來源<a class="anchor" href="#資料來源" aria-label="連結到這一段">#</a></h2>
+<p>工具版本與功能取自各專案頁面。查價操作與官方規則參考 <a href="https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/" target="_blank" rel="noopener" class="ext">Outputlag 查價指南</a> 與 <a href="https://www.pathofexile.com/developer/docs" target="_blank" rel="noopener" class="ext">官方開發者文件</a>。新交易站網址由 <a href="https://almost.trade/articles/how-to-use-the-poe2-trade-site" target="_blank" rel="noopener" class="ext">Almost 的說明</a> 與實際開啟確認。</p>
+<nav class="pager" aria-label="上一篇與下一篇"><a class="prev" href="prices-conquerors-of-wraeclast.html"><small>← 上一篇</small>通貨價格快照</a><a class="next" href="../../filters/index.html"><small>下一篇 →</small>物品過濾器</a></nav>
+</main>
+<aside class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ol><li class="l2"><a href="#先用遊戲內建的">先用遊戲內建的</a></li><li class="l2"><a href="#查價工具">查價工具</a></li><li class="l3"><a href="#按了熱鍵沒有視窗">按了熱鍵沒有視窗</a></li><li class="l2"><a href="#交易站中文化">交易站中文化</a></li><li class="l2"><a href="#查資料與規劃">查資料與規劃</a></li><li class="l2"><a href="#哪些工具會害帳號被鎖">哪些工具會害帳號被鎖</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></aside>
+</div>
+<footer class="foot">個人整理的非官方攻略。遊戲名稱、圖示與資料屬於 Grinding Gear Games；數值依 PoE2DB 與 PoB2 查證。</footer>
+<script src="../../assets/site.js"></script>
 </body>
 </html>

@@ -1,178 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
-<defs>
-  <radialGradient id="bgGrad" cx="38%" cy="52%" r="65%">
-    <stop offset="0%" stop-color="#1a181f"/>
-    <stop offset="100%" stop-color="#0b0d11"/>
-  </radialGradient>
-  <clipPath id="mapClip"><rect x="0" y="78" width="995" height="882"/></clipPath>
-</defs>
-<rect width="1440" height="960" fill="url(#bgGrad)"/>
-<rect x="0" y="0" width="1440" height="78" fill="#12141a"/>
-<line x1="0" y1="78" x2="1440" y2="78" stroke="#2c3342" stroke-width="1.2"/>
-<text x="24" y="33" fill="#e2c27d" font-size="20" font-weight="700" font-family="Microsoft JhengHei, PingFang TC, sans-serif">祭祀 (Ritual) 機制小樹 — A 級不吃打寶裝・高價徵兆樂透</text>
-<text x="24" y="57" fill="#9aa7b8" font-size="13" font-family="Microsoft JhengHei, PingFang TC, sans-serif">核心目標：多一次重骰＋王后的祭祀 (+10 預兆)＋無名之儀（混沌數量之兆 30.5D / 光明之兆 12.89D）</text>
-<g clip-path="url(#mapClip)">
-<path d="M 783.1 592.4 L 874.9 548.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 201.2 288.5 L 320.1 229.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 820 494.8 L 866.3 387.6" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 820 494.8 L 685.5 546.6" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 247.3 475.9 L 226.8 380.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 735.7 441.7 L 728.6 344" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 309.9 447.1 L 309.9 380.5" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 219.8 592.4 L 120.1 548.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 157 380.9 L 201.2 288.5" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 589.2 430.2 L 589.4 345.2" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 590.3 517.5 L 589.2 430.2" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 685.5 546.6 L 783.1 592.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 685.5 546.6 L 735.7 441.7" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 318.6 546.6 L 247.3 475.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 318.6 546.6 L 181.8 494.8" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 318.6 546.6 L 219.8 592.4" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 318.6 546.6 L 309.9 447.1" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 181.8 494.8 L 157 380.9" fill="none" stroke="#2c3445" stroke-width="1.8" stroke-linecap="round"/>
-<path d="M 502.1 808.6 L 395.2 655.9" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 502.1 808.6 L 395.2 655.9" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 395.2 655.9 L 318.6 546.6" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 395.2 655.9 L 318.6 546.6" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 502.1 808.6 L 502.1 714.8" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 502.1 808.6 L 502.1 714.8" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 502.1 714.8 L 501.5 640.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 502.1 714.8 L 501.5 640.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 501.5 640.7 L 432.7 601" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 501.5 640.7 L 432.7 601" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 432.7 601 L 413 517.1" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 432.7 601 L 413 517.1" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 501.5 640.7 L 570.3 601" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 501.5 640.7 L 570.3 601" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 570.3 601 L 590.3 517.5" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 570.3 601 L 590.3 517.5" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 590.3 517.5 L 654.6 453.3" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 590.3 517.5 L 654.6 453.3" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 654.6 453.3 L 654.6 386.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 654.6 453.3 L 654.6 386.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 502.1 808.6 L 609 655.9" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 502.1 808.6 L 609 655.9" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 609 655.9 L 685.5 546.6" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 609 655.9 L 685.5 546.6" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 501.5 640.7 L 501.5 545.6" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 501.5 640.7 L 501.5 545.6" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 501.5 545.6 L 501.5 451.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 501.5 545.6 L 501.5 451.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 413 517.1 L 413 429.7" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 413 517.1 L 413 429.7" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 413 429.7 L 413 344.4" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 413 429.7 L 413 344.4" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 685.5 546.6 L 802.5 397" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 685.5 546.6 L 802.5 397" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<path d="M 802.5 397 L 732.8 247.5" fill="none" stroke="#c084fc40" stroke-width="9" stroke-linecap="round"/>
-<path d="M 802.5 397 L 732.8 247.5" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-<circle cx="247.3" cy="475.9" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="181.8" cy="494.8" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="219.8" cy="592.4" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="309.9" cy="447.1" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="820" cy="494.8" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="783.1" cy="592.4" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="735.7" cy="441.7" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="226.8" cy="380.9" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="157" cy="380.9" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="120.1" cy="548.8" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="309.9" cy="380.5" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="866.3" cy="387.6" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="874.9" cy="548.8" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="728.6" cy="344" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="201.2" cy="288.5" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="589.2" cy="430.2" r="5" fill="#171b24" stroke="#334155" stroke-width="1"/>
-<circle cx="320.1" cy="229.4" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="589.4" cy="345.2" r="8.5" fill="#171b24" stroke="#475569" stroke-width="1.4"/>
-<circle cx="395.2" cy="655.9" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="502.1" cy="714.8" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="432.7" cy="601" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="570.3" cy="601" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<polygon points="590.3,506 601.8,517.5 590.3,529 578.8,517.5" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="654.6" cy="453.3" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="609" cy="655.9" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="501.5" cy="545.6" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="413" cy="429.7" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="802.5" cy="397" r="6" fill="#1b1712" stroke="#c084fc" stroke-width="2"/>
-<circle cx="502.1" cy="808.6" r="18" fill="rgba(226,194,125,0.22)"/>
-<circle cx="502.1" cy="808.6" r="13.5" fill="#2a2112" stroke="#e2c27d" stroke-width="2.5"/>
-<text x="502.1" y="813.1" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700" font-family="Microsoft JhengHei, sans-serif">起</text>
-<circle cx="318.6" cy="546.6" r="18.5" fill="#c084fc40"/>
-<circle cx="318.6" cy="546.6" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="318.6" y="551.1" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">1</text>
-<rect x="291.6" y="516.1" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="318.6" y="527.1" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">誘人提案</text>
-<circle cx="501.5" cy="640.7" r="18.5" fill="#c084fc40"/>
-<circle cx="501.5" cy="640.7" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="501.5" y="645.2" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">2</text>
-<rect x="474.5" y="610.2" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="501.5" y="621.2" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">生於影中</text>
-<circle cx="413" cy="517.1" r="18.5" fill="#c084fc40"/>
-<circle cx="413" cy="517.1" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="413" y="521.6" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">3</text>
-<rect x="386.0" y="486.6" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="413" y="497.6" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">來自迷霧</text>
-<circle cx="654.6" cy="386.7" r="18.5" fill="#c084fc40"/>
-<circle cx="654.6" cy="386.7" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="654.6" y="391.2" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">4</text>
-<rect x="627.6" y="356.2" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="654.6" y="367.2" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">神祕儀式</text>
-<circle cx="685.5" cy="546.6" r="18.5" fill="#c084fc40"/>
-<circle cx="685.5" cy="546.6" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="685.5" y="551.1" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">5</text>
-<rect x="653.0" y="516.1" width="65" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="685.5" y="527.1" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">皇家什一稅</text>
-<circle cx="501.5" cy="451.7" r="18.5" fill="#c084fc40"/>
-<circle cx="501.5" cy="451.7" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="501.5" y="456.2" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">6</text>
-<rect x="463.5" y="421.2" width="76" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="501.5" y="432.2" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">喚出隱匿之物</text>
-<circle cx="413" cy="344.4" r="20.5" fill="#c084fc40"/>
-<polygon points="413,328.9 428.5,344.4 413,359.9 397.5,344.4" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="413" y="348.9" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">7</text>
-<rect x="369.5" y="311.9" width="87" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="413" y="322.9" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">重振活力的獻祭</text>
-<circle cx="732.8" cy="247.5" r="18.5" fill="#c084fc40"/>
-<circle cx="732.8" cy="247.5" r="13.5" fill="#1b1712" stroke="#c084fc" stroke-width="2.4"/>
-<text x="732.8" y="252" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Consolas, Microsoft JhengHei, sans-serif">8</text>
-<rect x="705.8" y="217.0" width="54" height="14" rx="3" fill="rgba(11,13,17,0.82)"/>
-<text x="732.8" y="228" text-anchor="middle" fill="#c084fc" font-size="10.8" font-weight="700" font-family="Microsoft JhengHei, sans-serif">無名時刻</text>
-</g>
-<rect x="995" y="78" width="445" height="882" fill="#11141c"/>
-<line x1="995" y1="78" x2="995" y2="960" stroke="#2c3342" stroke-width="1.4"/>
-<text x="1013" y="106" fill="#e2c27d" font-size="15" font-weight="700" font-family="Microsoft JhengHei, sans-serif">推薦優先點法順序（已標路線 18 點 / 本樹共 36 點）</text>
-<line x1="1013" y1="116" x2="1422" y2="116" stroke="#262e3d" stroke-width="1"/>
-<circle cx="1024" cy="138" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="142" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">1</text>
-<text x="1042" y="137" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">誘人提案 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Tempting Offers)</tspan></text>
-<text x="1042" y="152" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 祭祀神壇可額外重骰恩惠之物 1 次（必點核心）</text>
-<circle cx="1024" cy="182" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="186" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">2</text>
-<text x="1042" y="181" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">生於影中 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Reborn in Shadow)</tspan></text>
-<text x="1042" y="196" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">+40% 復活魔法/稀有怪（大幅拉高每張圖貢禮總量）</text>
-<circle cx="1024" cy="226" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="230" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">3</text>
-<text x="1042" y="225" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">來自迷霧 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(From the Mists)</tspan></text>
-<text x="1042" y="240" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">祭祀額外荒林怪物群（再疊貢禮）</text>
-<circle cx="1024" cy="270" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="274" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">4</text>
-<text x="1042" y="269" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">神祕儀式 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Mysterious Rites)</tspan></text>
-<text x="1042" y="284" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">★ 8% 王后的祭祀：第一組恩惠直接給 10 個額外預兆！</text>
-<circle cx="1024" cy="314" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="318" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">5</text>
-<text x="1042" y="313" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">皇家什一稅 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Royal Tithe)</tspan></text>
-<text x="1042" y="328" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">+15% 覲見國王進度（加快開王與無名之儀）</text>
-<circle cx="1024" cy="358" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="362" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">6</text>
-<text x="1042" y="357" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">喚出隱匿之物 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Bring Forth the Unseen)</tspan></text>
-<text x="1042" y="372" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">15% 神壇建在召喚法陣上，額外生頭目給海量貢禮</text>
-<circle cx="1024" cy="402" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="406" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">7</text>
-<text x="1042" y="401" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">重振活力的獻祭 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Invigorated Sacrifices) [多選一]</tspan></text>
-<text x="1042" y="416" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">調整祭祀難度與獎勵倍率 [多選一]</text>
-<circle cx="1024" cy="446" r="10.5" fill="#1b1712" stroke="#c084fc" stroke-width="1.8"/>
-<text x="1024" y="450" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="Consolas, sans-serif">8</text>
-<text x="1042" y="445" fill="#f1f5f9" font-size="12.2" font-weight="700" font-family="Microsoft JhengHei, sans-serif">無名時刻 <tspan fill="#94a3b8" font-weight="400" font-size="10.5">(Hour of the Nameless)</tspan></text>
-<text x="1042" y="460" fill="#c084fc" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">無名之儀有機會直接出高價追夢傳奇</text>
-<text x="1013" y="948" fill="#64748b" font-size="10.5" font-family="Microsoft JhengHei, sans-serif">座標與雙語名稱 100% 來自 PoE2 1.0 官方輿圖天賦樹資料（菱形 = 關鍵天賦 / 圓形 = 顯著天賦）</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 746" width="880" height="746" font-family="Microsoft JhengHei, PingFang TC, Noto Sans TC, sans-serif">
+<title>祭祀輿圖天賦</title>
+<rect width="880" height="746" fill="#161412"/>
+<path d="M552.8 533.7L630.3 423.1" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M552.8 533.7L630.3 423.1" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M729.1 469.4L822 425.3" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M729.1 469.4L822 425.3" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M140.1 161.8L260.5 102" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M766.5 370.6L813.4 262.1" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M766.5 370.6L630.3 423.1" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M374.4 478.1L354.5 393.2" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M374.4 478.1L354.5 393.2" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M186.8 351.5L166 255.3" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M681.1 316.9L673.9 218" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M444.6 688.2L336.4 533.7" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M444.6 688.2L336.4 533.7" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M444.6 688.2L444.6 593.3" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M444.6 688.2L444.6 593.3" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M444.6 688.2L552.8 533.7" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M444.6 688.2L552.8 533.7" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M250.1 322.3L250.1 255" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M250.1 322.3L250.1 255" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M748.7 271.6L678.2 120.3" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M158.9 469.4L58 425.3" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M158.9 469.4L58 425.3" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
+<path d="M95.3 255.3L140.1 161.8" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M336.4 533.7L258.9 423.1" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M336.4 533.7L258.9 423.1" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M444.6 593.3L444.1 518.3" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M444.6 593.3L444.1 518.3" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M354.5 304.8L354.5 218.4" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M354.5 304.8L354.5 218.4" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
+<path d="M532.9 305.3L533 219.2" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M533.9 393.6L532.9 305.3" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M533.9 393.6L599 328.6" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M533.9 393.6L599 328.6" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
+<path d="M599 328.6L599 261.2" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M599 328.6L599 261.2" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
+<path d="M444.1 518.3L513.7 478.2" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M444.1 518.3L513.7 478.2" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M444.1 518.3L374.4 478.1" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M444.1 518.3L374.4 478.1" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M444.1 518.3L444.1 422.1" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M444.1 422.1L444.1 327" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M630.3 423.1L748.7 271.6" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M630.3 423.1L729.1 469.4" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M630.3 423.1L729.1 469.4" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M630.3 423.1L681.1 316.9" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M513.7 478.2L533.9 393.6" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M513.7 478.2L533.9 393.6" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M354.5 393.2L354.5 304.8" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M354.5 393.2L354.5 304.8" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
+<path d="M258.9 423.1L186.8 351.5" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M258.9 423.1L120.4 370.6" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M258.9 423.1L158.9 469.4" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M258.9 423.1L158.9 469.4" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
+<path d="M258.9 423.1L250.1 322.3" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M258.9 423.1L250.1 322.3" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
+<path d="M120.4 370.6L95.3 255.3" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<circle cx="444.6" cy="688.2" r="16" fill="#2a2112" stroke="#d4b679" stroke-width="2.5"/>
+<text x="444.6" y="693.2" text-anchor="middle" font-size="14" font-weight="700" fill="#d4b679">起</text>
+<circle cx="336.4" cy="533.7" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
+<circle cx="444.6" cy="593.3" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
+<circle cx="552.8" cy="533.7" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
+<circle cx="258.9" cy="423.1" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
+<text x="258.9" y="428.3" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<circle cx="444.1" cy="518.3" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
+<text x="444.1" y="523.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<circle cx="630.3" cy="423.1" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
+<text x="630.3" y="428.3" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">6</text>
+<circle cx="186.8" cy="351.5" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="120.4" cy="370.6" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="158.9" cy="469.4" r="5.5" fill="#2c2013" stroke="#e39a4c" stroke-width="2.2"/>
+<circle cx="250.1" cy="322.3" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
+<circle cx="513.7" cy="478.2" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
+<circle cx="374.4" cy="478.1" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
+<circle cx="444.1" cy="422.1" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="766.5" cy="370.6" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="748.7" cy="271.6" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="729.1" cy="469.4" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
+<circle cx="681.1" cy="316.9" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="166" cy="255.3" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="95.3" cy="255.3" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="58" cy="425.3" r="16" fill="#2c2013" stroke="#e39a4c" stroke-width="2.6"/>
+<text x="58" y="430.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">8</text>
+<circle cx="250.1" cy="255" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
+<text x="250.1" y="260.2" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<path d="M533.9 375.6L551.9 393.6L533.9 411.6L515.9 393.6Z" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
+<text x="533.9" y="398.8" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
+<circle cx="354.5" cy="393.2" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
+<text x="354.5" y="398.4" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+<circle cx="444.1" cy="327" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="813.4" cy="262.1" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="678.2" cy="120.3" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="822" cy="425.3" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
+<text x="822" y="430.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">7</text>
+<circle cx="673.9" cy="218" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="140.1" cy="161.8" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="532.9" cy="305.3" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="599" cy="328.6" r="5.5" fill="#2c2013" stroke="#e39a4c" stroke-width="2.2"/>
+<circle cx="354.5" cy="304.8" r="5.5" fill="#2c2013" stroke="#e39a4c" stroke-width="2.2"/>
+<circle cx="260.5" cy="102" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="533" cy="219.2" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="599" cy="261.2" r="16" fill="#2c2013" stroke="#e39a4c" stroke-width="2.6"/>
+<text x="599" y="266.4" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">9</text>
+<path d="M354.5 200.4L372.5 218.4L354.5 236.4L336.5 218.4Z" fill="#2c2013" stroke="#e39a4c" stroke-width="2.6"/>
+<text x="354.5" y="223.6" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">10</text>
+<rect x="298.0" y="239.4" width="113.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="354.5" y="254.5" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">重振活力的獻祭</text>
+<rect x="565.0" y="282.2" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="599.0" y="297.3" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">神祕儀式</text>
+<rect x="24.0" y="446.3" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="58.0" y="461.4" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">慷慨奉獻</text>
+<rect x="788.0" y="446.3" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="822.0" y="461.4" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">詠唱不絕</text>
+<rect x="588.8" y="444.1" width="83.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="630.3" y="459.2" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">皇家什一稅</text>
+<rect x="499.9" y="414.6" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="533.9" y="429.7" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">旅者之禮</text>
+<rect x="320.5" y="414.2" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="354.5" y="429.3" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">來自迷霧</text>
+<rect x="216.1" y="276.0" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="250.1" y="291.1" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">耐心奉獻</text>
+<rect x="410.1" y="539.3" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="444.1" y="554.4" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">生於影中</text>
+<rect x="224.9" y="444.1" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="258.9" y="459.2" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">誘人提案</text>
+<rect x="130.8" y="270.3" width="70.5" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="166.0" y="283.6" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">祈禱和誓約</text>
+<rect x="66.3" y="270.3" width="58.0" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="95.3" y="283.6" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">介於兩界</text>
+<rect x="402.6" y="342.0" width="83.0" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="444.1" y="355.3" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">喚出隱匿之物</text>
+<rect x="784.4" y="277.1" width="58.0" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="813.4" y="290.4" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">幽影集結</text>
+<rect x="649.2" y="135.3" width="58.0" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="678.2" y="148.6" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">無名時刻</text>
+<rect x="644.9" y="233.0" width="58.0" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="673.9" y="246.3" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">皇家氣度</text>
+<rect x="231.5" y="117.0" width="58.0" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="260.5" y="130.3" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">遠古宿怨</text>
+<rect x="504.0" y="234.2" width="58.0" height="18.5" fill="#161412" fill-opacity=".86"/>
+<text x="533.0" y="247.5" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">散播黑暗</text>
+<rect width="880" height="38" fill="#161412"/>
+<circle cx="23" cy="20" r="7" fill="#14242b" stroke="#6fb7d6" stroke-width="2.4"/>
+<text x="37" y="25" font-size="15" fill="#ded7cb">先點</text>
+<circle cx="100" cy="20" r="7" fill="#1b2617" stroke="#93cc7c" stroke-width="2.4"/>
+<text x="114" y="25" font-size="15" fill="#ded7cb">開始無名之儀後</text>
+<circle cx="252" cy="20" r="7" fill="#2c2013" stroke="#e39a4c" stroke-width="2.4"/>
+<text x="266" y="25" font-size="15" fill="#ded7cb">打完祭祀頂級頭目後</text>
 </svg>

@@ -1,4 +1,5 @@
 // Build official Trade2 searches from 繁體中文 or English input, for the international server.
+import zlib from 'node:zlib';
 import { http, loadConfig } from './core.mjs';
 import { findItem, findStat, hasCJK, toZh } from './dict.mjs';
 
@@ -37,6 +38,11 @@ export function buildQuery(name, statSpecs = [], opts = {}) {
 
 export function tradeUrl(body, league = loadConfig().league, site = loadConfig().tradeSite) {
   return `${site}/trade2/search/poe2/${encodeURIComponent(league)}?q=${encodeURIComponent(JSON.stringify(body))}`;
+}
+
+/** The same search on pathofexile2.com/trade, the PoE2 site since 1.0. It ignores ?q= and takes the query gzipped in the path. */
+export function newTradeUrl(body, league = loadConfig().league) {
+  return `https://pathofexile2.com/trade/search/poe2/${encodeURIComponent(league)}/${zlib.gzipSync(JSON.stringify(body.query)).toString('base64url')}`;
 }
 
 /** Run the search live against the official API and fetch the cheapest listings. */

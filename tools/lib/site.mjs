@@ -51,9 +51,8 @@ export const NAV = [
   ] },
   { id: 'trade', title: '交易與工具', pages: [
     [E + 'trade-guide-1.0.md', '國際服交易'],
-    [E + 'international-trade-guide.md', '搜尋語法與 CLI'],
     [E + 'prices-conquerors-of-wraeclast.md', '通貨價格快照'],
-    [E + 'plugins-and-tools-1.0.md', '工具與外掛'],
+    [E + 'plugins-and-tools-1.0.md', '工具與擴充套件'],
     ['filters/README.md', '物品過濾器'],
   ] },
 ];
@@ -67,7 +66,7 @@ export const EXTRA = [
 const STAGES = [['kb/03-campaign/acts-1-to-6-checklist.html', '戰役'], [M + 'mapping-roadmap-1.0.html', '輿圖路線'], [M + 'pinnacle-bosses-1.0.html', '頂級頭目'], [B + 'doomfletch-spiral-volley-infiltrator-1.0.html', '我的流派'], [M + 'loot-and-selling-1.0.html', '撿寶與賣錢']];
 const HOME = 'kb/home.md';
 // Pages whose .html is still written by hand (not generated yet).
-export const HAND_MADE = new Set(['infiltrator-trap-1.0', 'poisonburst-arrow-pathfinder-1.0', 'acidic-concoction-pathfinder-1.0', 'infernalist-minion-army-1.0', 'shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html').concat([M + 'atlas-and-waystones.html', M + 'delirium-guide-1.0.html', E + 'trade-guide-1.0.html', E + 'plugins-and-tools-1.0.html']));
+export const HAND_MADE = new Set(['infiltrator-trap-1.0', 'poisonburst-arrow-pathfinder-1.0', 'acidic-concoction-pathfinder-1.0', 'infernalist-minion-army-1.0', 'shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html').concat([M + 'delirium-guide-1.0.html']));
 
 const outOf = (src) => (src === HOME ? 'index.html' : src.replace(/README\.md$/, 'index.html').replace(/\.md$/, '.html'));
 
@@ -80,6 +79,34 @@ export function sitePages(root) {
   }
   for (const p of pages) p.out = outOf(p.src);
   return { pages, missing };
+}
+
+/** kb/README.md: the same menu as Markdown, for readers on GitHub and for AI agents. */
+function kbIndex(root, pages) {
+  const line = (p) => { const md = fs.readFileSync(path.join(root, p.src), 'utf8'); const who = md.match(/^<!-- meta:[^>]*\bfor=([^;>]+?)\s*-->/)?.[1]; return `- [${p.nav || md.match(/^#\s+(.+)$/m)[1]}](${path.posix.relative('kb', p.src)})${who ? '：' + who : ''}`; };
+  const dir = (d) => fs.readdirSync(path.join(root, d)).filter((f) => f.endsWith('.md')).sort();
+  return `<!-- 由 node tools/cli.mjs build-site 產生，請改 tools/lib/site.mjs 的 NAV -->
+
+# PoE2 知識庫目錄
+
+網頁版：<https://davidwangty.github.io/poe2/>。這份目錄和網站選單用同一份資料產生。
+
+${NAV.map((g) => `## ${g.title}\n\n${pages.filter((p) => p.group === g && p.nav).map(line).join('\n')}`).join('\n\n')}
+
+## 職業與研究紀錄
+
+${pages.filter((p) => !p.nav && p.src !== HOME).map(line).join('\n')}
+
+## 中英對照表
+
+這些檔案由同步指令產生，查名稱用 \`node tools/cli.mjs search <名稱>\` 比較快。
+
+${dir('kb/08-glossary').map((f) => `- [${fs.readFileSync(path.join(root, 'kb/08-glossary', f), 'utf8').match(/^#\s+(.+)$/m)[1]}](08-glossary/${f})`).join('\n')}
+
+## 原始資料
+
+- [PoE2DB 參考頁](90-reference/poe2db/)：${dir('kb/90-reference/poe2db').length} 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+`;
 }
 
 export function buildSite(root, { write = true } = {}) {
@@ -173,6 +200,7 @@ ${tail.join('\n')}
   // links between pages must point to headings that exist
   const ids = new Map([...files].map(([f, h]) => [f, new Set([...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))]));
   for (const [f, h] of files) for (const m of h.replace(/<script[\s\S]*?<\/script>/g, '').matchAll(/href="([^":]*)#([^"]+)"/g)) { const t = m[1] ? path.posix.normalize(path.posix.join(path.posix.dirname(f), m[1])) : f; if (ids.has(t) && !ids.get(t).has(decodeURIComponent(m[2]))) problems.push(`${f}: 找不到段落 ${m[1]}#${m[2]}`); }
+  files.set('kb/README.md', kbIndex(root, pages));
   files.set('assets/search-index.js', `window.SITE_INDEX=${JSON.stringify(index)};\n`);
   if (write) for (const [f, h] of files) { if (HAND_MADE.has(f)) continue; const abs = path.join(root, f); if (fs.existsSync(abs) && fs.readFileSync(abs, 'utf8') === h) continue; fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, h); }
   return { files, pages, missing, problems, names };

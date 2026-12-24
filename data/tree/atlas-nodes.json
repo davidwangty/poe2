@@ -1,0 +1,2657 @@
+{
+  "source": "https://poe2db.tw/tw/<Node_Name>",
+  "fetched": "2026-12-24",
+  "nodes": {
+    "182": {
+      "en": "Strategic Advantage",
+      "zh": "戰略優勢",
+      "key": "AtlasExpeditionNotable8",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "強化探險和大型探險內的炸藥"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "379": {
+      "en": "Cultivate the Sea",
+      "zh": "海洋栽培",
+      "key": "AtlasExpeditionNotable1",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "海洋和島嶼區域同時被視為另一個生物群系"
+      ],
+      "statsEn": [
+        "Ocean and Island Areas are also considered to be another Biome"
+      ]
+    },
+    "717": {
+      "en": "Grass Mastery",
+      "zh": "草原精通",
+      "key": "YellowBiomeMultichoice3",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個草原區域中的加成"
+      ],
+      "statsEn": [
+        "Select a bonus within Grass Areas"
+      ]
+    },
+    "965": {
+      "en": "Balance of Power",
+      "zh": "力量平衡",
+      "key": "AtlasAbyssNotable8",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "選擇你在非深淵裂谷中所遭遇的深淵勢力"
+      ],
+      "statsEn": [
+        "Select the Abyss Faction you encounter in non-Fissure Abysses"
+      ]
+    },
+    "1126": {
+      "en": "The Lost Architect",
+      "zh": "失落的建築師",
+      "key": "AtlasIncursionNotable19",
+      "minLevel": 0,
+      "needs": "需要在神殿中擊敗阿茲里",
+      "needsEn": "Requires defeating Atziri in the Temple",
+      "stats": [
+        "神廟中的傳奇怪物可以掉落善堤比聖徽"
+      ],
+      "statsEn": [
+        "Zantipi's Medallion can be found from Unique Monsters in the Temple"
+      ]
+    },
+    "1242": {
+      "en": "Well-equipped Opponents",
+      "zh": "裝備精良的對手",
+      "key": "WhiteRogueExilesMultichoice",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%盜賊流亡者使用需求特定能力值物品的機率",
+        "增加20%由所選能力值盜賊流亡者掉落的物品稀有度"
+      ],
+      "statsEn": [
+        "Rogue Exiles have 100% increased chance to be using items requiring certain attributes",
+        "20% increased Rarity of Items Dropped by Rogue Exiles of the chosen attribute"
+      ]
+    },
+    "1621": {
+      "en": "Eons of Domination",
+      "zh": "億萬年的宰制",
+      "key": "WhiteGenericNotable3_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加20%你地圖內地圖頭目掉落物品的稀有度",
+        "強大地圖頭目可以掉落總督先行者碑牌",
+        "增加10%地圖頭目掉落的換界石數量",
+        "增加15%傳奇怪物掉落物品的稀有度"
+      ],
+      "statsEn": [
+        "20% increased Rarity of Items dropped by Map Bosses",
+        "Overseer Precursor Tablets can drop from Powerful Map Bosses",
+        "10% increased Quantity of Waystones dropped by Map Bosses",
+        "15% increased Rarity of Items Dropped by Unique Monsters"
+      ]
+    },
+    "1963": {
+      "en": "Fellow Outcasts",
+      "zh": "同道流亡者",
+      "key": "WhiteRogueExilesSmall",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加300%盜賊流亡者機率",
+        "盜賊流亡者有10%機率額外掉落一個換界石"
+      ],
+      "statsEn": [
+        "300% increased chance of Rogue Exiles",
+        "10% chance for Rogue Exiles to drop an additional Waystone"
+      ]
+    },
+    "2098": {
+      "en": "Gaining Traction",
+      "zh": "站穩腳跟",
+      "key": "AtlasExpeditionNotable12",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "區域中每完成一個遺物，即增加50%維里西姆遺物的怪物稀有度"
+      ],
+      "statsEn": [
+        "Verisium Remnants have 50% increased Monster Rarity per Remnant Completed in Area"
+      ]
+    },
+    "2270": {
+      "en": "Xipocado's Machinations",
+      "zh": "賽匹卡托的機謀",
+      "key": "AtlasIncursionNotable3",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "神廟中每有一間不同的房間，即增加1%神廟房間詞綴的效果"
+      ],
+      "statsEn": [
+        "1% increased effect of Room Temple Modifiers for each different Room in the Temple"
+      ]
+    },
+    "2311": {
+      "en": "Come on! Face me!",
+      "zh": "來吧！面對我！",
+      "key": "AtlasDeliriumNotable5",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加25%譫妄迷霧中生成額外傳奇頭目碎片的機率",
+        "擊殺傳奇怪物會暫停譫妄的倒數計時器10秒"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "2427": {
+      "en": "Water Mastery",
+      "zh": "水域精通",
+      "key": "YellowBiomeMultichoice2",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個水域區域中的加成"
+      ],
+      "statsEn": [
+        "Select a bonus within Water Areas"
+      ]
+    },
+    "3570": {
+      "en": "Close to the Surface",
+      "zh": "接近地表",
+      "key": "AtlasAbyssNotable3",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "你換界石上的變動詞綴套用至區域中的無盡深淵",
+        "深淵碑牌同時會增加25%無盡深淵中的怪物擁有深淵詞綴的機率",
+        "深淵碑牌同時會增加25%無盡深淵中的怪物擁有巫妖詞綴的機率",
+        "深淵碑牌同時會增加4%無盡深淵中的怪物群大小"
+      ],
+      "statsEn": [
+        "Explicit Modifiers on your Waystones apply to Abyssal Depths in the Map area",
+        "Abyss Tablets also grant Abyssal Depths 25% increased chance for Monsters to have Abyssal Modifiers",
+        "Abyss Tablets also grant Abyssal Depths 25% increased chance for Monsters to have Lichborn Modifiers",
+        "Abyss Tablets also grant Abyssal Depths 4% increased Pack Size"
+      ]
+    },
+    "4357": {
+      "en": "Shadow of Undeath",
+      "zh": "不死之影",
+      "key": "AtlasAbyssNotable7",
+      "minLevel": 0,
+      "needs": "需要封閉北側深淵裂傷",
+      "needsEn": "Requires closing the Northern Abyssal Wounds",
+      "stats": [
+        "增加50%盜賊流亡者受到深淵影響的機率",
+        "增加50%你地圖內的精髓被深淵影響的機率"
+      ],
+      "statsEn": [
+        "50% increased chance of Rogue Exiles being influenced by Abysses",
+        "50% increased chance of Essences being influenced by Abysses"
+      ]
+    },
+    "4871": {
+      "en": "Breeding Program",
+      "zh": "育種計畫",
+      "key": "AtlasBreachNotable16",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%找到所選胎贈的機率"
+      ],
+      "statsEn": [
+        "100% increased chance to find selected Wombgifts"
+      ]
+    },
+    "5401": {
+      "en": "Forest Mastery",
+      "zh": "森林精通",
+      "key": "YellowBiomeMultichoice6",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個森林區域中的加成"
+      ],
+      "statsEn": [
+        "Select a bonus within Forest Areas"
+      ]
+    },
+    "6151": {
+      "en": "Atziri's Assets",
+      "zh": "阿茲里的資產",
+      "key": "AtlasIncursionNotable10",
+      "minLevel": 0,
+      "needs": "需要在神殿中擊敗阿茲里",
+      "needsEn": "Requires defeating Atziri in the Temple",
+      "stats": [
+        "阿茲里的寶庫會含有一個額外獎勵"
+      ],
+      "statsEn": [
+        "Atziri's Vault will contain an additional reward"
+      ]
+    },
+    "6847": {
+      "en": "From Below",
+      "zh": "來自地底",
+      "key": "AtlasAbyssNotable12",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "深淵含有額外1個坑洞"
+      ],
+      "statsEn": [
+        "Abysses contain 1 additional Pits"
+      ]
+    },
+    "7110": {
+      "en": "Reactive Hiveseeding",
+      "zh": "反應性巢種",
+      "key": "AtlasBreachNotable1",
+      "minLevel": 0,
+      "needs": "需要揭露裂痕據點",
+      "needsEn": "Requires revealing a Breach Stronghold",
+      "stats": [
+        "完成裂痕時有10%機率為周遭地圖添加一座巢穴"
+      ],
+      "statsEn": [
+        "Completing Breaches has a 10% chance to add a Hive to a nearby map"
+      ]
+    },
+    "8064": {
+      "en": "Dressed in Fineries",
+      "zh": "衣著華麗",
+      "key": "WhiteRogueExilesNotable",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加15%盜賊流亡者掉落的物品稀有度",
+        "盜賊流亡者的物品擁有最大插槽數量",
+        "增加20%盜賊流亡者裝備傳奇物品的機率"
+      ],
+      "statsEn": [
+        "15% increased Rarity of Items Dropped by Rogue Exiles",
+        "Items on Rogue Exiles have maximum Sockets",
+        "Rogue Exiles have 20% increased chance to have equipped Unique Items"
+      ]
+    },
+    "8652": {
+      "en": "Craftsman's Creed",
+      "zh": "匠人準則",
+      "key": "WhiteStrongboxMultichoice_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加20%鐵匠、護甲匠、和基礎保險箱中內含物品的品質，並啟用使掉落物品需求特定能力值的前綴"
+      ],
+      "statsEn": [
+        "20% increased Quantity of Items contained in Blacksmith's, Armourer's and Basic Strongboxes and enables Prefix Modifiers that cause dropped items to require particular Attributes"
+      ]
+    },
+    "9153": {
+      "en": "Treasured Caches",
+      "zh": "珍貴貯藏箱",
+      "key": "WhiteStrongboxSmall",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加300%保險箱機率",
+        "保險箱會被額外1個怪物群看守"
+      ],
+      "statsEn": [
+        "300% increased chance of Strongboxes",
+        "Strongboxes are guarded by 1 additional monster packs"
+      ]
+    },
+    "9447": {
+      "en": "Delwyn's Tracking",
+      "zh": "德爾溫的追蹤",
+      "key": "WhiteAzmeriSpiritSmall_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加300%阿茲莫里魂靈機率",
+        "增加10%魂靈掌控怪物掉落物品的稀有度"
+      ],
+      "statsEn": [
+        "300% increased chance of Azmeri Spirits",
+        "10% increased Rarity of Items dropped by Spirit-Influenced Monsters"
+      ]
+    },
+    "9471": {
+      "en": "Transcendent Progress",
+      "zh": "超凡進展",
+      "key": "AtlasIncursionNotable5_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "神廟房間現在可以升至階級4"
+      ],
+      "statsEn": [
+        "Temple Rooms may now be upgraded to Tier 4"
+      ]
+    },
+    "9735": {
+      "en": "Swamp Adept",
+      "zh": "沼澤嫻熟",
+      "key": "YellowBiomeNotable5_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%沼澤區域的召喚法陣機率",
+        "沼澤區域中的稀有怪物有15%機率會被一名隨機地圖頭目取代",
+        "每擁有一條怪物詞綴，即增加5%沼澤區域中傳奇怪物掉落的物品稀有度",
+        "增加12%沼澤區域中傳奇怪物掉落的物品稀有度"
+      ],
+      "statsEn": [
+        "100% increased chance of Summoning Circles in Swamp Areas",
+        "1 Rare Monster in Swamp Areas has 15% chance to be replaced by a random Map Boss",
+        "5% increased Rarity of Items Dropped by Unique Monsters in Swamp Areas per Monster Modifier",
+        "12% increased Rarity of Items Dropped by Unique Monsters in Swamp Areas"
+      ]
+    },
+    "10745": {
+      "en": "Edict's Aftermath",
+      "zh": "戒律的餘波",
+      "key": "WhiteEssencesSmall",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加300%精髓機率",
+        "精髓怪物有15%機率擁有一個額外精髓"
+      ],
+      "statsEn": [
+        "300% increased chance of Essences",
+        "Essence Monsters have 15% chance to have an additional Essence"
+      ]
+    },
+    "11083": {
+      "en": "You thought you were free?",
+      "zh": "你以為你自由了嗎？",
+      "key": "AtlasDeliriumNotable13",
+      "minLevel": 0,
+      "needs": "需要完成一場幻象異界",
+      "needsEn": "",
+      "stats": [
+        "譫妄迷霧達到100%譫妄程度時有25%機率轉化一個額外幻像異界"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "11295": {
+      "en": "The Quest Continues",
+      "zh": "任務繼續",
+      "key": "AtlasExpeditionNotable3_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "大型探險可以擁有至多3條詞綴",
+        "大型探險擁有+1區域等級"
+      ],
+      "statsEn": [
+        "Grand Expeditions may have up to 3 Modifiers",
+        "Grand Expeditions have +1 Area Level"
+      ]
+    },
+    "11918": {
+      "en": "Sown Seeds",
+      "zh": "播種",
+      "key": "AtlasExpeditionNotable10",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "符文怪物每擁有一條符文詞綴，即增加50%掉落探險日誌的機率"
+      ],
+      "statsEn": [
+        "Runic Monsters have 50% increased chance to drop Expedition Logbooks per Runic Modifier"
+      ]
+    },
+    "12090": {
+      "en": "Expanding Territory",
+      "zh": "領土擴張",
+      "key": "AtlasExpeditionNotable9_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "選擇額外維里西姆遺物或探險機率"
+      ],
+      "statsEn": [
+        "Select additional Verisium Remnant or Expedition chance"
+      ]
+    },
+    "13222": {
+      "en": "Riches of the Empire",
+      "zh": "帝國財富",
+      "key": "AtlasIncursionNotable16",
+      "minLevel": 0,
+      "needs": "需要在神殿中擊敗阿茲里",
+      "needsEn": "Requires defeating Atziri in the Temple",
+      "stats": [
+        "神廟中找到的神廟通貨有15%機率被複製"
+      ],
+      "statsEn": [
+        "Temple Currency found inside the Temple has 15% chance to be duplicated"
+      ]
+    },
+    "13897": {
+      "en": "Cataclysm's Wake",
+      "zh": "浩劫覺醒",
+      "key": "RedCorruptedNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "具有地圖頭目的地區在進入時有20%機率含有腐化",
+        "增加35%腐化聖域中的稀有怪物詞綴機率",
+        "增加65%已汙染區域中稀有怪物的怪物詞綴機率"
+      ],
+      "statsEn": [
+        "Areas with Powerful Map Bosses have 20% chance to contain Corruption when entered",
+        "Rare Monsters in Corrupted Nexuses have a 35% increased chance of Monster Modifiers",
+        "Rare Monsters in Corruption Areas have a 65% increased chance of Monster Modifiers"
+      ]
+    },
+    "14472": {
+      "en": "Fabled Showdown",
+      "zh": "傳說對決",
+      "key": "YellowShrinesMultichoice",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "為地圖頭目增加一個神殿加成"
+      ],
+      "statsEn": [
+        "Gain a Shrine bonus for Map Bosses"
+      ]
+    },
+    "14731": {
+      "en": "Power Relays",
+      "zh": "電力中繼器",
+      "key": "AtlasIncursionNotable4",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加10%神廟房間詞綴效果"
+      ],
+      "statsEn": [
+        "10% increased effect of Room Temple Modifiers"
+      ]
+    },
+    "14747": {
+      "en": "Forest Adept",
+      "zh": "森林嫻熟",
+      "key": "YellowBiomeNotable6",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%森林區域的盜賊流亡者機率",
+        "森林區域有10%機率成為盜賊流亡者獵場",
+        "森林區域中被附身的Beasts每一賦能，即擁有0.1%機率於死亡時釋放魂靈",
+        "增加30%森林區域中的稀有怪物"
+      ],
+      "statsEn": [
+        "100% increased chance of Rogue Exiles in Forest Areas",
+        "10% chance for Forest Areas to be a Rogue Exile Hunting Ground",
+        "Possessed Beasts in Forest Areas have 0.1% chance per empowerment to Release Spirits on death",
+        "30% increased Rare Monsters in Forest Areas"
+      ]
+    },
+    "15208": {
+      "en": "Patient Devotion",
+      "zh": "耐心奉獻",
+      "key": "AtlasRitualNotable8",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "減少50%在祭祀神壇推遲恩惠所需的貢禮",
+        "於祭祀神壇推遲的恩惠之物會加快50%再次出現的時間"
+      ],
+      "statsEn": [
+        "Deferring Favours at Ritual Altars costs 50% reduced Tribute",
+        "Favours Deferred at Ritual Altars reappear 50% sooner"
+      ]
+    },
+    "16035": {
+      "en": "Buried Ambition",
+      "zh": "深埋野心",
+      "key": "AtlasExpeditionNotable5",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "探險現在可能會含有維里西姆守望"
+      ],
+      "statsEn": [
+        "Expeditions may now contain Verisium Sentries"
+      ]
+    },
+    "16211": {
+      "en": "Offerings to the Queen",
+      "zh": "獻給女王的祭品",
+      "key": "AtlasIncursionNotable14",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "啟動瓦爾烽塔時會汙染一名區域內的稀有或傳奇怪物"
+      ],
+      "statsEn": [
+        "Activating Vaal Beacons Corrupts a Rare or Unique Monster in the Area"
+      ]
+    },
+    "16378": {
+      "en": "Famous Locals",
+      "zh": "當地名人",
+      "key": "RedRogueExilesNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "增加100%城市區域的盜賊流亡者機率",
+        "城市區域中的盜賊流亡者有15%機率成對出現",
+        "地圖每有一條固定詞綴，即增加6%盜賊流亡者掉落的物品稀有度",
+        "增加100%盜賊流亡者掉落卓越物品的機率"
+      ],
+      "statsEn": [
+        "City Areas have 100% increased chance of Rogue Exiles",
+        "15% chance for Rogue Exiles in City Areas to appear in Pairs",
+        "6% increased Rarity of Items Dropped by Rogue Exiles per Explicit Modifier on the Map",
+        "Rogue Exiles have 100% increased chance to drop Exceptional Items"
+      ]
+    },
+    "16758": {
+      "en": "The Journey Ahead",
+      "zh": "前途旅程",
+      "key": "YellowGenericMonsterMultichoice",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "選擇怪物群大小、效用、或稀有度"
+      ],
+      "statsEn": [
+        "Select between Pack Size, Effectiveness or Rarity"
+      ]
+    },
+    "16895": {
+      "en": "Water Adept",
+      "zh": "水域嫻熟",
+      "key": "YellowBiomeNotable2_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%水域區域中的神殿機率",
+        "水域區域中的魔法怪物群有25%機率擁有一條額外詞綴",
+        "增加20%水域區域中的魔法怪物",
+        "水域區域中的神殿會受到額外1群怪物膜拜"
+      ],
+      "statsEn": [
+        "100% increased chance of Shrines in Water Areas",
+        "Magic Monster Packs in Water Areas have a 25% chance to have an additional Modifier",
+        "20% increased Magic Monsters in Water Areas",
+        "Shrines in Water Areas are Worshipped by 1 additional Packs of Monsters"
+      ]
+    },
+    "16962": {
+      "en": "Study the Chains",
+      "zh": "枷鎖研習",
+      "key": "AtlasBreachNotable9",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加50%烈許的統領．弗倫掉落族裔輔助的機率"
+      ],
+      "statsEn": [
+        "Vruun, Marshal of Xesht has 50% increased chance to drop Lineage Supports"
+      ]
+    },
+    "17073": {
+      "en": "Intensifying Energies",
+      "zh": "激化能量",
+      "key": "RedEssencesNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "瓦爾城市含有額外1個精髓",
+        "腐化精髓時有37%機率使其額外汙染一次",
+        "地圖每有一個固定詞綴，精髓怪物即有10%滿溢機率 / 掉落擁有一個額外精髓",
+        "被附身的精髓怪物有0.5%機率會於死亡時釋放魂靈"
+      ],
+      "statsEn": [
+        "Vaal Cities contain 1 additional Essences",
+        "37% chance when Corrupting Essences to Corrupt them an additional time",
+        "Essence Monsters have 10% Surpassing chance to have an / additional Essence per Explicit Modifier on the Map",
+        "Possessed Essence Monsters have 0.5% chance per empowerment to Release Spirits on death"
+      ]
+    },
+    "17096": {
+      "en": "Mountain Adept",
+      "zh": "山地嫻熟",
+      "key": "YellowBiomeNotable4",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%山地區域的保險箱機率",
+        "增加20%山地區域中找到的物品數量",
+        "增加60%山地區域的神殿賦予的增益效果",
+        "山地區域中的保險箱會賦予一個隨機神殿增益"
+      ],
+      "statsEn": [
+        "100% increased chance of Strongboxes in Mountain Areas",
+        "20% increased Quantity of Items found in Chests in Mountain Areas",
+        "60% increased Effect of Buffs granted by Shrines in Mountain Areas",
+        "Strongboxes in Mountain Areas grant a random Shrine Buff"
+      ]
+    },
+    "17452": {
+      "en": "Royal Lenience",
+      "zh": "皇家氣度",
+      "key": "AtlasRitualNotable20",
+      "minLevel": 0,
+      "needs": "需要開始無名之儀",
+      "needsEn": "Requires starting the Rite of the Nameless",
+      "stats": [
+        "已奉獻給迷霧之王的貢禮可以用於推遲恩惠之物",
+        "使用已奉獻給迷霧之王的貢禮推遲恩惠之物時擁有500%更多已奉獻貢禮消耗"
+      ],
+      "statsEn": [
+        "Tribute already offered to the King may be used to Defer items",
+        "Deferring Favours using Tribute already offered to the King costs 500% more Offered Tribute"
+      ]
+    },
+    "18154": {
+      "en": "Military Reinforcements",
+      "zh": "軍事增援",
+      "key": "AtlasIncursionNotable13",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加50%瓦爾烽塔召喚額外怪物的機率"
+      ],
+      "statsEn": [
+        "50% increased chance Vaal Beacons summon additional Monsters"
+      ]
+    },
+    "20023": {
+      "en": "Gathered Masses",
+      "zh": "聚集群眾",
+      "key": "RedShrinesNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "法里登城市含有額外1個神殿",
+        "神殿有10%機率被一名盜賊流亡者膜拜",
+        "神殿會受到至少一個稀有怪物群膜拜"
+      ],
+      "statsEn": [
+        "Faridun Cities contain 1 additional Shrines",
+        "Shrines have 10% chance to be be Worshipped by a Rogue Exile",
+        "Shrines are Worshipped by at least one Rare Monster Pack"
+      ]
+    },
+    "20160": {
+      "en": "Patrolling Legions",
+      "zh": "巡邏軍團",
+      "key": "AtlasIncursionNotable18",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "每一個瓦爾烽塔都有20%機率為區域添加一名瓦爾傳奇怪物"
+      ],
+      "statsEn": [
+        "20% chance each Vaal Beacon adds a Vaal Unique Monster to the Area"
+      ]
+    },
+    "20223": {
+      "en": "Invigorated Sacrifices",
+      "zh": "重振活力的獻祭",
+      "key": "AtlasRitualNotable2",
+      "minLevel": 0,
+      "needs": "需要擊敗祭祀巔峰頭目",
+      "needsEn": "Requires defeating the Ritual Pinnacle Boss",
+      "stats": [
+        "調整祭祀的難度和獎勵"
+      ],
+      "statsEn": [
+        "Alter the difficulty and rewards of Rituals"
+      ]
+    },
+    "20254": {
+      "en": "Lord of the Runes",
+      "zh": "符文之主",
+      "key": "RedStoneCircleNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "艾茲麥城市含有一個召喚法陣 / 艾茲麥城市含有個重啟符文",
+        "增加100%城市區域中含有召喚法陣的機率",
+        "城市區域中的召喚法陣有5%機率會改為召喚一名隨機城塞頭目"
+      ],
+      "statsEn": [
+        "Ezomyte Cities contain a Summoning Circle / Ezomyte Cities contain Reactivation Runes",
+        "City Areas have 100% increased chance to contain Summoning Circles",
+        "Summoning Circles in City Areas have 5% chance to instead summon a random Citadel Boss"
+      ]
+    },
+    "20479": {
+      "en": "Loyal Gatekeepers",
+      "zh": "忠誠大門守衛",
+      "key": "AtlasIncursionNotable15",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "瓦爾烽塔傳奇怪物有50%機率擁有一條精髓詞綴"
+      ],
+      "statsEn": [
+        "50% chance Vaal Beacon Unique Monsters have an Essence Modifier"
+      ]
+    },
+    "20973": {
+      "en": "Bloodrite Vestments",
+      "zh": "血儀法衣",
+      "key": "AtlasIncursionNotable11",
+      "minLevel": 0,
+      "needs": "需要在神殿中擊敗阿茲里",
+      "needsEn": "Requires defeating Atziri in the Temple",
+      "stats": [
+        "阿茲里的寶庫會掉落一件獻祭法衣"
+      ],
+      "statsEn": [
+        "Atziri's Vault will drop a Sacrificial Regalia"
+      ]
+    },
+    "21252": {
+      "en": "Diverse Control",
+      "zh": "多樣控制",
+      "key": "AtlasBreachNotable11_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "創生之樹的每個母胎擁有2個額外天賦點"
+      ],
+      "statsEn": [
+        "The Genesis Tree has 2 extra passive points for each Womb"
+      ]
+    },
+    "21420": {
+      "en": "Recurring Nightmares",
+      "zh": "夢魘重現",
+      "key": "AtlasDeliriumNotable10",
+      "minLevel": 0,
+      "needs": "需要擊敗譫妄巔峰頭目",
+      "needsEn": "Requires defeating the Delirium Pinnacle Boss",
+      "stats": [
+        "調整宏偉之鏡於世界上散播譫妄迷霧的方式"
+      ],
+      "statsEn": [
+        "Adjust the way Delirium Fog spreads from Grand Mirrors throughout the world"
+      ]
+    },
+    "21512": {
+      "en": "Mutating Monsters",
+      "zh": "突變怪物",
+      "key": "WhiteUpgradedRaresGeneric2",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "增加10%地圖頭目掉落的換界石數量",
+        "+1稀有怪物的最大怪物詞綴 / 每一怪物詞綴會賦予增加至少100%掉落物品的稀有度",
+        "增加65%稀有怪物的怪物詞綴機率",
+        "增加10%找到的碑牌數量"
+      ],
+      "statsEn": [
+        "10% increased Quantity of Waystones dropped by Map Bosses",
+        "+1 to maximum Monster Modifiers on Rare Monsters / Each Monster Modifier grants at least 100% increased Rarity of Items Dropped",
+        "Rare Monsters have 65% increased chance of Monster Modifiers",
+        "10% increased Quantity of Tablets found"
+      ]
+    },
+    "23554": {
+      "en": "Divine Power",
+      "zh": "神性之力",
+      "key": "RedDivinityNotable",
+      "minLevel": 75,
+      "needs": "需要擊敗先行者要塞巔峰頭目",
+      "needsEn": "Requires defeating the Precursor Fortress Pinnacle Boss",
+      "stats": [
+        "你的碑牌可以被升級成稀有等級並+1最大詞綴數量",
+        "8%於開啟地圖時不消耗使用的碑牌",
+        "異常地圖頭目有15%機率會額外掉落一個在不同異常地圖中找到的族裔輔助"
+      ],
+      "statsEn": [
+        "Your Tablets may be upgraded to Rare and have +1 Maximum Modifier",
+        "8% chance to not consume Tablet uses when opening Maps",
+        "15% chance Anomaly Map Bosses drop an extra Lineage Support found in a different Anomaly Map"
+      ]
+    },
+    "23851": {
+      "en": "Eons of Contamination",
+      "zh": "億萬年的汙染",
+      "key": "WhiteGenericNotable1",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "現在可以找到輻照先行者碑牌",
+        "魔法怪物每擁有一條怪物詞綴，即增加5%掉落的物品稀有度",
+        "增加10%地圖頭目掉落的換界石數量",
+        "增加110%魔法怪物"
+      ],
+      "statsEn": [
+        "Irradiated Precursor Tablets may now be found",
+        "5% increased Rarity of Items Dropped by Magic Monsters per Monster Modifier",
+        "10% increased Quantity of Waystones dropped by Map Bosses",
+        "110% increased Magic Monsters"
+      ]
+    },
+    "24620": {
+      "en": "Sole Purpose",
+      "zh": "唯一使命",
+      "key": "AtlasBreachNotable13",
+      "minLevel": 0,
+      "needs": "需要擊敗裂痕巔峰頭目",
+      "needsEn": "Requires defeating the Breach Pinnacle Boss",
+      "stats": [
+        "專精於艾里絲在裂痕巢穴中所創造的技能"
+      ],
+      "statsEn": [
+        "Specialise in skills created by Ailith within Breach Hives"
+      ]
+    },
+    "24869": {
+      "en": "Provoke the Swarm",
+      "zh": "激惹巢群",
+      "key": "AtlasBreachNotable12",
+      "minLevel": 0,
+      "needs": "需要揭露裂痕據點",
+      "needsEn": "Requires revealing a Breach Stronghold",
+      "stats": [
+        "艾里絲獲得能召喚額外裂痕怪物的技能",
+        "增加25%艾里絲於裂痕巢穴所創造的技能數量"
+      ],
+      "statsEn": [
+        "Ailith gains skills which can summon additional Breach Monsters",
+        "25% increased number of skills created by Ailith within Breach Hives"
+      ]
+    },
+    "25005": {
+      "en": "Strange Aversions",
+      "zh": "詭譎嫌忌",
+      "key": "AtlasAbyssNotable15_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "深淵勢力現在會限定擁有特定寶箱種類： / -烏拉曼可能擁有通貨寶箱 / -柯戈可能擁有武器寶箱 / -阿姆那姆可能擁有護甲寶箱 / -任意勢力都會有基礎和飾品寶箱"
+      ],
+      "statsEn": [
+        "Abyssal Factions now only have different types of chests: / - Ulaman may have Currency Chests / - Kurgal may have Weapons Chests / - Amanamu may have Armour Chests / - Any Faction may have Basic and Jewellery Chests"
+      ]
+    },
+    "25235": {
+      "en": "I know your childhood fears...",
+      "zh": "我知道你童年的恐懼……",
+      "key": "AtlasDeliriumNotable16",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加25%怪物掉落的液態情感數量",
+        "找到的液態情感有20%機率為遠古液態情感"
+      ],
+      "statsEn": [
+        "25% increased Liquid Emotions dropped by Monsters",
+        "Liquid Emotions found have a 20% chance to be Ancient Liquid Emotions"
+      ]
+    },
+    "25339": {
+      "en": "Endless War",
+      "zh": "無盡戰爭",
+      "key": "AtlasAbyssNotable18",
+      "minLevel": 0,
+      "needs": "需要封閉南側深淵裂傷",
+      "needsEn": "Requires closing the Southern Abyssal Wounds",
+      "stats": [
+        "完成被深淵佔據的地圖時有50%機率使鄰近的一張地圖也被深淵佔據"
+      ],
+      "statsEn": [
+        "50% chance on completing Overrun Abysses for an adjacent map to be Overrun by the Abyssal"
+      ]
+    },
+    "25524": {
+      "en": "Vile Treasures",
+      "zh": "卑劣珍寶",
+      "key": "AtlasAbyssNotable9",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加50%找到深淵物品的機率"
+      ],
+      "statsEn": [
+        "50% increased chance to find Abyssal Items"
+      ]
+    },
+    "25571": {
+      "en": "You can't scare me anymore!",
+      "zh": "你再也嚇不到我了！",
+      "key": "AtlasDeliriumNotable17",
+      "minLevel": 0,
+      "needs": "需要啟動一面宏偉之鏡",
+      "needsEn": "",
+      "stats": [
+        "於譫妄迷霧中擊殺的傳奇怪物有機率掉落增幅情感： / 人形怪物有5%機率掉落增幅液態憂鬱 / 野獸怪物有5%機率掉落增幅液態蔑視 / 創造物怪物有5%機率掉落增幅液態怨恨"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "25768": {
+      "en": "Uncommon Alliances",
+      "zh": "非凡聯盟",
+      "key": "YellowRogueExilesNotable",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "盜賊流亡者有5%機率掉落一個額外碑牌",
+        "盜賊流亡者有5%機率逃亡至鄰近地圖並升級其裝備",
+        "盜賊流亡者有10%機率成對出現"
+      ],
+      "statsEn": [
+        "5% chance for Rogue Exiles to drop an additional Tablet",
+        "Rogue Exiles have 5% chance to Flee to an adjacent Map and upgrade their Equipment",
+        "10% chance for Rogue Exiles to appear in Pairs"
+      ]
+    },
+    "26077": {
+      "en": "Serle's Legacy",
+      "zh": "瑟雷的遺產",
+      "key": "WhiteStoneCircleSmall",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加300%召喚法陣機率",
+        "完成召喚法陣時有10%機率將相鄰地圖的頭目升級成強化地圖頭目"
+      ],
+      "statsEn": [
+        "300% increased chance of Summoning Circles",
+        "10% chance to upgrade the boss of a nearby Map into a Powerful Map Boss when completing Summoning Circles"
+      ]
+    },
+    "26306": {
+      "en": "Dark Bloodlines",
+      "zh": "暗血血統",
+      "key": "AtlasAbyssNotable6",
+      "minLevel": 0,
+      "needs": "需要封閉北側深淵裂傷",
+      "needsEn": "Requires closing the Northern Abyssal Wounds",
+      "stats": [
+        "深淵坑洞有25%機率使所有生成的怪物至少為魔法",
+        "深淵裂縫有25%機率使所有生成的怪物至少為魔法"
+      ],
+      "statsEn": [
+        "Abyss Pits have 25% chance to spawn all Monsters as at least Magic",
+        "Abyss Cracks have 25% chance to spawn all Monsters as at least Magic"
+      ]
+    },
+    "26375": {
+      "en": "Bring Forth the Unseen",
+      "zh": "喚出隱匿之物",
+      "key": "AtlasRitualNotable11",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "祭祀神壇有15%機率被建立於召喚法陣之上，於啟動時召喚額外頭目"
+      ],
+      "statsEn": [
+        "Ritual Altars have 15% chance to be built on Summoning Circles, summoning an additional Boss when activated"
+      ]
+    },
+    "26531": {
+      "en": "Sacred Sap",
+      "zh": "聖潔樹液",
+      "key": "RedAzmeriSpiritMultichoice_",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個聖潔或強化阿茲莫里魂靈加成"
+      ],
+      "statsEn": [
+        "Select a Sacred or Empowered Azmeri Spirits Bonus"
+      ]
+    },
+    "26988": {
+      "en": "Crystalline Patterns",
+      "zh": "晶化模塊",
+      "key": "YellowEssencesMultichoice",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "增加150%找到特定精髓類型的機率"
+      ],
+      "statsEn": [
+        "150% increased chance to find certain Essence types"
+      ]
+    },
+    "27588": {
+      "en": "Between Two Worlds",
+      "zh": "介於兩界",
+      "key": "AtlasRitualNotable7",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "祭祀神壇會生成一個荒林妖精"
+      ],
+      "statsEn": [
+        "Ritual Altars spawn a Wildwood Wisp"
+      ]
+    },
+    "28472": {
+      "en": "Civil Contentment",
+      "zh": "民生安樂",
+      "key": "RedCityNotable2",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "城市區域有20%機率被另外一個勢力入侵",
+        "被入侵的城市有20%機率含有一名與地圖頭目戰鬥的入侵城塞頭目",
+        "增加30%城市區域中人形怪物掉落卓越物品的機率",
+        "增加20%城市區域中的稀有怪物擁有怪物詞綴的機率"
+      ],
+      "statsEn": [
+        "City Areas have a 20% chance to be Invaded by another faction",
+        "Invaded Cities have a 20% chance to include an invading Citadel Boss fighting the Map Boss",
+        "Humanoids have 30% increased chance to drop Exceptional Items in City Areas",
+        "Rare Monsters in City Areas have a 20% increased chance of Monster Modifiers"
+      ]
+    },
+    "28712": {
+      "en": "Stir the Swarm",
+      "zh": "攪動蟲群",
+      "key": "AtlasAbyssNotable1",
+      "minLevel": 0,
+      "needs": "需要封閉南側深淵裂傷",
+      "needsEn": "Requires closing the Southern Abyssal Wounds",
+      "stats": [
+        "在完成你地圖內的深淵時有5%機率使你周遭的地圖被深淵佔領"
+      ],
+      "statsEn": [
+        "5% chance on completing Abysses in your Maps for a nearby map to be Overrun by the Abyssal"
+      ]
+    },
+    "29194": {
+      "en": "Patriarch's Power",
+      "zh": "聖祖之力",
+      "key": "RedPatriarchNotable__",
+      "minLevel": 75,
+      "needs": "需要完成聖祖殿",
+      "needsEn": "Requires completing the Patriarch Halls",
+      "stats": [
+        "每有一個影響地圖區域的碑牌，即增加3%你換界石的固定詞綴效果",
+        "地圖每有一條固定詞綴，即增加2%怪物掉落的物品稀有度",
+        "增加18%傳奇怪物掉落物品的稀有度",
+        "增加20%你地圖內的傳奇怪物掉落卓越物品的機率"
+      ],
+      "statsEn": [
+        "3% increased effect of Explicit Modifiers on your Waystones for each Tablet affecting Map area",
+        "2% increased Rarity of Items Dropped by Monsters per Explicit Modifier on the Map",
+        "18% increased Rarity of Items Dropped by Unique Monsters",
+        "Unique Monsters have 20% increased chance to drop Exceptional Items in your Maps"
+      ]
+    },
+    "29245": {
+      "en": "Growing Wealth",
+      "zh": "增長財富",
+      "key": "AtlasBreachNotable2",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "創生之樹的通貨母胎擁有5點額外天賦點"
+      ],
+      "statsEn": [
+        "The Genesis Tree has 5 extra passive points for the Currency Womb"
+      ]
+    },
+    "30270": {
+      "en": "History of the Faridun",
+      "zh": "法里登的歷史",
+      "key": "RedFaridunCityMultichoice",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "法里登城市同時被視為另一個生物群系"
+      ],
+      "statsEn": [
+        "Faridun Cities are also considered to be another Biome"
+      ]
+    },
+    "32210": {
+      "en": "Secrets of the Ancients",
+      "zh": "先行者的秘密",
+      "key": "AtlasIncursionNotable6_",
+      "minLevel": 0,
+      "needs": "需要在神殿中擊敗建築師",
+      "needsEn": "Requires defeating the Architect in the Temple",
+      "stats": [
+        "新增改造研究所限制房間，可為神廟添加生物群系加成",
+        "在擊敗建師時，每一間改造研究所都會允許你能額外放置一間額外的限制房間"
+      ],
+      "statsEn": [
+        "Adds Terraforming Research Restricted Rooms which add Biome Bonuses to the Temple",
+        "Each Terraforming Research Room from defeating the Architect allows placement of an additional Restricted Room"
+      ]
+    },
+    "32649": {
+      "en": "Overlord's Domain",
+      "zh": "領主界域",
+      "key": "YellowPowerfulBossesLeagueMultichoice2",
+      "minLevel": 70,
+      "needs": "需要完成西側謎團密室",
+      "needsEn": "Requires completing the Western Enigma Chamber",
+      "stats": [
+        "為擁有強化地圖頭目的區域增加額外內容"
+      ],
+      "statsEn": [
+        "Add additional content to areas with Powerful Map Bosses"
+      ]
+    },
+    "33009": {
+      "en": "Precursor Influence",
+      "zh": "先行者勢力",
+      "key": "RedAncientModifiers_",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "在完成遠古詞綴地圖時，有50%機率為相鄰的一張地圖添加一條遠古詞綴"
+      ],
+      "statsEn": [
+        "50% chance to add an Ancient Modifier to a nearby Map when completing Ancient Modifier Maps"
+      ]
+    },
+    "33248": {
+      "en": "Feeling Lucky?",
+      "zh": "好手氣",
+      "key": "AtlasExpeditionNotable4",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "法羅現在販售液態維里西姆以換取維里西姆"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "33554": {
+      "en": "Ancient Enmities",
+      "zh": "遠古宿怨",
+      "key": "AtlasRitualNotable10_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加25%在祭祀神壇獻祭被魂靈掌控或附身的怪物所獲得的貢禮",
+        "阿茲莫里魂靈會傾向於祭祀神壇中實體化"
+      ],
+      "statsEn": [
+        "25% increased Tribute from Spirit-Influenced or Possessed Monsters Sacrificed at Ritual Altars",
+        "Azmeri Spirits prefer to materialise within Ritual Circles"
+      ]
+    },
+    "33910": {
+      "en": "Spires of the Precursors",
+      "zh": "先行者尖塔",
+      "key": "RedTowerNotable_",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "增加33%先行者高塔的揭露範圍",
+        "完成先行者烽塔時會為周遭3張不同的地圖添加3條遠古詞綴"
+      ],
+      "statsEn": [
+        "33% increased Precursor Tower reveal radius",
+        "Completing Precursor Towers adds 3 Ancient Modifiers to 3 different nearby Maps"
+      ]
+    },
+    "35272": {
+      "en": "Gift of the Cleansed",
+      "zh": "淨化的恩賜",
+      "key": "RedCleansedMultichoice",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "在已淨化區域中為特定內容類型選擇一項加成"
+      ],
+      "statsEn": [
+        "Select a bonus for a certain content type in Cleansed Areas"
+      ]
+    },
+    "35292": {
+      "en": "Crystalline Overgrowth",
+      "zh": "晶化生長",
+      "key": "YellowEssencesNotable",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "精髓怪物有25%機率擁有兩倍怪物群大小",
+        "增加30%找到完美精髓的機率",
+        "精髓怪物有2%機率掉落一個隨機完美精髓",
+        "精髓怪物的召喚物會被強化"
+      ],
+      "statsEn": [
+        "25% chance for Essence Monsters to have double Pack Size",
+        "30% increased chance to find Perfect Essences",
+        "2% chance for minions of Essence Monsters to drop a random Greater Essence",
+        "Minions of Essence Monsters are Empowered"
+      ]
+    },
+    "35469": {
+      "en": "Lord of the Pit",
+      "zh": "坑洞之主",
+      "key": "AtlasAbyssNotable14__",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "操縱區域中的深淵坑洞"
+      ],
+      "statsEn": [
+        "Manipulate Abyss Pits throughout Areas"
+      ]
+    },
+    "35678": {
+      "en": "Divined Blessing",
+      "zh": "神聖祝福",
+      "key": "WhiteShrinesMultichoice_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%遭遇特定神殿的機率 / 所選的神殿會為所有神殿膜拜者提供其加成"
+      ],
+      "statsEn": [
+        "100% increased chance to encounter certain Shrines / The selected Shrine will also provide a bonus to all Shrine Worshippers"
+      ]
+    },
+    "35968": {
+      "en": "Are you sure you want to do that?",
+      "zh": "你確定要那樣做嗎？",
+      "key": "AtlasDeliriumNotable15",
+      "minLevel": 0,
+      "needs": "需要啟動一面宏偉之鏡",
+      "needsEn": "",
+      "stats": [
+        "擁有宏偉之鏡的地圖同時會擁有譫妄鏡面",
+        "幻像異界波次之間的碎片有20%機率允許多次選擇"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "36527": {
+      "en": "Overlord's Influence",
+      "zh": "領主影響",
+      "key": "YellowPowerfulBossesLeagueMultichoice1",
+      "minLevel": 70,
+      "needs": "需要完成東側謎團密室",
+      "needsEn": "Requires completing the Eastern Enigma Chamber",
+      "stats": [
+        "為擁有強化地圖頭目的區域增加額外內容"
+      ],
+      "statsEn": [
+        "Add additional content to areas with Powerful Map Bosses"
+      ]
+    },
+    "36793": {
+      "en": "Essence Transference",
+      "zh": "精髓移轉",
+      "key": "AtlasBreachNotable3",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "相鄰裂痕或位於有巢穴的區域中的精髓有20%機率會賦予一個裂痕精髓"
+      ],
+      "statsEn": [
+        "Essences near Breaches or in areas with Hives have 20% chance to gain an Essence of the Breach"
+      ]
+    },
+    "38378": {
+      "en": "Spirit-Touched Spoils",
+      "zh": "靈觸戰利品",
+      "key": "RedAzmeriSpiritNotable__",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "被附身的怪物增加50%掉落魔偶和儀式通道的機率",
+        "被附身的怪物有0.1%機率會於死亡時釋放魂靈",
+        "+50%阿茲莫里魂靈的最小強化量"
+      ],
+      "statsEn": [
+        "Possessed Monsters have 50% increased chance to drop Idols and Rites of Passage",
+        "Possessed Monsters have 0.1% chance per empowerment to Release Spirits on death",
+        "+50% to minimum empowerment of Azmeri Spirits"
+      ]
+    },
+    "39067": {
+      "en": "Civil Turmoil",
+      "zh": "民間動亂",
+      "key": "RedCityNotable1",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "增加75%城市區域的稀有怪物群擁有一名額外稀有怪物的機率",
+        "增加6%城市區域中的怪物群大小",
+        "城市區域有15%機率被遺棄並被不死怪物佔據"
+      ],
+      "statsEn": [
+        "Rare Monster Packs in City Areas have a 75% increased chance to have an Additional Rare Monster",
+        "6% increased Pack Size in City Areas",
+        "City Areas have 15% chance to be Abandoned and occupied by the Undead"
+      ]
+    },
+    "39487": {
+      "en": "Unseen Rivers",
+      "zh": "未見河流",
+      "key": "WhiteAzmeriSpiritMultichoice",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%遭遇特定阿茲莫里魂靈的機率 / 不會影響遭遇聖潔魂靈的機率",
+        "增加15%由被所選魂靈類型所附身怪物掉落的物品稀有度"
+      ],
+      "statsEn": [
+        "100% increased chance to encounter certain Azmeri Spirits / Does not impact chance to encounter Sacred Spirits",
+        "15% increased Rarity of Items dropped by Monsters Possessed by the selected Spirit Type"
+      ]
+    },
+    "39508": {
+      "en": "There's nowhere to hide...",
+      "zh": "無處可藏……",
+      "key": "AtlasDeliriumNotable14",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "譫妄迷霧總是擴散至幻像異界周圍的所有地圖"
+      ],
+      "statsEn": [
+        "Delirium Fog always spreads to all maps surrounding Simulacrums"
+      ]
+    },
+    "39561": {
+      "en": "Traveller's Woe",
+      "zh": "旅者之禮",
+      "key": "AtlasRitualNotable6",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%遭遇特定祭祀類型的機率"
+      ],
+      "statsEn": [
+        "100% increased chance to find certain Ritual types"
+      ]
+    },
+    "39795": {
+      "en": "Mountain Mastery",
+      "zh": "山地精通",
+      "key": "YellowBiomeMultichoice4",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個山地區域中的加成"
+      ],
+      "statsEn": [
+        "Select a bonus within Mountain Areas"
+      ]
+    },
+    "40290": {
+      "en": "Symbiotic Strongboxes",
+      "zh": "共生保險箱",
+      "key": "YellowStrongboxNotable",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "阿茲莫里魂靈可能會尋找並附身保險箱",
+        "保險箱擁有15%機率可以被開啟兩次",
+        "保險箱可能會骰出現有前綴的進階版本",
+        "保險箱無法為基礎保險箱"
+      ],
+      "statsEn": [
+        "Azmeri Spirits may seek out and Possess Strongboxes",
+        "Strongboxes have 15% chance to be openable twice",
+        "Strongboxes may roll Greater versions of existing Suffix Modifiers",
+        "Strongboxes cannot be Basic Strongboxes"
+      ]
+    },
+    "40651": {
+      "en": "Protected Treasures",
+      "zh": "受保護的寶藏",
+      "key": "AtlasIncursionNotable7",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "限制房間有50%機率含有一個額外寶箱或掉落額外物品"
+      ],
+      "statsEn": [
+        "Restricted Rooms have 50% chance to contain additional chests or drop additional items"
+      ]
+    },
+    "41045": {
+      "en": "Reborn in Shadow",
+      "zh": "生於影中",
+      "key": "AtlasRitualNotable5_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加40%祭祀神壇中被復活的怪物為魔法的機率",
+        "增加40%祭祀神壇中被復活的怪物為稀有的機率"
+      ],
+      "statsEn": [
+        "Revived Monsters from Ritual Altars have 40% increased chance to be Magic",
+        "Revived Monsters from Ritual Altars have 40% increased chance to be Rare"
+      ]
+    },
+    "41094": {
+      "en": "Curious Spirits",
+      "zh": "好奇魂靈",
+      "key": "YellowShrinesNotable_",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "神殿有10%機率顯化一個阿茲莫里魂靈，且其效果會於魂靈附身一名怪物時重新施加",
+        "神殿會受到額外1群怪物膜拜",
+        "神殿有25%機率擁有一個額外效果"
+      ],
+      "statsEn": [
+        "Shrines have a 10% chance to manifest an Azmeri Spirit, the Shrine Buff is reapplied when it Possesses a monster",
+        "Shrines are Worshipped by 1 additional Packs of Monsters",
+        "25% chance for Shrines to have an additional Effect"
+      ]
+    },
+    "41113": {
+      "en": "Get out of my head!",
+      "zh": "從我的頭裡滾出去！",
+      "key": "AtlasDeliriumNotable6",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "譫妄迷霧中的魔法怪物有25%機率擁有一條額外譫妄詞綴"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "41292": {
+      "en": "Face the Past",
+      "zh": "直面過往",
+      "key": "AtlasExpeditionNotable11",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "探險中可以找到殞落騎士之墓"
+      ],
+      "statsEn": [
+        "The Tomb of the Fallen Knight can be found in Expeditions"
+      ]
+    },
+    "41515": {
+      "en": "Rotting Bones",
+      "zh": "腐敗枯骨",
+      "key": "AtlasAbyssNotable16",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加25%找到遠古褻瀆通貨的機率"
+      ],
+      "statsEn": [
+        "25% increased chance to find Ancient Desecrated Currency"
+      ]
+    },
+    "41958": {
+      "en": "I see your true nature now!",
+      "zh": "我現在看清你的本性了！",
+      "key": "AtlasDeliriumNotable12",
+      "minLevel": 0,
+      "needs": "需要啟動一面宏偉之鏡",
+      "needsEn": "",
+      "stats": [
+        "譫妄迷霧現在可以顯化會為地圖頭目新增一名額外頭目、或是保證出現宏偉之鏡的碎片"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "42673": {
+      "en": "Double or Nothing",
+      "zh": "孤注一擲",
+      "key": "AtlasExpeditionNotable2_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "調整探險和大型探險內的維里西姆遺物為往後的遺物添加符文詞綴的方式"
+      ],
+      "statsEn": [
+        "Adjust how Verisium Remnants within Expeditions and Grand Expeditions add Runic Modifiers to future Remnants"
+      ]
+    },
+    "43159": {
+      "en": "Scattered Relics",
+      "zh": "散落的聖物",
+      "key": "WhiteShrinesSmall",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加300%神殿機率",
+        "增加15%由神殿膜拜者所掉落的物品稀有度"
+      ],
+      "statsEn": [
+        "300% increased chance of Shrines",
+        "15% increased Rarity of Items Dropped by Shrine Worshippers"
+      ]
+    },
+    "43434": {
+      "en": "Unholy Influence",
+      "zh": "邪穢影響",
+      "key": "AtlasAbyssNotable5",
+      "minLevel": 0,
+      "needs": "需要封閉北側深淵裂傷",
+      "needsEn": "Requires closing the Northern Abyssal Wounds",
+      "stats": [
+        "增加100%深淵怪物擁有深淵詞綴的機率",
+        "增加100%深淵怪物擁有巫妖詞綴的機率"
+      ],
+      "statsEn": [
+        "100% increased chance for Abyssal monsters to have Abyssal Modifiers",
+        "100% increased chance for Abyssal monsters to have Lichborn Modifiers"
+      ]
+    },
+    "43672": {
+      "en": "Is this about me... or you?",
+      "zh": "這是關於我……還是你？",
+      "key": "AtlasDeliriumNotable11_",
+      "minLevel": 0,
+      "needs": "需要完成一場幻象異界",
+      "needsEn": "",
+      "stats": [
+        "地圖區域等級75級以上中的譫妄怪物可以掉落幻像斷片",
+        "找到的妄想症珠寶有10%機率配置3個核心天賦"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "43912": {
+      "en": "Blessing of the Source",
+      "zh": "根源祝福",
+      "key": "AtlasAbyssNotable11",
+      "minLevel": 0,
+      "needs": "需要封閉北側深淵裂傷",
+      "needsEn": "Requires closing the Northern Abyssal Wounds",
+      "stats": [
+        "找到的水井之心珠寶有5%機率擁有一條額外的褻瀆詞綴"
+      ],
+      "statsEn": [
+        "Heart of the Well Jewels found have a 5% chance to have an additional Desecrated Modifier"
+      ]
+    },
+    "45387": {
+      "en": "Corrupted Lattices",
+      "zh": "敗滅晶格",
+      "key": "RedEssencesMultichoice",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個汙染精髓怪物時的加成"
+      ],
+      "statsEn": [
+        "Select a bonus when Corrupting Essence Monsters"
+      ]
+    },
+    "45795": {
+      "en": "On the Wind",
+      "zh": "隨風而行",
+      "key": "YellowAzmeriSpiritMultichoice",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "調整阿茲莫里魂靈的行為模式"
+      ],
+      "statsEn": [
+        "Adjust how Azmeri Spirits behave"
+      ]
+    },
+    "45829": {
+      "en": "History of the Precursors",
+      "zh": "先行者的歷史",
+      "key": "RedCityMultichoice",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "為你的城市區域選擇一個先行者能量加成"
+      ],
+      "statsEn": [
+        "Select a bonus from Precursor energy for City Areas"
+      ]
+    },
+    "46056": {
+      "en": "Sprawling Rupture",
+      "zh": "蔓延裂縫",
+      "key": "AtlasAbyssNotable4_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加25%深淵生成的怪物數量"
+      ],
+      "statsEn": [
+        "Abysses spawn 25% increased Monsters"
+      ]
+    },
+    "46509": {
+      "en": "Eons of Escalation",
+      "zh": "億萬年的惡化",
+      "key": "WhiteGenericNotable2",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "複製每個區域中的1名稀有怪物",
+        "增加10%地圖頭目掉落的換界石數量",
+        "碑牌同時會增加10%其賦予機制中怪物 / 掉落的物品稀有度",
+        "增加75%稀有怪物"
+      ],
+      "statsEn": [
+        "1 Rare Monsters per Area are Duplicated",
+        "10% increased Quantity of Waystones dropped by Map Bosses",
+        "Tablets also provide 10% increased Rarity of Items Dropped by / Monsters from their mechanic",
+        "75% increased Rare Monsters"
+      ]
+    },
+    "47144": {
+      "en": "I'm not alone anymore!",
+      "zh": "我不再孤身一人！",
+      "key": "AtlasDeliriumNotable9",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "在譫妄迷霧中的阿茲莫里魂靈每10秒顯現一面破裂之鏡"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "47296": {
+      "en": "Light of the Draíocht",
+      "zh": "魔幻之光",
+      "key": "WhiteAzmeriSpiritNotable",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "阿茲莫里魂靈可以附身地圖頭目",
+        "阿茲莫里魂靈可以為聖潔魂靈",
+        "增加20%被附身怪物掉落物品的稀有度"
+      ],
+      "statsEn": [
+        "Azmeri Spirits may Possess Map Bosses",
+        "Azmeri Spirits may be Sacred Spirits",
+        "20% increased Rarity of Items dropped by Possessed Monsters"
+      ]
+    },
+    "47355": {
+      "en": "Energised Runes",
+      "zh": "充能符文",
+      "key": "WhiteStoneCircleNotable",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "召喚法陣頭目有25%機率擁有一條額外的怪物詞綴",
+        "召喚法陣有10%機率召喚一個額外頭目"
+      ],
+      "statsEn": [
+        "Summoning Circle Bosses have a 25% chance to have an additional Monster Modifier",
+        "Summoning Circles have 10% chance to summon an additional boss"
+      ]
+    },
+    "47897": {
+      "en": "Viridi's Sacrifice",
+      "zh": "維里迪的犧牲",
+      "key": "YellowAzmeriSpiritNotable",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "增加50%阿茲莫里魂靈的最大強化量",
+        "增加50%阿茲莫里魂靈的影響範圍",
+        "增加25%擊敗魂靈掌控怪物時阿茲莫里魂靈的強化量",
+        "增加50%擊敗魂靈掌控的魔法怪物時阿茲莫里魂靈的強化量"
+      ],
+      "statsEn": [
+        "50% increased maximum empowerment of Azmeri Spirits",
+        "Azmeri Spirits have 50% increased Influence Area",
+        "25% increased Azmeri Spirit empowerment when defeating Spirit-Influenced Monsters",
+        "50% increased Azmeri Spirit empowerment when defeating Spirit-Influenced Magic Monsters"
+      ]
+    },
+    "48183": {
+      "en": "Frantic Invasion",
+      "zh": "瘋狂入侵",
+      "key": "AtlasBreachNotable8",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%不穩定裂痕包含烈許的統領．弗倫的機率"
+      ],
+      "statsEn": [
+        "Unstable Breaches have 100% increased chance to contain Vruun, Marshal of Xesht"
+      ]
+    },
+    "48255": {
+      "en": "Ghastly Relics",
+      "zh": "慘白遺物",
+      "key": "AtlasAbyssNotable10",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "深淵坑洞中的大型深淵寶箱會改為一個深淵保險箱"
+      ],
+      "statsEn": [
+        "Large Abyssal Chests from Abyss Pits are instead an Abyssal Strongbox"
+      ]
+    },
+    "48293": {
+      "en": "Royal Prerogative",
+      "zh": "皇家特權",
+      "key": "AtlasIncursionNotable8",
+      "minLevel": 0,
+      "needs": "需要在神殿中擊敗建築師",
+      "needsEn": "Requires defeating the Architect in the Temple",
+      "stats": [
+        "限制房間有15%機率避免不穩定"
+      ],
+      "statsEn": [
+        "Restricted Rooms have 15% chance to avoid Destabilisation"
+      ]
+    },
+    "49430": {
+      "en": "Swamp Mastery",
+      "zh": "沼澤精通",
+      "key": "YellowBiomeMultichoice5",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個沼澤區域中的加成"
+      ],
+      "statsEn": [
+        "Select a bonus within Swamp Areas"
+      ]
+    },
+    "50623": {
+      "en": "Stolen Authority",
+      "zh": "竊取的權威",
+      "key": "AtlasIncursionNotable2",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加35%找到的聖徽"
+      ],
+      "statsEn": [
+        "35% increased Medallions found"
+      ]
+    },
+    "50672": {
+      "en": "Adversary's Hoard",
+      "zh": "宿敵的寶藏",
+      "key": "RedStrongboxNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "+1稀有保險箱上的最大怪物後綴和總詞綴數量",
+        "保險箱有20%機率為嚴密保險箱",
+        "保險箱增加25%被稀有怪物群看守的機率",
+        "保險箱每有一條詞綴，即增加2%物品數量"
+      ],
+      "statsEn": [
+        "+1 to maximum Suffixes and total Modifiers on Rare Strongboxes",
+        "20% chance for Strongboxes to be Secured Strongboxes",
+        "Strongboxes have 25% increased chance to be guarded by Rare Monster Packs",
+        "Strongboxes have 2% increased Item Quantity per Modifier"
+      ]
+    },
+    "50796": {
+      "en": "Royal Tithe",
+      "zh": "皇家什一稅",
+      "key": "AtlasRitualNotable12",
+      "minLevel": 0,
+      "needs": "需要開始無名之儀",
+      "needsEn": "Requires starting the Rite of the Nameless",
+      "stats": [
+        "增加15%提供貢禮時覲見國王的進度"
+      ],
+      "statsEn": [
+        "15% increased progress towards an Audience With The King when offering Tribute"
+      ]
+    },
+    "50899": {
+      "en": "Magnanimous Offerings",
+      "zh": "慷慨奉獻",
+      "key": "AtlasRitualNotable16_",
+      "minLevel": 0,
+      "needs": "需要擊敗祭祀巔峰頭目",
+      "needsEn": "Requires defeating the Ritual Pinnacle Boss",
+      "stats": [
+        "於祭祀神壇重骰恩惠之物有20%機率可免費重骰"
+      ],
+      "statsEn": [
+        "Rerolling Favours at Ritual Altars has 20% chance to be a Free Reroll"
+      ]
+    },
+    "51877": {
+      "en": "Calculated Investment",
+      "zh": "精算投資",
+      "key": "AtlasExpeditionNotable6",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "為符文詞綴選擇一個額外加成"
+      ],
+      "statsEn": [
+        "Select an additional bonus for Runic Modifiers"
+      ]
+    },
+    "52081": {
+      "en": "Healing the Land",
+      "zh": "療癒大地",
+      "key": "RedCleansedNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "已淨化的怪物有機率掉落破裂石",
+        "已淨化區域中含有額外8群已淨化怪物"
+      ],
+      "statsEn": [
+        "Cleansed Monsters have a chance to drop Fracturing Orbs",
+        "Cleansed Areas contain 8 additional packs of Cleansed Monsters"
+      ]
+    },
+    "52474": {
+      "en": "Evolving Throngs",
+      "zh": "人群演變",
+      "key": "YellowMagicMultichoice_",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "選擇一個魔法怪群加成"
+      ],
+      "statsEn": [
+        "Select a bonus for Magic Packs"
+      ]
+    },
+    "52868": {
+      "en": "Flesh Flower",
+      "zh": "血肉之花",
+      "key": "AtlasBreachNotable10",
+      "minLevel": 0,
+      "needs": "需要擊敗弗倫",
+      "needsEn": "Requires defeating Vruun",
+      "stats": [
+        "擊殺弗倫將允許你將他的頭顱送回創生之樹以解鎖攫掌蘭花"
+      ],
+      "statsEn": [
+        "Killing Vruun will allow you to return his Head to The Genesis Tree / to unlock the Grasping Orchid"
+      ]
+    },
+    "52933": {
+      "en": "Steady Development",
+      "zh": "穩定開發",
+      "key": "AtlasExpeditionNotable7_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "為探險添加一個炸藥或是維里西姆遺物"
+      ],
+      "statsEn": [
+        "Add an Explosive or Verisium Remnant to Expeditions"
+      ]
+    },
+    "53033": {
+      "en": "Multi-Dimensional Lattice",
+      "zh": "多維格點",
+      "key": "WhiteEssencesNotable",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加50%精髓怪物群含有額外稀有怪物的機率",
+        "增加40%稀有精髓怪物的怪物詞綴機率",
+        "崇高石可以用於為精髓怪物增加額外精髓，最多1個"
+      ],
+      "statsEn": [
+        "Essence Monster Packs have a 50% increased chance to have an Additional Rare Monster",
+        "Rare Essence Monsters have a 40% increased chance of Monster Modifiers",
+        "Exalted Orbs may be used to add Essences to Essence Monsters, up to 1 additional Essences"
+      ]
+    },
+    "53248": {
+      "en": "Exquisite Design",
+      "zh": "精緻設計",
+      "key": "AtlasBreachNotable4",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "創生之樹的項鍊母胎擁有5點額外天賦點"
+      ],
+      "statsEn": [
+        "The Genesis Tree has 5 extra passive points for the Amulet Womb"
+      ]
+    },
+    "53343": {
+      "en": "Irregular Stones",
+      "zh": "不規則石塊",
+      "key": "YellowStoneCircleNotable",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "召喚法陣有10%機率被精髓包覆，為頭目增加數個精髓",
+        "總督碑牌同時會增加20%召喚法陣頭目的效用",
+        "非城市區域中的召喚法陣頭目有5%機率改為 / 召喚一名隨機致命地圖頭目"
+      ],
+      "statsEn": [
+        "Summoning Circles have a 10% chance to be encrusted with Essences, adding multiple Essences to the boss",
+        "Overseer Tablets also provide 20% increased Effectiveness to Summoning Circle Bosses",
+        "Summoning Circles in Non-City Areas have 5% chance to instead / summon a random Deadly Map Boss"
+      ]
+    },
+    "53394": {
+      "en": "Moment of Risk",
+      "zh": "風險時刻",
+      "key": "AtlasBreachNotable15",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "地圖每有一條固定詞綴，胎贈掉落即有5%機率高一等級",
+        "不穩定裂痕在穩定後會生成2名額外稀有怪物"
+      ],
+      "statsEn": [
+        "Wombgifts have 5% chance to drop one Level higher per Explicit Modifier on the Map",
+        "Unstable Breaches spawn 2 additional Rare Monsters when Stabilised"
+      ]
+    },
+    "53605": {
+      "en": "Desert Adept",
+      "zh": "沙漠嫻熟",
+      "key": "YellowBiomeNotable1",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%沙漠區域的精髓機率",
+        "增加15%沙漠區域中的稀有怪物群擁有一名額外稀有怪物的機率",
+        "增加30%沙漠區域中的精髓為完美精髓的機率",
+        "增加20%沙漠區域中稀有怪物的怪物詞綴機率"
+      ],
+      "statsEn": [
+        "100% increased chance of Essences in Desert Areas",
+        "Rare Monster Packs in Desert Areas have a 15% increased chance to have an Additional Rare Monster",
+        "Essences found in Desert Areas have 30% increased chance to be Perfect Essences",
+        "Rare Monsters in Desert Areas have a 20% increased chance of Monster Modifiers"
+      ]
+    },
+    "53609": {
+      "en": "Dark Depths",
+      "zh": "黑暗深淵",
+      "key": "AtlasAbyssNotable13",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "深淵有30%機率含有額外2個坑洞",
+        "深淵有20%機率含有額外3個坑洞",
+        "深淵有10%機率含有額外4個坑洞"
+      ],
+      "statsEn": [
+        "Abysses have a 30% chance to contain 2 additional Pits",
+        "Abysses have a 20% chance to contain 3 additional Pits",
+        "Abysses have a 10% chance to contain 4 additional Pits"
+      ]
+    },
+    "54111": {
+      "en": "Desert Mastery",
+      "zh": "沙漠精通",
+      "key": "YellowBiomeMultichoice1",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "選擇一個沙漠區域中的加成"
+      ],
+      "statsEn": [
+        "Select a bonus within Desert Areas"
+      ]
+    },
+    "54245": {
+      "en": "History of the Ezomytes",
+      "zh": "艾茲麥的歷史",
+      "key": "RedEzomyteCityMultichoice__",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "艾茲麥城市同時被視為另一個生物群系"
+      ],
+      "statsEn": [
+        "Ezomyte Cities are also considered to be another Biome"
+      ]
+    },
+    "54341": {
+      "en": "Blood on the Stones",
+      "zh": "石上之血",
+      "key": "WhiteStoneCircleMultichoice",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "召喚法陣會召喚怪群或一名更強大的頭目"
+      ],
+      "statsEn": [
+        "Summoning Circles summon packs or a more powerful Boss"
+      ]
+    },
+    "55251": {
+      "en": "You can't just wake up from this one.",
+      "zh": "你不能就這樣醒來。",
+      "key": "AtlasDeliriumNotable3",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "減少30%譫妄迷霧消散速度",
+        "幻像異界現在會於波次之間生成碎片，允許選擇一次： / - 升級威脅 / - 頂尖掠食者 / - 純粹情感"
+      ],
+      "statsEn": [
+        "Delirium Fog dissipates 30% slower",
+        "Simulacrums now spawn Shards between Waves, allowing a single selection: / - Escalating Threats / - Apex Predators / - Pure Emotions"
+      ]
+    },
+    "55418": {
+      "en": "These demons are all your own...",
+      "zh": "這些惡魔是你的了...",
+      "key": "AtlasDeliriumNotable7_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "稀有怪物在迷霧中時，總是會顯現譫妄惡魔"
+      ],
+      "statsEn": [
+        "Rare Monsters always Manifest Delirium Demons when within Fog"
+      ]
+    },
+    "55675": {
+      "en": "The Chosen Path",
+      "zh": "所選之道",
+      "key": "YellowLeagueWeightingMultichoice_",
+      "minLevel": 70,
+      "needs": "需要完成西側或東側謎團密室",
+      "needsEn": "Requires completing the Western or Eastern Enigma Chamber",
+      "stats": [
+        "增加300%特定內容種類的機率"
+      ],
+      "statsEn": [
+        "300% increased chance of a certain content type"
+      ]
+    },
+    "56321": {
+      "en": "Seasonal Blessing",
+      "zh": "季節賜福",
+      "key": "WhiteShrinesNotable",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加50%神殿賦予的增益持續時間",
+        "增加50%神殿賦予的增益效果",
+        "神殿的膜拜者有33%機率為魔法"
+      ],
+      "statsEn": [
+        "50% increased Duration of Buffs granted by Shrines",
+        "50% increased Effect of Buffs granted by Shrines",
+        "33% chance for Shrine Worshippers to be Magic"
+      ]
+    },
+    "56668": {
+      "en": "Matriarch's Power",
+      "zh": "聖母之力",
+      "key": "RedMatriarchNotable",
+      "minLevel": 75,
+      "needs": "需要完成聖母殿",
+      "needsEn": "Requires completing the Matriarch Halls",
+      "stats": [
+        "增加15%地圖頭目掉落物品數量",
+        "增加12%找到的物品稀有度",
+        "地圖區域每被一個碑牌影響，即增加5%碑牌的固定詞綴效果"
+      ],
+      "statsEn": [
+        "15% increased Quantity of Items dropped by Map Bosses",
+        "12% increased Rarity of Items found",
+        "5% increased effect of Explicit Modifiers on Tablets for each Tablet affecting Map area"
+      ]
+    },
+    "56804": {
+      "en": "Expanded Designs",
+      "zh": "擴充設計",
+      "key": "AtlasIncursionNotable9",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "擊敗建築師即可放置一個額外的限制房間"
+      ],
+      "statsEn": [
+        "Defeating the Architect allows placement of an additional Restricted Room"
+      ]
+    },
+    "57514": {
+      "en": "Shape the Chains",
+      "zh": "鎖鏈塑形",
+      "key": "AtlasBreachNotable6",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "選擇裂痕怪物加成"
+      ],
+      "statsEn": [
+        "Select Breach Monster Bonus"
+      ]
+    },
+    "57558": {
+      "en": "From the Mists",
+      "zh": "來自迷霧",
+      "key": "AtlasRitualNotable1",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "祭祀會包含額外1群荒林怪物"
+      ],
+      "statsEn": [
+        "Rituals contain 1 additional packs of Wildwood Monsters"
+      ]
+    },
+    "58273": {
+      "en": "Environment of the Exceptional",
+      "zh": "卓越之境",
+      "key": "YellowExceptionalNotable",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "你的碑牌可以被升級成稀有等級並+1最大詞綴數量",
+        "可以找到卓越武器和護甲",
+        "增加15%地圖頭目掉落的換界石數量"
+      ],
+      "statsEn": [
+        "Your Tablets may be upgraded to Rare and have +1 Maximum Modifier",
+        "Weapons and Armour may be found as Exceptional Items",
+        "15% increased Quantity of Waystones dropped by Map Bosses"
+      ]
+    },
+    "58461": {
+      "en": "Hour of the Nameless",
+      "zh": "無名時刻",
+      "key": "AtlasRitualNotable19",
+      "minLevel": 0,
+      "needs": "需要開始無名之儀",
+      "needsEn": "Requires starting the Rite of the Nameless",
+      "stats": [
+        "無名之儀有極低機率提供特定的高價值傳奇物品"
+      ],
+      "statsEn": [
+        "The Rite of the Nameless can rarely offer specific valuable Unique Items"
+      ]
+    },
+    "58666": {
+      "en": "The mirrors... the mirrors!",
+      "zh": "鏡子……鏡子！",
+      "key": "AtlasDeliriumNotable1",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加50%在譫妄迷霧中顯現的破裂之鏡數量"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "58856": {
+      "en": "Bardiyan Craftsmanship",
+      "zh": "吟遊匠人",
+      "key": "WhiteStrongboxNotable",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "+1稀有保險箱上的最大怪物前綴和總詞綴數量",
+        "+1稀有保險箱上的最大怪物後綴和總詞綴數量",
+        "秘術、製圖師、工匠和研究者的保險箱可以骰出使含有物品隨機改變物品種類的額外前綴",
+        "保險箱增加50%被魔法怪物群看守的機率"
+      ],
+      "statsEn": [
+        "+1 to maximum Prefixes and total Modifiers on Rare Strongboxes",
+        "+1 to maximum Suffixes and total Modifiers on Rare Strongboxes",
+        "Arcane, Cartographer's, Jeweller's and Researcher's Strongboxes can roll additional Prefix Modifiers that change the types of items they contain",
+        "Strongboxes have 50% increased chance to be guarded by Magic Monster Packs"
+      ]
+    },
+    "58867": {
+      "en": "Spreading Darkness",
+      "zh": "散播黑暗",
+      "key": "AtlasRitualNotable3_",
+      "minLevel": 0,
+      "needs": "需要擊敗祭祀巔峰頭目",
+      "needsEn": "Requires defeating the Ritual Pinnacle Boss",
+      "stats": [
+        "傳奇物品根據祭祀種類，有50%機率為特定物品類型： / -擴染的：武器和副手 / -感染的：胸甲和鞋子 / -衰竭的：手套和戒指 / -壓抑的：頭盔和項鍊 / -玷污的：腰帶、護符、和藥劑"
+      ],
+      "statsEn": [
+        "Unique Items have 50% chance to be specific item types, depending on the type of Ritual: / - Contaminated: Weapons and Offhands / - Infested: Body and Boots / - Sapping: Gloves and Rings / - Smothered: Helmets and Amulets / - Tainted: Belts, Charms and Flasks"
+      ]
+    },
+    "59620": {
+      "en": "Adaptive Biology",
+      "zh": "適應性生物學",
+      "key": "WhiteUpgradedRaresGeneric1",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "增加10%地圖頭目掉落的換界石數量",
+        "+1稀有怪物的最大怪物詞綴 / 每一怪物詞綴會賦予增加至少100%掉落物品的稀有度",
+        "增加65%稀有怪物的怪物詞綴機率",
+        "增加10%找到的碑牌數量"
+      ],
+      "statsEn": [
+        "10% increased Quantity of Waystones dropped by Map Bosses",
+        "+1 to maximum Monster Modifiers on Rare Monsters / Each Monster Modifier grants at least 100% increased Rarity of Items Dropped",
+        "Rare Monsters have 65% increased chance of Monster Modifiers",
+        "10% increased Quantity of Tablets found"
+      ]
+    },
+    "59874": {
+      "en": "Armaments of Evil",
+      "zh": "邪惡軍備",
+      "key": "AtlasAbyssNotable17",
+      "minLevel": 0,
+      "needs": "需要封閉北側深淵裂傷",
+      "needsEn": "Requires closing the Northern Abyssal Wounds",
+      "stats": [
+        "升級一件由深淵怪物所掉落的階級5稀有裝備"
+      ],
+      "statsEn": [
+        "Upgrade Tier 5 Rare Equipment dropped by Abyssal monsters"
+      ]
+    },
+    "60870": {
+      "en": "Umbral Gathering",
+      "zh": "幽影集結",
+      "key": "AtlasRitualNotable15",
+      "minLevel": 0,
+      "needs": "需要開始無名之儀",
+      "needsEn": "Requires starting the Rite of the Nameless",
+      "stats": [
+        "無名之儀的地圖選項有20%機率擁有一條額外詞綴"
+      ],
+      "statsEn": [
+        "Rite of the Nameless Map options have a 20% chance to have an additional Modifier"
+      ]
+    },
+    "62042": {
+      "en": "Is that the best you've got?!",
+      "zh": "這就是你的能耐嗎？！",
+      "key": "AtlasDeliriumNotable2",
+      "minLevel": 0,
+      "needs": "需要啟動一面宏偉之鏡",
+      "needsEn": "",
+      "stats": [
+        "增加50%譫妄迷霧中生成額外增幅碎片的機率"
+      ],
+      "statsEn": [
+        "Improve Explosives used within Expeditions and Grand Expeditions"
+      ]
+    },
+    "62548": {
+      "en": "Tempting Offers",
+      "zh": "誘人提案",
+      "key": "AtlasRitualNotable4",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "祭祀神壇允許額外重骰恩惠之物1次"
+      ],
+      "statsEn": [
+        "Ritual Altars allow rerolling Favours 1 additional times"
+      ]
+    },
+    "62587": {
+      "en": "Heart of Corruption",
+      "zh": "腐化之心",
+      "key": "RedCorruptedMultichoice_",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "在腐化區域中為特定內容類型選擇一項加成"
+      ],
+      "statsEn": [
+        "Select a bonus for a certain content type in Corruption Areas"
+      ]
+    },
+    "62606": {
+      "en": "Efficient Arteries",
+      "zh": "高效動脈",
+      "key": "AtlasIncursionNotable17_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "若4面都有相鄰房間的房間，即增加該房間15%的神廟詞綴效果"
+      ],
+      "statsEn": [
+        "15% increased effect of Room Temple Modifiers from Rooms with 4 adjacent rooms"
+      ]
+    },
+    "62781": {
+      "en": "Grass Adept",
+      "zh": "草原嫻熟",
+      "key": "YellowBiomeNotable3_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加100%草原區域的阿茲莫里魂靈機率",
+        "增加6%草原區域中的怪物群大小",
+        "增加20%草原區域中阿茲莫里魂靈為聖潔魂靈的機率",
+        "草原區域中的召喚法陣有10%機率同時召喚一個阿茲莫里魂靈"
+      ],
+      "statsEn": [
+        "100% increased chance of Azmeri Spirits in Grass Areas",
+        "6% increased Pack Size in Grass Areas",
+        "20% increased chance for Azmeri Spirits in Grass Areas to be Sacred Spirits",
+        "Summoning Circles in Grass Areas have a 10% chance to also summon an Azmeri Spirit"
+      ]
+    },
+    "62860": {
+      "en": "Mysterious Rites",
+      "zh": "神祕儀式",
+      "key": "AtlasRitualNotable18",
+      "minLevel": 0,
+      "needs": "需要擊敗祭祀巔峰頭目",
+      "needsEn": "Requires defeating the Ritual Pinnacle Boss",
+      "stats": [
+        "祭祀有8%機率為王后的祭祀 / 王后的祭祀擁有更多可選擇的恩惠之物 / 王后的祭祀的第一組恩惠之物擁有10個額外預兆 / 王后的祭祀擁有一個來自王后的額外魔偶"
+      ],
+      "statsEn": [
+        "Rituals have a 8% chance to be the Queen's Ritual / The Queen's Ritual has more Favours to choose from / The Queen's Ritual has 10 additional Omens in the first set of Favours / The Queen's Ritual has an additional Idol from the Queen"
+      ]
+    },
+    "62996": {
+      "en": "Ongoing Chants",
+      "zh": "詠唱不絕",
+      "key": "AtlasRitualNotable14",
+      "minLevel": 0,
+      "needs": "需要開始無名之儀",
+      "needsEn": "Requires starting the Rite of the Nameless",
+      "stats": [
+        "無名之儀持續額外1張地圖"
+      ],
+      "statsEn": [
+        "The Rite of the Nameless lasts 1 additional maps"
+      ]
+    },
+    "63159": {
+      "en": "Training and Preparation",
+      "zh": "訓練和準備",
+      "key": "AtlasIncursionNotable1",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "阿茲里的神廟擁有+1區域等級"
+      ],
+      "statsEn": [
+        "Atziri's Temple has +1 Area Level"
+      ]
+    },
+    "63540": {
+      "en": "Swelling Hives",
+      "zh": "腫脹巢穴",
+      "key": "AtlasBreachNotable7",
+      "minLevel": 0,
+      "needs": "需要揭露裂痕據點",
+      "needsEn": "Requires revealing a Breach Stronghold",
+      "stats": [
+        "裂痕巢穴擁有額外1波巢裔怪物"
+      ],
+      "statsEn": [
+        "Breach Hives have 1 additional waves of Hiveborn Monsters"
+      ]
+    },
+    "63809": {
+      "en": "Reality Wound",
+      "zh": "現實之殤",
+      "key": "AtlasBreachNotable14",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "不穩定裂痕在計時器被填滿後會再過10秒才崩塌"
+      ],
+      "statsEn": [
+        "Unstable Breaches take 10 additional seconds to collapse after timer is filled"
+      ]
+    },
+    "63810": {
+      "en": "Essence Dowsing",
+      "zh": "精髓探測",
+      "key": "WhiteEssencesMultichoice_",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "增加150%找到特定精髓類型的機率"
+      ],
+      "statsEn": [
+        "150% increased chance to find certain Essence types"
+      ]
+    },
+    "63846": {
+      "en": "Tear Open the Rift",
+      "zh": "撕開裂口",
+      "key": "AtlasBreachNotable5",
+      "minLevel": 0,
+      "needs": "需要擊敗裂痕巔峰頭目",
+      "needsEn": "Requires defeating the Breach Pinnacle Boss",
+      "stats": [
+        "揭露裂痕據點會為被揭露的地圖新增詞綴"
+      ],
+      "statsEn": [
+        "Revealing Breach Strongholds will add Modifiers to revealed Maps"
+      ]
+    },
+    "64253": {
+      "en": "Legendary Duels",
+      "zh": "傳說之戰",
+      "key": "YellowRogueExilesMultichoice",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "增加200%盜賊流亡者使用特定傳奇的機率"
+      ],
+      "statsEn": [
+        "Rogue Exiles have 200% increased chance to have certain types of uniques"
+      ]
+    },
+    "64675": {
+      "en": "History of the Vaal",
+      "zh": "瓦爾的歷史",
+      "key": "RedVaalCityMultichoice",
+      "minLevel": 75,
+      "needs": "需要完成燃燒豐碑",
+      "needsEn": "Requires completing the Burning Monolith",
+      "stats": [
+        "瓦爾城市同時被視為另一個生物群系"
+      ],
+      "statsEn": [
+        "Vaal Cities are also considered to be another Biome"
+      ]
+    },
+    "64838": {
+      "en": "Nemesis Rising",
+      "zh": "死敵崛起",
+      "key": "YellowRareMultichoice__",
+      "minLevel": 70,
+      "needs": "需要完成東側或西側閘門",
+      "needsEn": "Requires completing the Eastern or Western Gateway",
+      "stats": [
+        "選擇一個稀有怪物加成"
+      ],
+      "statsEn": [
+        "Select a bonus for Rare Monsters"
+      ]
+    },
+    "64878": {
+      "en": "Abyssal Ire",
+      "zh": "深淵之怒",
+      "key": "AtlasAbyssNotable2",
+      "minLevel": 0,
+      "needs": "",
+      "needsEn": "",
+      "stats": [
+        "區域等級78以上的無盡深淵有25%機率含有一名頭目 / 地圖頭目周遭有25%機率擁有一個含有培育之后的烏拉曼坑洞",
+        "map abyss spawn near boss chance + [20]"
+      ],
+      "statsEn": [
+        "25% chance for Abyssal Depths in Level 78+ Areas to contain a Boss / 25% chance for an Ulaman pit near the Map Boss to have the Incubator Queen",
+        "map abyss spawn near boss chance + [20]"
+      ]
+    },
+    "64959": {
+      "en": "Prayer and Pledge",
+      "zh": "祈禱和誓約",
+      "key": "AtlasRitualNotable13",
+      "minLevel": 0,
+      "needs": "需要開始無名之儀",
+      "needsEn": "Requires starting the Rite of the Nameless",
+      "stats": [
+        "消耗貢禮的10%同時會提供覲見國王的進度"
+      ],
+      "statsEn": [
+        "10% of Tribute spent also provides progress towards an Audience With The King"
+      ]
+    }
+  }
+}

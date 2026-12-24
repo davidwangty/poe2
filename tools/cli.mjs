@@ -18,9 +18,11 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
   economy [--league L]     poe.ninja currency-exchange prices -> data/economy + kb/07-economy
   meta [--league L]        poe.ninja class/ascendancy popularity -> kb/06-builds
   sync-alloys              Verisium alloy modifiers per item slot (PoE2DB) -> data/dict/alloys.json
+  sync-atlas               Atlas trees with area level and unlock condition per node (PoE2DB, ~8 min) -> data/tree/atlas-*.json
 
 網頁 Web pages (離線):
-  build-site               Build every .html page from its .md source (also runs refresh-prices and gen-crafting)
+  build-site               Build every .html page from its .md source (also runs refresh-prices, gen-crafting and render-atlas)
+  render-atlas             Atlas pictures and lists from tools/lib/atlas-specs.mjs -> kb/05-endgame
   refresh-prices           Rewrite <!--p:名稱-->…<!--/p--> price marks in kb/**/*.md from the latest snapshot
   gen-crafting             Regenerate the rune / soul core and alloy / emotion / essence tables
 
@@ -47,6 +49,7 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
 async function buildPages() {
   const { ROOT } = await import('./lib/core.mjs');
   (await import('./lib/gen-crafting.mjs')).genCrafting(ROOT);
+  (await import('./lib/render-atlas-tree.mjs')).renderAtlas();
   const p = (await import('./lib/live-prices.mjs')).refreshPrices(ROOT);
   const r = (await import('./lib/site.mjs')).buildSite(ROOT);
   console.log(`Built ${r.pages.length} pages; ${p.tokens} prices from the ${p.date} snapshot.`);
@@ -123,12 +126,12 @@ async function main() {
       break;
     }
     case 'trade': {
-      const { buildQuery, tradeUrl, liveSearch } = await import('./lib/trade.mjs');
+      const { buildQuery, tradeUrl, newTradeUrl, liveSearch } = await import('./lib/trade.mjs');
       const stats = [].concat(args.stat ?? []);
       const allStats = process.argv.slice(2).reduce((a, v, i, arr) => (v === '--stat' && arr[i + 1] ? [...a, arr[i + 1]] : v.startsWith('--stat=') ? [...a, v.slice(7)] : a), []);
       const { body, notes } = buildQuery(q, allStats.length ? allStats : stats, { maxPrice: args['max-price'], minPrice: args['min-price'], currency: args.currency, status: args.status });
       notes.forEach((n) => console.log(n));
-      console.log('\n交易網址 Trade URL (International):\n' + tradeUrl(body, league));
+      console.log('\n交易網址 Trade URL (International):\n' + tradeUrl(body, league) + '\n新官網 New site:\n' + newTradeUrl(body, league));
       if (args.live) {
         const r = await liveSearch(body, league, Number(args.limit) || 10);
         console.log(`\n共 ${r.total} 筆 listings. ${r.url}`);
@@ -165,7 +168,9 @@ async function main() {
       for (const b of res) console.log(`  Built ${b.out} (base: ${b.base} ${b.version}, ${b.lines} lines)`);
       break;
     }
+    case 'sync-atlas': { const r = await (await import('./lib/sync-atlas.mjs')).syncAtlas(); console.log(`Saved ${r.nodes} Atlas nodes to data/tree/atlas-nodes.json${r.missing.length ? '\n  ! no page: ' + r.missing.join('、') : ''}`); break; }
     case 'sync-alloys': { const r = await (await import('./lib/sync-alloys.mjs')).syncAlloys(league); console.log(`Saved ${r.length} alloys to data/dict/alloys.json`); break; }
+    case 'render-atlas': { const r = (await import('./lib/render-atlas-tree.mjs')).renderAtlas(); console.log(r.trees.map((t) => `${t.slug}: ${t.targets} targets, ${t.points} points`).join('\n') + `\n${r.blocks} lists filled${r.stale.length ? ', updated: ' + r.stale.join(', ') : ', nothing changed'}`); break; }
     case 'refresh-prices': { const r = (await import('./lib/live-prices.mjs')).refreshPrices(); console.log(`${r.tokens} prices checked (snapshot ${r.date}), ${r.files} files updated${r.unknown.length ? '\n  ! unknown: ' + r.unknown.join('、') : ''}`); break; }
     case 'gen-crafting': { const r = (await import('./lib/gen-crafting.mjs')).genCrafting(); console.log(`Wrote ${r.augments} augment, ${r.emotions} emotion, ${r.essences} essence rows${r.unknown.length ? '\n  ! no price: ' + r.unknown.join('、') : ''}`); break; }
     case 'build-site': if (!(await buildPages())) process.exitCode = 1; break;

@@ -1,229 +1,60 @@
 <!DOCTYPE html>
+<!-- 由 kb/07-economy/trade-guide-1.0.md 產生。請改 .md，再執行 node tools/cli.mjs build-site -->
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 1.0 國際服市集交易與非同步直購完整指南</title>
-  <link rel="stylesheet" href="../06-builds/assets/poe2-theme.css" />
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; line-height: 1.68; }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 18px 80px; }
-    .back-link {
-      display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px;
-      color: var(--gold, #d4b679); text-decoration: none; font-size: 13px; font-weight: 700;
-      padding: 4px 10px; border: 1px solid rgba(212,182,121,0.35); background: rgba(212,182,121,0.08);
-    }
-    .back-link:hover { border-color: #d4b679; }
-    header.hero { padding: 24px 28px; margin-bottom: 18px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-    .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border: 1px solid var(--border, #35302a); color: var(--muted, #9a9184); }
-    .badge.gold { color: var(--gold, #d4b679); border-color: rgba(212,182,121,0.45); background: rgba(212,182,121,0.1); }
-    h1 { margin: 0 0 8px; font-size: 27px; }
-    .subtitle { margin: 0; font-size: 14.5px; color: var(--muted, #9a9184); }
-    nav.toc {
-      position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 8px;
-      padding: 10px 0; margin-bottom: 20px; background: rgba(22, 20, 18, 0.94);
-      border-bottom: 1px solid var(--border, #35302a);
-    }
-    nav.toc a {
-      color: var(--text, #cbc3b6); text-decoration: none; font-size: 13px; font-weight: 600;
-      padding: 5px 11px; border: 1px solid var(--border, #35302a); background: var(--panel, #1e1b18);
-    }
-    nav.toc a:hover { border-color: var(--gold, #d4b679); color: var(--gold, #d4b679); }
-    section { padding: 22px 24px; margin-bottom: 20px; }
-    h2 { margin: 0 0 14px; font-size: 20px; padding-bottom: 8px; }
-    h3 { margin: 18px 0 8px; font-size: 16px; }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
-    th, td { border: 1px solid var(--border, #35302a); padding: 9px 10px; text-align: left; vertical-align: top; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-    .card { padding: 14px 16px; }
-    .card-title { font-weight: 700; margin-bottom: 6px; font-size: 15px; color: var(--gold, #d4b679); }
-    .step-list { counter-reset: st; list-style: none; padding: 0; margin: 10px 0; }
-    .step-list li {
-      counter-increment: st; position: relative; padding: 10px 14px 10px 44px; margin-bottom: 10px;
-      background: rgba(255,255,255,0.02); border: 1px solid var(--border, #35302a); border-left: 3px solid var(--gold, #d4b679);
-    }
-    .step-list li::before {
-      content: counter(st); position: absolute; left: 12px; top: 10px; width: 22px; height: 22px;
-      display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12.5px;
-      background: rgba(212,182,121,0.16); color: var(--gold, #d4b679); border: 1px solid rgba(212,182,121,0.45);
-    }
-    .build-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-    .trade-btn {
-      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
-      font-size: 13px; font-weight: 700; padding: 7px 14px;
-      border: 1px solid rgba(212,182,121,0.5); color: var(--gold, #d4b679); background: rgba(212,182,121,0.09);
-    }
-    .trade-btn:hover { background: rgba(212,182,121,0.18); }
-    .copy-pill {
-      cursor: pointer; font-family: Consolas, monospace; font-size: 12.5px;
-      padding: 2px 7px; border: 1px solid var(--border, #35302a); background: #141210; color: #e2cfa4;
-    }
-    .copy-pill:hover { border-color: var(--gold, #d4b679); }
-    footer { text-align: center; color: var(--muted, #9a9184); font-size: 12.5px; margin-top: 28px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國際服買裝指南｜PoE2 法典</title>
+<meta name="description" content="現在買東西幾乎不用跟人說話。裝備走 即時直購，賣家不在線也能買；通貨走 通貨交易所，掛單自動成交。這頁教你怎麼找到對的東西、不多付錢。">
+<meta name="theme-color" content="#161412">
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
-<body>
-  <div class="wrap">
-    <a class="back-link" href="../../index.html">← 回到 PoE2 1.0 攻略總覽首頁</a>
-
-    <header class="hero">
-      <div class="badges">
-        <span class="badge gold">Patch 1.0.0 — Conquerors of Wraeclast</span>
-        <span class="badge">免組隊即時直購 (Instant Buyout)</span>
-        <span class="badge">通貨交易所 (Currency Exchange)</span>
-        <span class="badge">國際服 ＋ 繁體中文對照</span>
-      </div>
-      <h1>PoE2 1.0 國際服市集交易與非同步直購完整指南</h1>
-      <p class="subtitle">不用再密語等賣家上線組隊！3 分鐘學會非同步即時直購、把 1 顆崇高換點金放大 3 倍購買力、防詐騙檢查與中英詞綴速查。</p>
-    </header>
-
-    <nav class="toc">
-      <a href="#modes">一、3 種交易方式總覽</a>
-      <a href="#steps">二、30 秒買裝 5 步驟</a>
-      <a href="#tips">三、省錢與防詐騙 5 原則</a>
-      <a href="#sell">四、離線賣裝賺崇高</a>
-      <a href="#dict">五、中英詞綴速查表</a>
-      <a href="#builds">六、返回各流派攻略</a>
-    </nav>
-
-    <section id="modes">
-      <h2>一、PoE2 1.0 三種交易方式總覽（免組隊秒買！）</h2>
-      <p>PoE2 1.0 已全面實裝 <strong>非同步離線市集 (Asynchronous Trade)</strong> 與 <strong>通貨交易所</strong>，絕大多數日常買裝、換通貨都不必組隊面交：</p>
-      <table>
-        <thead>
-          <tr><th>交易方式</th><th>適用物品</th><th>需要賣家在線／組隊？</th><th>特色與手續費</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>1. 非同步即時直購<br>(Instant Buyout) ★首選</strong></td>
-            <td>武器、防具、傳奇、珠寶、地圖等裝備</td>
-            <td><strong>不用！賣家離線也能秒買</strong></td>
-            <td>賣家把裝備放進 <code>商人倉庫頁 (Merchant Tab)</code>；買家在市集點 <strong>前往藏身處 (Travel to Hideout)</strong>，跟商店 NPC 對話付通貨＋少量<strong>金幣手續費 (Gold Fee)</strong> 直接帶走！</td>
-          </tr>
-          <tr>
-            <td><strong>2. 通貨交易所<br>(Currency Exchange) ★必用</strong></td>
-            <td>崇高石、混沌石、點金石、工匠石、符文等堆疊通貨</td>
-            <td><strong>不用！自動掛單撮合</strong></td>
-            <td>在城鎮找交易所 NPC（如法烏斯特 / Ange）像股票一樣秒換通貨（收少量金幣）。<strong>拓荒神招：把 1 崇高換成 ~3 點金，一次買 2–3 件神裝！</strong></td>
-          </tr>
-          <tr>
-            <td><strong>3. 傳統密語面交<br>(Direct Whisper)</strong></td>
-            <td>賣家未轉商人頁的舊倉庫裝備</td>
-            <td>需要雙方在線、邀隊、進藏身處手動交易</td>
-            <td>前幾筆極低價容易遇到不回密語的釣魚單，建議優先勾選 <strong>即時直購</strong>。</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="steps">
-      <h2>二、拓荒市集買裝 5 步實戰流程（30 秒安全買到）</h2>
-      <ol class="step-list">
-        <li>
-          <strong>確認聯賽為 <code>Conquerors of Wraeclast</code></strong><br />
-          點擊各流派攻略裡的「市集查價」按鈕（已幫你填好條件），或直接開啟 <a target="_blank" rel="noopener" style="color:var(--gold,#d4b679);" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast">國際服 PoE2 官方市集</a>，確認右上角聯賽不是 <code>Standard</code>。
-        </li>
-        <li>
-          <strong>篩選「即時直購 (Instant Buyout)」並按價格排序</strong><br />
-          在 <code>Trade Filters → Sale Type</code> 選擇 <strong>Instant Buyout Only</strong>（列表中會有紫色外框與 <code>Travel to Hideout</code> 按鈕），點價格即可由低到高排序。
-        </li>
-        <li>
-          <strong>設定「等級需求上限 (Level Requirement Max)」</strong><br />
-          在 <code>Requirements → Level</code> 的 <code>Max</code> 填入你現在的等級（例如 25），避免買到 Lv 55 才能穿的裝備卡倉庫！
-        </li>
-        <li>
-          <strong>購買前檢查 3 個關鍵細節</strong><br />
-          ① <strong>金幣夠不夠</strong>（即時直購需付金幣手續費） ② <strong>力量／敏捷／智慧需求</strong>穿不穿得上 ③ 裝備是否 <strong>已腐化 (Corrupted)</strong>（腐化後不能再打孔、改品質或塗油）。
-        </li>
-        <li>
-          <strong>點「Travel to Hideout」→ 找商店 NPC 秒買！</strong><br />
-          點擊後遊戲會直接把你傳到賣家藏身處，點開商店 NPC 視窗確認商品與價格無誤，直接付款帶走裝備！
-        </li>
-      </ol>
-    </section>
-
-    <section id="tips">
-      <h2>三、省錢放大購買力與防詐騙 5 大原則</h2>
-      <div class="grid-2">
-        <div class="card tip">
-          <div class="card-title">1. 把 1 顆崇高換成點金石（購買力 ×3！）</div>
-          <p>1.0 國際服拓荒行情約為 <code>1 混沌 ≈ 2.3 崇高</code>、<code>1 崇高 ≈ 3 點金</code>。大量拓荒神裝（如 <code>晨曦之擁</code>、<code>苦行之履</code>、<code>鰥寡之托</code>、<code>狐毛鎧</code>、<code>+2 技能武器</code>）市集只要 <strong>1–3 點金</strong>！先去通貨交易所把 1 崇高換點金，馬上能買 2–3 件。</p>
-        </div>
-        <div class="card warn">
-          <div class="card-title">2. 認清通貨單位，別把神聖看成崇高</div>
-          <p>常見縮寫：<code>alch</code> = 點金、<code>ex</code> = 崇高、<code>chaos</code> = 混沌、<code>div</code> = 神聖石（天價！）。若用傳統面交，務必把滑鼠移到裝備上核對詞綴與等級沒被調包再按接受。</p>
-        </div>
-        <div class="card">
-          <div class="card-title">3. 用即時直購徹底避開釣魚價 (Price Fixer)</div>
-          <p>傳統面交頁最上面幾筆超低價常是炒價釣魚單（密了永遠不回）。直接切到 <strong>即時直購 (Instant Buyout)</strong>，掛上去就會被秒買，沒有釣魚空間！</p>
-        </div>
-        <div class="card">
-          <div class="card-title">4. 買機制核心裝前核對基底與詞綴</div>
-          <p>例如德魯伊薩滿買 <code>寶石之源 (Bijouborne)</code>，務必確認上方基底詞綴為 <strong>Has 2 Charm Slots</strong>（2+2 = 4 空欄 = +160 精魂），不要誤買 1 護符欄版本！</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="sell">
-      <h2>四、怎麼離線賣裝備賺第一桶崇高？（賣家指南）</h2>
-      <ol class="step-list">
-        <li><strong>解鎖藏身處：</strong> 主線推進至 <strong>Act 4</strong> 並完成藏身處任務，即會進駐管理商店的 NPC（Ange / 法烏斯特）。</li>
-        <li><strong>啟用商人倉庫頁 (Merchant Tab)：</strong> 在官網或商城購買商人頁，或將原本的高級倉庫頁永久轉換為商人頁。</li>
-        <li><strong>單獨定價上架：</strong> 把裝備 <code>Ctrl + 左鍵</code> 拖進商人頁並填入價格（上架後有 <strong>30 秒反悔寬限期</strong>，超過後會短暫鎖定防炒作）。</li>
-        <li><strong>離線自動進帳：</strong> 就算你下線或正在刷圖，買家也會自動傳進你的藏身處買走裝備；賺到的通貨會安全存放在 NPC 的 <strong>收益領取頁 (Earnings Tab)</strong>，回城一鍵領取！</li>
-      </ol>
-    </section>
-
-    <section id="dict">
-      <h2>五、國際服市集常用中英詞綴速查表（點擊英文可複製！）</h2>
-      <table>
-        <thead>
-          <tr><th>繁體中文詞綴</th><th>英文市集搜尋關鍵字（點擊複製）</th><th>主要適用流派</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>全部召喚物技能等級 +#</td><td><button class="copy-pill" data-copy="# to Level of all Minion Skills"># to Level of all Minion Skills</button></td><td>女巫獄火師、德魯伊薩滿</td></tr>
-          <tr><td>全部陷阱技能寶石的等級 +#</td><td><button class="copy-pill" data-copy="# to Level of all Trap Skills"># to Level of all Trap Skills</button></td><td>暗影潛伏者陷阱</td></tr>
-          <tr><td>全部投射物技能等級 +#</td><td><button class="copy-pill" data-copy="# to Level of all Projectile Skills"># to Level of all Projectile Skills</button></td><td>遊俠追獵者毒爆箭</td></tr>
-          <tr><td>精魂 +# / 增加 #% 精魂</td><td><button class="copy-pill" data-copy="# to Spirit"># to Spirit</button> <button class="copy-pill" data-copy="#% increased Spirit">#% increased Spirit</button></td><td>召喚師、全流派光環</td></tr>
-          <tr><td>擁有 # 護符欄位（外顯 +2）</td><td><button class="copy-pill" data-copy="Has # Charm Slot">Has # Charm Slot</button></td><td>德魯伊薩滿（寶石之源）</td></tr>
-          <tr><td>移動速度 +#%</td><td><button class="copy-pill" data-copy="#% increased Movement Speed">#% increased Movement Speed</button></td><td>全流派鞋子</td></tr>
-          <tr><td>冷卻時間恢復率 +#%</td><td><button class="copy-pill" data-copy="#% increased Cooldown Recovery Rate">#% increased Cooldown Recovery Rate</button></td><td>暗影潛伏者陷阱</td></tr>
-          <tr><td>擊殺回復 # 魔力</td><td><button class="copy-pill" data-copy="Gain # Mana per Enemy Killed">Gain # Mana per Enemy Killed</button></td><td>遊俠毒爆箭、法系拓荒</td></tr>
-          <tr><td>全部元素抗性 +#%</td><td><button class="copy-pill" data-copy="#% to all Elemental Resistances">#% to all Elemental Resistances</button></td><td>全流派補抗</td></tr>
-          <tr><td>混沌抗性 +#%</td><td><button class="copy-pill" data-copy="#% to Chaos Resistance">#% to Chaos Resistance</button></td><td>全流派中後期防禦</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="builds">
-      <h2>六、前往各流派攻略（含專屬崇高石採購清單與一鍵查價）</h2>
-      <div class="build-links">
-        <a class="trade-btn" href="../06-builds/infernalist-minion-army-1.0.html">女巫・獄火師召喚軍團 →</a>
-        <a class="trade-btn" href="../06-builds/shaman-spirit-minion-army-1.0.html">德魯伊・狂徒薩滿召喚 →</a>
-        <a class="trade-btn" href="../06-builds/poisonburst-arrow-pathfinder-1.0.html">遊俠・追獵者毒爆箭 →</a>
-        <a class="trade-btn" href="../06-builds/infiltrator-trap-1.0.html">暗影刺客・潛伏者陷阱 →</a>
-        <a class="trade-btn" href="../../index.html">回到總覽首頁</a>
-      </div>
-    </section>
-
-    <footer>PoE2 1.0 Knowledge Base · 國際服市集交易指南 · 持續同步更新中</footer>
-  </div>
-
-  <script>
-    document.querySelectorAll('.copy-pill').forEach(btn => {
-      btn.addEventListener('click', async () => {
-        const text = btn.dataset.copy;
-        try {
-          await navigator.clipboard.writeText(text);
-          const orig = btn.textContent;
-          btn.textContent = '已複製 ✓';
-          setTimeout(() => btn.textContent = orig, 1100);
-        } catch {}
-      });
-    });
-  </script>
+<body class="" data-root="../../" data-page="kb/07-economy/trade-guide-1.0">
+<a class="skip" href="#main">跳到內文</a>
+<header class="top">
+<button class="btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="side">目錄</button>
+<a class="brand" href="../../index.html">PoE2 法典<small>1.0 征服者聯盟</small></a>
+<ul class="stages"><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役</a></li><li><a href="../05-endgame/mapping-roadmap-1.0.html">輿圖路線</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">頂級頭目</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">我的流派</a></li><li><a href="../05-endgame/loot-and-selling-1.0.html">撿寶與賣錢</a></li></ul>
+<div class="top-tools"><div class="search"><input type="search" placeholder="搜尋（按 / 開始）" aria-label="搜尋全站"><div class="hits"></div></div><button class="btn" type="button" data-lang aria-pressed="false">只看中文</button></div>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="全站目錄"><ul><li><a href="../../index.html">首頁</a></li></ul><details><summary>戰役 第 1–6 章</summary><ul><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役檢查清單（永久獎勵）</a></li></ul></details><details><summary>輿圖階段</summary><ul><li><a href="../05-endgame/mapping-roadmap-1.0.html">路線圖：T1 到頂級頭目</a></li><li><a href="../05-endgame/waystones-and-tablets-1.0.html">換界石與碑牌</a></li><li><a href="../05-endgame/atlas-and-waystones.html">輿圖天賦樹</a></li><li><a href="../05-endgame/league-mechanics-1.0.html">地圖機制手冊</a></li><li><a href="../05-endgame/delirium-guide-1.0.html">譫妄與塗油</a></li><li><a href="../05-endgame/conquerors-league-1.0.html">征服者聯盟：城堡與部隊</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">城塞與頂級頭目</a></li><li><a href="../05-endgame/ascendancy-trials-1.0.html">第 3、4 次昇華</a></li></ul></details><details><summary>裝備與製作</summary><ul><li><a href="../05-endgame/loot-and-selling-1.0.html">撿什麼、賣什麼</a></li><li><a href="../05-endgame/endgame-crafting-1.0.html">輿圖期製作</a></li><li><a href="../05-endgame/runeforging-jewels-charms-1.0.html">合金、符鍛、珠寶、塗油</a></li><li><a href="../04-mechanics/runes-and-soul-cores-1.0.html">符文與靈魂核心對照表</a></li><li><a href="../04-mechanics/emotions-and-essences-1.0.html">合金、情感、精髓對照表</a></li><li><a href="endgame-uniques-buying-guide-1.0.html">終局傳奇選購</a></li></ul></details><details><summary>流派攻略</summary><ul><li><a href="../06-builds/index.html">流派總覽</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">滅世螺旋弓 潛伏者（你的角色）</a></li><li><a href="../06-builds/infiltrator-trap-1.0.html">陷阱 潛伏者</a></li><li><a href="../06-builds/poisonburst-arrow-pathfinder-1.0.html">毒爆箭 追獵者</a></li><li><a href="../06-builds/acidic-concoction-pathfinder-1.0.html">酸液調和 追獵者</a></li><li><a href="../06-builds/infernalist-minion-army-1.0.html">召喚軍團 獄火師</a></li><li><a href="../06-builds/shaman-spirit-minion-army-1.0.html">召喚軍團 薩滿</a></li><li><a href="../06-builds/pob-codes-1.0.html">PoB2 代碼</a></li><li><a href="../06-builds/meta-conquerors-of-wraeclast.html">職業人氣</a></li></ul></details><details><summary>機制與規則</summary><ul><li><a href="../04-mechanics/core-mechanics-and-crafting.html">核心機制</a></li><li><a href="../04-mechanics/support-constraints-1.0.html">輔助寶石的隱藏條件</a></li><li><a href="../01-patch-1.0/conquerors-of-wraeclast.html">1.0 改版重點</a></li><li><a href="../01-patch-1.0/patch-notes-1.0.x.html">1.0 之後的更新</a></li><li><a href="../02-classes/index.html">職業與昇華</a></li></ul></details><details open><summary>交易與工具</summary><ul><li><a href="trade-guide-1.0.html" aria-current="page">國際服交易</a></li><li><a href="prices-conquerors-of-wraeclast.html">通貨價格快照</a></li><li><a href="plugins-and-tools-1.0.html">工具與擴充套件</a></li><li><a href="../../filters/index.html">物品過濾器</a></li></ul></details></nav>
+<main id="main">
+<p class="crumb"><a href="../../index.html">首頁</a> ／ 交易與工具</p>
+<h1 id="國際服買裝指南">國際服買裝指南</h1>
+<ul class="meta"><li>適用版本 <b>1.0.1</b></li><li>更新 <b>2026-12-24</b></li><li>閱讀 <b>5 分鐘</b></li><li>適合 <b>第一次在國際服買裝，或想知道英文介面怎麼搜的人</b></li></ul>
+<p>現在買東西幾乎不用跟人說話。裝備走 <strong>即時直購</strong>，賣家不在線也能買；通貨走 <strong>通貨交易所</strong>，掛單自動成交。這頁教你怎麼找到對的東西、不多付錢。</p>
+<div class="callout key" role="note"><p class="callout-title">記住這三件事</p><ol><li><strong>可堆疊的東西一律用通貨交易所</strong>：通貨、符文、精髓、催化劑、碎片、未切割寶石。</li><li><strong>裝備、珠寶、換界石、碑牌用市集</strong>，狀態選「即時直購<span class="en"> Instant Buyout</span>」。</li><li><strong>付錢前再看一次數字和通貨圖示。</strong> 崇高石和神聖石差 <span class="price">319</span> 倍。</li></ol></div>
+<details class="toc-inline"><summary>本頁目錄</summary><ol><li class="l2"><a href="#兩個地方買不同的東西">兩個地方，買不同的東西</a></li><li class="l2"><a href="#買一件裝備五步">買一件裝備，五步</a></li><li class="l2"><a href="#不要踩的坑">不要踩的坑</a></li><li class="l2"><a href="#英文介面對照">英文介面對照</a></li><li class="l2"><a href="#換通貨怎麼換比較好">換通貨怎麼換比較好</a></li><li class="l2"><a href="#要賣東西">要賣東西</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></details>
+<h2 id="兩個地方買不同的東西">兩個地方，買不同的東西<a class="anchor" href="#兩個地方買不同的東西" aria-label="連結到這一段">#</a></h2>
+<div class="table  stack"><table><thead><tr><th></th><th>通貨交易所</th><th>市集</th></tr></thead><tbody><tr><td><strong>買什麼</strong></td><td data-label="通貨交易所">所有可堆疊物品</td><td data-label="市集">裝備、珠寶、換界石、碑牌、寶石</td></tr><tr><td><strong>在哪裡</strong></td><td data-label="通貨交易所">城鎮或藏身處找 <strong><span class="nm n-term">安潔</span><span class="en"> Ange</span></strong></td><td data-label="市集">遊戲內按 <kbd>/</kbd>，或開 <a href="https://pathofexile2.com/trade" target="_blank" rel="noopener" class="ext">官方交易站</a></td></tr><tr><td><strong>賣家要在線嗎</strong></td><td data-label="通貨交易所">不用，自動撮合</td><td data-label="市集">即時直購不用；「面交」要</td></tr><tr><td><strong>額外費用</strong></td><td data-label="通貨交易所">每張單付一點金幣</td><td data-label="市集">買家付金幣手續費，好東西可能要兩萬以上</td></tr></tbody></table></div>
+<h2 id="買一件裝備五步">買一件裝備，五步<a class="anchor" href="#買一件裝備五步" aria-label="連結到這一段">#</a></h2>
+<ol class="steps"><li><strong>選對聯盟。</strong> 左上角要是 <code>Conquerors of Wraeclast</code>。<code>Standard</code> 是標準服，另一個經濟圈，價格不能參考。</li><li><strong>先縮小範圍。</strong> 傳奇直接打名字；稀有裝備選部位，再設 <strong>等級需求上限</strong>，免得買到還不能穿的。</li><li><strong>狀態選「即時直購」。</strong> 價格單位選崇高石或神聖石，奇怪的通貨標價就不會排到最前面。</li><li><strong>加兩到三條詞綴。</strong> 下限比你想要的低一點，例如想要 30% 移動速度就填 25。結果在 10–40 筆之間最準。</li><li><strong>按「傳送到藏身處」。</strong> 你會站在賣家的商人前面，物品有紫色外框。<strong>先指著它看價格</strong>，再付款。</li></ol>
+<div class="callout tip" role="note"><p class="callout-title">抗性用「總計」來搜</p><p>三種抗性分開搜會漏掉很多好東西。改用虛擬詞綴 <code>+#% total Elemental Resistance</code>，把火、冰、電加在一起算。生命和能量護盾也有同樣的總計詞綴。</p></div>
+<div class="callout tip" role="note"><p class="callout-title">已經有類似的裝備</p><p>指著身上或倉庫裡的東西按 <kbd>Shift</kbd> + <kbd>Alt</kbd> + 左鍵，市集會自動帶入它的詞綴，再把數字往上調，就是在找升級。</p></div>
+<h2 id="不要踩的坑">不要踩的坑<a class="anchor" href="#不要踩的坑" aria-label="連結到這一段">#</a></h2>
+<div class="table  stack"><table><thead><tr><th>狀況</th><th>怎麼判斷</th><th>怎麼做</th></tr></thead><tbody><tr><td data-label="狀況"><strong>釣魚價</strong></td><td data-label="怎麼判斷">只有一兩筆特別便宜，或只能面交、密了不回</td><td data-label="怎麼做">看第 5–10 筆的價格才是行情；只買即時直購</td></tr><tr><td data-label="狀況"><strong>傳送後漲價</strong></td><td data-label="怎麼判斷">跳出「價格與你前來時不同」的提示</td><td data-label="怎麼做">重新看數字和通貨，不對就離開</td></tr><tr><td data-label="狀況"><strong><a class="nm n-term" href="https://poe2db.tw/tw/Corrupted" target="_blank" rel="noopener">已汙染</a><span class="en"> Corrupted</span></strong></td><td data-label="怎麼判斷">物品底部紅字</td><td data-label="怎麼做">不能再用一般通貨改造、也不能提升品質；但 <strong>符文還是能換</strong>。不打算改就沒關係，通常便宜很多</td></tr><tr><td data-label="狀況"><strong>能力值不夠</strong></td><td data-label="怎麼判斷">需求寫在名稱下方</td><td data-label="怎麼做">先算自己的力量、敏捷、智慧，缺的話要另外補</td></tr><tr><td data-label="狀況"><strong>同名傳奇價差很大</strong></td><td data-label="怎麼判斷">詞綴的數值範圍很廣</td><td data-label="怎麼做">看價格最高的幾筆多了什麼，例如 100% 的滅世弓和 85% 的傷害差很多</td></tr><tr><td data-label="狀況"><strong>金幣不夠</strong></td><td data-label="怎麼判斷">頁面會寫金幣手續費</td><td data-label="怎麼做">進輿圖後手續費明顯變高，身上留幾萬金幣</td></tr></tbody></table></div>
+<h2 id="英文介面對照">英文介面對照<a class="anchor" href="#英文介面對照" aria-label="連結到這一段">#</a></h2>
+<div class="tabs" data-tabs="2od8jp"><div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="0">常用詞綴</button><button type="button" role="tab" aria-selected="false" data-tab="1">聊天縮寫</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><p class="tab-name">常用詞綴</p><p>交易站可以直接貼右邊的英文搜尋。</p>
+<div class="table compact"><table><thead><tr><th>想找</th><th>英文詞綴</th></tr></thead><tbody><tr><td data-label="想找">最大生命（總計）</td><td data-label="英文詞綴"><code>+# total maximum Life</code></td></tr><tr><td data-label="想找">元素抗性（總計）</td><td data-label="英文詞綴"><code>+#% total Elemental Resistance</code></td></tr><tr><td data-label="想找">全能力（總計）</td><td data-label="英文詞綴"><code>+# total to all Attributes</code></td></tr><tr><td data-label="想找">能量護盾（總計）</td><td data-label="英文詞綴"><code>+# total maximum Energy Shield</code></td></tr><tr><td data-label="想找">混沌抗性</td><td data-label="英文詞綴"><code>#% to Chaos Resistance</code></td></tr><tr><td data-label="想找">移動速度</td><td data-label="英文詞綴"><code>#% increased Movement Speed</code></td></tr><tr><td data-label="想找">精魂</td><td data-label="英文詞綴"><code># to Spirit</code></td></tr><tr><td data-label="想找">物品稀有度</td><td data-label="英文詞綴"><code>#% increased Rarity of Items found</code></td></tr><tr><td data-label="想找">攻擊速度</td><td data-label="英文詞綴"><code>#% increased Attack Speed</code></td></tr><tr><td data-label="想找">暴擊率</td><td data-label="英文詞綴"><code>#% increased Critical Hit Chance</code></td></tr><tr><td data-label="想找">暴擊傷害</td><td data-label="英文詞綴"><code>#% increased Critical Damage Bonus</code></td></tr><tr><td data-label="想找">投射物技能等級</td><td data-label="英文詞綴"><code># to Level of all Projectile Skills</code></td></tr><tr><td data-label="想找">召喚物技能等級</td><td data-label="英文詞綴"><code># to Level of all Minion Skills</code></td></tr><tr><td data-label="想找">陷阱技能等級</td><td data-label="英文詞綴"><code># to Level of all Trap Skills</code></td></tr><tr><td data-label="想找">冷卻恢復</td><td data-label="英文詞綴"><code>#% increased Cooldown Recovery Rate</code></td></tr><tr><td data-label="想找">擊殺回魔</td><td data-label="英文詞綴"><code>Gain # Mana per enemy killed</code></td></tr><tr><td data-label="想找">護符欄位</td><td data-label="英文詞綴"><code>Has # Charm Slot</code></td></tr><tr><td data-label="想找">還有空前綴／空後綴</td><td data-label="英文詞綴"><code># Empty Prefix Modifiers</code>、<code># Empty Suffix Modifiers</code></td></tr></tbody></table></div>
+<p>其他詞綴在這個專案裡用 <code>node tools/cli.mjs stat &quot;中文詞綴&quot;</code> 查得到官方英文。</p></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><p class="tab-name">聊天縮寫</p><div class="table compact"><table><thead><tr><th>縮寫</th><th>意思</th></tr></thead><tbody><tr><td data-label="縮寫"><code>ex</code></td><td data-label="意思"><a class="nm n-item" href="https://poe2db.tw/tw/Exalted_Orb" target="_blank" rel="noopener">崇高石</a><span class="en"> Exalted Orb</span></td></tr><tr><td data-label="縮寫"><code>div</code></td><td data-label="意思"><a class="nm n-item" href="https://poe2db.tw/tw/Divine_Orb" target="_blank" rel="noopener">神聖石</a><span class="en"> Divine Orb</span></td></tr><tr><td data-label="縮寫"><code>c</code>、<code>chaos</code></td><td data-label="意思"><a class="nm n-item" href="https://poe2db.tw/tw/Chaos_Orb" target="_blank" rel="noopener">混沌石</a><span class="en"> Chaos Orb</span></td></tr><tr><td data-label="縮寫"><code>alch</code></td><td data-label="意思"><a class="nm n-item" href="https://poe2db.tw/tw/Orb_of_Alchemy" target="_blank" rel="noopener">點金石</a><span class="en"> Orb of Alchemy</span></td></tr><tr><td data-label="縮寫"><code>vaal</code></td><td data-label="意思"><a class="nm n-item" href="https://poe2db.tw/tw/Vaal_Orb" target="_blank" rel="noopener">瓦爾寶珠</a><span class="en"> Vaal Orb</span></td></tr><tr><td data-label="縮寫"><code>annul</code></td><td data-label="意思"><a class="nm n-item" href="https://poe2db.tw/tw/Orb_of_Annulment" target="_blank" rel="noopener">無效石</a><span class="en"> Orb of Annulment</span></td></tr><tr><td data-label="縮寫"><code>ilvl</code></td><td data-label="意思">物品等級，決定能出現哪些詞綴</td></tr><tr><td data-label="縮寫"><code>t1</code>、<code>t2</code></td><td data-label="意思">頂階、次階詞綴</td></tr><tr><td data-label="縮寫"><code>WTB</code>／<code>WTS</code></td><td data-label="意思">收購／出售</td></tr><tr><td data-label="縮寫"><code>ho</code></td><td data-label="意思">藏身處</td></tr><tr><td data-label="縮寫"><code>sec</code>、<code>in map</code></td><td data-label="意思">等一下、正在打地圖</td></tr><tr><td data-label="縮寫"><code>ty</code>、<code>gl</code></td><td data-label="意思">謝謝、祝好運</td></tr></tbody></table></div></div></div>
+<p>想讓交易站直接顯示中文，看 <a href="plugins-and-tools-1.0.html#交易站中文化">工具與擴充套件</a>。</p>
+<h2 id="換通貨怎麼換比較好">換通貨怎麼換比較好<a class="anchor" href="#換通貨怎麼換比較好" aria-label="連結到這一段">#</a></h2>
+<ul><li><strong>先看行情再掛單。</strong> 選好兩種通貨，在比例上按住 <kbd>Alt</kbd>，會看到其他人的掛單。</li><li><strong>不急就掛好一點的比例。</strong> 掛單會留著，成交後到安潔那裡領。</li><li><strong>大筆存成神聖石。</strong> 價格漲跌比零散通貨小，倉庫也省空間。</li><li>目前的價格在 <a href="prices-conquerors-of-wraeclast.html">國際服物價表</a>，1 神聖 = <span class="price">319</span> 崇高（<span class="price">2026-12-24</span> 快照）。</li></ul>
+<h2 id="要賣東西">要賣東西<a class="anchor" href="#要賣東西" aria-label="連結到這一段">#</a></h2>
+<p>定價、上架和商人倉庫頁的用法都在 <a href="../05-endgame/loot-and-selling-1.0.html">撿什麼、怎麼賣</a>。一句話版本：可堆疊的丟通貨交易所，裝備放進商人倉庫頁，參考最便宜的 5–10 筆定價。</p>
+<details class="fold"><summary>用這個專案的指令查價、產生搜尋連結</summary><div class="fold-body"><p>需要在電腦上打開這個專案的資料夾，執行 Node 指令。中文名稱和詞綴會自動轉成交易站的英文代號。</p>
+<div class="copy lang-powershell"><div class="copy-bar"><span>查價格</span><button type="button" data-copy>複製</button></div><pre><code>node tools/cli.mjs price 神聖石</code></pre></div>
+<div class="copy lang-powershell"><div class="copy-bar"><span>產生搜尋連結，加 --live 會直接列出最便宜的幾筆</span><button type="button" data-copy>複製</button></div><pre><code>node tools/cli.mjs trade 紅玉戒指 --stat &quot;火焰抗性&gt;=20&quot; --max-price 50</code></pre></div>
+<div class="copy lang-powershell"><div class="copy-bar"><span>查詞綴的官方英文與代號</span><button type="button" data-copy>複製</button></div><pre><code>node tools/cli.mjs stat &quot;移動速度&quot;</code></pre></div>
+<div class="copy lang-powershell"><div class="copy-bar"><span>更新行情</span><button type="button" data-copy>複製</button></div><pre><code>node tools/cli.mjs economy</code></pre></div></div></details>
+<h2 id="資料來源">資料來源<a class="anchor" href="#資料來源" aria-label="連結到這一段">#</a></h2>
+<p>市集與通貨交易所的操作參考 <a href="https://outputlag.com/guides/path-of-exile-2-price-check-trade-site-exiled-exchange-2/" target="_blank" rel="noopener" class="ext">Outputlag 查價指南</a> 與 <a href="https://almost.trade/articles/how-to-sell-items-in-poe2" target="_blank" rel="noopener" class="ext">Almost 賣裝指南</a>。詞綴的英文取自官方交易站資料。汙染物品可以更換符文見 <a href="https://poe2wiki.net/wiki/Corrupted" target="_blank" rel="noopener" class="ext">poe2wiki Corrupted</a> 與 <a href="https://poe2wiki.net/wiki/Item_socket" target="_blank" rel="noopener" class="ext">Item socket</a>。</p>
+<nav class="pager" aria-label="上一篇與下一篇"><a class="prev" href="../02-classes/index.html"><small>← 上一篇</small>職業與昇華</a><a class="next" href="prices-conquerors-of-wraeclast.html"><small>下一篇 →</small>通貨價格快照</a></nav>
+</main>
+<aside class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ol><li class="l2"><a href="#兩個地方買不同的東西">兩個地方，買不同的東西</a></li><li class="l2"><a href="#買一件裝備五步">買一件裝備，五步</a></li><li class="l2"><a href="#不要踩的坑">不要踩的坑</a></li><li class="l2"><a href="#英文介面對照">英文介面對照</a></li><li class="l2"><a href="#換通貨怎麼換比較好">換通貨怎麼換比較好</a></li><li class="l2"><a href="#要賣東西">要賣東西</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></aside>
+</div>
+<footer class="foot">個人整理的非官方攻略。遊戲名稱、圖示與資料屬於 Grinding Gear Games；數值依 PoE2DB 與 PoB2 查證。</footer>
+<script src="../../assets/site.js"></script>
 </body>
 </html>

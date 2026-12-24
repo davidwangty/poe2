@@ -1,65 +1,114 @@
-# 第 1–6 章劇情攻略與永久獎勵檢查清單 (Acts 1–6)
+<!-- meta: updated=2026-12-24; version=1.0.1; time=5 分鐘; for=剛打完第 6 章、想確認永久獎勵有沒有漏拿的人 -->
 
-> 完整跑完 1.0 六章劇情可永久取得：**24 點武器套裝天賦點數 (Weapon Set Passive Skill Points)**、**100 點永久精魂 (Permanent Spirit)**、多項元素抗性與生命／魔力／實用加成。
->
-> **快速檢查漏拿天賦點:** 在遊戲聊天視窗輸入 `/passives` 即可查看已取得與遺漏的任務天賦點！
+# 戰役永久獎勵檢查清單
 
----
+戰役裡的永久獎勵幾乎都來自支線和可跳過的頭目，主線衝太快很容易漏。**它們不會過期**：地圖保持原本的等級，80 級回去拿一個通常只要幾分鐘。
 
-## 永久獎勵總覽檢查清單
+> [!KEY] 全部拿齊應該有這些
+> - 武器套裝天賦點 **24 點**（12 個來源，每個 2 點）
+> - 精魂 **+100**（30 + 30 + 40）
+> - 冰冷抗性 **+10%**、火焰抗性 **+10%**、閃電抗性 **+20%**
+> - 最大生命 **+20** 與 **增加 5%**、最大魔力 **增加 5%**
+> - 護符欄位 **+1**
+> - 3 個刺青，加上 4 個「多選一」的加成（選錯了可以在天賦樹中間的圖示上改選）
 
-### Act 1 — 奧格姆 (Ogham)
-- [ ] **+10% 冰冷抗性 (Cold Resistance):** 擊敗冷酷之森／相關支線頭目取得 **凜冬狼的頭顱 (Head of the Winter Wolf)** 右鍵使用
-- [ ] **+20 最大生命 (Maximum Life):** 取得 **燭光精髓 (Candlemass Essence)** 右鍵使用
-- [ ] **+30 永久精魂 (Spirit):** 擊敗迷霧之王 (The King in the Mists) 取得 **寶石花顱骨 (Gembloom Skull)** 右鍵使用
-- [ ] **+2 武器套裝天賦點:** 擊敗鴉鈴 (Crowbell) 等支線頭目取得 **專精之書 (Book of Specialisation)**
-- [ ] **+2 武器套裝天賦點:** 烏娜的魯特琴 (Una's Lute) 支線任務獎勵
-- [ ] **拆解台 (Salvage Bench):** 尋找鍛造工具 (Renly's Tools) 解鎖拆解裝備取得工匠石碎片
+## 一分鐘找出漏了什麼
 
-### Act 2 — 瓦斯提里沙漠 (Vastiri)
-- [ ] **第一次昇華試煉解鎖 (Trial of the Sekhemas / 絲克瑪試煉):** 擊敗叛徒芭芭拉取得 **芭芭拉的巨靈之幣 (Balbala's Barya)**，前往絲克瑪試煉拿取第 1–2 點昇華天賦
-- [ ] **+10% 閃電抗性 (Lightning Resistance):** 支線祭壇／姊妹雕像獎勵
-- [ ] **+2 武器套裝天賦點:** 擊敗卡巴拉 (Kabala, Constrictor Queen) 取得專精之書
-- [ ] **+2 武器套裝天賦點:** 傳統的信件 (Tradition's Toll) 等支線任務
-- [ ] **永久聖物擇一 (Relic Choice):** 在毒蛇神殿／選擇護符藥劑充能或魔力回復（可回頭更換）
+<!-- steps -->
+1. **打開天賦樹，移到最中間的職業圖。** 圍著它的那一圈小圖示就是所有戰役加成，還沒拿的會顯示成問號。
+2. **看武器套裝天賦點的總數。** 少於 24 代表漏了書，每少 2 點就是少一本。
+3. **打開世界地圖，按住 <kbd>Alt</kbd>。** 沒領的永久獎勵會有一個帶小「+」的圖示。用上方的章節分頁一章一章看。
+4. **傳送過去拿。** 拿到的書、顱骨、藥水都要 **右鍵使用** 才算數，記得檢查背包。
 
-### Act 3 — 瓦爾叢林與阿茲瓦特 (Utzaal / Vaal)
-- [ ] **第二次昇華試煉解鎖 (Trial of Chaos / 混沌試煉):** 取得 **奇美拉銘刻最後通牒 (Chimeral Inscribed Ultimatum)** 挑戰混沌試煉，拿取第 3–4 點昇華天賦
-- [ ] **+30 永久精魂 (Spirit):** 擊敗阿札克沼澤 Ignagduk（沼澤女巫）取得 **寶石花顱骨**
-- [ ] **+10% 火焰抗性 (Fire Resistance):** 擊敗黑顎 (Blackjaw) 取得火焰核心交給 NPC
-- [ ] **+2 武器套裝天賦點:** 擊敗威猛銀背獸 (Mighty Silverfist) 取得專精之書
-- [ ] **+2 武器套裝天賦點:** 犧牲之心 (Sacrificial Heart) 獻祭任務
-- [ ] **劇毒密室藥劑擇一 (Venom Draught):** 從三種永久增益擇一（暈眩門檻／元素異常門檻／魔力回復，**選擇後不可更改**，依流派慎重挑選）
+> [!TIP] 只想先補最有價值的
+> 照這個順序：第 5 章 **寶石殼顱骨**（精魂 +40）→ 其他兩個顱骨（各 +30）→ 缺的書（每本 2 點武器套裝天賦點）→ 抗性 → 生命與魔力。
 
-### Act 4 — 卡魯群島 (Karui Archipelago / Ngamakanui)
-- [ ] **+2 武器套裝天賦點:** 島嶼探索與頭目支線專精之書
-- [ ] **+2 武器套裝天賦點:** 額外支線頭目專精之書
-- [ ] **永久屬性／抗性獎勵:** 完成島嶼神像與紋身相關支線（詳見地圖上帶有 `+` 頭目圖示的區域）
-- [ ] **檢視世界地圖圖示:** PoE2 地圖上的頭目與獎勵點在**未領取時會保持高亮**，領取後會變暗／打勾，推圖時務必打開 `U` 檢查每個區域的圖示！
+## 第 1 章
 
-### Act 5 — 重返奧瑞亞 (Oriath — 1.0 新增)
-- [ ] **+5% 最大生命 (Increased Maximum Life):** *The Cisterns（蓄水池）* — 完成任務「Restoring The Supply」（摧毀水車上的蟲巢），使用 **Mysterious Vial（神秘藥瓶）**
-- [ ] **+2 武器套裝天賦點:** *The Grand Arena（大競技場）* — 完成任務「Dear Veronica」，擊敗頭目 **Thrax, Cyclops of Thrarthus**
-- [ ] **+40 永久精魂 (Spirit):** *Blighted Crypt（枯萎墓穴）* — 完成任務「The Blighted」，摧毀 **Heart of the Blight** 取得 **Gemcrust Skull** 並使用
-- [ ] **+2 武器套裝天賦點:** *Den of Pleasure（歡愉之巢）* — 擊敗支線頭目 **Armando, The Showman**
+- [ ] **冰冷抗性 +10%**：皆伐 (Clearfell)，擊敗 **腐敗獸群．貝伊拉 (Beira of the Rotten Pack)**，使用 **凜冬狼的頭顱 (Head of the Winter Wolf)**
+- [ ] **武器套裝天賦點 +2**：獵場 (Hunting Grounds)，擊敗 **鴉鈴 (The Crowbell)**
+- [ ] **精魂 +30**：弗雷索恩 (Freythorn)，擊敗 **迷霧之王 (The King in the Mists)**，使用 **寶石花顱骨 (Gembloom Skull)**。這張圖在獵場旁邊，主線不會經過
+- [ ] **武器套裝天賦點 +2**：奧格姆農地 (Ogham Farmlands)，找到 **烏娜的魯特琴 (Una's Lute)** 交還給烏娜
+- [ ] **最大生命 +20**：奧格姆宅第 (Ogham Manor)，擊敗 **存活儀式．燭光 (Candlemass, the Living Rite)**，使用燭光精髓
 
-### Act 6 — 暮光教團與巨獸 (1.0 終章)
-- [ ] 依序推進主線並留意大地圖上的高亮支線頭目圖示，補齊最後的專精之書（總計達 **24 點武器套裝天賦**）與永久加成。
-- [ ] 通關第 6 章後直接解鎖 **異界輿圖 (Atlas of Worlds)** 與終局要塞系統。
+## 第 2 章
 
----
+- [ ] **武器套裝天賦點 +2**：凱斯城 (Keth)，擊敗 **蟒蛇女王．卡巴拉 (Kabala, Constrictor Queen)**。她不擋路，很容易走過頭
+- [ ] **護符欄位 +1，再選一個加成**：任務 **遠古誓言 (Ancient Vows)**。到凱斯城和骨坑 (The Bone Pits) 各打出一個部落聖物，放進 **泰坦之谷 (Valley of the Titans)** 的祭壇。聖物是怪物隨機掉的，沒看到就把那張圖清乾淨
+- [ ] **武器套裝天賦點 +2**：任務 **傳統的代價 (Tradition's Toll)**。在戴斯哈 (Deshar) 一座塔底的屍體上拿到遺書，交給車隊的 **夏布林 (Shambrin)**
+- [ ] **閃電抗性 +10%**：戴斯哈尖塔 (The Spires of Deshar)，啟動 **卡洛翰的姐妹 (Sisters of Garukhan)** 神殿
 
-## 昇華試煉進度 (Ascendancy Points: 8 點總計)
+> [!NOTE] 部落聖物選哪一邊
+> 選卡巴拉部落：護符獲得的充能增加 30%。選太陽部落：護符持續時間增加 30%。不知道選什麼就選充能，護符比較常有得用。
 
-| 昇華階段 | 獲得點數 | 取得方式（二擇一皆可） |
-| --- | --- | --- |
-| 第 1 次昇華 | 2 點 (累計 2) | 絲克瑪試煉 (Trial of the Sekhemas) 1 層 / 混沌試煉 4 房 |
-| 第 2 次昇華 | 2 點 (累計 4) | 混沌試煉 (Trial of Chaos) 4 房 / 絲克瑪試煉 2 層 |
-| 第 3 次昇華 | 2 點 (累計 6) | 絲克瑪試煉 3 層（區等 60+ 巨靈之幣） / 混沌試煉 7 房 |
-| 第 4 次昇華 | 2 點 (累計 8) | 絲克瑪試煉 4 層（擊敗時間領主 Zarokh） / 混沌試煉 10 房 + 試煉大師 |
+## 第 3 章
 
-## 拓荒速通小技巧
-1. **商人裝備必看:** 每次升級商店都會刷新，前期缺武器傷害或移動速度鞋子（`#% increased Movement Speed`）優先翻商店與賭博商人。
-2. **善用檢查點傳送:** 同地圖內可直接點擊已解鎖的檢查點 (Checkpoint) 瞬間移動，節省大量跑圖時間。
-3. **抗性優先級:** 隨著章節推進會有永久抗性懲罰，進終局前盡量靠裝備與符文 (Runes) 把火／冰／電抗補滿至 75%。
-4. **查詢原始任務物品資料:** 可直接查閱 [PoE2DB Quest 參考頁](../90-reference/poe2db/Quest.md) 與 [Act 參考頁](../90-reference/poe2db/Act.md)。
+- [ ] **武器套裝天賦點 +2**：叢林遺跡 (Jungle Ruins)，擊敗 **神威銀拳 (Mighty Silverfist)**
+- [ ] **劇毒藥水三選一**：任務 **滑行死者 (The Slithering Dead)**。到劇毒墓穴 (The Venom Crypts) 的屍體上拿屍蛇毒液，交給高地神塔營地的 **瑟維 (Servi)**
+- [ ] **火焰抗性 +10%**：吉卡尼的機械迷城 (Jiquani's Machinarium)，擊敗 **遺忘的黑顎 (Blackjaw, the Remnant)**，使用火焰核心
+- [ ] **精魂 +30**：阿札克泥沼 (The Azak Bog)，擊敗 **沼澤女巫．尹娜杜克 (Ignagduk, the Bog Witch)**，使用 **傑洛特顱骨 (Gemrot Skull)**。這張圖是死路，主線不會進去
+- [ ] **武器套裝天賦點 +2**：阿戈拉 (Aggorat)，帶著 **獻祭匕首 (Sacrificial Dagger)** 到祭壇獻祭一顆 **犧牲之心 (Sacrificial Heart)**。兩樣都會從第 3 章後段的瓦爾怪物身上掉
+
+> [!NOTE] 劇毒藥水選哪一瓶
+> - **明晰**：魔力回復率增加 25%。缺魔力的技能流派選這個。
+> - **隱匿**：元素異常狀態門檻增加 30%。怕冰凍、感電就選這個。
+> - **岩石**：暈眩門檻增加 25%。近戰、常被打斷的流派選這個。
+
+## 第 4 章
+
+島嶼沒有固定順序，全部從金司馬區找瑪寇魯搭船。
+
+- [ ] **武器套裝天賦點 +2**：任務 **暗黑迷霧 (Dark Mists)**。凱吉灣 (Kedge Bay) → 旅程之末 (Journey's End)，擊敗哈特林船長，釋放 **芙雷雅．哈特林 (Freya Hartlin)**，再擊敗 **恐懼造物．歐姆弗畢亞 (Omniphobia, Fear Manifest)**，回金司馬區找 **圖貞 (Tujen)** 領書
+- [ ] **武器套裝天賦點 +2**：亡者之殿 (Halls of the Dead)，擊敗 **白之亞瑪 (Yama The White)**，把 **銀幣 (Silver Coin)** 交給娜瓦莉，使用 **悉妮蔻拉的刺青 (Tattoo of Hinekora)**
+- [ ] **最大魔力增加 5%**：悉妮蔻拉之眼 (Eye of Hinekora)，在靠近終點的娜瓦莉安息處悼念
+- [ ] **三個刺青，每個二選一**：亡者之殿的三場先祖試煉。敏捷 +5 或閃電抗性 +5%；智慧 +5 或冰冷抗性 +5%；力量 +5 或火焰抗性 +5%
+- [ ] **教誨二選一**：任務 **部落藥術 (Tribal Medicine)**。瓦卡帕努島 (Whakapanu Island) 擊敗 **大白鯊 (Great White One)**，把鯊魚鰭交給 **凱馬拿 (Kaimana)**
+- [ ] **藥劑回復二選一**：廢棄監獄 (Abandoned Prison) 的 **正義女神 (Goddess of Justice)** 雕像，生命或魔力回復增加 30%。禮拜堂鎖著，鑰匙就在監獄裡
+- [ ] **閃電抗性 +10%**：金氏島 (Isle of Kin)，擊敗 **眼盲巨獸 (The Blind Beast)**，使用 **硫酸藥劑 (Sulphite Potion)**
+
+> [!NOTE] 岡姆還是萊基亞塔
+> **岡姆的教誨 (Kaom's Lesson)**：護甲、閃避、能量護盾都增加 30%，任何流派都有用。**萊基亞塔的教誨**：15% 護甲套用到元素傷害、偏斜值等於閃避值的 12%、能量護盾更快開始充能 12%，適合專堆護甲或閃避的角色。
+
+悉妮蔻拉之眼要先在金氏島的下一張圖打倒頭目、救出被關的長老才會開。
+
+## 第 5 章
+
+主線會直接從這四個獎勵旁邊走過，漏一整章就少了 4 點武器套裝天賦點、40 精魂和 5% 生命。
+
+- [ ] **精魂 +40**：任務 **凋落者 (The Blighted)**。凋落陵墓 (Blighted Crypt) 裡清掉凋落怪物，擊敗 **凋落憎惡 (Blighted Revulsion)**，使用 **寶石殼顱骨 (Gemcrust Skull)**
+- [ ] **武器套裝天賦點 +2**：任務 **親愛的維洛妮卡 (Dear Veronica)**。在守護神廣場 (Plaza of Patrons) 召喚 **瑟卓斯 (Cedrus)**，到衛士角鬥場 (The Grand Arena) 擊敗 **特拉特斯獨眼巨人．薩克斯 (Thrax, Cyclops of Trarthus)**，撿起維洛妮卡，回藏匿處領書
+- [ ] **武器套裝天賦點 +2**：任務 **快樂與痛苦 (Pleasure and Pain)**。從墮落莊園 (Fallen Estates) 或地窖迴廊 (The Undercroft) 進入 **逸樂之窟 (Den of Pleasure)**，擊敗 **墮落邪豬．歐爾曼多 (Armando, the Showman)**，撿起地上的書
+- [ ] **最大生命增加 5%**：任務 **恢復補給線 (Restoring the Supply)**。和藏匿處的 **艾爾維尼 (Elwynian)** 交談，到蓄水池 (The Cisterns) 打掉水車上的蟑螂巢，回去領 **神秘藥罈 (Mysterious Vial)** 喝掉
+
+> [!TIP] 找不到入口
+> 到地窖迴廊裡的臨時牢房找一個瘋癲的男子，他會指出凋落陵墓和逸樂之窟的位置。
+
+## 第 6 章
+
+兩本書都在主線上，但都要等它掉下來。
+
+- [ ] **武器套裝天賦點 +2**：歐莉雅娜之夢 (Oriana's Dream)，擊敗 **支離破碎．歐莉雅娜 (Oriana, the Fractured)**。書可能要等 30 秒左右才掉，先別急著走
+- [ ] **武器套裝天賦點 +2**：夢魘核心 (Nexus of Nightmare)，擊敗巨獸。離開前先看背包有沒有書
+
+## 進入輿圖以後還有
+
+這些不算在上面的總數裡，做終局任務時會拿到。
+
+| 加成 | 來源 |
+| --- | --- |
+| 武器套裝天賦點 +2 | 高地神塔庇護所的多里亞尼給的專精之書 |
+| 天賦點 +1 | [天選之所](../05-endgame/mapping-roadmap-1.0.md#步驟-6聖祖殿聖母殿與神聖仲裁者)，不必先打贏神聖仲裁者 |
+| 最大生命與魔力 5%、全元素抗性 +5%、精魂 +10、武器套裝天賦點 +1 | [探險任務線](../05-endgame/league-mechanics-1.0.md#探險) 的四位頭目，各給一項 |
+
+昇華點數的條件與打法另外寫在 [昇華試煉](../05-endgame/ascendancy-trials-1.0.md)。
+
+## 還在練等的人
+
+- **每章升級後都看一次商人。** 商店會隨等級刷新，武器和有移動速度的鞋子優先。
+- **死在頭目前先看抗性。** 每過一章抗性懲罰就加重 10%，第 6 章是 −50%，進輿圖後是 −60%。
+- **用檢查點傳送。** 同一張圖裡，點已經開過的檢查點就能瞬間移動。
+- **第 3 章的歐羅克營火** 有一個籃子會給低階工匠石，用來替主力技能開第 3 個輔助孔。
+
+## 資料來源
+
+任務步驟、地點與獎勵文字取自 PoE2DB 的 [任務頁](https://poe2db.tw/tw/Quest) 與各任務的繁中頁面。各章清單、總數和檢查方法參考 [Outputlag 永久獎勵清單](https://outputlag.com/guides/path-of-exile-2-permanent-campaign-buffs-rewards-checklist/)、[第 4 章](https://outputlag.com/guides/path-of-exile-2-act-4-secrets-bosses-kingsmarch-missables/)、[第 5 章](https://outputlag.com/guides/path-of-exile-2-act-5-secrets-lumerius-gemcrust-skull-oriath/) 與 [第 6 章](https://outputlag.com/guides/path-of-exile-2-act-6-secrets-the-beast-dreams-oriana/)。原始任務資料見 [PoE2DB Quest 參考頁](../90-reference/poe2db/Quest.md)。

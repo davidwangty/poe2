@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { buildSite, HAND_MADE } from '../tools/lib/site.mjs';
 import { checkNames, norm } from '../tools/lib/names.mjs';
 import { checkPrices } from '../tools/lib/live-prices.mjs';
+import { renderAtlas } from '../tools/lib/render-atlas-tree.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8').replace(/\r\n/g, '\n');
@@ -36,7 +37,10 @@ for (const u of pr.unknown) errors.push(`價格標記找不到物品：${u}`);
 if (pr.stale) errors.push(`${pr.stale} 個價格不是最新快照，執行 node tools/cli.mjs refresh-prices`);
 if (pr.ageDays > 5) warns.push(`價格快照是 ${pr.date}，已經 ${pr.ageDays} 天，建議執行 node tools/cli.mjs economy`);
 
-// 4. pages still written by hand: local links and images must exist
+// 4. Atlas pictures and lists come from tools/lib/atlas-specs.mjs
+for (const f of renderAtlas({ write: false }).stale) errors.push(`${f}: 和 atlas-specs.mjs 不同步，執行 node tools/cli.mjs render-atlas`);
+
+// 5. pages still written by hand: local links and images must exist
 for (const f of HAND_MADE) {
   if (!fs.existsSync(path.join(ROOT, f))) { errors.push(`${f}: 檔案不存在`); continue; }
   const html = read(f).replace(/<!--[\s\S]*?-->/g, '').replace(/<script(?![^>]*src=)[\s\S]*?<\/script>/g, '');
