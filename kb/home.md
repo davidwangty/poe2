@@ -26,7 +26,7 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 <!-- /box -->
 
 <!-- cards -->
-- **[陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)** 丟陷阱自動引爆，1.0.1 冷卻規則有大改。
+- **[陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)** 丟陷阱存傷害，飛鏢自動抽出來。進輿圖先花約 20 崇高。
 - **[毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)** 清地圖只按一個鍵，約 100 崇高傷害變 7 倍，但比較脆。
 - **[酸液調和 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)** 先丟瓶子開荒，終局轉飛刃風暴。
 - **[召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)** 召喚物打，你站遠放詛咒和獻祭。

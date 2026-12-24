@@ -897,16 +897,16 @@ Show
     out: 'filters/10-Infiltrator-Trap-Campaign.filter',
     stageTitle: '階段 1：第 1–6 章劇情拓荒 (NeverSink 1.0 Semi-Strict + 潛伏者陷阱置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)
+# [CUSTOM OVERLAY] PoE2 1.0 陷阱潛伏者 (Trap Infiltrator)
 # 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
-# 幽影紫框 (RGB 168 85 247) = 本流派專屬裝備（陷阱武器 / 副手匕首 / EV-ES 雙防 / 移速鞋 / 核心傳奇）
-# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# 紫色框 = 這個流派會用到的裝備（陷阱、匕首、閃避和能量護盾防具、移速鞋、鍛鐵符文、傳奇）
+# 其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [INF-1] 流派核心傳奇基底 (苦行之履 / 迴光之跡 / 鬧鬼 / 阿茲里的蔑視 / 阿茲里的金履 / 明恩的慧心)
+# [INF-1] 會用到的傳奇基底：嗜血英雄（止血護符）、萌芽希望（解凍護符）、瑟絲可的湯匙（巫婆小刀）
 Show
     Rarity Unique
-    BaseType "Wrapped Sandals" "Silk Slippers" "Tattered Robe" "Gold Circlet" "Cinched Boots" "Amethyst Ring"
+    BaseType "Staunching Charm" "Thawing Charm" "Crone Knife"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 168 85 247 255
@@ -915,7 +915,7 @@ Show
     PlayEffect Purple
     MinimapIcon 0 Purple Star
 
-# [INF-2] 稀有陷阱武器 (主手核心！一律幽影紫亮框＋紫光柱，優先找 +全部陷阱技能等級 / 陷阱傷害 / 冷卻恢復)
+# [INF-2] 稀有陷阱：物理每秒傷害比手上的高就換
 Show
     Class == "Traps"
     Rarity Rare
@@ -927,8 +927,7 @@ Show
     PlayEffect Purple Temp
     MinimapIcon 1 Purple Hexagon
 
-# [INF-3] 白藍陷阱武器基底 (拓荒方便用蛻變→增幅→富豪點出 +陷阱等級武器)
-# [INF-TRAP-4] 藍陷阱武器基底 (拓荒隱藏一般白裝)
+# [INF-3] 魔法陷阱：看物理傷害
 Show
     Class == "Traps"
     Rarity Magic
@@ -937,7 +936,7 @@ Show
     SetBorderColor 168 85 247 220
     SetBackgroundColor 24 12 38 225
 
-# [INF-4] 稀有匕首 (武器組 II 副手開暗影斗篷 Shroud 用)
+# [INF-4] 稀有匕首：放武器組 II，用虛空匕首和暗影斗篷
 Show
     Class == "Daggers"
     Rarity Rare
@@ -948,7 +947,7 @@ Show
     SetBackgroundColor 26 12 42 230
     MinimapIcon 2 Purple Triangle
 
-# [INF-5] 高能量護盾稀有頭盔 (吃 Subterfuge Mask：每 1 ES 轉 +2 閃避！)
+# [INF-5] 能量護盾稀有頭盔：看生命和抗性
 Show
     Class == "Helmets"
     Rarity Rare
@@ -960,7 +959,7 @@ Show
     PlayEffect Purple Temp
     MinimapIcon 2 Purple Hexagon
 
-# [INF-6] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
+# [INF-6] 鞋子：看移動速度
 Show
     Class == "Boots"
     Rarity Rare
@@ -979,7 +978,7 @@ Show
     SetBorderColor 168 85 247 180
     SetBackgroundColor 22 14 36 210
 
-# [INF-7] 閃避 / EV-ES 稀有防具 (胸甲吃 Spectral Ward ＋ 卡迪根的熔爐符文保護！自動避開純護甲重裝)
+# [INF-7] 閃避、能量護盾的稀有胸甲和手套
 Show
     Class == "Body Armours" "Gloves"
     Rarity Rare
@@ -989,7 +988,7 @@ Show
     SetBorderColor 168 85 247 235
     SetBackgroundColor 26 14 42 230
 
-# [INF-8] 精魂項鍊基底 (Solar Amulet) & 紫晶混抗戒 (Amethyst Ring)
+# [INF-8] 日耀項鍊（陷阱技能等級）、紫晶戒指（攻擊附加物理傷害）
 Show
     Class == "Amulets" "Rings"
     Rarity <= Rare
@@ -999,6 +998,17 @@ Show
     SetBorderColor 168 85 247 245
     SetBackgroundColor 38 22 48 235
     MinimapIcon 2 Yellow Circle
+
+# [INF-9] 要插的符文：鍛鐵符文（陷阱的物理傷害）、肉體符文（生命）
+Show
+    BaseType "Iron Rune" "Body Rune"
+    SetFontSize 38
+    SetTextColor 216 180 254 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 30 14 48 240
+    PlayAlertSound 2 220
+    PlayEffect Purple
+    MinimapIcon 1 Purple Diamond
 
 ${CLEAN_CAMPAIGN_WHITES}
 # ==============================================================================
@@ -1012,14 +1022,15 @@ ${CLEAN_CAMPAIGN_WHITES}
     out: 'filters/11-Infiltrator-Trap-EarlyMaps.filter',
     stageTitle: '階段 2：異界初期 T1–T10 (NeverSink 1.0 Strict + 潛伏者陷阱置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)
+# [CUSTOM OVERLAY] PoE2 1.0 陷阱潛伏者 (Trap Infiltrator)
 # 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 紫色框 = 這個流派會用到的裝備
 # ==============================================================================
 
-# [INF-1] 流派核心傳奇基底 (鬧鬼 / 阿茲里的蔑視 / 阿茲里的金履 / 明恩的慧心 / 迴光之跡)
+# [INF-1] 會用到的傳奇基底：嗜血英雄（止血護符）、萌芽希望（解凍護符）、瑟絲可的湯匙（巫婆小刀）
 Show
     Rarity Unique
-    BaseType "Tattered Robe" "Gold Circlet" "Cinched Boots" "Amethyst Ring" "Silk Slippers"
+    BaseType "Staunching Charm" "Thawing Charm" "Crone Knife"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 168 85 247 255
@@ -1028,20 +1039,22 @@ Show
     PlayEffect Purple
     MinimapIcon 0 Purple Star
 
-# [INF-2] 稀有陷阱武器 (一律高亮) 與 ilvl 75+ 白藍頂級陷阱做裝胚子
+# [INF-2] 稀有陷阱：物理每秒傷害 350 以上才換
 Show
     Class == "Traps"
     Rarity Rare
-    SetFontSize 42
+    SetFontSize 43
     SetTextColor 216 180 254 255
     SetBorderColor 168 85 247 255
     SetBackgroundColor 32 14 52 245
-    PlayAlertSound 2 210
+    PlayAlertSound 2 220
     PlayEffect Purple Temp
     MinimapIcon 1 Purple Hexagon
 
+# [INF-3] 致命陷阱、傑作陷阱、機械陷阱的底材：自己做武器用
 Show
     Class == "Traps"
+    BaseType == "Lethal Trap" "Masterwork Trap" "Mechanised Trap"
     Rarity <= Magic
     ItemLevel >= 75
     SetFontSize 38
@@ -1050,41 +1063,48 @@ Show
     SetBackgroundColor 24 12 38 235
     MinimapIcon 2 Purple Hexagon
 
-# [INF-3] 高能量護盾稀有頭盔 (吃 Subterfuge Mask 轉閃避)
+# [INF-4] 綠寶石：穿刺幅度、暴擊傷害、危險傷害
 Show
-    Class == "Helmets"
-    Rarity Rare
-    ItemLevel >= 65
-    BaseEnergyShield > 0
-    SetFontSize 39
+    Class == "Jewels"
+    BaseType == "Emerald"
+    Rarity <= Rare
+    SetFontSize 40
     SetTextColor 216 180 254 255
     SetBorderColor 168 85 247 245
-    SetBackgroundColor 30 14 48 235
-    MinimapIcon 2 Purple Hexagon
+    SetBackgroundColor 26 12 42 235
+    MinimapIcon 2 Purple Diamond
 
-# [INF-4] 閃避 / EV-ES 稀有胸甲、手套、移速鞋 (避開純護甲重裝)
+# [INF-5] 閃避、能量護盾的稀有防具：頭盔和胸甲看生命和抗性，手套看附加物理和暴擊率，鞋子看移動速度
 Show
-    Class == "Body Armours" "Gloves" "Boots"
+    Class == "Body Armours" "Helmets" "Boots" "Gloves"
     Rarity Rare
-    ItemLevel >= 65
     BaseArmour == 0
     SetFontSize 38
     SetTextColor 255 230 130 255
-    SetBorderColor 168 85 247 230
+    SetBorderColor 168 85 247 235
     SetBackgroundColor 26 14 42 230
 
-# [INF-5] ilvl 72+ 精魂項鍊 (Solar Amulet) & 紫晶混抗戒 (Amethyst Ring)
+# [INF-6] 日耀項鍊（陷阱技能等級）、紫晶戒指（攻擊附加物理傷害）、實用腰帶（護符欄）
 Show
-    Class == "Amulets" "Rings"
+    Class == "Amulets" "Rings" "Belts"
     Rarity <= Rare
-    ItemLevel >= 72
-    BaseType "Solar Amulet" "Amethyst Ring"
+    BaseType "Solar Amulet" "Amethyst Ring" "Utility Belt"
     SetFontSize 40
     SetTextColor 250 204 21 255
     SetBorderColor 168 85 247 245
     SetBackgroundColor 38 22 48 240
-    PlayEffect Yellow Temp
     MinimapIcon 2 Yellow Circle
+
+# [INF-7] 要插的符文：鍛鐵符文（陷阱的物理傷害）、肉體符文（生命）
+Show
+    BaseType "Iron Rune" "Body Rune"
+    SetFontSize 38
+    SetTextColor 216 180 254 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 30 14 48 240
+    PlayAlertSound 2 220
+    PlayEffect Purple
+    MinimapIcon 1 Purple Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
@@ -1097,15 +1117,15 @@ Show
     out: 'filters/12-Infiltrator-Trap-Endgame.filter',
     stageTitle: '階段 3：異界後期 T11–T15+ 高速刷圖 (NeverSink 1.0 Very-Strict + 潛伏者陷阱置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)
-# 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
-# 僅高亮流派核心傳奇與 ilvl 80+ 頂級陷阱武器／EV-ES 雙防／精魂項鍊與紫晶戒胚子
+# [CUSTOM OVERLAY] PoE2 1.0 陷阱潛伏者 (Trap Infiltrator)
+# 階段 3：異界後期 T11–T15+ — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 紫色框 = 這個流派會用到的裝備
 # ==============================================================================
 
-# [INF-1] 終局核心傳奇基底 (阿茲里的蔑視 / 阿茲里的金履 / 鬧鬼 / 明恩的慧心)
+# [INF-1] 會用到的傳奇基底：嗜血英雄（止血護符）、萌芽希望（解凍護符）、瑟絲可的湯匙（巫婆小刀）
 Show
     Rarity Unique
-    BaseType "Gold Circlet" "Cinched Boots" "Tattered Robe" "Amethyst Ring"
+    BaseType "Staunching Charm" "Thawing Charm" "Crone Knife"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 168 85 247 255
@@ -1114,54 +1134,65 @@ Show
     PlayEffect Purple
     MinimapIcon 0 Purple Star
 
-# [INF-2] ilvl 80+ 頂級陷阱武器做裝胚子與稀有直掉 (洗 +4/+5 陷阱技能等級 + 冷卻恢復)
+# [INF-2] 稀有陷阱：看物理每秒傷害、攻擊技能等級、暴擊率
 Show
     Class == "Traps"
-    Rarity <= Rare
-    ItemLevel >= 80
+    Rarity Rare
+    ItemLevel >= 74
     SetFontSize 43
     SetTextColor 216 180 254 255
     SetBorderColor 168 85 247 255
     SetBackgroundColor 32 14 52 245
     PlayAlertSound 2 220
-    PlayEffect Purple
+    PlayEffect Purple Temp
     MinimapIcon 1 Purple Hexagon
 
-# [INF-3] ilvl 80+ 頂級精魂項鍊 / 紫晶混抗戒
+# [INF-3] 致命陷阱、傑作陷阱、機械陷阱的底材：自己做武器用
 Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
+    Class == "Traps"
+    BaseType == "Lethal Trap" "Masterwork Trap" "Mechanised Trap"
+    Rarity <= Magic
     ItemLevel >= 80
-    BaseType "Solar Amulet" "Amethyst Ring"
-    SetFontSize 41
-    SetTextColor 250 204 21 255
-    SetBorderColor 168 85 247 255
-    SetBackgroundColor 38 22 48 245
-    PlayEffect Yellow Temp
-    MinimapIcon 1 Yellow Circle
-
-# [INF-4] ilvl 80+ 頂級能量護盾稀有頭盔 (吃 Subterfuge Mask)
-Show
-    Class == "Helmets"
-    Rarity Rare
-    ItemLevel >= 80
-    BaseEnergyShield > 0
-    SetFontSize 40
-    SetTextColor 216 180 254 255
-    SetBorderColor 168 85 247 255
-    SetBackgroundColor 30 14 48 240
+    SetFontSize 38
+    SetTextColor 233 213 255 255
+    SetBorderColor 168 85 247 235
+    SetBackgroundColor 24 12 38 235
     MinimapIcon 2 Purple Hexagon
 
-# [INF-5] ilvl 80+ 頂級 EV / EV-ES 稀有防具 (胸甲 / 手套 / 鞋子)
+# [INF-4] 綠寶石：穿刺幅度、暴擊傷害、危險傷害
 Show
-    Class == "Body Armours" "Gloves" "Boots"
+    Class == "Jewels"
+    BaseType == "Emerald"
+    Rarity <= Rare
+    ItemLevel >= 75
+    SetFontSize 40
+    SetTextColor 216 180 254 255
+    SetBorderColor 168 85 247 245
+    SetBackgroundColor 26 12 42 235
+    MinimapIcon 2 Purple Diamond
+
+# [INF-5] 閃避、能量護盾的稀有防具：頭盔和胸甲看生命和抗性，手套看附加物理和暴擊率，鞋子看移動速度
+Show
+    Class == "Body Armours" "Helmets" "Boots" "Gloves"
     Rarity Rare
     ItemLevel >= 80
     BaseArmour == 0
     SetFontSize 38
     SetTextColor 255 230 130 255
     SetBorderColor 168 85 247 235
-    SetBackgroundColor 26 14 42 235
+    SetBackgroundColor 26 14 42 230
+
+# [INF-6] 日耀項鍊（陷阱技能等級）、紫晶戒指（攻擊附加物理傷害）、實用腰帶（護符欄）
+Show
+    Class == "Amulets" "Rings" "Belts"
+    Rarity <= Rare
+    ItemLevel >= 80
+    BaseType "Solar Amulet" "Amethyst Ring" "Utility Belt"
+    SetFontSize 40
+    SetTextColor 250 204 21 255
+    SetBorderColor 168 85 247 245
+    SetBackgroundColor 38 22 48 240
+    MinimapIcon 2 Yellow Circle
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

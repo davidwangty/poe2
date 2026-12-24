@@ -168,6 +168,33 @@
       "requiresContext": "貧血|低血|35%",
       "severity": "warn",
       "reason": "處刑 (Execute)：只對生命 35% 以下（貧血）的目標有效，III 另外在自己貧血時有效。請寫明。"
+    },
+    {
+      "id": "living-lightning-needs-lightning",
+      "severity": "error",
+      "support": {
+        "zh": "活體閃電",
+        "en": "Living Lightning"
+      },
+      "requiresGuideMention": [
+        "附加閃電傷害"
+      ],
+      "reason": "活體閃電 (Living Lightning)：被輔助的技能打出「閃電擊中傷害」時才會觸發。物理攻擊沒有附加閃電傷害時完全不會出現，攻略要寫明閃電傷害從哪裡來。"
+    },
+    {
+      "id": "long-fuse-detonation-time",
+      "severity": "warn",
+      "support": {
+        "zh": "長引線",
+        "en": "Long Fuse"
+      },
+      "requiresGuideMention": [
+        "引爆時間",
+        "引信",
+        "更久才爆",
+        "慢"
+      ],
+      "reason": "長引線 (Long Fuse)：引爆傷害多 30%／35%，但引爆時間增加 50%／70%。攻略要寫明比較慢爆。"
     }
   ],
   "skillFacts": [

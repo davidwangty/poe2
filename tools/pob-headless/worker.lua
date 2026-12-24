@@ -12,7 +12,7 @@ local json = require("dkjson")
 local KEYS = { "FullDPS", "TotalDPS", "CombinedDPS", "AverageDamage", "AverageHit", "Speed", "HitChance", "CritChance", "CritMultiplier", "TotalDotDPS", "PoisonDPS", "IgniteDPS", "BleedDPS", "ImpaleDPS", "WithPoisonDPS", "WithIgniteDPS", "WithBleedDPS",
 	"TotalEHP", "Life", "EnergyShield", "Mana", "Ward", "Armour", "Evasion", "EvadeChance", "DeflectChance", "EffectiveBlockChance", "PhysicalMaximumHitTaken", "FireMaximumHitTaken", "ColdMaximumHitTaken", "LightningMaximumHitTaken", "ChaosMaximumHitTaken",
 	"FireResist", "ColdResist", "LightningResist", "ChaosResist", "FireResistOverCap", "ColdResistOverCap", "LightningResistOverCap", "LifeRegenRecovery", "LifeLeechGainRate", "LifeOnHitRate", "ManaCost", "ManaRegenRecovery", "ManaLeechGainRate",
-	"Str", "Dex", "Int", "ReqStr", "ReqDex", "ReqInt", "Spirit", "SpiritUnreserved", "FrenzyChargesMax", "MovementSpeedMod", "EffectiveMovementSpeedMod", "StunThreshold", "ProjectileCount", "AreaOfEffectRadius", "Cooldown" }
+	"Str", "Dex", "Int", "ReqStr", "ReqDex", "ReqInt", "Spirit", "SpiritUnreserved", "FrenzyChargesMax", "MovementSpeedMod", "EffectiveMovementSpeedMod", "StunThreshold", "ProjectileCount", "AreaOfEffectRadius", "Cooldown", "PhysicalStoredCombinedAvg" }
 
 local function pick(o)
 	local r = { }

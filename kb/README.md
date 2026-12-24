@@ -33,7 +33,7 @@
 
 - [流派總覽](06-builds/README.md)：還沒選流派，或想換流派的人
 - [滅世螺旋弓 潛伏者（你的角色）](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)：已經有滅世和兩把綠獠牙、Lv 80 上下的潛伏者
-- [陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)
+- [陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)：想從 Lv 1 玩陷阱，或剛帶暗影刺客進輿圖的人
 - [毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)：想從 Lv 1 玩中毒弓，或剛帶遊俠進輿圖的人
 - [酸液調和 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)
 - [召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)：想從 Lv 1 玩召喚，或剛帶女巫進輿圖的人
@@ -75,7 +75,7 @@
 - [研究紀錄：Ky 1.0 酸性靈藥 → 毒 BV 飛刃風暴追獵者（Acidic Concoction → Poison Blade Vortex Pathfinder）](06-builds/research/acidic-concoction-sources.md)
 - [研究紀錄：滅世螺旋弓 潛伏者](06-builds/research/doomfletch-spiral-volley-sources.md)
 - [研究紀錄：召喚軍團 獄火師](06-builds/research/infernalist-sources.md)
-- [潛伏者陷阱流 (Infiltrator Trap) — 國內外來源研究紀錄](06-builds/research/infiltrator-sources.md)
+- [研究紀錄：陷阱 潛伏者](06-builds/research/infiltrator-sources.md)
 - [研究紀錄：毒爆箭 追獵者](06-builds/research/pathfinder-sources.md)
 - [德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) — 國內外來源研究紀錄](06-builds/research/shaman-sources.md)
 - [輿圖天賦研究紀錄](05-endgame/research/atlas-1.0-sources.md)：想查證輿圖頁內容、或下次改版要重做的人
@@ -92,4 +92,4 @@
 
 ## 原始資料
 
-- [PoE2DB 參考頁](90-reference/poe2db/)：493 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+- [PoE2DB 參考頁](90-reference/poe2db/)：499 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據

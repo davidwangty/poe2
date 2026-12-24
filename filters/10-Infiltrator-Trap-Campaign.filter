@@ -1,14 +1,14 @@
 # ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Trap)
+# [CUSTOM OVERLAY] PoE2 1.0 陷阱潛伏者 (Trap Infiltrator)
 # 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
-# 幽影紫框 (RGB 168 85 247) = 本流派專屬裝備（陷阱武器 / 副手匕首 / EV-ES 雙防 / 移速鞋 / 核心傳奇）
-# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# 紫色框 = 這個流派會用到的裝備（陷阱、匕首、閃避和能量護盾防具、移速鞋、鍛鐵符文、傳奇）
+# 其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [INF-1] 流派核心傳奇基底 (苦行之履 / 迴光之跡 / 鬧鬼 / 阿茲里的蔑視 / 阿茲里的金履 / 明恩的慧心)
+# [INF-1] 會用到的傳奇基底：嗜血英雄（止血護符）、萌芽希望（解凍護符）、瑟絲可的湯匙（巫婆小刀）
 Show
     Rarity Unique
-    BaseType "Wrapped Sandals" "Silk Slippers" "Tattered Robe" "Gold Circlet" "Cinched Boots" "Amethyst Ring"
+    BaseType "Staunching Charm" "Thawing Charm" "Crone Knife"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 168 85 247 255
@@ -17,7 +17,7 @@ Show
     PlayEffect Purple
     MinimapIcon 0 Purple Star
 
-# [INF-2] 稀有陷阱武器 (主手核心！一律幽影紫亮框＋紫光柱，優先找 +全部陷阱技能等級 / 陷阱傷害 / 冷卻恢復)
+# [INF-2] 稀有陷阱：物理每秒傷害比手上的高就換
 Show
     Class == "Traps"
     Rarity Rare
@@ -29,8 +29,7 @@ Show
     PlayEffect Purple Temp
     MinimapIcon 1 Purple Hexagon
 
-# [INF-3] 白藍陷阱武器基底 (拓荒方便用蛻變→增幅→富豪點出 +陷阱等級武器)
-# [INF-TRAP-4] 藍陷阱武器基底 (拓荒隱藏一般白裝)
+# [INF-3] 魔法陷阱：看物理傷害
 Show
     Class == "Traps"
     Rarity Magic
@@ -39,7 +38,7 @@ Show
     SetBorderColor 168 85 247 220
     SetBackgroundColor 24 12 38 225
 
-# [INF-4] 稀有匕首 (武器組 II 副手開暗影斗篷 Shroud 用)
+# [INF-4] 稀有匕首：放武器組 II，用虛空匕首和暗影斗篷
 Show
     Class == "Daggers"
     Rarity Rare
@@ -50,7 +49,7 @@ Show
     SetBackgroundColor 26 12 42 230
     MinimapIcon 2 Purple Triangle
 
-# [INF-5] 高能量護盾稀有頭盔 (吃 Subterfuge Mask：每 1 ES 轉 +2 閃避！)
+# [INF-5] 能量護盾稀有頭盔：看生命和抗性
 Show
     Class == "Helmets"
     Rarity Rare
@@ -62,7 +61,7 @@ Show
     PlayEffect Purple Temp
     MinimapIcon 2 Purple Hexagon
 
-# [INF-6] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
+# [INF-6] 鞋子：看移動速度
 Show
     Class == "Boots"
     Rarity Rare
@@ -81,7 +80,7 @@ Show
     SetBorderColor 168 85 247 180
     SetBackgroundColor 22 14 36 210
 
-# [INF-7] 閃避 / EV-ES 稀有防具 (胸甲吃 Spectral Ward ＋ 卡迪根的熔爐符文保護！自動避開純護甲重裝)
+# [INF-7] 閃避、能量護盾的稀有胸甲和手套
 Show
     Class == "Body Armours" "Gloves"
     Rarity Rare
@@ -91,7 +90,7 @@ Show
     SetBorderColor 168 85 247 235
     SetBackgroundColor 26 14 42 230
 
-# [INF-8] 精魂項鍊基底 (Solar Amulet) & 紫晶混抗戒 (Amethyst Ring)
+# [INF-8] 日耀項鍊（陷阱技能等級）、紫晶戒指（攻擊附加物理傷害）
 Show
     Class == "Amulets" "Rings"
     Rarity <= Rare
@@ -101,6 +100,17 @@ Show
     SetBorderColor 168 85 247 245
     SetBackgroundColor 38 22 48 235
     MinimapIcon 2 Yellow Circle
+
+# [INF-9] 要插的符文：鍛鐵符文（陷阱的物理傷害）、肉體符文（生命）
+Show
+    BaseType "Iron Rune" "Body Rune"
+    SetFontSize 38
+    SetTextColor 216 180 254 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 30 14 48 240
+    PlayAlertSound 2 220
+    PlayEffect Purple
+    MinimapIcon 1 Purple Diamond
 
 
 # [CLEAN-WHITES] 拓荒隱藏無用白裝 (僅保留：藥水/護符、有洞或有品質拆解裝、高價機會石白底、以及 Lv 1–3 開局裝)

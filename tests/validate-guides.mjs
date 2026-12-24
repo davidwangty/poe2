@@ -288,13 +288,15 @@ for (const b of BUILDS) {
   }
 
   // 5. Support / skill mechanic constraints (tests/support-constraints.json)
+  // generated pages print the English name without brackets (「引爆 Detonate」), so names are compared without them
+  const bare = (s) => s.replace(/[()（）\s]/g, '');
   const docs = [['md', md], ['html', htmlText]];
   for (const r of CONSTRAINTS.rules) {
     const supRe = new RegExp(`(?<![\\u4e00-\\u9fff])${r.support.zh}(?![\\u4e00-\\u9fff])|${r.support.en}(?! [IV])`);
     const push = (msg) => (r.severity === 'warn' ? warns : errs).push(`[機制] ${msg} — ${r.reason}`);
     for (const [lab, text] of docs) {
       const lines = text.split('\n').filter((l) => supRe.test(l) && /輔助|連線|串|\||sup|①|②/.test(l));
-      if (r.requiresGuideMention && lines.length && !r.requiresGuideMention.some((x) => text.includes(x))) push(`${lab} 使用了 ${r.support.zh} 但全文沒有 ${r.requiresGuideMention.join(' / ')}`);
+      if (r.requiresGuideMention && lines.length && !r.requiresGuideMention.some((x) => bare(text).includes(bare(x)))) push(`${lab} 使用了 ${r.support.zh} 但全文沒有 ${r.requiresGuideMention.join(' / ')}`);
       for (const l of lines) {
         if (r.requiresContext && !new RegExp(r.requiresContext).test(l)) push(`${lab} 這行用了 ${r.support.zh} 卻沒寫前提：「${l.trim().slice(0, 70)}…」`);
         if (r.forbiddenOnSkills) for (const sk of r.forbiddenOnSkills) {

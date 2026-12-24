@@ -49,7 +49,10 @@ export async function startPool(n = 8) {
   };
 }
 
-export const codeToXml = (code) => zlib.inflateSync(Buffer.from(code.trim().replace(/-/g, '+').replace(/_/g, '/'), 'base64')).toString('utf8');
+// Some exported items carry "24(16-24)% increased Effect of Small Passive Skills in Radius" (rolled value plus its range). PoB reads that as 2416% and the
+// result is far too high, so only the rolled value is kept. PoB's own ranges, "{range:0.5}(16-24)%", have no number in front and stay as they are.
+export const rolledValues = (xml) => xml.replace(/(\d+(?:\.\d+)?)\(-?\d+(?:\.\d+)?-{1,2}\d+(?:\.\d+)?\)/g, '$1');
+export const codeToXml = (code) => rolledValues(zlib.inflateSync(Buffer.from(code.trim().replace(/-/g, '+').replace(/_/g, '/'), 'base64')).toString('utf8'));
 export const xmlToCode = (xml) => zlib.deflateSync(Buffer.from(xml, 'utf8'), { level: 9 }).toString('base64').replace(/\+/g, '-').replace(/\//g, '_');
 
 // Quest rewards are passive tree nodes since PoB 0.27. Builds saved by older versions lack them, which understates life, resistances and Spirit.
