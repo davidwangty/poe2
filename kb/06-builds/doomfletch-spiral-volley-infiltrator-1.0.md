@@ -361,10 +361,11 @@
 
 **先不要買：**
 
-- **水井之心 (Heart of the Well)**：換掉一顆好的綠寶石，傷害 0%。約 13 神聖。
+- **水井之心 (Heart of the Well)**：換掉一顆好的綠寶石，傷害 0%。冰冷加閃電的約 12 神聖。
 - **敏銳敕令 (Decree of Acuity)**：傷害 0%，有效生命 −14%。
 - **[里歐波德的掌聲 (Leopold's Applause)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Leopold%27s%20Applause%22%2C%22type%22%3A%22Embroidered%20Gloves%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)**：對低抗性的王多 12–16%，但有效生命 −24%，冰冷抗性掉到 36%。
-- **信仰棱鏡 (Prism of Belief)**：+3 螺旋之弦要 140 神聖，傷害只有 +9%。
+- **信仰棱鏡 (Prism of Belief)**：+3 螺旋之弦現在只有一顆在賣，要 388 神聖，傷害只有 +9%。
+- **務實主義 (Pragmatism)**：前 18 名有 8 人穿，約 14 神聖。在你的角色上打王傷害 0%，有效生命 −19%（Lv 96 時 −13%），因為會少掉現在胸甲的 238 生命和 44% 冰冷抗性。它的好處在清圖：配斧頭之隕 (The Fall of the Axe)，擊殺後的猛攻讓傷害約 +11%；冰凍和緩速也短很多。力量要 67，護符也不再觸發。其他都買完了再考慮，[每個護符換什麼看這裡](../07-economy/endgame-uniques-buying-guide-1.0.md#務實主義每個護符換什麼)。
 
 ## 和前 18 名玩家比
 
@@ -378,6 +379,7 @@
 | 充能調節 (Charge Regulation) | 13 人 | 沒開 | 第 1 步 |
 | 戰鬥狂怒 (Combat Frenzy) | 0 人 | 有開 | 關掉 |
 | 風魔舞者 (Wind Dancer) | 18 人 | 有開 | 保留 |
+| 務實主義 (Pragmatism) 胸甲 | 8 人 | 沒有 | 先不買，生命會變少 |
 | 替死鬼有插輔助 | 16 人 | 沒插 | 今天先做 |
 | 卡迪根的巨作 (Cadigan's Masterwork) | 18 人 | 還沒 | 最後 2 點昇華 |
 | PoB 有效生命 | 1 萬到 9.3 萬 | 1 萬 | 4.2 萬 |

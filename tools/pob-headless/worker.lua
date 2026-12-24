@@ -162,7 +162,8 @@ function ops.attrs(req)
 	return ops.info(req)
 end
 
--- measures complete trees without changing the build: tree = { main = { ids }, ws1 = { ids }, ws2 = { ids } }. keys: outputs to return (default DPS and EHP)
+-- measures complete trees without changing the build: tree = { main = { ids }, ws1 = { ids }, ws2 = { ids } }. keys: outputs to return (default DPS and EHP);
+-- "Minion.CombinedDPS" reads an output of the minion, full = true also fills FullDPS (all groups marked includeInFullDPS)
 function ops.trees(req)
 	local calc = build.calcsTab:GetMiscCalculator()
 	local keys, res = req.keys or { "TotalDPS", "TotalEHP" }, { }
@@ -173,7 +174,7 @@ function ops.trees(req)
 		end
 		local o = calc({ addNodes = add }, req.full)
 		local r = { }
-		for j, k in ipairs(keys) do local v = o[k]; r[j] = type(v) == "number" and v == v and v ~= math.huge and v or 0 end
+		for j, k in ipairs(keys) do local v; local mk = k:match("^Minion%.(.+)$"); if mk then v = o.Minion and o.Minion[mk] else v = o[k] end; r[j] = type(v) == "number" and v == v and v ~= math.huge and v or 0 end
 		res[i] = r
 		for n in pairs(add) do n.allocMode = nil end
 	end
@@ -225,7 +226,9 @@ function ops.alloc(req)
 	build.spec:BuildAllDependsAndPaths(); refresh(); return ops.info(req)
 end
 
+-- an empty text takes the item off
 function ops.equip(req)
+	if not req.item or req.item == "" then build.itemsTab.slots[req.slot]:SetSelItemId(0); build.itemsTab:PopulateSlots(); refresh(); return ops.info(req) end
 	local it = new("Item"):Item(req.item); it:NormaliseQuality(); it:BuildAndParseRaw()
 	build.itemsTab:AddItem(it, true); build.itemsTab.slots[req.slot]:SetSelItemId(it.id); build.itemsTab:PopulateSlots(); refresh(); return ops.info(req)
 end
