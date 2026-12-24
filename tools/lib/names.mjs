@@ -27,7 +27,10 @@ export function loadNames(root) {
   }
   for (const f of ['notables', 'keystones']) for (const x of read(`data/tree/${f}.json`)) add(x.name, '', 'notable', dbSlug(x.name));
   for (const x of read('data/tree/ascendancy-nodes.json')) add(x.name, '', 'asc', dbSlug(x.name));
-  for (const c of Object.values(read('data/tree/class-overrides.json'))) for (const x of Object.values(c)) add(x.name, '', 'notable', dbSlug(x.name));
+  for (const n of Object.values(read('data/tree/nodes-zh.json'))) if (n.asc && n.kind !== 'small' && n.zh) add(n.en, n.zh, 'asc', dbSlug(n.en));
+  if (fs.existsSync(path.join(root, 'data/tree/ascendancy-variants.json'))) for (const v of Object.values(read('data/tree/ascendancy-variants.json'))) for (const n of Object.values(v.nodes)) if (n.kind !== 'small' && n.zh) add(n.en, n.zh, 'asc', dbSlug(n.en));
+  if (fs.existsSync(path.join(root, 'data/dict/gems.json'))) for (const g of read('data/dict/gems.json')) if (!/DNT/.test(g.en)) add(g.en, g.zh, g.kind, g.slug);
+  for (const c of Object.values(read('data/tree/class-overrides.json'))) for (const x of Object.values(c)) add(x.name, x.isNotable && x.zh ? x.zh : '', 'notable', dbSlug(x.name));
   for (const s of read('data/dict/trade-stats.json')) if (s.zh && /^Allocates /.test(s.en || '')) add(s.en.slice(10), s.zh.replace(/^配置/, '').trim(), 'notable', dbSlug(s.en.slice(10)));
   // Atlas tree: node names, and the [Key|word] keywords that both language files share
   const tw = read('data/tree/atlas-1.0-tw.json').nodes; const en = read('data/tree/atlas-1.0-en.json').nodes; const kw = (n) => (n.stats || []).flatMap((x) => [...x.matchAll(/\[(\w+)\|([^\]]+)\]/g)].map((m) => [m[1], m[2]]));
@@ -80,10 +83,14 @@ export function markTerms(html, names, dict) {
 /** Longest official zh name that the text before "(English)" ends with. */
 function matchZh(entry, before) { let best = ''; for (const z of entry.zh) if (before.endsWith(z) && z.length > best.length) best = z; return best; }
 
+const CLASS_NAMES = new Set(['Marauder', 'Witch', 'Ranger', 'Duelist', 'Shadow', 'Templar', 'Warrior', 'Sorceress', 'Huntress', 'Mercenary', 'Monk', 'Druid']); // some gems share these names
+
 /** Wrap 「繁中 (English)」 pairs in already escaped text. */
-export function markNames(text, names, dict) {
+export function markNames(text, names, dict, passives = false) {
   return text.replace(PAIR, (all, zhRaw, enRaw) => {
-    const en = enRaw.replace(/&#39;/g, "'").replace(/&amp;/g, '&'); const e = names.get(norm(en)); const enHtml = `<span class="en"> ${enRaw}</span>`; // the space is inside, so it disappears at a line break and in 只看中文 mode
+    const en = enRaw.replace(/&#39;/g, "'").replace(/&amp;/g, '&'); let e = names.get(norm(en));
+    // some passives share their name with a gem (First Blood, Into the Shadows): on the class pages the passive is meant
+    if (passives && e && e.type !== 'asc' && !/賦予/.test(zhRaw) && names.cards && findCard(names.cards, en, 'asc')) e = { ...e, type: 'asc' }; const enHtml = `<span class="en"> ${enRaw}</span>`; if (CLASS_NAMES.has(en)) return zhRaw.replace(/\s+$/, '') + enHtml; // the space is inside, so it disappears at a line break and in 只看中文 mode
     if (!e) return /^[A-Z]{1,4}$/.test(en) ? all : `${zhRaw}${/^(Act|Lv|Tier|T\d)/.test(en) ? ` (${enRaw})` : enHtml}`;
     const zhText = zhRaw.replace(/\s+$/, ''); const zh = matchZh(e, zhText) || zhText.split(/[\s・．·：]+/).pop(); const head = zhText.slice(0, zhText.length - zh.length);
     const t = e.type === 'lineage' ? 'support' : e.type;

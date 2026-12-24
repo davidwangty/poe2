@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-24; version=1.0.1; time=5 分鐘; for=還沒拿滿 8 點昇華的人 -->
+<!-- meta: updated=2026-12-25; version=1.0.1; time=5 分鐘; for=還沒拿滿 8 點昇華的人 -->
 
 # 昇華試煉：拿滿 8 點
 
@@ -26,14 +26,14 @@
 
 ### 榮譽就是你的第二條命
 
-榮譽等於最大生命加能量護盾，1.0 起也計入符文結界。每次受傷都會扣，**藥劑、偷取和回復都補不回來**，歸零就失敗。
+榮譽等於最大生命加能量護盾，1.0 起也計入符文保護 (Runic Ward)。每次受傷都會扣，**藥劑、偷取和回復都補不回來**，歸零就失敗。
 
 1. **榮譽抗性 (Honour Resistance)** 是最重要的聖物詞綴，上限 75%。有 75% 時，100 點傷害只扣 25 點榮譽。
 2. 元素抗性一樣有用：75% 火抗加 75% 榮譽抗性，1,000 點火焰傷害只扣 63 點榮譽。
 3. 打第四層前，再加 **榮譽抗性上限** 和最大榮譽。
 
-> [!WARNING] 靠符文結界的角色要注意
-> 1.0 起，結界吸收的傷害 **也會扣榮譽**。別以為有結界就能硬吃。
+> [!WARNING] 靠符文保護的角色要注意
+> 1.0 起，符文保護擋下的傷害 **也會扣榮譽**。別以為有它就能硬吃。
 
 ### 進場前
 
@@ -81,6 +81,7 @@
 - **一定要避開：** 降低元素抗性與抗性上限、減少護甲／閃避／能量護盾、增益消逝加快（依賴增益的流派）。
 - 同一種磨難選第二次會升級，比多拿一種新的更危險。
 - 這裡沒有榮譽，可以用藥劑補血，適合 **會被小傷害磨到** 的角色。
+- **每一回合打完都會給獎勵**（0.5.5 起）。10 回合打完後，同一把鑰匙還能再續兩次。
 
 > [!TIP] 不想自己打？
 > 兩種試煉的頭目都可以由隊友擊敗，你在祭壇一樣能拿點數。找朋友帶最安全。付錢請人打有被騙的風險，不要先付全款。
@@ -91,6 +92,18 @@
 - 忘了點：回試煉入口找芭芭拉，她會再給一次機會。
 - 退點在最後的房間找芭芭拉或試煉大師，每點昇華要 5 倍的一般退點金幣。80 級時是 14,520 金幣一點。
 
+## 想換成別的昇華
+
+只能換成 **同一個職業** 的昇華。例如潛伏者可以換成刺客，不能換成獄火師。等級、裝備和一般天賦都不受影響。
+
+<!-- steps -->
+1. 找芭芭拉、試煉大師或黑衣幽魂，把昇華點 **全部退掉**。一點都不能留。每點的金幣是一般退點的 5 倍。
+2. 打一場試煉，要 **能給你原本那麼多點** 的那一種。原本有 4 點，就要打能拿到第 3–4 點的試煉。
+3. 打完在昇華祭壇選新的昇華，點數會一起回來。
+
+> [!TIP] 先確認鑰匙
+> 鑰匙的說明會寫這場試煉能不能給你昇華點。退點之前先看，免得退完沒有夠高級的鑰匙可以打。
+
 ## 資料來源
 
-點數來源與入場等級參考 [Maxroll 昇華試煉指南](https://maxroll.gg/poe2/getting-started/trials-of-ascendancy) 與 [pathofexile2guide](https://pathofexile2guide.com/ascendancy-points/)（1.0 版）；房間、聖物與第一層頭目參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-trial-of-the-sekhemas-first-ascendancy-1-0/)；第四次的時機參考 [Domistae](https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html)。物品與頭目名稱取自 PoE2DB，退點金幣取自 Path of Building 2。
+點數來源與入場等級參考 [Maxroll 昇華試煉指南](https://maxroll.gg/poe2/getting-started/trials-of-ascendancy) 與 [pathofexile2guide](https://pathofexile2guide.com/ascendancy-points/)（1.0 版）；房間、聖物與第一層頭目參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-trial-of-the-sekhemas-first-ascendancy-1-0/)；換昇華的規則參考 [TK Gaming](https://tkgaming.gg/blog/poe2-ascendancy-trials-guide)、[The Click](https://www.theclick.gg/path-of-exile-2-change-ascendancy/) 和 [Gamepressure](https://www.gamepressure.com/newsroom/poe-2-receives-more-changes-and-will-let-you-change-ascendancy-cl/z07cf0)；第四次的時機參考 [Domistae](https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html)。物品與頭目名稱取自 PoE2DB，退點金幣取自 Path of Building 2。

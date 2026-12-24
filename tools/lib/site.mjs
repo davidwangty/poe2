@@ -146,7 +146,7 @@ export function buildSite(root, { write = true } = {}) {
       if (name === 'legend') return '<p class="legend">名稱顏色：<span class="n-skill">主動技能</span><span class="n-support">輔助寶石</span><span class="n-spirit">精魂技能</span><span class="n-unique">傳奇</span><span class="n-notable">天賦</span><span>點名稱可看官方說明</span></p>';
       return ''; // unknown comments are ignored
     };
-    const dict = p.out === DICT ? '' : rel(DICT); const text = (s) => markNames(s, names, dict); let r;
+    const dict = p.out === DICT ? '' : rel(DICT); const text = (s) => markNames(s, names, dict, p.src.startsWith('kb/02-classes/')); let r;
     try { r = render(md, { link, image, directive, text }); } catch (e) { problems.push(`${p.src}: ${e.message}`); continue; }
     const h1 = r.headings.find((h) => h.level === 1); if (!h1) problems.push(`${p.src}: 沒有 H1 標題`);
     const title = h1?.text || p.nav || p.src; p.title = title;

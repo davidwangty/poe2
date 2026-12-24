@@ -23,6 +23,13 @@ export async function syncTree() {
   writeJson(path.join(DATA, 'tree', 'keystones.json'), keystones);
   writeJson(path.join(DATA, 'tree', 'notables.json'), notables);
   writeJson(path.join(DATA, 'tree', 'ascendancy-nodes.json'), ascNodes);
+  // Ascendancy trees: which small node leads to which big one (tools/lib/gen-classes.mjs)
+  const ascGraph = {};
+  for (const n of nodes.filter((x) => x.ascendancyId)) {
+    const a = (ascGraph[ascName[n.ascendancyId] ?? n.ascendancyId] ??= { start: null, nodes: {} }); if (n.isAscendancyStart) a.start = n.key;
+    a.nodes[n.key] = { n: n.name, k: n.isAscendancyStart ? 'start' : n.isMultipleChoiceOption ? 'option' : n.isNotable || n.isKeystone ? 'notable' : 'small', x: Math.round(n.x), y: Math.round(n.y), e: [...new Set([...(n.out ?? []), ...(n.in ?? [])])].filter((id) => tree.nodes[id]?.ascendancyId === n.ascendancyId), ...(n.isFree ? { free: true } : {}), ...(n.unlockConstraint?.nodes ? { needs: n.unlockConstraint.nodes.map(String) } : {}), ...(n.variantEffects ? { v: n.variantEffects.map((v) => String(v.effect)) } : {}) };
+  }
+  writeJson(path.join(DATA, 'tree', 'ascendancy-graph.json'), ascGraph, false);
   // Compact graph for offline SVG passive tree rendering (main tree only, no ascendancy islands)
   // campaign reward nodes (Candlemass' Essence, Uhtred's Boon…) have coordinates but no connections: they are not part of the tree
   const mainNodes = nodes.filter((n) => !n.ascendancyId && typeof n.x === 'number' && typeof n.y === 'number' && (n.out?.length || n.in?.length));

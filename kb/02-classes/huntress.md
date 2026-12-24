@@ -1,51 +1,73 @@
+<!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
+<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看女獵人每個昇華節點原文的人 -->
+
 # 女獵人 (Huntress)
 
-- 起始屬性: 力量 Str 7 / 敏捷 Dex 15 / 智慧 Int 7
-- PoE2DB: https://poe2db.tw/tw/Huntress
+起始屬性是力量 7、敏捷 15、智慧 7。天賦樹的起點和遊俠 (Ranger) 相同。
 
-> 自動產生 · 2026-12-23 · 下方 `## 我的筆記` 區塊可自行編輯（重新產生時請先備份或改到 kb/06-builds）
+| 昇華 | 人氣 | 我們的攻略 |
+| --- | --- | --- |
+| [亞馬遜](#亞馬遜-amazon) | 不在前 10 名 | — |
+| [魂靈行者](#魂靈行者-spirit-walker) | 不在前 10 名 | — |
+| [儀式行者](#儀式行者-ritualist) | poe.ninja 3.5%，第 10 名 | — |
+
+> [!TIP] 怎麼看下面的表
+> - 昇華點最多 8 點。「總共」是從起點走到這個大點要花的點數，包含路上的小點。
+> - 「要先點」是路上的小點和前一個大點。
+> - 點名稱可以看官方原文。
 
 ## 亞馬遜 (Amazon)
 
-- 繁中詳細: [poe2db 參考](../90-reference/poe2db/Amazon.md) · https://poe2db.tw/tw/Amazon
-
-- **Mystic Harvest**: Life Leech recovers based on your Elemental damage as well as Physical damage
-- **Elemental Surge** / 元素波動: When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge · When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge · When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge · Grants Skill: <underline>{Elemental Surge}
-- **Critical Strike**: Chance to Hit with Attacks can exceed 100% · Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks
-- **In for the Kill**: 20% increased Movement Speed while an enemy with an Open Weakness is in your Presence · 40% increased Skill Speed while an enemy with an Open Weakness is in your Presence
-- **Penetrate**: Attacks using your Weapons have Added Physical Damage equal · to 25% of the Accuracy Rating on the Weapon
-- **Surging Avatar**: When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge · When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge · When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge
-- **Azmeri Brew**: Life Flasks also recover Mana · Mana Flasks also recover Life
-- **Predatory Instinct**: Reveal Weaknesses against Rare and Unique enemies · 25% more damage against enemies with an Open Weakness
-- **Stalking Panther**: Evasion Rating from Equipped Helmet, Gloves and Boots is doubled · Evasion Rating from Equipped Body Armour is halved
+| 大點 | 要先點 | 效果 |
+| --- | --- | --- |
+| **神秘豐收 (Mystic Harvest)**<br><small>總共 2 點</small> | 增加12%生命偷取量 | 生命偷取會依據你的元素傷害以及物理傷害進行恢復 |
+| **元素湧動 (Elemental Surge)**<br><small>總共 2 點</small> | 增加12%元素傷害 | 當你消耗能量球時，觸發元素波動以獲得1火焰波動<br>當你消耗能量球時，觸發元素波動以獲得1冰冷波動<br>當你消耗能量球時，觸發元素波動以獲得1閃電波動<br>賦予技能：元素波動 (Elemental Surge) |
+| **澎湃灌注 (Surging Avatar)**<br><small>總共 4 點</small> | **元素湧動**，再點 增加12%元素傷害 | 當你消耗能量球時，觸發元素波動以獲得1火焰波動<br>當你消耗能量球時，觸發元素波動以獲得1冰冷波動<br>當你消耗能量球時，觸發元素波動以獲得1閃電波動 |
+| **暴擊 (Critical Strike)**<br><small>總共 2 點</small> | 增加12%命中值 | 攻擊擊中機率可以高於100%<br>獲得等同於25%溢出攻擊擊中機率的額外暴擊率 |
+| **穿透 (Penetrate)**<br><small>總共 4 點</small> | **暴擊**，再點 增加12%命中值 | 使用你的武器攻擊會附加等同於武器25%命中值的物理傷害 |
+| **阿茲莫里之酒 (Azmeri Brew)**<br><small>總共 2 點</small> | 增加20%藥劑的生命和魔力恢復 | 生命藥劑也會恢復魔力<br>魔力藥劑也會恢復生命 |
+| **獵食直覺 (Predatory Instinct)**<br><small>總共 2 點</small> | 增加4%技能速度 | 使稀有和傳奇敵人暴露弱點<br>對帶有開放弱點的敵人，增加25%傷害 |
+| **專注擊殺 (In for the Kill)**<br><small>總共 4 點</small> | **獵食直覺**，再點 增加4%技能速度 | 若你的存在範圍內有一個帶有開放弱點的敵人，增加20%移動速度<br>若你的存在範圍內有一個帶有開放弱點的敵人，增加40%技能速度 |
+| **潛伏獵豹 (Stalking Panther)**<br><small>總共 2 點</small> | 增加20%閃避值 | 裝備頭盔、手套和長靴的閃避值加倍<br>來自身體護甲的閃避值減半 |
 
 ## 魂靈行者 (Spirit Walker)
 
-- 繁中詳細: [poe2db 參考](../90-reference/poe2db/Spirit_Walker.md) · https://poe2db.tw/tw/Spirit_Walker
-
-- **The Mórrigan's Balance**: Companions gain added Attack damage equal to 60% of your main hand Weapon's damage
-- **The Mhacha's Gift**: Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more · Empowerment effect per additional Feather expended · Gain Owl Feathers 50% faster
-- **The Catha's Guidance**: Gain a Vivid Wisp when Vivid Stampede ends · Stags deal 20% more damage per leap · Stags have 20% more Shock Magnitude per leap
-- **Sacred Unity**: Bear Spirit gains Embrace of the Wild · Vivid Stags leap towards enemies · Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground
-- **The Natural Order**: Tame Beast can capture Unique Beasts · Can have up to one Unique Tamed Beast summoned · Unique Tamed Beasts have 30% increased movement speed · Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds
-- **Vivid Stampede** / 靈現奔竄: Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3 · Expend all Vivid Wisps to trigger Vivid Stampede when you Attack · Grants Skill: <underline>{Vivid Stampede}
-- **Primal Bounty** / 原始賞金: Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3 · Expend an Owl Feather when you Dodge to trigger Primal Bounty · Grants Skill: <underline>{Primal Bounty}
-- **Idolatry**: Companions deal 10% increased damage per Idol in your Equipment · 2% increased Reservation Efficiency of Skills per Idol in your Equipment · -4% to all Elemental Resistances per non-Idol Augment in your Equipment
-- **Wild Protector** / 荒野守護: Grants Skill: <underline>{Wild Protector}
+| 大點 | 要先點 | 效果 |
+| --- | --- | --- |
+| **聖潔一統 (Sacred Unity)**<br><small>不花點數</small> | **靈現奔竄**、**荒野守護**、**原始賞金** | 熊靈獲得荒野之擁<br>靈鹿會躍向敵人<br>受貓頭鷹羽毛賦能技能的中心投射物會留下一道怒號地面 |
+| **自然秩序 (The Natural Order)**<br><small>總共 2 點</small> | 增加10%盟友的範圍效果、增加15%盟友的最大生命 | 馴獸可以捕獲傳奇野獸<br>可以召喚至多一隻傳奇馴獸<br>增加30%傳奇被馴服野獸的移動速度<br>傳奇被馴服的野獸每秒隨機被一個阿茲莫里魂靈附身，每20秒更換一次 |
+| **靈現奔竄 (Vivid Stampede)**<br><small>總共 2 點</small> | 增加2%移動速度 | 每移動10公尺獲得一個靈現靈火，上限為3個<br>攻擊時消耗所有靈現靈火以觸發靈現奔竄<br>賦予技能：靈現奔竄 (Vivid Stampede) |
+| **凱莎的指引 (The Catha's Guidance)**<br><small>總共 4 點</small> | **靈現奔竄**，再點 增加2%移動速度 | 靈現奔竄結束時獲得靈現靈火<br>公鹿每次躍擊造成20%更多傷害<br>公鹿每次躍擊擁有20%更多感電幅度 |
+| **原始賞金 (Primal Bounty)**<br><small>總共 2 點</small> | 增加12%投射物傷害 | 每4秒獲得一個原始貓頭鷹羽毛，至多3片<br>翻滾時會消耗一片貓頭鷹羽毛以觸發原始賞金<br>賦予技能：原始賞金 (Primal Bounty) |
+| **姆哈查之贈 (The Mhacha's Gift)**<br><small>總共 4 點</small> | **原始賞金**，再點 增加12%投射物傷害 | 翻滾最多可消耗3片貓頭鷹羽毛，每消耗一片羽毛，賦予<br>原始賞金100%更多賦能效果<br>加速50%獲得貓頭鷹羽毛的速度 |
+| **偶像崇敬 (Idolatry)**<br><small>總共 2 點</small> | +10精魂 | 裝備中每擁有一個魔偶，即增加10%盟友造成的傷害<br>裝備中每擁有一個魔偶，即增加2%保留效用<br>裝備中每擁有一個非魔偶的增幅，即-4%全元素抗性 |
+| **荒野守護 (Wild Protector)**<br><small>總共 2 點</small> | 增加10%盟友造成的傷害、當你的盟友位於你的存在範圍內時，增加10%傷害 | 賦予技能：荒野守護 (Wild Protector) |
+| **莫里根的平衡 (The Mórrigan's Balance)**<br><small>總共 4 點</small> | **荒野守護**，再點 增加10%盟友造成的傷害、當你的盟友位於你的存在範圍內時，增加10%傷害 | 盟友造成等同於60%你主手武器傷害的額外攻擊傷害 |
 
 ## 儀式行者 (Ritualist)
 
-- 繁中詳細: [poe2db 參考](../90-reference/poe2db/Ritualist.md) · https://poe2db.tw/tw/Ritualist
+| 大點 | 要先點 | 效果 |
+| --- | --- | --- |
+| **精妙符印 (Intricate Sigils)**<br><small>總共 2 點</small> | 增加15%護符充能獲取 | +1護符欄位<br>獲得20%更多護符充能 |
+| **心靈護符 (Mind Phylacteries)**<br><small>總共 4 點</small> | **精妙符印**，再點 增加15%護符充能獲取 | 護符的充能不足時，可改為消耗20%最大魔力觸發之 |
+| **正如低語所求 (As the Whispers Demand)**<br><small>總共 2 點</small> | 增加3%移動速度 | 賦予技能：儀式獻祭 (Ritual Sacrifice) |
+| **誓忠於王 (Devotion to the King)**<br><small>總共 4 點</small> | **正如低語所求**，再點 增加3%移動速度 | 賦予技能：女王進軍 (Queen's Procession) |
+| **展露之指 (Unfurled Finger)**<br><small>總共 2 點</small> | 下面任一條：<br>• 減少30%最大魔力<br>• 減少25%精魂<br>• -20%全元素抗性 | 戒指欄位+1 |
+| **神秘同調 (Mystic Attunement)**<br><small>總共 4 點</small> | **展露之指**，再點 增加3%能力值 | 增加25%自已裝備戒指和項鍊獲得的加成 |
+| **腐化生命力 (Corrupted Lifeforce)**<br><small>總共 2 點</small> | 增加15%物理傷害 | 對被鮮血沸騰影響的敵人造成15%更多傷害<br>賦予技能：鮮血沸騰 (Blood Boil) |
+| **荒林堅毅 (Wildwood Persistence)**<br><small>總共 2 點</small> | 增加10%生命恢復率 | 元素傷害也會貢獻至流血幅度<br>免疫腐化之血<br>每損失5%未保留生命，增加10%生命回復率 |
 
-- **Intricate Sigils**: +1 Charm Slot · 20% more Charm Charges gained
-- **Mystic Attunement**: 25% increased bonuses gained from Equipped Rings and Amulets
-- **Mind Phylacteries**: Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges
-- **As the Whispers Demand**: Grants Skill: <underline>{Ritual Sacrifice}
-- **Unfurled Finger**: +1 Ring Slot
-- **Corrupted Lifeforce**: 15% more Damage against Enemies affected by Blood Boils · Grants Skill: <underline>{Blood Boil}
-- **Devotion to the King**: Grants Skill: <underline>{Queen's Procession}
-- **Wildwood Persistence**: Elemental Damage also Contributes to Bleeding Magnitude · Immune to Corrupted Blood · 10% increased Life Recovery rate per 5% missing Unreserved Life
+## 女獵人起點附近的大點
 
-## 我的筆記 My Notes
+天賦樹起點那一圈，每個職業的內容不同。這些是女獵人的版本。
 
-- 
+| 大點 | 效果 |
+| --- | --- |
+| **反射行為 (Reflex Action)** | 增加30%招架傷害<br>招架期間增加30%閃避值 |
+| **野性直覺 (Primal Instinct)** | 增加8%攻擊速度<br>增加6%範圍效果<br>+10敏捷 |
+| **潛獵躍擊 (Stalk and Leap)** | 如果你在過去8秒內以投射物攻擊擊中，增加30%近戰傷害<br>如果你在過去8秒內以近戰擊中，增加30%則投射物傷害 |
+| **自然調和 (Attuned with Nature)** | 滿血狀態時增加25%暈眩門檻<br>增加25%元素異常狀態門檻 |
+
+## 資料來源
+
+節點和文字：[官方天賦樹匯出](https://github.com/grindinggear/poe2-skilltree-export)，中文取自 [PoE2DB](https://poe2db.tw/tw/Huntress)。人氣：[poe.ninja](https://poe.ninja/poe2/builds/conquerorsofwraeclast)。

@@ -1,0 +1,127 @@
+{
+  "Abyssal Lich": {
+    "base": "Lich",
+    "nodes": {
+      "2516": {
+        "en": "Steward of Kulemak",
+        "zh": "骷髏馬克的管家",
+        "s": [
+          "如果可以，傷害型法術會消耗一顆暴擊球來觸發深淵幻象",
+          "賦予技能: 深淵幻象"
+        ],
+        "kind": "notable",
+        "asc": "Abyssal Lich"
+      },
+      "2877": {
+        "en": "Unwilling Offering",
+        "zh": "不情願的獻祭",
+        "s": [
+          "你的奉獻可以對撲殺範圍內的敵人使用",
+          "你的奉獻會施加於你而不是你的召喚物",
+          "透過撲殺對敵人施放的奉獻會根據有被撲殺的敵人每一點強度增加1%效果"
+        ],
+        "kind": "notable",
+        "asc": "Abyssal Lich"
+      },
+      "2995": {
+        "en": "Energy Shield if Consumed Power Charge",
+        "zh": "消耗暴擊球的能量護盾",
+        "s": [
+          "如果你近期消耗了一顆暴擊球，增加30%最大能量護盾"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "8611": {
+        "en": "Curse Area",
+        "zh": "詛咒範圍",
+        "s": [
+          "增加15%詛咒範圍效果"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "20772": {
+        "en": "Minion Duration",
+        "zh": "召喚物持續時間",
+        "s": [
+          "增加15%召喚物持續時間"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "23352": {
+        "en": "Rupture the Flesh",
+        "zh": "割裂血肉",
+        "s": [
+          "被你或你存在範圍內的友方擊殺的受詛咒的敵人有33%機率爆炸，造成等同於其最大生命四分之一的物理傷害"
+        ],
+        "kind": "notable",
+        "asc": "Abyssal Lich"
+      },
+      "26085": {
+        "en": "Umbral Well",
+        "zh": "幽影之井",
+        "s": [
+          "每有一個你本來會創造的召喚物，你可創造的骷髏召喚物改為賦予你幽暗之魂"
+        ],
+        "kind": "notable",
+        "asc": "Abyssal Lich"
+      },
+      "33141": {
+        "en": "Life",
+        "zh": "生命",
+        "s": [
+          "增加3%最大生命"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "36696": {
+        "en": "Life",
+        "zh": "生命",
+        "s": [
+          "增加3%最大生命"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "39241": {
+        "en": "Energy Shield",
+        "zh": "能量護盾",
+        "s": [
+          "增加20%最大能量護盾"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "51142": {
+        "en": "Minion Reservation Efficiency",
+        "zh": "召喚物保留效用",
+        "s": [
+          "召喚物技能增加6%保留效用"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "58751": {
+        "en": "Energy Shield",
+        "zh": "能量護盾",
+        "s": [
+          "增加20%最大能量護盾"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      },
+      "62797": {
+        "en": "Curse Area",
+        "zh": "詛咒範圍",
+        "s": [
+          "增加15%詛咒範圍效果"
+        ],
+        "kind": "small",
+        "asc": "Abyssal Lich"
+      }
+    }
+  }
+}

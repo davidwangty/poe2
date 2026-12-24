@@ -1,6 +1,6 @@
 # 巨靈之幣 / Djinn Barya
 
-> 來源 https://poe2db.tw/tw/Djinn_Barya · 擷取 2026-12-24T04:03:51.147Z
+> 來源 https://poe2db.tw/tw/Djinn_Barya · 擷取 2026-12-24T23:18:13.172Z
 
 ## 繁中內容
 
