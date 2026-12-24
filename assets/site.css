@@ -112,7 +112,7 @@ table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.
 th { text-align: left; color: var(--gold); font-size: 13.5px; font-weight: 700; background: var(--s2); padding: 9px 12px; white-space: nowrap; }
 td { padding: 10px 12px; vertical-align: top; border-top: 1px solid var(--line); min-width: 5em; } tbody tr:hover td { background: rgba(255, 244, 224, .022); }
 td.r, th.r { text-align: right; } td.c, th.c { text-align: center; } td:first-child { color: var(--strong); }
-.table.compact td { padding: 6px 10px; font-size: 14px; }
+.table.compact td { padding: 6px 10px; font-size: 14px; } .table td.nb { white-space: nowrap; }
 .table.kv td:first-child { white-space: nowrap; color: var(--gold); font-weight: 700; width: 1%; } .table.kv table { width: 100%; }
 
 .filter-bar { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; position: sticky; top: var(--head-h); z-index: 5; background: var(--bg); padding: 8px 0; }

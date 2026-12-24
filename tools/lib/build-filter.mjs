@@ -341,10 +341,10 @@ Show
 # 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
 # ==============================================================================
 
-# [INF-1] 流派核心傳奇基底 (橡誓者 / 晨曦之擁 / 鬧鬼 / 烏勒爾之骨 / 壕溝之音)
+# [INF-1] 會用到的傳奇基底：晨曦之擁、烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
 Show
     Rarity Unique
-    BaseType "Sigil Crest Shield" "Pilgrim Vestments" "Tattered Robe" "Lattice Sandals" "Spiked Club"
+    BaseType "Pilgrim Vestments" "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 251 146 60 255
@@ -353,7 +353,7 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] 稀有權杖 (召喚師本體！優先翻 +召喚物技能等級 與 高精魂)
+# [INF-2] 稀有權杖：看召喚物技能等級、精魂
 Show
     Class == "Sceptres"
     Rarity Rare
@@ -365,7 +365,7 @@ Show
     PlayEffect Orange Temp
     MinimapIcon 1 Orange Hexagon
 
-# [INF-3] 白藍權杖基底 (Rattling 送免費骷髏戰士，方便點蛻變/增幅/富豪做過渡權杖)
+# [INF-3] 魔法權杖底材。雜響權杖多送 2 隻骷髏戰士
 Show
     Class == "Sceptres"
     Rarity Magic
@@ -375,7 +375,7 @@ Show
     SetBorderColor 251 146 60 230
     SetBackgroundColor 38 18 10 225
 
-# [INF-4] 能量護盾稀有頭盔 (必撿！頭盔可洗出 +1~2 全部召喚物技能等級)
+# [INF-4] 能量護盾稀有頭盔：看召喚物技能等級
 Show
     Class == "Helmets"
     Rarity Rare
@@ -387,7 +387,7 @@ Show
     PlayEffect Orange Temp
     MinimapIcon 2 Orange Hexagon
 
-# [INF-5] 能量護盾紋章盾 (副手高格擋＋高護盾防禦核心)
+# [INF-5] 能量護盾紋章盾
 Show
     Class == "Crest Shields"
     Rarity Rare
@@ -417,7 +417,7 @@ Show
     SetBorderColor 251 146 60 185
     SetBackgroundColor 24 18 28 210
 
-# [INF-7] 能量護盾稀有防具 (胸甲/手套，搭配冷酷之宴 200% 溢滿護盾)
+# [INF-7] 能量護盾稀有防具（胸甲、手套）
 Show
     Class == "Body Armours" "Gloves"
     Rarity Rare
@@ -454,10 +454,10 @@ ${CLEAN_CAMPAIGN_WHITES}
 # 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
 # ==============================================================================
 
-# [INF-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨 / 晨曦之擁 / 壕溝之音)
+# [INF-1] 會用到的傳奇基底：烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
 Show
     Rarity Unique
-    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals" "Pilgrim Vestments" "Spiked Club"
+    BaseType "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 251 146 60 255
@@ -466,7 +466,7 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] 異界高階黃權杖 & ilvl 75+ 頂級權杖做裝胚子
+# [INF-2] 稀有權杖，和物品等級 75 以上的權杖底材
 Show
     Class == "Sceptres"
     Rarity Rare
@@ -487,7 +487,7 @@ Show
     SetBorderColor 251 146 60 240
     SetBackgroundColor 38 18 10 230
 
-# [INF-3] 能量護盾稀有頭盔 (+2 召喚物技能等級核心部位)
+# [INF-3] 能量護盾稀有頭盔：召喚物技能等級 +2
 Show
     Class == "Helmets"
     Rarity Rare
@@ -520,6 +520,17 @@ Show
     SetBackgroundColor 42 26 10 240
     MinimapIcon 2 Yellow Circle
 
+# [INF-9] 藍寶石：召喚物傷害、最大能量護盾
+Show
+    Class == "Jewels"
+    BaseType == "Sapphire"
+    Rarity <= Rare
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 38 18 12 235
+    MinimapIcon 2 Orange Diamond
+
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================
@@ -535,10 +546,10 @@ Show
 # 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
 # ==============================================================================
 
-# [INF-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨)
+# [INF-1] 會用到的傳奇基底：烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
 Show
     Rarity Unique
-    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals"
+    BaseType "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 251 146 60 255
@@ -547,7 +558,7 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] ilvl 80+ 頂級權杖做裝胚子 (洗 +4/+5 全部召喚物技能等級與高精魂！)
+# [INF-2] 物品等級 80 以上的權杖：召喚物技能等級、精魂
 Show
     Class == "Sceptres"
     Rarity <= Rare
@@ -574,7 +585,7 @@ Show
     PlayEffect Yellow Temp
     MinimapIcon 1 Yellow Circle
 
-# [INF-4] ilvl 80+ 頂級能量護盾稀有頭盔 (+2 召喚等級做裝/直掉)
+# [INF-4] 物品等級 80 以上的能量護盾稀有頭盔：召喚物技能等級 +2
 Show
     Class == "Helmets"
     Rarity Rare
@@ -596,6 +607,18 @@ Show
     SetTextColor 255 225 130 255
     SetBorderColor 251 146 60 235
     SetBackgroundColor 34 18 14 235
+
+# [INF-9] 藍寶石：召喚物傷害、最大能量護盾
+Show
+    Class == "Jewels"
+    BaseType == "Sapphire"
+    Rarity <= Rare
+    ItemLevel >= 75
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 38 18 12 235
+    MinimapIcon 2 Orange Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

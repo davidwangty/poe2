@@ -1,0 +1,1378 @@
+{
+ "name": "獄火師召喚軍團 Lv 1-90",
+ "link": "https://davidwangty.github.io/poe2/kb/06-builds/infernalist-minion-army-1.0.html",
+ "description": "從 1 級開始的召喚獄火師。Lv 43 以前用骷髏、蟲群和狂靈，之後換成瓦爾守衛。Lv 90 共 114 點。",
+ "ascendancy": "Witch1",
+ "passives": [
+  {
+   "id": "spells18",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 原始毀滅} 主樹"
+  },
+  {
+   "id": "spells15",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 原始毀滅} 主樹"
+  },
+  {
+   "id": "spell_criticals2__",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 原始毀滅} 主樹"
+  },
+  {
+   "id": "spell_criticals1",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 原始毀滅} 主樹"
+  },
+  {
+   "id": "witch_sorceress_notable1",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 原始毀滅} 主樹\n增加 16% 法術傷害\n增加 16% 召喚物造成的傷害\n+10 智慧"
+  },
+  {
+   "id": "elemental14",
+   "level_interval": [
+    6,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 死者之力} 主樹"
+  },
+  {
+   "id": "cold2",
+   "level_interval": [
+    6,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 死者之力} 主樹"
+  },
+  {
+   "id": "cold34",
+   "level_interval": [
+    6,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 死者之力} 主樹\n增加 20% 召喚物造成的傷害\n召喚物增加 4% 攻擊和施法速度"
+  },
+  {
+   "id": "sorcerer_start2",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "elemental15",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "intelligence15",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence35_",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "spells53",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "spells55",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "intelligence83",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence37",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "intelligence38",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence2",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "intelligence49",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "minion_offence41",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "minion_offence42",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "attributes14",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes13",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes83",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence41__",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "minion_reservation6",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "minion_reservation7_",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "minion_reservation2___",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹\n暫時召喚物技能 +2 召喚物上限\n增加 20% 召喚物持續時間"
+  },
+  {
+   "id": "minion_reservation8",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "intelligence51",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "minion_offence7",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹"
+  },
+  {
+   "id": "minion_offence9",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹"
+  },
+  {
+   "id": "minion_offence10_",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹"
+  },
+  {
+   "id": "minion_offence11",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹"
+  },
+  {
+   "id": "minion_offence12_",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹"
+  },
+  {
+   "id": "minion_offence14",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹\n召喚物技能增加 12% 保留效用"
+  },
+  {
+   "id": "minion_defence11__",
+   "level_interval": [
+    26,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 恐懼領主} 主樹"
+  },
+  {
+   "id": "intelligence71",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 秩序使者} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes3",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 秩序使者} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "sentinels5",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 秩序使者} 主樹"
+  },
+  {
+   "id": "sentinels4",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 秩序使者} 主樹"
+  },
+  {
+   "id": "sentinels1",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 秩序使者} 主樹"
+  },
+  {
+   "id": "sentinels2",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 秩序使者} 主樹"
+  },
+  {
+   "id": "sentinels10",
+   "level_interval": [
+    30,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 秩序使者} 主樹\n增加 20% 傷害\n增加 20% 召喚物造成的傷害"
+  },
+  {
+   "id": "attributes53",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence76",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "minion_defence6",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹"
+  },
+  {
+   "id": "minion_defence7",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹"
+  },
+  {
+   "id": "minion_offence40",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹\n增加 20% 召喚物的範圍效果\n增加 20% 召喚物的冷卻時間恢復率"
+  },
+  {
+   "id": "minion_offence3",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹"
+  },
+  {
+   "id": "minion_offence5",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹"
+  },
+  {
+   "id": "minion_offence6",
+   "level_interval": [
+    37,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 人海戰術} 主樹"
+  },
+  {
+   "id": "sentinels3",
+   "level_interval": [
+    41,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 神聖保護者} 主樹"
+  },
+  {
+   "id": "sentinels11",
+   "level_interval": [
+    41,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 神聖保護者} 主樹\n召喚物增加 25% 最大生命\n增加 10% 格擋機率"
+  },
+  {
+   "id": "energy_shield42__",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 重裝緩衝} 主樹"
+  },
+  {
+   "id": "energy_shield43",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 重裝緩衝} 主樹"
+  },
+  {
+   "id": "energy_shield38",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 重裝緩衝} 主樹\n增加 40% 最大能量護盾\n所受傷害的 5% 會穿透能量護盾"
+  },
+  {
+   "id": "energy_shield41",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹"
+  },
+  {
+   "id": "energy_shield29",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹"
+  },
+  {
+   "id": "attributes78",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence47",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "minion_reservation1",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹"
+  },
+  {
+   "id": "minion_reservation5",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹"
+  },
+  {
+   "id": "minion_reservation4",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹"
+  },
+  {
+   "id": "minion_reservation14",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 熵熱化身} 主樹\n召喚物獲得等同於 10% 物理傷害的混沌傷害\n召喚物 +13% 混沌抗性"
+  },
+  {
+   "id": "sentinels9",
+   "level_interval": [
+    50,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 無聲守護者} 主樹\n召喚物 +20% 全部元素抗性\n增加 20% 元素異常狀態門檻"
+  },
+  {
+   "id": "minion_defence5",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 結晶血肉} 主樹"
+  },
+  {
+   "id": "minion_defence21",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 結晶血肉} 主樹\n召喚物 +20% 全部元素抗性\n召喚物 +5% 全部最大元素抗性"
+  },
+  {
+   "id": "attributes62",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 珠寶插槽 ①} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "minion_reservation11",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "minion_reservation12",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "minion_reservation13_",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "minion_reservation15_",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "jewel_slot2009",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 珠寶插槽 ①} 主樹\n插藍寶石：召喚物傷害、召喚物攻擊和施法速度、最大能量護盾"
+  },
+  {
+   "id": "intelligence52",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 強化屏障} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "energy_shield9",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 強化屏障} 主樹"
+  },
+  {
+   "id": "energy_shield22",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 強化屏障} 主樹"
+  },
+  {
+   "id": "energy_shield36",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 強化屏障} 主樹\n增加 25% 最大能量護盾\n5% 最大生命轉換為能量護盾"
+  },
+  {
+   "id": "energy_shield23",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 強化屏障} 主樹"
+  },
+  {
+   "id": "energy_shield24",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 強化屏障} 主樹"
+  },
+  {
+   "id": "intelligence16",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 無情殞落者} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence86",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 無情殞落者} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "minion_defence20",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 無情殞落者} 主樹"
+  },
+  {
+   "id": "minion_defence18",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 無情殞落者} 主樹"
+  },
+  {
+   "id": "minion_defence13",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 無情殞落者} 主樹"
+  },
+  {
+   "id": "minion_offence25",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 無情殞落者} 主樹"
+  },
+  {
+   "id": "minion_offence21_",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 無情殞落者} 主樹\n召喚物增加 8% 攻擊和施法速度\n增加 20% 召喚物移動速度\n增加 3% 移動速度"
+  },
+  {
+   "id": "minion_defence15",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 亡者之軀} 主樹\n召喚物增加 40% 最大生命\n召喚物減少 10% 生命恢復率"
+  },
+  {
+   "id": "jewel_slot2006",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 珠寶插槽 ②} 主樹\n插藍寶石：和第一顆一樣"
+  },
+  {
+   "id": "minion_offence26",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "minion_offence20",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "intelligence84",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "energy_shield12",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹"
+  },
+  {
+   "id": "energy_shield16",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹"
+  },
+  {
+   "id": "energy_shield35",
+   "level_interval": [
+    68,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹\n增加 40% 最大能量護盾\n減少 10% 最大魔力"
+  },
+  {
+   "id": "energy_shield15",
+   "level_interval": [
+    72,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 純淨能量} 主樹"
+  },
+  {
+   "id": "energy_shield14",
+   "level_interval": [
+    72,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 純淨能量} 主樹"
+  },
+  {
+   "id": "energy_shield21",
+   "level_interval": [
+    72,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 純淨能量} 主樹"
+  },
+  {
+   "id": "energy_shield27",
+   "level_interval": [
+    72,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 純淨能量} 主樹"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "level_interval": [
+    72,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 純淨能量} 主樹\n增加 30% 最大能量護盾\n+10 智慧"
+  },
+  {
+   "id": "intelligence72",
+   "level_interval": [
+    77,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 廣域壁壘} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence8",
+   "level_interval": [
+    77,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 廣域壁壘} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes4",
+   "level_interval": [
+    77,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 廣域壁壘} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "energy_shield_and_armour8",
+   "level_interval": [
+    77,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 廣域壁壘} 主樹"
+  },
+  {
+   "id": "shield6",
+   "level_interval": [
+    77,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 廣域壁壘} 主樹"
+  },
+  {
+   "id": "shield10",
+   "level_interval": [
+    77,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 廣域壁壘} 主樹\n增加 30% 格擋機率\n減少 20% 護甲值"
+  },
+  {
+   "id": "shield8",
+   "level_interval": [
+    83,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 守護者核心} 主樹"
+  },
+  {
+   "id": "shield13",
+   "level_interval": [
+    83,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 守護者核心} 主樹"
+  },
+  {
+   "id": "shield14_",
+   "level_interval": [
+    83,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 守護者核心} 主樹\n增加 30% 格擋機率\n減少 20% 最大能量護盾"
+  },
+  {
+   "id": "shield11",
+   "level_interval": [
+    83,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 守護者核心} 主樹"
+  },
+  {
+   "id": "energy_shield_and_armour6_",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 遠古神盾} 主樹"
+  },
+  {
+   "id": "energy_shield_and_armour7",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 遠古神盾} 主樹"
+  },
+  {
+   "id": "energy_shield_and_armour11",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 遠古神盾} 主樹\n增加 60% 已裝備身體護甲的能量護盾\n來自已裝備身體護甲的護甲值增加 60%"
+  },
+  {
+   "id": "jewel_slot1969",
+   "level_interval": [
+    90,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 珠寶插槽 ③} 主樹\n插藍寶石：和第一顆一樣"
+  },
+  {
+   "id": "AscendancyWitch1Small7",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 1 次試煉"
+  },
+  {
+   "id": "AscendancyWitch1Notable7",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "克塔什的臣僕：給你惡魔瑪格思"
+  },
+  {
+   "id": "AscendancyWitch1Small4",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 2 次試煉"
+  },
+  {
+   "id": "AscendancyWitch1Notable4",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "變形肉體：物理、冰冷、閃電傷害的一部分當成火焰傷害"
+  },
+  {
+   "id": "AscendancyWitch1Small3",
+   "level_interval": [
+    60,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 3 次試煉"
+  },
+  {
+   "id": "AscendancyWitch1Notable3",
+   "level_interval": [
+    60,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "貝達特之志：每 25 最大生命給 1 精魂，保留 33% 生命"
+  },
+  {
+   "id": "AscendancyWitch1Small2",
+   "level_interval": [
+    75,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 4 次試煉"
+  },
+  {
+   "id": "AscendancyWitch1Notable2",
+   "level_interval": [
+    75,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "貝達特之手：每 8 最大生命給 1 能量護盾，再保留 33% 生命"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemBindSpectre",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "綁瓦爾守衛（第三章奧札爾）。主要傷害。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemMuster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "30 精魂。你周圍 4 公尺內有敵人就會自己生。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeavySwing"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRagingSpirits",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "30 精魂。你或惡魔瑪格思放火焰法術時會生。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemMuster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalStormMage",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "只要 1 隻，用來感電敵人。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemMuster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConduction"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemLightningInfusion"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalWarrior",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "開場主力。之後留 1 隻，讓召集多算一種。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemMuster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Lv 6 到 Lv 42 的主力，Lv 43 換成瓦爾守衛。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalCleric",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "1 隻。補血、復活骷髏。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMinionMastery"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemPainOffering",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "打稀有怪和王時放。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDanseMacabre"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemFlameWall",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "放火牆就會叫出憤怒狂靈。Lv 22 之後交給惡魔瑪格思放。",
+   "support_skills": []
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "打王時放。18 級以上才對 79 級以上的敵人有效。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse"
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "雜響權杖：召喚物技能等級、存在範圍內友方傷害、精魂"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Prism Guardian",
+   "additional_text": "Lv 65。+50 精魂"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "召喚物技能等級 +2、生命、能量護盾"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "精魂 50 以上、生命、能量護盾"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Bones of Ullr",
+   "additional_text": "Lv 16 就能穿。保留效用 25% 以上"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "日耀項鍊：召喚物技能等級 +2、生命"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "召喚物傷害、生命、抗性"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "召喚物傷害、生命、抗性、力量"
+  }
+ ]
+}

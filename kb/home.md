@@ -21,7 +21,7 @@
 
 <!-- box: key | 滅世螺旋弓 潛伏者 -->
 
-Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照 poe.ninja 前 18 名同流派玩家。全部做完約 200–220 崇高。**[打開攻略 →](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)**
+Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照 poe.ninja 前 18 名同流派玩家。全部做完約 230–250 崇高。**[打開攻略 →](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)**
 
 <!-- /box -->
 
@@ -29,7 +29,7 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 - **[陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)** 丟陷阱自動引爆，1.0.1 冷卻規則有大改。
 - **[毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)** 用弓上毒，邊走邊打。
 - **[酸液調和 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)** 先丟瓶子開荒，終局轉飛刃風暴。
-- **[召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)** 召喚物幫你打，操作最簡單。
+- **[召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)** 召喚物打，你站遠放詛咒和獻祭。
 - **[召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)** 用大量精魂召喚更多部隊。
 - **[還沒選？看人氣統計](06-builds/meta-conquerors-of-wraeclast.md)** 各職業與昇華的使用率。
 

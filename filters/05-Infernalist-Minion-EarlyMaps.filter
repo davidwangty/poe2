@@ -3,10 +3,10 @@
 # 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
 # ==============================================================================
 
-# [INF-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨 / 晨曦之擁 / 壕溝之音)
+# [INF-1] 會用到的傳奇基底：烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
 Show
     Rarity Unique
-    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals" "Pilgrim Vestments" "Spiked Club"
+    BaseType "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 251 146 60 255
@@ -15,7 +15,7 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] 異界高階黃權杖 & ilvl 75+ 頂級權杖做裝胚子
+# [INF-2] 稀有權杖，和物品等級 75 以上的權杖底材
 Show
     Class == "Sceptres"
     Rarity Rare
@@ -36,7 +36,7 @@ Show
     SetBorderColor 251 146 60 240
     SetBackgroundColor 38 18 10 230
 
-# [INF-3] 能量護盾稀有頭盔 (+2 召喚物技能等級核心部位)
+# [INF-3] 能量護盾稀有頭盔：召喚物技能等級 +2
 Show
     Class == "Helmets"
     Rarity Rare
@@ -68,6 +68,17 @@ Show
     SetBorderColor 251 146 60 255
     SetBackgroundColor 42 26 10 240
     MinimapIcon 2 Yellow Circle
+
+# [INF-9] 藍寶石：召喚物傷害、最大能量護盾
+Show
+    Class == "Jewels"
+    BaseType == "Sapphire"
+    Rarity <= Rare
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 38 18 12 235
+    MinimapIcon 2 Orange Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

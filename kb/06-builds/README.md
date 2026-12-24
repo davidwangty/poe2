@@ -1,35 +1,44 @@
-# 流派管理與 PoB2 匯入指南 (Builds & Path of Building 2)
+<!-- meta: updated=2026-12-24; version=1.0.1; time=3 分鐘; for=還沒選流派，或想換流派的人 -->
 
-## 1. 完整流派攻略與目前 1.0 熱門統計
-- **開荒推薦完整攻略（遊俠）：** [PoE2 1.0 毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) 1 級到異界完整教學](poisonburst-arrow-pathfinder-1.0.md)（[互動 HTML 版](poisonburst-arrow-pathfinder-1.0.html) · [天賦樹 SVG 路線圖](assets/poisonburst-arrow-pathfinder-tree.svg)）
-- **高機動毒 BV 終局上限（遊俠 · Mobalytics Ky 12 分頁）：** [PoE2 1.0 Ky 酸性靈藥 → 毒 BV 飛刃風暴追獵者 1 級到終局完整攻略](acidic-concoction-pathfinder-1.0.md)（[互動 HTML 版](acidic-concoction-pathfinder-1.0.html) · [天賦樹 SVG 路線圖](assets/acidic-concoction-pathfinder-1.0-tree.svg)）
-- **輿圖洗點・1D 內（暗影刺客 · 潛伏者 · 惡魔貓推薦＋poe.ninja 8 隻 Lv 96–98 比對）：** [PoE2 1.0 滅世螺旋弓潛伏者 輿圖洗點攻略](doomfletch-spiral-volley-infiltrator-1.0.md)（[互動 HTML 版](doomfletch-spiral-volley-infiltrator-1.0.html) · [天賦樹 SVG 路線圖](assets/doomfletch-spiral-volley-infiltrator-1.0-tree.svg)）
-- **手殘黨召喚推薦（女巫）：** [PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army) 1 級到異界完整教學](infernalist-minion-army-1.0.md)（[互動 HTML 版](infernalist-minion-army-1.0.html) · [天賦樹 SVG 路線圖](assets/infernalist-minion-army-1.0-tree.svg)）
-- **1.0 強度首選召喚（德魯伊）：** [PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) 1 級到異界完整攻略](shaman-spirit-minion-army-1.0.md)（[互動 HTML 版](shaman-spirit-minion-army-1.0.html) · [天賦樹 SVG 路線圖](assets/shaman-spirit-minion-army-1.0-tree.svg)）
-- **1.0 新職業開荒霸主（暗影刺客）：** [PoE2 1.0 暗影刺客潛伏者・破片穿刺飛鏢陷阱 (Infiltrator Shrapnel & Dart Trap) 1 級到異界完整攻略](infiltrator-trap-1.0.md)（[互動 HTML 版](infiltrator-trap-1.0.html) · [天賦樹 SVG 路線圖](assets/infiltrator-trap-1.0-tree.svg)）
-- 即時統計請見：[Conquerors of Wraeclast 流派熱門度 (poe.ninja)](meta-conquerors-of-wraeclast.md)
+# 流派總覽
 
-> **本知識庫流派攻略標準格式：** 每份完整流派攻略皆包含 ① Markdown + 互動暗黑 HTML 雙版本 ② 由官方 1.0 天賦樹座標自動產生的 **SVG 天賦樹路線圖**（`node tools/cli.mjs render-tree`）③ 全技能／精魂寶石取得分類、壓等與操作總表。
-- 更新最新統計：
-  ```powershell
-  node tools/cli.mjs meta
-  ```
+六篇完整攻略，都從練等寫到頂級頭目。
 
-## 2. 一鍵匯入 PoB2 流派 (`pobb.in` 或匯出碼)
-看到喜歡的英文攻略或 `pobb.in` 連結時，直接執行：
+> [!KEY] 怎麼選
+> 1. **已經有角色：** 先看同職業的那一篇。換流派要洗天賦，Lv 80 每一點 2,904 金幣。
+> 2. **從頭開始、想按鍵少：** 選獄火師。
+> 3. **已經是潛伏者：** 滅世螺旋弓的傷害算得最完整，造價不到 1 神聖。
+
+| 流派 | 職業 | 怎麼打 | 進輿圖後要花 | 多少人玩 | 攻略版本 |
+| --- | --- | --- | --- | --- | --- |
+| [滅世螺旋弓 潛伏者](doomfletch-spiral-volley-infiltrator-1.0.md) | 暗影刺客 | 弓。先戳一下拿狂怒球，再連射。要一直按兩個鍵 | 230–250 崇高 | — | 1.0.1，2026-12-24 |
+| [召喚軍團 獄火師](infernalist-minion-army-1.0.md) | 女巫 | 召喚物打，你站遠放詛咒和獻祭 | 80 崇高起 | 1,915 人 | 1.0.1，2026-12-24 |
+| [毒爆箭 追獵者](poisonburst-arrow-pathfinder-1.0.md) | 遊俠 | 弓。射毒箭，讓敵人慢慢死 | — | 748 人 | 1.0.0 舊版，數字偏舊 |
+| [陷阱 潛伏者](infiltrator-trap-1.0.md) | 暗影刺客 | 丟陷阱，再引爆 | — | 1,214 人 | 1.0.0 舊版，數字偏舊 |
+| [酸液調和 追獵者](acidic-concoction-pathfinder-1.0.md) | 遊俠 | 丟瓶子開荒，之後轉飛刃風暴 | — | 丟瓶子 129 人、飛刃風暴 212 人 | 1.0.0 舊版，數字偏舊 |
+| [召喚軍團 薩滿](shaman-spirit-minion-army-1.0.md) | 德魯伊 | 大量精魂養召喚物 | — | 54 人，很少見 | 1.0.0 舊版，數字偏舊 |
+
+「多少人玩」是 2026-12-24 poe.ninja 上 90 級以上的角色數。人多不代表強，只代表資料多、市集上的裝備好買。
+
+- 其他職業的人氣：[職業人氣](meta-conquerors-of-wraeclast.md)
+- 十個職業和昇華的完整節點：[職業與昇華](../02-classes/README.md)
+
+## 每篇攻略裡有什麼
+
+- **升級順序：** 照「每 1 崇高多多少傷害」排，附市集連結。
+- **天賦：** 圖、每個大點的順序，和可以放進遊戲的流派規劃檔。
+- **速查：** 頁面右邊的紅色按鈕。打開後選章節，看現在要插什麼輔助、穿什麼。
+- **掉落過濾器：** 每個流派三個階段，在[過濾器說明](../../filters/README.md)下載。
+
+> [!NOTE] 傷害數字怎麼看
+> 用 Path of Building（PoB）算，敵人元素抗性設 25%。它假設每一下都打中，所以實戰會比較低。數字適合拿來比「換哪一件比較好」，不適合拿來和別人的截圖比。
+
+## 把別人的流派存進來
+
+看到 `pobb.in` 連結或一長串 PoB 匯入碼時，在這個專案的資料夾執行：
 
 ```powershell
-node tools/cli.mjs pob-import https://pobb.in/你的代碼 --name 2026-starter-infiltrator
+node tools/cli.mjs pob-import https://pobb.in/代碼 --name 我取的名字
 ```
 
-工具會自動：
-1. 下載並解壓縮 PoB2 XML 結構
-2. 擷取職業、昇華、角色數值（Life / ES / Spirit / 抗性 / DPS）、技能連線、裝備與重要天賦節點
-3. **自動把技能寶石、基底與傳奇名稱翻譯成繁體中文**
-4. 產生可閱讀的 Markdown 筆記到 `kb/06-builds/imported/<name>.md`
-
-## 3. 1.0 拓荒選角快速參考
-- **想玩 1.0 新職業:** [決鬥者 (Duelist)](../02-classes/duelist.md)（萬兵之主／斷罪驍騎）與 [暗影刺客 (Shadow)](../02-classes/shadow.md)（潛伏者／刺客）目前在 1.0 佔比名列前茅。
-- **穩健開荒:** [遊俠 (Ranger — 銳眼 Deadeye)](../02-classes/ranger.md)、[女巫 (Witch — 獄火師 Infernalist)](../02-classes/witch.md)、[傭兵 (Mercenary — 智勇軍師 Tactician)](../02-classes/mercenary.md)、[僧侶 (Monk — 夏烏拉侍僧／祈靈者)](../02-classes/monk.md)。
-- 全部 10 大職業與 27 昇華節點總覽：[職業與昇華目錄](../02-classes/README.md)。
-
+它會把技能、裝備、天賦翻成繁中，存在 `kb/06-builds/imported/`。

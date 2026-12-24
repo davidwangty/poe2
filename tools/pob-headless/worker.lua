@@ -168,15 +168,15 @@ function ops.trees(req)
 	local calc = build.calcsTab:GetMiscCalculator()
 	local keys, res = req.keys or { "TotalDPS", "TotalEHP" }, { }
 	for i, t in ipairs(req.trees) do
-		local add = { }
+		local add, was = { }, { }
 		for mode, list in pairs({ [0] = t.main or { }, [1] = t.ws1 or { }, [2] = t.ws2 or { } }) do
-			for _, id in ipairs(list) do local n = assert(build.spec.nodes[id], "no node " .. id); n.allocMode = mode; add[n] = true end
+			for _, id in ipairs(list) do local n = assert(build.spec.nodes[id], "no node " .. id); was[n] = n.allocMode; n.allocMode = mode; add[n] = true end
 		end
 		local o = calc({ addNodes = add }, req.full)
 		local r = { }
 		for j, k in ipairs(keys) do local v; local mk = k:match("^Minion%.(.+)$"); if mk then v = o.Minion and o.Minion[mk] else v = o[k] end; r[j] = type(v) == "number" and v == v and v ~= math.huge and v or 0 end
 		res[i] = r
-		for n in pairs(add) do n.allocMode = nil end
+		for n in pairs(add) do n.allocMode = was[n] end
 	end
 	return { list = res }
 end

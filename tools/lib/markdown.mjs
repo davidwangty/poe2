@@ -51,6 +51,8 @@ export function inline(src, ctx) {
   return s;
 }
 
+// a short number cell (100, 26–29, +34%, 12.6 萬, 6 隻) must not wrap in a narrow column
+const NUMBER_CELL = /^[+\-−約×]?\s?[\d.,–\-−→~/]+(\s[\d.,–]+)?\s?(%|萬|隻|秒|點|人|級|倍|次|顆|崇高|神聖|公尺)?$/;
 const ALERT = { KEY: ['key', '重點'], NOTE: ['note', '說明'], TIP: ['tip', '建議'], IMPORTANT: ['important', '重點'], WARNING: ['warning', '注意'], CAUTION: ['caution', '危險'] };
 const isTableRow = (l) => /\|/.test(l) && !/^\s*```/.test(l);
 const isDivider = (l) => /^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(l) && /-/.test(l);
@@ -131,7 +133,7 @@ export function render(md, ctx) {
         const head = cells(line); const align = cells(lines[i + 1]).map((c) => (/^:.*:$/.test(c) ? 'c' : /:$/.test(c) ? 'r' : '')); i += 2; const rows = [];
         while (i < lines.length && isTableRow(lines[i]) && /\S/.test(lines[i])) { rows.push(cells(lines[i])); i++; }
         const kind = next || ''; next = null; const names = head.map((h) => plain(h));
-        const td = (c, k) => { const t = c.match(/^\[( |x|X)\]\s*(.*)$/); return `<td${align[k] ? ` class="${align[k]}"` : ''}${names[k] ? ` data-label="${esc(names[k])}"` : ''}>${t ? task(t[1] !== ' ', t[2]) : inl(c)}</td>`; };
+        const td = (c, k) => { const t = c.match(/^\[( |x|X)\]\s*(.*)$/); const text = plain(c); const c2 = [align[k], text.length <= 12 && NUMBER_CELL.test(text) ? 'nb' : ''].filter(Boolean).join(' '); return `<td${c2 ? ` class="${c2}"` : ''}${names[k] ? ` data-label="${esc(names[k])}"` : ''}>${t ? task(t[1] !== ' ', t[2]) : inl(c)}</td>`; };
         const hasHead = names.some(Boolean);
         const nums = kind === 'filter' && align.filter((a) => a === 'r').length > 1; const long = rows.some((r) => head.some((_, k) => k > 0 && k < head.length - 1 && align[k] !== 'r' && plain(r[k] ?? '').length > 36)); // numbers plus a sentence: cards on a phone
         out.push(`<div${kind === 'filter' && nextArg ? ` data-cats="${esc(nextArg)}"` : ''} class="table ${kind}${nums ? ' nums' : ''}${nums ? (long ? ' stack' : '') : head.length > 2 && !/compact|wide/.test(kind) ? ' stack' : ''}"><table>${hasHead ? `<thead><tr>${head.map((h, k) => `<th${align[k] ? ` class="${align[k]}"` : ''}>${inl(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map((r) => `<tr>${head.map((_, k) => td(r[k] ?? '', k)).join('')}</tr>`).join('')}</tbody></table></div>`);
