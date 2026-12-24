@@ -14,7 +14,7 @@
 - [換界石與碑牌](05-endgame/waystones-and-tablets-1.0.md)：不確定換界石該點幾條詞綴、哪些詞綴不能打的人
 - [輿圖天賦樹](05-endgame/atlas-and-waystones.md)：剛拿到輿圖天賦點，不知道先點哪裡的人
 - [地圖機制手冊](05-endgame/league-mechanics-1.0.md)：開始打 T6 以上，想選一種機制來練裝備和賺錢的人
-- [譫妄與塗油](05-endgame/delirium-guide-1.0.md)
+- [譫妄與塗油](05-endgame/delirium-guide-1.0.md)：剛進輿圖、要解鎖塗油，或想靠譫妄賺錢的人
 - [征服者聯盟：城堡與部隊](05-endgame/conquerors-league-1.0.md)：完成第六章，想用指揮官與城堡賺錢、做裝的人
 - [城塞與頂級頭目](05-endgame/pinnacle-bosses-1.0.md)：打完東西側閘門，準備挑戰頂級頭目的人
 - [第 3、4 次昇華](05-endgame/ascendancy-trials-1.0.md)：還沒拿滿 8 點昇華的人
@@ -73,7 +73,7 @@
 - [潛伏者陷阱流 (Infiltrator Trap) — 國內外來源研究紀錄](06-builds/research/infiltrator-sources.md)
 - [毒爆箭矢追獵者 (Poisonburst Arrow Pathfinder) — 國內外來源研究紀錄](06-builds/research/pathfinder-sources.md)
 - [德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) — 國內外來源研究紀錄](06-builds/research/shaman-sources.md)
-- [PoE2 1.0 異界輿圖攻略研究紀錄 (Atlas 1.0 Research Sources)](05-endgame/research/atlas-1.0-sources.md)
+- [輿圖天賦研究紀錄](05-endgame/research/atlas-1.0-sources.md)：想查證輿圖頁內容、或下次改版要重做的人
 
 ## 中英對照表
 
@@ -87,4 +87,4 @@
 
 ## 原始資料
 
-- [PoE2DB 參考頁](90-reference/poe2db/)：444 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+- [PoE2DB 參考頁](90-reference/poe2db/)：460 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據

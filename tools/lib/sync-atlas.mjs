@@ -27,7 +27,7 @@ export async function syncAtlas({ delay = 1100, log = console.log } = {}) {
   const [en, tw] = await Promise.all([http(`${TREE}/data_us.json`), http(`${TREE}/data_tw.json`)]);
   writeJson(path.join(DATA, 'tree/atlas-1.0-en.json'), en);
   writeJson(path.join(DATA, 'tree/atlas-1.0-tw.json'), tw);
-  const out = {}; const missing = [];
+  const out = {}; const missing = []; const numbers = (list) => (list || []).join(' ').match(/\d+(?:\.\d+)?/g)?.sort().join() || '';
   const list = Object.entries(en.nodes).filter(([, n]) => n.name && (n.isNotable || n.isKeystone || n.variantEffects?.length || /^Atlas\w+Unique/.test(n.id)) && !/DNT/.test(tw.nodes[n.skill]?.name || ''));
   let i = 0; const hover = {};
   const page = async (url) => {
@@ -44,13 +44,14 @@ export async function syncAtlas({ delay = 1100, log = console.log } = {}) {
         else {
           const url = `https://poe2db.tw/${lang}/${encodeURIComponent(slug)}`; const html = await page(url);
           const cards = [...html.matchAll(/id="n(\d+)" data-hover="([^"]+)"/g)];
-          if (!hover[lang] && cards.length) hover[lang] = Object.fromEntries(cards.map((m) => [m[1], new URL(m[2].replace(/&amp;/g, '&'), url).href]));
+          if (!hover[lang] && cards.length) hover[lang] = Object.fromEntries(cards.map((m) => [m[1], new URL(m[2].replace(/&amp;/g, '&'), `https://poe2db.tw/${lang}/hover`).href])); // English links are only "?s=…"
           got[lang] = parseNodeCard(html, id);
         }
       } catch (e) { got[lang] = null; if (!/404/.test(e.message)) log(`  ! ${slug} ${lang}: ${e.message}`); }
     }
     if (!got.tw && !got.us) { missing.push(`${n.name} (${id})`); continue; }
     out[id] = { en: n.name, zh: tw.nodes[id]?.name || '', key: n.id, minLevel: (got.tw || got.us).minLevel, needs: got.tw?.needs?.[0] || '', needsEn: got.us?.needs?.[0] || '', stats: got.tw?.stats || [], statsEn: got.us?.stats || [] };
+    if (numbers(out[id].stats) !== numbers(out[id].statsEn)) log(`  ? ${n.name} (${id}): the Chinese and English effects have different numbers`);
     if (++i % 20 === 0) log(`  ${i}/${list.length}`);
   }
   writeJson(path.join(DATA, 'tree/atlas-nodes.json'), { source: 'https://poe2db.tw/tw/<Node_Name>', fetched: new Date().toISOString().slice(0, 10), nodes: out });

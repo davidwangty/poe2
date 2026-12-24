@@ -3,7 +3,8 @@
 <rect width="880" height="706" fill="#161412"/>
 <path d="M733.1 363.2A297.6 297.6 0 0 0 697.7 266.1" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M733.1 363.2A297.6 297.6 0 0 0 697.7 266.1" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
-<path d="M326.2 384.4A117.8 117.8 0 0 1 381.1 312.9" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M326.2 384.4A117.8 117.8 0 0 1 381.1 312.9" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M326.2 384.4A117.8 117.8 0 0 1 381.1 312.9" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
 <path d="M326.2 384.4L385 429.7" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
 <path d="M498.9 312.9L484.9 247.4" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
 <path d="M732.6 169.4A382.0 382.0 0 0 1 799 284.3" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
@@ -17,7 +18,8 @@
 <path d="M641.7 531.3A232.9 232.9 0 0 0 669.3 455.4" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M238.3 531.3A232.9 232.9 0 0 1 210.7 455.4" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M238.3 531.3A232.9 232.9 0 0 1 210.7 455.4" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
-<path d="M440 647.8L356.7 498.2" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M440 647.8L356.7 498.2" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M440 647.8L356.7 498.2" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
 <path d="M440 647.8L631.3 642.9" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M440 647.8L631.3 642.9" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M440 647.8L523.3 498.2" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
@@ -35,29 +37,34 @@
 <path d="M669.3 455.4L733.1 363.2" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M659.1 102A382.0 382.0 0 0 1 732.6 169.4" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M659.1 102A382.0 382.0 0 0 1 732.6 169.4" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
-<path d="M58 414.9A382.0 382.0 0 0 1 81 284.3" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
-<path d="M356.7 498.2A117.8 117.8 0 0 1 326.2 384.4" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M58 414.9A382.0 382.0 0 0 1 81 284.3" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M58 414.9A382.0 382.0 0 0 1 81 284.3" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M356.7 498.2A117.8 117.8 0 0 1 326.2 384.4" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M356.7 498.2A117.8 117.8 0 0 1 326.2 384.4" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
 <path d="M248.7 642.9A297.6 297.6 0 0 1 170.3 540.7" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
 <path d="M553.8 384.4A117.8 117.8 0 0 0 498.9 312.9" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
 <path d="M553.8 384.4L495 429.7" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M553.8 384.4L495 429.7" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
 <path d="M523.3 498.2A117.8 117.8 0 0 0 553.8 384.4" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M523.3 498.2A117.8 117.8 0 0 0 553.8 384.4" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
-<path d="M210.7 455.4L58 414.9" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M210.7 455.4L58 414.9" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M210.7 455.4L58 414.9" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
 <path d="M210.7 455.4L146.9 363.2" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
 <path d="M631.3 642.9A297.6 297.6 0 0 0 709.7 540.7" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M631.3 642.9A297.6 297.6 0 0 0 709.7 540.7" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M220.9 102A382.0 382.0 0 0 0 147.4 169.4" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
-<path d="M381.1 312.9L395.1 247.4" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
+<path d="M381.1 312.9L395.1 247.4" fill="none" stroke="#e39a4c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M381.1 312.9L395.1 247.4" fill="none" stroke="#e39a4c" stroke-width="3" stroke-linecap="round"/>
 <circle cx="440" cy="647.8" r="16" fill="#2a2112" stroke="#d4b679" stroke-width="2.5"/>
 <text x="440" y="652.8" text-anchor="middle" font-size="14" font-weight="700" fill="#d4b679">起</text>
-<circle cx="356.7" cy="498.2" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="356.7" cy="498.2" r="5.5" fill="#2c2013" stroke="#e39a4c" stroke-width="2.2"/>
 <circle cx="631.3" cy="642.9" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="523.3" cy="498.2" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="248.7" cy="642.9" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="641.7" cy="531.3" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="238.3" cy="531.3" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
-<circle cx="326.2" cy="384.4" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="326.2" cy="384.4" r="16" fill="#2c2013" stroke="#e39a4c" stroke-width="2.6"/>
+<text x="326.2" y="389.59999999999997" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">10</text>
 <circle cx="709.7" cy="540.7" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
 <text x="709.7" y="545.9000000000001" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
 <circle cx="553.8" cy="384.4" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
@@ -67,35 +74,43 @@
 <text x="669.3" y="460.59999999999997" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
 <circle cx="210.7" cy="455.4" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
 <text x="210.7" y="460.59999999999997" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
-<circle cx="381.1" cy="312.9" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="381.1" cy="312.9" r="5.5" fill="#2c2013" stroke="#e39a4c" stroke-width="2.2"/>
 <circle cx="385" cy="429.7" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="498.9" cy="312.9" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="495" cy="429.7" r="5.5" fill="#2c2013" stroke="#e39a4c" stroke-width="2.2"/>
 <circle cx="822" cy="414.9" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
 <circle cx="733.1" cy="363.2" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
-<circle cx="58" cy="414.9" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="58" cy="414.9" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
 <circle cx="146.9" cy="363.2" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
-<circle cx="395.1" cy="247.4" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="395.1" cy="247.4" r="16" fill="#2c2013" stroke="#e39a4c" stroke-width="2.6"/>
+<text x="395.1" y="252.6" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">11</text>
 <path d="M440 368.1L458 386.1L440 404.1L422 386.1Z" fill="#2c2013" stroke="#e39a4c" stroke-width="2.6"/>
-<text x="440" y="391.3" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">8</text>
+<text x="440" y="391.3" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">9</text>
 <circle cx="484.9" cy="247.4" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="799" cy="284.3" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
-<text x="799" y="289.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">6</text>
+<text x="799" y="289.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">7</text>
 <circle cx="697.7" cy="266.1" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
 <text x="697.7" y="271.3" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
-<circle cx="81" cy="284.3" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<circle cx="81" cy="284.3" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
+<text x="81" y="289.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">6</text>
 <circle cx="182.3" cy="266.1" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="732.6" cy="169.4" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
 <circle cx="147.4" cy="169.4" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="659.1" cy="102" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
-<text x="659.1" y="107.2" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">7</text>
+<text x="659.1" y="107.2" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">8</text>
 <circle cx="220.9" cy="102" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
+<rect x="323.6" y="268.4" width="143.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="395.1" y="283.5" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">你再也嚇不到我了！</text>
+<rect x="269.7" y="342.4" width="113.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="326.2" y="357.5" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">來吧！面對我！</text>
 <rect x="406.0" y="407.1" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="440.0" y="422.2" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">夢魘重現</text>
 <rect x="579.2" y="123.0" width="159.8" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="659.1" y="138.1" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">這是關於我……還是你？</text>
 <rect x="727.5" y="305.3" width="143.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="799.0" y="320.4" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">你以為你自由了嗎？</text>
+<rect x="94.0" y="292.8" width="173.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="180.5" y="307.9" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">我現在看清你的本性了！</text>
 <rect x="633.1" y="561.7" width="153.2" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="709.7" y="576.8" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">這些惡魔是你的了...</text>
 <rect x="617.8" y="224.1" width="159.8" height="21.0" fill="#161412" fill-opacity=".86"/>
@@ -106,16 +121,10 @@
 <text x="210.7" y="491.5" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">鏡子……鏡子！</text>
 <rect x="482.3" y="342.4" width="143.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="553.8" y="357.5" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">你不能就這樣醒來。</text>
-<rect x="278.4" y="399.4" width="95.5" height="18.5" fill="#161412" fill-opacity=".86"/>
-<text x="326.2" y="412.7" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">來吧！面對我！</text>
 <rect x="110.1" y="555.7" width="120.5" height="18.5" fill="#161412" fill-opacity=".86"/>
 <text x="170.3" y="569.0" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">從我的頭裡滾出去！</text>
-<rect x="334.9" y="262.4" width="120.5" height="18.5" fill="#161412" fill-opacity=".86"/>
-<text x="395.1" y="275.7" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">你再也嚇不到我了！</text>
 <rect x="424.6" y="213.9" width="120.5" height="18.5" fill="#161412" fill-opacity=".86"/>
 <text x="484.9" y="227.2" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">你確定要那樣做嗎？</text>
-<rect x="8.3" y="299.3" width="145.5" height="18.5" fill="#161412" fill-opacity=".86"/>
-<text x="81.0" y="312.6" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">我現在看清你的本性了！</text>
 <rect x="128.3" y="232.6" width="108.0" height="18.5" fill="#161412" fill-opacity=".86"/>
 <text x="182.3" y="245.9" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9a9082">我不再孤身一人！</text>
 <rect x="154.4" y="117.0" width="133.0" height="18.5" fill="#161412" fill-opacity=".86"/>
@@ -124,7 +133,7 @@
 <circle cx="23" cy="20" r="7" fill="#14242b" stroke="#6fb7d6" stroke-width="2.4"/>
 <text x="37" y="25" font-size="15" fill="#ded7cb">先點</text>
 <circle cx="100" cy="20" r="7" fill="#1b2617" stroke="#93cc7c" stroke-width="2.4"/>
-<text x="114" y="25" font-size="15" fill="#ded7cb">打完一場幻像異界後</text>
-<circle cx="282" cy="20" r="7" fill="#2c2013" stroke="#e39a4c" stroke-width="2.4"/>
-<text x="296" y="25" font-size="15" fill="#ded7cb">打完譫妄頂級頭目後</text>
+<text x="114" y="25" font-size="15" fill="#ded7cb">啟動宏偉之鏡、打完幻像異界後</text>
+<circle cx="357" cy="20" r="7" fill="#2c2013" stroke="#e39a4c" stroke-width="2.4"/>
+<text x="371" y="25" font-size="15" fill="#ded7cb">打完譫妄頂級頭目後</text>
 </svg>

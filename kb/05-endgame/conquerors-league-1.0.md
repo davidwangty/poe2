@@ -119,15 +119,15 @@
 
 | 材料 | 目前市價 |
 | --- | --- |
-| 不死皮革、永恆金錠、君王鐵錠 | 5.1–5.5 神聖 |
-| 燦燿金錠 | 約 2 神聖 |
-| 緋紅鐵錠 | 約 0.9 神聖 |
-| 科馬凱的血瓶、艾爾德拉的血瓶 | 146–173 崇高 |
-| 無救皮革、瑟薇拉的血瓶 | 94–106 崇高 |
-| 瑟薇拉的第二、第三圖印 | 2.5–2.7 神聖 |
+| 不死皮革、永恆金錠、君王鐵錠 | <!--p:不死皮革-->5.52 神聖<!--/p-->、<!--p:永恆金錠-->5.37 神聖<!--/p-->、<!--p:君王鐵錠-->4.95 神聖<!--/p--> |
+| 燦燿金錠 | <!--p:燦燿金錠-->1.92 神聖<!--/p--> |
+| 緋紅鐵錠 | <!--p:緋紅鐵錠-->0.9 神聖<!--/p--> |
+| 科馬凱的血瓶、艾爾德拉的血瓶 | <!--p:科馬凱的血瓶-->171 崇高<!--/p-->、<!--p:艾爾德拉的血瓶-->150 崇高<!--/p--> |
+| 無救皮革、瑟薇拉的血瓶 | <!--p:無救皮革-->109 崇高<!--/p-->、<!--p:瑟薇拉的血瓶-->92 崇高<!--/p--> |
+| 瑟薇拉的第二、第三圖印 | <!--p:瑟薇拉的第二圖印-->2.9 神聖<!--/p-->、<!--p:瑟薇拉的第三圖印-->2.68 神聖<!--/p--> |
 
 裝備還沒成形時，**賣掉換成現成裝備** 通常比較划算。
 
 ## 資料來源
 
-任務步驟、區域與物品名稱取自 PoE2DB；1.0.0c 與 1.0.1 的改動取自 [官方更新公告](https://pathofexile2.com/community/patch-notes)。建築與兵種數值參考 [PathofExile.gg](https://pathofexile.gg/conquerors-of-wraeclast-stronghold-factions-guide/)；城堡與指揮官規則參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-conquerors-of-wraeclast-league-guide-factions-castles/)；瑟薇拉打法參考 [Outputlag 頭目攻略](https://outputlag.com/guides/path-of-exile-2-sevira-sovereign-of-silas-boss-guide/)；物資消耗與換陣營參考 [Gamerch 繁中攻略](https://gamerch.com/poe2/1046548?hl=zh-TW)。價格為 2026-12-24 國際服快照。
+任務步驟、區域與物品名稱取自 PoE2DB；1.0.0c 與 1.0.1 的改動取自 [官方更新公告](https://pathofexile2.com/community/patch-notes)。建築與兵種數值參考 [PathofExile.gg](https://pathofexile.gg/conquerors-of-wraeclast-stronghold-factions-guide/)；城堡與指揮官規則參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-conquerors-of-wraeclast-league-guide-factions-castles/)；瑟薇拉打法參考 [Outputlag 頭目攻略](https://outputlag.com/guides/path-of-exile-2-sevira-sovereign-of-silas-boss-guide/)；物資消耗與換陣營參考 [Gamerch 繁中攻略](https://gamerch.com/poe2/1046548?hl=zh-TW)。價格為 <!--p:@date-->2026-12-24<!--/p--> 國際服快照。

@@ -164,7 +164,8 @@
         "擊殺傳奇怪物會暫停譫妄的倒數計時器10秒"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "25% increased chance to manifest additional Unique Boss Shards within Delirium Fog",
+        "Slaying Unique Monsters pauses the Delirium Mirror Timer for 10 seconds"
       ]
     },
     "2427": {
@@ -407,12 +408,12 @@
       "key": "AtlasDeliriumNotable13",
       "minLevel": 0,
       "needs": "需要完成一場幻象異界",
-      "needsEn": "",
+      "needsEn": "Requires completing a Simulacrum",
       "stats": [
         "譫妄迷霧達到100%譫妄程度時有25%機率轉化一個額外幻像異界"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "25% chance an additional Simulacrum is transformed when Delirium Fog reaches 100% Deliriousness"
       ]
     },
     "11295": {
@@ -993,12 +994,12 @@
       "key": "AtlasDeliriumNotable17",
       "minLevel": 0,
       "needs": "需要啟動一面宏偉之鏡",
-      "needsEn": "",
+      "needsEn": "Requires activating a Grand Mirror",
       "stats": [
         "於譫妄迷霧中擊殺的傳奇怪物有機率掉落增幅情感： / 人形怪物有5%機率掉落增幅液態憂鬱 / 野獸怪物有5%機率掉落增幅液態蔑視 / 創造物怪物有5%機率掉落增幅液態怨恨"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "Unique Monsters have a chance to drop Potent Emotions when slain within Delirium Fog: / 5% chance for Humanoids to drop Potent Liquid Melancholy / 5% chance for Beasts to drop Potent Liquid Ferocity / 5% chance for Constructs to drop Potent Liquid Contempt"
       ]
     },
     "25768": {
@@ -1244,7 +1245,7 @@
         "法羅現在販售液態維里西姆以換取維里西姆"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "Farrow now sells Liquid Verisium in exchange for Verisium"
       ]
     },
     "33554": {
@@ -1347,13 +1348,14 @@
       "key": "AtlasDeliriumNotable15",
       "minLevel": 0,
       "needs": "需要啟動一面宏偉之鏡",
-      "needsEn": "",
+      "needsEn": "Requires activating a Grand Mirror",
       "stats": [
         "擁有宏偉之鏡的地圖同時會擁有譫妄鏡面",
         "幻像異界波次之間的碎片有20%機率允許多次選擇"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "Areas with Grand Mirrors also have a Delirium Mirror",
+        "20% chance Shards within Simulacrums allow multiple selections"
       ]
     },
     "36527": {
@@ -1557,7 +1559,7 @@
         "譫妄迷霧中的魔法怪物有25%機率擁有一條額外譫妄詞綴"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "Magic Monsters within Delirium Fog have 25% chance to have an additional Delirium Modifier"
       ]
     },
     "41292": {
@@ -1594,12 +1596,12 @@
       "key": "AtlasDeliriumNotable12",
       "minLevel": 0,
       "needs": "需要啟動一面宏偉之鏡",
-      "needsEn": "",
+      "needsEn": "Requires activating a Grand Mirror",
       "stats": [
         "譫妄迷霧現在可以顯化會為地圖頭目新增一名額外頭目、或是保證出現宏偉之鏡的碎片"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "Delirium Fog may now manifest Shards which add an additional Boss to the Map Boss arena or a guaranteed Grand Mirror"
       ]
     },
     "42673": {
@@ -1654,13 +1656,14 @@
       "key": "AtlasDeliriumNotable11_",
       "minLevel": 0,
       "needs": "需要完成一場幻象異界",
-      "needsEn": "",
+      "needsEn": "Requires completing a Simulacrum",
       "stats": [
         "地圖區域等級75級以上中的譫妄怪物可以掉落幻像斷片",
         "找到的妄想症珠寶有10%機率配置3個核心天賦"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "Simulacrum Splinters can drop from Delirium Monsters in level 75+ Map Areas",
+        "Megalomaniac Jewels found have a 10% chance to allocate 3 notable passive skills"
       ]
     },
     "43912": {
@@ -1764,7 +1767,7 @@
         "在譫妄迷霧中的阿茲莫里魂靈每10秒顯現一面破裂之鏡"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "Azmeri Spirits within Delirium Fog manifest a Fracturing Mirror every 10 seconds"
       ]
     },
     "47296": {
@@ -2322,7 +2325,7 @@
         "增加50%在譫妄迷霧中顯現的破裂之鏡數量"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "50% increased Fracturing Mirrors manifested within Delirium Fog"
       ]
     },
     "58856": {
@@ -2413,12 +2416,12 @@
       "key": "AtlasDeliriumNotable2",
       "minLevel": 0,
       "needs": "需要啟動一面宏偉之鏡",
-      "needsEn": "",
+      "needsEn": "Requires activating a Grand Mirror",
       "stats": [
         "增加50%譫妄迷霧中生成額外增幅碎片的機率"
       ],
       "statsEn": [
-        "Improve Explosives used within Expeditions and Grand Expeditions"
+        "50% increased chance to manifest additional Escalation Shards within Delirium Fog"
       ]
     },
     "62548": {

@@ -1,345 +1,71 @@
 <!DOCTYPE html>
+<!-- 由 kb/05-endgame/delirium-guide-1.0.md 產生。請改 .md，再執行 node tools/cli.mjs build-site -->
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 1.0 譫妄 (Delirium) 機制完全解說：液態情感、宏偉之鏡、幻像異界與小樹點法圖</title>
-  <link rel="stylesheet" href="../06-builds/assets/poe2-theme.css" />
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; line-height: 1.68; }
-    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 18px 84px; }
-    .top-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-    .back-link {
-      display: inline-flex; align-items: center; gap: 6px;
-      color: var(--gold, #d4b679); text-decoration: none; font-size: 13px; font-weight: 700;
-      padding: 5px 12px; border: 1px solid rgba(212,182,121,0.35); background: rgba(212,182,121,0.08);
-    }
-    .back-link:hover { border-color: #d4b679; }
-    header.hero { padding: 26px 30px; margin-bottom: 18px; border-top: 3px solid #2dd4bf; }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-    .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border: 1px solid var(--border, #35302a); color: var(--muted, #9a9184); }
-    .badge.teal { color: #2dd4bf; border-color: rgba(45,212,191,0.45); background: rgba(45,212,191,0.12); }
-    .badge.gold { color: var(--gold, #d4b679); border-color: rgba(212,182,121,0.45); background: rgba(212,182,121,0.1); }
-    h1 { margin: 0 0 8px; font-size: 27px; }
-    .subtitle { margin: 0; font-size: 14.5px; color: var(--muted, #9a9184); }
-    nav.toc {
-      position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 7px;
-      padding: 10px 0; margin-bottom: 20px; background: rgba(17, 15, 13, 0.95);
-      border-bottom: 1px solid var(--border, #35302a);
-    }
-    nav.toc a {
-      color: var(--text, #cbc3b6); text-decoration: none; font-size: 12.8px; font-weight: 600;
-      padding: 5px 10px; border: 1px solid var(--border, #35302a); background: var(--panel, #1e1b18);
-    }
-    nav.toc a:hover { border-color: #2dd4bf; color: #2dd4bf; }
-    section { padding: 22px 24px; margin-bottom: 20px; }
-    h2 { margin: 0 0 14px; font-size: 20px; padding-bottom: 8px; }
-    h3 { margin: 18px 0 8px; font-size: 16px; color: var(--gold, #d4b679); }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
-    th, td { border: 1px solid var(--border, #35302a); padding: 9px 10px; text-align: left; vertical-align: top; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
-    .card { padding: 15px 17px; border: 1px solid var(--border, #35302a); background: rgba(255,255,255,0.02); }
-    .card.accent-teal { border-top: 3px solid #2dd4bf; }
-    .card.accent-gold { border-top: 3px solid #d4b679; }
-    .card.accent-purple { border-top: 3px solid #c084fc; }
-    .card.accent-fire { border-top: 3px solid #fb923c; }
-    .card-title { font-weight: 700; margin-bottom: 6px; font-size: 15.5px; color: var(--gold, #d4b679); }
-    .step-list { counter-reset: st; list-style: none; padding: 0; margin: 10px 0; }
-    .step-list li {
-      counter-increment: st; position: relative; padding: 10px 14px 10px 44px; margin-bottom: 10px;
-      background: rgba(255,255,255,0.02); border: 1px solid var(--border, #35302a); border-left: 3px solid #2dd4bf;
-    }
-    .step-list li::before {
-      content: counter(st); position: absolute; left: 12px; top: 10px; width: 22px; height: 22px;
-      display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12.5px;
-      background: rgba(45,212,191,0.16); color: #2dd4bf; border: 1px solid rgba(45,212,191,0.45);
-    }
-    .callout {
-      padding: 13px 16px; margin: 14px 0; font-size: 13.8px;
-      border: 1px solid var(--border, #35302a); border-left: 4px solid #2dd4bf;
-      background: rgba(45,212,191,0.06);
-    }
-    .callout.danger { border-left-color: #f87171; background: rgba(248,113,113,0.08); }
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 14px; }
-    .tab-btn {
-      cursor: pointer; font-size: 13px; font-weight: 700; padding: 7px 14px;
-      border: 1px solid var(--border, #35302a); background: var(--panel, #1e1b18); color: var(--muted, #9a9184);
-      font-family: inherit;
-    }
-    .tab-btn.active { color: #0b0d10; background: #2dd4bf; border-color: #2dd4bf; }
-    .tab-pane { display: none; }
-    .tab-pane.active { display: block; }
-    .tree-box { margin: 14px 0 18px; border: 1px solid var(--border, #35302a); background: #0b0d11; padding: 10px; }
-    .tree-box img { width: 100%; height: auto; display: block; border: 1px solid #242b38; cursor: zoom-in; }
-    .tree-caption {
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
-      margin-top: 8px; font-size: 12.5px; color: var(--muted, #9a9184);
-    }
-    .tree-caption a { color: #2dd4bf; text-decoration: none; font-weight: 700; }
-    .tree-caption a:hover { text-decoration: underline; }
-    .price-pill {
-      display: inline-block; font-family: Consolas, monospace; font-size: 12px; font-weight: 700;
-      padding: 1px 7px; border: 1px solid rgba(212,182,121,0.45); background: rgba(212,182,121,0.1); color: #fde68a;
-    }
-    .trade-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .trade-btn {
-      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
-      font-size: 12.8px; font-weight: 700; padding: 7px 12px;
-      border: 1px solid rgba(45,212,191,0.5); color: #2dd4bf; background: rgba(45,212,191,0.09);
-    }
-    .trade-btn:hover { background: rgba(45,212,191,0.2); }
-    .checklist { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 8px; margin-top: 10px; }
-    .check-item {
-      display: flex; align-items: flex-start; gap: 9px; padding: 9px 11px; cursor: pointer;
-      border: 1px solid var(--border, #35302a); background: rgba(255,255,255,0.02); font-size: 13.3px;
-    }
-    .check-item input { margin-top: 3px; accent-color: #2dd4bf; }
-    .check-item.done { opacity: 0.62; text-decoration: line-through; border-color: rgba(45,212,191,0.4); }
-    footer { text-align: center; color: var(--muted, #9a9184); font-size: 12.5px; margin-top: 28px; }
-    @media (max-width: 640px) {
-      section { padding: 16px 14px; }
-      header.hero { padding: 18px 16px; }
-      h1 { font-size: 22px; }
-      table { font-size: 12.5px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>譫妄：迷霧、塗油與渡鴉欺詐者｜PoE2 法典</title>
+<meta name="description" content="走過鏡子，迷霧就會散開。霧裡的怪更強，也掉得更多，還會掉塗油要用的液態情感。">
+<meta name="theme-color" content="#161412">
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
-<body>
-  <div class="wrap">
-    <div class="top-nav">
-      <a class="back-link" href="../../index.html">← 回到 PoE2 1.0 攻略總覽首頁</a>
-      <a class="back-link" href="atlas-and-waystones.html">🗺️ 返回 1.0 異界輿圖完全攻略</a>
-    </div>
-
-    <header class="hero">
-      <div class="badges">
-        <span class="badge teal">譫妄機制專題 (Delirium 1.0)</span>
-        <span class="badge gold">PoE2DB 1.0 官方座標小樹實圖</span>
-        <span class="badge">2026-12-21 poe.ninja 實時行情</span>
-      </div>
-      <h1>PoE2 1.0 譫妄 (Delirium) 機制完全解說</h1>
-      <p class="subtitle">全遊戲最強的全域掉落放大器！一次搞懂譫妄鏡面追霧、液態情感（項鍊塗油＋換界石常駐灌注）、1.0 宏偉之鏡疊層、幻像異界 7 波王戰、官方小樹點法圖與實戰防坑 Bug。</p>
-    </header>
-
-    <nav class="toc">
-      <a href="#loop">一、核心流程</a>
-      <a href="#emotions">二、液態情感 (塗油/灌注)</a>
-      <a href="#endgame">三、幻像異界 ＆ 宏偉之鏡</a>
-      <a href="#tree">四、1.0 譫妄小樹點法圖</a>
-      <a href="#prices">五、實時行情 ＆ 直購</a>
-      <a href="#tips">六、4 種刷法 ＆ 防坑 Bug</a>
-    </nav>
-
-    <!-- 一、核心流程 -->
-    <section id="loop">
-      <h2>一、進圖後實際怎麼玩？（譫妄鏡面 4 步驟）</h2>
-      <ol class="step-list">
-        <li><strong>穿過 <code>譫妄鏡面 (Delirium Mirror)</code>：</strong>透過地圖裝置放入 <code>譫妄碑牌 (Delirium Tablet)</code>、地圖自帶詞綴或 <code>宏偉之鏡</code> 觸發，地圖起點附近會出現一面灰霧鏡子；穿過後灰白迷霧會一路往前擴散。</li>
-        <li><strong>緊跟迷霧推進、切勿滯留：</strong>脫離迷霧超過 <strong>4–5 秒</strong> 倒數結束，譫妄就會強制消散。<strong>深入越遠，怪物減傷與傷害越高，但掉落數量、稀有度與獎勵層數也會同步暴增</strong>。</li>
-        <li><strong>主動踩過地上「水鏡／<code>破裂之鏡 (Fracturing Mirror)</code>」：</strong>踩過會瞬間爆出一大群譫妄怪，是衝獎勵層數與刷斷片的主力來源。</li>
-        <li><strong>累積獎勵條結算噴裝：</strong>殺怪會拉高左下角獎勵層數；打完或霧散時，所有累積獎勵（<code>液態情感</code>、<code>幻像斷片</code>、各類通貨裝備）會一口氣噴在原地。</li>
-      </ol>
-      <div class="callout">
-        <strong>一句話看懂譫妄價值：</strong>譫妄本身會放大同一張圖裡<strong>所有其他聯盟機制（深淵／裂痕／稀有怪）</strong>的掉寶率，因此是 T15 畢業機體拉高時薪的終極放大器！
-      </div>
-    </section>
-
-    <!-- 二、液態情感 -->
-    <section id="emotions">
-      <h2>二、液態情感 (Liquid Emotions) 兩大必懂用途</h2>
-      <div class="grid-2">
-        <div class="card accent-gold">
-          <div class="card-title">📿 1. 項鍊塗油／灌注 (Instilling Amulets)</div>
-          <ul>
-            <li>將 <strong>3 顆特定組合的液態情感</strong> 灌注到你的項鍊上。</li>
-            <li><strong>直接免費配置天賦樹上任意 1 顆核心天賦 (Notable)</strong>，完全不花過路點！（例如遠在天賦樹另一端的頂級傷害或防禦大點。）</li>
-            <li>所有流派中後期必做，頂級情感（如 <code>濃縮液態孤立</code> 8.28D）因此長期高價。</li>
-          </ul>
-        </div>
-        <div class="card accent-teal">
-          <div class="card-title">🗺️ 2. 換界石灌注 (Instilling Waystones)</div>
-          <ul>
-            <li>把液態情感灌注到換界石上，讓整張地圖附帶<strong>永久常駐譫妄層數</strong>。</li>
-            <li><strong>最大優勢：完全不用趕迷霧倒數！</strong>從踏進地圖第一步到殺完王都維持高掉落與高密度，慢速流派也能安心吃滿譫妄紅利。</li>
-            <li>灌注的情感種類會額外決定該張地圖的附加獎勵類型。</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 三、幻像異界 & 宏偉之鏡 -->
-    <section id="endgame">
-      <h2>三、終局王戰「幻像異界」 ＆ 1.0 新機制「宏偉之鏡」</h2>
-      <div class="grid-2">
-        <div class="card accent-purple">
-          <div class="card-title">⚔️ 幻像異界 (Simulacrum) — 7 波次防守王戰</div>
-          <ul>
-            <li><strong>門票合成：</strong>擊殺迷霧怪掉落 <code>幻像斷片 (Simulacrum Splinter)</code>，集滿 <strong>300 片</strong> 合成一張 <code>幻像異界</code> <span class="price-pill">9.26D</span>。</li>
-            <li><strong>戰鬥機制：</strong>進入競技場承受 7 波強度節節攀升的譫妄大軍與頭目（<strong>恐懼之源 Omniphobia / 科西斯 Kosis</strong>）。</li>
-            <li><strong>核心產出：</strong>取得<strong>譫妄專屬輿圖小樹點數</strong>，並有機會掉落超高價傳奇珠寶 <strong><code>妄想症 (Megalomaniac)</code></strong>（隨機自帶 2–3 顆天賦核心！）。</li>
-          </ul>
-        </div>
-        <div class="card accent-fire">
-          <div class="card-title">🪞 宏偉之鏡 (Grand Mirror) — 輿圖大片擴散迷霧</div>
-          <ul>
-            <li><strong>解鎖位置：</strong>輿圖堡壘南方 <strong>枯柳 (Withered Willow)</strong> 推進譫妄線解鎖。</li>
-            <li><strong>核心玩法：</strong>擊殺迷霧中的地圖頭目有機率在周圍生成 <code>宏偉之鏡</code>，直接把譫妄迷霧<strong>擴散覆蓋到相連的多張地圖</strong>。</li>
-            <li><strong>終局用法：</strong>把宏偉之鏡霧區疊在 <strong>深淵 (Abyss)</strong> 或 <strong>裂痕 (Breach)</strong> 高密度圖上，搭配小樹點滿 100% 譫妄度衝 25% 額外幻像異界！</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 四、官方座標小樹點法圖 -->
-    <section id="tree">
-      <h2>四、1.0 譫妄輿圖小樹點法圖（官方 1.0 座標實圖）</h2>
-      <div class="tree-box">
-        <a href="assets/atlas-delirium-1.0.svg" target="_blank" rel="noopener" title="點擊開啟全尺寸原圖">
-          <img src="assets/atlas-delirium-1.0.svg" alt="PoE2 1.0 譫妄機制小樹官方座標推薦點法圖" loading="lazy" />
-        </a>
-        <div class="tree-caption">
-          <span>📌 100% 官方 PoE2 1.0 座標與雙語節點（編號 ①–⑧ 為優先推薦核心，共 22/31 點）。</span>
-          <a href="assets/atlas-delirium-1.0.svg" target="_blank" rel="noopener">🔍 新分頁開啟原圖大圖 →</a>
-        </div>
-      </div>
-
-      <table>
-        <thead>
-          <tr><th style="width:8%;">編號</th><th style="width:34%;">官方節點（繁中 / English）</th><th style="width:58%;">PoE2DB 1.0 實測效果與點選理由</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>① ★</strong></td><td><strong>你不能就這樣醒來。</strong><br><span style="color:var(--muted);font-size:12px;">You can't just wake up from this one.</span></td><td><strong>減少 30% 譫妄迷霧消散速度</strong>（必點起手！大幅降低斷霧壓力）；幻像異界波次間生成可選強化碎片。</td></tr>
-          <tr><td><strong>②</strong></td><td><strong>這些惡魔是你的了...</strong><br><span style="color:var(--muted);font-size:12px;">These demons are all your own...</span></td><td>迷霧中稀有怪<strong>必定顯現譫妄惡魔</strong>，直接放大每張圖的怪物與獎勵層數。</td></tr>
-          <tr><td><strong>③ ★</strong></td><td><strong>我知道你童年的恐懼……</strong><br><span style="color:var(--muted);font-size:12px;">I know your childhood fears...</span></td><td>怪物掉落液態情感數量 <strong>+25%</strong>；找到的液態情感 <strong>20% 升級為遠古液態情感</strong>。</td></tr>
-          <tr><td><strong>④ ★</strong></td><td><strong>這是關於我……還是你？</strong><br><span style="color:var(--muted);font-size:12px;">Is this about me... or you?</span></td><td>Lv 75+ 譫妄怪可掉 <code>幻像斷片</code>；掉落的 <code>妄想症</code> 珠寶 <strong>10% 機率配置 3 個核心天賦</strong>。</td></tr>
-          <tr><td><strong>⑤</strong></td><td><strong>你以為你自由了嗎？</strong><br><span style="color:var(--muted);font-size:12px;">You thought you were free?</span></td><td>譫妄迷霧達 100% 時有 <strong>25% 機率轉化一個額外幻像異界</strong>（單張 9.26D）。</td></tr>
-          <tr><td><strong>⑥</strong></td><td><strong>來吧！面對我！</strong><br><span style="color:var(--muted);font-size:12px;">Come on! Face me!</span></td><td><strong>擊殺傳奇怪物暫停譫妄倒數 10 秒</strong>（打王不怕霧散！）；+25% 額外傳奇頭目碎片機率。</td></tr>
-          <tr><td><strong>⑦</strong></td><td><strong>你再也嚇不到我了！</strong><br><span style="color:var(--muted);font-size:12px;">You can't scare me anymore!</span></td><td>迷霧中擊殺傳奇怪有 5% 機率依種族（人形／野獸／創造物）直接掉落增幅液態憂鬱／蔑視／怨恨。</td></tr>
-          <tr><td><strong>⑧</strong></td><td><strong>這就是你的能耐嗎？！</strong><br><span style="color:var(--muted);font-size:12px;">Is that the best you've got?!</span></td><td>增加 <strong>50%</strong> 譫妄迷霧中生成額外增幅碎片的機率。</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <!-- 五、實時行情與直購 -->
-    <section id="prices">
-      <h2>五、2026-12-21 `poe.ninja` 譫妄掉落實時行情 ＆ 即時直購</h2>
-      <p style="font-size:13.2px;color:var(--muted);">匯率基準：<code>1 神聖石 (Divine) = 24.6 混沌石 (Chaos) = 323.5 崇高石 (Exalted)</code></p>
-      <div class="grid-2">
-        <div>
-          <table>
-            <thead>
-              <tr><th>譫妄核心掉落物（官方雙語）</th><th>2026-12-21 市價</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>幻像異界 (Simulacrum)</strong></td><td><span class="price-pill">9.26D / 228C</span></td></tr>
-              <tr><td><strong>濃縮液態孤立 (Concentrated Liquid Isolation)</strong></td><td><span class="price-pill">8.28D / 204C</span></td></tr>
-              <tr><td><strong>濃縮液態苦難 (Concentrated Liquid Suffering)</strong></td><td><span class="price-pill">2.48D / 61C</span></td></tr>
-              <tr><td><strong>增幅液態蔑視 (Potent Liquid Ferocity)</strong></td><td><span class="price-pill">1.62D / 40C</span></td></tr>
-              <tr><td><strong>濃縮液態恐懼 (Concentrated Liquid Fear)</strong></td><td><span class="price-pill">0.82D / 20C</span></td></tr>
-              <tr><td><strong>液態絕望 (Liquid Despair)</strong></td><td><span class="price-pill">6.4C</span></td></tr>
-              <tr><td><strong>遠古濃縮液態孤立 (Ancient)</strong></td><td><span class="price-pill">6.1C</span></td></tr>
-              <tr><td><strong>增幅液態怨恨 (Potent Liquid Contempt)</strong></td><td><span class="price-pill">3.8C</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="card accent-teal">
-          <div class="card-title">🛒 國際服 Trade2 即時直購 (Instant Buyout)</div>
-          <p style="font-size:13px;color:var(--muted);margin:0 0 8px;">一鍵開啟國際服非同步直購搜尋（價格由低到高）：</p>
-          <div class="trade-links">
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Delirium%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">譫妄碑牌</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Simulacrum%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">幻像異界 (9.26D)</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Megalomaniac%22%2C%22type%22%3A%22Diamond%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">妄想症 (Megalomaniac)</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Concentrated%20Liquid%20Isolation%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">濃縮液態孤立</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Concentrated%20Liquid%20Suffering%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">濃縮液態苦難</a>
-            <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Potent%20Liquid%20Ferocity%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">增幅液態蔑視</a>
-          </div>
-          <p style="font-size:12.5px;color:var(--muted);margin-top:12px;">💡 堆疊類情感與幻像斷片也可直接在遊戲內找<strong>通貨交易所 (Currency Exchange)</strong> 掛單秒買賣。</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 六、4 種玩法比較 & 防坑 Bug -->
-    <section id="tips">
-      <h2>六、4 種實戰刷法比較 ＆ 1.0 防坑 Bug 指南</h2>
-
-      <div class="tabs" data-tab-group="deli-style">
-        <button class="tab-btn active" data-tab="s1" type="button">1. 鏡面追霧（低成本起手）</button>
-        <button class="tab-btn" data-tab="s2" type="button">2. 灌注換界石（無倒數慢刷）</button>
-        <button class="tab-btn" data-tab="s3" type="button">3. 宏偉之鏡疊深淵/裂痕（最高時薪）</button>
-        <button class="tab-btn" data-tab="s4" type="button">4. Boss Rush 速刷（省時間）</button>
-      </div>
-
-      <div class="tab-pane active" data-tab-group="deli-style" data-pane="s1">
-        <div class="card"><strong>適合：</strong>剛站穩 T15、想先湊齊譫妄小樹點數與自用塗油情感。<br><strong>打法：</strong>地圖裝置插 1 顆 <code>譫妄碑牌</code>，穿鏡後優先挑直線／開闊地形清怪踩水鏡，務必先把小樹 ① <code>你不能就這樣醒來 (-30% 消散)</code> 點出來。</div>
-      </div>
-      <div class="tab-pane" data-tab-group="deli-style" data-pane="s2">
-        <div class="card"><strong>適合：</strong>召喚流、陷阱流或走位偏謹慎、不想被倒數逼著衝的玩家。<br><strong>打法：</strong>把便宜的液態情感直接灌注到 T15 換界石，整張圖常駐譫妄無倒數壓力，慢慢撿裝清怪一樣拿滿掉落紅利。</div>
-      </div>
-      <div class="tab-pane" data-tab-group="deli-style" data-pane="s3">
-        <div class="card"><strong>適合：</strong>百神聖畢業高爆發清圖機體。<br><strong>打法：</strong>用 <code>宏偉之鏡</code> 把大片霧區鋪到深淵／裂痕區，再疊 <code>深淵碑牌 ＋ 輻照碑牌 ＋ 譫妄碑牌</code>（配合主樹 4 格碑牌與 <code>億萬年的惡化</code>），一次吃滿邪眼、液態情感與 25% 額外幻像異界。</div>
-      </div>
-      <div class="tab-pane" data-tab-group="deli-style" data-pane="s4">
-        <div class="card"><strong>適合：</strong>單體傷害高、不想清每個角落的玩家。<br><strong>打法：</strong>穿過鏡面後直接朝王房直線推進殺掉地圖頭目，穩定收割幻像斷片、液態情感並高頻率觸發 <code>宏偉之鏡</code>。</div>
-      </div>
-
-      <div class="callout danger">
-        <strong>⚠️ 1.0 譫妄已知 Bug 與避坑（社群實測解法）：</strong><br>
-        1. <strong>勿過早硬農：</strong>譫妄怪物減傷與傷害曲線極陡峭，白黃圖拓荒期機體未穩別碰。<br>
-        2. <strong><code>宏偉之鏡</code> 地形卡死：</strong>少數地形（如<strong>地窖迴廊、赤貧居所、廣場</strong>）偶爾出現殺王後無法互動鏡子的 Bug，遇到直接重開下一張即可。<br>
-        3. <strong>打完 <code>幻像異界</code> 開不了門離開：</strong>直接<strong>退回角色選擇畫面 → 點角色名字旁的「房子」圖示</strong>即可安全返回藏身處。<br>
-        4. <strong>王房 <code>渡鴉之映</code> 無法啟動：</strong>需<strong>手動從背包拖曳到鏡面上的羽毛印記</strong>才能啟動。
-      </div>
-
-      <h3>譫妄進度檢查清單（自動存檔）</h3>
-      <div class="checklist" id="deli-checklist">
-        <label class="check-item" data-key="d1"><input type="checkbox" /><span>角色站穩 T15 且已幫項鍊完成核心天賦「塗油／灌注」</span></label>
-        <label class="check-item" data-key="d2"><input type="checkbox" /><span>輿圖堡壘南方「枯柳」解鎖譫妄線與宏偉之鏡</span></label>
-        <label class="check-item" data-key="d3"><input type="checkbox" /><span>譫妄小樹點出 ① 減緩消散 30% ＋ ③ 液態情感 +25%</span></label>
-        <label class="check-item" data-key="d4"><input type="checkbox" /><span>集滿 300 幻像斷片並通關一次幻像異界拿天賦點</span></label>
-        <label class="check-item" data-key="d5"><input type="checkbox" /><span>小樹補齊 ④ 幻像斷片＆3 核心妄想症 ＋ ⑥ 殺王停 10 秒</span></label>
-      </div>
-    </section>
-
-    <footer>
-      PoE2 1.0《瓦爾克拉斯征服者》個人知識庫 ·
-      <a href="atlas-and-waystones.html" style="color:#2dd4bf;">返回輿圖完全攻略</a> ·
-      <a href="../../index.html" style="color:var(--gold,#d4b679);">返回首頁</a>
-    </footer>
-  </div>
-
-  <script>
-    (function () {
-      document.querySelectorAll('.tabs').forEach((groupEl) => {
-        const g = groupEl.dataset.tabGroup;
-        groupEl.querySelectorAll('.tab-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            groupEl.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
-            btn.classList.add('active');
-            document.querySelectorAll(`.tab-pane[data-tab-group="${g}"]`).forEach((p) => {
-              p.classList.toggle('active', p.dataset.pane === btn.dataset.tab);
-            });
-          });
-        });
-      });
-
-      const STORE_KEY = 'poe2_delirium_1_0_checklist_v1';
-      let saved = {};
-      try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch (e) {}
-      document.querySelectorAll('#deli-checklist .check-item').forEach((el) => {
-        const key = el.dataset.key;
-        const cb = el.querySelector('input');
-        cb.checked = !!saved[key];
-        el.classList.toggle('done', cb.checked);
-        cb.addEventListener('change', () => {
-          saved[key] = cb.checked;
-          el.classList.toggle('done', cb.checked);
-          try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch (e) {}
-        });
-      });
-    })();
-  </script>
+<body class="" data-root="../../" data-page="kb/05-endgame/delirium-guide-1.0">
+<a class="skip" href="#main">跳到內文</a>
+<header class="top">
+<button class="btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="side">目錄</button>
+<a class="brand" href="../../index.html">PoE2 法典<small>1.0 征服者聯盟</small></a>
+<ul class="stages"><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役</a></li><li><a href="mapping-roadmap-1.0.html">輿圖路線</a></li><li><a href="pinnacle-bosses-1.0.html">頂級頭目</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">我的流派</a></li><li><a href="loot-and-selling-1.0.html">撿寶與賣錢</a></li></ul>
+<div class="top-tools"><div class="search"><input type="search" placeholder="搜尋（按 / 開始）" aria-label="搜尋全站"><div class="hits"></div></div><button class="btn" type="button" data-lang aria-pressed="false">只看中文</button></div>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="全站目錄"><ul><li><a href="../../index.html">首頁</a></li></ul><details><summary>戰役 第 1–6 章</summary><ul><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役檢查清單（永久獎勵）</a></li></ul></details><details open><summary>輿圖階段</summary><ul><li><a href="mapping-roadmap-1.0.html">路線圖：T1 到頂級頭目</a></li><li><a href="waystones-and-tablets-1.0.html">換界石與碑牌</a></li><li><a href="atlas-and-waystones.html">輿圖天賦樹</a></li><li><a href="league-mechanics-1.0.html">地圖機制手冊</a></li><li><a href="delirium-guide-1.0.html" aria-current="page">譫妄與塗油</a></li><li><a href="conquerors-league-1.0.html">征服者聯盟：城堡與部隊</a></li><li><a href="pinnacle-bosses-1.0.html">城塞與頂級頭目</a></li><li><a href="ascendancy-trials-1.0.html">第 3、4 次昇華</a></li></ul></details><details><summary>裝備與製作</summary><ul><li><a href="loot-and-selling-1.0.html">撿什麼、賣什麼</a></li><li><a href="endgame-crafting-1.0.html">輿圖期製作</a></li><li><a href="runeforging-jewels-charms-1.0.html">合金、符鍛、珠寶、塗油</a></li><li><a href="../04-mechanics/runes-and-soul-cores-1.0.html">符文與靈魂核心對照表</a></li><li><a href="../04-mechanics/emotions-and-essences-1.0.html">合金、情感、精髓對照表</a></li><li><a href="../07-economy/endgame-uniques-buying-guide-1.0.html">終局傳奇選購</a></li></ul></details><details><summary>流派攻略</summary><ul><li><a href="../06-builds/index.html">流派總覽</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">滅世螺旋弓 潛伏者（你的角色）</a></li><li><a href="../06-builds/infiltrator-trap-1.0.html">陷阱 潛伏者</a></li><li><a href="../06-builds/poisonburst-arrow-pathfinder-1.0.html">毒爆箭 追獵者</a></li><li><a href="../06-builds/acidic-concoction-pathfinder-1.0.html">酸液調和 追獵者</a></li><li><a href="../06-builds/infernalist-minion-army-1.0.html">召喚軍團 獄火師</a></li><li><a href="../06-builds/shaman-spirit-minion-army-1.0.html">召喚軍團 薩滿</a></li><li><a href="../06-builds/pob-codes-1.0.html">PoB2 代碼</a></li><li><a href="../06-builds/meta-conquerors-of-wraeclast.html">職業人氣</a></li></ul></details><details><summary>機制與規則</summary><ul><li><a href="../04-mechanics/core-mechanics-and-crafting.html">核心機制</a></li><li><a href="../04-mechanics/support-constraints-1.0.html">輔助寶石的隱藏條件</a></li><li><a href="../01-patch-1.0/conquerors-of-wraeclast.html">1.0 改版重點</a></li><li><a href="../01-patch-1.0/patch-notes-1.0.x.html">1.0 之後的更新</a></li><li><a href="../02-classes/index.html">職業與昇華</a></li></ul></details><details><summary>交易與工具</summary><ul><li><a href="../07-economy/trade-guide-1.0.html">國際服交易</a></li><li><a href="../07-economy/prices-conquerors-of-wraeclast.html">通貨價格快照</a></li><li><a href="../07-economy/plugins-and-tools-1.0.html">工具與擴充套件</a></li><li><a href="../../filters/index.html">物品過濾器</a></li></ul></details></nav>
+<main id="main">
+<p class="crumb"><a href="../../index.html">首頁</a> ／ 輿圖階段</p>
+<h1 id="譫妄迷霧塗油與渡鴉欺詐者">譫妄：迷霧、塗油與渡鴉欺詐者</h1>
+<ul class="meta"><li>適用版本 <b>1.0.1</b></li><li>更新 <b>2026-12-24</b></li><li>閱讀 <b>7 分鐘</b></li><li>適合 <b>剛進輿圖、要解鎖塗油，或想靠譫妄賺錢的人</b></li></ul>
+<p>走過鏡子，迷霧就會散開。霧裡的怪更強，也掉得更多，還會掉塗油要用的液態情感。</p>
+<div class="callout key" role="note"><p class="callout-title">先記住三件事</p><ul><li>跟著迷霧往頭目跑。離開迷霧大約 4 秒，這場譫妄就結束。</li><li>第一個目標是 <strong>解鎖塗油</strong>：帶著迷霧打死 5 隻地圖頭目。</li><li>換界石 <strong>不能再放液態情感</strong>，0.4.0 起就取消了。舊攻略寫的「灌注換界石」請略過。</li></ul></div>
+<details class="toc-inline"><summary>本頁目錄</summary><ol><li class="l2"><a href="#一場譫妄怎麼跑">一場譫妄怎麼跑</a></li><li class="l3"><a href="#長條上的圖示">長條上的圖示</a></li><li class="l2"><a href="#任務奇異反射-strange-reflection">任務：奇異反射</a></li><li class="l2"><a href="#任務之後宏偉之鏡循環">任務之後：宏偉之鏡循環</a></li><li class="l3"><a href="#兩場大戰的重點">兩場大戰的重點</a></li><li class="l2"><a href="#輿圖天賦怎麼點">輿圖天賦怎麼點</a></li><li class="l2"><a href="#靠譫妄賺錢">靠譫妄賺錢</a></li><li class="l3"><a href="#液態情感的價格">液態情感的價格</a></li><li class="l3"><a href="#市集連結">市集連結</a></li><li class="l2"><a href="#常見問題">常見問題</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></details>
+<h2 id="一場譫妄怎麼跑">一場譫妄怎麼跑<a class="anchor" href="#一場譫妄怎麼跑" aria-label="連結到這一段">#</a></h2>
+<ol class="steps"><li><strong>走進鏡子。</strong> 鏡子通常在入口附近。畫面下方會出現一條長條，左邊是鏡子，右邊是地圖頭目。</li><li><strong>跟著迷霧流動的方向走。</strong> 迷霧永遠往頭目的方向流。往回走，迷霧會更快消失；東西拿夠了，也可以用這招提早結束。</li><li><strong>沿路踩 <span class="nm n-term">破裂之鏡</span><span class="en"> Fracturing Mirror</span>。</strong> 每面會多跑出一群怪。</li><li><strong>看長條上的彩色圖示。</strong> 走到那個深度就會出現碎片，踩上去會觸發下表的事件。</li><li><strong>帶著迷霧打死頭目。</strong> 頭目在霧裡一定是 100% 譫妄，是整張圖最難的一戰，也有機率召喚宏偉之鏡。</li><li><strong>最後再回頭撿東西。</strong> 1.0 起幻像斷片邊打邊掉，不必等譫妄結束。</li></ol>
+<h3 id="長條上的圖示">長條上的圖示<a class="anchor" href="#長條上的圖示" aria-label="連結到這一段">#</a></h3>
+<div class="table  stack"><table><thead><tr><th>顏色</th><th>會發生什麼</th><th>要不要踩</th></tr></thead><tbody><tr><td data-label="顏色">紫色、青色</td><td data-label="會發生什麼">多一批更強的稀有怪，或讓迷霧暫停</td><td data-label="要不要踩">都踩</td></tr><tr><td data-label="顏色">橘色</td><td data-label="會發生什麼">譫妄頭目：<a class="nm n-term" href="https://poe2db.tw/tw/Kosis,_The_Revelation" target="_blank" rel="noopener">天譴啟示．科賽斯</a><span class="en"> Kosis, The Revelation</span> 或 <a class="nm n-term" href="https://poe2db.tw/tw/Omniphobia,_Fear_Manifest" target="_blank" rel="noopener">恐懼造物．歐姆弗畢亞</a><span class="en"> Omniphobia, Fear Manifest</span></td><td data-label="要不要踩">裝備夠再踩，每隻至少掉一個液態情感</td></tr><tr><td data-label="顏色">紅色</td><td data-label="會發生什麼">進入 <strong><a class="nm n-term" href="https://poe2db.tw/tw/Loathsome_Mire" target="_blank" rel="noopener">穢惡泥沼</a><span class="en"> Loathsome Mire</span></strong></td><td data-label="要不要踩">一定要踩</td></tr></tbody></table></div>
+<ul><li><strong>穢惡泥沼怎麼走：</strong> 沿著血流的方向走，終點的展示櫃有一條已經塗好兩個天賦的項鍊。裡面不會得到或失去經驗值，怪物也不掉東西，直接往前衝就好。</li><li><strong>項鍊有三種：</strong> <a class="nm n-item" href="https://poe2db.tw/tw/Lament_Amulet" target="_blank" rel="noopener">悼亡護身符</a><span class="en"> Lament Amulet</span> 少一條前綴，最便宜約 2 崇高；<a class="nm n-item" href="https://poe2db.tw/tw/Portent_Amulet" target="_blank" rel="noopener">惡兆護身符</a><span class="en"> Portent Amulet</span> 少一條後綴，約 130 崇高起；<a class="nm n-item" href="https://poe2db.tw/tw/Absent_Amulet" target="_blank" rel="noopener">虛無護身符</a><span class="en"> Absent Amulet</span> 前後綴都少一條，約 20 神聖起（12 月 24 日市集最低價）。拿到後兩種先查價。</li></ul>
+<div class="callout warning" role="note"><p class="callout-title">這三種項鍊不要拿去塗油</p><p>一塗就會洗掉原本的兩個天賦，只剩你塗的那一個。</p></div>
+<h2 id="任務奇異反射-strange-reflection">任務：<a class="nm n-term" href="https://poe2db.tw/tw/Strange_Reflection" target="_blank" rel="noopener">奇異反射</a><span class="en"> Strange Reflection</span><a class="anchor" href="#任務奇異反射-strange-reflection" aria-label="連結到這一段">#</a></h2>
+<ol class="steps"><li><strong>救出長者．馬多克斯。</strong> 第一次在輿圖上遇到譫妄時就會碰到這個人。</li><li><strong>往西南方推到 <a class="nm n-term" href="https://poe2db.tw/tw/The_Withered_Willow" target="_blank" rel="noopener">凋萎敗柳</a><span class="en"> The Withered Willow</span>。</strong> 它周圍的地圖本來就有鏡子，每打完一張給 1 點譫妄輿圖天賦。</li><li><strong>在迷霧裡打死 5 隻地圖頭目</strong>，回去交任務，拿到第一批情感和一條項鍊。</li><li><strong>用癲狂之瓶替那條項鍊塗油。</strong> 塗油功能從此解鎖。</li><li><strong>調查宏偉之鏡</strong>，擊敗兩隻一樣的頭目，再和奇異鏡子互動。</li><li><strong>打完 <a class="nm n-term" href="https://poe2db.tw/tw/Simulacrum_of_Delusion" target="_blank" rel="noopener">妄想幻象異界</a><span class="en"> Simulacrum of Delusion</span>。</strong> 需要 T14 以上的換界石，區域等級 80，共 7 波。</li><li><strong>把 <a class="nm n-item" href="https://poe2db.tw/tw/Ravens_Reflection" target="_blank" rel="noopener">渡鴉之映</a><span class="en"> Raven's Reflection</span> 帶回凋萎敗柳</strong>，挑戰渡鴉欺詐者。</li></ol>
+<p>任務中的譫妄頭目可以用 <a class="nm n-item" href="https://poe2db.tw/tw/Delirium_Tablet" target="_blank" rel="noopener">譫妄碑牌</a><span class="en"> Delirium Tablet</span> 在別的地圖打，不一定要在凋萎敗柳旁邊。塗油的配方和注意事項看 <a href="runeforging-jewels-charms-1.0.html#塗油免費拿一個天賦">符鍛、珠寶與塗油</a>。</p>
+<h2 id="任務之後宏偉之鏡循環">任務之後：宏偉之鏡循環<a class="anchor" href="#任務之後宏偉之鏡循環" aria-label="連結到這一段">#</a></h2>
+<ol class="steps"><li><strong>在迷霧裡打死地圖頭目</strong>，有機率讓附近一張地圖出現 <a class="nm n-term" href="https://poe2db.tw/tw/Grand_Mirror" target="_blank" rel="noopener">宏偉之鏡</a><span class="en"> Grand Mirror</span>。在輿圖的搜尋欄輸入「宏偉之鏡」就能找到。</li><li><strong>打那張地圖，帶著迷霧擊敗兩隻頭目。</strong> 其中一隻是鏡子照出來的。</li><li><strong>點擊出現的大鏡子，選一個放迷霧的位置。</strong> 迷霧蓋住 10 張地圖，不會蓋到會給輿圖點數的地圖。</li><li><strong>打迷霧裡的地圖。</strong> 每張從 10% 譫妄開始，殺稀有怪和地圖頭目會一起提高全部地圖，最高 200%。</li><li><strong>到 100%，其中一張會變成幻像異界。</strong> 打完 7 波，拿到渡鴉之映。</li><li><strong>帶著渡鴉之映回凋萎敗柳</strong>，再打一次渡鴉欺詐者。</li></ol>
+<div class="callout tip" role="note"><p class="callout-title">迷霧要放在哪裡</p><p>放在你打得最順的地圖上。要衝高價情感，就看地圖頭目的種類。點了輿圖天賦「你再也嚇不到我了！」之後，人形頭目掉增幅液態憂鬱，野獸掉增幅液態蔑視，創造物掉增幅液態怨恨，機率都是 5%。野獸那種最貴。</p></div>
+<h3 id="兩場大戰的重點">兩場大戰的重點<a class="anchor" href="#兩場大戰的重點" aria-label="連結到這一段">#</a></h3>
+<div class="table  stack"><table><thead><tr><th>項目</th><th><a class="nm n-item" href="https://poe2db.tw/tw/Simulacrum" target="_blank" rel="noopener">幻像異界</a><span class="en"> Simulacrum</span></th><th><a class="nm n-support" href="https://poe2db.tw/tw/The_Raven_Trickster" target="_blank" rel="noopener">渡鴉欺詐者</a><span class="en"> The Raven Trickster</span></th></tr></thead><tbody><tr><td data-label="項目">入場</td><td data-label="幻像異界 (Simulacrum)">迷霧到 100%，或 300 個幻像斷片合成一座，放進 100% 譫妄以上的地圖</td><td data-label="渡鴉欺詐者 (The Raven Trickster)">一個渡鴉之映，每次用掉一個</td></tr><tr><td data-label="項目">內容</td><td data-label="幻像異界 (Simulacrum)">7 波，譫妄程度從 100% 升到 200%，波次之間可以選一種加成</td><td data-label="渡鴉欺詐者 (The Raven Trickster)">單一頭目，生命約 714 萬，沒有元素抗性</td></tr><tr><td data-label="項目">拿什麼</td><td data-label="幻像異界 (Simulacrum)">渡鴉之映、液態情感</td><td data-label="渡鴉欺詐者 (The Raven Trickster)">每次擊敗給 3 點譫妄輿圖天賦，掉 <a class="nm n-unique" href="https://poe2db.tw/tw/The_Auspex" target="_blank" rel="noopener">觀鳥者</a><span class="en"> The Auspex</span>、<a class="nm n-unique" href="https://poe2db.tw/tw/Horrors_Flight" target="_blank" rel="noopener">驚懼飛掠</a><span class="en"> Horror's Flight</span></td></tr><tr><td data-label="項目">不打的話</td><td data-label="幻像異界 (Simulacrum)">整座賣 <span class="price">9.76 神聖</span></td><td data-label="渡鴉欺詐者 (The Raven Trickster)">賣 <span class="price">3.32 神聖</span></td></tr></tbody></table></div>
+<ul><li><strong>每過一波怪就更強。</strong> 帶科賽斯的波次最難，那道從肚子噴出的光束一定要躲。</li><li>渡鴉之映要用滑鼠從背包 <strong>拖到鏡面的羽毛印記上</strong>，直接點鏡子不會啟動。</li></ul>
+<h2 id="輿圖天賦怎麼點">輿圖天賦怎麼點<a class="anchor" href="#輿圖天賦怎麼點" aria-label="連結到這一段">#</a></h2>
+<p>照編號點。路線和數字跟 <a href="atlas-and-waystones.html">輿圖天賦樹</a> 那一頁同步。</p>
+<figure><a href="assets/atlas-delirium-1.0.svg" target="_blank" rel="noopener"><img src="assets/atlas-delirium-1.0.svg" alt="譫妄輿圖天賦路線" loading="lazy"></a><figcaption>譫妄輿圖天賦路線</figcaption></figure>
+<div class="table compact"><table><thead><tr><th>順序</th><th>天賦</th><th>為什麼</th><th>累計</th></tr></thead><tbody><tr><td data-label="順序">1</td><td data-label="天賦"><strong>你不能就這樣醒來。 (You can't just wake up from this one.)</strong></td><td data-label="為什麼">迷霧消散速度減少 30%；幻像異界波次之間可選一種加成，更難也更多獎勵</td><td data-label="累計">2 點</td></tr><tr><td data-label="順序">2</td><td data-label="天賦"><strong>鏡子……鏡子！ (The mirrors... the mirrors!)</strong></td><td data-label="為什麼">迷霧裡的破裂之鏡數量增加 50%</td><td data-label="累計">4 點</td></tr><tr><td data-label="順序">3</td><td data-label="天賦"><strong>無處可藏…… (There's nowhere to hide...)</strong></td><td data-label="為什麼">迷霧總是擴散到幻像異界周圍的所有地圖</td><td data-label="累計">6 點</td></tr><tr><td data-label="順序">4</td><td data-label="天賦"><strong>我知道你童年的恐懼…… (I know your childhood fears...)</strong></td><td data-label="為什麼">液態情感數量增加 25%，20% 機率是遠古液態情感</td><td data-label="累計">8 點</td></tr><tr><td data-label="順序">5</td><td data-label="天賦"><strong>這些惡魔是你的了... (These demons are all your own...)</strong></td><td data-label="為什麼">迷霧裡的稀有怪物一定會放出譫妄惡魔</td><td data-label="累計">10 點</td></tr><tr><td data-label="順序">6</td><td data-label="天賦"><strong>我現在看清你的本性了！ (I see your true nature now!)</strong></td><td data-label="為什麼">迷霧裡會出現新碎片：地圖頭目多一隻，或保證出現宏偉之鏡<br><small>需要啟動一面宏偉之鏡後才能點</small></td><td data-label="累計">12 點</td></tr><tr><td data-label="順序">7</td><td data-label="天賦"><strong>你以為你自由了嗎？ (You thought you were free?)</strong></td><td data-label="為什麼">迷霧達到 100% 時，25% 機率多一座幻像異界<br><small>需要完成一場幻象異界後才能點</small></td><td data-label="累計">14 點</td></tr><tr><td data-label="順序">8</td><td data-label="天賦"><strong>這是關於我……還是你？ (Is this about me... or you?)</strong></td><td data-label="為什麼">75 級以上的譫妄怪物會掉幻像斷片；妄想症珠寶 10% 機率有 3 個核心天賦<br><small>需要完成一場幻象異界後才能點</small></td><td data-label="累計">16 點</td></tr><tr><td data-label="順序">9</td><td data-label="天賦"><strong><a class="nm n-atlas" href="https://poe2db.tw/tw/Recurring_Nightmares" target="_blank" rel="noopener">夢魘重現</a><span class="en"> Recurring Nightmares</span></strong></td><td data-label="為什麼">多選一：迷霧多擴散到 4 張圖，或譫妄程度 +30%<br><small>需要擊敗譫妄巔峰頭目後才能點</small></td><td data-label="累計">18 點</td></tr><tr><td data-label="順序">10</td><td data-label="天賦"><strong>來吧！面對我！ (Come on! Face me!)</strong></td><td data-label="為什麼">譫妄頭目的碎片多 25%；擊殺傳奇怪物，迷霧倒數暫停 10 秒</td><td data-label="累計">20 點</td></tr><tr><td data-label="順序">11</td><td data-label="天賦"><strong>你再也嚇不到我了！ (You can't scare me anymore!)</strong></td><td data-label="為什麼">迷霧裡的傳奇怪物有 5% 機率掉增幅液態情感，種類看怪物種族<br><small>需要啟動一面宏偉之鏡後才能點</small></td><td data-label="累計">22 點</td></tr></tbody></table></div>
+<p>「這是關於我……還是你？」是幻像斷片的來源。點了以後，75 級以上地圖的譫妄怪才會掉，一個斷片值 <span class="price">9.7 崇高</span>。</p>
+<h2 id="靠譫妄賺錢">靠譫妄賺錢<a class="anchor" href="#靠譫妄賺錢" aria-label="連結到這一段">#</a></h2>
+<div class="tabs" data-tabs="84qvjg"><div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="0">剛進輿圖</button><button type="button" role="tab" aria-selected="false" data-tab="1">T10 以後</button><button type="button" role="tab" aria-selected="false" data-tab="2">T14 以後</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><p class="tab-name">剛進輿圖</p><ul><li>先跑凋萎敗柳周圍的地圖，順便解任務和拿天賦點。</li><li>稀釋的情感留著自己塗油。液態絕望以上的先賣掉。</li><li>橘色圖示先跳過，專心衝頭目。</li></ul></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><p class="tab-name">T10 以後</p><ul><li>用傳奇碑牌 <strong><a class="nm n-unique" href="https://poe2db.tw/tw/Clear_Skies" target="_blank" rel="noopener">蒼空</a><span class="en"> Clear Skies</span></strong>：迷霧 <strong>永遠不會消失</strong>，沒有時間壓力，慢慢清也可以。一塊能用 5 次，約 12 崇高。</li><li>適合清圖慢，或走遠程、需要停下來打的角色。</li><li>同一塊碑牌會讓譫妄程度增加或減少最多 10%。想更安全就挑「減少」的。</li></ul></div><div class="tab-panel" role="tabpanel" data-panel="2" hidden><p class="tab-name">T14 以後</p><ul><li>開始跑宏偉之鏡循環。</li><li>自己打不過幻像異界，就只收集斷片和情感來賣。</li><li>譫妄怪的數量到 100% 後不再增加，再往上只會讓稀有怪和頭目更硬。拿到幻像異界後不必硬推到 200%。</li></ul></div></div>
+<h3 id="液態情感的價格">液態情感的價格<a class="anchor" href="#液態情感的價格" aria-label="連結到這一段">#</a></h3>
+<div class="table  stack"><table><thead><tr><th>情感</th><th>價格</th><th>怎麼處理</th></tr></thead><tbody><tr><td data-label="情感"><strong><a class="nm n-item" href="https://poe2db.tw/tw/Concentrated_Liquid_Isolation" target="_blank" rel="noopener">濃縮液態孤立</a><span class="en"> Concentrated Liquid Isolation</span></strong></td><td data-label="價格"><span class="price">6.72 神聖</span></td><td data-label="怎麼處理">賣</td></tr><tr><td data-label="情感"><strong><a class="nm n-item" href="https://poe2db.tw/tw/Potent_Liquid_Ferocity" target="_blank" rel="noopener">增幅液態蔑視</a><span class="en"> Potent Liquid Ferocity</span></strong></td><td data-label="價格"><span class="price">2.2 神聖</span></td><td data-label="怎麼處理">賣</td></tr><tr><td data-label="情感"><strong><a class="nm n-item" href="https://poe2db.tw/tw/Concentrated_Liquid_Suffering" target="_blank" rel="noopener">濃縮液態苦難</a><span class="en"> Concentrated Liquid Suffering</span></strong></td><td data-label="價格"><span class="price">2.06 神聖</span></td><td data-label="怎麼處理">賣</td></tr><tr><td data-label="情感"><strong><a class="nm n-item" href="https://poe2db.tw/tw/Concentrated_Liquid_Fear" target="_blank" rel="noopener">濃縮液態恐懼</a><span class="en"> Concentrated Liquid Fear</span></strong></td><td data-label="價格"><span class="price">216 崇高</span></td><td data-label="怎麼處理">賣，或做暴擊傷害珠寶</td></tr><tr><td data-label="情感"><strong><a class="nm n-item" href="https://poe2db.tw/tw/Liquid_Despair" target="_blank" rel="noopener">液態絕望</a><span class="en"> Liquid Despair</span></strong></td><td data-label="價格"><span class="price">68 崇高</span></td><td data-label="怎麼處理">賣，除非你的塗油配方要用</td></tr><tr><td data-label="情感"><strong><a class="nm n-item" href="https://poe2db.tw/tw/Potent_Liquid_Contempt" target="_blank" rel="noopener">增幅液態怨恨</a><span class="en"> Potent Liquid Contempt</span></strong></td><td data-label="價格"><span class="price">49 崇高</span></td><td data-label="怎麼處理">賣</td></tr><tr><td data-label="情感"><a class="nm n-item" href="https://poe2db.tw/tw/Liquid_Disgust" target="_blank" rel="noopener">液態厭惡</a><span class="en"> Liquid Disgust</span></td><td data-label="價格"><span class="price">21 崇高</span></td><td data-label="怎麼處理">看配方</td></tr><tr><td data-label="情感"><a class="nm n-item" href="https://poe2db.tw/tw/Potent_Liquid_Melancholy" target="_blank" rel="noopener">增幅液態憂鬱</a><span class="en"> Potent Liquid Melancholy</span></td><td data-label="價格"><span class="price">16 崇高</span></td><td data-label="怎麼處理">看配方</td></tr><tr><td data-label="情感"><a class="nm n-item" href="https://poe2db.tw/tw/Liquid_Envy" target="_blank" rel="noopener">液態忌妒</a><span class="en"> Liquid Envy</span>、<a class="nm n-item" href="https://poe2db.tw/tw/Liquid_Paranoia" target="_blank" rel="noopener">液態偏執</a><span class="en"> Liquid Paranoia</span></td><td data-label="價格"><span class="price">6.7 崇高</span>、<span class="price">6.7 崇高</span></td><td data-label="怎麼處理">留著塗油</td></tr><tr><td data-label="情感">三種稀釋情感</td><td data-label="價格">3 崇高以下</td><td data-label="怎麼處理">留著塗油</td></tr></tbody></table></div>
+<ul><li>全部在遊戲內的 <strong>通貨交易所</strong> 買賣，不用上市集。</li><li>三個同樣的情感可以在 <span class="nm n-term">重鑄台</span><span class="en"> Reforging Bench</span> 換一個高一階的。照目前價格，換了幾乎不賺不賠。缺哪個就直接買哪個。</li><li>遠古系列只能用在時迭珠寶，不能塗項鍊。</li><li>每種情感能給珠寶什麼詞綴，看 <a href="../04-mechanics/emotions-and-essences-1.0.html">液態情感與精髓</a>。</li></ul>
+<h3 id="市集連結">市集連結<a class="anchor" href="#市集連結" aria-label="連結到這一段">#</a></h3>
+<p><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Clear%20Skies%22%2C%22type%22%3A%22Delirium%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">蒼空碑牌</a> · <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Megalomaniac%22%2C%22type%22%3A%22Diamond%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">妄想症 (Megalomaniac)</a> · <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Portent%20Amulet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">惡兆護身符</a></p>
+<h2 id="常見問題">常見問題<a class="anchor" href="#常見問題" aria-label="連結到這一段">#</a></h2>
+<p><strong>迷霧才跑一半就消失了？</strong>你離霧太遠，或停在原地太久。先往頭目推，東西最後再撿。輿圖天賦「你不能就這樣醒來。」讓迷霧消散慢 30%，所以排在第一個。</p>
+<p><strong>宏偉之鏡點不到？</strong>
+1.0.1 修好了 <a class="nm n-term" href="https://poe2db.tw/tw/Seepage" target="_blank" rel="noopener">滲漏</a><span class="en"> Seepage</span> 和 <a class="nm n-term" href="https://poe2db.tw/tw/Mortuary" target="_blank" rel="noopener">停屍間</a><span class="en"> Mortuary</span> 兩張圖。別張圖再遇到，換一張地圖等下一面。</p>
+<p><strong>打完幻像異界出不去？</strong>這裡不能開傳送門。回到角色選擇畫面，按角色名字旁的房子圖示，就會直接回藏身處。這是玩家分享的做法。</p>
+<p><strong>妄想症可以自己塗嗎？</strong>不行，它是已汙染的珠寶，天賦在掉落時就固定了。買之前先看清楚是哪兩個天賦。最低約 120 崇高，好的組合貴很多。</p>
+<h2 id="資料來源">資料來源<a class="anchor" href="#資料來源" aria-label="連結到這一段">#</a></h2>
+<p>機制、任務步驟、頭目與物品取自 PoE2DB 的 <a href="https://poe2db.tw/tw/Delirium" target="_blank" rel="noopener" class="ext">譫妄</a>、<a href="https://poe2db.tw/tw/Grand_Mirror" target="_blank" rel="noopener" class="ext">宏偉之鏡</a>、<a href="https://poe2db.tw/tw/Strange_Reflection" target="_blank" rel="noopener" class="ext">奇異反射</a> 與 <a href="https://poe2db.tw/tw/Loathsome_Mire" target="_blank" rel="noopener" class="ext">穢惡泥沼</a>。圖示顏色、4 秒規則與穢惡泥沼走法參考 <a href="https://maxroll.gg/poe2/resources/delirium" target="_blank" rel="noopener" class="ext">Maxroll 譫妄指南</a>（1.0 版）。迷霧範圍、譫妄程度與換界石的改動參考 <a href="https://senseos.gg/guides/path-of-exile-2/poe2-delirium-and-simulacrum/" target="_blank" rel="noopener" class="ext">SenseOS</a> 和 <a href="https://cfnboost.com/blog/path-of-exile-2/guides/poe-2-delirium-guide" target="_blank" rel="noopener" class="ext">CFNBoost</a>。Maxroll 寫擊敗頭目給 2 點天賦，PoE2DB 是 3 點，這裡採用 PoE2DB。通貨價格為 <span class="price">2026-12-24</span> 國際服快照，碑牌、珠寶與項鍊是同一天的市集最低價。</p>
+<nav class="pager" aria-label="上一篇與下一篇"><a class="prev" href="league-mechanics-1.0.html"><small>← 上一篇</small>地圖機制手冊</a><a class="next" href="conquerors-league-1.0.html"><small>下一篇 →</small>征服者聯盟：城堡與部隊</a></nav>
+</main>
+<aside class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ol><li class="l2"><a href="#一場譫妄怎麼跑">一場譫妄怎麼跑</a></li><li class="l3"><a href="#長條上的圖示">長條上的圖示</a></li><li class="l2"><a href="#任務奇異反射-strange-reflection">任務：奇異反射</a></li><li class="l2"><a href="#任務之後宏偉之鏡循環">任務之後：宏偉之鏡循環</a></li><li class="l3"><a href="#兩場大戰的重點">兩場大戰的重點</a></li><li class="l2"><a href="#輿圖天賦怎麼點">輿圖天賦怎麼點</a></li><li class="l2"><a href="#靠譫妄賺錢">靠譫妄賺錢</a></li><li class="l3"><a href="#液態情感的價格">液態情感的價格</a></li><li class="l3"><a href="#市集連結">市集連結</a></li><li class="l2"><a href="#常見問題">常見問題</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></aside>
+</div>
+<footer class="foot">個人整理的非官方攻略。遊戲名稱、圖示與資料屬於 Grinding Gear Games；數值依 PoE2DB 與 PoB2 查證。</footer>
+<script src="../../assets/site.js"></script>
 </body>
 </html>

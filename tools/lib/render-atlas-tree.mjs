@@ -122,19 +122,20 @@ function listFor(route, tree, stages, form) {
   return ['<!-- compact -->', '| 順序 | 天賦 | 為什麼 | 累計 |', '| --- | --- | --- | --- |', ...steps.map((s) => `| ${s.n} | **${s.zh} (${s.en})** | ${s.why}${s.needs ? `<br><small>${s.needs}後才能點</small>` : ''} | ${s.total} 點 |`)].join('\n');
 }
 
-/** Write every picture and refill the <!-- atlas: tree [stages] [check] --> … <!-- /atlas --> blocks. */
-export function renderAtlas({ page = path.join(KB, '05-endgame/atlas-and-waystones.md'), write = true } = {}) {
+/** Write every picture and refill the <!-- atlas: tree [stages] [check] --> … <!-- /atlas --> blocks of the endgame pages. */
+export function renderAtlas({ dir: pageDir = path.join(KB, '05-endgame'), write = true } = {}) {
   const atlas = loadAtlas(); const dir = path.join(KB, '05-endgame/assets'); const routes = {}; const files = [];
   for (const tree of ATLAS_TREES) {
     routes[tree.slug] = atlasRoute(atlas, tree);
     for (const part of tree.parts) { const file = path.join(dir, part.file); const svg = drawPart(atlas, tree, part, routes[tree.slug]); files.push([file, svg]); }
   }
-  let blocks = 0; const src = fs.readFileSync(page, 'utf8');
-  const md = src.replace(/(<!-- atlas: (\w+)((?: \d)*)( check)? -->)[\s\S]*?(<!-- \/atlas -->)/g, (_, open, slug, st, check, close) => {
+  let blocks = 0; const pages = fs.readdirSync(pageDir).filter((n) => n.endsWith('.md')).map((n) => path.join(pageDir, n)).map((file) => [file, fs.readFileSync(file, 'utf8')]).filter(([, src]) => src.includes('<!-- atlas:'));
+  const fill = (page, src) => src.replace(/(<!-- atlas: (\w+)((?: \d)*)( check)? -->)[\s\S]*?(<!-- \/atlas -->)/g, (_, open, slug, st, check, close) => {
     const tree = ATLAS_TREES.find((t) => t.slug === slug); if (!tree) throw new Error(`${path.basename(page)}: unknown atlas tree ${slug}`); blocks++;
     return `${open}\n\n${listFor(routes[slug], tree, st.trim() ? st.trim().split(' ').map(Number) : [], check ? 'check' : 'table')}\n\n${close}`;
   });
-  const stale = [...files.filter(([f, s]) => !fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== s).map(([f]) => path.basename(f)), ...(md !== src ? [path.basename(page)] : [])];
-  if (write) { for (const [f, s] of files) writeText(f, s); if (md !== src) writeText(page, md); }
+  for (const [page, src] of pages) { const md = fill(page, src); if (md !== src) files.push([page, md]); }
+  const stale = files.filter(([f, s]) => !fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== s).map(([f]) => path.basename(f));
+  if (write) for (const [f, s] of files) if (stale.includes(path.basename(f))) writeText(f, s);
   return { routes, blocks, stale, trees: ATLAS_TREES.map((t) => ({ slug: t.slug, points: routes[t.slug].taken.size - 1, targets: t.targets.length })) };
 }

@@ -1,34 +1,58 @@
-# PoE2 1.0 異界輿圖攻略研究紀錄 (Atlas 1.0 Research Sources)
+<!-- meta: updated=2026-12-24; version=1.0.1; time=4 分鐘; for=想查證輿圖頁內容、或下次改版要重做的人 -->
 
-> 最後更新：2026-12-22 · 適用版本：Patch 1.0.0 (`Conquerors of Wraeclast`)
+# 輿圖天賦研究紀錄
 
-## 一、參考來源清單（國際 ＋ 繁中多方交叉驗證）
+[輿圖天賦](../atlas-and-waystones.md)、[換界石與碑牌](../waystones-and-tablets-1.0.md) 和 [譫妄](../delirium-guide-1.0.md) 三頁的查證過程記在這裡。
 
-1. **YouTube — Finished the Campaign but Lost? A Complete POE2 1.0 Endgame Starter Guide (`hgZ-Y_zqnkE`)**
-   - URL: `https://www.youtube.com/watch?v=hgZ-Y_zqnkE`
-   - 核心重點：剛打完劇情進終局 SOP、遠古閘門 → 燃燒豐碑 → 起源高塔路線、75 點輿圖主樹三大必拿核心（`卓越之境`、`先行者的歷史`、`神性之力`）、三大輿圖大師（多里亞尼／希爾達／賈多）、迷霧光束辨識、PoB2 與 poe.ninja 時光機健檢。
-2. **Fubgun — PoE2 1.0 Atlas Trees & Farming Strategies (Mobalytics & YouTube)**
-   - URL: `https://mobalytics.gg/poe-2/`
-   - 核心重點：開荒期優先點神殿與換界石永續（避開高危機制）、中期轉大型死境探險（Grand Expedition）洗殘餘詞綴賺現金流、後期轉深淵／譫妄高密度刷圖。
-3. **Conquest Capped — PoE2 1.0 Endgame Atlas, Masters & Conquerors Faction Guide**
-   - URL: `https://conquestcapped.com/`
-   - 核心重點：驗證 1.0 核心輿圖 75 點可點滿且核心點不可退點（但多選一節點可自由切換）；三大陣營比較（不加角色本身面板、差在要塞兵種與國戰）；三大城塞光束顏色與危機碎片對照；深淵＋輻照碑牌與探險為 S 級農法。
-4. **PoE2DB 1.0 官方資料庫 (`poe2db.tw`)**
-   - URL: `https://poe2db.tw/tw/`
-   - 核實官方雙語與精確數值：`守路人 (Pathkeepers)`、`散逸遺物 (Scattered Relics)`、`億萬年的惡化 (Eons of Escalation)`、`億萬年的宰制 (Eons of Domination)`、`億萬年的污染 (Eons of Contamination)`、`突變怪物 (Mutating Monsters)`、`適應性生物學 (Adaptive Biology)`、`卓越之境 (Environment of the Exceptional)`、`先行者的歷史 (History of the Precursors)`、`神性之力 (Divinity Power)`，以及三大師天賦（`血肉縫補 Stitch the Flesh`、`進化壓力 Evolutionary Pressure`、`古代腐化 Archaic Corruption`、`繁殖季節 Breeding Season`、`強悍獵物 Mighty Prey`、`敏銳鑑定 Keen Appraisal`、`未述歷史 Untold Histories`）。
-5. **巴哈姆特 PoE2 版 ＆ Gamerch 1.0 繁中實戰討論**
-   - URL: `https://forum.gamer.com.tw/` · `https://gamerch.com/`
-   - 核心重點：華語圈實戰風向（馬拉克斯產兵最順＋艾茲麥人數多稀有度高、叛變更換陣營方式）、指揮官拓圖用 T1 白圖省兵＋塞換界石碑牌自給自足、雙劍圖「召喚軍閥」無限刷做裝材料、賈多異常圖（封印寶庫／翠玉群島／神聖水源地／廢棄宅邸）屬「一命高危圖」與組隊蹭點實務。
-6. **本機實時經濟快照 (`data/economy/conquerors-of-wraeclast/latest.json`, `2026-12-21`)**
-   - 匯率基準：`1 神聖石 (Divine Orb) = 24.6 混沌石 (Chaos) = 323.5 崇高石 (Exalted)`，用於量化比較深淵、祭祀、探險、裂痕、譫妄、征服者 Forgemarks 與族裔輔助之實際收益上限。
+> [!KEY] 重做時照這個順序
+> 1. `node tools/cli.mjs sync-atlas`：更新 172 個節點的名稱、效果和解鎖條件。
+> 2. 改 `tools/lib/atlas-specs.mjs`：點什麼、為什麼。
+> 3. `node tools/cli.mjs build-site`：圖和表會一起重畫，編號不會對不上。
 
----
+## 來源
 
-## 二、差異與共識對照表
+| 來源 | 用在哪裡 | 日期 |
+| --- | --- | --- |
+| [PoE2DB 輿圖天賦樹](https://poe2db.tw/tw/atlas-skill-tree/) 與 172 個節點頁 | 名稱、效果、等級門檻、解鎖條件 | 1.0.1 |
+| [PoE2DB 輿圖大師](https://poe2db.tw/tw/Atlas_Masters) | 三位大師的 12 排天賦 | 1.0.1 |
+| [官方 1.0.1 公告](https://pathofexile2.com/community/post/24252)、[1.0.0c 公告](https://pathofexile2.com/community/post/12865) | 改動：聯盟頂級頭目 3 點、邪惡軍備改多選一、隨風而行多一個選項、沙漠嫻熟 | 12 月 |
+| [Domistae 終局指南](https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html) | 任務線、方向、小樹重點 | 1.0 |
+| [Outputlag 輿圖點數](https://outputlag.com/guides/path-of-exile-2-atlas-passive-points/)、[輿圖指南](https://outputlag.com/guides/path-of-exile-2-1-0-endgame-atlas-guide-waystones/) | 點數來源、開荒節奏 | 1.0 |
+| [Guides Factory](https://guides-factory.com/guides/poe2-endgame-guide) | 碑牌格數、復活次數 | 1.0 |
+| [Maxroll 譫妄](https://maxroll.gg/poe2/resources/delirium)、[SenseOS](https://senseos.gg/guides/path-of-exile-2/poe2-delirium-and-simulacrum/)、[CFNBoost](https://cfnboost.com/blog/path-of-exile-2/guides/poe-2-delirium-guide) | 迷霧規則、宏偉之鏡 | 1.0 |
+| [YouTube 繁中終局新手指南](https://www.youtube.com/watch?v=hgZ-Y_zqnkE)、[Gamerch 繁中](https://gamerch.com/poe2/1046548?hl=zh-TW)、巴哈姆特 PoE2 版 | 華語玩家的陣營與大師選擇 | 1.0.0 |
 
-| 議題 | 國際攻略主流（Fubgun / Conquest Capped / Mobalytics） | 繁中社群／YT 攻略（`hgZ-Y_zqnkE` / 巴哈 / Gamerch） | 本指南採納結論與原因 |
+Conquest Capped 的網站現在擋自動抓取，之前引用的內容都已改用上面的來源重新確認。
+
+## 節點的解鎖條件
+
+PoE2DB 的節點頁有寫，天賦樹的下載檔沒有。75 個核心節點的條件如下：
+
+| 條件 | 等級門檻 | 節點 |
+| --- | --- | --- |
+| 一開始就能點 | — | 27 個，包含三個億萬年節點 |
+| 打完東側或西側閘門 | 地圖 70 級 | 15 個 |
+| 打完東側或西側謎團密室 | 70 | 所選之道；東側另給 領主影響，西側另給 領主界域 |
+| 打完燃燒豐碑 | 75 | 27 個，包含 卓越之境、先行者的歷史、先行者勢力 |
+| 聖祖殿、聖母殿、要塞頂級頭目 | 75 | 聖祖之力、聖母之力、神性之力 |
+
+另外 5 個特殊節點不算在 75 點裡，怎麼拿還查不到，頁面上標了 ⚠️。
+
+## 差異
+
+| 議題 | 各來源怎麼說 | 我們採用 | 原因 |
 | --- | --- | --- | --- |
-| **陣營選擇** | 推 **艾茲麥 (Ezomyte)**（均衡＋抗不死，最順獨狼開荒）或 **卡魯 (Karui)**（翠玉最硬），並提醒選弱勢邊境有時好打城堡 | 壓倒性推 **馬拉克斯 (Maraketh)**（貿易站最高 +70% 產兵速度、後勤最省心）或 **艾茲麥**（人數多、城堡稀有度加成高） | **兩者皆明確列出實測優缺點**：不影響角色本身面板；重視後勤自動推圖選 **馬拉克斯**、重視開荒平滑與人數稀有度選 **艾茲麥**、組隊與朋友選同陣營，並說明左上驚嘆號可叛變重選 |
-| **前期開荒大師** | 推先開 **希爾妲 (Hilda)** 衝強力頭目與換界石，進紅圖怕死切 **多里亞尼 (Doryani)** `血肉縫補 (+1 復活)` | 同樣推 **希爾妲** 爬階、**多里亞尼** 保命，並強烈警告 **賈多 (Jado)** 的異常圖為一命高危圖不要硬闖 | 整合為 **3 階段動態切換**（開圖前免費切換）：T1–T10 希爾妲 → 剛上紅圖／高詞圖切多里亞尼 → 畢業打寶切賈多 |
-| **75 點輿圖主樹** | 強調主樹已點不可退點但最終 75 點可全部點滿，前期先拿神殿＋換界石＋稀有怪 | 強調完成燃燒豐碑＆要塞王後鎖定 **`卓越之境`、`先行者的歷史`、`神性之力`** 3 大核心 | 按 **1–25 / 26–50 / 51–75 點** 排出最優開荒順序，避免前期點到高難度怪物強化卡圖，同時保留中後期三大碑牌收益神點 |
-| **最賺錢刷通貨機制** | S 級：**深淵 (Abyss) ＋ 輻照碑牌**（最穩高收益）、**大型探險 (Expedition)**（零門檻起步）；A 級：**祭祀 (Ritual)** 徵兆樂透、**裂痕 (Breach)** 催化劑＋金幣 | 強調務必同步跑 **1.0 征服者寶庫 (Forgemarks)** ＋ **指揮官自動刷圖** ＋ **精髓／探險** 穩定換通貨 | 以 **2026-12-21 `poe.ninja` 實時市價** 佐證：拓荒期「探險＋精髓＋指揮官」→ 中後期「深淵／祭祀／征服者寶庫」，所有收益天花板附實際神聖石市價 |
+| 高塔給幾點 | PoE2DB 寫 3 點；Outputlag 寫「應該是 2 點」 | 3 點 | 官方資料優先 |
+| 先行者勢力 | Outputlag 建議早點拿 | 排在燃燒豐碑之後 | 節點本身要先打完燃燒豐碑，早不了 |
+| 聯盟頂級頭目 | PoE2DB 舊頁寫 6 點 | 3 點，只有探險是 6 點 | 1.0.0c 公告改過 |
+| 渡鴉欺詐者 | Maxroll 寫 2 點 | 3 點 | 同上 |
+| 主樹順序 | Outputlag、Domistae 先點換界石；YouTube 先鎖卓越之境 | 先換界石 | 沒有圖就沒有後面的一切，卓越之境也要先過燃燒豐碑 |
+| 第一位大師 | 國際與華語都推希爾妲；想少死一次的先多里亞尼 | 希爾妲 | 她的猛獸越晚打越遠，多里亞尼隨時能換 |
+| 陣營 | 國際推艾茲麥或卡魯；華語推馬拉克斯或艾茲麥 | 三個都列優缺點 | 不影響角色強度，差在部隊與生產速度 |
+| 賺錢機制 | Fubgun、Conquest Capped 推深淵加輻照；華語推探險、精髓 | 兩種都寫，先探險再深淵 | 深淵要角色夠強 |
+| 換界石能不能灌注情感 | 部分攻略還在教 | 不能 | 0.4.0 取消，液態情感的說明也只剩項鍊和珠寶 |
+
+## 還沒確定
+
+- 5 個特殊節點的取得方式。
+- 每個聯盟小樹最多能拿幾點。PoE2DB 只寫每張地圖和每次頭目給的點數。
