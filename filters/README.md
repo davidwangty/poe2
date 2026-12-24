@@ -20,7 +20,8 @@
 | **陷阱 潛伏者** | 紫 | [10 下載](10-Infiltrator-Trap-Campaign.filter) | [11 下載](11-Infiltrator-Trap-EarlyMaps.filter) | [12 下載](12-Infiltrator-Trap-Endgame.filter) |
 | **召喚軍團 薩滿** | 青綠 | [07 下載](07-Shaman-Minion-Campaign.filter) | [08 下載](08-Shaman-Minion-EarlyMaps.filter) | [09 下載](09-Shaman-Minion-Endgame.filter) |
 | **召喚軍團 獄火師** | 橘 | [04 下載](04-Infernalist-Minion-Campaign.filter) | [05 下載](05-Infernalist-Minion-EarlyMaps.filter) | [06 下載](06-Infernalist-Minion-Endgame.filter) |
-| **毒爆箭、酸液調和 追獵者** | 綠 | [01 下載](01-Pathfinder-Poison-Campaign.filter) | [02 下載](02-Pathfinder-Poison-EarlyMaps.filter) | [03 下載](03-Pathfinder-Poison-Endgame.filter) |
+| **毒爆箭 追獵者** | 綠 | [01 下載](01-Pathfinder-Poison-Campaign.filter) | [02 下載](02-Pathfinder-Poison-EarlyMaps.filter) | [03 下載](03-Pathfinder-Poison-Endgame.filter) |
+| **飛刃風暴 追獵者** | 粉紅 | 用 [01](01-Pathfinder-Poison-Campaign.filter)，練等也是毒弓 | [18 下載](18-Pathfinder-BladeVortex-EarlyMaps.filter) | [19 下載](19-Pathfinder-BladeVortex-Endgame.filter) |
 
 滅世螺旋弓沒有劇情版，因為攻略從 Lv 80 開始。
 
@@ -33,7 +34,8 @@
 | 陷阱 | 稀有和魔法陷阱、稀有匕首、閃避和能量護盾防具、鞋子、項鍊、戒指、鍛鐵符文 | 稀有陷阱、75 級以上的陷阱底材、綠寶石、防具、項鍊、戒指、腰帶、符文 | 74 級以上的稀有陷阱、80 級以上的陷阱底材、75 級以上的綠寶石、80 級以上的防具和飾品 |
 | 薩滿 | 權杖、**稀有腰帶**、頭盔、鞋子 | 稀有權杖、75 級以上的權杖基底、65 級以上的稀有腰帶 | 80 級以上的權杖、腰帶、項鍊、戒指 |
 | 獄火師 | 稀有權杖、雜響權杖、能量護盾頭盔、紋章盾、鞋子、項鍊、戒指 | 稀有權杖、75 級以上的權杖底材、能量護盾防具、藍寶石、項鍊、戒指 | 80 級以上的權杖、防具、項鍊、戒指，藍寶石 |
-| 追獵者 | 稀有和魔法弓、箭袋、鞋子、閃避防具、項鍊、戒指、鍛鐵符文 | 綠寶石、閃避防具、項鍊、戒指、腰帶、符文。弓和箭袋用傳奇，不標 | 75 級以上的綠寶石、80 級以上的防具和飾品 |
+| 毒爆箭 | 稀有和魔法弓、箭袋、鞋子、閃避防具、項鍊、戒指、鍛鐵符文 | 綠寶石、閃避防具、項鍊、戒指、腰帶、符文。弓和箭袋用傳奇，不標 | 75 級以上的綠寶石、80 級以上的防具和飾品 |
+| 飛刃風暴 | 同毒爆箭 | **所有稀有五指短劍**、綠寶石、戒指、項鍊、腰帶、光滑外衣、死亡之面、片狀輕鞋、符文 | 75 級以上的五指短劍、80 級以上的飾品和防具（獰笑之面、捷足輕鞋） |
 
 > [!NOTE] 有框不等於值錢
 > 框只代表「你的流派用得到」。值錢的東西由 NeverSink 的光柱和聲音提醒，價格看 [撿什麼、怎麼賣](../kb/05-endgame/loot-and-selling-1.0.md)。

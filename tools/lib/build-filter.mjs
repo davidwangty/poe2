@@ -1704,6 +1704,202 @@ Show
 # ==============================================================================
 `,
   },
+
+  bladeVortexEarlyMaps: {
+    match: /3-strict/i,
+    out: 'filters/18-Pathfinder-BladeVortex-EarlyMaps.filter',
+    stageTitle: '階段 2：輿圖初期 T1–T10 (NeverSink 1.0 Strict + 飛刃風暴追獵者置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 飛刃風暴追獵者 (Blade Vortex Pathfinder)
+# 階段 2：輿圖初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 粉紅色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [BV-1] 會用到的傳奇基底：蝮吻（棘刺護腕）、拒絕命運（翠玉護身符）、瑞斯拉薩之纏（華麗腰帶）
+Show
+    Rarity Unique
+    BaseType "Spined Bracers" "Jade Amulet" "Ornate Belt"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 236 72 153 255
+    SetBackgroundColor 157 23 77 255
+    PlayAlertSound 6 300
+    PlayEffect Pink
+    MinimapIcon 0 Pink Star
+
+# [BV-2] 稀有五指短劍：全部撿起來鑑定。看物理傷害。它固定多抽 1 層穿刺，別的匕首沒有
+Show
+    Class == "Daggers"
+    Rarity Rare
+    BaseType == "Cinquedea"
+    ItemLevel >= 61
+    SetFontSize 45
+    SetTextColor 252 231 243 255
+    SetBorderColor 236 72 153 255
+    SetBackgroundColor 80 7 36 255
+    PlayAlertSound 2 260
+    PlayEffect Pink
+    MinimapIcon 0 Pink Diamond
+
+# [BV-3] 稀有戒指：攻擊附加物理傷害、生命、抗性
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 42
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 2 Pink Circle
+
+# [BV-4] 稀有項鍊：精魂 35、生命（換上拒絕命運前）。稀有腰帶：生命、抗性
+Show
+    Class == "Amulets" "Belts"
+    Rarity Rare
+    ItemLevel >= 65
+    SetFontSize 40
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 2 Pink Circle
+
+# [BV-5] 稀有防具，符文保護高的底：生命、抗性
+Show
+    Class == "Body Armours" "Helmets" "Boots"
+    Rarity Rare
+    BaseType "Sleek Jacket" "Death Mask" "Bladed Shoes"
+    ItemLevel >= 65
+    SetFontSize 40
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 2 Pink Hexagon
+
+# [BV-6] 稀有綠寶石：你施加中毒的幅度、攻擊傷害
+Show
+    Class == "Jewels"
+    Rarity Rare
+    BaseType == "Emerald"
+    SetFontSize 42
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 1 Pink Triangle
+
+# [BV-7] 要插的符文：高階鍛鐵符文（匕首）、增援保護符文（胸甲）
+Show
+    BaseType "Greater Iron Rune" "Warding Rune of Reinforcement"
+    SetFontSize 40
+    SetTextColor 251 207 232 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 50 12 32 245
+    PlayAlertSound 2 220
+    PlayEffect Pink
+    MinimapIcon 1 Pink Diamond
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  bladeVortexEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/19-Pathfinder-BladeVortex-Endgame.filter',
+    stageTitle: '階段 3：輿圖後期 T11 以上 (NeverSink 1.0 Very-Strict + 飛刃風暴追獵者置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 飛刃風暴追獵者 (Blade Vortex Pathfinder)
+# 階段 3：輿圖後期 T11 以上 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 粉紅色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [BV-1] 會用到的傳奇基底：蝮吻（棘刺護腕）、拒絕命運（翠玉護身符）、瑞斯拉薩之纏（華麗腰帶）
+Show
+    Rarity Unique
+    BaseType "Spined Bracers" "Jade Amulet" "Ornate Belt"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 236 72 153 255
+    SetBackgroundColor 157 23 77 255
+    PlayAlertSound 6 300
+    PlayEffect Pink
+    MinimapIcon 0 Pink Star
+
+# [BV-2] 稀有五指短劍：全部撿起來鑑定。看物理傷害。它固定多抽 1 層穿刺，別的匕首沒有
+Show
+    Class == "Daggers"
+    Rarity Rare
+    BaseType == "Cinquedea"
+    ItemLevel >= 75
+    SetFontSize 45
+    SetTextColor 252 231 243 255
+    SetBorderColor 236 72 153 255
+    SetBackgroundColor 80 7 36 255
+    PlayAlertSound 2 260
+    PlayEffect Pink
+    MinimapIcon 0 Pink Diamond
+
+# [BV-3] 稀有戒指：攻擊附加物理傷害、生命、抗性
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 80
+    SetFontSize 42
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 2 Pink Circle
+
+# [BV-4] 稀有項鍊：精魂 35、生命（換上拒絕命運前）。稀有腰帶：生命、抗性
+Show
+    Class == "Amulets" "Belts"
+    Rarity Rare
+    ItemLevel >= 80
+    SetFontSize 40
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 2 Pink Circle
+
+# [BV-5] 稀有防具，符文保護高的底：生命、抗性
+Show
+    Class == "Body Armours" "Helmets" "Boots"
+    Rarity Rare
+    BaseType "Sleek Jacket" "Grinning Mask" "Daggerfoot Shoes"
+    ItemLevel >= 80
+    SetFontSize 40
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 2 Pink Hexagon
+
+# [BV-6] 稀有綠寶石：你施加中毒的幅度、攻擊傷害
+Show
+    Class == "Jewels"
+    Rarity Rare
+    BaseType == "Emerald"
+    SetFontSize 42
+    SetTextColor 251 207 232 255
+    SetBorderColor 236 72 153 245
+    SetBackgroundColor 50 12 32 235
+    MinimapIcon 1 Pink Triangle
+
+# [BV-7] 要插的符文：高階鍛鐵符文（匕首）、增援保護符文（胸甲）
+Show
+    BaseType "Greater Iron Rune" "Warding Rune of Reinforcement"
+    SetFontSize 40
+    SetTextColor 251 207 232 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 50 12 32 245
+    PlayAlertSound 2 220
+    PlayEffect Pink
+    MinimapIcon 1 Pink Diamond
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
 };
 
 export async function buildFilters() {

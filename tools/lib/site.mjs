@@ -41,7 +41,7 @@ export const NAV = [
     [B + 'gas-arrow-vortex-infiltrator-1.0.md', '毒氣箭漩渦 潛伏者'],
     [B + 'infiltrator-trap-1.0.md', '陷阱 潛伏者'],
     [B + 'poisonburst-arrow-pathfinder-1.0.md', '毒爆箭 追獵者'],
-    [B + 'acidic-concoction-pathfinder-1.0.md', '酸液調和 追獵者'],
+    [B + 'acidic-concoction-pathfinder-1.0.md', '飛刃風暴 追獵者'],
     [B + 'infernalist-minion-army-1.0.md', '召喚軍團 獄火師'],
     [B + 'shaman-spirit-minion-army-1.0.md', '召喚軍團 薩滿'],
     [B + 'pob-codes-1.0.md', 'PoB2 代碼'],
@@ -76,7 +76,7 @@ export const EXTRA = [
 const STAGES = [['kb/03-campaign/acts-1-to-6-checklist.html', '戰役'], [M + 'mapping-roadmap-1.0.html', '輿圖路線'], [M + 'pinnacle-bosses-1.0.html', '頂級頭目'], [B + 'doomfletch-spiral-volley-infiltrator-1.0.html', '我的流派'], [M + 'loot-and-selling-1.0.html', '撿寶與賣錢']];
 const HOME = 'kb/home.md';
 // Pages whose .html is still written by hand (not generated yet).
-export const HAND_MADE = new Set(['acidic-concoction-pathfinder-1.0', 'shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html'));
+export const HAND_MADE = new Set(['shaman-spirit-minion-army-1.0'].map((x) => B + x + '.html'));
 
 const outOf = (src) => (src === HOME ? 'index.html' : src.replace(/README\.md$/, 'index.html').replace(/\.md$/, '.html'));
 

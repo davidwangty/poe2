@@ -36,7 +36,7 @@
 - [毒氣箭漩渦 潛伏者](06-builds/gas-arrow-vortex-infiltrator-1.0.md)：想用兩個鍵清圖的暗影刺客，或手上有希望之火的人
 - [陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)：想從 Lv 1 玩陷阱，或剛帶暗影刺客進輿圖的人
 - [毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)：想從 Lv 1 玩中毒弓，或剛帶遊俠進輿圖的人
-- [酸液調和 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)
+- [飛刃風暴 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)：想玩雙匕首貼身打的人，或手上有遊俠想換玩法的人
 - [召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)：想從 Lv 1 玩召喚，或剛帶女巫進輿圖的人
 - [召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)
 - [PoB2 代碼](06-builds/pob-codes-1.0.md)
@@ -74,7 +74,7 @@
 - [女術者 (Sorceress)](02-classes/sorceress.md)
 - [戰士 (Warrior)](02-classes/warrior.md)
 - [女巫 (Witch)](02-classes/witch.md)
-- [研究紀錄：Ky 1.0 酸性靈藥 → 毒 BV 飛刃風暴追獵者（Acidic Concoction → Poison Blade Vortex Pathfinder）](06-builds/research/acidic-concoction-sources.md)
+- [研究紀錄：飛刃風暴 追獵者](06-builds/research/acidic-concoction-sources.md)
 - [研究紀錄：滅世螺旋弓 潛伏者](06-builds/research/doomfletch-spiral-volley-sources.md)
 - [研究紀錄：毒氣箭漩渦 潛伏者](06-builds/research/gas-arrow-vortex-sources.md)
 - [研究紀錄：召喚軍團 獄火師](06-builds/research/infernalist-sources.md)

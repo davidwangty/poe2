@@ -50,6 +50,8 @@ export function genCrafting(root = ROOT) {
 
 共 ${new Set(d.augments.map((a) => a.en)).size} 種。空插槽用 **巧匠石 (Artificer's Orb)** 開。
 
+**一般最多幾孔：** 胸甲和雙手武器 2 孔，頭盔、手套、鞋子、單手武器和盾牌 1 孔。有些底材掉落時就多 1 孔，汙染也可能多 1 孔。
+
 <!-- tabs: augment-slot -->
 ${TABS.map(([t, s]) => `<!-- tab: ${t} -->\n\n${table(['名稱', '效果', '種類與限制', '價格'], augmentRows(s))}\n`).join('\n')}
 <!-- /tabs -->
