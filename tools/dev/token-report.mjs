@@ -1,11 +1,11 @@
 // How many tokens Claude Code used on this repo, read from the local session transcripts (numbers only, nothing leaves the computer).
-// node tools/dev/token-report.mjs [--session <id part>] [--since <ISO>] [--by commit|compact|day] [--sources]
+// node tools/dev/token-report.mjs [--session <id part>, default: this session, else the newest] [--since <ISO>] [--by commit|compact|day] [--sources]
 // "units" = cost in input-token units: cache write x2 (1 h cache), cache read x0.1, output x5, plain input x1.
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import rl from 'node:readline'; import { execFileSync } from 'node:child_process';
 const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : (process.argv[i + 1] && !process.argv[i + 1].startsWith('--') ? process.argv[i + 1] : true); };
 const repo = path.resolve(import.meta.dirname, '../..'); const dir = path.join(os.homedir(), '.claude', 'projects', repo.replace(/[^A-Za-z0-9]/g, '-'));
 if (!fs.existsSync(dir)) { console.log('no transcripts at ' + dir); process.exit(1); }
-const want = arg('session'); const files = fs.readdirSync(dir).filter((f) => f.endsWith('.jsonl') && (!want || f.includes(want))).map((f) => ({ f: path.join(dir, f), t: fs.statSync(path.join(dir, f)).mtimeMs })).sort((a, b) => b.t - a.t);
+const cur = process.env.CLAUDE_CODE_SESSION_ID; const want = arg('session', cur && fs.existsSync(path.join(dir, cur + '.jsonl')) ? cur : undefined); const files = fs.readdirSync(dir).filter((f) => f.endsWith('.jsonl') && (!want || f.includes(want))).map((f) => ({ f: path.join(dir, f), t: fs.statSync(path.join(dir, f)).mtimeMs })).sort((a, b) => b.t - a.t);
 if (!files.length) { console.log('no session matches'); process.exit(1); }
 const since = arg('since', ''); const by = arg('by', 'commit'); const est = (s) => { let c = 0; for (const ch of s) if (ch.charCodeAt(0) > 0x2e80) c++; return c + (s.length - c) / 3.6; };
 const calls = new Map(); const name = new Map(); const src = {}; const lens = []; const cuts = [];
