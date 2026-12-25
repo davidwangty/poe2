@@ -6,10 +6,10 @@ import path from 'node:path';
 import { DATA, KB, readJson, writeText, loadConfig, slugLeague } from './core.mjs';
 
 const CLASS = { Marauder: '野蠻人', Witch: '女巫', Ranger: '遊俠', Duelist: '決鬥者', Shadow: '暗影刺客', Templar: '聖騎士', Warrior: '戰士', Sorceress: '女術者', Huntress: '女獵人', Mercenary: '傭兵', Monk: '僧侶', Druid: '德魯伊' };
-const ASC = { Infernalist: '獄火師', 'Blood Mage': '血法師', Lich: '巫妖', 'Abyssal Lich': '深淵妖巫', Deadeye: '銳眼', Pathfinder: '追獵者', 'Master at Arms': '萬兵之主', Knight: '斷罪驍騎', Assassin: '刺客', Infiltrator: '潛伏者', Titan: '泰坦', Warbringer: '戰爭使者', 'Smith of Kitava': '奇塔弗工匠', Stormweaver: '風暴編織者', Chronomancer: '時空幻術師', 'Disciple of Varashta': '瓦拉什塔門徒', Amazon: '亞馬遜', 'Spirit Walker': '魂靈行者', Ritualist: '儀式行者', Tactician: '智勇軍師', Witchhunter: '女巫獵人', 'Gemling Legionnaire': '古靈軍團', 'Martial Artist': '武聖', Invoker: '祈靈者', 'Acolyte of Chayula': '夏烏拉侍僧', Oracle: '天啟先知', Shaman: '狂徒薩滿' };
+export const ASC = { Infernalist: '獄火師', 'Blood Mage': '血法師', Lich: '巫妖', 'Abyssal Lich': '深淵妖巫', Deadeye: '銳眼', Pathfinder: '追獵者', 'Master at Arms': '萬兵之主', Knight: '斷罪驍騎', Assassin: '刺客', Infiltrator: '潛伏者', Titan: '泰坦', Warbringer: '戰爭使者', 'Smith of Kitava': '奇塔弗工匠', Stormweaver: '風暴編織者', Chronomancer: '時空幻術師', 'Disciple of Varashta': '瓦拉什塔門徒', Amazon: '亞馬遜', 'Spirit Walker': '魂靈行者', Ritualist: '儀式行者', Tactician: '智勇軍師', Witchhunter: '女巫獵人', 'Gemling Legionnaire': '古靈軍團', 'Martial Artist': '武聖', Invoker: '祈靈者', 'Acolyte of Chayula': '夏烏拉侍僧', Oracle: '天啟先知', Shaman: '狂徒薩滿' };
 // classes that begin at the same place of the passive tree
 const SHARED = { Witch: 'Sorceress', Sorceress: 'Witch', Ranger: 'Huntress', Huntress: 'Ranger', Duelist: 'Mercenary', Mercenary: 'Duelist', Shadow: 'Monk', Monk: 'Shadow', Warrior: 'Marauder', Druid: 'Templar' };
-const GUIDES = {
+export const GUIDES = {
   Infiltrator: [['doomfletch-spiral-volley-infiltrator-1.0.md', '滅世螺旋弓'], ['gas-arrow-vortex-infiltrator-1.0.md', '毒氣箭漩渦'], ['infiltrator-trap-1.0.md', '陷阱']],
   Pathfinder: [['poisonburst-arrow-pathfinder-1.0.md', '毒爆箭'], ['acidic-concoction-pathfinder-1.0.md', '飛刃風暴']],
   Infernalist: [['infernalist-minion-army-1.0.md', '召喚軍團']], Shaman: [['shaman-spirit-minion-army-1.0.md', '召喚軍團']],

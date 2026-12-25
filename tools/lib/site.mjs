@@ -52,6 +52,7 @@ export const NAV = [
     [K + 'core-mechanics-and-crafting.md', '核心規則'],
     [K + 'how-builds-work-1.0.md', '流派運作細節'],
     [K + 'recovery-1.0.md', '回血和回魔'],
+    [K + 'in-game-tests-1.0.md', '還不確定的事：自己測'],
     [K + 'keywords-1.0.md', '機制字典（官方提示字）'],
     [K + 'gems-skills-1.0.md', '技能寶石：在哪切、幾級能用'],
     [K + 'gems-supports-1.0.md', '輔助寶石一覽'],

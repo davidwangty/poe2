@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- 由 kb/04-mechanics/in-game-tests-1.0.md 產生。請改 .md，再執行 node tools/cli.mjs build-site -->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>還不確定的事：自己花一分鐘測｜PoE2 法典</title>
+<meta name="description" content="這些問題，官方文字、Path of Building 和頂尖玩家的配置都沒有答案，只能在遊戲裡看。每一項都寫了怎麼測，和不同結果要怎麼做。">
+<meta name="theme-color" content="#161412">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="" data-root="../../" data-page="kb/04-mechanics/in-game-tests-1.0">
+<a class="skip" href="#main">跳到內文</a>
+<header class="top">
+<button class="btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="side">目錄</button>
+<a class="brand" href="../../index.html">PoE2 法典<small>1.0 征服者聯盟</small></a>
+<ul class="stages"><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役</a></li><li><a href="../05-endgame/mapping-roadmap-1.0.html">輿圖路線</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">頂級頭目</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">我的流派</a></li><li><a href="../05-endgame/loot-and-selling-1.0.html">撿寶與賣錢</a></li></ul>
+<div class="top-tools"><div class="search"><input type="search" placeholder="搜尋（按 / 開始）" aria-label="搜尋全站"><div class="hits"></div></div><button class="btn" type="button" data-lang aria-pressed="false">只看中文</button></div>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="全站目錄"><ul><li><a href="../../index.html">首頁</a></li></ul><details><summary>戰役 第 1–6 章</summary><ul><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役檢查清單（永久獎勵）</a></li></ul></details><details><summary>輿圖階段</summary><ul><li><a href="../05-endgame/mapping-roadmap-1.0.html">路線圖：T1 到頂級頭目</a></li><li><a href="../05-endgame/waystones-and-tablets-1.0.html">換界石與碑牌</a></li><li><a href="../05-endgame/atlas-and-waystones.html">輿圖天賦樹</a></li><li><a href="../05-endgame/league-mechanics-1.0.html">地圖機制手冊</a></li><li><a href="../05-endgame/delirium-guide-1.0.html">譫妄與塗油</a></li><li><a href="../05-endgame/conquerors-league-1.0.html">征服者聯盟：城堡與部隊</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">城塞與頂級頭目</a></li><li><a href="../05-endgame/ascendancy-trials-1.0.html">第 3、4 次昇華</a></li></ul></details><details><summary>裝備與製作</summary><ul><li><a href="../05-endgame/loot-and-selling-1.0.html">撿什麼、賣什麼</a></li><li><a href="../05-endgame/endgame-crafting-1.0.html">輿圖期製作</a></li><li><a href="../05-endgame/runeforging-jewels-charms-1.0.html">合金、符鍛、珠寶、塗油</a></li><li><a href="runes-and-soul-cores-1.0.html">符文與靈魂核心對照表</a></li><li><a href="emotions-and-essences-1.0.html">合金、情感、精髓對照表</a></li><li><a href="../07-economy/endgame-uniques-buying-guide-1.0.html">終局傳奇選購</a></li><li><a href="../05-endgame/affinity-jewel-1.0.html">親和一覽（蒼白君主的號令）</a></li></ul></details><details><summary>流派攻略</summary><ul><li><a href="../06-builds/index.html">流派總覽</a></li><li><a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">滅世螺旋弓 潛伏者（你的角色）</a></li><li><a href="../06-builds/oil-grenade-ignite-gemling-1.0.html">燃油點燃 古靈軍團</a></li><li><a href="../06-builds/gas-arrow-vortex-infiltrator-1.0.html">毒氣箭漩渦 潛伏者</a></li><li><a href="../06-builds/infiltrator-trap-1.0.html">陷阱 潛伏者</a></li><li><a href="../06-builds/poisonburst-arrow-pathfinder-1.0.html">毒爆箭 追獵者</a></li><li><a href="../06-builds/acidic-concoction-pathfinder-1.0.html">飛刃風暴 追獵者</a></li><li><a href="../06-builds/infernalist-minion-army-1.0.html">召喚軍團 獄火師</a></li><li><a href="../06-builds/shaman-spirit-minion-army-1.0.html">召喚軍團 薩滿</a></li><li><a href="../06-builds/pob-codes-1.0.html">PoB2 代碼</a></li><li><a href="../06-builds/meta-conquerors-of-wraeclast.html">職業人氣</a></li></ul></details><details open><summary>機制與規則</summary><ul><li><a href="core-mechanics-and-crafting.html">核心規則</a></li><li><a href="how-builds-work-1.0.html">流派運作細節</a></li><li><a href="recovery-1.0.html">回血和回魔</a></li><li><a href="in-game-tests-1.0.html" aria-current="page">還不確定的事：自己測</a></li><li><a href="keywords-1.0.html">機制字典（官方提示字）</a></li><li><a href="gems-skills-1.0.html">技能寶石：在哪切、幾級能用</a></li><li><a href="gems-supports-1.0.html">輔助寶石一覽</a></li><li><a href="support-constraints-1.0.html">輔助寶石的隱藏條件</a></li><li><a href="../01-patch-1.0/conquerors-of-wraeclast.html">1.0 改版重點</a></li><li><a href="../01-patch-1.0/patch-notes-1.0.x.html">1.0 之後的更新</a></li><li><a href="../02-classes/index.html">職業與昇華</a></li></ul></details><details><summary>交易與工具</summary><ul><li><a href="../07-economy/trade-guide-1.0.html">國際服交易</a></li><li><a href="../07-economy/prices-conquerors-of-wraeclast.html">通貨與傳奇價格</a></li><li><a href="../07-economy/plugins-and-tools-1.0.html">工具與擴充套件</a></li><li><a href="../../filters/index.html">物品過濾器</a></li></ul></details></nav>
+<main id="main">
+<p class="crumb"><a href="../../index.html">首頁</a> ／ 機制與規則</p>
+<h1 id="還不確定的事自己花一分鐘測">還不確定的事：自己花一分鐘測</h1>
+<ul class="meta"><li>適用版本 <b>1.0.1</b></li><li>更新 <b>2026-12-25</b></li><li>閱讀 <b>5 分鐘</b></li><li>適合 <b>想把攻略最後幾個不確定的數字補上的人</b></li></ul>
+<p>這些問題，官方文字、Path of Building 和頂尖玩家的配置都沒有答案，只能在遊戲裡看。每一項都寫了怎麼測，和不同結果要怎麼做。</p>
+<div class="callout key" role="note"><p class="callout-title">怎麼用這一頁</p><ol><li><strong>只測你正在玩的流派。</strong> 沒有測也能照攻略玩，攻略寫了它用哪一個假設。</li><li><strong>要比傷害，就打同一隻王、同一個等級的地圖。</strong> 用手機計時，兩次只差一件事。</li><li><strong>測完記下流派、等級和結果，</strong> 攻略就能照著改。</li></ol></div>
+<div class="table compact"><table><thead><tr><th>流派</th><th>要確認什麼</th><th>時間</th><th>會改變</th></tr></thead><tbody><tr><td data-label="流派">滅世螺旋弓</td><td data-label="要確認什麼"><a href="#致命抽取吃哪一瓶藥劑">致命抽取吃哪一瓶</a></td><td class="nb" data-label="時間">10 秒</td><td data-label="會改變">藥劑放哪一格</td></tr><tr><td data-label="流派">滅世螺旋弓</td><td data-label="要確認什麼"><a href="#自己符鍛符文會不會留著">符文會不會留在弓上</a></td><td class="nb" data-label="時間">10 秒</td><td data-label="會改變">買弓還是自己做</td></tr><tr><td data-label="流派">召喚軍團</td><td data-label="要確認什麼"><a href="#守衛的三顆擲彈中幾顆">三顆擲彈中幾顆</a></td><td data-label="時間">兩場王</td><td data-label="會改變">守衛的第三孔</td></tr><tr><td data-label="流派">召喚軍團</td><td data-label="要確認什麼"><a href="#骷髏牧師救不救得回守衛">骷髏牧師救不救得回守衛</a></td><td data-label="時間">一張圖</td><td data-label="會改變">要不要帶牧師</td></tr><tr><td data-label="流派">飛刃風暴</td><td data-label="要確認什麼"><a href="#噬咬轉換幾層毒">噬咬轉換幾層毒</a></td><td class="nb" data-label="時間">10 秒</td><td data-label="會改變">每輪咬幾下</td></tr><tr><td data-label="流派">毒氣箭漩渦</td><td data-label="要確認什麼"><a href="#一次放出幾個漩渦">一次有幾個漩渦</a></td><td class="nb" data-label="時間">5 秒</td><td data-label="會改變">放一次還是多次</td></tr><tr><td data-label="流派">毒爆箭</td><td data-label="要確認什麼"><a href="#只靠無盡怒火盛怒會不會滿">盛怒會不會停在滿</a></td><td class="nb" data-label="時間">30 秒</td><td data-label="會改變">要不要做第 11 步</td></tr><tr><td data-label="流派">毒爆箭</td><td data-label="要確認什麼"><a href="#種植物打王有沒有比較快">植物有沒有多傷害</a></td><td data-label="時間">兩場王</td><td data-label="會改變">打王種不種植物</td></tr><tr><td data-label="流派">燃油<a class="kw" data-kw="Ignite" href="keywords-1.0.html#kw-Ignite">點燃</a></td><td data-label="要確認什麼"><a href="#十字弓能不能兩個武器組共用">十字弓能不能鎖兩組</a></td><td class="nb" data-label="時間">10 秒</td><td data-label="會改變">24 點天賦有沒有用</td></tr></tbody></table></div>
+<details class="toc-inline"><summary>本頁目錄</summary><ol><li class="l2"><a href="#滅世螺旋弓">滅世螺旋弓</a></li><li class="l3"><a href="#致命抽取吃哪一瓶藥劑">致命抽取吃哪一瓶藥劑</a></li><li class="l3"><a href="#自己符鍛符文會不會留著">自己符鍛，符文會不會留著</a></li><li class="l2"><a href="#召喚軍團獄火師和薩滿">召喚軍團（獄火師和薩滿）</a></li><li class="l3"><a href="#守衛的三顆擲彈中幾顆">守衛的三顆擲彈中幾顆</a></li><li class="l3"><a href="#骷髏牧師救不救得回守衛">骷髏牧師救不救得回守衛</a></li><li class="l3"><a href="#烈焰之牆幫不幫得到守衛">烈焰之牆幫不幫得到守衛</a></li><li class="l2"><a href="#飛刃風暴">飛刃風暴</a></li><li class="l3"><a href="#噬咬轉換幾層毒">噬咬轉換幾層毒</a></li><li class="l2"><a href="#毒氣箭漩渦">毒氣箭漩渦</a></li><li class="l3"><a href="#一次放出幾個漩渦">一次放出幾個漩渦</a></li><li class="l3"><a href="#漩渦放在王腳下划不划算">漩渦放在王腳下划不划算</a></li><li class="l2"><a href="#毒爆箭">毒爆箭</a></li><li class="l3"><a href="#只靠無盡怒火盛怒會不會滿">只靠無盡怒火，盛怒會不會滿</a></li><li class="l3"><a href="#種植物打王有沒有比較快">種植物打王有沒有比較快</a></li><li class="l2"><a href="#燃油點燃">燃油點燃</a></li><li class="l3"><a href="#十字弓能不能兩個武器組共用">十字弓能不能兩個武器組共用</a></li><li class="l3"><a href="#一次點燃燒幾秒">一次點燃燒幾秒</a></li><li class="l2"><a href="#每個流派都會遇到">每個流派都會遇到</a></li></ol></details>
+<h2 id="滅世螺旋弓">滅世螺旋弓<a class="anchor" href="#滅世螺旋弓" aria-label="連結到這一段">#</a></h2>
+<p>攻略：<a href="../06-builds/doomfletch-spiral-volley-infiltrator-1.0.html">滅世螺旋弓 潛伏者</a></p>
+<h3 id="致命抽取吃哪一瓶藥劑">致命抽取吃哪一瓶藥劑<a class="anchor" href="#致命抽取吃哪一瓶藥劑" aria-label="連結到這一段">#</a></h3>
+<p>官方文字沒有寫，帶兩瓶生命藥劑時會吃哪一瓶。</p>
+<p><strong>怎麼測：</strong> 找一隻怪射 3 箭，看哪一瓶的充能變少。</p>
+<ul><li><strong>少的是契機：</strong> 正常，那瓶本來就是彈藥。</li><li><strong>少的是補血那瓶：</strong> 把兩瓶對調，再射 3 箭看一次。</li></ul>
+<h3 id="自己符鍛符文會不會留著">自己符鍛，符文會不會留著<a class="anchor" href="#自己符鍛符文會不會留著" aria-label="連結到這一段">#</a></h3>
+<p><strong>怎麼測：</strong> 把滅世拿到維里西姆鐵砧，選好符鍛的成品，只看預覽畫面。<strong>先不要按確認。</strong></p>
+<ul><li><strong>成品上還有兩顆符文：</strong> 自己做。</li><li><strong>符文不見了：</strong> 買別人做好、符文也插好的。</li></ul>
+<h2 id="召喚軍團獄火師和薩滿">召喚軍團（獄火師和薩滿）<a class="anchor" href="#召喚軍團獄火師和薩滿" aria-label="連結到這一段">#</a></h2>
+<p>攻略：<a href="../06-builds/infernalist-minion-army-1.0.html">獄火師</a>、<a href="../06-builds/shaman-spirit-minion-army-1.0.html">薩滿</a></p>
+<h3 id="守衛的三顆擲彈中幾顆">守衛的三顆擲彈中幾顆<a class="anchor" href="#守衛的三顆擲彈中幾顆" aria-label="連結到這一段">#</a></h3>
+<p>瓦爾守衛插多重射擊 II 會一次丟三顆擲彈。攻略算兩顆打中同一隻王。</p>
+<p><strong>怎麼測：</strong> 同一隻王打兩次。一次插<a class="nm n-support" data-card="g:Multishot_II" href="https://poe2db.tw/tw/Multishot_II" target="_blank" rel="noopener">多重射擊 II</a><span class="en"> Multishot II</span>，一次換成<a class="nm n-support" data-card="g:Concentrated_Area" href="https://poe2db.tw/tw/Concentrated_Area" target="_blank" rel="noopener">集中範圍</a><span class="en"> Concentrated Area</span>。</p>
+<div class="table  stack"><table><thead><tr><th>你看到的</th><th>代表</th><th>怎麼做</th></tr></thead><tbody><tr><td data-label="你看到的">集中範圍快很多</td><td data-label="代表">只中一顆</td><td data-label="怎麼做">打王換集中範圍，守衛多 41–56% 傷害</td></tr><tr><td data-label="你看到的">差不多，或多重射擊 II 快一點</td><td data-label="代表">中兩顆</td><td data-label="怎麼做">照攻略</td></tr><tr><td data-label="你看到的">多重射擊 II 快很多</td><td data-label="代表">三顆都中</td><td data-label="怎麼做">照攻略，實際約是表上的 1.35 倍</td></tr></tbody></table></div>
+<h3 id="骷髏牧師救不救得回守衛">骷髏牧師救不救得回守衛<a class="anchor" href="#骷髏牧師救不救得回守衛" aria-label="連結到這一段">#</a></h3>
+<p>守衛死了 8 秒後會自己復活。<a class="nm n-skill" data-card="g:Skeletal_Cleric" href="https://poe2db.tw/tw/Skeletal_Cleric" target="_blank" rel="noopener">骷髏牧師</a><span class="en"> Skeletal Cleric</span> 每 5 秒能救一隻骷髏，但守衛不是骷髏。</p>
+<p><strong>怎麼測：</strong> 帶一隻牧師打一張圖。守衛死掉時數秒。</p>
+<ul><li><strong>5 秒內就回來：</strong> 有用。守衛常死的時候帶一隻。</li><li><strong>還是等 8 秒：</strong> 沒用。<a class="kw" data-kw="Spirit" href="keywords-1.0.html#kw-Spirit">精魂</a>留給骷髏掠奪者。</li></ul>
+<h3 id="烈焰之牆幫不幫得到守衛">烈焰之牆幫不幫得到守衛<a class="anchor" href="#烈焰之牆幫不幫得到守衛" aria-label="連結到這一段">#</a></h3>
+<p>官方文字說，友方的投射物穿過<a class="nm n-skill" data-card="g:Flame_Wall" href="https://poe2db.tw/tw/Flame_Wall" target="_blank" rel="noopener">烈焰之牆</a><span class="en"> Flame Wall</span> 會多火焰傷害。20 級是 27–41 點。如果也乘上擲彈的倍率，全隊約多 18%。</p>
+<p><strong>怎麼測：</strong> 低等級只加 2–3 點，看不出來。所以<strong>等你剛好有 20 級的寶石再測，</strong> 不要為了測試去買。同一隻王，一次把牆放在守衛和王中間，一次不放。</p>
+<ul><li><strong>快兩成左右：</strong> 值得升到 20 級。</li><li><strong>一樣快：</strong> 維持低等級，拿來<a class="kw" data-kw="Ignite" href="keywords-1.0.html#kw-Ignite">點燃</a>就好。</li></ul>
+<h2 id="飛刃風暴">飛刃風暴<a class="anchor" href="#飛刃風暴" aria-label="連結到這一段">#</a></h2>
+<p>攻略：<a href="../06-builds/acidic-concoction-pathfinder-1.0.html">飛刃風暴 追獵者</a></p>
+<h3 id="噬咬轉換幾層毒">噬咬轉換幾層毒<a class="anchor" href="#噬咬轉換幾層毒" aria-label="連結到這一段">#</a></h3>
+<p>毒蛇噬咬把「目標身上所有的普通<a class="kw" data-kw="Poison" href="keywords-1.0.html#kw-Poison">中毒</a>」變成壞死劇毒。超過上限的層數算不算，沒有人寫清楚。</p>
+<p><strong>怎麼測：</strong> 照節奏打王 10 秒，看壞死劇毒的層數。</p>
+<ul><li><strong>遠超過 60 層：</strong> 全部都有轉換。每輪咬 1–2 下，其他時間引導。</li><li><strong>停在 40–50 層：</strong> 只轉換上限內的。每輪咬 5 下。</li></ul>
+<h2 id="毒氣箭漩渦">毒氣箭漩渦<a class="anchor" href="#毒氣箭漩渦" aria-label="連結到這一段">#</a></h2>
+<p>攻略：<a href="../06-builds/gas-arrow-vortex-infiltrator-1.0.html">毒氣箭漩渦 潛伏者</a></p>
+<h3 id="一次放出幾個漩渦">一次放出幾個漩渦<a class="anchor" href="#一次放出幾個漩渦" aria-label="連結到這一段">#</a></h3>
+<p>官方英文寫「額外發射 7 支投射物」，中文版漏了數字。</p>
+<p><strong>怎麼測：</strong> 在空地放一次，數漩渦。</p>
+<ul><li><strong>8 個左右：</strong> 一次就到上限，不用連放。</li><li><strong>只有 1–2 個：</strong> 打一群怪時多放幾次。</li></ul>
+<h3 id="漩渦放在王腳下划不划算">漩渦放在王腳下划不划算<a class="anchor" href="#漩渦放在王腳下划不划算" aria-label="連結到這一段">#</a></h3>
+<p>漩渦會吃掉射進去的箭，再往四周射出來。</p>
+<p><strong>怎麼測：</strong> 同一隻王，一次不放漩渦，一次放在王腳下。各射 10 箭，看哪一次扣的血比較多，就用那一種。</p>
+<h2 id="毒爆箭">毒爆箭<a class="anchor" href="#毒爆箭" aria-label="連結到這一段">#</a></h2>
+<p>攻略：<a href="../06-builds/poisonburst-arrow-pathfinder-1.0.html">毒爆箭 追獵者</a></p>
+<h3 id="只靠無盡怒火盛怒會不會滿">只靠無盡怒火，盛怒會不會滿<a class="anchor" href="#只靠無盡怒火盛怒會不會滿" aria-label="連結到這一段">#</a></h3>
+<p><a class="nm n-spirit" data-card="g:Eternal_Rage" href="https://poe2db.tw/tw/Eternal_Rage" target="_blank" rel="noopener">無盡怒火</a><span class="en"> Eternal Rage</span> 每秒補 3.5–5 <a class="kw" data-kw="Rage" href="keywords-1.0.html#kw-Rage">盛怒</a>。盛怒平常每秒會掉 5。</p>
+<p><strong>怎麼測：</strong> 切一顆便宜的低等級無盡怒火，開著站 30 秒，不要攻擊，看盛怒的數字。</p>
+<ul><li><strong>升到 30 不掉：</strong> 照攻略做第 11 步，傷害約 +30%。</li><li><strong>停在很低的數字：</strong> 跳過第 11 步，把 100 <a class="kw" data-kw="Spirit" href="keywords-1.0.html#kw-Spirit">精魂</a>留給其他光環。</li></ul>
+<h3 id="種植物打王有沒有比較快">種植物打王有沒有比較快<a class="anchor" href="#種植物打王有沒有比較快" aria-label="連結到這一段">#</a></h3>
+<p>照官方文字算，植物<a class="kw" data-kw="Poison" href="keywords-1.0.html#kw-Poison">中毒</a>後會讓王多吃約四成傷害。PoB 沒有算，所以攻略的表<strong>沒有</strong>包含它。</p>
+<p><strong>怎麼測：</strong> 同一隻王，一次在王旁邊種藤蔓箭矢的植物，一次不種。</p>
+<ul><li><strong>快三成左右：</strong> 打王先種植物，再射箭。</li><li><strong>一樣快：</strong> 省下種植物的時間，直接射。</li></ul>
+<h2 id="燃油點燃">燃油點燃<a class="anchor" href="#燃油點燃" aria-label="連結到這一段">#</a></h2>
+<p>攻略：<a href="../06-builds/oil-grenade-ignite-gemling-1.0.html">燃油點燃 古靈軍團</a></p>
+<h3 id="十字弓能不能兩個武器組共用">十字弓能不能兩個武器組共用<a class="anchor" href="#十字弓能不能兩個武器組共用" aria-label="連結到這一段">#</a></h3>
+<p><strong>怎麼測：</strong> 打開裝備畫面，看十字弓的格子附近有沒有鎖定圖示。點下去，再看燃油擲彈的冷卻。</p>
+<ul><li><strong>冷卻變成 1.58 秒：</strong> 成功，24 點武器組 II 天賦都有作用。</li><li><strong>沒有變：</strong> 確認燃油擲彈只勾了武器組 II。</li></ul>
+<h3 id="一次點燃燒幾秒">一次點燃燒幾秒<a class="anchor" href="#一次點燃燒幾秒" aria-label="連結到這一段">#</a></h3>
+<p><strong>怎麼測：</strong> 站在 4 公尺內射一發烈焰射擊，從王著火數到火熄。</p>
+<ul><li><strong>約 13 秒：</strong> 碎片都有打中。</li><li><strong>約 5 秒：</strong> 只中一半。站近一點，等王停下來再射。</li></ul>
+<h2 id="每個流派都會遇到">每個流派都會遇到<a class="anchor" href="#每個流派都會遇到" aria-label="連結到這一段">#</a></h2>
+<ul><li><strong>磨刀石一顆加多少品質：</strong> 先用 1 顆，看品質多了幾 %，再算要買幾顆。</li><li><strong>減少充能的藥劑，喝一次扣多少：</strong> 喝一次，看充能少了幾點。結果會影響<a href="recovery-1.0.html">回血的算法</a>。</li><li><strong>陷阱的<a class="kw" data-kw="Impale" href="keywords-1.0.html#kw-Impale">穿刺</a>超過 20 層會怎樣：</strong> 我們假設多的直接消失。如果同一輪少丟一個陷阱，打王一樣快，就少丟一個。攻略：<a href="../06-builds/infiltrator-trap-1.0.html">陷阱 潛伏者</a>。</li></ul>
+<nav class="pager" aria-label="上一篇與下一篇"><a class="prev" href="recovery-1.0.html"><small>← 上一篇</small>回血和回魔</a><a class="next" href="keywords-1.0.html"><small>下一篇 →</small>機制字典（官方提示字）</a></nav>
+</main>
+<aside class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ol><li class="l2"><a href="#滅世螺旋弓">滅世螺旋弓</a></li><li class="l3"><a href="#致命抽取吃哪一瓶藥劑">致命抽取吃哪一瓶藥劑</a></li><li class="l3"><a href="#自己符鍛符文會不會留著">自己符鍛，符文會不會留著</a></li><li class="l2"><a href="#召喚軍團獄火師和薩滿">召喚軍團（獄火師和薩滿）</a></li><li class="l3"><a href="#守衛的三顆擲彈中幾顆">守衛的三顆擲彈中幾顆</a></li><li class="l3"><a href="#骷髏牧師救不救得回守衛">骷髏牧師救不救得回守衛</a></li><li class="l3"><a href="#烈焰之牆幫不幫得到守衛">烈焰之牆幫不幫得到守衛</a></li><li class="l2"><a href="#飛刃風暴">飛刃風暴</a></li><li class="l3"><a href="#噬咬轉換幾層毒">噬咬轉換幾層毒</a></li><li class="l2"><a href="#毒氣箭漩渦">毒氣箭漩渦</a></li><li class="l3"><a href="#一次放出幾個漩渦">一次放出幾個漩渦</a></li><li class="l3"><a href="#漩渦放在王腳下划不划算">漩渦放在王腳下划不划算</a></li><li class="l2"><a href="#毒爆箭">毒爆箭</a></li><li class="l3"><a href="#只靠無盡怒火盛怒會不會滿">只靠無盡怒火，盛怒會不會滿</a></li><li class="l3"><a href="#種植物打王有沒有比較快">種植物打王有沒有比較快</a></li><li class="l2"><a href="#燃油點燃">燃油點燃</a></li><li class="l3"><a href="#十字弓能不能兩個武器組共用">十字弓能不能兩個武器組共用</a></li><li class="l3"><a href="#一次點燃燒幾秒">一次點燃燒幾秒</a></li><li class="l2"><a href="#每個流派都會遇到">每個流派都會遇到</a></li></ol></aside>
+</div>
+<footer class="foot">個人整理的非官方攻略。遊戲名稱、圖示與資料屬於 Grinding Gear Games；數值依 PoE2DB 與 PoB2 查證。</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

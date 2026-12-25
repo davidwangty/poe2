@@ -3,6 +3,7 @@ import path from 'node:path';
 import { DATA, KB, http, writeJson, writeText, readJson, loadConfig, slugLeague, mdTable, today } from './core.mjs';
 import { toZh } from './dict.mjs';
 import { fmt as fmtPrice, uniqueNames } from './live-prices.mjs';
+import { ASC, GUIDES } from './gen-classes.mjs';
 
 const NINJA = 'https://poe.ninja/poe2/api';
 // type on poe.ninja -> Chinese group name on the price page
@@ -149,11 +150,39 @@ export async function syncMeta(league = loadConfig().league) {
   const d = await http(`${NINJA}/data/build-index-state`);
   const lg = d.leagueBuilds?.find((l) => l.leagueName === league) ?? d.leagueBuilds?.[0];
   writeJson(path.join(DATA, 'meta', `${slugLeague(lg.leagueName)}-builds.json`), lg);
-  const zhClass = { Warrior: '戰士', Ranger: '遊俠', Huntress: '女獵人', Sorceress: '女術者', Mercenary: '傭兵', Monk: '僧侶', Druid: '德魯伊', Witch: '女巫', Shadow: '暗影刺客', Duelist: '決鬥者', Marauder: '野蠻人', Templar: '聖騎士' };
-  const rows = (lg.statistics ?? []).map((s) => [s.class, toZh(s.class) ?? zhClass[s.class] ?? '', s.percentage != null ? s.percentage.toFixed(2) + '%' : '', s.trend ?? '']);
-  let md = `# 流派熱門度 Build Meta — ${lg.leagueName}\n\n> 自動產生 by \`npm run cli -- meta\` · 資料來源 poe.ninja builds · 角色樣本 ${lg.total} · ${new Date().toISOString()}\n\n`;
-  md += mdTable(['Class / Ascendancy', '繁中', '佔比', '趨勢'], rows) + '\n\n';
-  md += `完整流派、技能與裝備統計: https://poe.ninja/poe2/builds/${lg.leagueUrl}\n`;
+  const classes = readJson(path.join(DATA, 'tree', 'classes.json')); const list = [...(lg.statistics ?? [])].sort((x, y) => y.percentage - x.percentage); const date = today();
+  const rows = list.map((s, i) => {
+    const cls = classes.find((c) => c.ascendancies.some((x) => x.name === s.class)), zh = ASC[s.class] ?? toZh(s.class) ?? s.class; const label = `${zh} (${s.class})`;
+    const page = cls ? `[${label}](../02-classes/${cls.name.toLowerCase()}.md#${`${zh}-${s.class}`.toLowerCase().replace(/ /g, '-')})` : label;
+    return [i + 1, page, s.percentage.toFixed(1) + '%', s.trend > 0 ? '變多 ↑' : s.trend < 0 ? '變少 ↓' : '一樣', (GUIDES[s.class] ?? []).map(([f, n]) => `[${n}](${f})`).join('、') || '—'];
+  });
+  const low = list.at(-1)?.percentage.toFixed(1); const top3 = list.slice(0, 3); const sum3 = Math.round(top3.reduce((s, x) => s + x.percentage, 0));
+  const md = `<!-- 由 node tools/cli.mjs meta 產生，請改 tools/lib/economy.mjs -->
+<!-- meta: updated=${date}; version=1.0.1; time=1 分鐘; for=還沒決定昇華，或想知道大家在玩什麼的人 -->
+
+# 職業人氣：大家在玩什麼
+
+poe.ninja 收集了 ${lg.total.toLocaleString('en-US')} 個 ${lg.leagueName} 聯盟的角色。這是人最多的 ${list.length} 個昇華。
+
+> [!KEY] 三個重點
+> 1. **前三名佔了 ${sum3}%：** ${top3.map((s) => ASC[s.class] ?? s.class).join('、')}。
+> 2. **人多不等於最強。** 人多代表容易上手、攻略多，或剛好有便宜的強裝。
+> 3. **沒上榜的昇華，每個都不到 ${low}%。** 不是不能玩，只是比較少人可以參考。
+
+${mdTable(['名次', '昇華', '佔比', '最近', '我們的攻略'], rows)}
+
+點昇華的名字，可以看它每個大點的效果。所有昇華在[職業與昇華](../02-classes/README.md)。
+
+## 怎麼看別人的配置
+
+1. 打開 [poe.ninja 的角色排行](https://poe.ninja/poe2/builds/${lg.leagueUrl})。
+2. 篩選你的昇華和主要技能。
+3. 看每顆輔助、每件傳奇後面的百分比，那是多少人在用。**超過一半的人都用，通常就是必要的。**
+4. 點一個等級和你接近的角色，看他的裝備和天賦。
+
+> [!WARNING] 不要直接照抄第一名
+> 排行最前面的角色，裝備很貴。同樣的天賦配上普通裝備，血常常不夠。先照攻略的升級順序，再慢慢往他們的配置靠。
+`;
   writeText(path.join(KB, '06-builds', `meta-${slugLeague(lg.leagueName)}.md`), md);
   return lg;
 }
