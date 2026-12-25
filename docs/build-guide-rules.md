@@ -33,6 +33,8 @@ New guide: also register it in `tools/lib/site.mjs` `NAV`, `tests/validate-guide
 - `withQuestRewards`, class `overridePairs` and attribute picks change the result: use the helpers in `tools/pob-headless/`.
 - `whatif` item swaps are wrong; use the `gear` op.
 - **Default enemy: a pinnacle boss** (the user's choice). `*MaximumHitTaken` leaves out critical hits: without protection divide by 1.3 (boss pages: 5% chance, +30%). `TotalEHP` is an average, so show both.
+- **A published code must be the state of the guide.** Our scripts set supports and attribute picks after the load, so save the state through `ops.xml`. Then check three things: supports against the skill table, attribute requirements, and the numbers against the guide (`mk-codes3.mjs` and `cmp-gems.mjs` in `data/.cache/calc-2026-12/`).
+- **Quest rewards with a choice** are `VariantOverride` entries. If effective life looks low, check that they are in the file.
 - **One weapon in both weapon sets is imported into set I only.** PoB then also un-ticks set II on that weapon's skills. Fill `Weapon 1 Swap` and set `set1`/`set2` per skill before you calculate; do not read the imported ticks as the player's settings.
 
 ## Page syntax (`tools/lib/markdown.mjs`)
