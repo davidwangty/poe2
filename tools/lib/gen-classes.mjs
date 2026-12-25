@@ -51,6 +51,10 @@ export function genClasses() {
     });
   }
 
+  // big nodes of the normal tree that only this ascendancy can take (the Oracle's The Unseen Path)
+  const tree = j('graph.json');
+  const opens = (name) => { const g = graph[variants[name]?.base ?? name].nodes; const l = Object.keys(tree).filter((id) => tree[id].k === 1 && tree[id].l?.length && tree[id].l.every((x) => g[x])); if (!l.length) return ''; const by = Z[tree[l[0]].l[0]]; return `<!-- details: 「${by.zh}」開放的 ${l.length} 個核心天賦 -->\n\n這些點在普通天賦樹上，但只有${ASC[name]}點了${by.zh}以後才能點。其他昇華看得到，點不到。\n\n<!-- filter -->\n| 核心天賦 | 效果 |\n| --- | --- |\n${l.map((id) => Z[id]).sort((a, b) => a.zh.localeCompare(b.zh, 'zh-Hant')).map((n) => `| **${n.zh} (${n.en})** | ${text(n.s)} |`).join('\n')}\n\n<!-- /details -->\n\n`; };
+
   const pop = (a) => { const s = share(a); return s ? `poe.ninja ${s.p.toFixed(1)}%，第 ${s.i} 名` : ''; };
   const guide = (a, base) => (GUIDES[a] ?? []).map(([f, t]) => `[${t}](${base}${f})`).join('、');
   const out = [];
@@ -59,7 +63,7 @@ export function genClasses() {
     let md = `<!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->\n<!-- meta: updated=${date}; version=1.0.1; time=查詢用; for=想選昇華，或想看${zh}每個昇華節點原文的人 -->\n\n# ${zh} (${c.name})\n\n起始屬性是力量 ${c.str}、敏捷 ${c.dex}、智慧 ${c.int}。${SHARED[c.name] ? `天賦樹的起點和${CLASS[SHARED[c.name]]} (${SHARED[c.name]}) 相同。` : ''}\n\n`;
     md += `| 昇華 | 人氣 | 我們的攻略 |\n| --- | --- | --- |\n${c.ascendancies.map((a) => `| [${ASC[a.name]}](#${`${ASC[a.name]}-${a.name}`.toLowerCase().replace(/ /g, '-')}) | ${pop(a.name) || (a.name === 'Abyssal Lich' ? '和巫妖一起算' : '不在前 10 名')} | ${guide(a.name, '../06-builds/') || '—'} |`).join('\n')}\n\n`;
     md += `> [!TIP] 怎麼看下面的表\n> - 昇華點最多 8 點。「總共」是從起點走到這個大點要花的點數，包含路上的小點。\n> - 「要先點」是路上的小點和前一個大點。\n> - 點名稱可以看官方原文。\n\n`;
-    for (const a of c.ascendancies) md += `## ${ASC[a.name]} (${a.name})\n\n${EXTRA[a.name] ? EXTRA[a.name] + '\n\n' : ''}| 大點 | 要先點 | 效果 |\n| --- | --- | --- |\n${rows(a.name).join('\n')}\n\n`;
+    for (const a of c.ascendancies) md += `## ${ASC[a.name]} (${a.name})\n\n${EXTRA[a.name] ? EXTRA[a.name] + '\n\n' : ''}| 大點 | 要先點 | 效果 |\n| --- | --- | --- |\n${rows(a.name).join('\n')}\n\n${opens(a.name)}`;
     if (start.length) md += `## ${zh}起點附近的大點\n\n天賦樹起點那一圈，每個職業的內容不同。這些是${zh}的版本。\n\n| 大點 | 效果 |\n| --- | --- |\n${start.map((n) => `| **${n.zh} (${n.name})** | ${text(n.zhStats)} |`).join('\n')}\n\n`;
     md += `## 資料來源\n\n節點和文字：[官方天賦樹匯出](https://github.com/grindinggear/poe2-skilltree-export)，中文取自 [PoE2DB](https://poe2db.tw/tw/${c.name})。人氣：[poe.ninja](https://poe.ninja/poe2/builds/${meta.leagueUrl ?? ''})。\n`;
     writeText(path.join(KB, '02-classes', `${c.name.toLowerCase()}.md`), md); out.push(c.name);

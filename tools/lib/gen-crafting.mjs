@@ -67,7 +67,13 @@ ${source}
   const ancient = emotionRows(true, radiusJewels);
   const alloys = readJson(path.join(DATA, 'dict/alloys.json'), []);
   const alloyRows = alloys.flatMap((a) => a.mods.map((m) => [m.slot, m.lines.map(cell).join('；'), name(a), price(a).text])).sort((a, b) => a[0].localeCompare(b[0], 'zh-Hant'));
-  const essenceRows = d.essences.map((e) => [name(e), ...FAMILY.map(([, slots]) => { const l = [...new Set(e.mods.filter((m) => slots.includes(m.slot)).map(lines).filter(Boolean))]; return l.length ? l.slice(0, 3).join('<br>') + (l.length > 3 ? '<br>…' : '') : '—'; }), price(e).text]);
+  // essences PoB does not know yet (1.0.1), and the ones it lists without a modifier: take the text of the item card ("部位: 詞綴")
+  const cards = readJson(path.join(DATA, 'dict/currency.json'), []).filter((c) => /\bEssence\b/.test(c.en));
+  const fromCard = (c) => { const [slot, text] = c.lines.slice(1).join('').split(/:\s*(.*)/s); const t = cell(text || slot); return { zh: c.zh, en: c.en, cells: [/武器|長杖|法杖|裝備/, /裝備|胸甲|頭部|手套|長靴|盾/, /裝備|戒指|項鍊|腰帶/].map((re) => (re.test(slot) ? t : '—')) }; };
+  const known = new Set(d.essences.filter((e) => e.mods.length).map((e) => e.en));
+  const extra = new Map(cards.filter((c) => !known.has(c.en) && c.lines.length > 1).map((c) => [c.en, fromCard(c)]));
+  const essences = [...d.essences, ...[...extra.values()].filter((x) => !d.essences.some((e) => e.en === x.en)).map((x) => ({ ...x, mods: [] }))];
+  const essenceRows = essences.map((e) => (extra.has(e.en) ? [name(e), ...extra.get(e.en).cells, price(e).text] : [name(e), ...FAMILY.map(([, slots]) => { const l = [...new Set(e.mods.filter((m) => slots.includes(m.slot)).map(lines).filter(Boolean))]; return l.length ? l.slice(0, 3).join('<br>') + (l.length > 3 ? '<br>…' : '') : '—'; }), price(e).text]));
 
   writeText(path.join(KB, '04-mechanics/emotions-and-essences-1.0.md'), `<!-- meta: updated=${prices.date}; version=1.0.1; time=查表用; for=想自己做珠寶或裝備的人 -->
 <!-- 自動產生：node tools/cli.mjs gen-crafting -->
@@ -112,5 +118,5 @@ ${source}
 `);
 
   const r = refreshPrices(root);
-  return { augments: d.augments.length, emotions: d.emotions.length, essences: d.essences.length, prices: r.tokens, unknown: r.unknown };
+  return { augments: d.augments.length, emotions: d.emotions.length, essences: essences.length, prices: r.tokens, unknown: r.unknown };
 }

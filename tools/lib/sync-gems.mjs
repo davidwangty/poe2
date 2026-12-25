@@ -3,6 +3,7 @@
 // About 1,270 cards: the first run takes some 20 minutes, later runs read the disk cache for a few days.
 import path from 'node:path';
 import { DATA, http, readJson, writeJson } from './core.mjs';
+import { GEM_FIXES, applyFixes } from './zh-fixes.mjs';
 
 const LISTS = { Skill_Gems: 'skill', Spirit_Gems: 'spirit', Support_Gems: 'support', Lineage_Supports: 'lineage' };
 const ATTR = { gem_red: 'str', gem_green: 'dex', gem_blue: 'int' };
@@ -32,6 +33,7 @@ export function parseGemCard(html) {
   return card;
 }
 
+export const gemLines = (c) => { if (!c.parts.length) c.parts.push({ name: '', stats: [] }); return c.parts.map((p) => p.stats); };
 const plain = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 export async function syncGems({ log = console.log } = {}) {
   const todo = new Map();
@@ -58,6 +60,7 @@ export async function syncGems({ log = console.log } = {}) {
       const { slug, kind, attr } = g; out.push({ slug, kind, attr, ...card, en: card.en || card.zh });
     } catch (e) { bad.push(`${g.slug} (${e.message})`); }
   }
+  for (const s of applyFixes(out, GEM_FIXES, gemLines)) log('  zh-fixes.mjs: not needed any more: ' + s);
   out.sort((a, b) => a.kind.localeCompare(b.kind) || a.en.localeCompare(b.en));
   writeJson(path.join(DATA, 'dict/gems.json'), out);
   return { gems: out.length, bad };

@@ -71,7 +71,7 @@
 | 零星碎片 (Scattered Fragments) | 輔助，5 階 | 碎片飛得更散，投射物速度多 30% | 急凍陷阱 |
 | 濃郁血石護身符 (Enriched Bloodstone Amulet) | 項鍊基底，65 級 | 最大生命 +5–7% | 想要生命的人 |
 | 濃郁赤紅護身符 (Enriched Crimson Amulet) | 項鍊基底，65 級 | 每秒回復 1.5–3% 生命 | 想要回血的人 |
-| 桑古爾精髓 (Essence of the Sanguar) | 精髓 | 稀有長杖或法杖加一條「增幅法術附帶腐化之血」 | 法術 |
+| 桑古爾精髓 (Essence of the Sanguar) | 精髓 | 稀有長杖或法杖加一條「賦能法術附帶腐化之血」 | 法術 |
 | 血縛精髓 (Bloodbound Essence) | 精髓 | 稀有軍用武器加一條「暴擊時附帶腐化之血」 | 攻擊 |
 | 塑金者 (Goldshaper) | 傳奇單手錘 | 物理和火焰傷害，不受點燃影響 | 暈眩錘 |
 | 破門者 (Gatecrasher) | 傳奇十字弓 | 多裝 1 發弩箭，有 25% 格擋率 | 十字弓 |

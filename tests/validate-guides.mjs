@@ -185,6 +185,9 @@ for (const b of BUILDS) {
       if (gn && gn.k === 0 && /Mastery$/i.test(gn.n || '')) {
         errs.push(`Allocated path routes through unallocatable Mastery center emblem: ${n.id} (${gn.n})!`);
       }
+      if (gn?.l && !gn.l.every((x) => tree.allocNodes.some((m) => String(m.id) === x))) {
+        errs.push(`Allocated node ${n.id} (${gn.n}) stays closed until ${gn.l.join(' and ')} is taken (Oracle's The Unseen Path or another notable)!`);
+      }
     }
     // Check Act 1 offense-first & enabler synergy
     for (const n of tree.allocNodes.filter((x) => x.ord > 0)) {

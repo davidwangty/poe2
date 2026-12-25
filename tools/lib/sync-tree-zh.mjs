@@ -97,7 +97,7 @@ export async function syncTreeZh(tree) {
   for (const [id, n] of Object.entries(tree.nodes)) {
     if (!n.name || !(n.stats?.length || n.isNotable || n.isKeystone)) continue;
     const kind = n.isKeystone ? 'keystone' : n.isNotable ? 'notable' : 'small';
-    out[id] = { en: n.name, ...zhOf('nodes', id, n), kind, ...(n.variantEffects ? { v: choices(id, n) } : {}), ...(n.ascendancyId ? { asc: asc[n.ascendancyId] } : {}), ...(n.recipe?.length ? { recipe: n.recipe.map((r) => r.replace(/([a-z])([A-Z])/g, '$1 $2')) } : {}) };
+    out[id] = { en: n.name, ...zhOf('nodes', id, n), kind, ...(n.variantEffects ? { v: choices(id, n) } : {}), ...(n.ascendancyId ? { asc: asc[n.ascendancyId] } : {}), ...(n.unlockConstraint ? { lock: n.unlockConstraint.nodes.map(String) } : {}), ...(n.recipe?.length ? { recipe: n.recipe.map((r) => r.replace(/([a-z])([A-Z])/g, '$1 $2')) } : {}) };
   }
   writeJson(path.join(DATA, 'tree', 'nodes-zh.json'), out, false);
 

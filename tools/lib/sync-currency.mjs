@@ -2,10 +2,11 @@
 // in Chinese and English (PoE2DB lists) -> data/dict/currency.json. Used for the cards that open on item names.
 import path from 'node:path';
 import { DATA, http, readJson, writeJson } from './core.mjs';
+import { CURRENCY_FIXES, applyFixes } from './zh-fixes.mjs';
 
 // page -> kind shown on the card; the first page that has an item decides
 const PAGES = { Stackable_Currency: '通貨', Omen: '預兆', Augment: '鑲嵌物', Tablet: '碑牌', Pinnacle_Keys: '頭目鑰匙', Map_Fragments: '地圖碎片', Trial_Coins: '試煉門票', Vault_Keys: '寶庫鑰匙', Currency: '通貨', Catalysts: '催化劑' };
-const text = (h) => h.replace(/<br\s*\/?>\s*/g, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;?/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"').replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').trim();
+const text = (h) => h.replace(/<br\s*\/?>\s*/g, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;?/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"').replace(/\[[^\]|]*\|([^\]]+)\]/g, '$1').replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').trim();
 
 /** One box of text: a line break inside a sentence is only layout; "紅寶石 前綴: …" and the text after a full stop start a new line. */
 const sentences = (t) => t.split('\n').filter(Boolean).reduce((a, l) => { const p = a[a.length - 1]; if (p && !/[:：]/.test(p + l) && !/[。.]$/.test(p)) a[a.length - 1] = p + (/[a-z,]$/i.test(p) ? ' ' : '') + l; else a.push(l); return a; }, []);
@@ -32,7 +33,7 @@ export async function syncCurrency({ log = () => {} } = {}) {
     }
     log(`  ${page}: ${n}`);
   }
-  const list = [...out.values()].sort((a, b) => a.en.localeCompare(b.en)); writeJson(path.join(DATA, 'dict/currency.json'), list);
+  const list = [...out.values()].sort((a, b) => a.en.localeCompare(b.en)); for (const s of applyFixes(list, CURRENCY_FIXES, (c) => [c.lines])) log('  zh-fixes.mjs: not needed any more: ' + s); writeJson(path.join(DATA, 'dict/currency.json'), list);
   return { items: list.length };
 }
 

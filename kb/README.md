@@ -38,7 +38,7 @@
 - [毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)：想從 Lv 1 玩中毒弓，或剛帶遊俠進輿圖的人
 - [飛刃風暴 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)：想玩雙匕首貼身打的人，或手上有遊俠想換玩法的人
 - [召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)：想從 Lv 1 玩召喚，或剛帶女巫進輿圖的人
-- [召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)
+- [召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)：想用德魯伊玩召喚，或想要守衛最多、不必保留生命的人
 - [PoB2 代碼](06-builds/pob-codes-1.0.md)
 - [職業人氣](06-builds/meta-conquerors-of-wraeclast.md)
 
@@ -80,7 +80,7 @@
 - [研究紀錄：召喚軍團 獄火師](06-builds/research/infernalist-sources.md)
 - [研究紀錄：陷阱 潛伏者](06-builds/research/infiltrator-sources.md)
 - [研究紀錄：毒爆箭 追獵者](06-builds/research/pathfinder-sources.md)
-- [德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) — 國內外來源研究紀錄](06-builds/research/shaman-sources.md)
+- [研究紀錄：召喚軍團 狂徒薩滿](06-builds/research/shaman-sources.md)
 - [輿圖天賦研究紀錄](05-endgame/research/atlas-1.0-sources.md)：想查證輿圖頁內容、或下次改版要重做的人
 
 ## 中英對照表
@@ -95,4 +95,4 @@
 
 ## 原始資料
 
-- [PoE2DB 參考頁](90-reference/poe2db/)：532 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+- [PoE2DB 參考頁](90-reference/poe2db/)：534 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據

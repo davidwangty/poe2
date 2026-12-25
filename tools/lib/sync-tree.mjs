@@ -15,7 +15,9 @@ export async function syncTree() {
     return { name: c.name, str: c.base_str, dex: c.base_dex, int: c.base_int, ascendancies: asc };
   });
   const nodes = Object.entries(tree.nodes).map(([k, n]) => ({ key: k, ...n }));
-  const slim = (n) => ({ id: n.key, name: n.name, stats: (n.stats ?? []).map(clean), ...(n.ascendancyId ? { ascendancy: ascName[n.ascendancyId] ?? n.ascendancyId } : {}) });
+  // 191+ nodes stay closed until other nodes are taken (all of them): 197 belong to the Oracle (The Unseen Path), the rest sit behind notables. PoB loads them without a check.
+  const needs = (n) => (n.unlockConstraint?.nodes ?? []).map((id) => { const t = tree.nodes[id]; return t ? t.name + (t.ascendancyId ? ` (${ascName[t.ascendancyId] ?? t.ascendancyId})` : '') : String(id); });
+  const slim = (n) => ({ id: n.key, name: n.name, stats: (n.stats ?? []).map(clean), ...(n.unlockConstraint ? { needs: needs(n) } : {}), ...(n.ascendancyId ? { ascendancy: ascName[n.ascendancyId] ?? n.ascendancyId } : {}) });
   const keystones = nodes.filter((n) => n.isKeystone).map(slim);
   const notables = nodes.filter((n) => n.isNotable && !n.ascendancyId).map(slim);
   const ascNodes = nodes.filter((n) => n.ascendancyId && (n.isNotable || n.isKeystone)).map(slim);
@@ -38,7 +40,7 @@ export async function syncTree() {
   for (const n of mainNodes) {
     const kind = n.isKeystone ? 2 : n.isNotable ? 1 : n.isJewelSocket ? 4 : (/^(MARAUDER|RANGER|DUELIST|WITCH|TEMPLAR|SHADOW|MONK|SIX)$/i.test(n.name || '') ? 3 : 0);
     const nb = [...new Set([...(n.out ?? []), ...(n.in ?? [])])].filter((id) => mainSet.has(id));
-    graph[n.key] = { x: Math.round(n.x), y: Math.round(n.y), k: kind, n: n.name || '', e: nb };
+    graph[n.key] = { x: Math.round(n.x), y: Math.round(n.y), k: kind, n: n.name || '', e: nb, ...(n.unlockConstraint ? { l: n.unlockConstraint.nodes.map(String) } : {}) };
   }
   // Curved arc centers for edges that follow circular orbits on the passive tree
   const straightSet = new Set();

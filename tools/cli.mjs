@@ -140,7 +140,7 @@ async function main() {
       const n = q.toLowerCase();
       const out = [];
       for (const f of ['keystones', 'ascendancy-nodes', 'notables']) for (const x of readJson(path.join(DATA, 'tree', `${f}.json`))) {
-        if (x.name?.toLowerCase().includes(n) || x.stats.join(' ').toLowerCase().includes(n)) out.push([f, x.ascendancy ?? '', x.name, x.stats.join(' / ')]);
+        if (x.name?.toLowerCase().includes(n) || x.stats.join(' ').toLowerCase().includes(n)) out.push([f, x.ascendancy ?? '', x.name, (x.needs ? `[closed until ${x.needs.join(' + ')}] ` : '') + x.stats.join(' / ')]);
       }
       console.log(mdTable(['kind', 'ascendancy', 'name', 'stats'], out.slice(0, 40)));
       break;

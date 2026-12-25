@@ -72,5 +72,9 @@ export function withQuestRewards(xml, { picks = {}, logbooks = false } = {}) {
   });
   return xml.replace(/(<Spec [^>]*?nodes=")([^"]*)(")/g, (_, a, list, c) => a + [...new Set([...list.split(',').filter(Boolean), ...want.map(String)])].join(',') + c)
     .replace(/<VariantOverride [^>]*nodeId="(\d+)"[^>]*\/>\s*/g, (m, id) => (chosen[id] ? '' : m))
-    .replace(/<Overrides>/g, `<Overrides>${overrides.join('')}`);
+    // PoB leaves <Overrides> out when no attribute node has a pick: add it, or the choice rewards are lost
+    .replace(/<Spec [^>]*[^/]>[\s\S]*?<\/Spec>/g, (spec) => {
+      const clean = spec.replace(/<Overrides\s*\/>/g, '');
+      return clean.includes('<Overrides>') ? clean.replace('<Overrides>', `<Overrides>${overrides.join('')}`) : clean.replace(/<\/Spec>$/, `<Overrides>${overrides.join('')}</Overrides></Spec>`);
+    });
 }

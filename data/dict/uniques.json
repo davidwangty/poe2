@@ -314,6 +314,28 @@
     ]
   },
   {
+    "slug": "Anoint_in_Blood",
+    "zh": "鮮血祝聖",
+    "en": "Anoint in Blood",
+    "baseZh": "輻照碑牌",
+    "baseEn": "Irradiated Tablet",
+    "kind": "碑牌",
+    "req": "",
+    "implicit": [
+      "在地圖內加入照耀區域 剩餘10次使用"
+    ],
+    "mods": [
+      "Cannot be applied to Hunting Grounds",
+      "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+      "map monster additional packs for boss-chimerawetlands [15]"
+    ],
+    "modsEn": [
+      "Cannot be applied to Hunting Grounds",
+      "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+      "map monster additional packs for boss-chimerawetlands [15]"
+    ]
+  },
+  {
     "slug": "Apeps_Supremacy",
     "zh": "艾普霸權",
     "en": "Apep's Supremacy",
@@ -4339,7 +4361,7 @@
       "增加(10—15)%找到的物品稀有度",
       "+(10—15)點敏捷",
       "+(15—25)%閃電抗性",
-      "擊中時隨機獲得40%的移動速度加成，直到再次擊中"
+      "被擊中時隨機獲得0%至40%移動速度，直到再次被擊中"
     ],
     "modsEn": [
       "(100—140)% increased Evasion Rating",
@@ -7162,7 +7184,7 @@
     "mods": [
       "將100%的元素傷害轉換為混沌傷害",
       "+(17—23)%混沌抗性",
-      "你存在範圍內的敵人混沌[Resistance|抗性]為0"
+      "你存在範圍內的敵人混沌抗性為0"
     ],
     "modsEn": [
       "100% of Elemental Damage Converted to Chaos Damage",

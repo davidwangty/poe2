@@ -1,239 +1,155 @@
-// Companion Data: 德魯伊・狂徒薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army)
+// Side panel data for the Shaman minion guide, Lv 1 → 90, patch 1.0.1.
+// act 1–5 = campaign, act 6 = Act 6 and maps. Numbers: kb/06-builds/research/shaman-sources.md
 window.COMPANION_SHAMAN = {
   buildId: 'shaman',
-  accent: '#2dd4bf',
+  title: '速查',
+  stages: [
+    { label: '第 1 章', short: '第 1 章', act: 1, pts: 13 },
+    { label: '第 2 章', short: '第 2 章', act: 2, pts: 33 },
+    { label: '第 3 章', short: '第 3 章', act: 3, pts: 55 },
+    { label: '第 4 章', short: '第 4 章', act: 4, pts: 63 },
+    { label: '第 5 章', short: '第 5 章', act: 5, pts: 74 },
+    { label: '第 6 章、輿圖', short: '第 6 章、輿圖', act: 6, pts: 114 },
+  ],
   actSkills: {
     1: {
-      spirit: 'Act 1 精魂配置：權杖 100 ＋ 迷霧之王 30 ＝ <strong>130 精魂</strong> → 開 <code>憤怒狂靈 (30 · 全程保留!)</code>，剩餘全招 <code>骷髏縱火者</code>（僅限 <strong>T1 輔助</strong>）',
+      spirit: '精魂 100，打完迷霧之王變 130。Lv 1–5：狙擊手 1 隻。Lv 6–9：狙擊手 2 隻。Lv 10 起：<strong>蟲群 30 ＋ 狂靈 30</strong> ＋ 狙擊手 1 隻。',
       items: [
-        { name: '骷髏縱火者 (Skeletal Arsonist) / 狙擊手', type: 'minion', tag: '神秘學 · Lv 6（Lv 1 先用狙擊手）', sups: ['多重射擊 I [T1]', '疾速攻擊 I [T1]', '元素武裝 I [T1]'], note: '切「神秘學」頁籤刻；Lv 6 轉縱火者，剩餘精魂全招。' },
-        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · Lv 10 · 30 精魂 · 全程保留', sups: ['疾速攻擊 I [T1]', '元素武裝 I [T1]'], note: '拿迷霧之王 30 精魂立刻開，一路用到終局絕不拿掉。' },
-        { name: '火山 (Volcano)', type: 'skill', tag: '德魯伊原生 · 觸發狂靈＋鼓舞領導', sups: ['效率 I [T1]'], note: '壓 Lv 1–5 親手連點（勿變身）秒招 10 隻狂靈＋觸發鼓舞領導 (+30% 召傷)。' },
-        { name: '寒霜爆 (Frost Bomb)', type: 'skill', tag: '元素 · Lv 1 · 全元素曝曬', sups: ['增幅光環 I [T1]'], note: '上 20–50% 全元素曝曬（隨等級升級）。' },
-        { name: '屍術矢 (Unearth)', type: 'minion', tag: '神秘學 · 暫時骨蠍海', sups: ['疾速攻擊 I [T1]'], note: '怪倒地放屍術矢叫暫時骨蠍往前壓制。' },
-        { name: '骷髏戰士 (權杖內建)', type: 'minion', tag: '0 精魂免費 2 隻前排肉盾', sups: ['肉盾 I [T1]', '臨終恐息 [T1]'], note: '雜響權杖免費附帶，坦怪兼當祭品。' },
+        { name: '火山 (Volcano)', type: 'skill', tag: '原始分頁 · Lv 1', sups: ['過剩 I [T1]'], note: '一直放。Lv 10 後靠它叫出狂靈。寶石停在 5 級，省魔力。' },
+        { name: '骷髏狙擊手 (Skeletal Sniper)', type: 'skill', tag: '秘巫分頁 · Lv 1', sups: ['疾速攻擊 I [T1]'], note: '寶石 1 級要 90 精魂，3 級 50，5 級 37。' },
+        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '秘巫分頁 · Lv 10 · 30 精魂', sups: ['火焰同調 [T1]', '元素武裝 I [T1]'], note: '火山打中敵人才會出現，一次最多 2 隻，活 5 秒。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '秘巫分頁 · Lv 10 · 30 精魂', sups: ['野性殘暴 I [T1]'], note: '自動攻擊你周圍 4 公尺內的敵人。' },
+        { name: '骷髏戰士 (Skeletal Warrior)', type: 'skill', tag: '雜響權杖給的 2 隻，不吃精魂', sups: [], note: '擋在前面，之後當劇痛獻祭的祭品。' },
       ],
     },
     2: {
-      spirit: 'Act 2 質變！解「泰坦之谷・遠古誓言」拿 +1 護符欄 ＋ 第 1 昇華 <strong>Sacred Flow</strong>（拔光護符 <strong>+120~160 精魂</strong>）→ 開 <code>憤怒狂靈 (30)</code> ＋ <code>恢復期 (30)</code>',
+      spirit: '精魂 130。Lv 22 點神聖流向後，<strong>每個空的護符欄位 +40</strong>：拿掉護符 170，加 2 欄腰帶和遠古誓言 250。多的精魂全部放狙擊手。',
       items: [
-        { name: '骷髏縱火者 (Skeletal Arsonist)', type: 'minion', tag: '海量精魂狂招 5–7 隻', sups: ['多重射擊 I [T1]', '元素武裝 II [T2]', '疾速攻擊 I [T1]', '集中範圍 [T1]'], note: '清空腰帶護符吃滿 Sacred Flow，T2 直接換上元素武裝 II。' },
-        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 30 精魂 · 全程不拿掉', sups: ['煉獄軍團 I [T2]', '元素武裝 II [T2]', '疾速攻擊 I [T1]'], note: '配火山持續觸發。' },
-        { name: '恢復期 (Convalescence)', type: 'spirit', tag: '神秘學 · 30 精魂 · 強制 ES 充能', sups: ['不需佔用輔助孔（雙武器組皆勾）'], note: '護盾被打穿一鍵強制不斷充能。' },
-        { name: '火山 (Volcano)', type: 'skill', tag: '觸發狂靈＋鼓舞領導', sups: ['效率 I [T1]'], note: '壓等連點（勿變身）秒招狂靈並維持鼓舞領導。' },
-        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '神秘學 · Lv 14 · 打王爆發', sups: ['延長持續時間 I [T1]', '增幅光環 I [T1]'], note: '插免費骷髏戰士讓全軍大幅增傷。' },
-        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '元素 · Lv 22 · 全元素降抗', sups: ['專注詛咒 [T2]'], note: '1.0 全元素降抗詛咒。' },
-        { name: '寒霜爆 (Frost Bomb)', type: 'skill', tag: '元素 · 全元素曝曬', sups: ['強力曝曬 [T2]'], note: 'T2 解鎖後補強力曝曬。' },
-        { name: '屍術矢 (Unearth) & 骷髏戰士', type: 'minion', tag: '骨蠍海＋免費祭品', sups: ['肉盾 I [T1]', '臨終恐息 [T1]'], note: '戰士供劇痛獻祭使用，屍術矢補前排。' },
+        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['火焰同調 [T1]', '元素武裝 II [T2]'], note: 'Lv 28 點到消耗軍團，蟲群和狂靈上限各 +2。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['野性殘暴 II [T2]', '疾速攻擊 I [T1]'], note: '離敵人 4 公尺內才會打。' },
+        { name: '骷髏狙擊手 (Skeletal Sniper)', type: 'skill', tag: '用掉剩下的精魂', sups: ['野性殘暴 II [T2]', '疾速攻擊 I [T1]'], note: '寶石 7 級每隻 35 精魂，點到恐懼領主後 31。' },
+        { name: '火山 (Volcano)', type: 'skill', tag: '寶石 5 級', sups: ['過剩 I [T1]', '效率 I [T1]'], note: '遇到怪就放。' },
+        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: 'Lv 14 · 對骷髏放', sups: ['延長持續時間 I [T1]'], note: '6 公尺內的召喚物更快、傷害更高。留給稀有怪和王。' },
+        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '元素分頁 · Lv 22 · 打王時放', sups: [], note: '延遲 1.5 秒生效。' },
       ],
     },
     3: {
-      spirit: 'Act 3 精魂配置：Sacred Flow ＋ 權杖 ＋ 劇情 60 ＝ <strong>320+ 精魂</strong>！<code>憤怒狂靈 (30)</code> + <code>恢復期 (30)</code> + <code>緊急時刻 (Lv 26 · 30)</code>（解鎖 <strong>T3：豢養狂熱 I / 召集</strong>）',
+      spirit: '精魂 280（沼澤女巫 +30，三個空欄）。Lv 41 加風暴法師 1 隻，插感電和閃電同調。<strong>Lv 43 到奧札爾抓瓦爾守衛</strong>：4 隻。戴寶石之源 6 隻。',
       items: [
-        { name: '骷髏縱火者 (或 Act 3 尾轉瓦爾衛士幽魂)', type: 'minion', tag: '優先開 4 孔', sups: ['多重射擊 I [T1]', '豢養狂熱 I [T3]', '召集 [T3]', '元素武裝 II [T2]'], note: 'T3 必插豢養狂熱 I ＋ 召集（+7% 更多傷/種）。' },
-        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 30 精魂 · 全程不拿掉', sups: ['豢養狂熱 I [T3]', '煉獄軍團 I [T2]', '元素武裝 II [T2]', '疾速攻擊 I [T1]'], note: '搭配火山穩定出滿狂靈。' },
-        { name: '恢復期 (Convalescence)', type: 'spirit', tag: '神秘學 · 常駐 30 精魂', sups: ['不需佔用輔助孔'], note: '一鍵強制 ES 充能保命。' },
-        { name: '緊急時刻 (Time of Need)', type: 'spirit', tag: 'Lv 26 · 30 精魂 · 定時回血解異常', sups: ['延長持續時間 I [T1]'], note: '38 力 / 17 智；定時回血＋自動解流血／異常，彌補拔光護符的缺口。' },
-        { name: '火山 (Volcano)', type: 'skill', tag: '觸發狂靈＋鼓舞領導', sups: ['效率 I [T1]'], note: '連點壓等火山自動生狂靈。' },
-        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '神秘學 · 打王增傷', sups: ['延長持續時間 I [T1]', '增幅光環 II [T3]'], note: '打王插免費骷髏戰士。' },
-        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '元素 · 降全元素抗性', sups: ['詛咒地面 [T3]', '專注詛咒 [T2]'], note: '打王與菁英降抗。' },
-        { name: '寒霜爆 (Frost Bomb)', type: 'skill', tag: '元素 · 全元素曝曬', sups: ['強力曝曬 [T2]'], note: '等 Act 4 拿到第 2 昇華「季節循環」自動曝曬後可拔掉省按鍵。' },
-        { name: '屍術矢 & 骷髏戰士', type: 'minion', tag: '骨蠍海＋免費祭品', sups: ['肉盾 I [T1]', '臨終恐息 [T1]'], note: '湊召集種數＋提供獻祭目標。' },
+        { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '束縛幽魂抓 · 每隻 45 精魂', sups: ['召集 [T3]', '豢養狂熱 I [T3]', '多重射擊 II [T2]'], note: '抓丟擲彈的那一種。看寶石的保留精魂：50 才對，53 是拿長矛的。' },
+        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 I [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '火山一直放，牠們就一直出現。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 I [T3]', '野性殘暴 II [T2]'], note: '疾速攻擊 I 要拔掉，敏捷不夠。' },
+        { name: '骷髏狙擊手 (Skeletal Sniper)', type: 'skill', tag: 'Lv 43 以前用剩下的精魂', sups: ['豢養狂熱 I [T3]', '野性殘暴 II [T2]'], note: '抓到瓦爾守衛後收掉。' },
+        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '稀有怪和王', sups: ['延長持續時間 II [T3]', '骷髏之舞 [T2]'], note: '骷髏之舞要旁邊有第二隻骷髏才有效。' },
+        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '打王時放', sups: [], note: '寶石跟著升級。11 級只對 56 級以下的敵人有效。' },
       ],
     },
     4: {
-      spirit: 'Act 4 精魂配置：<strong>380–450+ 精魂</strong> → <code>瀆神 (60)</code> + <code>憤怒狂靈 (30)</code> + <code>恢復期 (30)</code> + <code>緊急時刻 (30)</code>，加入 <code>風暴法師 (Lv 41)</code>（Lv 52 解鎖 <code>骷髏牧師</code>）',
+      spirit: '精魂 280：蟲群 ＋ 狂靈 ＋ 風暴法師 ＋ 瓦爾守衛 4 隻。Lv 52 加骷髏牧師，守衛變 3 隻。戴寶石之源再多 2 隻。',
       items: [
-        { name: '骷髏縱火者 (或瓦爾衛士幽魂)', type: 'minion', tag: '主力輸出軍團', sups: ['多重射擊 I [T1]', '豢養狂熱 II [T4]', '召集 [T3]', '元素武裝 II [T2]'], note: '海量精魂讓召喚軍團人數遠超一般職業。' },
-        { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'minion', tag: '神秘學 · Lv 41 · 2 隻感電', sups: ['閃電同調 [T1]', '出價 I [T2]', '疾速施法 I [T1]'], note: 'Lv 41 解鎖，自動幫全隊上感電增傷。' },
-        { name: '骷髏牧師 (Skeletal Cleric)', type: 'minion', tag: '神秘學 · Lv 52 解鎖 · 1–2 隻', sups: ['肉盾 I [T1]', '臨終恐息 [T1]'], note: 'Lv 52（技能寶石 Lv 13 · 92 智）解鎖後先減 1 隻縱火者騰出 21 精魂再按 + 招。' },
-        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 30 精魂', sups: ['豢養狂熱 II [T4]', '煉獄軍團 I [T2]', '元素武裝 II [T2]', '疾速攻擊 I [T1]'], note: '配火山持續召喚。' },
-        { name: '瀆神 (Blasphemy)', type: 'spirit', tag: '神秘學 · 60 精魂 · 自動降抗光環', sups: ['元素要害', '增幅光環 II [T3]'], note: '搭配第 2 昇華季節循環自動曝曬，走路自動降抗。' },
-        { name: '恢復期 (Convalescence)', type: 'spirit', tag: '神秘學 · 30 精魂', sups: ['不需佔用輔助孔'], note: '強制 ES 充能保命。' },
-        { name: '緊急時刻 (Time of Need)', type: 'spirit', tag: '30 精魂 · 定時回血解異常', sups: ['延長持續時間 I [T1]'], note: '常駐解流血與異常。' },
-        { name: '火山 (Volcano)', type: 'skill', tag: '觸發狂靈＋鼓舞領導', sups: ['效率 I [T1]'], note: '壓等連點觸發狂靈。' },
-        { name: '劇痛獻祭 & 骷髏戰士', type: 'skill', tag: '打王增傷＋免費祭品', sups: ['延長持續時間 I [T1]', '肉盾 I [T1]'], note: '打王插戰士爆發。' },
+        { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '主要傷害', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]'], note: '離目標 3–10 公尺才會丟擲彈，1.5 秒後爆炸。' },
+        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '火山每 6 秒放 3 次，約 5 隻。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '離敵人 4 公尺內才會打。' },
+        { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '負責感電。' },
+        { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: 'Lv 52 · 1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]'], note: '補血，復活倒下的骷髏。要 92 智慧。' },
+        { name: '火山 (Volcano)', type: 'skill', tag: '寶石 5 級', sups: ['效率 I [T1]'], note: '叫狂靈。鼓舞領導也靠它。' },
+        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '稀有怪和王', sups: ['延長持續時間 II [T3]', '骷髏之舞 [T2]', '效率 II [T4]'], note: '骷髏之舞要旁邊有第二隻骷髏才有效。' },
+        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '打王時放', sups: ['效率 II [T4]'], note: '寶石跟著升級。13 級只對 66 級以下的敵人有效。' },
       ],
     },
     5: {
-      spirit: 'Act 5+ / 異界終局：<strong>450–600+ 海量精魂</strong> → 縱火者/幽魂大軍 ＋ <code>風暴法師</code> ＋ <code>牧師</code> ＋ 選配 <code>召喚惡狼 (60 · 忠誠分傷 10%)</code> ＋ 4 大常駐精魂光環',
+      spirit: '精魂 320（凋落者 +40）：蟲群 ＋ 狂靈 ＋ 風暴法師 ＋ 牧師 ＋ 瓦爾守衛 4 隻。戴寶石之源再多 2 隻。',
       items: [
-        { name: '骷髏縱火者 (或瓦爾衛士幽魂)', type: 'minion', tag: '5–6 連畢業主力', sups: ['多重射擊 II', '豢養狂熱 II [T4]', '召集 [T3]', '元素武裝 II [T2]', '火焰穿透 II（或 火焰專精 [T5]）'], note: '依 ①→⑤ 順序插滿。' },
-        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '元素 · 30 精魂', sups: ['豢養狂熱 II [T4]', '元素武裝 II [T2]', '疾速攻擊 II', '煉獄軍團 II/III'], note: '搭消耗軍團 (+2 上限) 12 隻狂靈。' },
-        { name: '骷髏風暴法師 (2 隻)', type: 'minion', tag: '神秘學 · 感電增傷', sups: ['閃電同調 [T1]', '出價 I [T2]', '疾速施法 II'], note: '自動維持高額感電。' },
-        { name: '骷髏牧師 (1–2 隻)', type: 'minion', tag: '神秘學 · 補血復活', sups: ['肉盾 II', '臨終恐息 [T1]', '元素軍隊'], note: '維持軍團血量與拉復活。' },
-        { name: '召喚惡狼 (Wolf Pack)', type: 'minion', tag: '選配 60 精魂 · 減傷副坦', sups: ['忠誠 [T2]', '肉盾 II', '元素軍隊'], note: '串忠誠幫本體分擔 10% 擊中傷。' },
-        { name: '瀆神 (Blasphemy)', type: 'spirit', tag: '神秘學 · 60–120 精魂 · 自動詛咒', sups: ['元素要害', '增強詛咒 [T5]', '增幅光環 II'], note: '精魂夠可再串時空鎖鏈變雙自動詛咒光環。' },
-        { name: '恢復期 (30) & 緊急時刻 (30)', type: 'spirit', tag: '雙防禦精魂', sups: ['延長持續時間 II'], note: '強制 ES 充能＋定時回血解異常。' },
-        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '神秘學 · 打王增傷', sups: ['召喚物專精 [T5]', '延長持續時間 II', '增幅光環 II'], note: '打王插免費骷髏戰士。' },
-        { name: '火山 & 骷髏戰士', type: 'skill', tag: '觸發狂靈＋免費祭品', sups: ['效率 I [T1]', '肉盾 II'], note: '壓等火山維持狂靈與鼓舞領導。' },
+        { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '主要傷害', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]'], note: '寶石先升這一顆。' },
+        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '火山一直放。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '一直開著。' },
+        { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '負責感電。' },
+        { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: '1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]', '召喚物專精 [T5]'], note: '補血，復活倒下的骷髏。' },
+        { name: '火山 (Volcano)', type: 'skill', tag: '寶石 5 級', sups: ['效率 I [T1]'], note: '叫狂靈。' },
+        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '稀有怪和王', sups: ['骷髏之舞 [T2]', '延長持續時間 II [T3]', '效率 II [T4]', '增幅光環 II [T3]'], note: '骷髏之舞要旁邊有第二隻骷髏才有效。' },
+        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '打王時放', sups: ['效率 II [T4]'], note: '15 級只對 74 級以下的敵人有效。' },
       ],
     },
     6: {
-      "spirit": "Endgame 完全體（PoB2 實測：≤5D <strong>28.5k</strong> / 100D <strong>56.0k</strong> / 極限 <strong>137.5k</strong> DPS · 精魂 432→616→673）— 全部確定串法：",
-      "items": [
-        {
-          "name": "骷髏縱火者 (Skeletal Arsonist)",
-          "type": "minion",
-          "tag": "主動 · 10 / 14 / 18 隻主力",
-          "sups": [
-            "多重射擊 II",
-            "疾速攻擊 II",
-            "豢養狂熱 II",
-            "元素武裝 II",
-            "達拉的渴望"
-          ],
-          "note": "100D+ 第 5 孔固定換達拉的渴望；極限配 +3 信仰棱鏡達 Lv 35 × 18 隻。"
-        },
-        {
-          "name": "骷髏戰士 (雜響權杖自帶)",
-          "type": "minion",
-          "tag": "0 精魂 · 2 隻免費祭品",
-          "sups": [
-            "肉盾 II",
-            "臨終恐息",
-            "元素軍隊"
-          ],
-          "note": "免費前排卡位＋劇痛獻祭固定祭品。"
-        },
-        {
-          "name": "骷髏風暴法師 (固定 2 隻)",
-          "type": "minion",
-          "tag": "自動感電增傷",
-          "sups": [
-            "閃電同調",
-            "連鎖 III",
-            "疾速施法 II",
-            "元素武裝 II"
-          ],
-          "note": "穩定常駐高額感電。"
-        },
-        {
-          "name": "骷髏牧師 (固定 1 隻)",
-          "type": "minion",
-          "tag": "補血＋快速復活",
-          "sups": [
-            "臨終恐息",
-            "肉盾 II",
-            "元素軍隊"
-          ],
-          "note": "維持軍團血線。"
-        },
-        {
-          "name": "憤怒狂靈 (Raging Spirits)",
-          "type": "spirit",
-          "tag": "常駐 30 精魂",
-          "sups": [
-            "豢養狂熱 II",
-            "疾速攻擊 II",
-            "元素武裝 II",
-            "煉獄軍團 II"
-          ],
-          "note": "由壓 Lv 3 烈焰之牆（堡壘 II + 秘能爆發 + 延長持續時間 II）觸發。"
-        },
-        {
-          "name": "瀆神 (Blasphemy · 固定 60 精魂)",
-          "type": "spirit",
-          "tag": "自動降抗光環",
-          "sups": [
-            "元素要害",
-            "增幅光環 II",
-            "增強詛咒"
-          ],
-          "note": "固定單詛咒省 60 精魂多招 2 隻縱火者。"
-        },
-        {
-          "name": "緊急時刻 ＋ 冷酷之宴 ＋ 恢復期",
-          "type": "spirit",
-          "tag": "解異常＋復活＋救盾 (90 精魂)",
-          "sups": [
-            "緊急時刻 (30)：冷卻時間恢復 I（抵銷空護符欄）",
-            "不需佔用輔助孔",
-            "恢復期 (30)：冷卻時間恢復 I"
-          ],
-          "note": "空護符欄必開緊急時刻解異常，配破冰者天賦防凍。"
-        }
-      ]
+      spirit: '第 6 章和第 5 章一樣。進輿圖照升級順序買，精魂到 570：<strong>瓦爾守衛 13 隻</strong> ＋ 蟲群 ＋ 狂靈 ＋ 風暴法師、牧師、狙擊手各 1 隻。寶石升級：16 級 Lv 66、18 級 Lv 78、20 級 Lv 90。',
+      items: [
+        { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '4 → 13 隻 · 每隻 36 精魂', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '第 5 孔要完美工匠石，傷害 +11%。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['厄羅克的鍛鍊', '豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '厄羅克的鍛鍊：每次打光護甲，敵人受到的物理傷害 +5%，最多 20%。' },
+        { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '要一直放火山才會出現。不想按就不帶，連火山一起收，傷害 −15%。' },
+        { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '沒有他和感電，全隊傷害少 21%。' },
+        { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: '1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]', '召喚物專精 [T5]'], note: '補血，復活倒下的骷髏。' },
+        { name: '骷髏狙擊手 (Skeletal Sniper)', type: 'skill', tag: '1 隻，讓召集多算一種', sups: ['召集 [T3]', '豢養狂熱 II [T4]'], note: '全隊傷害 +6%。' },
+        { name: '火山 (Volcano)', type: 'skill', tag: '寶石 5 級 · 每 6 秒 3 次', sups: ['效率 I [T1]'], note: '叫狂靈，也讓鼓舞領導生效。' },
+        { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '稀有怪和王 · 每 11 秒', sups: ['骷髏之舞 [T2]', '延長持續時間 II [T3]', '效率 II [T4]', '增幅光環 II [T3]'], note: '骷髏之舞要旁邊有第二隻骷髏才有效。全隊傷害 +28%。' },
+        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '打王時放 · 18 級以上', sups: ['效率 II [T4]', '增強詛咒 [T5]'], note: '16 級只對 76 級以下的敵人有效。T15 的怪是 79 級。' },
+      ],
     },
-
   },
   actGear: {
     1: {
-      summary: 'Act 1 (ilvl 1–16) 目標：打到第 1–2 顆崇高直接去市集買 <strong>晨曦之擁 (+100 精魂 · 1崇高)</strong> ＋ <strong>苦行之履 (20% 移速免緩 · 1崇高)</strong>！商店找 <code>雜響權杖</code> 與 <code>藍玉戒指</code>。',
-      regex: '"召喚物技能|精魂|移動速度|雜響權杖|藍玉戒指"',
+      summary: '先有雜響權杖，其他撿到有生命和冰冷抗性的就穿。',
+      regex: '"召喚物技能等級|精魂|雜響權杖|移動速度"',
       slots: [
-        { slot: '★ 崇高市集優先買 (1–2 崇高)', mods: ['晨曦之擁 (Enfolding Dawn · 1 崇高)：Lv1 直接 +100 精魂＋全抗！', '苦行之履 (Wanderlust · 1 崇高)：Lv1 拿 20% 移速＋免緩速！'] },
-        { slot: '主手權杖 / 戒指', mods: ['全部召喚物技能 +1 等級 ＋ 雜響權杖 (免費骷髏戰士)', '藍玉戒指 ×1–2 (冰抗 30%+ 打吉奧諾伯爵)'] },
+        { slot: '權杖', mods: ['雜響權杖：100 精魂，送 2 隻骷髏戰士', '有 6 崇高就插巨熊魔偶 (Bear Idol)：Lv 10–12 傷害約 3 倍'] },
+        { slot: '鞋子', mods: ['移動速度'] },
+        { slot: '戒指、腰帶', mods: ['冰冷抗性（尾王吉恩諾伯爵）'] },
       ],
     },
     2: {
-      summary: 'Act 2 (ilvl 17–32) 目標：清空護符吃滿 <code>Sacred Flow</code>！花 <strong>1–2 崇高</strong>買 <strong>+2 召喚權杖／頭盔</strong>（預算夠 4–5 崇高可雙持 <strong>壕溝之音</strong>＋權杖），備 2 顆黃玉戒打賈曼拉！',
-      regex: '"召喚物技能|精魂|移動速度|雜響權杖|黃玉戒指|護符欄位"',
+      summary: 'Lv 22 點了神聖流向，換固定有 2 個護符欄位的腰帶，護符全部拿掉。',
+      regex: '"召喚物技能等級|精魂|雜響權杖|有 2 個護符欄位"',
       slots: [
-        { slot: '★ 崇高市集優先買 (2–5 崇高)', mods: ['+2 全部召喚物技能等級權杖 (1–2 崇高)', '+1~2 召喚等級頭盔 (1–2 崇高)', '選配：壕溝之音 (Trenchtimbre · 4–5 崇高) 主手單手錘再 +1~2 等級！'] },
-        { slot: '腰帶 / 戒指 / 盾牌', mods: ['找多護符欄位腰帶並清空 (每格 +40 精魂！)', '黃玉戒指 ×2 (閃電抗性 50–75%)', '高格擋紋章盾或 1 崇高 橡誓者 (高格擋＋混抗＋回血)'] },
+        { slot: '腰帶', mods: ['固定屬性「有 2 個護符欄位」，1 崇高以下'] },
+        { slot: '護符', mods: ['全部留空。每個空欄 +40 精魂'] },
+        { slot: '權杖、頭盔、項鍊', mods: ['召喚物技能等級'] },
+        { slot: '戒指', mods: ['閃電抗性（尾王賈嫚拉）'] },
       ],
     },
     3: {
-      summary: 'Act 3 (ilvl 33–45) 目標：Lv 44 一到花 <strong>2–4 崇高</strong>必買 <strong>寶石之源 (Bijouborne · 4空護符欄 = +160 精魂！)</strong>，補齊火電抗 60–75% 與日耀項鍊！',
-      regex: '"召喚物技能|精魂|移動速度|雜響權杖|日耀項鍊|紫晶戒指|護符欄位"',
+      summary: 'Lv 44 換寶石之源，守衛 4 隻變 6 隻。',
+      regex: '"召喚物技能等級|精魂|雜響權杖|力量"',
       slots: [
-        { slot: '★ 崇高市集必買神腰 (2–4 崇高)', mods: ['寶石之源 (Bijouborne · Lv 44)：必挑「基底 2 護符欄」版本 → 總計 4 空欄直接白賺 +160 精魂！'] },
-        { slot: '主手權杖 / 項鍊 / 頭盔', mods: ['全部召喚物技能 +2 等級 ＋ 精魂 135–170+', '日耀項鍊 (+精魂與 +1 召喚等級)', '+1~2 召喚等級頭盔'] },
-        { slot: '鞋子 / 戒指', mods: ['續穿 苦行之履 或換 20–25% 移速鞋', '火／電抗 ＋ 紫晶戒指補混抗'] },
+        { slot: '腰帶', mods: ['寶石之源 (Bijouborne)：固定屬性有 2 個護符欄位的，2–12 崇高'] },
+        { slot: '鞋子', mods: ['烏勒爾之骨 (Bones of Ullr)：保留效用 25% 以上，4–12 崇高'] },
+        { slot: '胸甲', mods: ['晨曦之擁 (Enfolding Dawn)：+100 精魂，1–2 崇高。會變脆'] },
+        { slot: '其他', mods: ['火焰、閃電抗性（尾王多里亞尼）'] },
       ],
     },
     4: {
-      summary: 'Act 4 (ilvl 46–55) 目標：精魂已破 400+，若覺得開始痛花 <strong>1–2 崇高</strong>把 <code>晨曦之擁</code> 換成 <strong>鬧鬼 (Ghostwrithe · 35% 生命轉 ES＋混抗)</strong>，同步找 +2~3 權杖！',
-      regex: '"召喚物技能|精魂|移動速度|雜響權杖|日耀項鍊|潛能之戒"',
+      summary: '補力量到 50，紅色輔助才插得滿。',
+      regex: '"召喚物技能等級|精魂|雜響權杖|力量"',
       slots: [
-        { slot: '★ 崇高防禦升級 (1–2 崇高)', mods: ['鬧鬼 (Ghostwrithe)：+100 ES ＋ 30% 混抗 ＋ 35% 最大生命轉 ES，配冷酷之宴硬成鋼板！', '橡誓者 (Oaksworn · 1 崇高)：高格擋＋20% 混抗＋50% 生命回復率'] },
-        { slot: '權杖 / 頭盔', mods: ['權杖 +2~3 召喚等級 ＋ 150–185+ 精魂', '頭盔 +2 召喚等級 ＋ 高 ES'] },
-        { slot: '項鍊 / 鞋子', mods: ['日耀項鍊 (+1~2 召喚等級 ＋ 精魂)', '25% 移動速度 ＋ 補齊 75% 三抗'] },
+        { slot: '戒指、項鍊', mods: ['力量、生命、抗性'] },
+        { slot: '頭盔', mods: ['召喚物技能等級、生命'] },
       ],
     },
     5: {
-      summary: 'Act 5+ / 異界終局 (ilvl 56–80+) 目標：<strong>420–550+ 海量精魂</strong>、<strong>75% 三抗＋混抗</strong>、薩滿雙倍元素適應減傷站樁刷穿 T15+！',
-      regex: '"召喚物技能|精魂|移動速度|雜響權杖|徵兆權杖|日耀項鍊|潛能之戒"',
+      summary: '進輿圖前三種元素抗性 75%。',
+      regex: '"召喚物技能等級|精魂|雜響權杖|力量"',
       slots: [
-        { slot: '主手權杖 (Sceptre)', mods: ['全部召喚物技能 +3~5 等級', '高精魂 170–220+', '盟友增傷 / 攻速 / 額外火傷'] },
-        { slot: '頭盔 / 項鍊 / 腰帶', mods: ['+2 召喚等級高 ES 頭盔', '日耀項鍊 (+2~3 召喚等級 ＋ 精魂，塗油 Self Sacrificing)', '3 空護符欄腰帶 (常駐 +120 精魂！)'] },
-        { slot: '胸甲 / 鞋子 / 戒指', mods: ['高 ES/護甲胸甲 或 鬧鬼', '30–35% 移速鞋 或 烏勒爾之骨', '75% 三抗 ＋ 30%+ 混抗 ＋ 潛能之戒'] },
+        { slot: '胸甲', mods: ['Lv 65 換稀有胸甲：精魂 50、生命 100，1 崇高'] },
+        { slot: '盾', mods: ['生命、抗性。Lv 65 後換元素的庇護 (Prism Guardian)'] },
       ],
     },
     6: {
-      "summary": "Endgame 三價位裝備與 2–4 珠寶洞（PoB2 實測 EHP：≤5D <strong>10.4k</strong> / 100D <strong>19.0k</strong> / 極限 <strong>22.6k</strong>）— 注意腰帶空護符欄精魂取捨！",
-      "regex": "\"召喚物技能|精魂|護符欄位|移動速度|雜響權杖\"",
-      "slots": [
-        {
-          "slot": "🟢 ≤5D 核心（Lv 90 · 2 珠寶洞）",
-          "mods": [
-            "4 空欄寶石之源 (+160 精魂)",
-            "烏勒爾之骨 + 史瓦林 (幸運格擋)",
-            "奧爾羅斯的決心 + 鬧鬼",
-            "+3 雜響權杖 / 潛能之戒 / 2 顆藍玉 (ES+召傷+召速)"
-          ]
-        },
-        {
-          "slot": "🟠 ~100D 核心（Lv 95 · 3 珠寶洞）",
-          "mods": [
-            "元素的庇護 (2–10D 稀缺先搶!)",
-            "達拉的渴望 (66D)",
-            "3 護符欄高 roll 獨創 (+120 精魂+雙戒放大) + 賭神芬多",
-            "力抗黑暗 (精魂拉至 616) + 2 顆 4 詞格擋藍玉",
-            "+4 權杖 / 520+ ES 精魂胸 (或不敗亡者)"
-          ]
-        },
-        {
-          "slot": "🟣 上不封頂（Lv 100 · 4 珠寶洞）",
-          "mods": [
-            "信仰棱鏡 (+3 骷髏縱火者)",
-            "卡蘭德之觸 配 3 欄 30% 獨創複製滿精魂賭神芬多",
-            "鏡子 +5 權杖 / 780+ ES 精魂胸 / 雙詞力抗黑暗 (673 精魂)"
-          ]
-        }
-      ]
+      summary: '照這個順序買。前 7 項約 80 崇高，連結在本文的「進輿圖後的升級順序」。',
+      regex: '"召喚物技能等級|召喚物造成的傷害|召喚物的冷卻時間恢復率|精魂"',
+      slots: [
+        { slot: '1. 胸甲', mods: ['精魂 50、生命 100、能量護盾 200'] },
+        { slot: '2. 腰帶', mods: ['寶石之源 (Bijouborne)：固定屬性有 2 個護符欄位'] },
+        { slot: '3. 項鍊', mods: ['召喚物技能等級 +3、生命 60，哪種底材都行'] },
+        { slot: '4. 頭盔', mods: ['召喚物技能等級 +2、生命 70、能量護盾 150'] },
+        { slot: '5. 鞋子', mods: ['烏勒爾之骨 (Bones of Ullr)：25% 以上'] },
+        { slot: '6. 權杖', mods: ['召喚物技能等級 +3，友方額外攻擊火焰傷害平均 30'] },
+        { slot: '7. 權杖的孔', mods: ['巨熊魔偶 (Bear Idol)'] },
+        { slot: '8. 塗油', mods: ['狩獵者巫符：液態偏執 3 份。護符欄位 +1'] },
+        { slot: '9. 盾', mods: ['元素的庇護 (Prism Guardian)：要 50 力量、50 智慧'] },
+        { slot: '10. 胸甲', mods: ['精魂 58 以上，插 2 顆高階肉體符文'] },
+        { slot: '11. 珠寶', mods: ['藍寶石：召喚物傷害 10、最大能量護盾 14'] },
+        { slot: '12. 頭盔的孔', mods: ['埃格林魔偶 (Idol of Egrin)'] },
+        { slot: '13. 戒指', mods: ['召喚物傷害 20、生命 60、抗性、力量'] },
+        { slot: '14. 守衛第 5 孔', mods: ['完美工匠石，插元素武裝 II'] },
+      ],
     },
-
   },
 };

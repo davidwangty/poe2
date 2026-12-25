@@ -1,725 +1,160 @@
 <!DOCTYPE html>
+<!-- 由 kb/06-builds/shaman-spirit-minion-army-1.0.md 產生。請改 .md，再執行 node tools/cli.mjs build-site -->
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) 完整攻略</title>
-  <style>
-    :root {
-      --bg: #0a0e10;
-      --panel: #12181c;
-      --panel-2: #192228;
-      --border: #27363f;
-      --text: #e6f0f2;
-      --muted: #93aab5;
-      --gold: #e6c16c;
-      --teal: #2dd4bf;
-      --teal-dim: rgba(45, 212, 191, 0.14);
-      --support: #60a5fa;
-      --support-dim: rgba(96, 165, 250, 0.14);
-      --spirit: #facc15;
-      --spirit-dim: rgba(250, 204, 21, 0.14);
-      --danger: #f87171;
-      --danger-dim: rgba(248, 113, 113, 0.12);
-      --unique: #d97742;
-      --minion: #c084fc;
-      --minion-dim: rgba(192, 132, 252, 0.14);
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: radial-gradient(circle at top right, #102a27 0%, var(--bg) 48%);
-      color: var(--text);
-      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
-      line-height: 1.65;
-    }
-    .wrap { max-width: 1140px; margin: 0 auto; padding: 24px 18px 80px; }
-    header.hero {
-      background: linear-gradient(135deg, #0f2926 0%, #131c24 58%, #1f2419 100%);
-      border: 1px solid #285650;
-      border-radius: 14px;
-      padding: 26px 28px;
-      margin-bottom: 18px;
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.48);
-    }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-    .badge {
-      font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
-      border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--muted);
-    }
-    .badge.teal { color: var(--teal); border-color: rgba(45,212,191,0.45); background: var(--teal-dim); }
-    .badge.gold { color: var(--gold); border-color: rgba(230,193,108,0.42); background: rgba(230,193,108,0.12); }
-    .badge.spirit { color: var(--spirit); border-color: rgba(250,204,21,0.42); background: var(--spirit-dim); }
-    .badge.minion { color: var(--minion); border-color: rgba(192,132,252,0.4); background: var(--minion-dim); }
-    h1 { margin: 0 0 6px; font-size: 28px; color: var(--gold); letter-spacing: 0.5px; }
-    .subtitle { margin: 0; color: var(--muted); font-size: 14.5px; }
-
-    nav.toc {
-      position: sticky; top: 0; z-index: 20;
-      display: flex; flex-wrap: wrap; gap: 8px;
-      background: rgba(10, 14, 16, 0.92);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-      padding: 10px 0; margin-bottom: 22px;
-    }
-    nav.toc a {
-      color: var(--text); text-decoration: none; font-size: 13px; font-weight: 600;
-      padding: 6px 12px; border-radius: 8px; background: var(--panel); border: 1px solid var(--border);
-      transition: 0.15s;
-    }
-    nav.toc a:hover { border-color: var(--teal); color: var(--teal); }
-
-    section {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
-      padding: 22px 24px; margin-bottom: 20px;
-    }
-    h2 {
-      margin: 0 0 14px; font-size: 20px; color: var(--gold);
-      border-bottom: 1px solid var(--border); padding-bottom: 8px;
-      display: flex; align-items: center; gap: 8px;
-    }
-    h3 { margin: 18px 0 8px; font-size: 16px; color: var(--teal); }
-    p { margin: 8px 0; }
-    ul, ol { margin: 8px 0; padding-left: 22px; }
-    li { margin: 5px 0; }
-
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-    .card {
-      background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
-    }
-    .card.warn { border-color: rgba(248, 113, 113, 0.45); background: var(--danger-dim); }
-    .card.tip { border-color: rgba(45, 212, 191, 0.38); background: rgba(45, 212, 191, 0.06); }
-    .card-title { font-weight: 700; color: var(--gold); margin-bottom: 6px; font-size: 15px; }
-    .card.warn .card-title { color: var(--danger); }
-
-    .gem {
-      display: inline-block; font-size: 12.5px; font-weight: 600;
-      padding: 2px 8px; border-radius: 6px; margin: 2px 2px;
-      border: 1px solid transparent;
-    }
-    .gem.skill { color: var(--teal); background: var(--teal-dim); border-color: rgba(45,212,191,0.4); }
-    .gem.minion { color: var(--minion); background: var(--minion-dim); border-color: rgba(192,132,252,0.4); }
-    .gem.sup { color: var(--support); background: var(--support-dim); border-color: rgba(96,165,250,0.35); }
-    .gem.spirit { color: var(--spirit); background: var(--spirit-dim); border-color: rgba(250,204,21,0.35); }
-    .gem.unique { color: var(--unique); background: rgba(217,119,66,0.14); border-color: rgba(217,119,66,0.4); }
-
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-    .tab-btn {
-      cursor: pointer; background: var(--panel-2); color: var(--muted);
-      border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px;
-      font-size: 13.5px; font-weight: 700; font-family: inherit; transition: 0.15s;
-    }
-    .tab-btn.active, .tab-btn:hover { color: #0a0e10; background: var(--teal); border-color: var(--teal); }
-    .tab-pane { display: none; }
-    .tab-pane.active { display: block; }
-
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
-    th, td { border: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: top; }
-    th { background: #1a242b; color: var(--gold); font-weight: 700; }
-    tr:nth-child(even) td { background: rgba(255,255,255,0.015); }
-
-    .check-item { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; user-select: none; margin: 7px 0; }
-    .check-item input { margin-top: 4px; accent-color: var(--teal); width: 16px; height: 16px; cursor: pointer; }
-    .check-item.done { opacity: 0.58; text-decoration: line-through; }
-
-    .tree-box {
-      background: #0b0f13; border: 1px solid var(--border); border-radius: 10px;
-      padding: 12px; text-align: center; overflow-x: auto; margin-bottom: 14px;
-    }
-    .tree-box svg { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 0 auto; }
-
-    .cmd-box {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      background: #0b0f13; border: 1px solid var(--border); border-radius: 8px;
-      padding: 8px 12px; margin: 8px 0; font-family: Consolas, monospace; font-size: 13px;
-    }
-    .cmd-box code { color: #fde68a; overflow-x: auto; white-space: nowrap; }
-    .copy-btn {
-      cursor: pointer; background: var(--panel-2); color: var(--text);
-      border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px;
-      font-size: 12px; font-family: inherit; flex-shrink: 0;
-    }
-    .copy-btn:hover { border-color: var(--teal); color: var(--teal); }
-    footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px; }
-  </style>
-  <link rel="stylesheet" href="assets/poe2-theme.css">
-<link rel="stylesheet" href="assets/build-companion.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>召喚軍團 狂徒薩滿：從 Lv 1 到頂級頭目｜PoE2 法典</title>
+<meta name="description" content="德魯伊 (Druid) 的狂徒薩滿 (Shaman)。主力是一隊幽魂 瓦爾守衛 (Vaal Guard)，站在遠處丟爆炸擲彈。你負責放火山、詛咒、獻祭，還有走位。">
+<meta name="theme-color" content="#161412">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="assets/build-companion.css">
 </head>
-<body>
-  <div class="wrap">
-    <header class="hero">
-      <div class="badges">
-        <span class="badge teal">Patch 1.0.0 — Conquerors of Wraeclast</span>
-        <span class="badge minion">德魯伊 (Druid) → 狂徒薩滿 (Shaman)</span>
-        <span class="badge spirit">1.0 版本紅利：+200～240 免費精魂</span>
-        <span class="badge gold">召喚大軍翻倍 · 光環全開 · 1.0 強度首選</span>
-      </div>
-      <h1>德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army) 完整攻略</h1>
-      <p class="subtitle">1.0 護符擴充至 6 格 × 薩滿「神聖流向」每格空位 +40 精魂 ＝ 輕鬆突破 550–700+ 精魂！同場近 30 隻召喚大軍＋瀆神雙詛咒＋全套防禦光環＋元素適應坦度</p>
-    </header>
-
-    <nav class="toc">
-      <a href="#core">一、1.0紅利與精魂試算</a>
-      <a href="#ascendancy">二、昇華順序</a>
-      <a href="#gems-all">三、全技能與精魂總表</a>
-      <a href="#stages">四、分階段連線教學</a>
-      <a href="#tree">五、官方天賦樹路線圖</a>
-      <a href="#gear">六、裝備詞綴與查價</a>
-      <a href="#filter">七、專屬篩選器</a>
-      <a href="#faq">八、常見問題排解</a>
-    </nav>
-
-    <!-- 1. 核心機制 -->
-    <section id="core">
-      <h2>一、1.0 版本紅利、精魂試算與新手必避 3 大陷阱</h2>
-      <div class="grid-2">
-        <div class="card tip">
-          <div class="card-title">為什麼薩滿召喚是 PoE2 1.0 強度首選？</div>
-          <ul>
-            <li><strong>+200～240 免費精魂：</strong> 1.0 將護符欄位擴增至 <strong>6 格</strong>，薩滿昇華 <code>神聖流向 (Sacred Flow)</code> 每格空位 <strong>+40 精魂</strong>完全沒被砍！全空 +240，留 1 格防冰凍也還有 +200！</li>
-            <li><strong>召喚大軍翻倍＋光環全開：</strong> 總精魂輕鬆 <strong>550–700+</strong>，一邊開滿 <code>瀆神</code> 自動詛咒光環＋<code>冷酷之宴</code>＋<code>緊急時刻</code>＋<code>憤怒狂靈</code>，一邊還能招出 10–14+ 隻主力縱火者＋風暴法師＋牧師！</li>
-            <li><strong>內建全元素降抗＋雙倍適應坦度：</strong> <code>季節循環</code> 讓身邊敵人自動常駐全元素曝曬；<code>反應性生長</code>＋<code>演化化身</code> 給你 15% 物轉元素與最高 60% 適應元素減傷。</li>
-          </ul>
-        </div>
-        <div class="card warn">
-          <div class="card-title">新手最常踩的 3 個薩滿召喚陷阱（必看！）</div>
-          <ol>
-            <li><strong>護符欄位一定要清空！</strong> 每插 1 個護符就立刻少 <strong>40 精魂</strong>！請選「多護符欄位」腰帶並保持空位（最多留 1 格解凍護符）。</li>
-            <li><strong>德魯伊刻印寶石要切換分類頁籤！</strong> 切到 <code>神秘學 (Occult)</code> 刻骷髏／瀆神／冷酷之宴，切到 <code>元素 (Elemental)</code> 刻烈焰之牆／憤怒狂靈。</li>
-            <li><strong>法傷／元素傷不加成召喚物！</strong> 只看 <code>+全部召喚物技能等級</code>、<code>召喚物傷害</code> 與 <code>存在範圍內盟友</code>，主手必拿 <strong>權杖 (Sceptre)</strong>！</li>
-          </ol>
-        </div>
-      </div>
-
-      <h3>薩滿精魂預算與進度檢核表（點擊可自動存檔）</h3>
-      <table>
-        <thead>
-          <tr><th>精魂來源</th><th>劇情中後期</th><th>異界終局目標</th><th>檢核勾選</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>主線劇情永久精魂</strong></td>
-            <td>100</td><td>100</td>
-            <td><label class="check-item"><input type="checkbox" data-k="sp1" /><span>拿齊 Act 1 (+30) + Act 3 (+30) + Act 5 (+40)</span></label></td>
-          </tr>
-          <tr>
-            <td><strong>薩滿昇華 — 神聖流向 (Sacred Flow)</strong></td>
-            <td>120–200</td><td><strong>200–240</strong></td>
-            <td><label class="check-item"><input type="checkbox" data-k="sp2" /><span>點出神聖流向並清空護符欄位（找 5–6 格腰帶）</span></label></td>
-          </tr>
-          <tr>
-            <td><strong>主手權杖 (Sceptre)</strong></td>
-            <td>120–150</td><td><strong>160–210</strong></td>
-            <td><label class="check-item"><input type="checkbox" data-k="sp3" /><span>換上 +召喚物技能等級 與 高精魂權杖</span></label></td>
-          </tr>
-          <tr>
-            <td><strong>胸甲 / 項鍊</strong></td>
-            <td>100</td><td><strong>80–120</strong></td>
-            <td><label class="check-item"><input type="checkbox" data-k="sp4" /><span>劇情穿 晨曦之擁 (+100 精魂)；終局換 日耀項鍊 / 精魂胸甲</span></label></td>
-          </tr>
-          <tr>
-            <td><strong>總計精魂 (Total Spirit)</strong></td>
-            <td><strong>440–550</strong></td><td><strong>540–670+</strong></td>
-            <td><strong>比一般召喚多 200+ 精魂，大軍與光環全都要！</strong></td>
-          </tr>
-        </tbody>
-      </table>
-    
-      <div id="endgame" style="margin-top:18px;padding-top:14px;border-top:1px solid #334155;">
-        <p style="font-size:13.5px;color:var(--muted);">三價位皆由 <strong>Path of Building 2 (v0.26.0 · PoE2 1.0)</strong> 實跑驗證（設定：巔峰頭目 Pinnacle Boss、感電＋近期擊中啟用，未計入 <code>憤怒狂靈</code>／<code>風暴法師</code> 額外副輸出。）。<strong>評分基準：對照 1.0 全流派 Endgame 平均水準（★★★☆☆ = 平均）</strong>，不因造價提高盲目加星。完整搶購清單與 12 種傳奇珠寶見 <a href="../07-economy/endgame-uniques-buying-guide-1.0.md" style="color:var(--accent);">畢業傳奇提前採購清單</a>。</p>
-        <h3>三價位 PoB2 實測數據與跨流派真實評分</h3>
-      <table>
-        <thead><tr><th>指標 / 橫向評分（★★★☆☆ = 1.0 平均）</th><th>🟢 T1–T15 起步 (≤5D · Lv 90)</th><th>🟠 T16/巔峰王畢業 (~100D · Lv 95)</th><th>🟣 最終完全體 (上不封頂 · Lv 100)</th></tr></thead>
-        <tbody>
-          <tr><td><strong>PoB2 巔峰頭目 FullDPS</strong></td><td><strong>28,469</strong>（2 珠寶洞）</td><td><strong>56,003</strong>（3 珠寶洞）</td><td><strong>137,484</strong>（4 珠寶洞）</td></tr>
-          <tr><td><strong>PoB2 生命 / ES / 總 EHP</strong></td><td>1,108 / 2,364 / <strong>10,419</strong></td><td>1,841 / 4,615 / <strong>18,957</strong></td><td>1,877 / 5,923 / <strong>22,609</strong></td></tr>
-          <tr><td><strong>PoB2 精魂 / 格擋 / 閃避 / 移速</strong></td><td>432 · 格 29% · 閃 0% · +6%</td><td>616 · 格 32% · 閃 0% · +11%</td><td>673 · 格 32% · 閃 0% · +12%</td></tr>
-          <tr><td><strong>傷害輸出強度</strong></td><td>★★★☆☆（28.5k，靠 10 隻縱火者略高於平均）</td><td>★★★★☆（56.0k，616 精魂 14 隻軍團高於平均）</td><td>★★★★☆（137.5k，召喚系最高但仍遜極限毒箭／直傷 T0）</td></tr>
-          <tr><td><strong>生存坦度強度</strong></td><td>★★☆☆☆（10.4k EHP 且空護符欄無防凍防暈，低於平均）</td><td>★★★☆☆（19.0k EHP，拉回平均但空護符欄仍是風險）</td><td>★★★★☆（22.6k EHP＋32% 格擋，但仍遜獄火師 20% 分傷）</td></tr>
-          <tr><td><strong>清怪速度</strong></td><td>★★★★☆（10 隻縱火者＋瀆神自動詛咒）</td><td>★★★★☆（14 隻縱火者＋風暴法師覆蓋面廣）</td><td>★★★★☆（受限召喚 AI 跟隨，略遜極限投射物 T0）</td></tr>
-          <tr><td><strong>打王表現</strong></td><td>★★★☆☆（輸出夠但低價期偏脆需專心躲招）</td><td>★★★★☆（616 精魂開齊光環＋14 隻縱火者）</td><td>★★★★★（13.7 萬持續壓血，全召喚打王最強）</td></tr>
-          <tr><td><strong>刷圖速度</strong></td><td>★★☆☆☆（烏勒爾之骨 +6% 移速，慢於平均）</td><td>★★☆☆☆（+11% 移速，腰帶綁定空護符欄無法換獵首）</td><td>★★☆☆☆（上不封頂仍不換獵首，刷圖速度明顯低於平均）</td></tr>
-          <tr><td><strong>續航能力</strong></td><td>★★★★★（緊急時刻解異常＋骷髏牧師＋冷酷之宴）</td><td>★★★★★（全自動解控補盾）</td><td>★★★★★（完全自動續航）</td></tr>
-          <tr><td><strong>操作難度</strong></td><td>★☆☆☆☆（極簡單，遠低於平均操作門檻）</td><td>★☆☆☆☆（極簡單）</td><td>★☆☆☆☆（極簡單）</td></tr>
-        </tbody>
-      </table>
-        <h3 style="margin-top:14px;">完全體 PoB2 匯入碼（點擊一鍵複製）</h3>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 12px;">
-        <button type="button" class="eg-pob-copy" data-pob="eJzVWFtv2zgWftevIAT0ydwN75KKpIM0TdPsJjOZON3BPg0Y6cTmhiI9Ep00--sXlOTYiu02HRQY7IthHp5Dft-5keLhT19qix6gaY13Ryn9O0kRuNJXxs2O0s83H_-Wpz-9Sw6vdJj_cvd-aWycYe8ShA67EbLwAPYoLUiKgm5mEP61Woz8TlNUWt22P-sajtIPzdJUKdJtCa46Wcunc11rl6JaGzf15T2Es8YvF0cpTdGDgcdLX8FRenJ8cTJND7qdbxoApMtgHmC6gDJqRjlCh3GIggkWjtJTV810Db9b_5ii0AA8I6O_kwHZeXWUUjoCFUUsRc5X0B6likomMeW5lFgJnhEsOS8UpoRKhWWRFRJzIiimBRMEC8VljmXBM4W5IDLHXLFcYSoI55gLKTnmpMgKLETGOaYkEwznXGaY50XGMMuFzDFjvOCYCpFhKgohMRVRWWY5w5KrTGJZiCLHUuRUYEGLgmJFCYub5oJgVlCRY0pVVmAq81xiqYqIVyjOMFeSZFiIKMgySrAgWR6Xj9gp4YxgKqTIMReCYylpTuIeRGJOGc-xyKVkWAhRSMw4zxkuiJI4i8JMMIJlQQqOBY0OyZjEopBFZC8KjpXkrFtCSUwzxgosRaEEZpxkOZaEEoF5JguB8yLn0ROcYkEYIVjRXDDMeXQ0FRllmOdKYc5YxF0oIbAkIudYSB6BZ4RRnBfRtwXhGaY5U1gRlUvMmBRYcSkkFhmVEnOZFwpLqVSOmZQyw4LIInojZ1jkGVdYxSDGoAiFRVZkMfyS55jyjFBMszyjmDOVMSwIp5jlMgLKeMYxzzkhmBcZVZhTzhRmssgI5lJyiWlMLqoYEZgpojhWTDKOo2cFlrkSce-MMaxokfMh1WOyd8XSrsbPki53uzSOEFJkAtRDoh-8S7aUIpINJdYXWbfewWiLw4NYXl0FHsQS7P5N74217aoa42AKYbMiBxEy1Vq6kiNw-tZCdZSGZgl9Czher9S1AONKu6zg3H1cWvvharrStfo2Np5LbRya3oOFoC06blrvTBvSd8nhGdTI6XpoEdsqaNYzvoSgKx30wXmAuj04iz_d9mdQr6zWRkO_YyRFfyy1NeGpH7xgUvqli24gncvHUC6XNph27gM6P38VimeD6XKx8E24efSvBbK9-7VemAodh6DL-_a1CDqjweZHgPgIEA8S9LEB99-n16IYrHqjHwHj1EINrs-KWse_r4XybLky_CFeMQ2gK3AQGh2Md6_2i2lgw-zPQelXi_3hz1fmnbbtujSvYmn-cncHjXGz7YocT7-GZ7RYG_yV1NaJ8xvoewdtu81vh853Zdba6q9ketaYGn0Evaunbsy9hllUH7S_n9FwAA2nSX8I9WdP97_bbjiF4v_xIRQlzwfQtW5MeHqLro-vT5PhkoimJSxCA8m1DsHGzrQS_NrDe4sYSaYL05jwFlEhkwlHwaOLyAP5O6StRZfGxaLtUSVCvonObUC3UKHeNDm21kCLjENPftmgqwZacCWgCrRFnGxafNC1nsFei7l-AETZpkXfn5F2FTrRbUDTBUCVTJiMSM9dAGvNLBonh1143iVrx7ANx3z--fzXz6fJ9EFb41xy0ixLc2sB3fhHaNB0bsBWI78wNUJ-3NR-2STvrS_vUTnXEa5p0cWyvH9K_u2XKOh7QJS8iY6rOprorvE16iygQp9MaHdg5PuCNzj-xDSlhZD8U9e61Q7dGN3oEdAJ-0bQJoyRqFLrL6Ze1ujUQTN7WnGe5KPJC3MHyYTLN1HY9e5raE0bIuFkEqMZPDrxthrLe_0LM5sHFzNtY3Kbs9iOy9nct-GxMWEOyY0OARqo0LW_HefqhJKvMRlQnMy1bzcRRLm_Q5cbFNGJdw_QBKiixXidbcByX5BOp-jM-gdok6lpwLWltrCSjIHTrwFXcm8IvsvVkz7Q09CAm4X5DiZq2_XvvYM2-ueztU1yoUMwJaCpdpW2YxZ0VBGX_qFr6kNJylFr2IrMLoKbskvtdMJGa1xDC81Df2k4vbszpQFXPkWkw_38cW7KOYrqAdBnV4GuhtTfVWnZ3jbprW7Qcb2MdTYanNcLa0oT2reIJhPaAR6a3rerjo_Usx1Vxkb-3JMbrI933GB9-K5jvotpvo_pcQ1h_tQGdG3cLBmPXnDlu0tpku1P1e1uwXancN-8v5Klxd5Qdd58Bfw9nWBnGIT8dk_Z5vbVMuxW_ABfAkQSOxhSsqMQzX_88tY3DpIPfhkPp_dgXyThJ90iFnk1NZpaH9qX_buro6EPrAFEs8nYbgemvReJVWbrxWIeHUGT1d-Eim_n8FCT_YVgbDBcCFYa3QVAffv8H-mPLwyj2O4gyV5Lkv2_kXy-Fe56mbA-dJfco_Q30AvvEN14HumfULZU2FqFvVT5BLaGsFbgLxXe--ppuDWttcRLrf6sXCvI7WV82JhXL-f7Tr1WyF4qxO6wSTbfqbBBtdiCAHZjg-H1Y2P-H_AIFu15l9pS2_cy1Ufx-TOgu_t3f0-8uzOz4TOgH4w_BJ5lL4N-7hbL1e7goH46b9_7-O3VhqZ7C78yzunS9h8lm9qld5WJB-9pNJvOuytsim69t6DdxpfMTqNPJlxDCS7Ypx02Pdln0D3dfhg_jV6-yv8PCgBp9A==" style="padding:6px 12px;border-radius:8px;border:1px solid #22c55e;background:#0f172a;color:#86efac;cursor:pointer;font-weight:600;font-size:12.5px;">📋 複製 🟢 ≤5D PoB2 匯入碼 (28,469 DPS)</button>
-        <button type="button" class="eg-pob-copy" data-pob="eJzNWVtv2zgWftevIAwM5sGcDe-iiqSD3OvdpJOJ287jgJWObSIU5ZHotNlfv6Akx_cmHRSYfTGkw3PI7zs3kvLxr19Lhx6hbmzlTwb0X2SAwOdVYf30ZPDxw9UvevDr2-T4zoTZb5OzhXVxhL1NEDpu35CDR3Ang0wOUDD1FMKn5WTkTzpAuTNN896UcDK4qBe2GCDT5OCL85V8PDOl8QNUGuvHVf4A4bquFvOTAR2gRwtfbqsCTgbnpzfn48FRu_KHGgCZPNhHGM8hj5pRjtBxfEXBBgcng0tfTE0Jf5Zx1VADPCOjf5Ie2ag4GVC6ASqK2AD5qoDmZKCoZBJTrqXESvCUYMl5pjAlVCosszSTmBNBMc2YIFgoLjWWGU8V5oJIjbliWmEqCOeYCyk55iRLMyxEyjmmJBUMay5TzHWWMsy0kBozxjOOqRAppiITElMRlWWqGZZcpRLLTGQaS6GpwIJmGcWKEhYX1YJgllGhMaUqzTCVWkssVRbxCsUZ5kqSFAsRBWlKCRYk1XH6iJ0SzgimQgqNuRAcS0k1iWsQiTllXGOhpWRYCJFJzDjXDGdESZxGYSoYwTIjGceCRoekTGKRySyyFxnHSnLWTqEkpiljGZYiUwIzTlKNJaFEYJ7KTGCdaR49wSkWhBGCFdWCYc6jo6lIKcNcK4U5YxF3poTAkgjNsZA8Ak8Jo1hn0bcZ4SmmmimsiNISMyYFVlwKiUVKpcRc6kxhKZXSmEkpUyyIzKI3NMNCp1xhFYMYgyIUFmmWxvBLrjHlKaGYpjqlmDOVMiwIp633oynhBCsmeARKJWZaRpwpTznmmhOCeZZShTnlTGEms5TEkBEaNaPjM5UJTJVmJNKlEarkEtOYkVQxIjBTRHGsmGQcx3AILLUSEXDKGFY007yvj1ghbYU1y_dnSZvwbe5HgANkA5R9dRy9TXaUIs41JbZPqYW7psS78m0XPdrAcXwUC7et7aNY3O3T-ME61yzrPL6MIazXei9CtlhJl3IE3nx2UJwMQr2ArrmcrmZqm4v1uVsUMPJXC-cu7sZLXWc-x5Z2a6xH4wdwEIxDp3VTeduEwdvk-BpK5E3ZN59dFTTtGN9CMIUJ5mgUoGyOruNPu_w1lEurlVHfSRkZoL8Wxtnw1L1sMcmrhY9uEK3LN6HcLlywzawKaDR6FYpng_FiPq_q8OFL9Vogu6vfm7kt0GkIJn9oXougNeptfgSIK4C4RaGrGvx_n16LorfqjH4EjEsHJfguK0oTH18L5dlyafgj4FxY45z5uUEX0NgaXgWks2k6ix7E9yDoJopt4e8X5MS4ZlWRd7Eif5tMoLZ-uluIm8OvoRgtVgb_JLVVvvwB5sFD0-zy26PzXQm1svonmV7XtkRXYPa10rWx1zCL6r329zPq951-E-n2nm7LaZ_b5frNJz5v7j1R8rzv3Jvahqc36P70_jLpT51onMM81JDcmxBcbEhLwe8dvDeIkWQ8t7UNbxBVJBkKFCp0E3mgaoKMc-jWelvFPSiiShT5KTq3BtNAgTrT5NQ5Cw2yHj1Vixrd1dCAzwEVYBwSet3iwpRmCgctZuYRENtYo2vLyPgCnZsmoPEcoEiGTEakIx_AOTuNxslxG563ycoxbM0xH9-Pfv94mdzVtinR9cLUhTU-GflQ29wEQOc1xNlnFlyx4R-qN_HUZYQc8Vx6qKdPS5uhJBFS75Me4AV8DRABJEOqf4qS6NNVEd1DY5tgfA5NQnddG8ehfjQhhuByMrG5BZ8_xdicLSaTPipoDjWihKBb89WWixLd2Mk-d_BDedLH-NzWuYOQ_MeUpjEefbCmNhu-GLIX8mPIReuFskey5SK9MdjCHHLZ-uXK1rDmjmTISSs_r1yxKe_0b-x0FnxM6rXBXc7iEOfLMfoETYhxSD5ZB-i--rxZGEPJvsVFyvVwZ3IPM30Y6ZB1NM5npmq-TUF-g8K1qx6hSca2Bt_kxsFSskGE6m8R2Qtdfr_zh527xqEGPw2zPUzUbj2eVR6amEsfnauTGxOCzQGNjS-M22RBxXp93FaPbQ31_UDK9cEtgnwvwXXZrfEmYdn6HIcrry-6LzObz1BUD4A--gJM0RdDs4d6erBHV87U6LRcxMrbeBmVc2dzG5o3iCZDupFu_KU63GxGlB4ovBXfA8nRp-nhrrVLVe9G-RP4UNU_N-jalJ8dJNdtXlk_jbm5wetQM_gb-biLLDsYhL7bRkSnJYTZU9O_bQdhf9EOY_fdcXAqv1F1LzA91DQ2N5VdipTsen_kp-AXUf9jsLGe0Bm4kLwzDeKRS12isatCk8Sdt5qgK2eaB3QPefUI9RMy87mzUKCRjzCCe0rYxp7-ufKLBho0NdZDgSZ1VaLLvxZ2PocC3cCk9-R3GN1H8p3VHoZ0l-FpnKYJKMwAXZi6PWEmH2wJv9xUTUAX1pSVL5IbW9oABQpVjOa9KeyieYPGpXEueV-FeEpDd6Zp7CMsq9x61Okh45oKTWvjAxpStpa032PZN4juaKT2nIz28GUvbNtjM5_PYhqxZPmYUP1ybW9gofuOaUuN9limXz6VbaicuSp_QPnsQC3Sl04jz7T4_z-t5_P4vk9Brgrt9eJk8AeYeeURXfse1X2z2lFhKxW2rfIOXAlhpcC3Fc6q4qk_p660xLZWd1BYKcjdaaqwNq62x7ttaqWQbivEAl4nq_cqrFHNdiCAW1uAku3xf8MXcOjA18Idtf3fC7fVDn4x7IL9fE9rL2ft43nlJ3ba39O6l82b2rNsOzdGfr5Yrg4eyqdRc1bFy3ET6vbfjzvrvcldd2tc184rX9h4OLmMZuNZ_JJZDNDnqnJg_NpVc6_ROxvuIYfYzPfYdGSfQXd0u9d4d93-H-Z_JbIHpQ==" style="padding:6px 12px;border-radius:8px;border:1px solid #f59e0b;background:#0f172a;color:#fcd34d;cursor:pointer;font-weight:600;font-size:12.5px;">📋 複製 🟠 ~100D PoB2 匯入碼 (56,003 DPS)</button>
-        <button type="button" class="eg-pob-copy" data-pob="eJzNWVtv3LYSftevIAQUfTB7zLuowE7he7e1W9ebpI8FI83uEqaorcR14vPrDyhpvffEKQr0vCyk4Qz5fXMjqT358XPl0BM0ra39aUr_Q1IEvqhL66en6ft31z_o9Me3ycm9CbPfJucL6-IIe5sgdNK9IQdP4E5TSkiKgmmmED4sZyN_0hQVzrTtr6aC0_SyWdgyRaYtwJcXK_l4ZirjU1QZ68d18QjhpqkX89OUpujJwqe7uoTT9OLs9mKcHndLv2sAkCmCfYLxHIqoGeUIncRXFGxwcJpe-XJqKvizMp9TFBqAF2T0TzIgG5WnKaUboKKIpcjXJbSnqaKSSUy5lhIrwTOCJee5wpRQqbDMs1xiTgTFNGeCYKG41FjmPFOYCyI15opphakgnGMupOSYkzzLsRAZ55iSTDCsucww13nGMNNCaswYzzmmQmSYilxITEVUlplmWHKVSSxzkWsshaYCC5rnFCtKWFxUC4JZToXGlKosx1RqLbFUecQrFGeYK0kyLEQUZBklWJBMx-kjdko4I5gKKTTmQnAsJdUkrkEk5pRxjYWWkmEhRC4x41wznBMlcRaFmWAEy5zkHAsaHZIxiUUu88he5BwryVk3hZKYZozlWIpcCcw4yTSWhBKBeSZzgXWuefQEp1gQRghWVAuGOY-OpiKjDHOtFOaMRdy5EgJLIjTHQvIIPCOMYp1H3-aEZ5hqprAiSkvMmBRYcSkkFhmVEnOpc4WlVEpjJqXMsCAyj97QDAudcYVVDGIMilBYZHkWwy-5xpRnhGKa6YxizlTGsCCcdt6PpoQTrJjgESiVMUwiOo8LgZlSMXyKZTKGX2CmZSSR8YxjrjkhmOcZVZhTzhRmMs9IjCehUTNGJVe5wFRpRqIvaOdqyrCkNMp1Ft3OFc8xE0RnmHJJKeZScolpTGmqGIk4iOJYMcmiumYCS61EZJwxhhXNNR8KLJZYV6Lt8v1F0lVMVzyRRIpsgGoor-O3yY5S5LKmxPYpdZTWlPg-pY7TmpLom0SH7HgD7MlxbA9dBzmOLaR7Gj9a59plN4kvYwjrHWUQIVuupEs5Am8-OihP09AsoG9hZ6uZuhZmfeEWJYz89cK5y_vxUteZj7Fz3hnr0fgRHATj0FnT1t62IX2bnNxAhbyphha3q4KmPeM7CKY0wRyPAlTt8U386Za_gWpptTIaGjajKfprYZwNz6cp69r-BpOiXvjoBt25fBPK3cIF287qgEajV6F4MRgv5vO6Ce8-1Ssg5ItAdld_MHNborMQTPHYvhZBZzTY_BMgrgHiToiuG_D_fX4tisGqN_onYFw5qMD3WVGZ-PhaKC-WS8N_As6lNc6Z71t0Ca1t4FVAepu2txhAfAuCfqLYFv5-QU6Ma1cVeR8r8rfJBBrrp7uFuDn8GorRYmXwb1Jb5csfYB49tO0uvz0635RQK6t_k-lNYyt0DWZfK10bew2zqD5ofzujYd8ZNpF-7-m3nO65W27YfOLz5t4TJS_7zoNpbHh-gx7OHq6S4WyLxgXMQwPJgwnBxYa0FPzew3uDGEnGc9vY8AbRTCZHEoUa3UYeqJ4g4xy6s97WcQ-KqJJMfhed24BpoUS9aXLmnIUWWY-e60WD7htowReASjAOqQ2LS1OZKRy0mJknQEyvW_RtGRlfogvTBjSeA5TJEeuQjnwA5-w0GicnXXjeJivHsDXHvP919Pv7q-S-sW2FbhamKa3xyciHxhYmALpoIM4-s-DKDf9QTTbwNFWEHPFceWimz0ubI0kipMEnA8BL-BwgAkiOqP4uSqJPV0X0AK1tg_EFtAnddW0ch-bJhBiCq8nEFhZ88Rxjc76YTIaooDk0iBKC7sxnWy0qdGsn-9zBD-XJEOML2xQOQvKLqUxrPHpnTWM2fHHEvpIfR0J1XqgGJFsu0huDHcwjLju_XNsG1tyRHHHSyS9qV27Ke_1bO50FH5N6bXCXs9jmfGebpm7Q1Rh9gDbEMCQfrAP0UH_crIujTH-JSibXo03ZHmaC7Wc2yPcyOOK0pz0zdftlavJQOK_G6MbVT9AmY9uAbwvjYCnZjKb8EsNcHgzWNwXlqPfNODTgp2G2h4nardPz2kMbc-y9c01ya0KwBaCx8aVxmyzoRoO5q5-62hr6hNwY3CLI9xJcl90ZbxK-Uf-HK3Ioxk8zW8xQVA-A3vsSTDkUSbuHenawd9fONOisWsSK3HgZVXNnCxvaN4gmR3QjD_nX6lNtNClKDxTkiu-B5GDyK91sl6rejfIH8KFuvm_Rjak-OkhuuryyfvqSNEteh5rE38jHXWT5LrJfjDO-bOJx9V29KGZJh-oBJg6K0KJ6Pq9bG6AHuzsjJbtTjvwU_CLuBe-DjemLzsGF5CfTIh7rvanQ2NWhTRj5Lkbv2pn2ET1AUT9B84zMfO4slGjkI4_gnrcS82PtFy20aGqshxJNmrpCV38t7HwOJbqFSeixfoPRQ_TeQYb00OYaNydwFibJpTVV7cvk1lY2QIlC3aXsbpLuXF-X-XpRN81iHqDch2DP9n4WibQBhRmgS9N0R83kna3gh9u6DWg_oAdT2kX7Bo0r41zyax3icQ3dm7a1T7Asa-tRr4eMa2s0bYwP6IiytSz9FsuhIwxnpD1HpD18v7Z_j818PosVwpPlY5dLXyvmDSybBgOYpUZ3PnvF8WxD5dzVxSMqZgeKj-5s0Ydoif9_Wi8H833fhFwdunvGafoHmHnt0fqHqf7j1Y4KW6mwbZWfwFUQVgp8W-G8Lp-HA-tKS2xr9SeDlYLcnaYOa-Nqe7zfl1YK2bZCbCHrZPVehTWq-Q4EcGsLULI9_jN8AocOfFvcUdv_dXFb7cD3xW21g18Y-5x4udd1l7nu8aL2Ezsd7nX9y-bN7kW2nUIjP18sVwcP1fOoPa_jZboNTfenzL313hSuv2Wuaxe1L208tFxFs_EsfvksU_Sxrh0Yv3Y13Wv0kw0PUEDcdfbY9GRfQPd0-9d4193-e-h_1a8tPA==" style="padding:6px 12px;border-radius:8px;border:1px solid #a855f7;background:#0f172a;color:#d8b4fe;cursor:pointer;font-weight:600;font-size:12.5px;">📋 複製 🟣 最終完全體 PoB2 匯入碼 (137,484 DPS)</button>
-      </div>
-      </div>
-      <script>
-        (function(){
-          document.querySelectorAll('.eg-pob-copy').forEach(btn => {
-            btn.addEventListener('click', () => {
-              navigator.clipboard.writeText(btn.dataset.pob).then(() => {
-                const orig = btn.textContent;
-                btn.textContent = '✅ 已複製 PoB2 匯入碼！';
-                setTimeout(() => btn.textContent = orig, 1800);
-              });
-            });
-          });
-        })();
-      </script>
-    </section>
-
-    <!-- 2. 昇華 -->
-    <section id="ascendancy">
-      <h2>二、狂徒薩滿昇華順序 (Shaman — 8 點完整路線)</h2>
-      <div class="grid-4">
-        <div class="card">
-          <div class="card-title">第 1 次 (2點) — 核心質變</div>
-          <p><span class="gem spirit">神聖流向 (Sacred Flow)</span></p>
-          <p><strong>每個空的護符欄位 +40 精魂</strong>。Act 2 昇華完把護符拔光，精魂直接暴衝 +120～240，軍團數量立刻翻倍！</p>
-        </div>
-        <div class="card">
-          <div class="card-title">第 2 次 (4點) — 自動降抗</div>
-          <p><span class="gem skill">季節循環 (Turning of the Seasons)</span></p>
-          <p><strong>存在範圍內的敵人自動獲得曝曬 (Exposure)</strong>。走路自動幫縱火者（火）與風暴法師（電）降抗，零按鍵增傷！</p>
-        </div>
-        <div class="card">
-          <div class="card-title">第 3 次 (6點) — 元素減傷</div>
-          <p><span class="gem sup">反應性生長 (Reactive Growth)</span></p>
-          <p>承受 <strong>10% 更少元素傷害</strong>；受擊自動適應最高元素傷害類型，每層再減 10%（最多 3 層）。</p>
-        </div>
-        <div class="card">
-          <div class="card-title">第 4 次 (8點) — 終局硬坦</div>
-          <p><span class="gem sup">演化化身 (Avatar of Evolution)</span></p>
-          <p><strong>15% 物理傷害轉承受火／冰／電（各 5%）</strong>，且適應持續 5 秒、<strong>效果加倍</strong>（每層 20% 更少該元素傷害！）。</p>
-        </div>
-      </div>
-      <p style="margin-top:12px; color:var(--muted); font-size:13.5px;">
-        <strong>終局進階變體：</strong> 若你後期入手大量強力羈絆符文與魔偶，可考慮 <code>聖賢智慧 (Wisdom of the Maji)</code>（獲得符文和魔偶上的羈絆詞綴）；但拓荒與大多數玩家強烈推薦上方標準 8 點，兼顧海量精魂、自動全元素曝曬與頂級生存。
-      </p>
-    </section>
-
-    <!-- 3. 全技能總表 -->
-    <section id="gems-all">
-      <h2>三、全技能與精魂寶石取得來源、跨分類與操作總表</h2>
-      <p style="color:var(--muted); font-size:13.5px;">德魯伊使用未切割寶石時，記得點擊介面頂部頁籤切換到 <strong>神秘學 (Occult)</strong> 與 <strong>元素 (Elemental)</strong>！</p>
-      <table>
-        <thead>
-          <tr><th>技能（繁中 / English）</th><th>刻印分類 / 取得</th><th>精魂 / 壓等注意</th><th>實戰操作與用途</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span class="gem minion">骷髏縱火者 (Skeletal Arsonist)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · 技能 Lv 3+</td>
-            <td>動態保留 (39→28/隻) · <strong>優先升滿！</strong></td>
-            <td>核心主力輸出。按 <code>G</code> 用 <code>+</code> 盡量多招，遠程火彈轟炸全場</td>
-          </tr>
-          <tr>
-            <td><span class="gem minion">骷髏風暴法師 (Skeletal Storm Mage)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · 技能 Lv 11 (<strong>角色 Lv 41 · Act 4</strong>)</td>
-            <td>42→39/隻 · 74 智起</td>
-            <td>Act 4 解鎖後分配 <strong>2–3 隻</strong>，自動對王上高額 <strong>感電 (Shock)</strong> 增傷</td>
-          </tr>
-          <tr>
-            <td><span class="gem minion">骷髏牧師 (Skeletal Cleric)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · 技能 Lv 13 (<strong>角色 Lv 52 · Act 4 尾/Act 5</strong>)</td>
-            <td>21→20/隻 · 92 智起</td>
-            <td><strong>注意：1.0 需 Lv 52 才能刻！</strong> 解鎖後分配 <strong>1–2 隻</strong>，自動補血＋秒復活</td>
-          </tr>
-          <tr>
-            <td><span class="gem minion">骷髏戰士 (Skeletal Warrior)</span></td>
-            <td><strong>權杖內建自帶</strong>（免刻）</td>
-            <td><strong>0 精魂（前 2 隻免費！）</strong></td>
-            <td>拿 <code>Rattling Sceptre</code> 白送 2 隻前排坦，兼作 <code>劇痛獻祭</code> 祭品</td>
-          </tr>
-          <tr>
-            <td><span class="gem skill">烈焰之牆 (Flame Wall)</span></td>
-            <td><strong>元素 (Elemental)</strong> · 技能 Lv 1+</td>
-            <td>0 精魂 · <strong>壓 Lv 1–5 省魔！</strong></td>
-            <td>火彈穿牆額外附火傷＋每次施放自動叫出 <code>憤怒狂靈</code></td>
-          </tr>
-          <tr>
-            <td><span class="gem skill">劇痛獻祭 (Pain Offering)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · 技能 Lv 5+</td>
-            <td>0 精魂 · 正常升滿</td>
-            <td><strong>打王爆發鍵</strong>：插在免費骷髏戰士上，全軍團攻速與傷害暴增</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">憤怒狂靈 (Raging Spirits)</span></td>
-            <td><strong>元素 (Elemental)</strong> · <strong>精魂</strong> Lv 4 (角色 Lv 10)</td>
-            <td><strong>30 精魂</strong> · <strong>全程保留不拿掉！</strong></td>
-            <td>按 <code>G</code> 開啟常駐，<strong>從 Act 1 一路用到終局都不要拿掉！</strong> 放火牆／火山自動飛出狂靈追怪咬</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">冷酷之宴 (Grim Feast)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · <strong>精魂</strong> Lv 4+</td>
-            <td><strong>30 精魂</strong> · 正常升滿</td>
-            <td>1.0 已重製為群體復活召喚物；護盾救急請改開 <strong>恢復期 (Convalescence · 30精魂)</strong> 強制不斷充能！</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">瀆神 (Blasphemy)</span></td>
-            <td><strong>神秘學 (Occult)</strong> · <strong>精魂</strong> Lv 8+</td>
-            <td><strong>60 精魂/個</strong> · 智慧</td>
-            <td><strong>薩滿專屬爽點！</strong> 串 <code>元素要害</code>（＋<code>時空鎖鏈</code>）變自動光環，走路降抗＋緩怪</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">緊急時刻 (Time of Need)</span></td>
-            <td><strong>戰士 / 力量</strong> · <strong>精魂</strong> Lv 8 (<strong>角色 Lv 26 · Act 3</strong>)</td>
-            <td><strong>30 精魂</strong> · 38 力 / 17 智</td>
-            <td>Lv 26 開啟，定時自動回血＋<strong>清除詛咒與元素異常</strong>，完美彌補空護符欄位！</td>
-          </tr>
-          <tr>
-            <td><span class="gem spirit">恢復期 (Convalescence)</span> / <span class="gem spirit">閃現 (Blink)</span></td>
-            <td><strong>元素 (Elemental)</strong> · <strong>精魂</strong></td>
-            <td>30 / 60 精魂（選用）</td>
-            <td>精魂 600+ 選配：<code>恢復期</code> 強制護盾充能；<code>閃現</code> 讓翻滾變瞬移穿牆</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <!-- 4. 分階段連線 -->
-    <section id="stages">
-      <h2>四、1 級到異界：分階段技能連線與實戰教學</h2>
-      <div class="tabs">
-        <button class="tab-btn active" data-tab="s1">階段 1：Act 1 (Lv 1–16)</button>
-        <button class="tab-btn" data-tab="s2">階段 2：Act 2–3 (Lv 17–45)</button>
-        <button class="tab-btn" data-tab="s3">階段 3：Act 4–6 (Lv 46–65)</button>
-        <button class="tab-btn" data-tab="s4">階段 4：T1–T15 異界起步 (≤5D)</button>
-        <button class="tab-btn" data-tab="s5" style="border-color:#f59e0b;color:#fde68a;">階段 5：★ 最終完全體 (T16/巔峰王 100D+)</button>
-      </div>
-
-      <div id="s1" class="tab-pane active">
-        <p>進城先買把 <strong>權杖 (Rattling Sceptre)</strong> 拿免費 2 隻骷髏戰士。拿到 Lv 3 寶石立刻切 <strong>神秘學</strong> 刻 <code>骷髏縱火者</code>，打完迷霧之王拿 +30 精魂切 <strong>元素</strong> 開 <code>憤怒狂靈</code>！</p>
-        <ul>
-          <li><span class="gem minion">骷髏縱火者</span>：<span class="gem sup">多重射擊 I</span> + <span class="gem sup">疾速攻擊 I</span>（3孔補 <span class="gem sup">元素武裝 I</span>）</li>
-          <li><span class="gem minion">骷髏戰士 (權杖內建)</span>：<span class="gem sup">肉盾 I</span> + <span class="gem sup">臨終恐息</span></li>
-          <li><span class="gem skill">烈焰之牆 (壓 Lv 1–3)</span>：<span class="gem sup">堡壘 I</span> + <span class="gem sup">秘能爆發</span></li>
-          <li><span class="gem spirit">憤怒狂靈 (30精魂)</span>：<span class="gem sup">豢養狂熱 I</span> + <span class="gem sup">煉獄軍團 I</span></li>
-        </ul>
-      </div>
-
-      <div id="s2" class="tab-pane">
-        <p>Act 2 第一次昇華點出 <strong>神聖流向 (Sacred Flow)</strong> 並清空護符欄位！精魂瞬間暴衝。<strong>★ <code>憤怒狂靈</code> 與 <code>烈焰之牆</code> 全程保留不要拿掉！</strong>（<code>骷髏牧師</code> 在 1.0 需 <strong>Lv 52</strong> 才解鎖，Act 2–3 尚未開放）</p>
-        <ul>
-          <li><span class="gem minion">骷髏縱火者</span>：Act 2 串 <span class="gem sup">多重射擊 I [T1]</span> + <span class="gem sup">疾速攻擊 I [T1]</span> + <span class="gem sup">元素武裝 I [T1]</span>；Act 3 拿到 T3 立刻補 <span class="gem sup">豢養狂熱 I [T3]</span>！</li>
-          <li><span class="gem spirit">憤怒狂靈 (30精魂 · 保留！)</span>：Act 2 串 <span class="gem sup">煉獄軍團 I [T2]</span> + <span class="gem sup">元素武裝 I [T1]</span> + <span class="gem sup">疾速攻擊 I [T1]</span>（Act 3 補 <span class="gem sup">豢養狂熱 I [T3]</span>）；搭配 <span class="gem skill">烈焰之牆 (壓 Lv 1–3)</span> 觸發</li>
-          <li><span class="gem skill">劇痛獻祭 (Lv 14)</span>：<span class="gem sup">延長持續時間 I [T1]</span> + <span class="gem sup">增幅光環 I [T1]</span>；<span class="gem skill">元素要害</span>：<span class="gem sup">專注詛咒 [T2]</span>（Act 3 補 <span class="gem sup">詛咒地面 [T3]</span>）</li>
-          <li><span class="gem spirit">恢復期 (Convalescence · 30)</span> + <span class="gem spirit">緊急時刻 (Lv 26 / Act 3 起開 · 30)</span>：強制護盾充能＋定時解異常與回血</li>
-        </ul>
-      </div>
-
-      <div id="s3" class="tab-pane">
-        <p>Act 4–5 拿滿劇情精魂＋4 空欄 <code>寶石之源</code> 腰帶，總精魂破 <strong>400–500+</strong>！點出第 2 昇華 <strong>季節循環</strong>（走路自動全元素曝曬），開出 <strong>瀆神自動詛咒光環</strong>，加入 2 隻 <strong>骷髏風暴法師 (Lv 41 解鎖)</strong> 上感電，並於 <strong>Lv 52 解鎖後補 1–2 隻骷髏牧師</strong>！（<code>憤怒狂靈</code> 與 <code>烈焰之牆</code> 持續保留！）</p>
-        <ul>
-          <li><span class="gem spirit">瀆神 (60精魂)</span>：<span class="gem skill">元素要害 (Elemental Weakness)</span> + <span class="gem sup">增幅光環 I/II</span> + <span class="gem sup">增強詛咒</span></li>
-          <li><span class="gem minion">骷髏風暴法師 (Lv 41 · 2隻)</span>：<span class="gem sup">閃電同調 (Lightning Attunement)</span> + <span class="gem sup">出價 I (Bidding I)</span> + <span class="gem sup">疾速施法 I</span></li>
-          <li><span class="gem minion">骷髏牧師 (Lv 52 解鎖 · 1–2隻)</span>：<span class="gem sup">肉盾 I</span> + <span class="gem sup">臨終恐息</span></li>
-          <li><strong>高階工匠石優先序：</strong> ① <code>骷髏縱火者</code> 4→5 孔 ② <code>憤怒狂靈</code> 4 孔 ③ <code>瀆神</code> 4 孔</li>
-        </ul>
-      </div>
-
-      <div id="s4" class="tab-pane">
-        <div class="card tip" style="margin-bottom:12px;">
-          <div class="card-title">終局 600 精魂滿編範例（同場 26–30 隻大軍＋全自動光環！）</div>
-          <p style="margin:0;">光環共 210 精魂（<code>瀆神雙詛咒 120</code> + <code>冷酷之宴 30</code> + <code>憤怒狂靈 30</code> + <code>緊急時刻 30</code>）＋ 剩餘 <strong>390+ 精魂</strong>全灌召喚大軍（2 牧師 + 2 風暴法師 + <strong>10–14+ 縱火者</strong> + 2 免費戰士 + 10–12 狂靈）！</p>
-        </div>
-        <table>
-          <thead><tr><th>技能</th><th>精魂 / 數量</th><th>終局推薦 5–6 連輔助寶石</th></tr></thead>
-          <tbody>
-            <tr><td><span class="gem minion">骷髏縱火者</span></td><td>剩餘全部 (10–14+隻)</td><td><span class="gem sup">多重射擊 II</span> <span class="gem sup">疾速攻擊 II</span> <span class="gem sup">豢養狂熱 II</span> <span class="gem sup">元素武裝 II</span> <span class="gem sup">火焰穿透 II</span></td></tr>
-            <tr><td><span class="gem minion">骷髏風暴法師</span></td><td>2–3 隻 (感電)</td><td><span class="gem sup">過載</span> <span class="gem sup">連鎖</span> <span class="gem sup">疾速施法 II</span> <span class="gem sup">元素武裝 II</span></td></tr>
-            <tr><td><span class="gem minion">骷髏牧師</span></td><td>1–2 隻 (補血復活)</td><td><span class="gem sup">臨終恐息</span> <span class="gem sup">肉盾 II</span> <span class="gem sup">元素軍隊</span></td></tr>
-            <tr><td><span class="gem spirit">瀆神</span></td><td>60–120 精魂</td><td><span class="gem skill">元素要害</span> <span class="gem skill">時空鎖鏈</span> <span class="gem sup">增幅光環 II</span> <span class="gem sup">增強詛咒</span></td></tr>
-            <tr><td><span class="gem spirit">憤怒狂靈</span></td><td>30 精魂</td><td><span class="gem sup">豢養狂熱 II</span> <span class="gem sup">疾速攻擊 II</span> <span class="gem sup">元素武裝 II</span> <span class="gem sup">煉獄軍團 II/III</span></td></tr>
-            <tr><td><span class="gem spirit">冷酷之宴</span> / <span class="gem spirit">緊急時刻</span></td><td>各 30 精魂</td><td><code>緊急時刻</code> 串 <span class="gem sup">冷卻時間恢復 I (Cooldown Recovery I)</span> 縮短解異常冷卻</td></tr>
-            <tr><td><span class="gem skill">烈焰之牆</span> / <span class="gem skill">劇痛獻祭</span></td><td>0 精魂</td><td>火牆串 <span class="gem sup">堡壘 II</span> <span class="gem sup">秘能爆發</span>；獻祭串 <span class="gem sup">延長持續時間 II</span> <span class="gem sup">召喚物專精</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    
-      <div id="s5" class="tab-pane">
-        <p><strong>真正畢業最終完全體（T16 汙染紅圖／T4 巔峰頭目 · ~100D → 上不封頂）：</strong>所有主動、精魂光環、昇華自帶與武器／裝備自帶技能皆已確定鎖死串法（不模稜兩可）：</p>
-        <h3>Endgame 完全體技能與精魂連線總表（含昇華／武器自帶技能・確定版）</h3>
-      <table>
-        <thead><tr><th>技能</th><th>來源與精魂定位</th><th>確定版 5–6 連輔助寶石（≤5D → 100D+ 血脈升級）</th></tr></thead>
-        <tbody>
-          <tr><td><strong>骷髏縱火者 (Skeletal Arsonist)</strong></td><td>主動 · 剩餘全部精魂（10 / 14 / 18 隻）</td><td><code>多重射擊 II</code> + <code>疾速攻擊 II</code> + <code>豢養狂熱 II</code> + <code>元素武裝 II</code> + <strong><code>火焰穿透 II</code>（≤5D）→ <code>達拉的渴望 (Dialla's Desire)</code>（100D+）</strong></td></tr>
-          <tr><td><strong>骷髏戰士 (Skeletal Warrior)</strong></td><td><strong>雜響權杖自帶</strong> · 0 精魂（2 隻祭品）</td><td><code>肉盾 II</code> + <code>臨終恐息</code> + <code>元素軍隊</code>（免費前排＋<code>劇痛獻祭</code> 祭品）</td></tr>
-          <tr><td><strong>骷髏風暴法師 (Skeletal Storm Mage)</strong></td><td>主動 · 固定分配 2 隻（自動上感電）</td><td><code>閃電同調</code> + <code>連鎖 III</code> + <code>疾速施法 II</code> + <code>元素武裝 II</code></td></tr>
-          <tr><td><strong>骷髏牧師 (Skeletal Cleric)</strong></td><td>主動 · 固定分配 1 隻（補血復活）</td><td><code>臨終恐息</code> + <code>肉盾 II</code> + <code>元素軍隊</code></td></tr>
-          <tr><td><strong>憤怒狂靈 (Raging Spirits)</strong></td><td>精魂 · 30 精魂（隨火牆自動召喚）</td><td><code>豢養狂熱 II</code> + <code>疾速攻擊 II</code> + <code>元素武裝 II</code> + <code>煉獄軍團 II</code></td></tr>
-          <tr><td><strong>瀆神 (Blasphemy)</strong></td><td>精魂 · 固定 60 精魂（自動詛咒光環）</td><td>固定串 <strong><code>元素要害 (Elemental Weakness)</code></strong> + <code>增幅光環 II</code> + <code>增強詛咒</code>（單詛咒省精魂多招 2 隻縱火者）</td></tr>
-          <tr><td><strong>緊急時刻 (Time of Need)</strong></td><td>精魂 · 30 精魂（抵銷空護符欄解控）</td><td>固定串 <code>冷卻時間恢復 I</code></td></tr>
-          <tr><td><strong>冷酷之宴 ＋ 恢復期</strong></td><td>精魂 · 各 30 精魂（復活＋救護盾）</td><td><code>冷酷之宴</code>：固定裸開<br><code>恢復期</code>：固定串 <code>冷卻時間恢復 I</code></td></tr>
-          <tr><td><strong>烈焰之牆 ＋ 劇痛獻祭</strong></td><td>主動 · 0 精魂（烈焰之牆壓 Lv 3）</td><td><code>烈焰之牆</code>：<code>堡壘 II</code> + <code>秘能爆發</code> + <code>延長持續時間 II</code><br><code>劇痛獻祭</code>：<code>延長持續時間 II</code> + <code>增幅光環 II</code> + <code>召喚物專精</code></td></tr>
-        </tbody>
-      </table>
-      </div>
-    </section>
-
-    <!-- 5. 天賦樹 -->
-    <section id="tree">
-      <h2>五、官方 1.0 天賦樹核心路線圖（共 123 點 · 1–23 目標（含 4 珠寶洞））</h2>
-      <div class="tree-box">
-        <img src="assets/shaman-spirit-minion-army-1.0-tree.svg" alt="德魯伊薩滿海量精魂召喚大軍 1.0 天賦樹核心路線" />
-      </div>
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title">分段點法順序（對應上圖編號 1–23 目標（含 4 珠寶洞） · 官方繁中名稱）</div>
-          <ol>
-            <li><strong>階段 1 (Act 1–2 · 編號 1–4)：</strong> ① <code>鼓舞領導 (Emboldening Lead)</code>（近期擊中時召傷 +30%）→ ② <code>殞落狂熱 (Restless Dead)</code>（復甦 +25%）→ ③ <code>人海戰術 (Growing Swarm)</code>（召喚範圍／冷卻 +20%）→ ④ <code>草根指揮官 (Profane Commander)</code>（存在範圍 +30%、精魂 +4%）。</li>
-            <li><strong>階段 2 (Act 2–4 · 編號 5–12)：</strong> ⑤ <code>結晶血肉 (Crystalline Flesh)</code> → ⑥ <code>惡毒療癒 (Vile Mending)</code> → ⑦ <code>無情殞落者 (Relentless Fallen)</code> → ⑧ <code>掘墓者 (Gravedigger)</code> → ⑨ <code>消耗軍團 (Expendable Army)</code> → ⑩ <code>秩序使者 (Bringer of Order)</code> → ⑪ <code>無聲守護者 (Silent Guardian)</code> → ⑫ <code>神聖保護者 (Holy Protector)</code>。</li>
-            <li><strong>階段 3 (Act 5 與異界 · 編號 13–15)：</strong> ⑬ <code>恐懼領主 (Lord of Horrors)</code>（召喚保留效用 +12%）→ ⑭ <code>黑暗左手 (Left Hand of Darkness)</code> → ⑮ <code>暗黑右手 (Right Hand of Darkness)</code>（召喚範圍 +20%、凋零）。</li>
-          <li><label><input type="checkbox" data-key="sha-p16"> <strong>16. 純粹能量 (Pure Energy)</strong> — +30% 最大能量護盾、+10 智慧（Endgame 延伸）</label></li>
-          <li><label><input type="checkbox" data-key="sha-p17"> <strong>17. 破冰者 (Icebreaker)</strong> — 50% 最大 ES 加到冰凍門檻（抵銷空護符欄）</label></li>
-          <li><label><input type="checkbox" data-key="sha-p18"> <strong>18. 融合 (Melding)</strong> — +40% 最大能量護盾、-10% 最大魔力</label></li>
-          <li><label><input type="checkbox" data-key="sha-p19"> <strong>19. 異能之志 (Eldritch Will)</strong> — 15% 最大 ES 加到暈眩與異常門檻、+3% 生命/魔力/ES</label></li>
-          <li><label><input type="checkbox" data-key="sha-p20"> <strong>20. 珠寶插槽 ① ([Jewel] Socket)</strong> — 主幹旁僅 1 點（≤5D 藍玉 → 極限 信仰棱鏡 +3）</label></li>
-          <li><label><input type="checkbox" data-key="sha-p21"> <strong>21. 珠寶插槽 ② ([Jewel] Socket)</strong> — 100D+ 插 力抗黑暗 (+12 精魂＋召傷)</label></li>
-          <li><label><input type="checkbox" data-key="sha-p22"> <strong>22. 珠寶插槽 ③ ([Jewel] Socket)</strong> — 4 詞 ES / 召傷 / 召速 / 格擋藍玉</label></li>
-          <li><label><input type="checkbox" data-key="sha-p23"> <strong>23. 珠寶插槽 ④ ([Jewel] Socket)</strong> — Lv 100 鏡子級藍玉或 從無到有</label></li>
-            <li><strong>路線外：</strong> 剩餘點數投資 <strong>能量護盾 (% ES)</strong>、<strong>格擋</strong>、<strong>存在範圍</strong> 與 <strong>珠寶孔</strong>。</li>
-          </ol>
-        </div>
-        <div class="card">
-          <div class="card-title">路線外可選與塗油建議</div>
-          <ul>
-            <li><strong>避雷提醒：</strong> <code>Self Sacrificing</code>（路線外）召喚保留效用 +40%，但所有技能精魂保留效用 -20%，會讓 <code>瀆神</code> 等非召喚光環變貴，滿編光環流<strong>不要點</strong>。</li>
-            <li><code>Fleshcrafting</code>、<code>Long Distance Relationship</code>：路線外可選。</li>
-            <li><strong>項鍊塗油 (Anoint)：</strong> 路線已包含恐懼領主與草根指揮官，塗油改選能量護盾或格擋大點。</li>
-          </ul>
-        </div>
-      </div>
-
-      <h3>過路小點屬性選擇（+5 屬性點怎麼選？）</h3>
-      <div class="card tip" style="margin-bottom:10px;">
-        <div class="card-title">一句話黃金法則：無腦主點「智慧 (Int)」為主，缺多少「力量 / 敏捷」裝寶石再點幾顆補齊就好！</div>
-        <p style="margin:0; font-size:13.5px;">前期先把過路小點都選 <strong>智慧</strong>，遇到紅／綠輔助或 <code>緊急時刻</code> 裝不上去時再改 1–2 顆補力／敏；隨時可找城鎮 <strong>黑衣幽魂 (The Hooded One)</strong> 花金幣洗回智慧。</p>
-      </div>
-      <table>
-        <thead><tr><th>屬性</th><th>建議佔比 / 目標值</th><th>用途與實戰說明</th></tr></thead>
-        <tbody>
-          <tr><td><strong>智慧 (Intelligence) ★主力</strong></td><td><strong>約 75–85% 小點</strong>（終局 <strong>200–240+</strong>）</td><td>核心骷髏、<code>瀆神</code>、<code>冷酷之宴</code>、<code>憤怒狂靈</code>、<code>劇痛獻祭</code> 與純 ES 防具／權杖全吃高智慧，同時加最大魔力</td></tr>
-          <tr><td><strong>力量 (Strength) 少量補齊</strong></td><td><strong>約 10–15% 小點</strong>（補到 <strong>70–130</strong>）</td><td>滿足 <code>緊急時刻 (Time of Need)</code>、紅孔輔助（<code>肉盾</code> / <code>煉獄軍團</code> / <code>元素武裝</code>）與權杖／盾牌需求，順便撐血量</td></tr>
-          <tr><td><strong>敏捷 (Dexterity) 剛好夠用</strong></td><td><strong>約 5–10% 小點</strong>（<strong>30–55</strong> 就夠）</td><td>僅給綠孔輔助（<code>多重射擊</code> / <code>疾速攻擊</code> / <code>連鎖</code> / <code>冷卻時間恢復 I</code>），後期裝備補到敏捷即可洗回智慧</td></tr>
-        </tbody>
-      </table>
-    
-      <div style="margin-top:18px;padding-top:14px;border-top:1px solid #334155;">
-        <h3>Endgame 完全體天賦樹與珠寶洞配置（Lv 80 → 100）</h3>
-      <table>
-        <thead><tr><th>階段</th><th>點數進度</th><th>延伸大點、珠寶洞與稀有／傳奇珠寶配置</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Lv 1–80 核心幹道</strong></td><td>123 點（第五節路線）</td><td>沿用第五節 1–23 目標（含 4 珠寶洞）官方路線（涵蓋召喚傷、精魂、全抗、格擋、保留）。</td></tr>
-          <tr><td><strong>Lv 80–90（≤5D）</strong></td><td>+26 點（總 103 點）</td><td>延伸 <code>Pure Energy</code> 與 <code>破冰者 (Icebreaker)</code>（路線外／可選，+50% ES 轉冰凍門檻抵銷空護符欄！）＋ 開 <strong>2 珠寶洞</strong>（1pt＋5pt）插 2 顆藍玉（<code>% ES / % 召傷 / % 召速 / % 召血</code>）。</td></tr>
-          <tr><td><strong>Lv 90–95（~100D）</strong></td><td>+9 點（總 112 點）</td><td>延伸 <code>融合 (Melding)</code>（路線外／可選：+40% ES）＋ 開第 <strong>3 珠寶洞</strong>（5pt）：① <code>力抗黑暗 (Against the Darkness)</code>（精魂直衝 616）＋ ②③ 2 顆 4 詞格擋／ES／召傷藍玉。</td></tr>
-          <tr><td><strong>Lv 95–100（上不封頂）</strong></td><td>+11 點（總 123 點）</td><td>補 <code>異能之志 (Eldritch Will)</code>（路線外／可選，補暈眩與異常門檻）＋ 開第 <strong>4 珠寶洞</strong>（6pt）：① <code>信仰棱鏡 (Prism of Belief)</code>（<code>+3 骷髏縱火者</code>）＋ ② 極品 <code>力抗黑暗</code>（精魂 673）＋ ③④ 2 顆鏡子藍玉（可選 <code>從無到有 (From Nothing)</code> 路線外／可選省點）。</td></tr>
-          <tr><td><strong>項鍊塗油 (Anoint)</strong></td><td>—</td><td>路線已含恐懼領主與草根指揮官，塗油選高價值 ES 或格擋大點（如 <code>Dampening Shield</code> 路線外／塗油）。</td></tr>
-        </tbody>
-      </table>
-      </div>
-    </section>
-
-    <!-- 6. 裝備 -->
-    <section id="gear">
-      <h2>六、裝備與市集採購完整路線（Act 1–6 拓荒 → Endgame 三價位畢業）</h2>
-
-      <div class="card tip" style="margin-bottom:14px;">
-        <div class="card-title">拓荒崇高石花費原則（打到 1–23 目標（含 4 珠寶洞） 顆崇高這樣花，第 1–6 章無腦輾壓！）</div>
-        <p style="margin:0; font-size:13.5px;">拓荒期在交易聯盟通常會撿到 <strong>3–15+ 顆崇高石 (Exalted Orb)</strong>（1.0 行情：<code>1 混沌石 ≈ 2.3 崇高</code>、<code>3 點金 ≈ 1 崇高</code>）。<strong>千萬別拿崇高亂點過渡裝備</strong>，按下方順位直接花 1–5 崇高去市集買核心裝，推圖與打王體感直接起飛！<br/>第一次用國際服市集買裝？先看 → <a href="../07-economy/trade-guide-1.0.html" style="color:var(--gold);font-weight:700;">PoE2 1.0 非同步即時直購與崇高換點金教學 →</a></p>
-      </div>
-
-      <h3>拓荒崇高石採購順序（點擊右側按鈕直接開國際服市集！）</h3>
-      <table>
-        <thead>
-          <tr><th>順位 / 章節</th><th>推薦裝備（繁中 / English）</th><th>預估預算</th><th>實際效益與選購重點</th><th>國際服市集</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>① 第 1 顆崇高必買</strong><br><span style="color:var(--muted);font-size:12px;">Act 1–3 · Lv 1+</span></td>
-            <td><span class="gem unique">晨曦之擁 (Enfolding Dawn)</span><br><code>Pilgrim Vestments</code></td>
-            <td><strong>約 1 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1–3 點金)</span></td>
-            <td><strong>拓荒第一神衣！</strong> Lv 1 就能穿，直接白送 <strong>+100 精魂</strong> ＋ 11–14% 全元素抗，Act 1 就多招 3 隻縱火者！（注意：智慧不再加魔力，<code>烈焰之牆</code> 記得壓 Lv 1–3 省魔）</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Enfolding%20Dawn%22%2C%22type%22%3A%22Pilgrim%20Vestments%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
-          </tr>
-          <tr>
-            <td><strong>② 跑圖體感質變</strong><br><span style="color:var(--muted);font-size:12px;">Act 1–4 · Lv 1+</span></td>
-            <td><span class="gem unique">苦行之履 (Wanderlust)</span><br><code>Wrapped Sandals</code></td>
-            <td><strong>約 1 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1–3 點金)</span></td>
-            <td>Lv 1 直接拿 <strong>20% 移動速度</strong> ＋ <strong>免疫緩速 (Unaffected by Slows)</strong>！跑圖與躲王地板招超順暢，一路穿到 Act 4–5 都不用換。</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Wanderlust%22%2C%22type%22%3A%22Wrapped%20Sandals%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
-          </tr>
-          <tr>
-            <td><strong>③ 傷害翻倍核心</strong><br><span style="color:var(--muted);font-size:12px;">Act 2–3 · Lv 15–35</span></td>
-            <td><strong>黃權杖 / 黃頭盔</strong><br><code>+2 全部召喚物技能等級</code></td>
-            <td><strong>各 1–2 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1 點金起)</span></td>
-            <td>召喚物每 +1 等級約提升 <strong>12–15% 傷害與血量</strong>！花 2 崇高買一把 +2 權杖＋一頂 +1~2 頭盔，Act 2 賈曼拉與 Act 3 頭目直接秒融。</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
-          </tr>
-          <tr>
-            <td><strong>④ 薩滿專屬外掛</strong><br><span style="color:var(--muted);font-size:12px;">Act 3–5 · Lv 44+</span></td>
-            <td><span class="gem unique">寶石之源 (Bijouborne)</span><br><code>Double Belt</code></td>
-            <td><strong>約 2–4 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(10 點金～1 混沌)</span></td>
-            <td><strong>1.0 薩滿最強神腰！</strong> 挑<strong>基底自帶 2 護符欄</strong>的版本，加上詞綴 <strong>額外 +2 護符欄 ＝ 總共 4 空欄</strong>，配 <code>神聖流向</code> 一條腰帶直接白賺 <strong>+160 精魂</strong>！</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2582079000%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
-          </tr>
-          <tr>
-            <td><strong>⑤ 選配雙持爆發</strong><br><span style="color:var(--muted);font-size:12px;">Act 1–3 · Lv 10+</span></td>
-            <td><span class="gem unique">壕溝之音 (Trenchtimbre)</span><br><code>Spiked Club</code></td>
-            <td><strong>約 4–5 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(2 混沌)</span></td>
-            <td>主手單手錘 <strong>+1~2 全部召喚物技能等級</strong>！搭配副手 <code>雜響權杖</code> 在 Act 2 就輕鬆達成 <strong>+3~4 召喚物等級</strong>（若覺生存吃緊可換回盾牌）。</td>
-            <td><a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Trenchtimbre%22%2C%22type%22%3A%22Spiked%20Club%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">市集查價</a></td>
-          </tr>
-          <tr>
-            <td><strong>⑥ 生存防禦救星</strong><br><span style="color:var(--muted);font-size:12px;">Act 4–6 · 進異界</span></td>
-            <td><span class="gem unique">鬧鬼 (Ghostwrithe)</span>（胸）<br><span class="gem unique">橡誓者 (Oaksworn)</span>（盾）</td>
-            <td><strong>各 1–2 崇高</strong><br><span style="color:var(--muted);font-size:12px;">(1 點金起)</span></td>
-            <td><code>鬧鬼</code>：+100 ES ＋ +30% 混抗 ＋ <strong>35% 最大生命轉能量護盾</strong>，搭 <code>恢復期 (Convalescence)</code> 強制護盾充能硬成鋼板；<code>橡誓者</code>：高格擋＋+20% 混抗＋50% 生命回復率（1.0 已無 +50 精魂，但仍是最便宜硬盾）。</td>
-            <td>
-              <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ghostwrithe%22%2C%22type%22%3A%22Tattered%20Robe%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 8px;font-size:12px;text-decoration:none;white-space:nowrap;display:inline-block;margin-bottom:4px;">鬧鬼</a>
-              <a class="trade-btn" target="_blank" rel="noopener" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Oaksworn%22%2C%22type%22%3A%22Sigil%20Crest%20Shield%22%2C%22filters%22%3A%7B%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22max%22%3A3%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" style="padding:4px 8px;font-size:12px;text-decoration:none;white-space:nowrap;display:inline-block;">橡誓者</a>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-      <p style="font-size:13px; color:var(--muted); margin-top:8px;">
-        <strong>省錢避坑：</strong> 不必花 7–10 崇高買 <code>金縷帽</code>（買 1 崇高 <code>+2 召喚頭</code>＋抗性戒更強）；終局神鞋 <span class="gem unique">烏勒爾之骨 (Bones of Ullr)</span> 約 45+ 崇高（20 混沌），留到異界 T10+ 再買即可 → <a target="_blank" rel="noopener" style="color:var(--gold);" href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Bones%20of%20Ullr%22%2C%22type%22%3A%22Lattice%20Sandals%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D">查詢烏勒爾之骨</a>
-      </p>
-
-      <h3>各部位中後期詞綴優先級</h3>
-      <table>
-        <thead><tr><th>部位</th><th>優先詞綴 (繁中 / English)</th></tr></thead>
-        <tbody>
-          <tr><td><strong>腰帶 (Belt) ★關鍵</strong></td><td><strong>最多護符欄位 (<code>Has # Charm Slot</code>)</strong>！中後期直接買 <span class="gem unique">寶石之源 (Bijouborne)</span>（4 空欄 = +160 精魂）或終局 5–6 空欄高階腰帶並清空護符；其餘補生命與抗性</td></tr>
-          <tr><td><strong>權杖 (Sceptre)</strong></td><td><strong>全部召喚物技能 +# 等級</strong> ＞ <strong>高精魂 (160–210+)</strong> ＞ 存在範圍內盟友增傷 / 攻速 / 額外火傷</td></tr>
-          <tr><td><strong>副手盾牌 (Shield)</strong></td><td>高格擋 ＋ 高 ES ＋ 生命 ＋ 抗性（缺抗與生存用 <span class="gem unique">橡誓者 Oaksworn</span>；拚前期火力可主手 <span class="gem unique">壕溝之音</span>＋副手權杖）</td></tr>
-          <tr><td><strong>頭盔 / 項鍊 / 胸甲</strong></td><td>頭盔找 <strong>+1~2 召喚物等級</strong>；項鍊找 <strong>+1~3 召喚物等級 + 精魂</strong> (<code>日耀項鍊 Solar Amulet</code>)；胸甲前期穿 <span class="gem unique">晨曦之擁</span>、後期換 <span class="gem unique">鬧鬼</span> 或 <strong>高 ES + 精魂</strong></td></tr>
-          <tr><td><strong>鞋子 / 戒指 / 手套</strong></td><td>前期穿 <span class="gem unique">苦行之履</span>，後期換 25–35% 移速或 <span class="gem unique">烏勒爾之骨</span>；戒找 <code>紫晶戒指 Amethyst Ring</code> 與 <code>潛能之戒 Unset Ring</code>（多 1 技能孔！）</td></tr>
-        </tbody>
-      </table>
-
-      <h3>本機 CLI 一鍵即時查價指令</h3>
-      <div class="cmd-box">
-        <code>node tools/cli.mjs trade 晨曦之擁 --live --limit 5</code>
-        <button class="copy-btn">複製</button>
-      </div>
-      <div class="cmd-box">
-        <code>node tools/cli.mjs trade --stat "擁有#護符欄位>=2" --live --limit 5</code>
-        <button class="copy-btn">複製</button>
-      </div>
-      <div class="cmd-box">
-        <code>node tools/cli.mjs trade --stat "全部召喚物技能等級>=2" --live --limit 5</code>
-        <button class="copy-btn">複製</button>
-      </div>
-      <div class="cmd-box">
-        <code>node tools/cli.mjs trade --stat "全部召喚物技能等級>=3" --stat "精魂>=40"</code>
-        <button class="copy-btn">複製</button>
-      </div>
-    
-      <div style="margin-top:18px;padding-top:14px;border-top:1px solid #334155;">
-        <h3>Endgame 三價位裝備重點與國際服直購市集</h3>
-      <div style="padding:12px 14px;border:1px solid #334155;border-radius:10px;background:rgba(15,23,42,.55);margin-bottom:12px;">
-        <ul style="margin:0;padding-left:18px;">
-          <li><strong>🟢 T1–T15 異界起步（≤5D）：</strong>先收 4 空護符欄 <code>寶石之源 (Bijouborne)</code>（1 崇高起，+160 免費精魂）、<code>烏勒爾之骨 (Bones of Ullr)</code>、<code>史瓦林 (Svalinn)</code>、<code>奧爾羅斯的決心 (Olroth's Resolve)</code>、<code>鬧鬼</code>；金裝補 <code>+3</code> 權杖、<code>+2</code> 頭與 <code>潛能之戒</code>。</li>
-          <li><strong>🟠 T16／巔峰王畢業（~100D）：</strong>優先搶買 <code>元素的庇護 (Prism Guardian)</code>（2–10D 稀缺）、<code>達拉的渴望 (Dialla's Desire)</code>（66.05D）、3 護符欄高 roll <code>獨創 (Ingenuity)</code>（+120 免費精魂＋雙戒 28–30%）、高精魂 <code>賭神芬多 (Ventor's Gamble)</code>、<code>力抗黑暗</code>；金裝延後換 <code>+4</code> 權杖、520+ ES 精魂胸（或 <code>不敗亡者 (Morior Invictus)</code>）。</li>
-          <li><strong>🟣 最終完全體（上不封頂）：</strong><code>信仰棱鏡 (Prism of Belief)</code>（<code>+3 骷髏縱火者</code>）、<code>卡蘭德之觸 (Kalandra's Touch)</code> 配 3 欄 30% <code>獨創</code> 複製滿精魂 <code>賭神芬多</code>、鏡子級 <code>+5</code> 權杖與 780+ ES 精魂胸。</li>
-        </ul>
-      </div>
-        <div class="eg-trade-links" style="margin-top:10px;padding:12px 14px;border:1px solid #334155;border-radius:10px;background:rgba(15,23,42,.45);">
-        <div style="font-weight:700;margin-bottom:6px;">🛒 Endgame 裝備與珠寶「國際服即時直購 (Instant Buyout)」市集連結</div>
-        <div style="margin:6px 0;"><strong style="display:inline-block;min-width:110px;">🟢 T1–T15 起步 (≤5D)：</strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Bijouborne%22%2C%22type%22%3A%22Double%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 寶石之源 (Bijouborne)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Bones%20of%20Ullr%22%2C%22type%22%3A%22Lattice%20Sandals%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 烏勒爾之骨 (Bones of Ullr)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Svalinn%22%2C%22type%22%3A%22Crucible%20Tower%20Shield%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 史瓦林 (Svalinn)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Olroth's%20Resolve%22%2C%22type%22%3A%22Ultimate%20Life%20Flask%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 奧爾羅斯的決心 (Olroth's Resolve)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2482852589%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Sapphire%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 召喚藍玉珠寶 (ES+召喚傷)</a></div>
-        <div style="margin:6px 0;"><strong style="display:inline-block;min-width:110px;">🟠 T16/巔峰王 (~100D)：</strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Prism%20Guardian%22%2C%22type%22%3A%22Intricate%20Crest%20Shield%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 元素的庇護 (Prism Guardian)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22type%22%3A%22Dialla's%20Desire%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 達拉的渴望 (Dialla's Desire)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ingenuity%22%2C%22type%22%3A%22Utility%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 獨創 (Ingenuity)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Ventor's%20Gamble%22%2C%22type%22%3A%22Gold%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 賭神芬多 (Ventor's Gamble)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Morior%20Invictus%22%2C%22type%22%3A%22Grand%20Regalia%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 不敗亡者 (Morior Invictus)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Against%20the%20Darkness%22%2C%22type%22%3A%22Time-Lost%20Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 力抗黑暗 (Against the Darkness)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A4%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 +4 召喚等級權杖</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A35%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 +3 召喚等級＋精魂項鍊</a></div>
-        <div style="margin:6px 0;"><strong style="display:inline-block;min-width:110px;">🟣 最終完全體（上不封頂）：</strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Prism%20of%20Belief%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 信仰棱鏡 (Prism of Belief)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Kalandra's%20Touch%22%2C%22type%22%3A%22Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 卡蘭德之觸 (Kalandra's Touch)</a><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22From%20Nothing%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" style="display:inline-block;margin:3px 5px 3px 0;padding:3px 9px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:12.5px;text-decoration:none;">🛒 從無到有 (From Nothing)</a></div>
-      </div>
-      <p style="font-size:12.5px;color:var(--muted);margin-top:8px;"><strong>代價提醒：</strong>薩滿腰帶取捨：4 欄 <code>寶石之源</code> (+160 精魂) 適合 ≤5D；3 護符欄高 roll <code>獨創</code> (+120 精魂＋雙戒放大＋20% 藥劑立即生效) 在 100D+ 綜合戰力更高。</p>
-      </div>
-    </section>
-
-    <!-- 6.5 Endgame 完全體三價位 -->
-    
-
-    <!-- 7. 篩選器 -->
-    <section id="filter">
-      <h2>七、專屬客製化物品篩選器 (靈翠青金框 RGB 45 212 191)</h2>
-      <p>採用 <strong>官方 NeverSink PoE2 1.0 完整底座 ＋ 薩滿召喚置頂客製層</strong>，保留全遊戲天價通貨與 1.0 傳奇分層，同時優先以<strong>靈翠青金框</strong>高亮：權杖、ES 召喚頭盔、紋章盾、<strong>稀有腰帶（翻多護符欄位！）</strong>、<code>Solar Amulet</code>、<code>Unset Ring</code>、<code>Amethyst Ring</code> 與核心傳奇。</p>
-      <table>
-        <thead><tr><th>檔案名稱</th><th>NeverSink 底座</th><th>適用階段</th><th>直接下載</th></tr></thead>
-        <tbody>
-          <tr><td><code>07-Shaman-Minion-Campaign.filter</code></td><td>Semi-Strict</td><td>第 1–6 章劇情拓荒（高亮所有黃權杖、白藍權杖、ES 頭盔、腰帶、移速鞋）</td><td><a class="trade-btn" href="../../filters/07-Shaman-Minion-Campaign.filter" download="07-Shaman-Minion-Campaign.filter" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">下載 .filter</a></td></tr>
-          <tr><td><code>08-Shaman-Minion-EarlyMaps.filter</code></td><td>Strict</td><td>異界初期 T1–T10（黃權杖、ilvl 75+ 權杖胚子、ES 頭/盾/防具、高階腰帶與飾品）</td><td><a class="trade-btn" href="../../filters/08-Shaman-Minion-EarlyMaps.filter" download="08-Shaman-Minion-EarlyMaps.filter" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">下載 .filter</a></td></tr>
-          <tr><td><code>09-Shaman-Minion-Endgame.filter</code></td><td>Very-Strict</td><td>異界後期 T11–T15+（核心傳奇、ilvl 80+ 頂級權杖/ES 頭/腰帶/飾品胚子）</td><td><a class="trade-btn" href="../../filters/09-Shaman-Minion-Endgame.filter" download="09-Shaman-Minion-Endgame.filter" style="padding:4px 10px;font-size:12px;text-decoration:none;white-space:nowrap;">下載 .filter</a></td></tr>
-        </tbody>
-      </table>
-      <p style="font-size:13.5px; color:var(--muted); margin-top:10px;">
-        <strong>安裝方式：</strong> 將 <code>.filter</code> 檔複製到 <code>文件\My Games\Path of Exile 2\</code>，進遊戲按 <code>ESC → 選項 → 遊戲 → 物品篩選器</code> 選用即可。
-      </p>
-    </section>
-
-    <!-- 8. FAQ -->
-    <section id="faq">
-      <h2>八、常見問題排解 (FAQ)</h2>
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-title">Q1：不插護符不會很容易被冰凍或流血嗎？</div>
-          <p>① 開一顆 <code>緊急時刻 (Time of Need)</code>（30 精魂，串 <code>冷卻時間恢復 I</code>）會定時自動回血並解除元素異常與詛咒；② 高危險圖也可以留 1 格插 <code>解凍護符</code>，剩 5 格空位依然白賺 <strong>+200 精魂</strong>！</p>
-        </div>
-        <div class="card">
-          <div class="card-title">Q2：為什麼精魂夠卻招不出更多骷髏？</div>
-          <p>按 <code>C</code> 確認腰帶護符是否真的已拔除清空，按 <code>G</code> 檢查各光環保留總量與武器組 I / II 勾選狀態，並把 <code>骷髏縱火者</code> 升高等級降低單隻精魂消耗。</p>
-        </div>
-        <div class="card">
-          <div class="card-title">Q3：找不到骷髏縱火者或烈焰之牆怎麼辦？</div>
-          <p>德魯伊打開未切割寶石介面預設在原始頁籤，請點擊上方頁籤切換到 <strong>神秘學 (Occult)</strong> 刻骷髏／瀆神，切到 <strong>元素 (Elemental)</strong> 刻火牆／狂靈！</p>
-        </div>
-        <div class="card">
-          <div class="card-title">Q4：薩滿召喚跟女巫獄火師怎麼選？</div>
-          <p><strong>獄火師</strong>主打極致懶人（免費 3 地獄犬＋自動施法）；<strong>薩滿</strong>吃滿 1.0 護符 6 格紅利，精魂硬生生多 200–240 點，能<strong>同時開滿瀆神雙詛咒＋防禦光環＋翻倍大軍</strong>，中後期上限更高！</p>
-        </div>
-      </div>
-    </section>
-
-    <footer>PoE2 1.0 Conquerors of Wraeclast · 德魯伊薩滿海量精魂召喚大軍完整攻略 · 單檔離線互動版</footer>
-  </div>
-
-  <script>
-    // Stage tabs
-    document.querySelectorAll('.tab-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-        document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
-        btn.classList.add('active');
-        document.getElementById(btn.dataset.tab).classList.add('active');
-      });
-    });
-
-    // Persistent checkboxes
-    const STORE = 'poe2_shaman_minion_1_0_checks';
-    const saved = JSON.parse(localStorage.getItem(STORE) || '{}');
-    document.querySelectorAll('input[data-k]').forEach(cb => {
-      const k = cb.dataset.k;
-      if (saved[k]) { cb.checked = true; cb.closest('.check-item').classList.add('done'); }
-      cb.addEventListener('change', () => {
-        saved[k] = cb.checked;
-        cb.closest('.check-item').classList.toggle('done', cb.checked);
-        localStorage.setItem(STORE, JSON.stringify(saved));
-      });
-    });
-
-    // Copy buttons
-    document.querySelectorAll('.copy-btn').forEach(btn => {
-      btn.addEventListener('click', async () => {
-        const text = btn.previousElementSibling.textContent.trim();
-        try {
-          await navigator.clipboard.writeText(text);
-          const orig = btn.textContent;
-          btn.textContent = '已複製!';
-          setTimeout(() => { btn.textContent = orig; }, 1200);
-        } catch {}
-      });
-    });
-  </script>
-  <script src="assets/shaman-tree-data.js"></script>
-  <script src="assets/companion-data-shaman.js"></script>
-  <script src="assets/build-companion.js"></script>
-  <script>window.initBuildCompanion({ ...window.COMPANION_SHAMAN, treeData: window.SHAMAN_TREE_DATA });</script>
+<body class="" data-root="../../" data-page="kb/06-builds/shaman-spirit-minion-army-1.0">
+<a class="skip" href="#main">跳到內文</a>
+<header class="top">
+<button class="btn menu-btn" type="button" data-menu aria-expanded="false" aria-controls="side">目錄</button>
+<a class="brand" href="../../index.html">PoE2 法典<small>1.0 征服者聯盟</small></a>
+<ul class="stages"><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役</a></li><li><a href="../05-endgame/mapping-roadmap-1.0.html">輿圖路線</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">頂級頭目</a></li><li><a href="doomfletch-spiral-volley-infiltrator-1.0.html">我的流派</a></li><li><a href="../05-endgame/loot-and-selling-1.0.html">撿寶與賣錢</a></li></ul>
+<div class="top-tools"><div class="search"><input type="search" placeholder="搜尋（按 / 開始）" aria-label="搜尋全站"><div class="hits"></div></div><button class="btn" type="button" data-lang aria-pressed="false">只看中文</button></div>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="全站目錄"><ul><li><a href="../../index.html">首頁</a></li></ul><details><summary>戰役 第 1–6 章</summary><ul><li><a href="../03-campaign/acts-1-to-6-checklist.html">戰役檢查清單（永久獎勵）</a></li></ul></details><details><summary>輿圖階段</summary><ul><li><a href="../05-endgame/mapping-roadmap-1.0.html">路線圖：T1 到頂級頭目</a></li><li><a href="../05-endgame/waystones-and-tablets-1.0.html">換界石與碑牌</a></li><li><a href="../05-endgame/atlas-and-waystones.html">輿圖天賦樹</a></li><li><a href="../05-endgame/league-mechanics-1.0.html">地圖機制手冊</a></li><li><a href="../05-endgame/delirium-guide-1.0.html">譫妄與塗油</a></li><li><a href="../05-endgame/conquerors-league-1.0.html">征服者聯盟：城堡與部隊</a></li><li><a href="../05-endgame/pinnacle-bosses-1.0.html">城塞與頂級頭目</a></li><li><a href="../05-endgame/ascendancy-trials-1.0.html">第 3、4 次昇華</a></li></ul></details><details><summary>裝備與製作</summary><ul><li><a href="../05-endgame/loot-and-selling-1.0.html">撿什麼、賣什麼</a></li><li><a href="../05-endgame/endgame-crafting-1.0.html">輿圖期製作</a></li><li><a href="../05-endgame/runeforging-jewels-charms-1.0.html">合金、符鍛、珠寶、塗油</a></li><li><a href="../04-mechanics/runes-and-soul-cores-1.0.html">符文與靈魂核心對照表</a></li><li><a href="../04-mechanics/emotions-and-essences-1.0.html">合金、情感、精髓對照表</a></li><li><a href="../07-economy/endgame-uniques-buying-guide-1.0.html">終局傳奇選購</a></li><li><a href="../05-endgame/affinity-jewel-1.0.html">親和一覽（蒼白君主的號令）</a></li></ul></details><details open><summary>流派攻略</summary><ul><li><a href="index.html">流派總覽</a></li><li><a href="doomfletch-spiral-volley-infiltrator-1.0.html">滅世螺旋弓 潛伏者（你的角色）</a></li><li><a href="gas-arrow-vortex-infiltrator-1.0.html">毒氣箭漩渦 潛伏者</a></li><li><a href="infiltrator-trap-1.0.html">陷阱 潛伏者</a></li><li><a href="poisonburst-arrow-pathfinder-1.0.html">毒爆箭 追獵者</a></li><li><a href="acidic-concoction-pathfinder-1.0.html">飛刃風暴 追獵者</a></li><li><a href="infernalist-minion-army-1.0.html">召喚軍團 獄火師</a></li><li><a href="shaman-spirit-minion-army-1.0.html" aria-current="page">召喚軍團 薩滿</a></li><li><a href="pob-codes-1.0.html">PoB2 代碼</a></li><li><a href="meta-conquerors-of-wraeclast.html">職業人氣</a></li></ul></details><details><summary>機制與規則</summary><ul><li><a href="../04-mechanics/core-mechanics-and-crafting.html">核心規則</a></li><li><a href="../04-mechanics/how-builds-work-1.0.html">流派運作細節</a></li><li><a href="../04-mechanics/recovery-1.0.html">回血和回魔</a></li><li><a href="../04-mechanics/keywords-1.0.html">機制字典（官方提示字）</a></li><li><a href="../04-mechanics/gems-skills-1.0.html">技能寶石：在哪切、幾級能用</a></li><li><a href="../04-mechanics/gems-supports-1.0.html">輔助寶石一覽</a></li><li><a href="../04-mechanics/support-constraints-1.0.html">輔助寶石的隱藏條件</a></li><li><a href="../01-patch-1.0/conquerors-of-wraeclast.html">1.0 改版重點</a></li><li><a href="../01-patch-1.0/patch-notes-1.0.x.html">1.0 之後的更新</a></li><li><a href="../02-classes/index.html">職業與昇華</a></li></ul></details><details><summary>交易與工具</summary><ul><li><a href="../07-economy/trade-guide-1.0.html">國際服交易</a></li><li><a href="../07-economy/prices-conquerors-of-wraeclast.html">通貨與傳奇價格</a></li><li><a href="../07-economy/plugins-and-tools-1.0.html">工具與擴充套件</a></li><li><a href="../../filters/index.html">物品過濾器</a></li></ul></details></nav>
+<main id="main">
+<p class="crumb"><a href="../../index.html">首頁</a> ／ 流派攻略</p>
+<h1 id="召喚軍團-狂徒薩滿從-lv-1-到頂級頭目">召喚軍團 狂徒薩滿：從 Lv 1 到頂級頭目</h1>
+<ul class="meta"><li>適用版本 <b>1.0.1</b></li><li>更新 <b>2026-12-25</b></li><li>閱讀 <b>12 分鐘</b></li><li>適合 <b>想用德魯伊玩召喚，或想要守衛最多、不必保留生命的人</b></li></ul>
+<p>德魯伊<span class="en"> Druid</span> 的<a class="nm n-asc" href="https://poe2db.tw/tw/Shaman" target="_blank" rel="noopener">狂徒薩滿</a><span class="en"> Shaman</span>。主力是一隊幽魂 <strong><a class="nm n-term" href="https://poe2db.tw/tw/Vaal_Guard" target="_blank" rel="noopener">瓦爾守衛</a><span class="en"> Vaal Guard</span></strong>，站在遠處丟爆炸擲彈。你負責放火山、詛咒、獻祭，還有走位。</p>
+<p>薩滿的特點是昇華 <strong><a class="nm n-asc" data-card="n:Sacred_Flow" href="https://poe2db.tw/tw/Sacred_Flow" target="_blank" rel="noopener">神聖流向</a><span class="en"> Sacred Flow</span></strong>：每個空的護符欄位給 40 <a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>。六欄全空就是 240 精魂，守衛從 6 隻變 13 隻。</p>
+<p>這篇的數字都用 Path of Building<span class="en"> PoB</span>算，並對照 poe.ninja 上 13 名也用瓦爾守衛的薩滿。</p>
+<div class="callout key" role="note"><p class="callout-title">三個重點</p><ol><li><strong>身上不要戴護符。</strong> 神聖流向只看空的欄位。湊滿 6 欄大約 30 崇高，做法看<a href="#六個空的護符欄位">六個空的護符欄位</a>。</li><li><strong>Lv 43 抓瓦爾守衛，流派才算成形。</strong> 同樣的精魂放守衛，全隊傷害比放骷髏狙擊手多五成。</li><li><strong>進輿圖後先花約 80 崇高，傷害變 5.3 倍。</strong> 順序看<a href="#進輿圖後的升級順序">升級順序</a>。</li></ol></div>
+<p class="legend">名稱顏色：<span class="n-skill">主動技能</span><span class="n-support">輔助寶石</span><span class="n-spirit">精魂技能</span><span class="n-unique">傳奇</span><span class="n-notable">天賦</span><span>點名稱可看官方說明</span></p>
+<details class="toc-inline"><summary>本頁目錄</summary><ol><li class="l2"><a href="#適合你嗎">適合你嗎</a></li><li class="l2"><a href="#練等lv-1-到-64">練等：Lv 1 到 64</a></li><li class="l3"><a href="#每個階段用什麼">每個階段用什麼</a></li><li class="l3"><a href="#每一章做什麼">每一章做什麼</a></li><li class="l2"><a href="#六個空的護符欄位">六個空的護符欄位</a></li><li class="l2"><a href="#進輿圖後的升級順序">進輿圖後的升級順序</a></li><li class="l2"><a href="#怎麼打">怎麼打</a></li><li class="l3"><a href="#清地圖">清地圖</a></li><li class="l3"><a href="#打王">打王</a></li><li class="l3"><a href="#魔力">魔力</a></li><li class="l3"><a href="#為什麼會死">為什麼會死</a></li><li class="l2"><a href="#技能與輔助">技能與輔助</a></li><li class="l2"><a href="#天賦">天賦</a></li><li class="l2"><a href="#裝備">裝備</a></li><li class="l3"><a href="#藥劑">藥劑</a></li><li class="l3"><a href="#商人和倉庫搜尋字">商人和倉庫搜尋字</a></li><li class="l3"><a href="#掉落過濾器">掉落過濾器</a></li><li class="l2"><a href="#昇華">昇華</a></li><li class="l2"><a href="#打頂級頭目前">打頂級頭目前</a></li><li class="l2"><a href="#做完之後再買什麼">做完之後再買什麼</a></li><li class="l2"><a href="#和-13-名玩家比">和 13 名玩家比</a></li><li class="l2"><a href="#缺點">缺點</a></li><li class="l2"><a href="#常見問題">常見問題</a></li><li class="l2"><a href="#這些數字怎麼來的">這些數字怎麼來的</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></details>
+<h2 id="適合你嗎">適合你嗎<a class="anchor" href="#適合你嗎" aria-label="連結到這一段">#</a></h2>
+<ul><li><strong>適合：</strong> 喜歡站遠、召喚物多，而且不想拿生命去保留的人。</li><li><strong>不適合：</strong> 硬核聯盟，或想全自動的人。身上沒有護符保護，憤怒狂靈也要靠你一直放火山才會出現。</li><li><strong>很少人玩。</strong> poe.ninja 上 90 級以上的狂徒薩滿有 2,085 人，大多玩雷暴或近戰。放劇痛獻祭的召喚玩家只有 67 人，用瓦爾守衛的只有 13 人。所以這篇的配法是先用 PoB 算，再拿那 13 人來對照。</li></ul>
+<p><strong>和獄火師的召喚軍團比。</strong> 裝備花一樣的錢、用同一種算法，Lv 90：</p>
+<div class="table compact"><table><thead><tr><th></th><th>狂徒薩滿</th><th><a href="infernalist-minion-army-1.0.html">獄火師</a></th></tr></thead><tbody><tr><td>傷害</td><td class="nb" data-label="狂徒薩滿"><strong>123.5 萬</strong></td><td class="nb" data-label="獄火師">97.7 萬</td></tr><tr><td>有效生命</td><td class="nb" data-label="狂徒薩滿">20,926</td><td class="nb" data-label="獄火師"><strong>22,567</strong></td></tr><tr><td>瓦爾守衛</td><td class="nb" data-label="狂徒薩滿">13 隻</td><td class="nb" data-label="獄火師">8 隻</td></tr><tr><td>憤怒狂靈</td><td data-label="狂徒薩滿">自己放火山，約 5 隻</td><td data-label="獄火師">惡魔瑪格思自動放，10 隻</td></tr><tr><td>保留生命</td><td data-label="狂徒薩滿">沒有</td><td class="nb" data-label="獄火師">66%</td></tr><tr><td>護符</td><td data-label="狂徒薩滿">不能戴</td><td data-label="獄火師">可以戴</td></tr></tbody></table></div>
+<p>想少按鍵、有較多人討論，選獄火師。想要傷害高、守衛多，選薩滿。</p>
+<h2 id="練等lv-1-到-64">練等：Lv 1 到 64<a class="anchor" href="#練等lv-1-到-64" aria-label="連結到這一段">#</a></h2>
+<h3 id="每個階段用什麼">每個階段用什麼<a class="anchor" href="#每個階段用什麼" aria-label="連結到這一段">#</a></h3>
+<div class="table compact"><table><thead><tr><th>等級</th><th>精魂</th><th>陣容</th><th>傷害</th><th>權杖插巨熊魔偶</th></tr></thead><tbody><tr><td class="nb" data-label="等級">1–5</td><td class="nb" data-label="精魂">100</td><td data-label="陣容">火山＋<a class="nm n-skill" data-card="g:Skeletal_Sniper" href="https://poe2db.tw/tw/Skeletal_Sniper" target="_blank" rel="noopener">骷髏狙擊手</a><span class="en"> Skeletal Sniper</span> 1 隻</td><td class="nb" data-label="傷害">16</td><td class="nb" data-label="權杖插巨熊魔偶">44</td></tr><tr><td class="nb" data-label="等級">6–9</td><td class="nb" data-label="精魂">100</td><td data-label="陣容">火山＋狙擊手 2 隻</td><td class="nb" data-label="傷害">30</td><td class="nb" data-label="權杖插巨熊魔偶">86</td></tr><tr><td class="nb" data-label="等級">10–21</td><td class="nb" data-label="精魂">130</td><td data-label="陣容"><strong>蟲群 30＋狂靈 30</strong>＋狙擊手 1 隻</td><td class="nb" data-label="傷害">237</td><td class="nb" data-label="權杖插巨熊魔偶">642</td></tr><tr><td class="nb" data-label="等級">22–27</td><td class="nb" data-label="精魂">170</td><td data-label="陣容">蟲群＋狂靈＋狙擊手 3 隻</td><td class="nb" data-label="傷害">1,571</td><td class="nb" data-label="權杖插巨熊魔偶">3,014</td></tr><tr><td class="nb" data-label="等級">28–40</td><td class="nb" data-label="精魂">250</td><td data-label="陣容">蟲群＋狂靈＋狙擊手 6 隻</td><td class="nb" data-label="傷害">8,196</td><td class="nb" data-label="權杖插巨熊魔偶">11,994</td></tr><tr><td class="nb" data-label="等級">41–42</td><td class="nb" data-label="精魂">280</td><td data-label="陣容">上面全部，再加<a class="nm n-skill" data-card="g:Skeletal_Storm_Mage" href="https://poe2db.tw/tw/Skeletal_Storm_Mage" target="_blank" rel="noopener">骷髏風暴法師</a><span class="en"> Skeletal Storm Mage</span> 1 隻</td><td class="nb" data-label="傷害">12,911</td><td class="nb" data-label="權杖插巨熊魔偶">17,837</td></tr><tr><td class="nb" data-label="等級">43–57</td><td class="nb" data-label="精魂">280</td><td data-label="陣容">蟲群＋狂靈＋風暴法師＋<strong>守衛 4 隻</strong></td><td class="nb" data-label="傷害">22,027</td><td class="nb" data-label="權杖插巨熊魔偶">33,148</td></tr><tr><td class="nb" data-label="等級">58–64</td><td class="nb" data-label="精魂">320</td><td data-label="陣容">上面全部，再加<a class="nm n-skill" data-card="g:Skeletal_Cleric" href="https://poe2db.tw/tw/Skeletal_Cleric" target="_blank" rel="noopener">骷髏牧師</a><span class="en"> Skeletal Cleric</span> 1 隻</td><td class="nb" data-label="傷害">70,208</td><td class="nb" data-label="權杖插巨熊魔偶">94,922</td></tr></tbody></table></div>
+<ul><li>傷害取這一段中間的等級，裝備是普通稀有裝。守衛每次丟三顆擲彈，算兩顆命中。</li><li><strong><a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>怎麼來：</strong> 權杖 100，迷霧之王 +30，沼澤女巫 +30，凋落者 +40，其他都是空的護符欄位。漏掉任務的話，看<a href="../03-campaign/acts-1-to-6-checklist.html">永久獎勵清單</a>。</li><li><strong>寶石升級，骷髏就變便宜。</strong> 狙擊手 1 級要 90 精魂，7 級只要 35。</li></ul>
+<div class="callout tip" role="note"><p class="callout-title">身上有崇高石，照這個順序買</p><ol><li><strong><a class="nm n-item" data-card="c:Bear_Idol" href="https://poe2db.tw/tw/Bear_Idol" target="_blank" rel="noopener">巨熊魔偶</a><span class="en"> Bear Idol</span></strong> <span class="price">6.2 崇高</span>，沒有等級需求。插進權杖的符文孔。Lv 12 傷害變 2.7 倍，Lv 20 是 2.1 倍，Lv 45 是 1.5 倍。權杖沒有孔，就先用一顆<a class="nm n-item" data-card="c:Artificers_Orb" href="https://poe2db.tw/tw/Artificers_Orb" target="_blank" rel="noopener">巧匠石</a><span class="en"> Artificer's Orb</span> <span class="price">0.91 崇高</span>。</li><li><strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1416292992%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.belt%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">固定有 2 個護符欄位的腰帶</a></strong>，1 崇高以下。Lv 22 點了神聖流向再換，多 40 精魂。</li><li><strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Bijouborne%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1416292992%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">寶石之源 (Bijouborne)</a></strong>，2–12 崇高，Lv 44。它有 4 個欄位，傷害 +29%，也補 15–25 敏捷。</li><li><strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Enfolding%20Dawn%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">晨曦之擁 (Enfolding Dawn)</a></strong>，1–2 崇高，Lv 1 就能穿。+100 精魂，傷害 +22%。</li><li><strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Bones%20of%20Ullr%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2308632835%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">烏勒爾之骨 (Bones of Ullr)</a></strong>，4–12 崇高，Lv 16。買保留效用 25% 以上的，傷害 +18%。</li></ol>
+<p>五件都有，Lv 45 的傷害是普通裝備的 2.8 倍，守衛有 10 隻。<strong>代價是有效生命少三成七</strong>，因為三件傳奇都沒有多少生命和抗性。覺得脆，就先不穿晨曦之擁。</p></div>
+<h3 id="每一章做什麼">每一章做什麼<a class="anchor" href="#每一章做什麼" aria-label="連結到這一段">#</a></h3>
+<p>輔助照順序插。第 2 章開始掉 2 級輔助寶石，第 3 章 3 級，第 4 章 4 級，第 5 章 5 級。</p>
+<div class="tabs" data-tabs="n8am97"><div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="0">第 1 章</button><button type="button" role="tab" aria-selected="false" data-tab="1">第 2 章</button><button type="button" role="tab" aria-selected="false" data-tab="2">第 3 章</button><button type="button" role="tab" aria-selected="false" data-tab="3">第 4 章</button><button type="button" role="tab" aria-selected="false" data-tab="4">第 5、6 章</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><p class="tab-name">第 1 章</p><p><strong>Lv 1–15。目標：Lv 10 開蟲群和狂靈。</strong></p>
+<ol class="steps"><li><strong>第一顆未切割的技能寶石切<a class="nm n-skill" data-card="g:Volcano" href="https://poe2db.tw/tw/Volcano" target="_blank" rel="noopener">火山</a><span class="en"> Volcano</span></strong>，在原始分頁。前兩級先用熊或狼的形態打，邊打邊放火山。</li><li><strong>換上<a class="nm n-item" href="https://poe2db.tw/tw/Rattling_Sceptre" target="_blank" rel="noopener">雜響權杖</a><span class="en"> Rattling Sceptre</span>。</strong> 地上撿，或在營地跟烏娜買。它給 100 精魂，還送 2 隻不吃精魂的<a class="nm n-skill" data-card="g:Skeletal_Warrior" href="https://poe2db.tw/tw/Skeletal_Warrior" target="_blank" rel="noopener">骷髏戰士</a><span class="en"> Skeletal Warrior</span>。</li><li><strong>切骷髏狙擊手</strong>，在秘巫分頁。Lv 6 換 3 級寶石，就放得下 2 隻。</li><li><strong>Lv 10 切<a class="nm n-spirit" data-card="g:Ravenous_Swarm" href="https://poe2db.tw/tw/Ravenous_Swarm" target="_blank" rel="noopener">貪婪蟲群</a><span class="en"> Ravenous Swarm</span> 和<a class="nm n-spirit" data-card="g:Raging_Spirits" href="https://poe2db.tw/tw/Raging_Spirits" target="_blank" rel="noopener">憤怒狂靈</a><span class="en"> Raging Spirits</span>。</strong> 用未切割的精魂寶石，在秘巫分頁，各要 21 智慧。</li><li><strong>每次遇到怪就放火山。</strong> 狂靈要靠火焰法術叫出來，一次最多 2 隻，活 5 秒。</li><li><strong>打尾王前</strong>拿冰冷抗性 +10% 和迷霧之王的精魂。吉恩諾伯爵打冰冷和物理。</li></ol>
+<div class="table "><table><thead><tr><th>技能</th><th>輔助</th></tr></thead><tbody><tr><td data-label="技能">火山</td><td data-label="輔助"><a class="nm n-support" data-card="g:Overabundance_I" href="https://poe2db.tw/tw/Overabundance_I" target="_blank" rel="noopener">過剩 I</a><span class="en"> Overabundance I</span>：上限 +1 座，但持續時間少 50%</td></tr><tr><td data-label="技能">憤怒狂靈</td><td data-label="輔助"><a class="nm n-support" data-card="g:Fire_Attunement" href="https://poe2db.tw/tw/Fire_Attunement" target="_blank" rel="noopener">火焰同調</a><span class="en"> Fire Attunement</span>、<a class="nm n-support" data-card="g:Elemental_Armament_I" href="https://poe2db.tw/tw/Elemental_Armament_I" target="_blank" rel="noopener">元素武裝 I</a><span class="en"> Elemental Armament I</span></td></tr><tr><td data-label="技能">貪婪蟲群</td><td data-label="輔助"><a class="nm n-support" data-card="g:Brutality_I" href="https://poe2db.tw/tw/Brutality_I" target="_blank" rel="noopener">野性殘暴 I</a><span class="en"> Brutality I</span></td></tr><tr><td data-label="技能">骷髏狙擊手</td><td data-label="輔助"><a class="nm n-support" data-card="g:Rapid_Attacks_I" href="https://poe2db.tw/tw/Rapid_Attacks_I" target="_blank" rel="noopener">疾速攻擊 I</a><span class="en"> Rapid Attacks I</span></td></tr></tbody></table></div>
+<p>火山寶石停在 5 級就好。Lv 10 以後它只用來叫狂靈，低等級省魔力。</p></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><p class="tab-name">第 2 章</p><p><strong>Lv 16–31。目標：第 1 次昇華，把護符拿掉。</strong></p>
+<ol class="steps"><li><strong>切<a class="nm n-skill" data-card="g:Pain_Offering" href="https://poe2db.tw/tw/Pain_Offering" target="_blank" rel="noopener">劇痛獻祭</a><span class="en"> Pain Offering</span>。</strong> Lv 14 就能用。對著一隻骷髏放，6 公尺內的召喚物攻擊更快、傷害更高。留給稀有怪和王。</li><li><strong>Lv 22 打<a class="nm n-term" href="https://poe2db.tw/tw/Trial_of_the_Sekhemas" target="_blank" rel="noopener">絲克瑪試煉</a><span class="en"> Trial of the Sekhemas</span>，點神聖流向。</strong></li><li><strong>把身上的護符全部拿下來。</strong> 每空一欄 +40 精魂。多的精魂全部放狙擊手。</li><li><strong>做任務<a class="nm n-term" href="https://poe2db.tw/tw/Ancient_Vows" target="_blank" rel="noopener">遠古誓言</a><span class="en"> Ancient Vows</span>。</strong> 護符欄位 +1，等於再 +40 精魂。</li><li><strong>Lv 22 切<a class="nm n-skill" data-card="g:Elemental_Weakness" href="https://poe2db.tw/tw/Elemental_Weakness" target="_blank" rel="noopener">元素要害</a><span class="en"> Elemental Weakness</span>。</strong> 在元素分頁，打王時放。</li><li><strong>打尾王前</strong>準備閃電抗性。賈嫚拉打閃電和物理。</li></ol>
+<div class="table "><table><thead><tr><th>技能</th><th>輔助</th></tr></thead><tbody><tr><td data-label="技能">憤怒狂靈</td><td data-label="輔助">火焰同調、<a class="nm n-support" data-card="g:Elemental_Armament_II" href="https://poe2db.tw/tw/Elemental_Armament_II" target="_blank" rel="noopener">元素武裝 II</a><span class="en"> Elemental Armament II</span></td></tr><tr><td data-label="技能">貪婪蟲群</td><td data-label="輔助"><a class="nm n-support" data-card="g:Brutality_II" href="https://poe2db.tw/tw/Brutality_II" target="_blank" rel="noopener">野性殘暴 II</a><span class="en"> Brutality II</span>、疾速攻擊 I</td></tr><tr><td data-label="技能">骷髏狙擊手</td><td data-label="輔助">野性殘暴 II、疾速攻擊 I</td></tr><tr><td data-label="技能">火山</td><td data-label="輔助">過剩 I、<a class="nm n-support" data-card="g:Efficiency_I" href="https://poe2db.tw/tw/Efficiency_I" target="_blank" rel="noopener">效率 I</a><span class="en"> Efficiency I</span></td></tr><tr><td data-label="技能">劇痛獻祭</td><td data-label="輔助"><a class="nm n-support" data-card="g:Prolonged_Duration_I" href="https://poe2db.tw/tw/Prolonged_Duration_I" target="_blank" rel="noopener">延長持續時間 I</a><span class="en"> Prolonged Duration I</span></td></tr></tbody></table></div></div><div class="tab-panel" role="tabpanel" data-panel="2" hidden><p class="tab-name">第 3 章</p><p><strong>Lv 32–45。目標：抓瓦爾守衛。</strong></p>
+<ol class="steps"><li><strong>換上<a class="nm n-support" data-card="g:Feeding_Frenzy_I" href="https://poe2db.tw/tw/Feeding_Frenzy_I" target="_blank" rel="noopener">豢養狂熱 I</a><span class="en"> Feeding Frenzy I</span>。</strong> 召喚物傷害多 30%，但受到的傷害也多 20%。</li><li><strong>打沼澤女巫</strong>，精魂 +30。</li><li><strong>Lv 38 打第 2 次昇華</strong>，點<a class="nm n-asc" data-card="n:Reactive_Growth" href="https://poe2db.tw/tw/Reactive_Growth" target="_blank" rel="noopener">反應性生長</a><span class="en"> Reactive Growth</span>。受到的元素傷害少 10%，被打過的那種元素再少 10%。</li><li><strong>Lv 41 切骷髏風暴法師，只要 1 隻。</strong> 他負責<a class="kw" data-kw="Shock" href="../04-mechanics/keywords-1.0.html#kw-Shock">感電</a>，讓敵人受到的傷害多 20%。</li><li><strong>Lv 43 到<a class="nm n-term" href="https://poe2db.tw/tw/Utzaal" target="_blank" rel="noopener">奧札爾</a><span class="en"> Utzaal</span> 抓瓦爾守衛</strong>，換掉全部狙擊手。做法在下面。</li><li><strong>打尾王前</strong>準備火焰和閃電抗性。尾王是多里亞尼。</li></ol>
+<div class="table "><table><thead><tr><th>技能</th><th>輔助</th></tr></thead><tbody><tr><td data-label="技能">瓦爾守衛</td><td data-label="輔助"><a class="nm n-support" data-card="g:Muster" href="https://poe2db.tw/tw/Muster" target="_blank" rel="noopener">召集</a><span class="en"> Muster</span>、豢養狂熱 I、<a class="nm n-support" data-card="g:Multishot_II" href="https://poe2db.tw/tw/Multishot_II" target="_blank" rel="noopener">多重射擊 II</a><span class="en"> Multishot II</span></td></tr><tr><td data-label="技能">憤怒狂靈</td><td data-label="輔助">豢養狂熱 I、火焰同調、元素武裝 II</td></tr><tr><td data-label="技能">貪婪蟲群</td><td data-label="輔助">豢養狂熱 I、野性殘暴 II</td></tr><tr><td data-label="技能">骷髏風暴法師</td><td data-label="輔助"><a class="nm n-term kw" data-kw="Shock" href="../04-mechanics/keywords-1.0.html#kw-Shock">感電</a><span class="en"> Shock</span>、<a class="nm n-support" data-card="g:Lightning_Attunement" href="https://poe2db.tw/tw/Lightning_Attunement" target="_blank" rel="noopener">閃電同調</a><span class="en"> Lightning Attunement</span></td></tr><tr><td data-label="技能">火山</td><td data-label="輔助">效率 I</td></tr></tbody></table></div>
+<p><strong>敏捷只夠插 3 顆綠色輔助。</strong> 每顆要 5 點，天賦給到 17 點。這時先給多重射擊 II、感電和閃電同調，火山的過剩 I 和蟲群的疾速攻擊 I 都拔掉。</p></div><div class="tab-panel" role="tabpanel" data-panel="3" hidden><p class="tab-name">第 4 章</p><p><strong>Lv 46–53。目標：換 4 級輔助，召喚物不要死。</strong></p>
+<ol class="steps"><li><strong>豢養狂熱全部換成 <a class="nm n-support" data-card="g:Feeding_Frenzy_II" href="https://poe2db.tw/tw/Feeding_Frenzy_II" target="_blank" rel="noopener">II</a><span class="en"> Feeding Frenzy II</span>。</strong> 召喚物傷害多 35%。</li><li><strong>守衛加第 4 顆輔助火焰同調。</strong> 用高階工匠石開孔 <span class="price">1.7 崇高</span>。</li><li><strong>Lv 52 切骷髏牧師，1 隻。</strong> 他補血，也會復活倒下的骷髏。要 92 智慧。他佔 21 精魂，放不下就先少 1 隻守衛。</li><li><strong>裝備開始補力量。</strong> 照下面插要 50 點，天賦只給到 31。戒指、腰帶或項鍊有力量就用。</li></ol>
+<div class="table "><table><thead><tr><th>技能</th><th>輔助</th></tr></thead><tbody><tr><td data-label="技能">瓦爾守衛</td><td data-label="輔助">召集、豢養狂熱 II、多重射擊 II、火焰同調</td></tr><tr><td data-label="技能">憤怒狂靈</td><td data-label="輔助">豢養狂熱 II、召集、火焰同調、元素武裝 II</td></tr><tr><td data-label="技能">貪婪蟲群</td><td data-label="輔助">豢養狂熱 II、野性殘暴 II、<a class="nm n-support" data-card="g:Heavy_Swing" href="https://poe2db.tw/tw/Heavy_Swing" target="_blank" rel="noopener">沉重揮擊</a><span class="en"> Heavy Swing</span></td></tr><tr><td data-label="技能">骷髏風暴法師</td><td data-label="輔助">召集、感電、豢養狂熱 II、閃電同調</td></tr><tr><td data-label="技能">骷髏牧師</td><td data-label="輔助"><a class="nm n-support" data-card="g:Meat_Shield_II" href="https://poe2db.tw/tw/Meat_Shield_II" target="_blank" rel="noopener">肉盾 II</a><span class="en"> Meat Shield II</span>、<a class="nm n-support" data-card="g:Rapid_Casting_II" href="https://poe2db.tw/tw/Rapid_Casting_II" target="_blank" rel="noopener">疾速施法 II</a><span class="en"> Rapid Casting II</span></td></tr></tbody></table></div></div><div class="tab-panel" role="tabpanel" data-panel="4" hidden><p class="tab-name">第 5、6 章</p><p><strong>Lv 54–64。目標：湊精魂，準備進輿圖。</strong></p>
+<ol class="steps"><li><strong>打完任務「凋落者」</strong>，精魂 +40，多 1 隻守衛。</li><li><strong>骷髏牧師加<a class="nm n-support" data-card="g:Minion_Mastery" href="https://poe2db.tw/tw/Minion_Mastery" target="_blank" rel="noopener">召喚物專精</a><span class="en"> Minion Mastery</span>。</strong> 5 級輔助，技能等級 +1。</li><li><strong>Lv 60 後打第 3 次昇華</strong>，點<a class="nm n-asc" data-card="n:Avatar_of_Evolution" href="https://poe2db.tw/tw/Avatar_of_Evolution" target="_blank" rel="noopener">演化化身</a><span class="en"> Avatar of Evolution</span>。它把反應性生長的<a class="kw" data-kw="Adaptation" href="../04-mechanics/keywords-1.0.html#kw-Adaptation">適應</a>效果加倍。</li><li><strong>三種元素抗性拉到 75%。</strong> 進輿圖會再扣 10%。</li><li><strong>進輿圖前脫掉晨曦之擁</strong>，換一件有 50 精魂的稀有胸甲，1 崇高就有。</li></ol></div></div>
+<div class="box note"><p class="box-title">怎麼抓瓦爾守衛</p><ol><li>切一顆<a class="nm n-skill" data-card="g:Bind_Spectre" href="https://poe2db.tw/tw/Bind_Spectre" target="_blank" rel="noopener">束縛幽魂</a><span class="en"> Bind Spectre</span>。Lv 22、41 智慧就能用，在秘巫分頁。</li><li>到第 3 章後段的奧札爾。那裡有兩種怪都叫瓦爾守衛：<strong>要丟擲彈的，不要拿長矛的。</strong></li><li>打死牠，對牠的屍體放束縛幽魂。寶石會變成瓦爾守衛。</li><li><strong>看寶石的保留精魂：50 才對，53 是拿長矛的那種。</strong> 抓錯就再切一顆束縛幽魂。</li><li>打開技能面板，把數量調到精魂的上限。</li></ol></div>
+<details class="fold"><summary>為什麼前期用狙擊手，不用縱火者</summary><div class="fold-body"><ul><li>對單一目標，兩種每點精魂的傷害差不多。<a class="nm n-skill" data-card="g:Skeletal_Arsonist" href="https://poe2db.tw/tw/Skeletal_Arsonist" target="_blank" rel="noopener">縱火者</a><span class="en"> Skeletal Arsonist</span> 要插多重射擊 II、三顆火焰彈都打中，才比狙擊手多 3–10%。</li><li>狙擊手的箭比較容易中，每隻也便宜一點。</li><li>想要範圍傷害就換縱火者：輔助插豢養狂熱、多重射擊 II、火焰同調。</li></ul></div></details>
+<details class="fold"><summary>Maxroll 說要先點荒野守護者，這篇為什麼不點</summary><div class="fold-body"><p><a class="nm n-notable" data-card="n:Guardian_of_the_Wilds" href="https://poe2db.tw/tw/Guardian_of_the_Wilds" target="_blank" rel="noopener">荒野守護者</a><span class="en"> Guardian of the Wilds</span> 在德魯伊起點旁邊，5 點。不點它，因為要花金幣退掉：</p>
+<div class="table "><table><thead><tr><th>等級</th><th>先點它，全隊傷害</th></tr></thead><tbody><tr><td class="nb" data-label="等級">1–10</td><td data-label="先點它，全隊傷害">+3% 到 +12%</td></tr><tr><td class="nb" data-label="等級">12</td><td class="nb" data-label="先點它，全隊傷害">−17%</td></tr><tr><td class="nb" data-label="等級">14</td><td class="nb" data-label="先點它，全隊傷害">−37%</td></tr></tbody></table></div>
+<p>火山自己的傷害會多 23%。Lv 1–9 打得很慢的話，可以先點，再到 Lv 11 用黑衣幽魂退掉。</p></div></details>
+<h2 id="六個空的護符欄位">六個空的護符欄位<a class="anchor" href="#六個空的護符欄位" aria-label="連結到這一段">#</a></h2>
+<p>護符欄位的上限是 6。這樣湊最便宜：</p>
+<div class="table  stack"><table><thead><tr><th>來源</th><th>空欄</th><th>價格</th></tr></thead><tbody><tr><td data-label="來源"><strong><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Bijouborne%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1416292992%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">寶石之源</a></strong>：固定屬性寫「有 2 個護符欄位」的，加上傳奇詞綴的 2 欄</td><td class="nb" data-label="空欄">4</td><td class="nb" data-label="價格">2–12 崇高</td></tr><tr><td data-label="來源">第 2 章任務遠古誓言</td><td class="nb" data-label="空欄">1</td><td data-label="價格">免費</td></tr><tr><td data-label="來源">項鍊塗油 <strong><a class="nm n-notable" data-card="n:Hunters_Talisman" href="https://poe2db.tw/tw/Hunters_Talisman" target="_blank" rel="noopener">狩獵者巫符</a><span class="en"> Hunter's Talisman</span></strong></td><td class="nb" data-label="空欄">1</td><td class="nb" data-label="價格"><span class="price">24 崇高</span></td></tr></tbody></table></div>
+<ul><li><strong>一定要是空的。</strong> 戴上任何護符，那一欄就不給<a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>。</li><li><strong>買寶石之源前看清楚固定屬性。</strong> 有 1 欄的，也有 2 欄的。少 1 欄就少 40 精魂，約 1 隻守衛。</li><li>也可以在胸甲插<a class="nm n-item" data-card="c:Idol_of_Maxarius" href="https://poe2db.tw/tw/Idol_of_Maxarius" target="_blank" rel="noopener">瑪薩里歐斯魔偶</a><span class="en"> Idol of Maxarius</span> <span class="price">62 崇高</span>，一樣 +1 欄。塗油就能改成別的，看<a href="#做完之後再買什麼">做完之後再買什麼</a>。</li></ul>
+<h2 id="進輿圖後的升級順序">進輿圖後的升級順序<a class="anchor" href="#進輿圖後的升級順序" aria-label="連結到這一段">#</a></h2>
+<p>照順序買。假設已經有 6 點昇華（神聖流向、反應性生長、演化化身）。守衛的數量和有效生命是 Lv 80 的數字。Lv 66 最後是 12 隻。</p>
+<div class="table  stack"><table><thead><tr><th>步驟</th><th>價格</th><th>Lv 66 傷害</th><th>變化</th><th>Lv 80 傷害</th><th>守衛</th><th>有效生命</th></tr></thead><tbody><tr><td data-label="步驟">剛進輿圖：權杖 +2，其他只有生命和抗性</td><td data-label="價格">—</td><td class="nb" data-label="Lv 66 傷害">8.2 萬</td><td data-label="變化">—</td><td class="nb" data-label="Lv 80 傷害">11.6 萬</td><td class="nb" data-label="守衛">4</td><td class="nb" data-label="有效生命">16,076</td></tr><tr><td data-label="步驟"><strong>1.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A50%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22armour.chest%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22es%22%3A%7B%22min%22%3A250%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">胸甲</a>：<a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a> 50、生命 100、護盾 200</td><td class="nb" data-label="價格">1 崇高</td><td class="nb" data-label="Lv 66 傷害">9.4 萬</td><td class="nb" data-label="變化">+15%</td><td class="nb" data-label="Lv 80 傷害">13.3 萬</td><td class="nb" data-label="守衛">5</td><td data-label="有效生命">不變</td></tr><tr><td data-label="步驟"><strong>2.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Bijouborne%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1416292992%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">寶石之源</a>：固定屬性有 2 個護符欄位</td><td class="nb" data-label="價格">2–12 崇高</td><td class="nb" data-label="Lv 66 傷害">11.9 萬</td><td class="nb" data-label="變化">+26%</td><td class="nb" data-label="Lv 80 傷害">16.7 萬</td><td class="nb" data-label="守衛">7</td><td class="nb" data-label="有效生命">−3%</td></tr><tr><td data-label="步驟"><strong>3.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.amulet%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">項鍊</a>：召喚物技能等級 +3、生命 60，哪種底材都行</td><td class="nb" data-label="價格">12–24 崇高</td><td class="nb" data-label="Lv 66 傷害">18.4 萬</td><td class="nb" data-label="變化">+55%</td><td class="nb" data-label="Lv 80 傷害">24.9 萬</td><td class="nb" data-label="守衛">7</td><td class="nb" data-label="有效生命">−8%</td></tr><tr><td data-label="步驟"><strong>4.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A70%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22armour.helmet%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22es%22%3A%7B%22min%22%3A150%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">頭盔</a>：召喚物技能等級 +2、生命 70、護盾 150</td><td class="nb" data-label="價格">9–12 崇高</td><td class="nb" data-label="Lv 66 傷害">23.8 萬</td><td class="nb" data-label="變化">+30%</td><td class="nb" data-label="Lv 80 傷害">32.2 萬</td><td class="nb" data-label="守衛">7</td><td data-label="有效生命">不變</td></tr><tr><td data-label="步驟"><strong>5.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Bones%20of%20Ullr%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2308632835%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">烏勒爾之骨</a>：保留效用 25% 以上</td><td class="nb" data-label="價格">4–12 崇高</td><td class="nb" data-label="Lv 66 傷害">28.6 萬</td><td class="nb" data-label="變化">+20%</td><td class="nb" data-label="Lv 80 傷害">38.6 萬</td><td class="nb" data-label="守衛">9</td><td class="nb" data-label="有效生命">−1%</td></tr><tr><td data-label="步驟"><strong>6.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Rattling%20Sceptre%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_849987426%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">權杖</a>：召喚物技能等級 +3，友方的額外攻擊火焰傷害平均 30（例如 23 至 37）</td><td class="nb" data-label="價格">24 崇高</td><td class="nb" data-label="Lv 66 傷害">39.9 萬</td><td class="nb" data-label="變化">+39%</td><td class="nb" data-label="Lv 80 傷害">52.5 萬</td><td class="nb" data-label="守衛">9</td><td data-label="有效生命">不變</td></tr><tr><td data-label="步驟"><strong>7.</strong> 權杖插巨熊魔偶</td><td class="nb" data-label="價格"><span class="price">6.2 崇高</span></td><td class="nb" data-label="Lv 66 傷害">43.5 萬</td><td class="nb" data-label="變化">+9%</td><td class="nb" data-label="Lv 80 傷害">56.6 萬</td><td class="nb" data-label="守衛">9</td><td data-label="有效生命">不變</td></tr><tr><td data-label="步驟"><strong>8.</strong> 項鍊塗油<a class="nm n-notable" data-card="n:Hunters_Talisman" href="https://poe2db.tw/tw/Hunters_Talisman" target="_blank" rel="noopener">狩獵者巫符</a><span class="en"> Hunter's Talisman</span></td><td class="nb" data-label="價格"><span class="price">24 崇高</span></td><td class="nb" data-label="Lv 66 傷害">47.3 萬</td><td class="nb" data-label="變化">+9%</td><td class="nb" data-label="Lv 80 傷害">66.4 萬</td><td class="nb" data-label="守衛">11</td><td data-label="有效生命">不變</td></tr><tr><td data-label="步驟"><strong>9.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Prism%20Guardian%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">元素的庇護 (Prism Guardian)</a></td><td class="nb" data-label="價格">61–73 崇高</td><td class="nb" data-label="Lv 66 傷害">54.9 萬</td><td class="nb" data-label="變化">+16%</td><td class="nb" data-label="Lv 80 傷害">71.3 萬</td><td class="nb" data-label="守衛">12</td><td data-label="有效生命">不變</td></tr><tr><td data-label="步驟"><strong>10.</strong> <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A58%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22armour.chest%22%7D%2C%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22es%22%3A%7B%22min%22%3A250%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">胸甲</a>換成精魂 58 以上，插 2 顆<a class="nm n-item" data-card="c:Greater_Body_Rune" href="https://poe2db.tw/tw/Greater_Body_Rune" target="_blank" rel="noopener">高階肉體符文</a><span class="en"> Greater Body Rune</span></td><td data-label="價格">12–24 崇高＋<span class="price">7.2 崇高</span></td><td class="nb" data-label="Lv 66 傷害">54.9 萬</td><td class="nb" data-label="變化">0%</td><td class="nb" data-label="Lv 80 傷害">76.2 萬</td><td class="nb" data-label="守衛">13</td><td class="nb" data-label="有效生命">+4%</td></tr><tr><td data-label="步驟"><strong>11.</strong> 兩顆<a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Sapphire%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2482852589%22%2C%22value%22%3A%7B%22min%22%3A14%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">藍寶石</a>：召喚物傷害 10、最大<a class="kw" data-kw="Energy_Shield" href="../04-mechanics/keywords-1.0.html#kw-Energy_Shield">能量護盾</a> 14。Lv 70 才有孔</td><td data-label="價格">每顆 12 崇高</td><td class="nb" data-label="Lv 66 傷害">54.9 萬</td><td class="nb" data-label="變化">0%</td><td class="nb" data-label="Lv 80 傷害">79.1 萬</td><td class="nb" data-label="守衛">13</td><td class="nb" data-label="有效生命">+4%</td></tr><tr><td data-label="步驟"><strong>12.</strong> 頭盔插<a class="nm n-item" data-card="c:Idol_of_Egrin" href="https://poe2db.tw/tw/Idol_of_Egrin" target="_blank" rel="noopener">埃格林魔偶</a><span class="en"> Idol of Egrin</span></td><td class="nb" data-label="價格"><span class="price">32 崇高</span></td><td class="nb" data-label="Lv 66 傷害">57.7 萬</td><td class="nb" data-label="變化">+5%</td><td class="nb" data-label="Lv 80 傷害">83.0 萬</td><td class="nb" data-label="守衛">13</td><td class="nb" data-label="有效生命">−5%</td></tr><tr><td data-label="步驟"><strong>13.</strong> 兩枚<a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A20%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">戒指</a>：召喚物傷害 20、生命 60、三抗合計 30</td><td data-label="價格">每枚 38–60 崇高</td><td class="nb" data-label="Lv 66 傷害">62.1 萬</td><td class="nb" data-label="變化">+8%</td><td class="nb" data-label="Lv 80 傷害">89.0 萬</td><td class="nb" data-label="守衛">13</td><td data-label="有效生命">不變</td></tr><tr><td data-label="步驟"><strong>14.</strong> 守衛開第 5 孔，插元素武裝 II</td><td class="nb" data-label="價格"><span class="price">143 崇高</span></td><td class="nb" data-label="Lv 66 傷害">68.7 萬</td><td class="nb" data-label="變化">+11%</td><td class="nb" data-label="Lv 80 傷害">98.8 萬</td><td class="nb" data-label="守衛">13</td><td class="nb" data-label="有效生命">14,647</td></tr><tr><td data-label="步驟">Lv 90，寶石全部 20 級</td><td data-label="價格">—</td><td data-label="Lv 66 傷害">—</td><td data-label="變化">—</td><td class="nb" data-label="Lv 80 傷害">123.5 萬</td><td class="nb" data-label="守衛">13</td><td class="nb" data-label="有效生命">20,926</td></tr></tbody></table></div>
+<ul><li><strong>前 7 步合計約 80 崇高</strong>，傷害從 8.2 萬變 43.5 萬。</li><li><strong>項鍊不要限定底材。</strong> 只搜日耀項鍊，同樣的詞綴要 122 崇高以上。</li><li><strong>最便宜的傷害是升寶石。</strong> 18 級的未切割技能寶石只要 <span class="price">0.23 崇高</span>，精魂寶石 <span class="price">9.3 崇高</span>。等級到了就升，瓦爾守衛先升。</li><li><strong>抗性用符文補。</strong> <a class="nm n-item" data-card="c:Greater_Storm_Rune" href="https://poe2db.tw/tw/Greater_Storm_Rune" target="_blank" rel="noopener">高階暴風符文</a><span class="en"> Greater Storm Rune</span>、<a class="nm n-item" data-card="c:Greater_Glacial_Rune" href="https://poe2db.tw/tw/Greater_Glacial_Rune" target="_blank" rel="noopener">高階冰川符文</a><span class="en"> Greater Glacial Rune</span>、<a class="nm n-item" data-card="c:Greater_Desert_Rune" href="https://poe2db.tw/tw/Greater_Desert_Rune" target="_blank" rel="noopener">高階沙漠符文</a><span class="en"> Greater Desert Rune</span> 每顆 +18%，約 1 崇高。表裡已經把缺的抗性補滿，插在手套、鞋子和盾的空孔。</li><li>第 10 步的精魂要 58 以上才剛好放得下第 13 隻。精魂 60 以上的胸甲要 70 崇高起跳。</li><li>第 12 步把頭盔的符文孔用掉，閃電抗性會剩 65%。下一枚戒指或手套補回來。</li></ul>
+<div class="callout important" role="note"><p class="callout-title">這張表算「三顆擲彈中兩顆」</p><p>插多重射擊 II 後，守衛一次丟三顆，擲彈落地 1.5 秒才爆。只中一顆是表上的 0.6 倍，三顆全中是 1.4 倍。PoB 畫面只顯示一顆的傷害，所以你自己看會比這裡低。王走開就全部打空。</p></div>
+<h2 id="怎麼打">怎麼打<a class="anchor" href="#怎麼打" aria-label="連結到這一段">#</a></h2>
+<h3 id="清地圖">清地圖<a class="anchor" href="#清地圖" aria-label="連結到這一段">#</a></h3>
+<ol class="steps"><li><strong>看到怪就放一座火山。</strong> 火山的岩漿打中敵人，就會叫出狂靈。</li><li><strong>一直往前走。</strong> 蟲群會自己打你 4 公尺內的怪。</li><li><strong>看到稀有怪就停 2–3 秒，</strong> 等守衛走過來丟擲彈。還沒死就放劇痛獻祭。</li></ol>
+<h3 id="打王">打王<a class="anchor" href="#打王" aria-label="連結到這一段">#</a></h3>
+<ol class="steps"><li><strong>先讓守衛到齊，再靠近王。</strong></li><li><strong>放元素要害。</strong> 延遲 1.5 秒生效，持續約 9 秒。全隊傷害 +25%。</li><li><strong>對著一隻骷髏放劇痛獻祭。</strong> 持續約 11 秒，全隊傷害 +28%。</li><li><strong>一直補火山。</strong> 每 6 秒放 3 次，就能維持 5–6 隻狂靈。</li><li><strong>站在守衛旁邊，離王約 4 公尺。</strong> 守衛在你 4 公尺內，才吃得到權杖的傷害。王在你 4 公尺內，蟲群才會打牠。</li><li><strong>王放大招就走開。</strong> 少掉的傷害回來再補。</li></ol>
+<p>火山還有一個用處：天賦鼓舞領導要你自己在 4 秒內打中過敵人，全隊傷害才 +5%。</p>
+<details class="fold"><summary>每個部分值多少傷害</summary><div class="fold-body"><p>Lv 90 做完全部步驟，把一樣東西拿掉，空出來的<a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>多放守衛：</p>
+<div class="table compact"><table><thead><tr><th>拿掉</th><th>全隊傷害</th></tr></thead><tbody><tr><td data-label="拿掉">神聖流向（不把護符欄空出來）</td><td class="nb" data-label="全隊傷害">−46%</td></tr><tr><td data-label="拿掉">劇痛獻祭</td><td class="nb" data-label="全隊傷害">−22%</td></tr><tr><td data-label="拿掉">骷髏風暴法師和<a class="kw" data-kw="Shock" href="../04-mechanics/keywords-1.0.html#kw-Shock">感電</a></td><td class="nb" data-label="全隊傷害">−21%</td></tr><tr><td data-label="拿掉">元素要害</td><td class="nb" data-label="全隊傷害">−20%</td></tr><tr><td data-label="拿掉">憤怒狂靈</td><td class="nb" data-label="全隊傷害">−11%</td></tr><tr><td data-label="拿掉">貪婪蟲群</td><td class="nb" data-label="全隊傷害">−6%</td></tr><tr><td data-label="拿掉">骷髏狙擊手</td><td class="nb" data-label="全隊傷害">−6%</td></tr><tr><td data-label="拿掉">骷髏牧師</td><td class="nb" data-label="全隊傷害">−5%</td></tr></tbody></table></div>
+<p><strong>想少按一個鍵：</strong> 狂靈和火山都不要，傷害 −15%。剩下只要按詛咒和獻祭。</p></div></details>
+<h3 id="魔力">魔力<a class="anchor" href="#魔力" aria-label="連結到這一段">#</a></h3>
+<p>Lv 80、寶石 18 級，魔力約 730，每秒回復約 29：</p>
+<div class="table compact"><table><thead><tr><th>技能</th><th>一次</th><th>每秒</th></tr></thead><tbody><tr><td data-label="技能">元素要害，插效率 II，每 9 秒</td><td class="nb" data-label="一次">96</td><td class="nb" data-label="每秒">10.7</td></tr><tr><td data-label="技能">劇痛獻祭，插效率 II，每 11 秒</td><td class="nb" data-label="一次">140</td><td class="nb" data-label="每秒">12.9</td></tr><tr><td data-label="技能">火山 5 級，插效率 I，每 6 秒 3 次</td><td class="nb" data-label="一次">10</td><td class="nb" data-label="每秒">5.0</td></tr><tr><td data-label="技能">合計</td><td data-label="一次"></td><td class="nb" data-label="每秒">28.6</td></tr></tbody></table></div>
+<p>剛好打平。<strong>劇痛獻祭比寶石上寫的貴</strong>，因為「召喚物技能等級」也會加在它身上：18 級的寶石加 8 級，沒有效率 II 要 232 魔力。</p>
+<h3 id="為什麼會死">為什麼會死<a class="anchor" href="#為什麼會死" aria-label="連結到這一段">#</a></h3>
+<ul><li><strong>沒有護符。</strong> <a class="kw" data-kw="Freeze" href="../04-mechanics/keywords-1.0.html#kw-Freeze">冰凍</a>和<a class="kw" data-kw="Bleeding" href="../04-mechanics/keywords-1.0.html#kw-Bleeding">流血</a>沒有東西擋。冰冷抗性先滿。常被冰凍的話，留一欄戴<a class="nm n-item" href="https://poe2db.tw/tw/Thawing_Charm" target="_blank" rel="noopener">解凍護符</a><span class="en"> Thawing Charm</span>，代價是少 2 隻守衛、傷害 −13%。</li><li><strong>物理大招。</strong> Lv 80 只扛得住約 5,600 的物理傷害。地板有預兆就走。</li><li><strong>混沌傷害對護盾扣兩倍。</strong> 這套裝備的混沌抗性只有 20%，有便宜的詞綴就補。</li><li><strong>穿晨曦之擁進輿圖。</strong> 它只適合練等。</li></ul>
+<h2 id="技能與輔助">技能與輔助<a class="anchor" href="#技能與輔助" aria-label="連結到這一段">#</a></h2>
+<p>9 個技能寶石欄位剛好用完。輔助照順序插，第 3 孔用低階工匠石 <span class="price">0.07 崇高</span>，第 4 孔用高階工匠石 <span class="price">1.7 崇高</span>。</p>
+<div class="table  stack"><table><thead><tr><th>技能</th><th>精魂</th><th>輔助</th><th>說明</th></tr></thead><tbody><tr><td data-label="技能"><strong><a class="nm n-term" href="https://poe2db.tw/tw/Vaal_Guard" target="_blank" rel="noopener">瓦爾守衛</a><span class="en"> Vaal Guard</span></strong> 9–13 隻</td><td data-label="精魂">每隻 50，保留效用拉高後 36</td><td data-label="輔助"><a class="nm n-support" data-card="g:Muster" href="https://poe2db.tw/tw/Muster" target="_blank" rel="noopener">召集</a><span class="en"> Muster</span>、<a class="nm n-support" data-card="g:Feeding_Frenzy_II" href="https://poe2db.tw/tw/Feeding_Frenzy_II" target="_blank" rel="noopener">豢養狂熱 II</a><span class="en"> Feeding Frenzy II</span>、<a class="nm n-support" data-card="g:Multishot_II" href="https://poe2db.tw/tw/Multishot_II" target="_blank" rel="noopener">多重射擊 II</a><span class="en"> Multishot II</span>、<a class="nm n-support" data-card="g:Fire_Attunement" href="https://poe2db.tw/tw/Fire_Attunement" target="_blank" rel="noopener">火焰同調</a><span class="en"> Fire Attunement</span>、<a class="nm n-support" data-card="g:Elemental_Armament_II" href="https://poe2db.tw/tw/Elemental_Armament_II" target="_blank" rel="noopener">元素武裝 II</a><span class="en"> Elemental Armament II</span></td><td data-label="說明">主要傷害。多重射擊 II 多丟 2 顆，每顆傷害少 25%</td></tr><tr><td data-label="技能"><strong><a class="nm n-spirit" data-card="g:Ravenous_Swarm" href="https://poe2db.tw/tw/Ravenous_Swarm" target="_blank" rel="noopener">貪婪蟲群</a><span class="en"> Ravenous Swarm</span></strong></td><td class="nb" data-label="精魂">30</td><td data-label="輔助"><a class="nm n-support" data-card="g:Uruks_Smelting" href="https://poe2db.tw/tw/Uruks_Smelting" target="_blank" rel="noopener">厄羅克的鍛鍊</a><span class="en"> Uruk's Smelting</span>、豢養狂熱 II、<a class="nm n-support" data-card="g:Brutality_II" href="https://poe2db.tw/tw/Brutality_II" target="_blank" rel="noopener">野性殘暴 II</a><span class="en"> Brutality II</span>、<a class="nm n-support" data-card="g:Heavy_Swing" href="https://poe2db.tw/tw/Heavy_Swing" target="_blank" rel="noopener">沉重揮擊</a><span class="en"> Heavy Swing</span></td><td data-label="說明">厄羅克的鍛鍊 <span class="price">13 崇高</span>：每次打光敵人的護甲，牠受到的物理傷害永久 +5%，最多 20%</td></tr><tr><td data-label="技能"><strong><a class="nm n-spirit" data-card="g:Raging_Spirits" href="https://poe2db.tw/tw/Raging_Spirits" target="_blank" rel="noopener">憤怒狂靈</a><span class="en"> Raging Spirits</span></strong></td><td class="nb" data-label="精魂">30</td><td data-label="輔助">豢養狂熱 II、召集、火焰同調、元素武裝 II</td><td data-label="說明">你放火山才會出現</td></tr><tr><td data-label="技能"><strong><a class="nm n-skill" data-card="g:Skeletal_Storm_Mage" href="https://poe2db.tw/tw/Skeletal_Storm_Mage" target="_blank" rel="noopener">骷髏風暴法師</a><span class="en"> Skeletal Storm Mage</span></strong> 1 隻</td><td class="nb" data-label="精魂">40</td><td data-label="輔助">召集、<a class="nm n-term kw" data-kw="Shock" href="../04-mechanics/keywords-1.0.html#kw-Shock">感電</a><span class="en"> Shock</span>、豢養狂熱 II、<a class="nm n-support" data-card="g:Lightning_Attunement" href="https://poe2db.tw/tw/Lightning_Attunement" target="_blank" rel="noopener">閃電同調</a><span class="en"> Lightning Attunement</span></td><td data-label="說明">為了感電</td></tr><tr><td data-label="技能"><strong><a class="nm n-skill" data-card="g:Skeletal_Cleric" href="https://poe2db.tw/tw/Skeletal_Cleric" target="_blank" rel="noopener">骷髏牧師</a><span class="en"> Skeletal Cleric</span></strong> 1 隻</td><td class="nb" data-label="精魂">20</td><td data-label="輔助"><a class="nm n-support" data-card="g:Meat_Shield_II" href="https://poe2db.tw/tw/Meat_Shield_II" target="_blank" rel="noopener">肉盾 II</a><span class="en"> Meat Shield II</span>、<a class="nm n-support" data-card="g:Rapid_Casting_II" href="https://poe2db.tw/tw/Rapid_Casting_II" target="_blank" rel="noopener">疾速施法 II</a><span class="en"> Rapid Casting II</span>、<a class="nm n-support" data-card="g:Minion_Mastery" href="https://poe2db.tw/tw/Minion_Mastery" target="_blank" rel="noopener">召喚物專精</a><span class="en"> Minion Mastery</span></td><td data-label="說明">補血、復活骷髏</td></tr><tr><td data-label="技能"><strong><a class="nm n-skill" data-card="g:Skeletal_Sniper" href="https://poe2db.tw/tw/Skeletal_Sniper" target="_blank" rel="noopener">骷髏狙擊手</a><span class="en"> Skeletal Sniper</span></strong> 1 隻</td><td class="nb" data-label="精魂">30</td><td data-label="輔助">召集、豢養狂熱 II</td><td data-label="說明">讓召集多算一種召喚物</td></tr><tr><td data-label="技能"><strong><a class="nm n-skill" data-card="g:Volcano" href="https://poe2db.tw/tw/Volcano" target="_blank" rel="noopener">火山</a><span class="en"> Volcano</span></strong></td><td data-label="精魂">—</td><td data-label="輔助"><a class="nm n-support" data-card="g:Efficiency_I" href="https://poe2db.tw/tw/Efficiency_I" target="_blank" rel="noopener">效率 I</a><span class="en"> Efficiency I</span></td><td data-label="說明">叫狂靈，也讓鼓舞領導生效。寶石 5 級就好</td></tr><tr><td data-label="技能"><strong><a class="nm n-skill" data-card="g:Pain_Offering" href="https://poe2db.tw/tw/Pain_Offering" target="_blank" rel="noopener">劇痛獻祭</a><span class="en"> Pain Offering</span></strong></td><td data-label="精魂">—</td><td data-label="輔助"><a class="nm n-support" data-card="g:Danse_Macabre" href="https://poe2db.tw/tw/Danse_Macabre" target="_blank" rel="noopener">骷髏之舞</a><span class="en"> Danse Macabre</span>、<a class="nm n-support" data-card="g:Prolonged_Duration_II" href="https://poe2db.tw/tw/Prolonged_Duration_II" target="_blank" rel="noopener">延長持續時間 II</a><span class="en"> Prolonged Duration II</span>、<a class="nm n-support" data-card="g:Efficiency_II" href="https://poe2db.tw/tw/Efficiency_II" target="_blank" rel="noopener">效率 II</a><span class="en"> Efficiency II</span>、<a class="nm n-support" data-card="g:Magnified_Area_II" href="https://poe2db.tw/tw/Magnified_Area_II" target="_blank" rel="noopener">增幅光環 II</a><span class="en"> Magnified Area II</span></td><td data-label="說明">骷髏之舞要旁邊有第二隻骷髏才有效</td></tr><tr><td data-label="技能"><strong><a class="nm n-skill" data-card="g:Elemental_Weakness" href="https://poe2db.tw/tw/Elemental_Weakness" target="_blank" rel="noopener">元素要害</a><span class="en"> Elemental Weakness</span></strong></td><td data-label="精魂">—</td><td data-label="輔助">效率 II、<a class="nm n-support" data-card="g:Heightened_Curse" href="https://poe2db.tw/tw/Heightened_Curse" target="_blank" rel="noopener">增強詛咒</a><span class="en"> Heightened Curse</span></td><td data-label="說明">要 18 級。16 級只對 76 級以下的敵人有效，T15 的怪是 79 級。增強詛咒多 3% 傷害，魔力變 140%，有餘裕再插</td></tr><tr><td data-label="技能"><strong><a class="nm n-skill" data-card="g:Skeletal_Warrior" href="https://poe2db.tw/tw/Skeletal_Warrior" target="_blank" rel="noopener">骷髏戰士</a><span class="en"> Skeletal Warrior</span></strong> 2 隻</td><td data-label="精魂">—</td><td data-label="輔助"><a class="nm n-support" data-card="g:Last_Gasp" href="https://poe2db.tw/tw/Last_Gasp" target="_blank" rel="noopener">臨終恐息</a><span class="en"> Last Gasp</span></td><td data-label="說明">權杖給的，不佔欄位。給劇痛獻祭當祭品</td></tr></tbody></table></div>
+<details class="fold"><summary>每顆寶石的等級、需求和取得方式</summary><div class="fold-body"><p>用未切割的技能寶石（蟲群、狂靈用精魂寶石）按右鍵，在切割畫面選技能。</p>
+<div class="table  stack"><table><thead><tr><th>寶石</th><th>切割分頁</th><th>最低等級</th><th>消耗</th><th>怎麼啟動</th></tr></thead><tbody><tr><td data-label="寶石"><a class="nm n-skill" data-card="g:Volcano" href="https://poe2db.tw/tw/Volcano" target="_blank" rel="noopener">火山</a><span class="en"> Volcano</span></td><td data-label="切割分頁">原始</td><td class="nb" data-label="最低等級">1</td><td data-label="消耗">7–73 魔力</td><td data-label="怎麼啟動">放快捷鍵，對地面點一下。按住不放會變強，但不用</td></tr><tr><td data-label="寶石"><a class="nm n-skill" data-card="g:Bind_Spectre" href="https://poe2db.tw/tw/Bind_Spectre" target="_blank" rel="noopener">束縛幽魂</a><span class="en"> Bind Spectre</span></td><td data-label="切割分頁">秘巫</td><td data-label="最低等級">7（Lv 22）</td><td data-label="消耗">抓的時候 42–99 魔力</td><td data-label="怎麼啟動">對屍體放一次，之後在技能面板調數量</td></tr><tr><td data-label="寶石"><a class="nm n-spirit" data-card="g:Ravenous_Swarm" href="https://poe2db.tw/tw/Ravenous_Swarm" target="_blank" rel="noopener">貪婪蟲群</a><span class="en"> Ravenous Swarm</span></td><td data-label="切割分頁">秘巫，精魂寶石</td><td data-label="最低等級">4（Lv 10）</td><td data-label="消耗">30 <a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a></td><td data-label="怎麼啟動">技能面板打開後常駐</td></tr><tr><td data-label="寶石"><a class="nm n-spirit" data-card="g:Raging_Spirits" href="https://poe2db.tw/tw/Raging_Spirits" target="_blank" rel="noopener">憤怒狂靈</a><span class="en"> Raging Spirits</span></td><td data-label="切割分頁">秘巫，精魂寶石</td><td data-label="最低等級">4（Lv 10）</td><td data-label="消耗">30 精魂</td><td data-label="怎麼啟動">技能面板打開，再放火山</td></tr><tr><td data-label="寶石"><a class="nm n-skill" data-card="g:Skeletal_Sniper" href="https://poe2db.tw/tw/Skeletal_Sniper" target="_blank" rel="noopener">骷髏狙擊手</a><span class="en"> Skeletal Sniper</span></td><td data-label="切割分頁">秘巫</td><td class="nb" data-label="最低等級">1</td><td data-label="消耗">90–30 精魂</td><td data-label="怎麼啟動">技能面板調數量</td></tr><tr><td data-label="寶石"><a class="nm n-skill" data-card="g:Skeletal_Storm_Mage" href="https://poe2db.tw/tw/Skeletal_Storm_Mage" target="_blank" rel="noopener">骷髏風暴法師</a><span class="en"> Skeletal Storm Mage</span></td><td data-label="切割分頁">秘巫</td><td data-label="最低等級">11（Lv 41）</td><td data-label="消耗">42–39 精魂</td><td data-label="怎麼啟動">技能面板調數量</td></tr><tr><td data-label="寶石"><a class="nm n-skill" data-card="g:Skeletal_Cleric" href="https://poe2db.tw/tw/Skeletal_Cleric" target="_blank" rel="noopener">骷髏牧師</a><span class="en"> Skeletal Cleric</span></td><td data-label="切割分頁">秘巫</td><td data-label="最低等級">13（Lv 52）</td><td data-label="消耗">21–20 精魂</td><td data-label="怎麼啟動">技能面板調數量</td></tr><tr><td data-label="寶石"><a class="nm n-skill" data-card="g:Pain_Offering" href="https://poe2db.tw/tw/Pain_Offering" target="_blank" rel="noopener">劇痛獻祭</a><span class="en"> Pain Offering</span></td><td data-label="切割分頁">秘巫</td><td data-label="最低等級">5（Lv 14）</td><td data-label="消耗">39–110 魔力</td><td data-label="怎麼啟動">放快捷鍵，對骷髏放</td></tr><tr><td data-label="寶石"><a class="nm n-skill" data-card="g:Elemental_Weakness" href="https://poe2db.tw/tw/Elemental_Weakness" target="_blank" rel="noopener">元素要害</a><span class="en"> Elemental Weakness</span></td><td data-label="切割分頁">元素</td><td data-label="最低等級">7（Lv 22）</td><td data-label="消耗">76–178 魔力</td><td data-label="怎麼啟動">放快捷鍵，對地面放</td></tr></tbody></table></div>
+<p>火山要力量和智慧，5 級各 17 左右。其他都只要智慧：</p>
+<div class="table compact"><table><thead><tr><th>寶石等級</th><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th></tr></thead><tbody><tr><td data-label="寶石等級">角色等級</td><td class="nb" data-label="16">66</td><td class="nb" data-label="17">72</td><td class="nb" data-label="18">78</td><td class="nb" data-label="19">84</td><td class="nb" data-label="20">90</td></tr><tr><td data-label="寶石等級">智慧</td><td class="nb" data-label="16">116</td><td class="nb" data-label="17">126</td><td class="nb" data-label="18">137</td><td class="nb" data-label="19">147</td><td class="nb" data-label="20">157</td></tr></tbody></table></div></div></details>
+<details class="fold"><summary>為什麼不用其他輔助和召喚物</summary><div class="fold-body"><div class="table  stack"><table><thead><tr><th>選項</th><th>結果</th><th>為什麼</th></tr></thead><tbody><tr><td data-label="選項"><a class="nm n-support" data-card="g:Concentrated_Area" href="https://poe2db.tw/tw/Concentrated_Area" target="_blank" rel="noopener">集中範圍</a><span class="en"> Concentrated Area</span> 換掉多重射擊 II</td><td data-label="結果">只中一顆時多 56%，但一次只有一顆</td><td data-label="為什麼">三顆中兩顆就輸給多重射擊 II 約一成。13 名玩家裡 9 人用多重射擊 II，沒有人用集中範圍</td></tr><tr><td data-label="選項"><a class="nm n-support" data-card="g:Heavy_Projectiles_II" href="https://poe2db.tw/tw/Heavy_Projectiles_II" target="_blank" rel="noopener">沉重投射物 II</a><span class="en"> Heavy Projectiles II</span> 換掉元素武裝 II</td><td class="nb" data-label="結果">+2%</td><td data-label="為什麼">投射物慢 30%，擲彈更容易落空</td></tr><tr><td data-label="選項"><a class="nm n-support" data-card="g:Rapid_Attacks_II" href="https://poe2db.tw/tw/Rapid_Attacks_II" target="_blank" rel="noopener">疾速攻擊 II</a><span class="en"> Rapid Attacks II</span> 插守衛</td><td class="nb" data-label="結果">0%</td><td data-label="為什麼">有劇痛獻祭時，守衛卡在擲彈的 2 秒冷卻，不是攻擊速度</td></tr><tr><td data-label="選項"><a class="nm n-support" data-card="g:Sacrificial_Offering" href="https://poe2db.tw/tw/Sacrificial_Offering" target="_blank" rel="noopener">犧牲奉獻</a><span class="en"> Sacrificial Offering</span> 換掉增幅光環 II</td><td class="nb" data-label="結果">+5%</td><td data-label="為什麼">每次放獻祭都扣 15% 生命，要自己喝藥補</td></tr><tr><td data-label="選項"><a class="nm n-skill" data-card="g:Vulnerability" href="https://poe2db.tw/tw/Vulnerability" target="_blank" rel="noopener">脆弱</a><span class="en"> Vulnerability</span> 換掉元素要害</td><td class="nb" data-label="結果">−14%</td><td data-label="為什麼">守衛和狂靈的火焰傷害都吃元素抗性。Maxroll 建議換，但我們算出來變低</td></tr><tr><td data-label="選項"><a class="nm n-skill" data-card="g:Flame_Wall" href="https://poe2db.tw/tw/Flame_Wall" target="_blank" rel="noopener">烈焰之牆</a><span class="en"> Flame Wall</span> 換掉火山</td><td data-label="結果">不確定</td><td data-label="為什麼">官方文字說友方的投射物穿過去會附加火焰傷害，20 級約 27–41。如果也吃擲彈的倍率，全隊約 +18%。但火牆不算擊中，鼓舞領導會失效。⚠️待遊戲內驗證</td></tr><tr><td data-label="選項"><a class="nm n-spirit" data-card="g:Convalescence" href="https://poe2db.tw/tw/Convalescence" target="_blank" rel="noopener">恢復期</a><span class="en"> Convalescence</span></td><td class="nb" data-label="結果">−7%</td><td data-label="為什麼">佔 30 精魂，少 1 隻守衛。常被打破護盾就換掉狙擊手來放</td></tr></tbody></table></div></div></details>
+<h2 id="天賦">天賦<a class="anchor" href="#天賦" aria-label="連結到這一段">#</a></h2>
+<p>共 114 點，到 Lv 90 點完。順序照每一點的效益排：在 Lv 14、30、45、60、90 各用 PoB 算過。</p>
+<figure><a href="assets/shaman-spirit-minion-army-1.0-tree.svg" target="_blank" rel="noopener"><img src="assets/shaman-spirit-minion-army-1.0-tree.svg" alt="狂徒薩滿召喚軍團天賦路線" loading="lazy"></a><figcaption>狂徒薩滿召喚軍團天賦路線</figcaption></figure>
+<p><strong>怎麼看：</strong> 藍色是第一、二章，綠色是第三到五章，橘色是第六章和輿圖。想看每一點的效果，按右邊的「速查」。</p>
+<div class="callout tip" role="note"><p class="callout-title">在遊戲裡直接看到要點哪裡</p><ol><li>下載 <a href="planner/shaman-lv1-90.build" download class="dl">shaman-lv1-90.build</a>。</li><li>放進 <code>文件\My Games\Path of Exile 2\BuildPlanner</code> 資料夾。</li><li>進遊戲打開天賦畫面，流派規劃會標出每一點。</li></ol>
+<p>檔案照官方格式產生，還沒在遊戲內實測。讀不到的話，就對照上面的圖。</p></div>
+<p><strong>路上的屬性小點這樣選。</strong> 前 12 個依序選：敏、智、智、力、智、智、力、智、智、力、力、敏。後面的全部選智慧。最後天賦給力量 20、敏捷 10、智慧 125，加上起始的 11、7、11。</p>
+<div class="tabs" data-tabs="mbzrnm"><div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="0">1. 第一、二章</button><button type="button" role="tab" aria-selected="false" data-tab="1">2. 第三到五章</button><button type="button" role="tab" aria-selected="false" data-tab="2">3. 第六章和輿圖</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><p class="tab-name">1. 第一、二章</p><div class="table compact"><table><thead><tr><th>#</th><th>等級</th><th>大點</th><th>效果</th></tr></thead><tbody><tr><td class="nb" data-label="#">1</td><td class="nb" data-label="等級">1–13</td><td data-label="大點"><a class="nm n-notable" data-card="n:Emboldening_Lead" href="https://poe2db.tw/tw/Emboldening_Lead" target="_blank" rel="noopener">鼓舞領導</a><span class="en"> Emboldening Lead</span></td><td data-label="效果">近期擊中過敵人，召喚物傷害 +30%</td></tr><tr><td class="nb" data-label="#">2</td><td class="nb" data-label="等級">14–23</td><td data-label="大點"><a class="nm n-notable" data-card="n:Lord_of_Horrors" href="https://poe2db.tw/tw/Lord_of_Horrors" target="_blank" rel="noopener">恐懼領主</a><span class="en"> Lord of Horrors</span></td><td data-label="效果">召喚物技能的保留效用 +12%</td></tr><tr><td class="nb" data-label="#">3</td><td class="nb" data-label="等級">24–28</td><td data-label="大點"><a class="nm n-notable" data-card="n:Expendable_Army" href="https://poe2db.tw/tw/Expendable_Army" target="_blank" rel="noopener">消耗軍團</a><span class="en"> Expendable Army</span></td><td data-label="效果">蟲群和狂靈的上限各 +2，持續時間 +20%</td></tr></tbody></table></div>
+<p>前 10 點幾乎都是屬性小點。德魯伊離召喚區遠，這是必經的路。</p></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><p class="tab-name">2. 第三到五章</p><div class="table compact"><table><thead><tr><th>#</th><th>等級</th><th>大點</th><th>效果</th></tr></thead><tbody><tr><td class="nb" data-label="#">4</td><td class="nb" data-label="等級">28–34</td><td data-label="大點"><a class="nm n-notable" data-card="n:Bringer_of_Order" href="https://poe2db.tw/tw/Bringer_of_Order" target="_blank" rel="noopener">秩序使者</a><span class="en"> Bringer of Order</span></td><td data-label="效果">傷害 +20%，召喚物傷害 +20%</td></tr><tr><td class="nb" data-label="#">5</td><td class="nb" data-label="等級">35–36</td><td data-label="大點"><a class="nm n-notable" data-card="n:Holy_Protector" href="https://poe2db.tw/tw/Holy_Protector" target="_blank" rel="noopener">神聖保護者</a><span class="en"> Holy Protector</span></td><td data-label="效果">召喚物生命 +25%，格擋機率 +10%</td></tr><tr><td class="nb" data-label="#">6</td><td class="nb" data-label="等級">37–39</td><td data-label="大點"><a class="nm n-notable" data-card="n:Heavy_Buffer" href="https://poe2db.tw/tw/Heavy_Buffer" target="_blank" rel="noopener">重裝緩衝</a><span class="en"> Heavy Buffer</span></td><td data-label="效果"><a class="kw" data-kw="Energy_Shield" href="../04-mechanics/keywords-1.0.html#kw-Energy_Shield">能量護盾</a> +40%，但 5% 傷害穿透護盾</td></tr><tr><td class="nb" data-label="#">7</td><td class="nb" data-label="等級">40–43</td><td data-label="大點"><a class="nm n-notable" data-card="n:Entropic_Incarnation" href="https://poe2db.tw/tw/Entropic_Incarnation" target="_blank" rel="noopener">熵熱化身</a><span class="en"> Entropic Incarnation</span></td><td data-label="效果">召喚物額外獲得 10% 物理傷害的混沌傷害</td></tr><tr><td class="nb" data-label="#">8</td><td class="nb" data-label="等級">44–46</td><td data-label="大點"><a class="nm n-notable" data-card="n:Restless_Dead" href="https://poe2db.tw/tw/Restless_Dead" target="_blank" rel="noopener">殞落狂熱</a><span class="en"> Restless Dead</span></td><td data-label="效果">召喚物的復甦速度加快 25%</td></tr><tr><td class="nb" data-label="#">9</td><td class="nb" data-label="等級">47–48</td><td data-label="大點"><a class="nm n-notable" data-card="n:Growing_Swarm" href="https://poe2db.tw/tw/Growing_Swarm" target="_blank" rel="noopener">人海戰術</a><span class="en"> Growing Swarm</span></td><td data-label="效果">召喚物範圍 +20%，冷卻恢復 +20%。守衛丟得更快</td></tr><tr><td class="nb" data-label="#">10</td><td class="nb" data-label="等級">48</td><td data-label="大點"><a class="nm n-notable" data-card="n:Silent_Guardian" href="https://poe2db.tw/tw/Silent_Guardian" target="_blank" rel="noopener">無聲守護者</a><span class="en"> Silent Guardian</span></td><td data-label="效果">召喚物全元素抗性 +20%</td></tr><tr><td class="nb" data-label="#">11</td><td class="nb" data-label="等級">48–54</td><td data-label="大點"><a class="nm n-notable" data-card="n:Grip_of_Evil" href="https://poe2db.tw/tw/Grip_of_Evil" target="_blank" rel="noopener">惡靈之握</a><span class="en"> Grip of Evil</span></td><td data-label="效果">召喚物暴擊傷害 +40%</td></tr><tr><td class="nb" data-label="#">12</td><td class="nb" data-label="等級">55–56</td><td data-label="大點"><a class="nm n-notable" data-card="n:Enhanced_Barrier" href="https://poe2db.tw/tw/Enhanced_Barrier" target="_blank" rel="noopener">強化屏障</a><span class="en"> Enhanced Barrier</span></td><td data-label="效果">能量護盾 +25%，5% 生命變成護盾</td></tr></tbody></table></div></div><div class="tab-panel" role="tabpanel" data-panel="2" hidden><p class="tab-name">3. 第六章和輿圖</p><div class="table compact"><table><thead><tr><th>#</th><th>等級</th><th>大點</th><th>效果</th></tr></thead><tbody><tr><td class="nb" data-label="#">13</td><td class="nb" data-label="等級">56–62</td><td data-label="大點"><a class="nm n-notable" data-card="n:Relentless_Fallen" href="https://poe2db.tw/tw/Relentless_Fallen" target="_blank" rel="noopener">無情殞落者</a><span class="en"> Relentless Fallen</span></td><td data-label="效果">召喚物攻擊和施法速度 +8%，移動速度 +20%</td></tr><tr><td class="nb" data-label="#">14</td><td class="nb" data-label="等級">63–64</td><td data-label="大點"><a class="nm n-notable" data-card="n:Necrotised_Flesh" href="https://poe2db.tw/tw/Necrotised_Flesh" target="_blank" rel="noopener">亡者之軀</a><span class="en"> Necrotised Flesh</span></td><td data-label="效果">召喚物生命 +40%，生命恢復率 −10%</td></tr><tr><td class="nb" data-label="#">15</td><td class="nb" data-label="等級">64–65</td><td data-label="大點"><a class="nm n-notable" data-card="n:Melding" href="https://poe2db.tw/tw/Melding" target="_blank" rel="noopener">融合</a><span class="en"> Melding</span></td><td data-label="效果">能量護盾 +40%，最大魔力 −10%</td></tr><tr><td class="nb" data-label="#">16</td><td class="nb" data-label="等級">66–69</td><td data-label="大點"><a class="nm n-notable" data-card="n:Profane_Commander" href="https://poe2db.tw/tw/Profane_Commander" target="_blank" rel="noopener">草根指揮官</a><span class="en"> Profane Commander</span></td><td data-label="效果"><a class="kw" data-kw="Presence" href="../04-mechanics/keywords-1.0.html#kw-Presence">存在範圍</a> +30%，<a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a> +4%。權杖的加成照到更遠</td></tr><tr><td class="nb" data-label="#">17</td><td class="nb" data-label="等級">70</td><td data-label="大點">珠寶插槽 ① ([Jewel] Socket)</td><td data-label="效果">藍寶石：召喚物傷害、最大能量護盾</td></tr><tr><td class="nb" data-label="#">18</td><td class="nb" data-label="等級">71</td><td data-label="大點">珠寶插槽 ② ([Jewel] Socket)</td><td data-label="效果">藍寶石，和第一顆一樣</td></tr><tr><td class="nb" data-label="#">19</td><td class="nb" data-label="等級">72–73</td><td data-label="大點"><a class="nm n-notable" data-card="n:Crystalline_Flesh" href="https://poe2db.tw/tw/Crystalline_Flesh" target="_blank" rel="noopener">結晶血肉</a><span class="en"> Crystalline Flesh</span></td><td data-label="效果">召喚物全元素抗性 +20%，抗性上限 +5%</td></tr><tr><td class="nb" data-label="#">20</td><td class="nb" data-label="等級">74–80</td><td data-label="大點"><a class="nm n-notable" data-card="n:Wide_Barrier" href="https://poe2db.tw/tw/Wide_Barrier" target="_blank" rel="noopener">廣域壁壘</a><span class="en"> Wide Barrier</span></td><td data-label="效果">格擋機率 +30%，護甲 −20%</td></tr><tr><td class="nb" data-label="#">21</td><td class="nb" data-label="等級">81–83</td><td data-label="大點"><a class="nm n-notable" data-card="n:Core_of_the_Guardian" href="https://poe2db.tw/tw/Core_of_the_Guardian" target="_blank" rel="noopener">守護者核心</a><span class="en"> Core of the Guardian</span></td><td data-label="效果">格擋機率 +30%，能量護盾 −20%</td></tr><tr><td class="nb" data-label="#">22</td><td class="nb" data-label="等級">84–87</td><td data-label="大點"><a class="nm n-notable" data-card="n:Ancient_Aegis" href="https://poe2db.tw/tw/Ancient_Aegis" target="_blank" rel="noopener">遠古神盾</a><span class="en"> Ancient Aegis</span></td><td data-label="效果">胸甲的能量護盾 +60%</td></tr><tr><td class="nb" data-label="#">23</td><td class="nb" data-label="等級">88</td><td data-label="大點">珠寶插槽 ③ ([Jewel] Socket)</td><td data-label="效果">藍寶石，和第一顆一樣</td></tr><tr><td class="nb" data-label="#">24</td><td class="nb" data-label="等級">89–90</td><td data-label="大點"><a class="nm n-notable" data-card="n:Fortified_Aegis" href="https://poe2db.tw/tw/Fortified_Aegis" target="_blank" rel="noopener">護體神盾</a><span class="en"> Fortified Aegis</span></td><td data-label="效果">盾牌的護甲和能量護盾 +100%</td></tr></tbody></table></div>
+<ul><li><strong>Lv 74 之後的點都在補生存。</strong> 格擋機率從 28% 變 48%，上限是 50%。同一套裝備，有效生命從 Lv 66 的約 1.1 萬變成 Lv 90 的約 2.1 萬。</li><li><a href="../05-endgame/mapping-roadmap-1.0.html">天選之所</a>送的 1 點，給<a class="nm n-notable" data-card="n:Illuminated_Crown" href="https://poe2db.tw/tw/Illuminated_Crown" target="_blank" rel="noopener">明光之冠</a><span class="en"> Illuminated Crown</span>（路線外）：頭盔的能量護盾 +70%，有效生命 +2%。</li><li><strong>Lv 91 以後（路線外，可選）：</strong> <a class="nm n-notable" data-card="n:Insightfulness" href="https://poe2db.tw/tw/Insightfulness" target="_blank" rel="noopener">明察秋毫</a><span class="en"> Insightfulness</span> 3 點，有效生命 +7%；<a class="nm n-notable" data-card="n:Harmony_of_Elements" href="https://poe2db.tw/tw/Harmony_of_Elements" target="_blank" rel="noopener">元素和諧</a><span class="en"> Harmony of Elements</span> 3 點，傷害 +3%。</li></ul></div></div>
+<div class="callout note" role="note"><p class="callout-title">自我犧牲、同袍情誼點不到</p><p>這兩個召喚天賦看起來很強，但只開放給天啟先知。PoB 不檢查這件事，照樣讓你點，所以別人的 PoB 裡有也不要照抄。</p></div>
+<h2 id="裝備">裝備<a class="anchor" href="#裝備" aria-label="連結到這一段">#</a></h2>
+<p>要買的東西和連結在<a href="#進輿圖後的升級順序">升級順序</a>。這裡是自己撿裝備時要看的詞綴：</p>
+<div class="table  stack"><table><thead><tr><th>部位</th><th>一定要有</th><th>有更好</th><th>孔裡插</th></tr></thead><tbody><tr><td data-label="部位">權杖：雜響權杖</td><td data-label="一定要有">召喚物技能等級</td><td data-label="有更好">「處於你<a class="kw" data-kw="Presence" href="../04-mechanics/keywords-1.0.html#kw-Presence">存在範圍</a>中的友方造成…額外攻擊火焰傷害」，冰冷、閃電也可以</td><td data-label="孔裡插"><a class="nm n-item" data-card="c:Bear_Idol" href="https://poe2db.tw/tw/Bear_Idol" target="_blank" rel="noopener">巨熊魔偶</a><span class="en"> Bear Idol</span></td></tr><tr><td data-label="部位">盾：<a class="nm n-unique" data-card="u:Prism_Guardian" href="https://poe2db.tw/tw/Prism_Guardian" target="_blank" rel="noopener">元素的庇護</a><span class="en"> Prism Guardian</span></td><td data-label="一定要有">固定詞綴，+50 <a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>。Lv 65，要 50 力量、50 智慧</td><td data-label="有更好">—</td><td data-label="孔裡插">抗性符文</td></tr><tr><td data-label="部位">頭盔</td><td data-label="一定要有">召喚物技能等級 +2</td><td data-label="有更好">生命、<a class="kw" data-kw="Energy_Shield" href="../04-mechanics/keywords-1.0.html#kw-Energy_Shield">能量護盾</a>、抗性</td><td data-label="孔裡插"><a class="nm n-item" data-card="c:Idol_of_Egrin" href="https://poe2db.tw/tw/Idol_of_Egrin" target="_blank" rel="noopener">埃格林魔偶</a><span class="en"> Idol of Egrin</span></td></tr><tr><td data-label="部位">胸甲</td><td data-label="一定要有">精魂 50，之後 58 以上</td><td data-label="有更好">生命 100、能量護盾 250</td><td data-label="孔裡插"><a class="nm n-item" data-card="c:Greater_Body_Rune" href="https://poe2db.tw/tw/Greater_Body_Rune" target="_blank" rel="noopener">高階肉體符文</a><span class="en"> Greater Body Rune</span> 兩顆</td></tr><tr><td data-label="部位">手套</td><td data-label="一定要有">抗性</td><td data-label="有更好">生命、能量護盾</td><td data-label="孔裡插">抗性符文</td></tr><tr><td data-label="部位">鞋子：<a class="nm n-unique" data-card="u:Bones_of_Ullr" href="https://poe2db.tw/tw/Bones_of_Ullr" target="_blank" rel="noopener">烏勒爾之骨</a><span class="en"> Bones of Ullr</span></td><td data-label="一定要有">保留效用 25% 以上，最高 30%</td><td data-label="有更好">—</td><td data-label="孔裡插">抗性符文</td></tr><tr><td data-label="部位">項鍊</td><td data-label="一定要有">召喚物技能等級 +3</td><td data-label="有更好">生命、力量</td><td data-label="孔裡插">塗油狩獵者巫符</td></tr><tr><td data-label="部位">戒指兩枚</td><td data-label="一定要有">抗性</td><td data-label="有更好">召喚物傷害、生命、力量、智慧</td><td data-label="孔裡插">—</td></tr><tr><td data-label="部位">腰帶：<a class="nm n-unique" data-card="u:Bijouborne" href="https://poe2db.tw/tw/Bijouborne" target="_blank" rel="noopener">寶石之源</a><span class="en"> Bijouborne</span></td><td data-label="一定要有">固定屬性有 2 個護符欄位</td><td data-label="有更好">—</td><td data-label="孔裡插">—</td></tr></tbody></table></div>
+<ul><li><strong>能力值目標：力量 50、敏捷 15、智慧 137（寶石 18 級）。</strong> 天賦加起始給力量 31、敏捷 17、智慧 136。力量差的 19 點靠項鍊或戒指。智慧到 20 級寶石要 157，也靠裝備。</li><li>戴上寶石之源後敏捷有多。路上那兩個敏捷點可以改成力量，只花半點的退點金幣。</li><li><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22armour.gloves%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22es%22%3A%7B%22min%22%3A100%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">手套</a>：生命 80、護盾 100、三抗合計 60，10–36 崇高。剛進輿圖先撿到什麼穿什麼。</li><li><strong>權杖要看「友方」，不要看「盟友」。</strong> 友方包含召喚物。盟友只指馴服的野獸和狼群，對守衛和骷髏沒有用。</li></ul>
+<h3 id="藥劑">藥劑<a class="anchor" href="#藥劑" aria-label="連結到這一段">#</a></h3>
+<p>一瓶生命、一瓶魔力。護符欄全部留空。</p>
+<h3 id="商人和倉庫搜尋字">商人和倉庫搜尋字<a class="anchor" href="#商人和倉庫搜尋字" aria-label="連結到這一段">#</a></h3>
+<div class="copy lang-regex"><div class="copy-bar"><span>武器、頭盔、項鍊</span><button type="button" data-copy>複製</button></div><pre><code>&quot;召喚物技能等級|精魂|雜響權杖|額外攻擊&quot;</code></pre></div>
+<div class="copy lang-regex"><div class="copy-bar"><span>戒指、珠寶</span><button type="button" data-copy>複製</button></div><pre><code>&quot;召喚物造成的傷害|召喚物的冷卻時間恢復率|召喚物增加.*攻擊和施法速度&quot;</code></pre></div>
+<h3 id="掉落過濾器">掉落過濾器<a class="anchor" href="#掉落過濾器" aria-label="連結到這一段">#</a></h3>
+<p>這個流派會用到的東西是藍綠色框：</p>
+<ul><li><a href="../../filters/07-Shaman-Minion-Campaign.filter" download class="dl">第 1–6 章</a></li><li><a href="../../filters/08-Shaman-Minion-EarlyMaps.filter" download class="dl">輿圖前期 T1–T10</a></li><li><a href="../../filters/09-Shaman-Minion-Endgame.filter" download class="dl">輿圖後期 T11 以上</a></li></ul>
+<p>放進 <code>文件\My Games\Path of Exile 2</code>，再到遊戲的選項裡選它。詳細步驟看 <a href="../../filters/index.html">過濾器說明</a>。</p>
+<h2 id="昇華">昇華<a class="anchor" href="#昇華" aria-label="連結到這一段">#</a></h2>
+<div class="table  stack"><table><thead><tr><th>次</th><th>什麼時候</th><th>點什麼</th><th>為什麼</th></tr></thead><tbody><tr><td class="nb" data-label="次">1</td><td data-label="什麼時候">第 2 章，約 Lv 22</td><td data-label="點什麼"><a class="nm n-asc" data-card="n:Sacred_Flow" href="https://poe2db.tw/tw/Sacred_Flow" target="_blank" rel="noopener">神聖流向</a><span class="en"> Sacred Flow</span></td><td data-label="為什麼">每個空的護符欄位 +40 <a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>。Lv 90 值全隊傷害的 46%</td></tr><tr><td class="nb" data-label="次">2</td><td data-label="什麼時候">第 3 章，約 Lv 38</td><td data-label="點什麼"><a class="nm n-asc" data-card="n:Reactive_Growth" href="https://poe2db.tw/tw/Reactive_Growth" target="_blank" rel="noopener">反應性生長</a><span class="en"> Reactive Growth</span></td><td data-label="為什麼">受到的元素傷害少 10%。每一擊會<a class="kw" data-kw="Adaptation" href="../04-mechanics/keywords-1.0.html#kw-Adaptation">適應</a>傷害最高的那種元素，再少 10%</td></tr><tr><td class="nb" data-label="次">3</td><td data-label="什麼時候">Lv 60 以後</td><td data-label="點什麼"><a class="nm n-asc" data-card="n:Avatar_of_Evolution" href="https://poe2db.tw/tw/Avatar_of_Evolution" target="_blank" rel="noopener">演化化身</a><span class="en"> Avatar of Evolution</span></td><td data-label="為什麼">適應效果加倍，15% 物理傷害改算元素傷害。有效生命 +11%</td></tr><tr><td class="nb" data-label="次">4</td><td data-label="什麼時候">Lv 75 以後</td><td data-label="點什麼"><a class="nm n-asc" data-card="n:Turning_of_the_Seasons" href="https://poe2db.tw/tw/Turning_of_the_Seasons" target="_blank" rel="noopener">季節循環</a><span class="en"> Turning of the Seasons</span></td><td data-label="為什麼">你身邊的敵人有<a class="kw" data-kw="Exposure" href="../04-mechanics/keywords-1.0.html#kw-Exposure">曝曬</a>，元素抗性更低。全隊傷害 +5%</td></tr></tbody></table></div>
+<ul><li>演化化身前面一定要先點反應性生長。</li><li><strong>第 4 次也可以選<a class="nm n-asc" data-card="n:Wisdom_of_the_Maji" href="https://poe2db.tw/tw/Wisdom_of_the_Maji" target="_blank" rel="noopener">聖賢智慧</a><span class="en"> Wisdom of the Maji</span>，</strong> 13 名玩家裡 8 人選它。它開啟符文上的「命定」詞綴，要配<a class="nm n-item" data-card="c:Idol_of_the_Sycophant" href="https://poe2db.tw/tw/Idol_of_the_Sycophant" target="_blank" rel="noopener">奉承魔偶</a><span class="en"> Idol of the Sycophant</span> <span class="price">20 崇高</span>。照這篇的裝備算，傷害 −2%、有效生命 +3%，差不多。</li><li>要去哪裡打，看<a href="../05-endgame/ascendancy-trials-1.0.html">昇華試煉</a>。</li></ul>
+<h2 id="打頂級頭目前">打頂級頭目前<a class="anchor" href="#打頂級頭目前" aria-label="連結到這一段">#</a></h2>
+<p>用上面的傷害除以頭目的生命，大概要打多久：</p>
+<div class="table  stack"><table><thead><tr><th>頭目</th><th>生命</th><th>Lv 80 做完第 7 步</th><th>Lv 90 全部做完</th></tr></thead><tbody><tr><td data-label="頭目"><a class="nm n-support" href="https://poe2db.tw/tw/The_Arbiter_of_Ash" target="_blank" rel="noopener">灰燼仲裁者</a><span class="en"> The Arbiter of Ash</span></td><td class="nb" data-label="生命">427 萬</td><td class="nb" data-label="Lv 80 做完第 7 步">8–12 秒</td><td class="nb" data-label="Lv 90 全部做完">3–6 秒</td></tr><tr><td data-label="頭目"><a class="nm n-support" href="https://poe2db.tw/tw/The_Arbiter_of_Divinity" target="_blank" rel="noopener">神聖仲裁者</a><span class="en"> The Arbiter of Divinity</span></td><td class="nb" data-label="生命">714 萬</td><td class="nb" data-label="Lv 80 做完第 7 步">13–21 秒</td><td class="nb" data-label="Lv 90 全部做完">6–10 秒</td></tr></tbody></table></div>
+<p>前面的數字是三顆中兩顆，後面是只中一顆。<strong>實際上更久</strong>，因為王會移動、會消失，你也要躲招。</p>
+<ul class="tasks"><li class="has-task"><label class="task"><input type="checkbox" data-task="o7asl4"><span>三種元素抗性 75%</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="1v8w3mx"><span>元素要害寶石 18 級以上，不然對 79 級的敵人沒有效果</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="tm0ynk"><span>護符欄位都是空的，技能面板的守衛數量調到最多</span></label></li><li class="has-task"><label class="task"><input type="checkbox" data-task="m8rha6"><span>進場前先讓守衛站到你旁邊</span></label></li></ul>
+<p>怎麼躲、順序和抗性，看 <a href="../05-endgame/pinnacle-bosses-1.0.html">頂級頭目</a>。</p>
+<h2 id="做完之後再買什麼">做完之後再買什麼<a class="anchor" href="#做完之後再買什麼" aria-label="連結到這一段">#</a></h2>
+<p>Lv 90、寶石 20 級的角色，再加一件：</p>
+<div class="table  stack"><table><thead><tr><th>買什麼</th><th>價格</th><th>效果</th></tr></thead><tbody><tr><td data-label="買什麼"><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%2C%7B%22type%22%3A%22count%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22desecrated.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22crafted.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22fractured.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">戒指</a>：召喚物的冷卻時間恢復率 21% 以上</td><td data-label="價格">70 崇高起，只有這一條</td><td data-label="效果">傷害 +12%，但少掉的生命和抗性讓有效生命 −14%</td></tr><tr><td data-label="買什麼">同一種<a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%2C%7B%22type%22%3A%22count%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22desecrated.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22crafted.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22fractured.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">戒指</a>，再加生命 60、三抗合計 30</td><td data-label="價格">922 崇高以上</td><td data-label="效果">傷害 +12%，有效生命 −5%</td></tr><tr><td data-label="買什麼"><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Rattling%20Sceptre%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_849987426%22%2C%22value%22%3A%7B%22min%22%3A28%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2854751904%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">權杖</a>：+3，火焰和閃電兩種額外攻擊傷害</td><td class="nb" data-label="價格">122–183 崇高</td><td data-label="效果">傷害 +9%</td></tr><tr><td data-label="買什麼"><a class="nm n-support" data-card="g:Hyrris_Draw" href="https://poe2db.tw/tw/Hyrris_Draw" target="_blank" rel="noopener">西里的牽引</a><span class="en"> Hyrri's Draw</span> 換掉多重射擊 II</td><td class="nb" data-label="價格"><span class="price">1.43 神聖</span></td><td data-label="效果">傷害 +29%。一樣多 2 顆，但不扣傷害。官方文字寫「弓箭攻擊」，不過用守衛的 31 名玩家裡 8 人有插</td></tr><tr><td data-label="買什麼"><a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Rattling%20Sceptre%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A4%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_849987426%22%2C%22value%22%3A%7B%22min%22%3A28%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D" target="_blank" rel="noopener" class="ext">權杖</a>：+4，額外攻擊火焰傷害平均 28</td><td class="nb" data-label="價格">555–615 崇高</td><td data-label="效果">傷害 +11%</td></tr><tr><td data-label="買什麼">胸甲插<a class="nm n-item" data-card="c:Idol_of_Maxarius" href="https://poe2db.tw/tw/Idol_of_Maxarius" target="_blank" rel="noopener">瑪薩里歐斯魔偶</a><span class="en"> Idol of Maxarius</span>，塗油改成<a class="nm n-notable" data-card="n:Warlord_Leader" href="https://poe2db.tw/tw/Warlord_Leader" target="_blank" rel="noopener">總督軍領袖</a><span class="en"> Warlord Leader</span></td><td data-label="價格"><span class="price">62 崇高</span>＋<span class="price">1.66 神聖</span></td><td data-label="效果">傷害 +7%。13 名玩家裡 9 人塗這個</td></tr></tbody></table></div>
+<p><strong>先不要買：</strong></p>
+<ul><li><strong><a class="nm n-unique" data-card="u:Evergrasping_Ring" href="https://poe2db.tw/tw/Evergrasping_Ring" target="_blank" rel="noopener">永恆之握戒指</a><span class="en"> Evergrasping Ring</span></strong>：1 崇高，但換掉一枚召喚傷害的戒指，傷害 −3%，有效生命 −19%。</li><li><strong><a class="nm n-item" data-card="c:Idol_of_Ralakesh" href="https://poe2db.tw/tw/Idol_of_Ralakesh" target="_blank" rel="noopener">芮勒蓋許魔偶</a><span class="en"> Idol of Ralakesh</span></strong> <span class="price">183 崇高</span>：每隻守衛省 2 <a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>，湊不到第 14 隻。比埃格林魔偶少 5% 傷害。</li><li><strong><a class="nm n-support" data-card="g:Diallas_Desire" href="https://poe2db.tw/tw/Diallas_Desire" target="_blank" rel="noopener">達拉的渴望</a><span class="en"> Dialla's Desire</span></strong> <span class="price">104 神聖</span>：比元素武裝 II 好一點，價錢差太多。</li></ul>
+<h2 id="和-13-名玩家比">和 13 名玩家比<a class="anchor" href="#和-13-名玩家比" aria-label="連結到這一段">#</a></h2>
+<p>2026-12-25 從 poe.ninja 抓的，90 級以上、用瓦爾守衛的薩滿全部就這 13 人。<a class="kw" data-kw="Energy_Shield" href="../04-mechanics/keywords-1.0.html#kw-Energy_Shield">能量護盾</a> 1,362 到 12,252，有效生命 1.4 萬到 6.1 萬，中間值 2.5 萬。</p>
+<div class="table  stack"><table><thead><tr><th>項目</th><th>13 名玩家</th><th>這篇</th><th>原因</th></tr></thead><tbody><tr><td data-label="項目">神聖流向、烏勒爾之骨</td><td class="nb" data-label="13 名玩家">13 人</td><td data-label="這篇">有</td><td data-label="原因">—</td></tr><tr><td data-label="項目">豢養狂熱 II、召集</td><td data-label="13 名玩家">12 人、11 人</td><td data-label="這篇">有</td><td data-label="原因">—</td></tr><tr><td data-label="項目">多重射擊 II</td><td class="nb" data-label="13 名玩家">9 人</td><td data-label="這篇">有</td><td data-label="原因">另外 4 人用西里的牽引</td></tr><tr><td data-label="項目">骷髏牧師</td><td class="nb" data-label="13 名玩家">12 人</td><td data-label="這篇">有，1 隻</td><td data-label="原因">—</td></tr><tr><td data-label="項目">狙擊手、風暴法師</td><td data-label="13 名玩家">9 人、8 人</td><td data-label="這篇">有，各 1 隻</td><td data-label="原因">—</td></tr><tr><td data-label="項目">霜寒法師、掠奪者、縱火者、巨獸</td><td data-label="13 名玩家">各 6–7 人</td><td data-label="這篇">沒有</td><td data-label="原因">每多一種，召集多 7%，但要多一個技能欄位和 27–50 <a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>。欄位給了火山和狂靈</td></tr><tr><td data-label="項目">憤怒狂靈</td><td data-label="13 名玩家">幾乎沒有人</td><td data-label="這篇">有</td><td data-label="原因">Maxroll 建議用。算出來值 11%，但要一直補火山</td></tr><tr><td data-label="項目">塗油</td><td data-label="13 名玩家">總督軍領袖 9 人</td><td data-label="這篇">狩獵者巫符</td><td data-label="原因">便宜 20 倍，用來補第 6 個護符欄位</td></tr><tr><td data-label="項目"><a class="nm n-notable kw" data-kw="Chaos_Inoculation" href="../04-mechanics/keywords-1.0.html#kw-Chaos_Inoculation">異靈之體</a><span class="en"> Chaos Inoculation</span></td><td class="nb" data-label="13 名玩家">6 人</td><td data-label="這篇">沒有</td><td data-label="原因">要很高的能量護盾。Maxroll 建議護盾 5,000 以上再換，路線外</td></tr><tr><td data-label="項目">巨光譜、信仰棱鏡</td><td data-label="13 名玩家">8 人、7 人</td><td data-label="這篇">沒有</td><td data-label="原因">珠寶用便宜的藍寶石</td></tr></tbody></table></div>
+<h2 id="缺點">缺點<a class="anchor" href="#缺點" aria-label="連結到這一段">#</a></h2>
+<ul><li><strong>很少人玩。</strong> 找得到的攻略少，頂尖玩家也只有 13 人可以參考。</li><li><strong>沒有護符。</strong> <a class="kw" data-kw="Freeze" href="../04-mechanics/keywords-1.0.html#kw-Freeze">冰凍</a>、<a class="kw" data-kw="Bleeding" href="../04-mechanics/keywords-1.0.html#kw-Bleeding">流血</a>、暈眩都要靠抗性和走位。</li><li><strong>要一直補火山。</strong> 停下來 5 秒，狂靈就消失。</li><li><strong>守衛走得慢。</strong> 王一直移動時，擲彈大多打空。</li><li><strong>畫面很亂，也吃效能。</strong> 13 隻守衛各丟三顆，Maxroll 提醒會掉幀數。</li><li><strong>Lv 10 以前很慢。</strong> 傷害只有火山和一兩隻狙擊手。</li></ul>
+<h2 id="常見問題">常見問題<a class="anchor" href="#常見問題" aria-label="連結到這一段">#</a></h2>
+<details class="fold"><summary>點了神聖流向，精魂沒有變多</summary><div class="fold-body"><ul><li>護符要真的拿下來。欄位裡有護符就不算空的。</li><li>打開角色面板看護符欄位數。沒做遠古誓言會少 1 欄。</li><li>腰帶固定屬性只有 1 欄的話，換一條 2 欄的，1 崇高以下就有。</li></ul></div></details>
+<details class="fold"><summary>憤怒狂靈一直沒出現</summary><div class="fold-body"><ul><li>技能面板的憤怒狂靈要打開，並保留 30 <a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>。</li><li>火山的岩漿要打到敵人才會叫出狂靈。火山放在怪的腳下。</li><li>狂靈只活 5 秒。沒有怪的時候本來就看不到。</li></ul></div></details>
+<details class="fold"><summary>守衛站著不丟擲彈</summary><div class="fold-body"><ul><li>牠們離目標 3–10 公尺才會丟。靠近王一點，等 2 秒。</li><li>抓錯種類也會這樣：拿長矛的瓦爾守衛要貼身才打。看寶石的保留精魂是不是 50。</li></ul></div></details>
+<details class="fold"><summary>召喚物一直死</summary><div class="fold-body"><ul><li>先看天賦。無聲守護者和結晶血肉合計給召喚物 40% 全元素抗性，抗性上限也 +5%。</li><li>豢養狂熱讓牠們多受 20–30% 傷害。某一種一直死，就把那一種的豢養狂熱換成肉盾 II。</li><li>守衛是幽魂，不是骷髏。牧師不能直接復活牠們，只能補血。</li></ul></div></details>
+<h2 id="這些數字怎麼來的">這些數字怎麼來的<a class="anchor" href="#這些數字怎麼來的" aria-label="連結到這一段">#</a></h2>
+<details class="fold"><summary>PoB 的設定，和它算不到的東西</summary><div class="fold-body"><ul><li>工具是 Path of Building PoE2（0.27.0），在電腦上直接跑程式計算，沒有開視窗。</li><li>設定：頂級頭目，元素抗性 25%，已<a class="kw" data-kw="Shock" href="../04-mechanics/keywords-1.0.html#kw-Shock">感電</a>，身上有元素要害。1 隻風暴法師、1 隻牧師、1 隻狙擊手、6 群蟲群、5 隻狂靈，剩下的<a class="kw" data-kw="Spirit" href="../04-mechanics/keywords-1.0.html#kw-Spirit">精魂</a>全放守衛。</li><li>傷害是全部召喚物加起來的每秒傷害。守衛一次丟三顆，表上算兩顆命中。</li><li>有效生命是「平均能承受多少傷害」，不是血量。它把護盾、抗性和格擋都算進去。</li><li>天賦用最佳化程式找了七次，再比較完整的隊伍。順序另外排，每次選每點效益最高的。</li><li><strong>PoB 算不到，我另外補上的：</strong> 多重射擊 II 多出來的 2 顆、消耗軍團的上限 +2。</li><li><strong>PoB 算不到，也沒有補的：</strong> 反應性生長的<a class="kw" data-kw="Adaptation" href="../04-mechanics/keywords-1.0.html#kw-Adaptation">適應</a>、厄羅克的鍛鍊、守衛的燃油擲彈。</li><li>還不確定的：三顆擲彈會不會同時打中同一隻王。玩家的說法是每顆爆炸分開算，但官方沒有寫。⚠️待遊戲內驗證</li></ul>
+<p>完整數字在 <a href="research/shaman-sources.html">研究筆記</a>。</p></div></details>
+<h2 id="資料來源">資料來源<a class="anchor" href="#資料來源" aria-label="連結到這一段">#</a></h2>
+<ul><li><a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Shaman&amp;spiritgems=Spectre%3A+Vaal+Guard" target="_blank" rel="noopener" class="ext">poe.ninja 狂徒薩滿＋瓦爾守衛</a>（2026-12-25）</li><li><a href="https://maxroll.gg/poe2/build-guides/minion-army-shaman-build-guide" target="_blank" rel="noopener" class="ext">Maxroll：Minion Army Shaman</a>、<a href="https://maxroll.gg/poe2/build-guides/lightning-minion-shaman-build-guide" target="_blank" rel="noopener" class="ext">Maxroll：Lightning Minion Shaman</a>、<a href="https://poe2spectrewiki.com/vaal-guard-grenade-details/" target="_blank" rel="noopener" class="ext">PoE2 Spectre Wiki：Vaal Guard</a>、<a href="https://www.parttimeexile.com/minions/vaal-guard" target="_blank" rel="noopener" class="ext">Part-Time Exile：Vaal Guard</a></li><li><a href="https://gamerch.com/poe2/890306?hl=zh-TW" target="_blank" rel="noopener" class="ext">Gamerch 繁中：流派 Tier 表</a>（召喚物薩滿排在第 2 級）</li><li><a href="https://poe2db.tw/tw/Vaal_Guard" target="_blank" rel="noopener" class="ext">PoE2DB 繁中：瓦爾守衛</a>、<a href="https://poe2db.tw/tw/Bind_Spectre" target="_blank" rel="noopener" class="ext">束縛幽魂</a>、<a href="https://poe2db.tw/tw/Bear_Idol" target="_blank" rel="noopener" class="ext">巨熊魔偶</a>、<a href="https://poe2db.tw/tw/Flame_Wall" target="_blank" rel="noopener" class="ext">烈焰之牆</a>、<a href="https://poe2db.tw/tw/Elemental_Weakness" target="_blank" rel="noopener" class="ext">元素要害</a></li><li><a href="https://www.pathofexile.com/forum/view-thread/3837403" target="_blank" rel="noopener" class="ext">官方論壇：擲彈能不能同時命中</a>、<a href="https://pathofexile2.com/community/post/24252" target="_blank" rel="noopener" class="ext">官方 1.0.1 更新說明</a>、<a href="https://github.com/grindinggear/poe2-skilltree-export" target="_blank" rel="noopener" class="ext">官方天賦樹資料</a></li></ul>
+<p><button class="btn" type="button" data-reset>清除本頁勾選</button></p>
+<nav class="pager" aria-label="上一篇與下一篇"><a class="prev" href="infernalist-minion-army-1.0.html"><small>← 上一篇</small>召喚軍團 獄火師</a><a class="next" href="pob-codes-1.0.html"><small>下一篇 →</small>PoB2 代碼</a></nav>
+</main>
+<aside class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ol><li class="l2"><a href="#適合你嗎">適合你嗎</a></li><li class="l2"><a href="#練等lv-1-到-64">練等：Lv 1 到 64</a></li><li class="l3"><a href="#每個階段用什麼">每個階段用什麼</a></li><li class="l3"><a href="#每一章做什麼">每一章做什麼</a></li><li class="l2"><a href="#六個空的護符欄位">六個空的護符欄位</a></li><li class="l2"><a href="#進輿圖後的升級順序">進輿圖後的升級順序</a></li><li class="l2"><a href="#怎麼打">怎麼打</a></li><li class="l3"><a href="#清地圖">清地圖</a></li><li class="l3"><a href="#打王">打王</a></li><li class="l3"><a href="#魔力">魔力</a></li><li class="l3"><a href="#為什麼會死">為什麼會死</a></li><li class="l2"><a href="#技能與輔助">技能與輔助</a></li><li class="l2"><a href="#天賦">天賦</a></li><li class="l2"><a href="#裝備">裝備</a></li><li class="l3"><a href="#藥劑">藥劑</a></li><li class="l3"><a href="#商人和倉庫搜尋字">商人和倉庫搜尋字</a></li><li class="l3"><a href="#掉落過濾器">掉落過濾器</a></li><li class="l2"><a href="#昇華">昇華</a></li><li class="l2"><a href="#打頂級頭目前">打頂級頭目前</a></li><li class="l2"><a href="#做完之後再買什麼">做完之後再買什麼</a></li><li class="l2"><a href="#和-13-名玩家比">和 13 名玩家比</a></li><li class="l2"><a href="#缺點">缺點</a></li><li class="l2"><a href="#常見問題">常見問題</a></li><li class="l2"><a href="#這些數字怎麼來的">這些數字怎麼來的</a></li><li class="l2"><a href="#資料來源">資料來源</a></li></ol></aside>
+</div>
+<footer class="foot">個人整理的非官方攻略。遊戲名稱、圖示與資料屬於 Grinding Gear Games；數值依 PoE2DB 與 PoB2 查證。</footer>
+<script src="../../assets/site.js"></script>
+<script src="assets/shaman-tree-data.js"></script>
+<script src="assets/companion-data-shaman.js"></script>
+<script src="assets/build-companion.js"></script>
+<script>initBuildCompanion({ treeData: window.SHAMAN_TREE_DATA, companion: window.COMPANION_SHAMAN });</script>
 </body>
 </html>

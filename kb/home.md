@@ -30,8 +30,8 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 - **[陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)** 丟陷阱存傷害，飛鏢自動抽出來。進輿圖先花約 20 崇高。
 - **[毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)** 清地圖只按一個鍵，約 100 崇高傷害變 7 倍，但比較脆。
 - **[飛刃風暴 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)** 雙匕首貼身打，飛刃繞著你轉，邊跑邊清。Lv 61 前用毒弓。最脆的一套。
-- **[召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)** 召喚物打，你站遠放詛咒和獻祭。
-- **[召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)** 用大量精魂召喚更多部隊。
+- **[召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)** 召喚物打，你站遠放詛咒和獻祭。狂靈自動出現，按鍵最少。
+- **[召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)** 護符欄位全空，換 240 精魂。守衛最多 13 隻，但沒有護符保護。
 - **[還沒選？看人氣統計](06-builds/meta-conquerors-of-wraeclast.md)** 各職業與昇華的使用率。
 
 ## 查表

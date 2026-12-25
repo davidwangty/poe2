@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-24; version=1.0.1; time=5 分鐘; for=剛打完第 6 章、想確認永久獎勵有沒有漏拿的人 -->
+<!-- meta: updated=2026-12-25; version=1.0.1; time=5 分鐘; for=剛打完第 6 章、想確認永久獎勵有沒有漏拿的人 -->
 
 # 戰役永久獎勵檢查清單
 
@@ -108,7 +108,9 @@
 - **死在頭目前先看抗性。** 每過一章抗性懲罰就加重 10%，第 6 章是 −50%，進輿圖後是 −60%。
 - **用檢查點傳送。** 同一張圖裡，點已經開過的檢查點就能瞬間移動。
 - **第 3 章的歐羅克營火** 有一個籃子會給低階工匠石，用來替主力技能開第 3 個輔助孔。
+- **第 4 章解「符文探求者」(The Runeseeker)。** 在金司馬區找法羅接。它會解鎖維里西姆鐵砧，並給 300 維里西姆。鐵砧能把裝備[符鍛](../05-endgame/runeforging-jewels-charms-1.0.md#符鍛讓裝備換成更好的基底)成更好的底材。
+- **每張圖打一個補給箱。** 打掉守衛就能拿補給。瓦雷克 (Varric) 的戰鬥要用補給，不夠就開不了。第 1 到第 5 章有 5、5、4、4、4 場，第 6 章沒有。組隊時每個人都拿全部。
 
 ## 資料來源
 
-任務步驟、地點與獎勵文字取自 PoE2DB 的 [任務頁](https://poe2db.tw/tw/Quest) 與各任務的繁中頁面。各章清單、總數和檢查方法參考 [Outputlag 永久獎勵清單](https://outputlag.com/guides/path-of-exile-2-permanent-campaign-buffs-rewards-checklist/)、[第 4 章](https://outputlag.com/guides/path-of-exile-2-act-4-secrets-bosses-kingsmarch-missables/)、[第 5 章](https://outputlag.com/guides/path-of-exile-2-act-5-secrets-lumerius-gemcrust-skull-oriath/) 與 [第 6 章](https://outputlag.com/guides/path-of-exile-2-act-6-secrets-the-beast-dreams-oriana/)。原始任務資料見 [PoE2DB Quest 參考頁](../90-reference/poe2db/Quest.md)。
+任務步驟、地點與獎勵文字取自 PoE2DB 的 [任務頁](https://poe2db.tw/tw/Quest) 與各任務的繁中頁面。各章清單、總數和檢查方法參考 [Outputlag 永久獎勵清單](https://outputlag.com/guides/path-of-exile-2-permanent-campaign-buffs-rewards-checklist/)、[第 4 章](https://outputlag.com/guides/path-of-exile-2-act-4-secrets-bosses-kingsmarch-missables/)、[第 5 章](https://outputlag.com/guides/path-of-exile-2-act-5-secrets-lumerius-gemcrust-skull-oriath/) 與 [第 6 章](https://outputlag.com/guides/path-of-exile-2-act-6-secrets-the-beast-dreams-oriana/)。補給和戰鬥場數參考 [Outputlag 補給指南](https://outputlag.com/guides/path-of-exile-2-how-to-get-supplies-varric-battles/)，鐵砧任務參考 [GamesFuze](https://gamesfuze.com/guides/path-of-exile-2-runeseeker-quest-guide-use-verisium-anvil/)。原始任務資料見 [PoE2DB Quest 參考頁](../90-reference/poe2db/Quest.md)。

@@ -585,18 +585,17 @@ Show
   shamanCampaign: {
     match: /2-semi-strict/i,
     out: 'filters/07-Shaman-Minion-Campaign.filter',
-    stageTitle: '階段 1：第 1–6 章劇情拓荒 (NeverSink 1.0 Semi-Strict + 薩滿精魂召喚置頂客製層)',
+    stageTitle: '階段 1：第 1–6 章劇情拓荒 (NeverSink 1.0 Semi-Strict + 召喚軍團薩滿置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army)
-# 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
-# 靈翠青金框 = 本流派專屬裝備（權杖 / 多護符欄位腰帶 / ES 召喚頭盔 / 紋章盾 / ES 防具 / 移速鞋 / 精魂項鍊 / 無鑲嵌戒 / 核心傳奇）
-# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# [CUSTOM OVERLAY] PoE2 1.0 召喚軍團 狂徒薩滿 (Minion Army Shaman)
+# 階段 1：第 1–6 章劇情 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
+# 青綠色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [SHM-1] 流派核心傳奇基底 (橡誓者 / 晨曦之擁 / 鬧鬼 / 烏勒爾之骨)
+# [SHM-1] 會用到的傳奇基底：晨曦之擁（朝聖者法衣）、烏勒爾之骨（格子便鞋）、寶石之源（雙層腰帶）
 Show
     Rarity Unique
-    BaseType "Sigil Crest Shield" "Pilgrim Vestments" "Tattered Robe" "Lattice Sandals"
+    BaseType "Pilgrim Vestments" "Lattice Sandals" "Double Belt"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 45 212 191 255
@@ -605,7 +604,7 @@ Show
     PlayEffect Cyan
     MinimapIcon 0 Cyan Star
 
-# [SHM-2] 稀有權杖 (召喚師本體！優先翻 +召喚物技能等級 與 高精魂)
+# [SHM-2] 稀有權杖：看召喚物技能等級，和友方的額外攻擊火焰、冰冷、閃電傷害
 Show
     Class == "Sceptres"
     Rarity Rare
@@ -617,58 +616,56 @@ Show
     PlayEffect Cyan Temp
     MinimapIcon 1 Cyan Hexagon
 
-# [SHM-3] 白藍權杖基底 (Rattling 送免費骷髏戰士，方便點蛻變/增幅/富豪做過渡權杖)
+# [SHM-3] 白色和魔法的雜響權杖：100 精魂，多送 2 隻骷髏戰士
 Show
     Class == "Sceptres"
-    Rarity Magic
-    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
-    SetFontSize 38
+    BaseType == "Rattling Sceptre"
+    Rarity Normal Magic
+    SetFontSize 40
     SetTextColor 153 246 228 255
-    SetBorderColor 45 212 191 230
-    SetBackgroundColor 10 34 34 225
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Hexagon
 
-# [SHM-4] 薩滿關鍵：稀有腰帶 (必撿！優先翻多「護符欄位」解鎖 1.0 最高 6 空位 = +240 精魂！)
+# [SHM-4] 腰帶：固定屬性有 2 個護符欄位的留著。Lv 22 點了神聖流向，每個空欄 +40 精魂
 Show
     Class == "Belts"
-    Rarity Rare
+    Rarity Magic Rare
     SetFontSize 41
-    SetTextColor 250 204 21 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 16 44 38 240
-    PlayEffect Cyan Temp
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
     MinimapIcon 2 Cyan Diamond
 
-# [SHM-5] 能量護盾稀有頭盔 (必撿！頭盔可洗出 +1~2 全部召喚物技能等級)
+# [SHM-5] 稀有項鍊、能量護盾稀有頭盔：看召喚物技能等級
+Show
+    Class == "Amulets"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 1 Cyan Circle
+
 Show
     Class == "Helmets"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 41
-    SetTextColor 45 212 191 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 10 38 40 240
-    PlayEffect Cyan Temp
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
     MinimapIcon 2 Cyan Hexagon
 
-# [SHM-6] 能量護盾紋章盾 (副手高格擋＋高護盾防禦核心)
+# [SHM-6] 稀有鞋子（移動速度）、戒指（抗性）
 Show
-    Class == "Crest Shields"
+    Class == "Boots" "Rings"
     Rarity Rare
-    BaseEnergyShield > 0
     SetFontSize 40
     SetTextColor 153 246 228 255
     SetBorderColor 45 212 191 245
     SetBackgroundColor 10 34 36 235
-    MinimapIcon 2 Cyan Square
-
-# [SHM-7] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
-Show
-    Class == "Boots"
-    Rarity Rare
-    SetFontSize 39
-    SetTextColor 255 235 120 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 14 36 34 235
+    MinimapIcon 2 Cyan Circle
 
 Show
     Class == "Boots"
@@ -676,30 +673,30 @@ Show
     BaseEnergyShield > 0
     AreaLevel <= 65
     SetFontSize 34
-    SetTextColor 180 235 245 255
+    SetTextColor 153 246 228 255
     SetBorderColor 45 212 191 185
-    SetBackgroundColor 12 26 30 210
+    SetBackgroundColor 10 34 36 210
 
-# [SHM-8] 能量護盾稀有防具 (胸甲/手套，搭配冷酷之宴 200% 溢滿護盾)
+# [SHM-7] 能量護盾稀有胸甲、手套、紋章盾：精魂、生命、抗性
 Show
-    Class == "Body Armours" "Gloves"
+    Class == "Body Armours" "Gloves" "Crest Shields"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 38
-    SetTextColor 255 225 130 255
-    SetBorderColor 45 212 191 235
-    SetBackgroundColor 12 32 34 230
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
 
-# [SHM-9] 精魂項鍊 (Solar Amulet)、紫晶混抗戒 (Amethyst Ring)、無鑲嵌戒 (Unset Ring 多 1 技能孔)
+# [SHM-8] 要插的魔偶和符文：巨熊魔偶、雄鹿魔偶，插權杖。Lv 12 傷害變 2 倍以上
 Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
-    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
-    SetFontSize 40
-    SetTextColor 250 204 21 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 28 36 16 240
-    MinimapIcon 2 Yellow Circle
+    BaseType "Bear Idol" "Stag Idol"
+    SetFontSize 42
+    SetTextColor 153 246 228 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 10 34 36 245
+    PlayAlertSound 2 220
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Diamond
 
 ${CLEAN_CAMPAIGN_WHITES}
 # ==============================================================================
@@ -711,16 +708,17 @@ ${CLEAN_CAMPAIGN_WHITES}
   shamanEarlyMaps: {
     match: /3-strict/i,
     out: 'filters/08-Shaman-Minion-EarlyMaps.filter',
-    stageTitle: '階段 2：異界初期 T1–T10 (NeverSink 1.0 Strict + 薩滿精魂召喚置頂客製層)',
+    stageTitle: '階段 2：輿圖初期 T1–T10 (NeverSink 1.0 Strict + 召喚軍團薩滿置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army)
-# 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# [CUSTOM OVERLAY] PoE2 1.0 召喚軍團 狂徒薩滿 (Minion Army Shaman)
+# 階段 2：輿圖初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 青綠色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [SHM-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨 / 晨曦之擁)
+# [SHM-1] 會用到的傳奇基底：烏勒爾之骨（格子便鞋）、寶石之源（雙層腰帶）、元素的庇護（錯綜紋章盾）
 Show
     Rarity Unique
-    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals" "Pilgrim Vestments"
+    BaseType "Lattice Sandals" "Double Belt" "Intricate Crest Shield"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 45 212 191 255
@@ -729,70 +727,90 @@ Show
     PlayEffect Cyan
     MinimapIcon 0 Cyan Star
 
-# [SHM-2] 異界高階黃權杖 & ilvl 75+ 頂級權杖做裝胚子
+# [SHM-2] 稀有權杖：看召喚物技能等級，和友方的額外攻擊火焰、冰冷、閃電傷害
 Show
     Class == "Sceptres"
     Rarity Rare
-    SetFontSize 42
+    SetFontSize 43
     SetTextColor 45 212 191 255
     SetBorderColor 45 212 191 255
     SetBackgroundColor 10 42 42 245
+    PlayAlertSound 2 220
     PlayEffect Cyan Temp
     MinimapIcon 1 Cyan Hexagon
 
+# [SHM-3] 稀有項鍊，哪種底材都行：召喚物技能等級 +3
 Show
-    Class == "Sceptres"
-    Rarity <= Magic
-    ItemLevel >= 75
-    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
-    SetFontSize 38
-    SetTextColor 153 246 228 255
-    SetBorderColor 45 212 191 240
-    SetBackgroundColor 10 34 34 230
-
-# [SHM-3] 薩滿關鍵：高階稀有腰帶 (翻多護符欄位＋高抗性/生命)
-Show
-    Class == "Belts"
+    Class == "Amulets"
     Rarity Rare
-    ItemLevel >= 65
-    SetFontSize 40
-    SetTextColor 250 204 21 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 16 44 38 240
-    MinimapIcon 2 Cyan Diamond
+    SetFontSize 42
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 1 Cyan Circle
 
-# [SHM-4] 能量護盾稀有頭盔 (+2 召喚物技能等級核心部位)
+# [SHM-4] 能量護盾稀有頭盔：召喚物技能等級 +2
 Show
     Class == "Helmets"
     Rarity Rare
     BaseEnergyShield > 0
-    SetFontSize 40
-    SetTextColor 45 212 191 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 10 38 40 240
+    SetFontSize 41
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
     MinimapIcon 2 Cyan Hexagon
 
-# [SHM-5] 能量護盾稀有防具與紋章盾 (ES 胸甲 / 手套 / 鞋子 / 紋章盾)
+# [SHM-5] 能量護盾稀有胸甲：精魂 50 以上、生命、能量護盾
 Show
-    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Class == "Body Armours"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Square
+
+# [SHM-6] 稀有戒指：召喚物的冷卻時間恢復率、召喚物傷害、生命、抗性。能量護盾稀有手套
+Show
+    Class == "Rings"
+    Rarity Rare
+    SetFontSize 40
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Circle
+
+Show
+    Class == "Gloves"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 38
-    SetTextColor 255 225 130 255
+    SetTextColor 153 246 228 255
     SetBorderColor 45 212 191 235
-    SetBackgroundColor 12 32 34 230
+    SetBackgroundColor 10 34 36 230
 
-# [SHM-6] ilvl 72+ 精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
+# [SHM-7] 藍寶石：召喚物傷害、最大能量護盾
 Show
-    Class == "Amulets" "Rings"
+    Class == "Jewels"
+    BaseType == "Sapphire"
     Rarity <= Rare
-    ItemLevel >= 72
-    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
     SetFontSize 40
-    SetTextColor 250 204 21 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 28 36 16 240
-    MinimapIcon 2 Yellow Circle
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Triangle
+
+# [SHM-8] 要插的魔偶和符文：巨熊魔偶（權杖）、埃格林魔偶（頭盔）、高階肉體符文（胸甲）
+Show
+    BaseType "Bear Idol" "Idol of Egrin" "Greater Body Rune"
+    SetFontSize 42
+    SetTextColor 153 246 228 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 10 34 36 245
+    PlayAlertSound 2 220
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
@@ -803,16 +821,17 @@ Show
   shamanEndgame: {
     match: /4-very-strict/i,
     out: 'filters/09-Shaman-Minion-Endgame.filter',
-    stageTitle: '階段 3：異界後期 T11–T15+ (NeverSink 1.0 Very-Strict + 薩滿精魂召喚置頂客製層)',
+    stageTitle: '階段 3：輿圖後期 T11–T15+ (NeverSink 1.0 Very-Strict + 召喚軍團薩滿置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 德魯伊薩滿海量精魂召喚大軍 (Shaman Spirit Minion Army)
-# 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# [CUSTOM OVERLAY] PoE2 1.0 召喚軍團 狂徒薩滿 (Minion Army Shaman)
+# 階段 3：輿圖後期 T11 以上 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 青綠色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [SHM-1] 流派核心傳奇基底 (橡誓者 / 鬧鬼 / 烏勒爾之骨)
+# [SHM-1] 會用到的傳奇基底：烏勒爾之骨（格子便鞋）、寶石之源（雙層腰帶）、元素的庇護（錯綜紋章盾）
 Show
     Rarity Unique
-    BaseType "Sigil Crest Shield" "Tattered Robe" "Lattice Sandals"
+    BaseType "Lattice Sandals" "Double Belt" "Intricate Crest Shield"
     SetFontSize 45
     SetTextColor 255 255 255 255
     SetBorderColor 45 212 191 255
@@ -821,66 +840,97 @@ Show
     PlayEffect Cyan
     MinimapIcon 0 Cyan Star
 
-# [SHM-2] ilvl 80+ 頂級權杖做裝胚子 (洗 +4/+5 全部召喚物技能等級與高精魂！)
+# [SHM-2] 稀有權杖：看召喚物技能等級，和友方的額外攻擊火焰、冰冷、閃電傷害
 Show
     Class == "Sceptres"
-    Rarity <= Rare
-    ItemLevel >= 80
-    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    Rarity Rare
+    ItemLevel >= 78
     SetFontSize 43
     SetTextColor 45 212 191 255
     SetBorderColor 45 212 191 255
     SetBackgroundColor 10 42 42 245
     PlayAlertSound 2 220
-    PlayEffect Cyan
+    PlayEffect Cyan Temp
     MinimapIcon 1 Cyan Hexagon
 
-# [SHM-3] ilvl 80+ 頂級腰帶 (薩滿多護符欄位＋雙抗高生命做裝/直掉)
+# [SHM-3] 稀有項鍊，哪種底材都行：召喚物技能等級 +3
 Show
-    Class == "Belts"
+    Class == "Amulets"
     Rarity Rare
-    ItemLevel >= 80
-    SetFontSize 40
-    SetTextColor 250 204 21 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 16 44 38 245
-    MinimapIcon 2 Cyan Diamond
+    ItemLevel >= 78
+    SetFontSize 42
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 1 Cyan Circle
 
-# [SHM-4] ilvl 80+ 頂級精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
-Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
-    ItemLevel >= 80
-    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
-    SetFontSize 41
-    SetTextColor 250 204 21 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 28 36 16 245
-    PlayEffect Yellow Temp
-    MinimapIcon 1 Yellow Circle
-
-# [SHM-5] ilvl 80+ 頂級能量護盾稀有頭盔 (+2 召喚等級做裝/直掉)
+# [SHM-4] 能量護盾稀有頭盔：召喚物技能等級 +2
 Show
     Class == "Helmets"
     Rarity Rare
-    ItemLevel >= 80
     BaseEnergyShield > 0
-    SetFontSize 40
-    SetTextColor 45 212 191 255
-    SetBorderColor 45 212 191 255
-    SetBackgroundColor 10 38 40 240
+    ItemLevel >= 78
+    SetFontSize 41
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
     MinimapIcon 2 Cyan Hexagon
 
-# [SHM-6] ilvl 80+ 頂級能量護盾防具與紋章盾
+# [SHM-5] 能量護盾稀有胸甲：精魂 50 以上、生命、能量護盾
 Show
-    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Class == "Body Armours"
     Rarity Rare
-    ItemLevel >= 80
     BaseEnergyShield > 0
+    ItemLevel >= 78
+    SetFontSize 40
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Square
+
+# [SHM-6] 稀有戒指：召喚物的冷卻時間恢復率、召喚物傷害、生命、抗性。能量護盾稀有手套
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 78
+    SetFontSize 40
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Circle
+
+Show
+    Class == "Gloves"
+    Rarity Rare
+    BaseEnergyShield > 0
+    ItemLevel >= 78
     SetFontSize 38
-    SetTextColor 255 225 130 255
+    SetTextColor 153 246 228 255
     SetBorderColor 45 212 191 235
-    SetBackgroundColor 12 32 34 235
+    SetBackgroundColor 10 34 36 230
+
+# [SHM-7] 藍寶石：召喚物傷害、最大能量護盾
+Show
+    Class == "Jewels"
+    BaseType == "Sapphire"
+    Rarity <= Rare
+    ItemLevel >= 75
+    SetFontSize 40
+    SetTextColor 153 246 228 255
+    SetBorderColor 45 212 191 245
+    SetBackgroundColor 10 34 36 235
+    MinimapIcon 2 Cyan Triangle
+
+# [SHM-8] 要插的魔偶和符文：巨熊魔偶（權杖）、埃格林魔偶（頭盔）、高階肉體符文（胸甲）
+Show
+    BaseType "Bear Idol" "Idol of Egrin" "Greater Body Rune"
+    SetFontSize 42
+    SetTextColor 153 246 228 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 10 34 36 245
+    PlayAlertSound 2 220
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

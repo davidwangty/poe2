@@ -88,6 +88,9 @@
       "Brinerot Arc Chains an additional time",
       "Conduit of the Stormy Seas creates two Conduits"
     ],
+    "needs": [
+      "20051"
+    ],
     "ascendancy": "Master at Arms"
   },
   {
@@ -210,6 +213,9 @@
     "name": "Lightning Strikes",
     "stats": [
       "Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within its radius"
+    ],
+    "needs": [
+      "20051"
     ],
     "ascendancy": "Master at Arms"
   },
@@ -342,6 +348,9 @@
       "Lightning damage from Hits does not Contribute to Shock Chance",
       "Lightning damage from Hits Contributes to Electrocution Buildup",
       "Targets you Electrocute are Shocked"
+    ],
+    "needs": [
+      "20051"
     ],
     "ascendancy": "Master at Arms"
   },
@@ -542,6 +551,9 @@
     "stats": [
       "Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage"
     ],
+    "needs": [
+      "19007"
+    ],
     "ascendancy": "Master at Arms"
   },
   {
@@ -549,6 +561,9 @@
     "name": "Heat Mirage",
     "stats": [
       "Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike"
+    ],
+    "needs": [
+      "19007"
     ],
     "ascendancy": "Master at Arms"
   },
@@ -907,6 +922,9 @@
     "stats": [
       "Tempests destroyed by Projectiles Trigger Icy Slam under enemies within their radius"
     ],
+    "needs": [
+      "19993"
+    ],
     "ascendancy": "Master at Arms"
   },
   {
@@ -954,6 +972,11 @@
       "Vivid Stags leap towards enemies",
       "Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground"
     ],
+    "needs": [
+      "Vivid Stampede (Spirit Walker)",
+      "Wild Protector (Spirit Walker)",
+      "Primal Bounty (Spirit Walker)"
+    ],
     "ascendancy": "Spirit Walker"
   },
   {
@@ -977,6 +1000,9 @@
     "name": "From the Ashes",
     "stats": [
       "Ignites you inflict spread to other Enemies that\nstay within 1.5 metres for 0.5 seconds"
+    ],
+    "needs": [
+      "19007"
     ],
     "ascendancy": "Master at Arms"
   },
@@ -1298,6 +1324,9 @@
     "stats": [
       "Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage"
     ],
+    "needs": [
+      "19993"
+    ],
     "ascendancy": "Master at Arms"
   },
   {
@@ -1404,6 +1433,9 @@
     "name": "Myriad Flurry",
     "stats": [
       "Create 3 Tempests with 40% less Durability\nTempests no longer copy Projectiles"
+    ],
+    "needs": [
+      "19993"
     ],
     "ascendancy": "Master at Arms"
   },
@@ -1760,6 +1792,9 @@
     "stats": [
       "Molten Eruptions grant Redblade-Forged on Hit"
     ],
+    "needs": [
+      "19007"
+    ],
     "ascendancy": "Master at Arms"
   },
   {
@@ -1793,6 +1828,9 @@
     "name": "One with Winter",
     "stats": [
       "Freeze you inflict can be Consumed +1 times before being removed"
+    ],
+    "needs": [
+      "19993"
     ],
     "ascendancy": "Master at Arms"
   },
@@ -2080,6 +2118,9 @@
     "name": "Tsoatha's Blessing",
     "stats": [
       "Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage"
+    ],
+    "needs": [
+      "20051"
     ],
     "ascendancy": "Master at Arms"
   },

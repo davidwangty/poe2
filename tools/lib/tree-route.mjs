@@ -1,6 +1,8 @@
 // Shared build-aware weighted routing used by BOTH the static SVG (render-tree.mjs)
 // and the interactive tree data (export-interactive-tree.mjs), so the two can never disagree.
 export const isUnallocatableMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
+// nodes that open only after others are taken (graph.json: l = all the ids it needs), e.g. the 197 nodes of the Oracle's The Unseen Path
+export const isLocked = (graph, id, have) => (graph[id]?.l ?? []).some((x) => !have.has(x));
 
 // Weighted Dijkstra from ANY allocated node to targetId:
 // synergistic small passives (cost 0.72) < +Attribute (1.0) < travel through notables (1.15) < dead off-build smalls (1.38).
@@ -36,7 +38,7 @@ export function weightedPathFromSet(graph, allocated, targetId, synergyRe, ovMap
       return res.reverse();
     }
     for (const nb of graph[cur]?.e ?? []) {
-      if (isUnallocatableMastery(graph[nb])) continue;
+      if (isUnallocatableMastery(graph[nb]) || isLocked(graph, nb, allocated)) continue;
       const nd = curD + nodeCost(nb);
       if (nd < (dist.get(nb) ?? Infinity)) {
         dist.set(nb, nd);
@@ -67,6 +69,7 @@ export function routeTargets(graph, startId, targets, synergyRe, ovMap) {
     if (t.nodes) {
       for (const id of t.nodes.map(String)) {
         if (from.has(id)) continue;
+        if (isLocked(graph, id, from)) throw new Error(`${t.name || t.id}: node ${id} (${graph[id]?.n}) is closed until ${graph[id].l.join(' and ')} is taken`);
         const a = (graph[id]?.e ?? []).find((x) => from.has(x)) ?? Object.keys(graph).find((x) => from.has(x) && graph[x].e.includes(id));
         if (!a) throw new Error(`${t.name || t.id}: node ${id} (${graph[id]?.n}) does not touch the tree yet`);
         (ws ? wsSet[ws] : main).add(id); from.add(id); points++;
