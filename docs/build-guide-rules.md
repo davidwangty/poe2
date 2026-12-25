@@ -37,6 +37,12 @@ New guide: also register it in `tools/lib/site.mjs` `NAV`, `tests/validate-guide
 - **Quest rewards with a choice** are `VariantOverride` entries. If effective life looks low, check that they are in the file.
 - **One weapon in both weapon sets is imported into set I only.** PoB then also un-ticks set II on that weapon's skills. Fill `Weapon 1 Swap` and set `set1`/`set2` per skill before you calculate; do not read the imported ticks as the player's settings.
 
+**Rotation and mapping (user feedback, 2026-12-25):**
+
+- Never write "stand near the boss until X is stacked". Nobody does that. Damage starts at once and stacks build up meanwhile.
+- With damage over time, start the ailment first and curse after it, unless a simulation shows a clear gain (more than 10%) for the other order.
+- Give each guide a mapping choice next to the boss choice. A small loss of damage (1–3%) for a larger area is right for mapping when normal monsters already die at once. Target radius 4.6–5 m; see `kb/04-mechanics/how-builds-work-1.0.md`, 「刷圖和打王看什麼」.
+
 ## Page syntax (`tools/lib/markdown.mjs`)
 
 - First lines: `<!-- meta: updated=…; version=…; time=…; for=… -->`, optional `<!-- companion: … -->`, H1, short intro, `> [!KEY] 三個重點`, `<!-- legend -->`.
