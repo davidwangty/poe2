@@ -37,6 +37,12 @@ node tools/cli.mjs pob-import https://pobb.in/你的代碼 --name my-starter
 
 # 7. 抓取任意 PoE2DB 頁面（繁中 + 英文對照）存入參考庫
 node tools/cli.mjs web-fetch Contagion
+
+# 8. 由 Markdown 產生整個網站，並跑完所有檢查（只印出有問題的地方）
+node tools/dev/check.mjs
+
+# 9. 一次查好寶石、傳奇、符文、天賦或關鍵字的官方說明和價格
+node tools/dev/look.mjs "Multishot II" 武裝力量 巨熊魔偶
 ```
 
 ---
@@ -58,7 +64,7 @@ poe2/
 │   ├── 08-glossary/      # 自動產生的繁中↔英文對照表（傳奇／寶石／基底／通貨）
 │   └── 90-reference/     # 從 PoE2DB 抓取的原始雙語參考頁
 ├── data/                 # 結構化 JSON 資料庫（詞典、天賦樹、物價快照）
-├── tools/                # Node.js 網路抓取與查詢 CLI 工具
+├── tools/                # Node.js 網路抓取與查詢 CLI 工具（dev/ 是維護用的查詢、檢查、截圖、發佈和 token 報表）
 └── tests/                # 離線自我測試
 ```
 

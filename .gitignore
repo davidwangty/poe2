@@ -6,3 +6,4 @@ Thumbs.db
 .env
 docs/poe2-trade-advisor-spec.md
 docs/mobile-copy.html
+.claude/settings.local.json
