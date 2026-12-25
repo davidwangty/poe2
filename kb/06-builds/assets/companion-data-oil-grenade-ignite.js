@@ -37,7 +37,7 @@ window.COMPANION_OIL_GRENADE = {
       summary: '第 1–5 步約 45 崇高＋5.8 萬金幣：天賦、昇華，再補生存。連結在本文的「裝備」一節。',
       regex: '',
       slots: [
-        { slot: '昇華', mods: ['鑲嵌的寶石 (Gem Studded) 換成 植入寶石 (Implanted Gems)', '選「+2全部具有力量需求的技能等級」', '應變能力 (Adaptive Capability) 要留著'] },
+        { slot: '昇華', mods: ['鑲嵌的寶石 (Gem Studded) 換成 植入寶石 (Implanted Gems)', '選「+2全部具有力量需求的技能等級」', '應變能力 (Adaptive Capability) 要留著', '想穩就先做第 3–5 步：換了之後，被暴擊時多受 30% 傷害'] },
         { slot: '生命藥劑', mods: ['終極生命藥劑 (Ultimate Life Flask)：恢復量增加 71–80%', '不要「使用時，會扣除生命恢復值15%的魔力」'] },
         { slot: '護符', mods: ['止血護符 換成 解凍護符 (Thawing Charm)', '岩石護符 (Stone Charm) 留著'] },
         { slot: '腰帶', mods: ['生命 100 以上、火焰抗性 28% 以上、冰冷抗性 30% 以上', '預算夠再挑混沌抗性 15% 以上'] },

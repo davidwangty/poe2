@@ -32,6 +32,8 @@ New guide: also register it in `tools/lib/site.mjs` `NAV`, `tests/validate-guide
 - Switch on a node's condition before you call it worthless (enemy ignited, low life, recently used …).
 - `withQuestRewards`, class `overridePairs` and attribute picks change the result: use the helpers in `tools/pob-headless/`.
 - `whatif` item swaps are wrong; use the `gear` op.
+- **Default enemy: a pinnacle boss** (the user's choice). `*MaximumHitTaken` leaves out critical hits: without protection divide by 1.3 (boss pages: 5% chance, +30%). `TotalEHP` is an average, so show both.
+- **One weapon in both weapon sets is imported into set I only.** PoB then also un-ticks set II on that weapon's skills. Fill `Weapon 1 Swap` and set `set1`/`set2` per skill before you calculate; do not read the imported ticks as the player's settings.
 
 ## Page syntax (`tools/lib/markdown.mjs`)
 

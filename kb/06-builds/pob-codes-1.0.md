@@ -200,7 +200,7 @@ eNrtPdt22ziSz9FX8GjP7EsYmwAJXrJ2z5Hla4_lOJKd7PRLDkxCEmNeFBKUrZ4z_76nwItIiZQoK511
 
 ## 燃油點燃 古靈軍團
 
-同一隻 Lv 86 角色，照 [燃油點燃攻略](oil-grenade-ignite-gemling-1.0.md) 升級前後。**PoB 自己的 FullDPS 和「點燃 DPS」不要看，** 它沒有算油、熱能和碎片融合。要比就比烈焰射擊的單次點燃。
+同一隻 Lv 86 角色，照 [燃油點燃攻略](oil-grenade-ignite-gemling-1.0.md) 升級前後。**PoB 自己的 FullDPS 和「點燃 DPS」不要看，** 它沒有算油、熱能和碎片融合。要比就比烈焰射擊的單次點燃。兩個武器組都放好同一把十字弓了；自己匯入角色的話，第二組會是空的，要[手動補](oil-grenade-ignite-gemling-1.0.md#今天先做七件事)。
 
 ### 🟢 現在（Lv 86）
 - **PoB2 實測強度：** 單次點燃 **5,874** · 生命 **3,025** / 總 EHP **8,934** · 精魂 **100** · 護甲 **2,311** / 閃避 **2,144** · 點燃模型 **146 萬／49 萬**（樂觀／保守）
