@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-keywords 產生，請勿手改 -->
-<!-- meta: updated=2026-12-24; version=1.0.1; time=查詢用; for=看到不懂的名詞，想知道官方怎麼定義的人 -->
+<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=看到不懂的名詞，想知道官方怎麼定義的人 -->
 <!-- terms: off -->
 
 # 機制字典

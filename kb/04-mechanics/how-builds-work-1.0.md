@@ -20,6 +20,7 @@
 | [滅世螺旋弓 潛伏者](../06-builds/doomfletch-spiral-volley-infiltrator-1.0.md) | [滅世](#滅世)、[藥劑當彈藥](#藥劑當彈藥)、[致盲和偷取視覺](#致盲和偷取視覺) |
 | [陷阱 潛伏者](../06-builds/infiltrator-trap-1.0.md) | [陷阱](#陷阱)、[穿刺](#穿刺)、[黑暗與潛行](#黑暗與潛行)、[致盲和偷取視覺](#致盲和偷取視覺) |
 | [毒氣箭漩渦 潛伏者](../06-builds/gas-arrow-vortex-infiltrator-1.0.md) | [毒霧與引爆](#毒霧與引爆)、[點燃地面](#點燃地面)、[燃焰漩渦](#燃焰漩渦)、[幻影投射](#幻影投射)、[致盲和偷取視覺](#致盲和偷取視覺) |
+| [燃油點燃 古靈軍團](../06-builds/oil-grenade-ignite-gemling-1.0.md) | [點燃](#點燃)、[燃油與烈焰射擊](#燃油與烈焰射擊)、[武器組](#武器組) |
 | [飛刃風暴 追獵者](../06-builds/acidic-concoction-pathfinder-1.0.md) | [中毒](#中毒)、[穿刺](#穿刺)、[飛刃風暴](#飛刃風暴)、[盛怒](#盛怒)、[符文保護](#符文保護) |
 | [召喚軍團 獄火師](../06-builds/infernalist-minion-army-1.0.md)、[召喚軍團 狂徒薩滿](../06-builds/shaman-spirit-minion-army-1.0.md) | [召喚物](#召喚物) |
 
@@ -96,6 +97,17 @@
 - **爆炸和毒霧是兩種傷害。** 爆炸是 100% 火焰，看武器傷害和寶石等級。毒霧是中毒，看中毒幅度。同一套裝備只能放大其中一邊。
 - **不留痕跡 (Leave No Trace) 只算引爆技能引爆的。** 它寫「被引爆器引爆的技能，傷害多 20%」。點燃地面不是引爆器，所以靠地上的火引爆時沒有加成。
 
+## 點燃
+
+- **每秒傷害 ＝ 那一下的火焰傷害 × 20%，預設燒 5 秒。** 用敵人減傷「以前」的數字算，所以護甲擋不住。火焰抗性會減少它。
+- **同一個目標只算最痛的那一個。** 多射幾發弱的沒有用，要讓一發最痛。
+- 「傷害 +X%」只在擊中時算一次，不會再乘到點燃上。「點燃的幅度 +X%」才會直接放大點燃。
+- 點燃有多痛，在擊中那一刻就決定。但之後降低敵人抗性、疊凋零，已經在燒的火也會跟著變痛。
+- 「點燃造成傷害加快」讓同樣的傷害更快燒完。每秒更痛，總傷害一樣。
+- 能不能點燃，看敵人身上的[易燃](keywords-1.0.md#kw-Flammability)。火焰傷害每打掉異常狀態門檻的 5%，就多 1% 機率。
+
+**例子：** 一下 10,000 火焰傷害，點燃幅度 +100%。每秒 10,000 × 20% × 2 ＝ **4,000**，5 秒合計 20,000。
+
 ## 點燃地面
 
 點燃地面 (Ignited Ground) 對站在上面的敵人一直施加易燃，累積到 50% 就點燃。沒有特別寫的話，持續 4 秒、半徑 2 公尺。
@@ -108,6 +120,39 @@
 
 - **憤怒的誕生和貝伊拉的悲痛不要一起用。** 那雙鞋讓你不會被施加易燃，所以護符永遠不會觸發。
 - 毒霧半徑 1.8 公尺，火約 2 公尺。照這兩個數字，毒氣箭要落在火的 4 公尺內才會爆。⚠️待遊戲內驗證。
+
+## 燃油與烈焰射擊
+
+[燃油擲彈 (Oil Grenade)](https://poe2db.tw/tw/Oil_Grenade) 自己幾乎沒有傷害。它把油灑在地上和附近的敵人身上，留 6 秒。
+
+| 狀態 | 著火之前 | 著火之後 |
+| --- | --- | --- |
+| 被油纏身 | 慢 40%、曝曬（元素抗性 −30%）、容易被點燃 | 油消失，曝曬留到火熄 |
+| 站在油滑地面上 | 慢 40%、曝曬 | 不再變慢，改成點燃站在上面的敵人，曝曬還在 |
+
+**三種東西會讓油著火：** 身上有火的敵人踩到、[點燃地面](#點燃地面)、[引爆技能](#毒霧與引爆)。
+
+- **[烈焰射擊 (Incendiary Shot)](https://poe2db.tw/tw/Incendiary_Shot) 不是引爆技能。** 它先點燃敵人，敵人再把腳下的油點著。所以敵人要站在油上。
+- **敵人還在燒的時候，新的油一落地就會著火。** 等火快熄了再丟。
+- **油會幫點燃附加「燃油擲彈 150% 的火焰傷害」。** 所以燃油擲彈的火焰傷害也要堆。插元素專注 (Elemental Focus) 剛好：傷害多 25%，代價是無法施加元素異常狀態，而點火本來就是烈焰射擊的工作。
+- 這 150% 寫著「無法變動」(unscalable)。它會不會再吃你的點燃加成，官方沒有講明，⚠️待遊戲內驗證。
+- 傳奇怪物少承受 50% 曝曬。
+
+**一發烈焰射擊有 10 枚碎片。** 同時打中同一個目標，會融合成一下：
+
+- 中越多枚越痛，每一枚還讓點燃多燒 30%。品質 20% 時，每一枚再增加 15%。
+- 它的點燃快 200%。10 枚全中、沒有其他加成：5 秒 × 4 ÷ 3 ＝ **6.7 秒**。
+- 站越遠，碎片散得越開。一次只裝 1 發，沒中就整發落空。
+
+**熱能 (Heat)** 靠疾射 (Rapid Shot) 累積。烈焰射擊吃 5 點，點燃幅度多 100%。停止累積 4 秒後，熱能每秒流失 10 點，所以要射之前才補。
+
+## 武器組
+
+- **武器組的天賦點只對用那一組的技能有效。** 技能勾武器組 I，就吃不到點在武器組 II 的冷卻和範圍。
+- 每個技能在技能面板裡選要用哪一組。沒有選的話，會用現在拿著的那一組，必要時才自動換。
+- **只有一把好武器也能分兩組。** 0.2.0 起可以把一把武器鎖定給兩組。
+- 精魂技能也可以只在其中一組開，所以兩組能用的精魂可能不一樣。
+- **怎麼檢查：** 在技能面板看冷卻時間或範圍，換一組之後數字有沒有變。
 
 ## 毒素植栽的引信
 
@@ -520,6 +565,8 @@ KamiLabs 記錄過王身上約 130 層，比較像「全部轉換」。⚠️待
 - 飛刃風暴：PoE2DB [飛刃風暴](https://poe2db.tw/tw/Blade_Vortex)、[英文版](https://poe2db.tw/us/Blade_Vortex)、[毒蛇噬咬](https://poe2db.tw/tw/Vipers_Bite)、[貪婪蟲群](https://poe2db.tw/tw/Ravenous_Swarm)、[維里西姆顯化](https://poe2db.tw/tw/Verisium_Manifestations)、[排斥](https://poe2db.tw/tw/Repulsion)；召喚物必中：[官方 0.3.0 更新](https://www.pathofexile.com/forum/view-thread/3826682)；130 層：[KamiLabs](https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-rodeuse-blade-vortex-pathfinder-saison-1-0/)
 - 符文保護：PoE2DB [官方提示字](https://poe2db.tw/tw/Keywords)
 - 毒霧同時爆炸只打中一次：[官方 1.0 更新](https://pathofexile2.com/community/post/683)
+- 點燃、油、熱能：PoE2DB [官方提示字](https://poe2db.tw/tw/Keywords)、[燃油擲彈](https://poe2db.tw/tw/Oil_Grenade)、[烈焰射擊](https://poe2db.tw/tw/Incendiary_Shot)、[疾射](https://poe2db.tw/tw/Rapid_Shot)；只算最痛的點燃：[Mobalytics](https://mobalytics.gg/poe-2/guides/ignite)
+- 武器組：PoE2DB [武器套裝](https://poe2db.tw/tw/Weapon_Sets)；鎖定兩組：[Sportskeeda 的 0.2.0 說明](https://sportskeeda.com/mmo/path-exile-2-s-upcoming-patch-will-make-weapon-set-swapping-far-viable)
 - 點燃地面、幻影：PoE2DB [火焰行者](https://poe2db.tw/us/Flamewalker)、[貝伊拉的悲痛](https://poe2db.tw/tw/Beiras_Anguish)、[幻影投射](https://poe2db.tw/tw/Projected_Mirage)；漩渦的「7」看[英文版](https://poe2db.tw/us/Blazing_Vortex)
 - 點燃地面引爆毒霧：[Gamerch 暗影前期](https://gamerch.com/poe2/1039497?hl=zh-TW)、[KamiLabs](https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-gas-arrow-infiltrator-saison-1-0/)
 - 召喚物：PoE2DB [瓦爾守衛](https://poe2db.tw/tw/Vaal_Guard)、[束縛幽魂](https://poe2db.tw/tw/Bind_Spectre)、[烈焰之牆](https://poe2db.tw/tw/Flame_Wall)、[官方提示字](https://poe2db.tw/tw/Keywords)；爆炸能重疊：[論壇玩家討論](https://www.pathofexile.com/forum/view-thread/3837403)；輔助使用率：[poe.ninja](https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Infernalist&spiritgems=Spectre%3A+Vaal+Guard)；鎖住的天賦：[官方天賦樹資料](https://github.com/grindinggear/poe2-skilltree-export)

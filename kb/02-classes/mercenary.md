@@ -9,7 +9,7 @@
 | --- | --- | --- |
 | [智勇軍師](#智勇軍師-tactician) | 不在前 10 名 | — |
 | [女巫獵人](#女巫獵人-witchhunter) | 不在前 10 名 | — |
-| [古靈軍團](#古靈軍團-gemling-legionnaire) | poe.ninja 5.6%，第 4 名 | — |
+| [古靈軍團](#古靈軍團-gemling-legionnaire) | poe.ninja 5.6%，第 4 名 | [燃油點燃](../06-builds/oil-grenade-ignite-gemling-1.0.md) |
 
 > [!TIP] 怎麼看下面的表
 > - 昇華點最多 8 點。「總共」是從起點走到這個大點要花的點數，包含路上的小點。

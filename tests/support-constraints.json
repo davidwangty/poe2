@@ -205,6 +205,20 @@
       "requiresContext": "不能再?點燃|無法點燃|cannot ignite",
       "severity": "warn",
       "reason": "犧牲 (Immolate)：對被點燃的敵人獲得 30% 傷害的火焰傷害，但被輔助的技能自己無法點燃。請寫明點燃從哪裡來。"
+    },
+    {
+      "id": "wildfire-needs-neighbour",
+      "support": {
+        "zh": "燐火",
+        "en": "Wildfire"
+      },
+      "requiresGuideMention": [
+        "傳染",
+        "傳給",
+        "擴散"
+      ],
+      "severity": "warn",
+      "reason": "燐火 (Wildfire)：只把點燃傳給 1.5 公尺內的其他敵人，對單一頭目沒有加成。請寫明它是清地圖用的。"
     }
   ],
   "skillFacts": [

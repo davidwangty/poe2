@@ -31,6 +31,7 @@ const CLASS_START_ALIAS = {
   druid: 'TEMPLAR',
   shadow: 'SIX',
   monk: 'SIX',
+  mercenary: 'DUELIST',
 };
 
 function findStartId(className) {
@@ -54,6 +55,7 @@ const SMALL_MAP = {
   'RANGER': { zhName: '遊俠起點', zhStats: ['初始屬性：力 7 ／ 敏 15 ／ 智 7', '往右側投射物與中毒核心推進'] },
   'TEMPLAR': { zhName: '德魯伊起點', zhStats: ['初始屬性：力 11 ／ 敏 7 ／ 智 11', '往上方精魂與召喚大軍核心推進'] },
   'SIX': { zhName: '暗影刺客起點', zhStats: ['初始屬性：力 7 ／ 敏 11 ／ 智 11', '往右上方靈巧雙手、恐懼癱瘓與陷阱冷卻核心推進'] },
+  'DUELIST': { zhName: '傭兵起點', zhStats: ['初始屬性：力 11 ／ 敏 11 ／ 智 7', '往上方投射物與十字弓核心推進'] },
   'Attribute': { zhName: '自選屬性點', zhStats: ['自由選擇 +5 力量 ／ +5 敏捷 ／ +5 智慧'] },
   'Energy Shield': { zhName: '能量護盾', zhStats: ['增加最大能量護盾'] },
   'Evasion': { zhName: '閃避值', zhStats: ['增加閃避值'] },

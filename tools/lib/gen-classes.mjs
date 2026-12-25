@@ -13,6 +13,7 @@ const GUIDES = {
   Infiltrator: [['doomfletch-spiral-volley-infiltrator-1.0.md', '滅世螺旋弓'], ['gas-arrow-vortex-infiltrator-1.0.md', '毒氣箭漩渦'], ['infiltrator-trap-1.0.md', '陷阱']],
   Pathfinder: [['poisonburst-arrow-pathfinder-1.0.md', '毒爆箭'], ['acidic-concoction-pathfinder-1.0.md', '飛刃風暴']],
   Infernalist: [['infernalist-minion-army-1.0.md', '召喚軍團']], Shaman: [['shaman-spirit-minion-army-1.0.md', '召喚軍團']],
+  'Gemling Legionnaire': [['oil-grenade-ignite-gemling-1.0.md', '燃油點燃']],
 };
 const EXTRA = {
   'Abyssal Lich': '巫妖的另一個版本，小點和大點有一部分不同。已經昇華成巫妖的角色，帶著骷髏馬克的邀請去靈魂之井並跳進去，打倒三隻頭目和最後的完全體，就能選擇「擁抱深淵之力」。想換回一般巫妖要再進去一次。（來源：PoE2DB 社群說明）',

@@ -1950,6 +1950,179 @@ Show
 # ==============================================================================
 `,
   },
+  oilIgniteEarly: {
+    match: /3-strict/i,
+    out: 'filters/20-Gemling-OilIgnite-EarlyMaps.filter',
+    stageTitle: '輿圖初期 T1–T10 (NeverSink 1.0 Strict + 燃油點燃置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 燃油點燃古靈軍團 (Oil Grenade Ignite Gemling)
+# 輿圖初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 金黃框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [OG-1] 會用到的傳奇基底：獸腹（探索者護甲）、黯炎（紫晶戒指）
+Show
+    Rarity Unique
+    BaseType "Explorer Armour" "Amethyst Ring"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 113 63 18 255
+    PlayAlertSound 6 300
+    PlayEffect Yellow
+    MinimapIcon 0 Yellow Star
+
+# [OG-2] 稀有十字弓：物品等級 81 起有最高階的附加火焰傷害；冰冷、閃電附加傷害高的也撿，可以用阿德爾的熱情改成火焰
+Show
+    Class == "Crossbows"
+    Rarity Rare
+    ItemLevel >= 75
+    SetFontSize 43
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 250
+    SetBackgroundColor 66 32 6 245
+    PlayAlertSound 2 240
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+
+# [OG-3] 稀有項鍊：投射物技能等級 +3 從物品等級 75 開始出現
+Show
+    Class == "Amulets"
+    Rarity Rare
+    ItemLevel >= 75
+    SetFontSize 42
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 245
+    SetBackgroundColor 66 32 6 240
+    MinimapIcon 1 Yellow Circle
+
+# [OG-4] 稀有戒指、腰帶：看攻擊附加火焰、生命、抗性
+Show
+    Class == "Rings" "Belts"
+    Rarity Rare
+    ItemLevel >= 70
+    SetFontSize 40
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 235
+    SetBackgroundColor 50 26 8 235
+    MinimapIcon 2 Yellow Circle
+
+# [OG-5] 稀有護甲加閃避防具：看生命、抗性、護甲也套用至元素傷害
+Show
+    Class == "Body Armours" "Helmets" "Gloves" "Boots"
+    Rarity Rare
+    ItemLevel >= 70
+    BaseArmour > 0
+    BaseEvasion > 0
+    SetFontSize 39
+    SetTextColor 254 240 138 255
+    SetBorderColor 250 204 21 225
+    SetBackgroundColor 40 24 10 230
+    MinimapIcon 2 Yellow Hexagon
+
+# [OG-6] 要插的符文：高階肉體符文（胸甲）、普希瓦爾靈魂核心、費爾羅的狩獵符文、阿德爾的熱情（十字弓）
+Show
+    BaseType "Greater Body Rune" "Soul Core of Puhuarte" "Farrul's Rune of the Hunt" "Passion of Aldur"
+    SetFontSize 42
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 66 32 6 245
+    PlayAlertSound 2 240
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Star
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+
+  oilIgniteEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/21-Gemling-OilIgnite-Endgame.filter',
+    stageTitle: '輿圖後期 T11 以上 (NeverSink 1.0 Very-Strict + 燃油點燃置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 燃油點燃古靈軍團 (Oil Grenade Ignite Gemling)
+# 輿圖後期 T11 以上 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 金黃框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [OG-1] 會用到的傳奇基底：獸腹（探索者護甲）、黯炎（紫晶戒指）
+Show
+    Rarity Unique
+    BaseType "Explorer Armour" "Amethyst Ring"
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 113 63 18 255
+    PlayAlertSound 6 300
+    PlayEffect Yellow
+    MinimapIcon 0 Yellow Star
+
+# [OG-2] 稀有十字弓：物品等級 81 起有最高階的附加火焰傷害；冰冷、閃電附加傷害高的也撿，可以用阿德爾的熱情改成火焰
+Show
+    Class == "Crossbows"
+    Rarity Rare
+    ItemLevel >= 81
+    SetFontSize 43
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 250
+    SetBackgroundColor 66 32 6 245
+    PlayAlertSound 2 240
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Diamond
+
+# [OG-3] 稀有項鍊：投射物技能等級 +3 從物品等級 75 開始出現
+Show
+    Class == "Amulets"
+    Rarity Rare
+    ItemLevel >= 75
+    SetFontSize 42
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 245
+    SetBackgroundColor 66 32 6 240
+    MinimapIcon 1 Yellow Circle
+
+# [OG-4] 稀有戒指、腰帶：看攻擊附加火焰、生命、抗性
+Show
+    Class == "Rings" "Belts"
+    Rarity Rare
+    ItemLevel >= 78
+    SetFontSize 40
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 235
+    SetBackgroundColor 50 26 8 235
+    MinimapIcon 2 Yellow Circle
+
+# [OG-5] 稀有護甲加閃避防具：看生命、抗性、護甲也套用至元素傷害
+Show
+    Class == "Body Armours" "Helmets" "Gloves" "Boots"
+    Rarity Rare
+    ItemLevel >= 80
+    BaseArmour > 0
+    BaseEvasion > 0
+    SetFontSize 39
+    SetTextColor 254 240 138 255
+    SetBorderColor 250 204 21 225
+    SetBackgroundColor 40 24 10 230
+    MinimapIcon 2 Yellow Hexagon
+
+# [OG-6] 要插的符文：高階肉體符文（胸甲）、普希瓦爾靈魂核心、費爾羅的狩獵符文、阿德爾的熱情（十字弓）
+Show
+    BaseType "Greater Body Rune" "Soul Core of Puhuarte" "Farrul's Rune of the Hunt" "Passion of Aldur"
+    SetFontSize 42
+    SetTextColor 254 249 195 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 66 32 6 245
+    PlayAlertSound 2 240
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Star
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
 };
 
 export async function buildFilters() {

@@ -1,0 +1,1593 @@
+{
+ "name": "燃油點燃 Lv 86-96",
+ "link": "https://davidwangty.github.io/poe2/kb/06-builds/oil-grenade-ignite-gemling-1.0.html",
+ "description": "烈焰射擊加燃油擲彈的古靈軍團。#1-24 保留，#25-28 是退 4 補 8 後新增（Lv 86 用 109 點），#29-35 是 Lv 86-96。武器組 I = 烈焰射擊和疾射，武器組 II = 燃油擲彈，兩組鎖定同一把十字弓。",
+ "ascendancy": "Mercenary3",
+ "passives": [
+  {
+   "id": "projectiles18",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 殘酷無情} 主樹"
+  },
+  {
+   "id": "projectiles19",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 殘酷無情} 主樹"
+  },
+  {
+   "id": "projectiles20",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 殘酷無情} 主樹"
+  },
+  {
+   "id": "projectiles21_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 殘酷無情} 主樹"
+  },
+  {
+   "id": "duelist_mercenary_notable2",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 殘酷無情} 主樹\n增加 15% 投射物傷害\n增加 30% 對 2 公尺內敵人的暈眩累積\n+5 力量與敏捷"
+  },
+  {
+   "id": "projectiles7",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 彈射} 主樹"
+  },
+  {
+   "id": "projectiles6__",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 彈射} 主樹"
+  },
+  {
+   "id": "projectiles28_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 彈射} 主樹\n增加 15% 投射物傷害\n投射物有 10% 機率從地形額外連鎖一次"
+  },
+  {
+   "id": "projectiles4__",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹"
+  },
+  {
+   "id": "dexterity30_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength37",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength36",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "two_handed7",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed5_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed6",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed20",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed17",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed18",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 鎮壓} 主樹\n持雙手武器時增加 25% 傷害\n增加 15% 暈眩累積"
+  },
+  {
+   "id": "attributes30_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity13",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes42",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity73",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes46",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "armour_and_evasion5",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹"
+  },
+  {
+   "id": "armour_and_evasion6",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹"
+  },
+  {
+   "id": "armour_and_evasion14__",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 絕緣步伐} 主樹\n增加 25% 護甲值和閃避值\n獲得等同於長靴閃避值和護甲值中較低者的異常狀態門檻"
+  },
+  {
+   "id": "armour_and_evasion17",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 容錯裝置} 主樹"
+  },
+  {
+   "id": "armour_and_evasion40",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 容錯裝置} 主樹\n頭盔的護甲值高於閃避值時，免疫流血\n增加 15% 護甲值和閃避值"
+  },
+  {
+   "id": "mercenary_fire9",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 危險近距} 主樹"
+  },
+  {
+   "id": "mercenary_fire8",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 危險近距} 主樹"
+  },
+  {
+   "id": "mercenary_fire7",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 危險近距} 主樹"
+  },
+  {
+   "id": "mercenary_fire2",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 危險近距} 主樹\n消耗熱能的技能，獲得等同於 15% 傷害的額外火焰傷害\n攻擊增加 5% 範圍效果"
+  },
+  {
+   "id": "strength82",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 皮革綁縛護手} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity79",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 皮革綁縛護手} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength81",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 皮革綁縛護手} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength83",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 皮革綁縛護手} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "armour_and_evasion21",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 皮革綁縛護手} 主樹"
+  },
+  {
+   "id": "armour_and_evasion22",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 皮革綁縛護手} 主樹"
+  },
+  {
+   "id": "evasion38_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 皮革綁縛護手} 主樹\n手套每 1 點護甲，+1 閃避值"
+  },
+  {
+   "id": "dexterity77",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes8_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "fire62",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹"
+  },
+  {
+   "id": "dexterity76",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity75",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes37",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes20-",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes19",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity64",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes43",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "elemental_attacks3",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹"
+  },
+  {
+   "id": "elemental_attacks2",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹"
+  },
+  {
+   "id": "elemental_attacks9",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 水晶靈藥} 主樹\n過去 8 秒內用過藥劑，增加 50% 攻擊技能造成的元素傷害"
+  },
+  {
+   "id": "attributes7",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength84",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength85",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes85",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes17_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes18",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength76",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength71",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes6",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "life_flasks33",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹"
+  },
+  {
+   "id": "life_flasks36",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹"
+  },
+  {
+   "id": "life_flasks37",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 狂怒之血} 主樹\n使用生命藥劑時獲得 8 盛怒"
+  },
+  {
+   "id": "strength70",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength69",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes71",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength67",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength68",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "slow_attacks2_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹"
+  },
+  {
+   "id": "slow_attacks3",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹"
+  },
+  {
+   "id": "slow_attacks5",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹"
+  },
+  {
+   "id": "slow_attacks10",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 毀滅裁決} 主樹\n增加 50% 攻擊傷害\n減少 5% 攻擊速度\n增加 30% 暈眩累積"
+  },
+  {
+   "id": "attributes48",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 敏捷之力} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes58",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 敏捷之力} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "accuracy41",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 敏捷之力} 主樹"
+  },
+  {
+   "id": "accuracy43_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 敏捷之力} 主樹"
+  },
+  {
+   "id": "accuracy45_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 敏捷之力} 主樹\n獲得等同於力量的命中值\n增加 10% 攻擊傷害"
+  },
+  {
+   "id": "fire14",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#12 吞雲吐霧} 武器組 I"
+  },
+  {
+   "id": "fire_penetration25",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#12 吞雲吐霧} 武器組 I\n點燃造成傷害的速度加快 12%\n增加 15% 傷害型異常狀態的持續時間"
+  },
+  {
+   "id": "fire_penetration7",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#12 吞雲吐霧} 武器組 I"
+  },
+  {
+   "id": "fire59",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#13 縱火者} 武器組 I"
+  },
+  {
+   "id": "fire63_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#13 縱火者} 武器組 I\n點燃造成傷害的速度加快 18%"
+  },
+  {
+   "id": "fire60_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#13 縱火者} 武器組 I"
+  },
+  {
+   "id": "slow_attacks4",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#14 持久創傷} 武器組 I"
+  },
+  {
+   "id": "slow_attacks6_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#14 持久創傷} 武器組 I"
+  },
+  {
+   "id": "slow_attacks11",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#14 持久創傷} 武器組 I\n增加 30% 異常狀態的幅度\n增加 20% 傷害型異常狀態的持續時間\n減少 5% 攻擊速度"
+  },
+  {
+   "id": "fire65",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#15 灼熱高溫} 武器組 I"
+  },
+  {
+   "id": "fire64_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#15 灼熱高溫} 武器組 I"
+  },
+  {
+   "id": "fire66",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#15 灼熱高溫} 武器組 I\n點燃造成傷害的速度加快 10%\n增加 100% 易燃幅度"
+  },
+  {
+   "id": "mercenary_fire6",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#16 制止力} 武器組 I"
+  },
+  {
+   "id": "mercenary_fire5",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#16 制止力} 武器組 I"
+  },
+  {
+   "id": "mercenary_fire4",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#16 制止力} 武器組 I"
+  },
+  {
+   "id": "mercenary_fire1",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#16 制止力} 武器組 I\n點燃造成傷害的速度加快 12%\n增加 15% 弩箭速度"
+  },
+  {
+   "id": "ailments15",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#17 惡化} 武器組 I"
+  },
+  {
+   "id": "ailments14",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#17 惡化} 武器組 I"
+  },
+  {
+   "id": "ailments16",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#17 惡化} 武器組 I"
+  },
+  {
+   "id": "ailments17",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#17 惡化} 武器組 I\n增加 20% 傷害型異常狀態的幅度\n身上已經有一種傷害型異常狀態時，不會再中另一種"
+  },
+  {
+   "id": "ailments23",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#18 速效毒素} 武器組 I"
+  },
+  {
+   "id": "ailments25",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#18 速效毒素} 武器組 I"
+  },
+  {
+   "id": "ailments22",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#18 速效毒素} 武器組 I"
+  },
+  {
+   "id": "ailments38",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#18 速效毒素} 武器組 I\n傷害型異常狀態造成傷害的速度加快 12%"
+  },
+  {
+   "id": "cooldowns1",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#19 易爆催化劑} 武器組 II"
+  },
+  {
+   "id": "cooldowns20",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#19 易爆催化劑} 武器組 II\n增加 10% 冷卻時間恢復率\n增加 8% 範圍效果"
+  },
+  {
+   "id": "slowed_enemies28",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#20 煉金之油} 武器組 II"
+  },
+  {
+   "id": "slowed_enemies29",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#20 煉金之油} 武器組 II"
+  },
+  {
+   "id": "slowed_enemies30",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#20 煉金之油} 武器組 II\n增加 40% 曝曬效果"
+  },
+  {
+   "id": "area_attacks62",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#21 工匠之焰} 武器組 II"
+  },
+  {
+   "id": "area_attacks60",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#21 工匠之焰} 武器組 II"
+  },
+  {
+   "id": "fire61",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#21 工匠之焰} 武器組 II\n過去 8 秒內每點燃一名敵人，攻擊範圍增加 4%，最多 40%"
+  },
+  {
+   "id": "cooldowns16",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#22 一心多用} 武器組 II"
+  },
+  {
+   "id": "cooldowns14",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#22 一心多用} 武器組 II"
+  },
+  {
+   "id": "cooldowns15",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#22 一心多用} 武器組 II\n增加 12% 冷卻時間恢復率\n增加 15% 技能效果持續時間"
+  },
+  {
+   "id": "area_attacks15",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 權威} 武器組 II"
+  },
+  {
+   "id": "area_attacks11",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 權威} 武器組 II"
+  },
+  {
+   "id": "area_attacks19",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 權威} 武器組 II"
+  },
+  {
+   "id": "area_attacks30",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 權威} 武器組 II\n增加 10% 冷卻時間恢復率\n攻擊增加 15% 範圍效果"
+  },
+  {
+   "id": "grenades8",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II"
+  },
+  {
+   "id": "grenades3",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II"
+  },
+  {
+   "id": "grenades2",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II"
+  },
+  {
+   "id": "grenades6",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II"
+  },
+  {
+   "id": "grenades7",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II\n一圈擲彈小點，共 8 個：冷卻、傷害和範圍"
+  },
+  {
+   "id": "grenades5",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II"
+  },
+  {
+   "id": "grenades19",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II"
+  },
+  {
+   "id": "grenades25",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#24 擲彈冷卻時間恢復率} 武器組 II"
+  },
+  {
+   "id": "two_handed15",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 彎曲武器} 主樹\n增加 15% 命中值\n+10 敏捷"
+  },
+  {
+   "id": "boss_slaying2_",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 攻擊傷害} 主樹"
+  },
+  {
+   "id": "boss_slaying7",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 攻擊傷害} 主樹\n兩個小點，增加對稀有或傳奇敵人的攻擊傷害"
+  },
+  {
+   "id": "dexterity63",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 催化} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes73",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 催化} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "elemental_attacks12",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 催化} 主樹"
+  },
+  {
+   "id": "elemental_attacks8",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 催化} 主樹\n增加 20% 攻擊元素傷害\n承受的 5% 擊中物理傷害視為 1 種隨機元素傷害"
+  },
+  {
+   "id": "grenades16",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#28 擲彈傷害} 武器組 II\n取代凝血，增加擲彈傷害"
+  },
+  {
+   "id": "boss_slaying6",
+   "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 攻擊傷害} 主樹\n增加對稀有或傳奇敵人的攻擊傷害"
+  },
+  {
+   "id": "exploiting_elemental_ailments1",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 弱點針對} 主樹"
+  },
+  {
+   "id": "exploiting_elemental_ailments2",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 弱點針對} 主樹"
+  },
+  {
+   "id": "exploiting_elemental_ailments15",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 弱點針對} 主樹\n增加 25% 對受元素異常狀態影響的敵人的擊中傷害\n增加 15% 點燃、感電和冰緩的持續時間"
+  },
+  {
+   "id": "boss_slaying4",
+   "level_interval": [
+    90,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 泰坦殺手} 主樹"
+  },
+  {
+   "id": "boss_slaying10",
+   "level_interval": [
+    90,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 泰坦殺手} 主樹\n擊中對稀有和傳奇增加 30% 傷害\n增加 30% 對稀有或傳奇敵人造成異常狀態的機率"
+  },
+  {
+   "id": "elemental_attacks4",
+   "level_interval": [
+    92,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 元素攻擊傷害} 主樹\n增加攻擊元素傷害"
+  },
+  {
+   "id": "elemental_attacks6",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#33 元素攻擊傷害} 主樹\n增加攻擊元素傷害"
+  },
+  {
+   "id": "elemental_attacks1",
+   "level_interval": [
+    94,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#34 元素攻擊傷害} 主樹"
+  },
+  {
+   "id": "elemental_attacks7",
+   "level_interval": [
+    94,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#34 元素攻擊傷害} 主樹\n兩個小點，增加攻擊元素傷害"
+  },
+  {
+   "id": "crossbow1",
+   "level_interval": [
+    96,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#35 十字弓：傷害} 主樹\n增加十字弓傷害"
+  },
+  {
+   "id": "AscendancyMercenary3Small1",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "路上的小點"
+  },
+  {
+   "id": "AscendancyMercenary3Notable1_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "結晶美德：高尚禦盾"
+  },
+  {
+   "id": "AscendancyMercenary3Small4",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "路上的小點"
+  },
+  {
+   "id": "AscendancyMercenary3Notable4",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "進階奇術：技能品質"
+  },
+  {
+   "id": "AscendancyMercenary3Small7_",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "路上的小點"
+  },
+  {
+   "id": "AscendancyMercenary3Notable3",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "鑲嵌的寶石：看三色輔助的數量"
+  },
+  {
+   "id": "AscendancyMercenary3Small6",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "路上的小點"
+  },
+  {
+   "id": "AscendancyMercenary3Notable6",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "應變能力：技能寶石只看最高的能力值"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemOilGrenade",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "只勾武器組 II。18 級要 Lv 78，19 級要 Lv 84。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemElementalFocus"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSuffuse"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemExpedite"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemIncendiaryShot",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "只勾武器組 I。5 層熱能、站 4 公尺內才射。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemWildfire"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemSearingFlameThree"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemIgnitionThree"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRapidShot",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "只勾武器組 I。只拿來累積熱能，5 級就好。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemImmolate"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "18 級以上才沒有目標等級上限。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemCursedGround"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "30 精魂。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemChaosMastery"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemScrapCollector",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "30 精魂。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDissipateTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemAdditionalRemnant"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemInfernalCry",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "不用按。裝著就多 2 個力量碎片上限。",
+   "support_skills": []
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSeismicCry",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "不用按。裝著就多 2 個力量碎片上限。",
+   "support_skills": []
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "附加火焰 190 以上、投射物技能等級 +4、2 個孔。鎖定成兩組共用"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Belly of the Beast",
+   "additional_text": "藥劑瞬間回血，是這套唯一的大量回血"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "投射物技能等級 +3、生命 80 以上。塗油烈焰看守者"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "生命 120 以上、火焰和冰冷抗性"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "符鍛，品質 20%"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "符鍛，品質 20%"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "恢復量增加 71% 以上，不要「扣除魔力」的詞綴"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 2,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "解凍護符"
+  }
+ ]
+}
