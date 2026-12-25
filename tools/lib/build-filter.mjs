@@ -291,13 +291,12 @@ Show
     out: 'filters/04-Infernalist-Minion-Campaign.filter',
     stageTitle: '階段 1：第 1–6 章劇情拓荒 (NeverSink 1.0 Semi-Strict + 獄火師召喚置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army)
-# 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
-# 熾焰橘框 = 本流派專屬裝備（權杖 / 召喚頭盔 / 紋章盾 / ES 防具 / 移速鞋 / 精魂項鍊 / 無鑲嵌戒 / 核心傳奇）
-# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# [CUSTOM OVERLAY] PoE2 1.0 召喚軍團 獄火師 (Minion Army Infernalist)
+# 階段 1：第 1–6 章劇情 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
+# 橘色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [INF-1] 會用到的傳奇基底：晨曦之擁、烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
+# [INF-1] 會用到的傳奇基底：晨曦之擁（朝聖者法衣）、烏勒爾之骨（格子便鞋）、元素的庇護（錯綜紋章盾）、嗜血英雄、萌芽希望
 Show
     Rarity Unique
     BaseType "Pilgrim Vestments" "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
@@ -309,7 +308,7 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] 稀有權杖：看召喚物技能等級、精魂
+# [INF-2] 稀有權杖：看召喚物技能等級，和友方的額外攻擊火焰、冰冷、閃電傷害
 Show
     Class == "Sceptres"
     Rarity Rare
@@ -321,47 +320,55 @@ Show
     PlayEffect Orange Temp
     MinimapIcon 1 Orange Hexagon
 
-# [INF-3] 魔法權杖底材。雜響權杖多送 2 隻骷髏戰士
+# [INF-3] 白色和魔法的雜響權杖：100 精魂，多送 2 隻骷髏戰士
 Show
     Class == "Sceptres"
-    Rarity Magic
-    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    BaseType == "Rattling Sceptre"
+    Rarity Normal Magic
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Hexagon
+
+# [INF-4] 稀有腰帶：力量、生命、抗性
+Show
+    Class == "Belts"
+    Rarity Rare
     SetFontSize 38
     SetTextColor 253 186 116 255
-    SetBorderColor 251 146 60 230
-    SetBackgroundColor 38 18 10 225
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
 
-# [INF-4] 能量護盾稀有頭盔：看召喚物技能等級
+# [INF-5] 稀有項鍊、能量護盾稀有頭盔：看召喚物技能等級
+Show
+    Class == "Amulets"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 1 Orange Circle
+
 Show
     Class == "Helmets"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 41
-    SetTextColor 251 146 60 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 18 12 240
-    PlayEffect Orange Temp
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
     MinimapIcon 2 Orange Hexagon
 
-# [INF-5] 能量護盾紋章盾
+# [INF-6] 稀有鞋子（移動速度）、戒指（抗性）
 Show
-    Class == "Crest Shields"
+    Class == "Boots" "Rings"
     Rarity Rare
-    BaseEnergyShield > 0
     SetFontSize 40
     SetTextColor 253 186 116 255
     SetBorderColor 251 146 60 245
-    SetBackgroundColor 38 18 12 235
-    MinimapIcon 2 Orange Square
-
-# [INF-6] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
-Show
-    Class == "Boots"
-    Rarity Rare
-    SetFontSize 39
-    SetTextColor 255 235 120 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 40 22 12 235
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Circle
 
 Show
     Class == "Boots"
@@ -369,30 +376,30 @@ Show
     BaseEnergyShield > 0
     AreaLevel <= 65
     SetFontSize 34
-    SetTextColor 180 215 255 255
+    SetTextColor 253 186 116 255
     SetBorderColor 251 146 60 185
-    SetBackgroundColor 24 18 28 210
+    SetBackgroundColor 42 20 12 210
 
-# [INF-7] 能量護盾稀有防具（胸甲、手套）
+# [INF-7] 能量護盾稀有胸甲、手套、紋章盾：精魂、生命、抗性
 Show
-    Class == "Body Armours" "Gloves"
+    Class == "Body Armours" "Gloves" "Crest Shields"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 38
-    SetTextColor 255 225 130 255
-    SetBorderColor 251 146 60 235
-    SetBackgroundColor 34 18 14 230
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
 
-# [INF-8] 精魂項鍊 (Solar Amulet)、紫晶混抗戒 (Amethyst Ring)、無鑲嵌戒 (Unset Ring 多 1 技能孔)
+# [INF-8] 要插的魔偶和符文：巨熊魔偶、雄鹿魔偶，插權杖。Lv 12 傷害變 2 倍以上
 Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
-    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
-    SetFontSize 40
-    SetTextColor 250 204 21 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 26 10 240
-    MinimapIcon 2 Yellow Circle
+    BaseType "Bear Idol" "Stag Idol"
+    SetFontSize 42
+    SetTextColor 253 186 116 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 42 20 12 245
+    PlayAlertSound 2 220
+    PlayEffect Orange
+    MinimapIcon 1 Orange Diamond
 
 ${CLEAN_CAMPAIGN_WHITES}
 # ==============================================================================
@@ -404,13 +411,14 @@ ${CLEAN_CAMPAIGN_WHITES}
   infEarlyMaps: {
     match: /3-strict/i,
     out: 'filters/05-Infernalist-Minion-EarlyMaps.filter',
-    stageTitle: '階段 2：異界初期 T1–T10 (NeverSink 1.0 Strict + 獄火師召喚置頂客製層)',
+    stageTitle: '階段 2：輿圖初期 T1–T10 (NeverSink 1.0 Strict + 獄火師召喚置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army)
-# 階段 2：異界初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# [CUSTOM OVERLAY] PoE2 1.0 召喚軍團 獄火師 (Minion Army Infernalist)
+# 階段 2：輿圖初期 T1–T10 — 本區塊置頂於 NeverSink 1.0 Strict 之上
+# 橘色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [INF-1] 會用到的傳奇基底：烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
+# [INF-1] 會用到的傳奇基底：烏勒爾之骨（格子便鞋）、元素的庇護（錯綜紋章盾）、嗜血英雄、萌芽希望
 Show
     Rarity Unique
     BaseType "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
@@ -422,61 +430,70 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] 稀有權杖，和物品等級 75 以上的權杖底材
+# [INF-2] 稀有權杖：看召喚物技能等級，和友方的額外攻擊火焰、冰冷、閃電傷害
 Show
     Class == "Sceptres"
     Rarity Rare
-    SetFontSize 42
+    SetFontSize 43
     SetTextColor 251 146 60 255
     SetBorderColor 251 146 60 255
     SetBackgroundColor 48 20 10 245
+    PlayAlertSound 2 220
     PlayEffect Orange Temp
     MinimapIcon 1 Orange Hexagon
 
+# [INF-3] 稀有項鍊，哪種底材都行：召喚物技能等級 +3
 Show
-    Class == "Sceptres"
-    Rarity <= Magic
-    ItemLevel >= 75
-    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
-    SetFontSize 38
+    Class == "Amulets"
+    Rarity Rare
+    SetFontSize 42
     SetTextColor 253 186 116 255
-    SetBorderColor 251 146 60 240
-    SetBackgroundColor 38 18 10 230
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 1 Orange Circle
 
-# [INF-3] 能量護盾稀有頭盔：召喚物技能等級 +2
+# [INF-4] 能量護盾稀有頭盔：召喚物技能等級 +2
 Show
     Class == "Helmets"
     Rarity Rare
     BaseEnergyShield > 0
-    SetFontSize 40
-    SetTextColor 251 146 60 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 18 12 240
+    SetFontSize 41
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
     MinimapIcon 2 Orange Hexagon
 
-# [INF-4] 能量護盾稀有防具與紋章盾 (ES 胸甲 / 手套 / 鞋子 / 紋章盾)
+# [INF-5] 能量護盾稀有胸甲：精魂 50 以上、生命、能量護盾
 Show
-    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Class == "Body Armours"
+    Rarity Rare
+    BaseEnergyShield > 0
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Square
+
+# [INF-6] 稀有戒指：召喚物傷害、召喚物的冷卻時間恢復率、生命、抗性。能量護盾稀有手套
+Show
+    Class == "Rings"
+    Rarity Rare
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Circle
+
+Show
+    Class == "Gloves"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 38
-    SetTextColor 255 225 130 255
+    SetTextColor 253 186 116 255
     SetBorderColor 251 146 60 235
-    SetBackgroundColor 34 18 14 230
+    SetBackgroundColor 42 20 12 230
 
-# [INF-5] ilvl 72+ 精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
-Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
-    ItemLevel >= 72
-    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
-    SetFontSize 40
-    SetTextColor 250 204 21 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 26 10 240
-    MinimapIcon 2 Yellow Circle
-
-# [INF-9] 藍寶石：召喚物傷害、最大能量護盾
+# [INF-7] 藍寶石：召喚物傷害、最大能量護盾
 Show
     Class == "Jewels"
     BaseType == "Sapphire"
@@ -484,8 +501,28 @@ Show
     SetFontSize 40
     SetTextColor 253 186 116 255
     SetBorderColor 251 146 60 245
-    SetBackgroundColor 38 18 12 235
-    MinimapIcon 2 Orange Diamond
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Triangle
+
+# [INF-9] 稀有腰帶：召喚物技能的保留效用、生命、抗性
+Show
+    Class == "Belts"
+    Rarity Rare
+    SetFontSize 38
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+
+# [INF-8] 要插的魔偶和符文：巨熊魔偶（權杖）、埃格林魔偶（頭盔）、高階肉體符文（胸甲）
+Show
+    BaseType "Bear Idol" "Idol of Egrin" "Greater Body Rune"
+    SetFontSize 42
+    SetTextColor 253 186 116 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 42 20 12 245
+    PlayAlertSound 2 220
+    PlayEffect Orange
+    MinimapIcon 1 Orange Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
@@ -496,13 +533,14 @@ Show
   infEndgame: {
     match: /4-very-strict/i,
     out: 'filters/06-Infernalist-Minion-Endgame.filter',
-    stageTitle: '階段 3：異界後期 T11–T15+ (NeverSink 1.0 Very-Strict + 獄火師召喚置頂客製層)',
+    stageTitle: '階段 3：輿圖後期 T11–T15+ (NeverSink 1.0 Very-Strict + 獄火師召喚置頂客製層)',
     rules: `# ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army)
-# 階段 3：異界後期 T11–T15+ 高速刷圖 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# [CUSTOM OVERLAY] PoE2 1.0 召喚軍團 獄火師 (Minion Army Infernalist)
+# 階段 3：輿圖後期 T11 以上 — 本區塊置頂於 NeverSink 1.0 Very-Strict 之上
+# 橘色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [INF-1] 會用到的傳奇基底：烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
+# [INF-1] 會用到的傳奇基底：烏勒爾之骨（格子便鞋）、元素的庇護（錯綜紋章盾）、嗜血英雄、萌芽希望
 Show
     Rarity Unique
     BaseType "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
@@ -514,57 +552,76 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] 物品等級 80 以上的權杖：召喚物技能等級、精魂
+# [INF-2] 稀有權杖：看召喚物技能等級，和友方的額外攻擊火焰、冰冷、閃電傷害
 Show
     Class == "Sceptres"
-    Rarity <= Rare
-    ItemLevel >= 80
-    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    Rarity Rare
+    ItemLevel >= 78
     SetFontSize 43
     SetTextColor 251 146 60 255
     SetBorderColor 251 146 60 255
     SetBackgroundColor 48 20 10 245
     PlayAlertSound 2 220
-    PlayEffect Orange
+    PlayEffect Orange Temp
     MinimapIcon 1 Orange Hexagon
 
-# [INF-3] ilvl 80+ 頂級精魂項鍊 / 紫晶混抗戒 / 無鑲嵌戒
+# [INF-3] 稀有項鍊，哪種底材都行：召喚物技能等級 +3
 Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
-    ItemLevel >= 80
-    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
-    SetFontSize 41
-    SetTextColor 250 204 21 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 26 10 245
-    PlayEffect Yellow Temp
-    MinimapIcon 1 Yellow Circle
+    Class == "Amulets"
+    Rarity Rare
+    ItemLevel >= 78
+    SetFontSize 42
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 1 Orange Circle
 
-# [INF-4] 物品等級 80 以上的能量護盾稀有頭盔：召喚物技能等級 +2
+# [INF-4] 能量護盾稀有頭盔：召喚物技能等級 +2
 Show
     Class == "Helmets"
     Rarity Rare
-    ItemLevel >= 80
     BaseEnergyShield > 0
-    SetFontSize 40
-    SetTextColor 251 146 60 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 18 12 240
+    ItemLevel >= 78
+    SetFontSize 41
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
     MinimapIcon 2 Orange Hexagon
 
-# [INF-5] ilvl 80+ 頂級能量護盾防具與紋章盾
+# [INF-5] 能量護盾稀有胸甲：精魂 50 以上、生命、能量護盾
 Show
-    Class == "Body Armours" "Gloves" "Boots" "Crest Shields"
+    Class == "Body Armours"
     Rarity Rare
-    ItemLevel >= 80
     BaseEnergyShield > 0
-    SetFontSize 38
-    SetTextColor 255 225 130 255
-    SetBorderColor 251 146 60 235
-    SetBackgroundColor 34 18 14 235
+    ItemLevel >= 78
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Square
 
-# [INF-9] 藍寶石：召喚物傷害、最大能量護盾
+# [INF-6] 稀有戒指：召喚物傷害、召喚物的冷卻時間恢復率、生命、抗性。能量護盾稀有手套
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 78
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Circle
+
+Show
+    Class == "Gloves"
+    Rarity Rare
+    BaseEnergyShield > 0
+    ItemLevel >= 78
+    SetFontSize 38
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 235
+    SetBackgroundColor 42 20 12 230
+
+# [INF-7] 藍寶石：召喚物傷害、最大能量護盾
 Show
     Class == "Jewels"
     BaseType == "Sapphire"
@@ -573,8 +630,29 @@ Show
     SetFontSize 40
     SetTextColor 253 186 116 255
     SetBorderColor 251 146 60 245
-    SetBackgroundColor 38 18 12 235
-    MinimapIcon 2 Orange Diamond
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Triangle
+
+# [INF-9] 稀有腰帶：召喚物技能的保留效用、生命、抗性
+Show
+    Class == "Belts"
+    Rarity Rare
+    ItemLevel >= 78
+    SetFontSize 38
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+
+# [INF-8] 要插的魔偶和符文：巨熊魔偶（權杖）、埃格林魔偶（頭盔）、高階肉體符文（胸甲）
+Show
+    BaseType "Bear Idol" "Idol of Egrin" "Greater Body Rune"
+    SetFontSize 42
+    SetTextColor 253 186 116 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 42 20 12 245
+    PlayAlertSound 2 220
+    PlayEffect Orange
+    MinimapIcon 1 Orange Diamond
 
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座

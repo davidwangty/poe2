@@ -1,7 +1,7 @@
 {
  "name": "獄火師召喚軍團 Lv 1-90",
  "link": "https://davidwangty.github.io/poe2/kb/06-builds/infernalist-minion-army-1.0.html",
- "description": "從 1 級開始的召喚獄火師。Lv 43 以前用骷髏、蟲群和狂靈，之後換成瓦爾守衛。Lv 90 共 114 點。",
+ "description": "從 1 級開始的召喚獄火師。Lv 43 以前用蟲群、狂靈和狙擊手，之後換成瓦爾守衛。Lv 90 共 114 點。",
  "ascendancy": "Witch1",
  "passives": [
   {
@@ -123,6 +123,15 @@
   },
   {
    "id": "spells55",
+   "level_interval": [
+    9,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 消耗軍團} 主樹"
+  },
+  {
+   "id": "spells57",
    "level_interval": [
     9,
     100
@@ -268,7 +277,7 @@
   {
    "id": "intelligence51",
    "level_interval": [
-    26,
+    27,
     100
    ],
    "weapon_set": 0,
@@ -277,7 +286,7 @@
   {
    "id": "minion_offence7",
    "level_interval": [
-    26,
+    27,
     100
    ],
    "weapon_set": 0,
@@ -286,7 +295,7 @@
   {
    "id": "minion_offence9",
    "level_interval": [
-    26,
+    27,
     100
    ],
    "weapon_set": 0,
@@ -295,7 +304,7 @@
   {
    "id": "minion_offence10_",
    "level_interval": [
-    26,
+    27,
     100
    ],
    "weapon_set": 0,
@@ -304,7 +313,7 @@
   {
    "id": "minion_offence11",
    "level_interval": [
-    26,
+    27,
     100
    ],
    "weapon_set": 0,
@@ -313,7 +322,7 @@
   {
    "id": "minion_offence12_",
    "level_interval": [
-    26,
+    27,
     100
    ],
    "weapon_set": 0,
@@ -322,20 +331,11 @@
   {
    "id": "minion_offence14",
    "level_interval": [
-    26,
+    27,
     100
    ],
    "weapon_set": 0,
    "additional_text": "<b>{#4 恐懼領主} 主樹\n召喚物技能增加 12% 保留效用"
-  },
-  {
-   "id": "minion_defence11__",
-   "level_interval": [
-    26,
-    100
-   ],
-   "weapon_set": 0,
-   "additional_text": "<b>{#4 恐懼領主} 主樹"
   },
   {
    "id": "intelligence71",
@@ -1107,10 +1107,10 @@
   {
    "id": "Metadata/Items/Gems/SkillGemBindSpectre",
    "level_interval": [
-    41,
+    43,
     100
    ],
-   "additional_text": "綁瓦爾守衛（第三章奧札爾）。主要傷害。",
+   "additional_text": "綁瓦爾守衛（第三章奧札爾，丟擲彈的那種）。主要傷害。",
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemMuster"
@@ -1119,13 +1119,13 @@
      "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+     "id": "Metadata/Items/Gems/SupportGemScattershotTwo"
     },
     {
      "id": "Metadata/Items/Gems/SupportGemFireInfusion"
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemDecelerationTwo"
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
     }
    ]
   },
@@ -1145,9 +1145,6 @@
     },
     {
      "id": "Metadata/Items/Gems/SupportGemHeavySwing"
-    },
-    {
-     "id": "Metadata/Items/Gem/SupportGemHeft"
     }
    ]
   },
@@ -1157,7 +1154,7 @@
     10,
     100
    ],
-   "additional_text": "30 精魂。你或惡魔瑪格思放火焰法術時會生。",
+   "additional_text": "30 精魂。你或惡魔瑪格思放火焰法術就會叫出來，一次最多 2 隻，活 5 秒。",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
@@ -1201,32 +1198,13 @@
     1,
     100
    ],
-   "additional_text": "開場主力。之後留 1 隻，讓召集多算一種。",
+   "additional_text": "Lv 42 以前把剩下的精魂都放牠。之後留 1 隻，讓召集多算一種。",
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemMuster"
     },
     {
      "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
-   "level_interval": [
-    6,
-    100
-   ],
-   "additional_text": "Lv 6 到 Lv 42 的主力，Lv 43 換成瓦爾守衛。",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gems/SupportGemFireInfusion"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
     }
    ]
   },
@@ -1250,21 +1228,24 @@
    ]
   },
   {
-   "id": "Metadata/Items/Gems/SkillGemPainOffering",
+   "id": "Metadata/Items/Gems/SkillGemSkeletalReaver",
    "level_interval": [
-    14,
+    66,
     100
    ],
-   "additional_text": "打稀有怪和王時放。",
+   "additional_text": "精魂剩 20 時才放 1 隻，讓召集再多算一種。",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+     "id": "Metadata/Items/Gem/SupportGemMuster"
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemDanseMacabre"
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo"
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
     }
    ]
   },
@@ -1274,8 +1255,30 @@
     1,
     100
    ],
-   "additional_text": "放火牆就會叫出憤怒狂靈。Lv 22 之後交給惡魔瑪格思放。",
+   "additional_text": "自己放，用來叫出憤怒狂靈。Lv 22 之後插進惡魔瑪格思，交給他放。",
    "support_skills": []
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemPainOffering",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "打稀有怪和頭目時，對著一隻骷髏放。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDanseMacabre"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo"
+    }
+   ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
@@ -1283,8 +1286,11 @@
     22,
     100
    ],
-   "additional_text": "打王時放。18 級以上才對 79 級以上的敵人有效。",
+   "additional_text": "打頭目時放。18 級以上才對 79 級以上的敵人有效。",
    "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo"
+    },
     {
      "id": "Metadata/Items/Gems/SupportGemHeightenedCurse"
     }
@@ -1300,7 +1306,7 @@
     1,
     100
    ],
-   "additional_text": "雜響權杖：召喚物技能等級、存在範圍內友方傷害、精魂"
+   "additional_text": "雜響權杖：召喚物技能等級 +3、友方的額外攻擊火焰傷害。插巨熊魔偶"
   },
   {
    "inventory_id": "Offhand1",
@@ -1331,7 +1337,7 @@
     1,
     100
    ],
-   "additional_text": "精魂 50 以上、生命、能量護盾"
+   "additional_text": "精魂 58 以上、生命、能量護盾"
   },
   {
    "inventory_id": "Boots1",
@@ -1352,7 +1358,7 @@
     1,
     100
    ],
-   "additional_text": "日耀項鍊：召喚物技能等級 +2、生命"
+   "additional_text": "召喚物技能等級 +3、生命，哪種底材都行。塗油武裝力量"
   },
   {
    "inventory_id": "Ring1",
@@ -1373,6 +1379,16 @@
     100
    ],
    "additional_text": "召喚物傷害、生命、抗性、力量"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "召喚物技能的保留效用 7% 以上、生命、抗性"
   }
  ]
 }

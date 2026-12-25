@@ -1,11 +1,10 @@
 # ==============================================================================
-# [CUSTOM OVERLAY] PoE2 1.0 女巫獄火師召喚軍團 (Infernalist Minion Army)
-# 階段 1：第 1–6 章劇情拓荒 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
-# 熾焰橘框 = 本流派專屬裝備（權杖 / 召喚頭盔 / 紋章盾 / ES 防具 / 移速鞋 / 精魂項鍊 / 無鑲嵌戒 / 核心傳奇）
-# 其餘全遊戲通貨、傳奇物價分層、1.0 新賽季物品皆由下方 NeverSink 1.0 完整底座負責！
+# [CUSTOM OVERLAY] PoE2 1.0 召喚軍團 獄火師 (Minion Army Infernalist)
+# 階段 1：第 1–6 章劇情 — 本區塊置頂於 NeverSink 1.0 Semi-Strict 之上
+# 橘色框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [INF-1] 會用到的傳奇基底：晨曦之擁、烏勒爾之骨、元素的庇護、嗜血英雄、萌芽希望
+# [INF-1] 會用到的傳奇基底：晨曦之擁（朝聖者法衣）、烏勒爾之骨（格子便鞋）、元素的庇護（錯綜紋章盾）、嗜血英雄、萌芽希望
 Show
     Rarity Unique
     BaseType "Pilgrim Vestments" "Lattice Sandals" "Intricate Crest Shield" "Staunching Charm" "Thawing Charm"
@@ -17,7 +16,7 @@ Show
     PlayEffect Orange
     MinimapIcon 0 Orange Star
 
-# [INF-2] 稀有權杖：看召喚物技能等級、精魂
+# [INF-2] 稀有權杖：看召喚物技能等級，和友方的額外攻擊火焰、冰冷、閃電傷害
 Show
     Class == "Sceptres"
     Rarity Rare
@@ -29,47 +28,55 @@ Show
     PlayEffect Orange Temp
     MinimapIcon 1 Orange Hexagon
 
-# [INF-3] 魔法權杖底材。雜響權杖多送 2 隻骷髏戰士
+# [INF-3] 白色和魔法的雜響權杖：100 精魂，多送 2 隻骷髏戰士
 Show
     Class == "Sceptres"
-    Rarity Magic
-    BaseType "Rattling Sceptre" "Omen Sceptre" "Shrine Sceptre" "Stoic Sceptre"
+    BaseType == "Rattling Sceptre"
+    Rarity Normal Magic
+    SetFontSize 40
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Hexagon
+
+# [INF-4] 稀有腰帶：力量、生命、抗性
+Show
+    Class == "Belts"
+    Rarity Rare
     SetFontSize 38
     SetTextColor 253 186 116 255
-    SetBorderColor 251 146 60 230
-    SetBackgroundColor 38 18 10 225
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
 
-# [INF-4] 能量護盾稀有頭盔：看召喚物技能等級
+# [INF-5] 稀有項鍊、能量護盾稀有頭盔：看召喚物技能等級
+Show
+    Class == "Amulets"
+    Rarity Rare
+    SetFontSize 42
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 1 Orange Circle
+
 Show
     Class == "Helmets"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 41
-    SetTextColor 251 146 60 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 18 12 240
-    PlayEffect Orange Temp
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
     MinimapIcon 2 Orange Hexagon
 
-# [INF-5] 能量護盾紋章盾
+# [INF-6] 稀有鞋子（移動速度）、戒指（抗性）
 Show
-    Class == "Crest Shields"
+    Class == "Boots" "Rings"
     Rarity Rare
-    BaseEnergyShield > 0
     SetFontSize 40
     SetTextColor 253 186 116 255
     SetBorderColor 251 146 60 245
-    SetBackgroundColor 38 18 12 235
-    MinimapIcon 2 Orange Square
-
-# [INF-6] 移速鞋候選 (拓荒藍/黃鞋高亮，優先翻 20-35% 移速)
-Show
-    Class == "Boots"
-    Rarity Rare
-    SetFontSize 39
-    SetTextColor 255 235 120 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 40 22 12 235
+    SetBackgroundColor 42 20 12 235
+    MinimapIcon 2 Orange Circle
 
 Show
     Class == "Boots"
@@ -77,30 +84,30 @@ Show
     BaseEnergyShield > 0
     AreaLevel <= 65
     SetFontSize 34
-    SetTextColor 180 215 255 255
+    SetTextColor 253 186 116 255
     SetBorderColor 251 146 60 185
-    SetBackgroundColor 24 18 28 210
+    SetBackgroundColor 42 20 12 210
 
-# [INF-7] 能量護盾稀有防具（胸甲、手套）
+# [INF-7] 能量護盾稀有胸甲、手套、紋章盾：精魂、生命、抗性
 Show
-    Class == "Body Armours" "Gloves"
+    Class == "Body Armours" "Gloves" "Crest Shields"
     Rarity Rare
     BaseEnergyShield > 0
     SetFontSize 38
-    SetTextColor 255 225 130 255
-    SetBorderColor 251 146 60 235
-    SetBackgroundColor 34 18 14 230
+    SetTextColor 253 186 116 255
+    SetBorderColor 251 146 60 245
+    SetBackgroundColor 42 20 12 235
 
-# [INF-8] 精魂項鍊 (Solar Amulet)、紫晶混抗戒 (Amethyst Ring)、無鑲嵌戒 (Unset Ring 多 1 技能孔)
+# [INF-8] 要插的魔偶和符文：巨熊魔偶、雄鹿魔偶，插權杖。Lv 12 傷害變 2 倍以上
 Show
-    Class == "Amulets" "Rings"
-    Rarity <= Rare
-    BaseType "Solar Amulet" "Amethyst Ring" "Unset Ring"
-    SetFontSize 40
-    SetTextColor 250 204 21 255
-    SetBorderColor 251 146 60 255
-    SetBackgroundColor 42 26 10 240
-    MinimapIcon 2 Yellow Circle
+    BaseType "Bear Idol" "Stag Idol"
+    SetFontSize 42
+    SetTextColor 253 186 116 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 42 20 12 245
+    PlayAlertSound 2 220
+    PlayEffect Orange
+    MinimapIcon 1 Orange Diamond
 
 
 # [CLEAN-WHITES] 拓荒隱藏無用白裝 (僅保留：藥水/護符、有洞或有品質拆解裝、高價機會石白底、以及 Lv 1–3 開局裝)
