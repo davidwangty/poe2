@@ -401,8 +401,8 @@ export const BUILDS = [
     // in-game Build Planner file; levels: 's1'/'s2' = stage, number = target (level at which its first point is available, 104 points at Lv 80)
     planner: {
       file: 'doomfletch-lv80-100.build', name: '滅世螺旋弓 Lv 80-100', ascendancy: 'Shadow2', link: 'https://davidwangty.github.io/poe2/kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html',
-      description: '已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-35 是 Lv 81-100。武器組 I = 弓，武器組 II = 雙綠獠牙。',
-      levels: { s1: 1, s2: 80, 28: 81, 29: 84, 30: 86, 31: 88, 32: 92, 33: 96, 34: 97, 35: 98 },
+      description: '已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-35 是 Lv 81-100，#36 是武器組 II 免費的 3 點，跟 #31 一起點。武器組 I = 弓，武器組 II = 雙綠獠牙。',
+      levels: { s1: 1, s2: 80, 28: 81, 29: 84, 30: 86, 31: 88, 32: 92, 33: 96, 34: 97, 35: 98, 36: 88 },
       ascendancyNodes: [{ id: 49902, from: 75, text: '最後 2 點的路' }, { id: 42151, from: 75, text: '宏偉劫盜：選「卡迪根的巨作」' }],
       skills: [
         { en: 'Spiral Volley', from: 80, text: '18 級（Lv 78、137 敏捷）。裝在武器組 I。滿狂怒球才放。', supports: ['Elemental Armament II', 'Heightened Charges', 'Retreat III', 'Heavy Projectiles II'] },
@@ -457,6 +457,7 @@ export const BUILDS = [
       { nodeId: '6230', name: '[Jewel] Socket', zhName: '珠寶插槽 ④', label: '珠寶插槽 ④ (傷害綠寶石)', zhStats: ['插傷害綠寶石：攻擊速度、投射物傷害、弓傷害、攻擊傷害'], stage: 3, act: 6, nodes: [6230] },
       { nodeId: '2745', name: 'The Noble Wolf', zhName: '高貴之狼', label: '高貴之狼 (對印記異常+25%)', zhStats: ['增加 25% 你對帶有印記敵人施加的異常狀態的幅度', '技能增加 5% 精魂保留效用', '+10 敏捷'], stage: 3, act: 6, nodes: [2745] },
       { nodeId: '30695', name: 'Vile Wounds', zhName: '惡性創傷', label: '惡性創傷 (對異常+33%傷)', zhStats: ['對受異常狀態影響的敵人增加 33% 擊中傷害'], stage: 3, act: 6, nodes: [60505, 19808, 30695] },
+      { nodeId: '17955', name: 'Careful Consideration', zhName: '小心翼翼', label: '小心翼翼 (武器組 II，閃避+100%)', zhStats: ['武器組 II（雙綠獠牙）專用點數', '若你近期被擊中，減少 30% 閃避值', '若你近期沒有被擊中，增加 100% 閃避值'], stage: 3, act: 6, ws: 2, nodes: [46402, 37220, 17955] },
     ],
   },
   {

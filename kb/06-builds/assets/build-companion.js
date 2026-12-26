@@ -446,7 +446,7 @@ window.initBuildCompanion = function initBuildCompanion(input) {
       : isNotable
         ? (n.ord ? `第 ${n.ord} 個大點 · ${stageOfStep(n.step).short || stageOfStep(n.step).label}` : '這條路線不點的大點')
         : (isAlloc ? `路上的小點 · 第 ${n.step} 點` : '這條路線不點的小點');
-    if (isAlloc && wsOf.has(n.id)) document.getElementById('tt-sub').textContent += ` · 武器組 ${wsOf.get(n.id) === 2 ? 'II' : 'I'} 專用`;
+    if (isAlloc && wsOf.has(n.id) && wsOf.get(n.id) !== 3) document.getElementById('tt-sub').textContent += ` · 武器組 ${wsOf.get(n.id) === 2 ? 'II' : 'I'} 專用`;
     document.getElementById('tt-stats').innerHTML = (n.s && n.s.length)
       ? n.s.map(s => `<div>• ${s}</div>`).join('')
       : '<div>• 沒有中文敘述，請在遊戲內查看</div>';

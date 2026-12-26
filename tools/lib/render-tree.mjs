@@ -103,7 +103,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   // (main tree + optional weapon-set targets via t.ws).
   const R = routeTargets(graph, startId, resolvedTargets, synergyRe, ovMap);
   const byWs = resolvedTargets.some((t) => t.ws), STYLE = byWs ? WS_STYLE : STAGE_STYLE;
-  const groupOf = (stage, ws) => (byWs ? (ws || 0) + 1 : stage);
+  const groupOf = (stage, ws) => ws === 3 && byWs ? groupOf(stage, 0) : (byWs ? (ws || 0) + 1 : stage);
   for (const { id, t } of R.order) { allocated.add(id); if (!nodeStage.has(id)) nodeStage.set(id, groupOf(t.stage, R.scope.get(id))); }
   for (const e of R.edges) {
     const k = e.a < e.b ? `${e.a}|${e.b}` : `${e.b}|${e.a}`;

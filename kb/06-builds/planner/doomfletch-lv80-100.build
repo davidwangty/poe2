@@ -1,7 +1,7 @@
 {
  "name": "滅世螺旋弓 Lv 80-100",
  "link": "https://davidwangty.github.io/poe2/kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html",
- "description": "已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-35 是 Lv 81-100。武器組 I = 弓，武器組 II = 雙綠獠牙。",
+ "description": "已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-35 是 Lv 81-100，#36 是武器組 II 免費的 3 點，跟 #31 一起點。武器組 I = 弓，武器組 II = 雙綠獠牙。",
  "ascendancy": "Shadow2",
  "passives": [
   {
@@ -1281,6 +1281,33 @@
    ],
    "weapon_set": 0,
    "additional_text": "<b>{#35 惡性創傷} 主樹\n對受異常狀態影響的敵人增加 33% 擊中傷害"
+  },
+  {
+   "id": "evasion8",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#36 小心翼翼} 武器組 II"
+  },
+  {
+   "id": "evasion10",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#36 小心翼翼} 武器組 II"
+  },
+  {
+   "id": "evasion7_",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#36 小心翼翼} 武器組 II\n若你近期被擊中，減少 30% 閃避值\n若你近期沒有被擊中，增加 100% 閃避值"
   },
   {
    "id": "AscendancyShadow2Small9",

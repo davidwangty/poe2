@@ -7,7 +7,7 @@ window.COMPANION_DOOMFLETCH_SV = {
     { label: '現在（Lv 82）', short: '現在', act: 5, pts: 77 },
     { label: '洗點 A', short: '洗點 A', act: 5, pts: 93 },
     { label: '洗點 B', short: '洗點 B', act: 5, pts: 122 },
-    { label: 'Lv 81–100', short: 'Lv 81–100', act: 6, pts: 142 },
+    { label: 'Lv 81–100', short: 'Lv 81–100', act: 6, pts: 145 },
   ],
   actSkills: {
     5: {
