@@ -1,7 +1,7 @@
 {
- "name": "滅世螺旋弓 Lv 80-96",
+ "name": "滅世螺旋弓 Lv 80-100",
  "link": "https://davidwangty.github.io/poe2/kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html",
- "description": "已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-34 是 Lv 81-96。武器組 I = 弓，武器組 II = 雙綠獠牙。",
+ "description": "已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-35 是 Lv 81-100。武器組 I = 弓，武器組 II = 雙綠獠牙。",
  "ascendancy": "Shadow2",
  "passives": [
   {
@@ -1130,121 +1130,157 @@
    "additional_text": "<b>{#28 加速} 主樹\n增加 3% 移動速度\n增加 6% 技能速度"
   },
   {
-   "id": "shock_mitigation1__",
-   "level_interval": [
-    84,
-    100
-   ],
-   "weapon_set": 0,
-   "additional_text": "<b>{#29 擁抱導電} 主樹"
-  },
-  {
-   "id": "shock22_",
-   "level_interval": [
-    84,
-    100
-   ],
-   "weapon_set": 0,
-   "additional_text": "<b>{#29 擁抱導電} 主樹"
-  },
-  {
-   "id": "shock23",
-   "level_interval": [
-    84,
-    100
-   ],
-   "weapon_set": 0,
-   "additional_text": "<b>{#29 擁抱導電} 主樹"
-  },
-  {
-   "id": "shock36",
-   "level_interval": [
-    84,
-    100
-   ],
-   "weapon_set": 0,
-   "additional_text": "<b>{#29 擁抱導電} 主樹\n+10% 閃電抗性\n若你插槽中有至少 5 顆綠色輔助寶石，+2% 最大閃電抗性"
-  },
-  {
-   "id": "jewel_slot1966",
-   "level_interval": [
-    88,
-    100
-   ],
-   "weapon_set": 0,
-   "additional_text": "<b>{#30 珠寶插槽 ④} 主樹\n插傷害綠寶石：攻擊速度、投射物傷害、弓傷害、攻擊傷害"
-  },
-  {
-   "id": "azmerianimals48",
-   "level_interval": [
-    89,
-    100
-   ],
-   "weapon_set": 0,
-   "additional_text": "<b>{#31 高貴之狼} 主樹\n增加 25% 你對帶有印記敵人施加的異常狀態的幅度\n技能增加 5% 精魂保留效用\n+10 敏捷"
-  },
-  {
    "id": "evasion_and_energy_shield26",
    "level_interval": [
-    90,
+    84,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "<b>{#32 正念覺察} 主樹"
+   "additional_text": "<b>{#29 正念覺察} 主樹"
   },
   {
    "id": "evasion_and_energy_shield35_",
    "level_interval": [
-    90,
+    84,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "<b>{#32 正念覺察} 主樹\n增加 24% 閃避值\n增加 24% 最大能量護盾"
+   "additional_text": "<b>{#29 正念覺察} 主樹\n增加 24% 閃避值\n增加 24% 最大能量護盾"
   },
   {
    "id": "blind17",
    "level_interval": [
-    92,
+    86,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "<b>{#33 狂亂揮擊} 主樹"
+   "additional_text": "<b>{#30 狂亂揮擊} 主樹"
   },
   {
    "id": "blind11",
    "level_interval": [
+    86,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 狂亂揮擊} 主樹\n增加 20% 致盲效果\n被你致盲的敵人減少 30% 暴擊率"
+  },
+  {
+   "id": "attack41__",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#31 連續攻擊} 武器組 I"
+  },
+  {
+   "id": "attack42",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#31 連續攻擊} 武器組 I"
+  },
+  {
+   "id": "attack43",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#31 連續攻擊} 武器組 I"
+  },
+  {
+   "id": "attack45",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#31 連續攻擊} 武器組 I\n增加 15% 暈眩累積\n增加 25% 攻擊傷害"
+  },
+  {
+   "id": "shock_mitigation1__",
+   "level_interval": [
     92,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "<b>{#33 狂亂揮擊} 主樹\n增加 20% 致盲效果\n被你致盲的敵人減少 30% 暴擊率"
+   "additional_text": "<b>{#32 擁抱導電} 主樹"
+  },
+  {
+   "id": "shock22_",
+   "level_interval": [
+    92,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 擁抱導電} 主樹"
+  },
+  {
+   "id": "shock23",
+   "level_interval": [
+    92,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 擁抱導電} 主樹"
+  },
+  {
+   "id": "shock36",
+   "level_interval": [
+    92,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 擁抱導電} 主樹\n+10% 閃電抗性\n若你插槽中有至少 5 顆綠色輔助寶石，+2% 最大閃電抗性"
+  },
+  {
+   "id": "jewel_slot1966",
+   "level_interval": [
+    96,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#33 珠寶插槽 ④} 主樹\n插傷害綠寶石：攻擊速度、投射物傷害、弓傷害、攻擊傷害"
+  },
+  {
+   "id": "azmerianimals48",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#34 高貴之狼} 主樹\n增加 25% 你對帶有印記敵人施加的異常狀態的幅度\n技能增加 5% 精魂保留效用\n+10 敏捷"
   },
   {
    "id": "dexterity19",
    "level_interval": [
-    94,
+    98,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "<b>{#34 惡性創傷} 主樹\n<gold>{屬性選敏捷}"
+   "additional_text": "<b>{#35 惡性創傷} 主樹\n<gold>{屬性選敏捷}"
   },
   {
    "id": "exploiting_elemental_ailments9_",
    "level_interval": [
-    94,
+    98,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "<b>{#34 惡性創傷} 主樹"
+   "additional_text": "<b>{#35 惡性創傷} 主樹"
   },
   {
    "id": "exploiting_elemental_ailments10",
    "level_interval": [
-    94,
+    98,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "<b>{#34 惡性創傷} 主樹\n對受異常狀態影響的敵人增加 33% 擊中傷害"
+   "additional_text": "<b>{#35 惡性創傷} 主樹\n對受異常狀態影響的敵人增加 33% 擊中傷害"
   },
   {
    "id": "AscendancyShadow2Small9",

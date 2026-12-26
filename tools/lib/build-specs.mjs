@@ -400,9 +400,9 @@ export const BUILDS = [
     html: 'kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html',
     // in-game Build Planner file; levels: 's1'/'s2' = stage, number = target (level at which its first point is available, 104 points at Lv 80)
     planner: {
-      file: 'doomfletch-lv80-96.build', name: '滅世螺旋弓 Lv 80-96', ascendancy: 'Shadow2', link: 'https://davidwangty.github.io/poe2/kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html',
-      description: '已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-34 是 Lv 81-96。武器組 I = 弓，武器組 II = 雙綠獠牙。',
-      levels: { s1: 1, s2: 80, 28: 81, 29: 84, 30: 88, 31: 89, 32: 90, 33: 92, 34: 94 },
+      file: 'doomfletch-lv80-100.build', name: '滅世螺旋弓 Lv 80-100', ascendancy: 'Shadow2', link: 'https://davidwangty.github.io/poe2/kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html',
+      description: '已經有滅世和雙綠獠牙的潛伏者。#1-14 保留，#15-27 洗點後新增（Lv 80 共 104 點），#28-35 是 Lv 81-100。武器組 I = 弓，武器組 II = 雙綠獠牙。',
+      levels: { s1: 1, s2: 80, 28: 81, 29: 84, 30: 86, 31: 88, 32: 92, 33: 96, 34: 97, 35: 98 },
       ascendancyNodes: [{ id: 49902, from: 75, text: '最後 2 點的路' }, { id: 42151, from: 75, text: '宏偉劫盜：選「卡迪根的巨作」' }],
       skills: [
         { en: 'Spiral Volley', from: 80, text: '18 級（Lv 78、137 敏捷）。裝在武器組 I。滿狂怒球才放。', supports: ['Elemental Armament II', 'Heightened Charges', 'Retreat III', 'Heavy Projectiles II'] },
@@ -450,11 +450,12 @@ export const BUILDS = [
       { nodeId: '56453', name: 'Killer Instinct', zhName: '殺手本能', label: '殺手本能 (武器組 I，滿血+40%)', zhStats: ['武器組 I（弓）專用點數', '滿血時增加 40% 攻擊傷害', '貧血時增加 60% 攻擊傷害'], stage: 2, act: 5, ws: 1, nodes: [42750, 37691, 56453] },
       { nodeId: '25971', name: 'Tenfold Attacks', zhName: '十重打擊', label: '十重打擊 (武器組 I，攻速+4%)', zhStats: ['武器組 I（弓）專用點數', '增加 4% 攻擊速度', '若你近期被擊中，增加 6% 攻擊速度', '+10 力量'], stage: 2, act: 5, ws: 1, nodes: [50635, 25971] },
       { nodeId: '43082', name: 'Acceleration', zhName: '加速', label: '加速 (技能速度+6%)', zhStats: ['增加 3% 移動速度', '增加 6% 技能速度'], stage: 3, act: 6, nodes: [5305, 3431, 43082] },
+      { nodeId: '62984', name: 'Mindful Awareness', zhName: '正念覺察', label: '正念覺察 (閃避+24%)', zhStats: ['增加 24% 閃避值', '增加 24% 最大能量護盾'], stage: 3, act: 6, nodes: [21336, 62984] },
+      { nodeId: '28441', name: 'Frantic Swings', zhName: '狂亂揮擊', label: '狂亂揮擊 (致盲效果+20%)', zhStats: ['增加 20% 致盲效果', '被你致盲的敵人減少 30% 暴擊率'], stage: 3, act: 6, nodes: [10011, 28441] },
+      { nodeId: '36931', name: 'Concussive Attack', zhName: '連續攻擊', label: '連續攻擊 (武器組 I，攻擊傷害+25%)', zhStats: ['武器組 I（弓）專用點數', '增加 15% 暈眩累積', '增加 25% 攻擊傷害'], stage: 3, act: 6, ws: 1, nodes: [38676, 27910, 53938, 36931] },
       { nodeId: '52257', name: 'Conductive Embrace', zhName: '擁抱導電', label: '擁抱導電 (閃電抗性+10%)', zhStats: ['+10% 閃電抗性', '若你插槽中有至少 5 顆綠色輔助寶石，+2% 最大閃電抗性'], stage: 3, act: 6, nodes: [20649, 65290, 57069, 52257] },
       { nodeId: '6230', name: '[Jewel] Socket', zhName: '珠寶插槽 ④', label: '珠寶插槽 ④ (傷害綠寶石)', zhStats: ['插傷害綠寶石：攻擊速度、投射物傷害、弓傷害、攻擊傷害'], stage: 3, act: 6, nodes: [6230] },
       { nodeId: '2745', name: 'The Noble Wolf', zhName: '高貴之狼', label: '高貴之狼 (對印記異常+25%)', zhStats: ['增加 25% 你對帶有印記敵人施加的異常狀態的幅度', '技能增加 5% 精魂保留效用', '+10 敏捷'], stage: 3, act: 6, nodes: [2745] },
-      { nodeId: '62984', name: 'Mindful Awareness', zhName: '正念覺察', label: '正念覺察 (閃避+24%)', zhStats: ['增加 24% 閃避值', '增加 24% 最大能量護盾'], stage: 3, act: 6, nodes: [21336, 62984] },
-      { nodeId: '28441', name: 'Frantic Swings', zhName: '狂亂揮擊', label: '狂亂揮擊 (致盲效果+20%)', zhStats: ['增加 20% 致盲效果', '被你致盲的敵人減少 30% 暴擊率'], stage: 3, act: 6, nodes: [10011, 28441] },
       { nodeId: '30695', name: 'Vile Wounds', zhName: '惡性創傷', label: '惡性創傷 (對異常+33%傷)', zhStats: ['對受異常狀態影響的敵人增加 33% 擊中傷害'], stage: 3, act: 6, nodes: [60505, 19808, 30695] },
     ],
   },
