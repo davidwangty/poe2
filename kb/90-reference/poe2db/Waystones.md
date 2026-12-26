@@ -1,6 +1,6 @@
 # 換界石 / Waystone
 
-> 來源 https://poe2db.tw/tw/Waystones · 擷取 2026-12-24T04:09:19.020Z
+> 來源 https://poe2db.tw/tw/Waystones · 擷取 2026-12-26T17:22:33.334Z
 
 **說明:** 換界石是可以用來前往輿圖上的地圖的物品。
 

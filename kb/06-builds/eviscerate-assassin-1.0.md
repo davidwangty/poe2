@@ -31,9 +31,9 @@
 
 全部放進倉庫，東西齊了才去退點。
 
-- [ ] **兩把 仁 (Benevolence)** <!--p:仁*2-->3.3 神聖<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Benevolence%22%2C%22type%22%3A%22Commander%20Sword%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。暴擊率選高的。12-26 即時最低約 33–38 混沌石一把，七天跌了 58%。只有一把，傷害少 67%。
+- [ ] **兩把 仁 (Benevolence)** <!--p:仁*2-->3.04 神聖<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Benevolence%22%2C%22type%22%3A%22Commander%20Sword%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。暴擊率選高的。12-26 即時最低約 33–38 混沌石一把，七天跌了 58%。只有一把，傷害少 67%。
 - [ ] **不敗亡者 (Morior Invictus)**，每孔全元素抗性 8% 以上、每孔全能力值 5 以上，約 4 神聖。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2593651571%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3474271079%22%2C%22value%22%3A%7B%22min%22%3A5%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22name%22%3A%22Morior%20Invictus%22%2C%22type%22%3A%22Grand%20Regalia%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。四個孔都要插東西才有效，插高階鍛鐵符文 (Greater Iron Rune)就好。
-- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->29 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Coward's%20Legacy%22%2C%22type%22%3A%22Mail%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。讓你一直算貧血。沒有它，傷害少 44%。
+- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->14 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Coward's%20Legacy%22%2C%22type%22%3A%22Mail%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。讓你一直算貧血。沒有它，傷害少 44%。
 - [ ] **日耀項鍊 (Solar Amulet)，精魂合計 50 以上**，再挑生命、力量、冰冷抗性。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A36%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Solar%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。價格 ⚠️待遊戲內驗證。少了它，精魂技能開不滿，見 [精魂](#精魂剛好用完)。
 - [ ] **頭盔、手套、鞋子、兩枚戒指：** 便宜的稀有裝。加起來要把火焰和冰冷抗性補到 75%，生命每件 60 以上。
 - [ ] **兩把 綠獠牙 (Greentusk)：** 你已經有了，留著放武器組 II。
@@ -62,7 +62,7 @@
 | --- | --- | --- | --- |
 | **0.** 剛換完（Lv 82） | 約 8 神聖 | 165 萬 | 32,700 |
 | **1.** 兩枚普洛斯彼羅之幣（Lv 85） | 打傳奇頭目掉 | 200 萬（+22%） | 32,900 |
-| **2.** 項鍊塗油 反抗 (Defiance)（Lv 85） | <!--p:液態忌妒+稀釋的液態罪惡+稀釋的液態憤怒-->9.3 崇高<!--/p--> | 不變 | 38,700（+17%） |
+| **2.** 項鍊塗油 反抗 (Defiance)（Lv 85） | <!--p:液態忌妒+稀釋的液態罪惡+稀釋的液態憤怒-->7.9 崇高<!--/p--> | 不變 | 38,700（+17%） |
 | **3.** 第三個珠寶插槽，三色珠寶（Lv 87） | 約 69 崇高 | 212 萬（+6%） | 49,300（+27%） |
 | **4.** 剔骨 19 級（Lv 91） | 寶石 | 254 萬（+20%） | 49,900 |
 | **5.** 剔骨 20 級，天賦點完（Lv 96） | 寶石 | 295 萬（+16%） | 52,600 |
@@ -115,7 +115,7 @@
 <!-- wide -->
 | 技能 | 武器組 | 輔助 | 說明 |
 | --- | --- | --- | --- |
-| **剔骨 (Eviscerate)** 18 級 | I | 盛怒鍛造 II (Rageforged II)、處刑 III (Execute III)、混沌同調 (Chaos Attunement)、近身戰 II (Close Combat II)、能量球增強 (Heightened Charges) | 少了它們，傷害依序少 26%、23%、15%、11%、12%。盛怒鍛造 II 每次使用消耗 10 層盛怒。處刑 III 在自己貧血時有效，懦夫的遺產讓你一直貧血。近身戰 II 在 1 公尺內才有全部加成，剔骨會傳到旁邊，所以吃得到。第 5 孔要完美工匠石 <!--p:完美工匠石-->135 崇高<!--/p-->，可以晚點開 |
+| **剔骨 (Eviscerate)** 18 級 | I | 盛怒鍛造 II (Rageforged II)、處刑 III (Execute III)、混沌同調 (Chaos Attunement)、近身戰 II (Close Combat II)、能量球增強 (Heightened Charges) | 少了它們，傷害依序少 26%、23%、15%、11%、12%。盛怒鍛造 II 每次使用消耗 10 層盛怒。處刑 III 在自己貧血時有效，懦夫的遺產讓你一直貧血。近身戰 II 在 1 公尺內才有全部加成，剔骨會傳到旁邊，所以吃得到。第 5 孔要完美工匠石 <!--p:完美工匠石-->150 崇高<!--/p-->，可以晚點開 |
 | **無畏突刺 (Engage)** 6 級以上 | II | 充能滿盈 II (Charge Profusion II)、疾速攻擊 II (Rapid Attacks II)、盛怒 III (Rage III)、先祖優勢 (Ancestral Advantage)、增幅光環 II (Magnified Area II) | 只負責拿球、盛怒和受招架。只有 4 孔就不插增幅光環 II |
 | **詛亡低語 (Whispers of the Damned)** 18 級 | 都勾 | 延長持續時間 II (Prolonged Duration II)、增幅光環 II (Magnified Area II)、憤怒戰吼 (Raging Cry) | 冷卻 6 秒。等級越高，給的混沌傷害越多 |
 | **戰爭之旗 (War Banner)** 18 級 | 精魂 | 延長持續時間 II (Prolonged Duration II)、增幅光環 II (Magnified Area II)、榮耀屠戮 (Glorious Carnage)、極惡打擊 I (Direstrike I) | 極惡打擊看貧血，懦夫的遺產讓你一直符合 |
