@@ -16,6 +16,7 @@
 | 流派 | 框的顏色 | 劇情 | 輿圖初期 | 輿圖後期 |
 | --- | --- | --- | --- | --- |
 | **滅世螺旋弓 潛伏者** | 冰藍 | — | [13 下載](13-Infiltrator-Doomfletch-EarlyMaps.filter) | [14 下載](14-Infiltrator-Doomfletch-Endgame.filter) |
+| **毒螺旋弓 刺客** | 冰藍 | — | [13 下載](13-Infiltrator-Doomfletch-EarlyMaps.filter) | [14 下載](14-Infiltrator-Doomfletch-Endgame.filter) |
 | **燃油點燃 古靈軍團** | 金黃 | — | [20 下載](20-Gemling-OilIgnite-EarlyMaps.filter) | [21 下載](21-Gemling-OilIgnite-Endgame.filter) |
 | **剔骨 刺客** | 紫色 | — | [22 下載](22-Assassin-Eviscerate-EarlyMaps.filter) | [23 下載](23-Assassin-Eviscerate-Endgame.filter) |
 | **剔骨 夏烏拉侍僧** | 紫色 | — | [22 下載](22-Assassin-Eviscerate-EarlyMaps.filter) | [23 下載](23-Assassin-Eviscerate-Endgame.filter) |

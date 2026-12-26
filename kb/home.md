@@ -28,6 +28,7 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 <!-- cards -->
 - **[燃油點燃 古靈軍團](06-builds/oil-grenade-ignite-gemling-1.0.md)** 先丟油，再一發點火。Lv 86 之後的九步升級，約 650 崇高，傷害 3.4 倍。
 - **[剔骨 刺客](06-builds/eviscerate-assassin-1.0.md)** 滅世螺旋弓的潛伏者怎麼換過去：天賦、技能、裝備的順序，約 8 神聖。
+- **[毒螺旋弓 刺客](06-builds/poison-spiral-assassin-1.0.md)** 從 1 級開始的弓刺客。傷害比剔骨刺客高約七成、站得遠，但有效生命略低。
 - **[剔骨 夏烏拉侍僧](06-builds/eviscerate-acolyte-1.0.md)** 從 1 級重練的武僧。和剔骨刺客共用裝備，傷害和生存都更高，但要撿火焰。
 - **[毒氣箭漩渦 潛伏者](06-builds/gas-arrow-vortex-infiltrator-1.0.md)** 清圖兩個鍵，兩件傳奇約 15 崇高就成形。最多人玩的潛伏者。
 - **[陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)** 丟陷阱存傷害，飛鏢自動抽出來。進輿圖先花約 20 崇高。

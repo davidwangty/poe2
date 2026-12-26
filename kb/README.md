@@ -35,6 +35,7 @@
 - [滅世螺旋弓 潛伏者（你的角色）](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)：已經有滅世和兩把綠獠牙、Lv 80 上下的潛伏者
 - [燃油點燃 古靈軍團](06-builds/oil-grenade-ignite-gemling-1.0.md)：用燃油擲彈加烈焰射擊、Lv 84 以上的古靈軍團
 - [剔骨 刺客](06-builds/eviscerate-assassin-1.0.md)：玩滅世螺旋弓、Lv 82 以上，想改玩剔骨的潛伏者
+- [毒螺旋弓 刺客](06-builds/poison-spiral-assassin-1.0.md)：想用弓、想要比剔骨刺客更高傷害的暗影刺客
 - [剔骨 夏烏拉侍僧](06-builds/eviscerate-acolyte-1.0.md)：想從 1 級重練，要比剔骨刺客更高傷害和生存的人
 - [毒氣箭漩渦 潛伏者](06-builds/gas-arrow-vortex-infiltrator-1.0.md)：想用兩個鍵清圖的暗影刺客，或手上有希望之火的人
 - [陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)：想從 Lv 1 玩陷阱，或剛帶暗影刺客進輿圖的人
@@ -87,6 +88,7 @@
 - [研究紀錄：陷阱 潛伏者](06-builds/research/infiltrator-sources.md)
 - [研究紀錄：燃油點燃 古靈軍團](06-builds/research/oil-grenade-ignite-sources.md)
 - [研究紀錄：毒爆箭 追獵者](06-builds/research/pathfinder-sources.md)
+- [研究紀錄：毒螺旋弓 刺客](06-builds/research/poison-spiral-assassin-sources.md)
 - [研究紀錄：召喚軍團 狂徒薩滿](06-builds/research/shaman-sources.md)
 - [輿圖天賦研究紀錄](05-endgame/research/atlas-1.0-sources.md)：想查證輿圖頁內容、或下次改版要重做的人
 

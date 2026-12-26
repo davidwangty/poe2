@@ -14,7 +14,7 @@ export const GUIDES = {
   Pathfinder: [['poisonburst-arrow-pathfinder-1.0.md', '毒爆箭'], ['acidic-concoction-pathfinder-1.0.md', '飛刃風暴']],
   Infernalist: [['infernalist-minion-army-1.0.md', '召喚軍團']], Shaman: [['shaman-spirit-minion-army-1.0.md', '召喚軍團']],
   'Gemling Legionnaire': [['oil-grenade-ignite-gemling-1.0.md', '燃油點燃']],
-  Assassin: [['eviscerate-assassin-1.0.md', '剔骨']],
+  Assassin: [['eviscerate-assassin-1.0.md', '剔骨'], ['poison-spiral-assassin-1.0.md', '毒螺旋弓']],
   'Acolyte of Chayula': [['eviscerate-acolyte-1.0.md', '剔骨']],
 };
 const EXTRA = {

@@ -44,6 +44,7 @@ const BUILDS = [
   { slug: 'doomfletch-spiral-volley', html: 'kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html', treeVar: 'DOOMFLETCH_SV_TREE_DATA', compVar: 'COMPANION_DOOMFLETCH_SV', mustKeepInActs: [] },
   { slug: 'oil-grenade-ignite', html: 'kb/06-builds/oil-grenade-ignite-gemling-1.0.html', treeVar: 'OIL_GRENADE_TREE_DATA', compVar: 'COMPANION_OIL_GRENADE', mustKeepInActs: [] },
   { slug: 'eviscerate-assassin', html: 'kb/06-builds/eviscerate-assassin-1.0.html', treeVar: 'EVISCERATE_TREE_DATA', compVar: 'COMPANION_EVISCERATE', mustKeepInActs: [] },
+  { slug: 'poison-spiral-assassin', html: 'kb/06-builds/poison-spiral-assassin-1.0.html', treeVar: 'POISON_SPIRAL_ASSASSIN_TREE_DATA', compVar: 'COMPANION_POISON_SPIRAL_ASSASSIN', mustKeepInActs: [] },
   { slug: 'eviscerate-acolyte', html: 'kb/06-builds/eviscerate-acolyte-1.0.html', treeVar: 'EVISCERATE_ACOLYTE_TREE_DATA', compVar: 'COMPANION_EVISCERATE_ACOLYTE', mustKeepInActs: [] },
 ];
 

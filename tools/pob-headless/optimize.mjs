@@ -71,7 +71,8 @@ export async function optimizeTree(pob, o) {
   const removable = (s) => { const l = []; for (const v of s) { const d = m.dependents(s, v); if (d.some((x) => keep.has(x)) || d.length > (o.maxCut ?? 16)) continue; l.push({ v, d }); } return l; };
   const bonus = new Map();
   const kicks = o.kicks ?? 3; let kick = 0; const tabu = new Map();
-  for (let it = 0; it < (o.maxIter ?? 200); it++) {
+  const until = o.seconds ? Date.now() + o.seconds * 1000 : Infinity;
+  for (let it = 0; it < (o.maxIter ?? 200) && (Date.now() < until || !best.S); it++) { // seconds: stop early and return the best tree so far
     const rem = removable(S); const rv = await evalMany(rem.map((r) => minus(S, r.d)));
     rem.forEach((r, i) => { r.loss = cur.s - rv[i].s; });
     if (S.size > o.budget) { // over budget: drop the branch that costs least per point
