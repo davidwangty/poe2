@@ -39,6 +39,7 @@ export const NAV = [
     [B + 'README.md', '流派總覽'],
     [B + 'doomfletch-spiral-volley-infiltrator-1.0.md', '滅世螺旋弓 潛伏者（你的角色）'],
     [B + 'oil-grenade-ignite-gemling-1.0.md', '燃油點燃 古靈軍團'],
+    [B + 'eviscerate-assassin-1.0.md', '剔骨 刺客'],
     [B + 'gas-arrow-vortex-infiltrator-1.0.md', '毒氣箭漩渦 潛伏者'],
     [B + 'infiltrator-trap-1.0.md', '陷阱 潛伏者'],
     [B + 'poisonburst-arrow-pathfinder-1.0.md', '毒爆箭 追獵者'],

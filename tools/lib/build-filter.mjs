@@ -2201,6 +2201,126 @@ Show
 # ==============================================================================
 `,
   },
+  eviscerateEarly: {
+    match: /3-strict/i,
+    out: 'filters/22-Assassin-Eviscerate-EarlyMaps.filter',
+    stageTitle: '輿圖初期 T1–T10 (NeverSink 1.0 Strict + 剔骨刺客置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 剔骨刺客 (Eviscerate Assassin)
+# 紫框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [EA-1] 會用到的傳奇基底：仁（指揮官劍）、不敗亡者（宏偉華服）、懦夫的遺產（鎖甲腰帶）
+Show
+    Rarity Unique
+    BaseType "Commander Sword" "Grand Regalia" "Mail Belt"
+    SetFontSize 45
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 60 10 95 255
+    PlayAlertSound 6 300
+    PlayEffect Purple
+    MinimapIcon 0 Purple Star
+
+# [EA-2] 稀有項鍊：日耀項鍊看精魂，其他看近戰技能等級
+Show
+    Class == "Amulets"
+    Rarity Rare
+    ItemLevel >= 70
+    SetFontSize 42
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 48 8 76 240
+    MinimapIcon 1 Purple Circle
+
+# [EA-3] 稀有戒指：生命和抗性
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 70
+    SetFontSize 40
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 38 8 60 235
+    MinimapIcon 2 Purple Circle
+
+# [EA-4] 稀有頭盔、手套、鞋子：有能量護盾的，看生命和抗性；手套看近戰技能等級
+Show
+    Class == "Helmets" "Gloves" "Boots"
+    Rarity Rare
+    ItemLevel >= 70
+    BaseEnergyShield > 0
+    SetFontSize 39
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 30 8 48 230
+    MinimapIcon 2 Purple Hexagon
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
+  eviscerateEndgame: {
+    match: /4-very-strict/i,
+    out: 'filters/23-Assassin-Eviscerate-Endgame.filter',
+    stageTitle: '輿圖後期 T11 以上 (NeverSink 1.0 Very-Strict + 剔骨刺客置頂客製層)',
+    rules: `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 剔骨刺客 (Eviscerate Assassin)
+# 紫框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
+# ==============================================================================
+
+# [EA-1] 會用到的傳奇基底：仁（指揮官劍）、不敗亡者（宏偉華服）、懦夫的遺產（鎖甲腰帶）
+Show
+    Rarity Unique
+    BaseType "Commander Sword" "Grand Regalia" "Mail Belt"
+    SetFontSize 45
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 60 10 95 255
+    PlayAlertSound 6 300
+    PlayEffect Purple
+    MinimapIcon 0 Purple Star
+
+# [EA-2] 稀有項鍊：日耀項鍊看精魂，其他看近戰技能等級
+Show
+    Class == "Amulets"
+    Rarity Rare
+    ItemLevel >= 78
+    SetFontSize 42
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 48 8 76 240
+    MinimapIcon 1 Purple Circle
+
+# [EA-3] 稀有戒指：生命和抗性
+Show
+    Class == "Rings"
+    Rarity Rare
+    ItemLevel >= 78
+    SetFontSize 40
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 38 8 60 235
+    MinimapIcon 2 Purple Circle
+
+# [EA-4] 稀有頭盔、手套、鞋子：有能量護盾的，看生命和抗性；手套看近戰技能等級
+Show
+    Class == "Helmets" "Gloves" "Boots"
+    Rarity Rare
+    ItemLevel >= 78
+    BaseEnergyShield > 0
+    SetFontSize 39
+    SetTextColor 245 235 255 255
+    SetBorderColor 192 80 255 250
+    SetBackgroundColor 30 8 48 230
+    MinimapIcon 2 Purple Hexagon
+
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`,
+  },
 };
 
 export async function buildFilters() {
