@@ -18,6 +18,7 @@
 | **滅世螺旋弓 潛伏者** | 冰藍 | — | [13 下載](13-Infiltrator-Doomfletch-EarlyMaps.filter) | [14 下載](14-Infiltrator-Doomfletch-Endgame.filter) |
 | **燃油點燃 古靈軍團** | 金黃 | — | [20 下載](20-Gemling-OilIgnite-EarlyMaps.filter) | [21 下載](21-Gemling-OilIgnite-Endgame.filter) |
 | **剔骨 刺客** | 紫色 | — | [22 下載](22-Assassin-Eviscerate-EarlyMaps.filter) | [23 下載](23-Assassin-Eviscerate-Endgame.filter) |
+| **剔骨 夏烏拉侍僧** | 紫色 | — | [22 下載](22-Assassin-Eviscerate-EarlyMaps.filter) | [23 下載](23-Assassin-Eviscerate-Endgame.filter) |
 | **毒氣箭漩渦 潛伏者** | 紅 | [15 下載](15-Infiltrator-GasArrow-Campaign.filter) | [16 下載](16-Infiltrator-GasArrow-EarlyMaps.filter) | [17 下載](17-Infiltrator-GasArrow-Endgame.filter) |
 | **陷阱 潛伏者** | 紫 | [10 下載](10-Infiltrator-Trap-Campaign.filter) | [11 下載](11-Infiltrator-Trap-EarlyMaps.filter) | [12 下載](12-Infiltrator-Trap-Endgame.filter) |
 | **召喚軍團 薩滿** | 青綠 | [07 下載](07-Shaman-Minion-Campaign.filter) | [08 下載](08-Shaman-Minion-EarlyMaps.filter) | [09 下載](09-Shaman-Minion-Endgame.filter) |
