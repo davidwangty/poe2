@@ -1,5 +1,5 @@
 // Side panel data for the Doomfletch / Spiral Volley / Infiltrator guide, Lv 82 → 96, patch 1.0.1.
-// act 5 = Lv 82 (now, refund batches A and B), act 6 = Lv 81–96. Numbers: kb/06-builds/research/doomfletch-spiral-volley-sources.md
+// act 5 = Lv 82 (now, refund batches A and B), act 6 = Lv 81–100. Numbers: kb/06-builds/research/doomfletch-spiral-volley-sources.md
 window.COMPANION_DOOMFLETCH_SV = {
   buildId: 'doomfletch-spiral-volley',
   title: '速查',
@@ -7,7 +7,7 @@ window.COMPANION_DOOMFLETCH_SV = {
     { label: '現在（Lv 82）', short: '現在', act: 5, pts: 77 },
     { label: '洗點 A', short: '洗點 A', act: 5, pts: 93 },
     { label: '洗點 B', short: '洗點 B', act: 5, pts: 122 },
-    { label: 'Lv 81–96', short: 'Lv 81–96', act: 6, pts: 138 },
+    { label: 'Lv 81–100', short: 'Lv 81–100', act: 6, pts: 142 },
   ],
   actSkills: {
     5: {

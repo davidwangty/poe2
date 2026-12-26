@@ -102,6 +102,10 @@ window.initBuildCompanion = function initBuildCompanion(input) {
   const treeOnlyEls = drawer.querySelectorAll('.td-tree-only');
 
   const STAGE_COLORS = { 0: '#d4b679', 1: '#6fb7d6', 2: '#93cc7c', 3: '#e39a4c' };
+  // weapon-set passives in the build: colour by weapon set (main / I / II), the same as the picture in the guide
+  const WS_COLORS = { 0: STAGE_COLORS[1], 1: STAGE_COLORS[3], 2: STAGE_COLORS[2] };
+  const wsOf = new Map((TREE?.allocNodes || []).filter((n) => n.ws).map((n) => [n.id, n.ws]));
+  const nodeColor = (id, st) => (wsOf.size && st ? WS_COLORS[wsOf.get(id) || 0] || STAGE_COLORS[1] : STAGE_COLORS[st]);
   const CIRCLED = ['①', '②', '③', '④', '⑤', '⑥'];
   const MIN_SCALE = 0.035, MAX_SCALE = 0.85;
 
@@ -354,7 +358,7 @@ window.initBuildCompanion = function initBuildCompanion(input) {
       const n1 = nodeById.get(a), n2 = nodeById.get(b);
       if (!n1 || !n2) continue;
       const active = step <= curMaxStep;
-      const col = STAGE_COLORS[st] || accent;
+      const col = nodeColor(wsOf.has(b) ? b : a, st) || accent;
       ctx.save();
       if (active) {
         ctx.strokeStyle = col; ctx.globalAlpha = 0.22; ctx.lineWidth = Math.max(3.2, 36 * camScale);
@@ -372,7 +376,7 @@ window.initBuildCompanion = function initBuildCompanion(input) {
       const [sx, sy] = worldToScreen(n.x, n.y);
       if (sx < -40 || sx > w + 40 || sy < -40 || sy > h + 40) continue;
       const active = n.step <= curMaxStep;
-      const col = STAGE_COLORS[n.st] || '#d4b679';
+      const col = nodeColor(n.id, n.st) || '#d4b679';
       const isStart = n.k === 3, isNotable = n.ord > 0 || n.k === 1;
       const baseR = isStart ? 80 : isNotable ? 62 : 34;
       const rad = Math.max(isStart ? 9.5 : isNotable ? 7.5 : 3.2, baseR * camScale);
@@ -442,6 +446,7 @@ window.initBuildCompanion = function initBuildCompanion(input) {
       : isNotable
         ? (n.ord ? `第 ${n.ord} 個大點 · ${stageOfStep(n.step).short || stageOfStep(n.step).label}` : '這條路線不點的大點')
         : (isAlloc ? `路上的小點 · 第 ${n.step} 點` : '這條路線不點的小點');
+    if (isAlloc && wsOf.has(n.id)) document.getElementById('tt-sub').textContent += ` · 武器組 ${wsOf.get(n.id) === 2 ? 'II' : 'I'} 專用`;
     document.getElementById('tt-stats').innerHTML = (n.s && n.s.length)
       ? n.s.map(s => `<div>• ${s}</div>`).join('')
       : '<div>• 沒有中文敘述，請在遊戲內查看</div>';

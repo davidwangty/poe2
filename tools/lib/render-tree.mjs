@@ -20,6 +20,12 @@ const STAGE_STYLE = {
   2: { name: '階段 2：中期 Lv26–45', color: '#93cc7c', glow: 'rgba(147,204,124,0.24)', fill: '#1f2a1a' },
   3: { name: '階段 3：後期 Lv46–70+', color: '#e39a4c', glow: 'rgba(227,154,76,0.24)', fill: '#33230f' },
 };
+// builds with weapon-set passives are coloured by weapon set instead of by stage: 1 = main tree, 2 = set I, 3 = set II
+const WS_STYLE = {
+  1: { ...STAGE_STYLE[1], name: '主樹：兩組武器都有效' },
+  2: { ...STAGE_STYLE[3], name: '武器組 I 專用' },
+  3: { ...STAGE_STYLE[2], name: '武器組 II 專用' },
+};
 const CLASS_ZH = { shadow: '暗影刺客', witch: '女巫', ranger: '遊俠', druid: '德魯伊' };
 
 function findStartId(graph, className) {
@@ -96,17 +102,19 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   // Same shared router as the interactive tree data → SVG and interactive tree always match
   // (main tree + optional weapon-set targets via t.ws).
   const R = routeTargets(graph, startId, resolvedTargets, synergyRe, ovMap);
-  for (const { id, t } of R.order) { allocated.add(id); if (!nodeStage.has(id)) nodeStage.set(id, t.stage); }
+  const byWs = resolvedTargets.some((t) => t.ws), STYLE = byWs ? WS_STYLE : STAGE_STYLE;
+  const groupOf = (stage, ws) => (byWs ? (ws || 0) + 1 : stage);
+  for (const { id, t } of R.order) { allocated.add(id); if (!nodeStage.has(id)) nodeStage.set(id, groupOf(t.stage, R.scope.get(id))); }
   for (const e of R.edges) {
     const k = e.a < e.b ? `${e.a}|${e.b}` : `${e.b}|${e.a}`;
-    if (!allocEdges.has(k)) allocEdges.set(k, { a: e.a, b: e.b, stage: e.t.stage, ws: e.ws });
+    if (!allocEdges.has(k)) allocEdges.set(k, { a: e.a, b: e.b, stage: groupOf(e.t.stage, e.ws), ws: e.ws });
   }
 
   // Layout: left map canvas (unobstructed) + right side legend panel
   // more than 14 targets: two legend columns, and the picture grows until every entry fits
   const dense = resolvedTargets.length > 14, ROW = dense ? 37 : 43, COLS = dense ? 2 : 1;
   const W = 1360, HEADER = 74, PANEL_W = dense ? 500 : 360, COL_W = PANEL_W / COLS;
-  const groups = [1, 2, 3].filter((st) => resolvedTargets.some((t) => t.stage === st)).length;
+  const groups = [1, 2, 3].filter((st) => resolvedTargets.some((t) => groupOf(t.stage, t.ws) === st)).length;
   const H = Math.max(840, HEADER + 130 + Math.ceil((resolvedTargets.length * ROW + groups * 34) / COLS) + 60);
   const MAP_W = W - PANEL_W;
 
@@ -171,7 +179,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   const fgGlow = [];
   const fgCore = [];
   for (const { a, b, stage, ws } of allocEdges.values()) {
-    const st = STAGE_STYLE[stage] || STAGE_STYLE[2];
+    const st = STYLE[stage] || STYLE[2];
     fgGlow.push(edgeSvg(a, b, ` stroke="${st.glow}" stroke-width="6.5" stroke-linecap="round"`));
     fgCore.push(edgeSvg(a, b, ` stroke="${st.color}" stroke-width="2.6" stroke-linecap="round"${ws === 2 ? ' stroke-dasharray="2 6"' : ws === 1 ? ' stroke-dasharray="9 5"' : ''}`));
   }
@@ -198,7 +206,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
       );
     } else if (targetMap.has(id)) {
       const t = targetMap.get(id);
-      const st = STAGE_STYLE[t.stage] || STAGE_STYLE[2];
+      const st = STYLE[groupOf(t.stage, t.ws)] || STYLE[2];
       // Compact numbered dot right on the notable (r=7.2) — never hides neighboring cluster dots!
       targetNodesSvg.push(
         `<circle cx="${cx}" cy="${cy}" r="9.5" fill="${st.glow}" />` +
@@ -206,7 +214,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
         `<text x="${cx}" y="${cy + 3.5}" text-anchor="middle" fill="#161412" font-size="10" font-weight="900">${t.order}</text>`
       );
     } else {
-      const st = STAGE_STYLE[nodeStage.get(id)] || STAGE_STYLE[2];
+      const st = STYLE[nodeStage.get(id)] || STYLE[2];
       const r = n.k === 1 ? 4.8 : 3.2;
       allocSmallNodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${st.color}" stroke="#161412" stroke-width="1.1" />`);
     }
@@ -228,13 +236,13 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   );
 
   for (const stNum of [1, 2, 3]) {
-    const group = resolvedTargets.filter((t) => t.stage === stNum);
+    const group = resolvedTargets.filter((t) => groupOf(t.stage, t.ws) === stNum);
     if (!group.length) continue;
-    const st = STAGE_STYLE[stNum];
+    const st = STYLE[stNum];
     room(34 + ROW);
     panelItems.push(
       `<rect x="${colX() + 12}" y="${py - 14}" width="${COL_W - 24}" height="24" fill="${st.fill}" stroke="${st.color}" stroke-width="1" />` +
-      `<text x="${colX() + 22}" y="${py + 3}" fill="${st.color}" font-size="12.5" font-weight="700">${esc(stageNames?.[stNum] || st.name)}</text>`
+      `<text x="${colX() + 22}" y="${py + 3}" fill="${st.color}" font-size="12.5" font-weight="700">${esc((!byWs && stageNames?.[stNum]) || st.name)}</text>`
     );
     py += 32;
     for (const t of group) {
@@ -254,7 +262,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
   }
 
   // Footnote inside panel
-  const wsNote = resolvedTargets.some((t) => t.ws) ? '長虛線＝武器組 I 的點，短虛線＝武器組 II 的點' : '小圓點＝路過必點的小點（依階段分色）';
+  const wsNote = byWs ? '顏色＝武器組。長虛線＝武器組 I 的點，短虛線＝武器組 II 的點' : '小圓點＝路過必點的小點（依階段分色）';
   panelItems.push(
     `<line x1="${panelX + 16}" y1="${H - 56}" x2="${W - 16}" y2="${H - 56}" stroke="#3d342b" stroke-width="1" />` +
     `<text x="${panelX + 18}" y="${H - 35}" fill="#9a9082" font-size="11.5">${wsNote}</text>` +
