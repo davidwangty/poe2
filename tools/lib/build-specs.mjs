@@ -420,7 +420,7 @@ export const BUILDS = [
         'Body Armour': { text: '其中一顆高階鍛鐵符文換成高階暴風符文' }, 'Flask 1': { unique: 'Opportunity', text: '不會手動喝，是致命抽取的彈藥' },
       },
     },
-    svg: { out: 'kb/06-builds/assets/doomfletch-spiral-volley-infiltrator-1.0-tree.svg', title: 'PoE2 1.0 滅世螺旋弓潛伏者 (Doomfletch Spiral Volley Infiltrator) — Lv 80 → 96 路線', stageNames: { 1: '保留：你已經有的點', 2: '洗點後新增：Lv 80 完成', 3: 'Lv 81 → 96 再加' } },
+    svg: { out: 'kb/06-builds/assets/doomfletch-spiral-volley-infiltrator-1.0-tree.svg', title: 'PoE2 1.0 滅世螺旋弓潛伏者 (Doomfletch Spiral Volley Infiltrator) — Lv 80 → 100 路線', stageNames: { 1: '保留：你已經有的點', 2: '洗點後新增：Lv 80 完成', 3: 'Lv 81 → 100 再加' } },
     targets: [
       { nodeId: '49220', name: 'Flow Like Water', zhName: '靈巧雙手', label: '靈巧雙手 (技能速度+8%)', zhStats: ['增加 8% 技能速度', '+5 敏捷與智慧'], stage: 1, act: 5, nodes: [10364, 42857, 7576, 33866, 49220] },
       { nodeId: '34233', name: 'Flow State', zhName: '審慎計畫', label: '審慎計畫 (冷卻恢復+15%)', zhStats: ['增加 5% 技能速度', '增加 15% 冷卻時間恢復率'], stage: 1, act: 5, nodes: [14725, 34233] },
