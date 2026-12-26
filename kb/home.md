@@ -40,7 +40,7 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 <!-- cards -->
 - **[這個部位該插什麼](04-mechanics/runes-and-soul-cores-1.0.md)** 318 種符文與靈魂核心的效果與價格。
 - **[指定一條詞綴](04-mechanics/emotions-and-essences-1.0.md)** 合金、液態情感、精髓能加什麼。
-- **[通貨價格](07-economy/prices-conquerors-of-wraeclast.md)** 1 神聖 = <!--p:@div-->304<!--/p--> 崇高（<!--p:@date-->2026-12-24<!--/p-->）。
+- **[通貨價格](07-economy/prices-conquerors-of-wraeclast.md)** 1 神聖 = <!--p:@div-->351<!--/p--> 崇高（<!--p:@date-->2026-12-26<!--/p-->）。
 - **[物品過濾器](../filters/README.md)** 每個流派三個階段，下載就能用。
 - **[回血和回魔](04-mechanics/recovery-1.0.md)** 血補不回來、藥劑空了怎麼辦。
 - **[輔助寶石的隱藏條件](04-mechanics/support-constraints-1.0.md)** 為什麼這顆輔助沒有效果。

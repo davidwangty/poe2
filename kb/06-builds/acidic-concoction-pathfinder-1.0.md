@@ -200,7 +200,7 @@
 - **光滑外衣要 Lv 65。** Lv 61–64 先穿原本的胸甲。
 - **「符鍛」的防具有符文保護 (Runic Ward)。** 生命歸零的那一下，由它替你承受，每秒回 5%。市集上直接找名字有「符鍛」的。看[符文保護怎麼運作](../04-mechanics/how-builds-work-1.0.md#符文保護)。
 - **寶石：** 毒蛇噬咬和飛刃風暴切 14 級以上，貪婪蟲群切 10 級以上（65 智慧）。9 級以上的蟲群有 4 群。
-- **輔助：** 穿刺 ×2、疾速攻擊 II ×2、致命毒藥 II、割除 (Excision)、野性殘暴 II (Brutality II)、盛怒 III (Rage III)。練等撿到的多半夠用，全部用買的 <!--p:未切割的輔助寶石（等級 4）*5+未切割的輔助寶石（等級 3）+未切割的輔助寶石（等級 2）+未切割的輔助寶石（等級 5）-->40 崇高<!--/p-->。
+- **輔助：** 穿刺 ×2、疾速攻擊 II ×2、致命毒藥 II、割除 (Excision)、野性殘暴 II (Brutality II)、盛怒 III (Rage III)。練等撿到的多半夠用，全部用買的 <!--p:未切割的輔助寶石（等級 4）*5+未切割的輔助寶石（等級 3）+未切割的輔助寶石（等級 2）+未切割的輔助寶石（等級 5）-->36 崇高<!--/p-->。
 - **想更早換：** Lv 46 就行得通，單體約是弓的 2–3 倍。但是有效生命只有 1,100–1,400，而且要站在怪旁邊。不建議。
 
 ## 進輿圖後的升級順序
@@ -212,16 +212,16 @@
 | 步驟 | 價格 | Lv 66 | Lv 80 | 有效生命 |
 | --- | --- | --- | --- | --- |
 | 剛換雙匕首：上面那一套 | 55–85 崇高 | 16.7–42.9 秒 | 13.4–29.5 秒 | 5,885 |
-| **1.** 飛刃風暴開第 4 孔，插極速苦痛 II (Swift Affliction II) | <!--p:高階工匠石+未切割的輔助寶石（等級 3）-->6.6 崇高<!--/p--> | 15.3–37.0 秒 | 12.2–25.8 秒 | 不變 |
-| **2.** 項鍊塗油流沙 (Quick Sand) | <!--p:稀釋的液態憤怒*2+稀釋的液態罪惡-->2 崇高<!--/p--> | 14.9–35.6 秒 | 12.0–24.9 秒 | 不變 |
-| **3.** 兩把匕首都插高階鍛鐵符文 (Greater Iron Rune) | <!--p:高階鍛鐵符文*2-->7.5 崇高<!--/p--> | 14.1–32.5 秒 | 11.6–22.8 秒 | 不變 |
+| **1.** 飛刃風暴開第 4 孔，插極速苦痛 II (Swift Affliction II) | <!--p:高階工匠石+未切割的輔助寶石（等級 3）-->5.8 崇高<!--/p--> | 15.3–37.0 秒 | 12.2–25.8 秒 | 不變 |
+| **2.** 項鍊塗油流沙 (Quick Sand) | <!--p:稀釋的液態憤怒*2+稀釋的液態罪惡-->2.6 崇高<!--/p--> | 14.9–35.6 秒 | 12.0–24.9 秒 | 不變 |
+| **3.** 兩把匕首都插高階鍛鐵符文 (Greater Iron Rune) | <!--p:高階鍛鐵符文*2-->5.9 崇高<!--/p--> | 14.1–32.5 秒 | 11.6–22.8 秒 | 不變 |
 | **4.** 兩枚[戒指](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A11%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A50%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A50%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A66%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：攻擊附加物理傷害平均 11、生命 50、三抗合計 50 | 各 7–12 崇高 | 12.8–27.9 秒 | 11.0–19.6 秒 | 不變 |
-| **5.** 胸甲插兩顆增援保護符文 (Warding Rune of Reinforcement) | <!--p:增援保護符文*2-->15 崇高<!--/p--> | 12.8–27.9 秒 | 11.0–19.6 秒 | 6,953 |
+| **5.** 胸甲插兩顆增援保護符文 (Warding Rune of Reinforcement) | <!--p:增援保護符文*2-->8.9 崇高<!--/p--> | 12.8–27.9 秒 | 11.0–19.6 秒 | 6,953 |
 | **6.** [符鍛死亡之面 (Runeforged Death Mask)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Runeforged%20Death%20Mask%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A140%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A55%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：生命 140、三抗 55。[符鍛片狀輕鞋 (Runeforged Bladed Shoes)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Runeforged%20Bladed%20Shoes%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2250533757%22%2C%22value%22%3A%7B%22min%22%3A20%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A110%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A55%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：移速 20%、生命 110、三抗 55 | 12–24＋24–37 崇高 | 12.8–27.9 秒 | 11.0–19.6 秒 | 8,221 |
 | **7.** 兩把[五指短劍](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Cinquedea%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22pdps%22%3A%7B%22min%22%3A230%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A80%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：物理每秒傷害 230 | 每把 24–37 崇高 | 11.8–23.0 秒 | 9.9–16.3 秒 | 不變 |
 | **8.** 三顆[綠寶石](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2487305362%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2843214518%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22jewel%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：中毒幅度 8、攻擊傷害 8 | 每顆 5–12 崇高 | 11.5–21.7 秒 | 9.7–15.8 秒 | 不變 |
 | **9.** [拒絕命運 (Defiance of Destiny)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Defiance%20of%20Destiny%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)，再塗一次流沙 | 49–61 崇高 | 11.5–21.7 秒 | 9.9–15.6 秒 | 8,413 |
-| **10.** 飛刃風暴開第 5 孔，插分量 (Heft) | <!--p:完美工匠石+未切割的輔助寶石（等級 5）-->148 崇高<!--/p--> | 10.7–19.2 秒 | 9.2–14.0 秒 | 不變 |
+| **10.** 飛刃風暴開第 5 孔，插分量 (Heft) | <!--p:完美工匠石+未切割的輔助寶石（等級 5）-->141 崇高<!--/p--> | 10.7–19.2 秒 | 9.2–14.0 秒 | 不變 |
 | **11.** Lv 80：[符鍛獰笑之面 (Runeforged Grinning Mask)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Runeforged%20Grinning%20Mask%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A70%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A55%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)、[符鍛捷足輕鞋 (Runeforged Daggerfoot Shoes)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Runeforged%20Daggerfoot%20Shoes%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2250533757%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A55%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 各 122–183 崇高 | — | 9.2–14.0 秒 | 10,394 |
 | **12.** 兩把[五指短劍](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Cinquedea%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22pdps%22%3A%7B%22min%22%3A280%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：物理每秒傷害 280 | 每把 122–183 崇高 | — | 8.8–12.5 秒 | 不變 |
 
@@ -231,8 +231,8 @@
 - **第 9 步的好處，表上看不出來。** 拒絕命運在你被打之前，先補回 20–30% 失去的生命。一直被小傷害打的時候，能多撐一倍以上的次數。前 12 名每個人都戴。
 - **拒絕命運沒有精魂。** 換上以後精魂只剩 100，要關掉一個 30 精魂的技能。打王關維里西姆顯化，清圖關凋零光環。
 - **維里西姆顯化 (Verisium Manifestations)：Lv 66 買一顆，[2 崇高](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Verisium%20Manifestations%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A16%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。** 打王幾乎不加傷害，清圖很有用。看[清地圖](#清地圖)。
-- **飛刃風暴的品質不急。** 表上算 20%：每把飛刃多打 2 下，約 4 個寶石匠的稜鏡 (Gemcutter's Prism)，<!--p:寶石匠的稜鏡*4-->15 崇高<!--/p-->。品質 0% 時，打王只慢 0–5%。
-- 沒有符文孔，就用巧匠石 (Artificer's Orb) <!--p:巧匠石-->0.91 崇高<!--/p--> 打孔。匕首平常只有 1 孔。
+- **飛刃風暴的品質不急。** 表上算 20%：每把飛刃多打 2 下，約 4 個寶石匠的稜鏡 (Gemcutter's Prism)，<!--p:寶石匠的稜鏡*4-->13 崇高<!--/p-->。品質 0% 時，打王只慢 0–5%。
+- 沒有符文孔，就用巧匠石 (Artificer's Orb) <!--p:巧匠石-->1.1 崇高<!--/p--> 打孔。匕首平常只有 1 孔。
 
 > [!NOTE] 為什麼時間寫成一個範圍
 > 官方說毒蛇噬咬會把「該目標身上所有的普通中毒」都變成壞死劇毒。但是普通中毒有層數上限，超過上限的那些算不算「身上的」，沒有人寫清楚。
@@ -314,7 +314,7 @@ Lv 66、做完第 9 步，拿掉其中一樣，打王會慢多少：
 
 ## 技能與輔助
 
-輔助照順序插。第 3 孔用低階工匠石 <!--p:低階工匠石-->0.07 崇高<!--/p-->，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.7 崇高<!--/p-->。
+輔助照順序插。第 3 孔用低階工匠石 <!--p:低階工匠石-->0.07 崇高<!--/p-->，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.8 崇高<!--/p-->。
 
 | 技能 | 精魂 | 輔助 | 說明 |
 | --- | --- | --- | --- |
@@ -364,7 +364,7 @@ Lv 66、做完第 9 步，拿掉其中一樣，打王會慢多少：
 | 選項 | 結果 | 為什麼不用 |
 | --- | --- | --- |
 | 飛刃風暴插耐久 II (Durability II) | 打王慢 10% | 前 12 名都插它。飛刃多打 3 下，打 30 秒以上的長仗才划算 |
-| 飛刃風暴插特卡蒂的憤怒 (Tacati's Ire) | 和分量一樣快 | 前 12 名有 9 人用，<!--p:特卡蒂的憤怒-->3.1 崇高<!--/p-->，要 Lv 65。每 1 盛怒讓毒跳快 2%，但是毒的時間也變短，只剩約 3 秒。停手躲招時更容易斷 |
+| 飛刃風暴插特卡蒂的憤怒 (Tacati's Ire) | 和分量一樣快 | 前 12 名有 9 人用，<!--p:特卡蒂的憤怒-->3.2 崇高<!--/p-->，要 Lv 65。每 1 盛怒讓毒跳快 2%，但是毒的時間也變短，只剩約 3 秒。停手躲招時更容易斷 |
 | 飛刃風暴插集中範圍 (Concentrated Area) | 快 3–5% | 範圍少一半，清圖和躲招都變難 |
 | 排斥 (Repulsion)＋瀆神 (Blasphemy) | 打王 0% | 要 60 精魂，還要 12 崇高。有蟲群以後，穿刺已經夠多 |
 | 更高級的維里西姆顯化 | 0% | 等級只改變符文保護的消耗 |
@@ -474,13 +474,13 @@ Lv 66、做完第 9 步，拿掉其中一樣，打王會慢多少：
 <!-- compact -->
 | 部位 | 符文 | 價格 |
 | --- | --- | --- |
-| 兩把匕首 | 高階鍛鐵符文 (Greater Iron Rune)：物理傷害 +18% | 各 <!--p:高階鍛鐵符文-->3.8 崇高<!--/p--> |
-| 胸甲 | 增援保護符文 (Warding Rune of Reinforcement) ×2：符文保護 +20% | 各 <!--p:增援保護符文-->7.3 崇高<!--/p--> |
-| 頭盔 | 高階沙漠符文 (Greater Desert Rune)：火焰抗性 +18% | <!--p:高階沙漠符文-->0.92 崇高<!--/p--> |
-| 鞋子 | 高階冰川符文 (Greater Glacial Rune)：冰冷抗性 +18% | <!--p:高階冰川符文-->0.85 崇高<!--/p--> |
+| 兩把匕首 | 高階鍛鐵符文 (Greater Iron Rune)：物理傷害 +18% | 各 <!--p:高階鍛鐵符文-->3 崇高<!--/p--> |
+| 胸甲 | 增援保護符文 (Warding Rune of Reinforcement) ×2：符文保護 +20% | 各 <!--p:增援保護符文-->4.5 崇高<!--/p--> |
+| 頭盔 | 高階沙漠符文 (Greater Desert Rune)：火焰抗性 +18% | <!--p:高階沙漠符文-->1.2 崇高<!--/p--> |
+| 鞋子 | 高階冰川符文 (Greater Glacial Rune)：冰冷抗性 +18% | <!--p:高階冰川符文-->1 崇高<!--/p--> |
 
 - 哪一種抗性不夠，就換成哪一種。閃電是高階暴風符文 (Greater Storm Rune)。
-- 頭盔或手套有第 2 孔時，插滋養保護符文 (Warding Rune of Nourishment)，<!--p:滋養保護符文-->2.6 崇高<!--/p-->：喝生命藥劑時，回復量的 15% 也會補符文保護。全身限 1 顆。
+- 頭盔或手套有第 2 孔時，插滋養保護符文 (Warding Rune of Nourishment)，<!--p:滋養保護符文-->2.5 崇高<!--/p-->：喝生命藥劑時，回復量的 15% 也會補符文保護。全身限 1 顆。
 
 ### 護符和藥劑
 
@@ -520,13 +520,13 @@ Lv 66、做完第 9 步，拿掉其中一樣，打王會慢多少：
 | 順序 | 買什麼 | 價格 | 效果 |
 | --- | --- | --- | --- |
 | 1 | [瑞斯拉薩之纏 (Ryslatha's Coil)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Ryslatha's%20Coil%22%2C%22type%22%3A%22Ornate%20Belt%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 24–49 崇高 | 打王快 10%。但是有效生命少 17%，還要從別的地方補回抗性 |
-| 2 | 絕望 (Despair) 18 級 | <!--p:未切割的技能寶石（等級 18）-->0.23 崇高<!--/p--> | 打王快 12%。要 137 智慧，得從裝備多補 50 |
-| 3 | 塗油改成灌注劇毒 (Instilled Venom) | <!--p:濃縮液態恐懼+液態絕望+濃縮液態苦難-->3.44 神聖<!--/p--> | 打王快 12%。前 12 名每個人都塗這個 |
+| 2 | 絕望 (Despair) 18 級 | <!--p:未切割的技能寶石（等級 18）-->0.16 崇高<!--/p--> | 打王快 12%。要 137 智慧，得從裝備多補 50 |
+| 3 | 塗油改成灌注劇毒 (Instilled Venom) | <!--p:濃縮液態恐懼+液態絕望+濃縮液態苦難-->2.74 神聖<!--/p--> | 打王快 12%。前 12 名每個人都塗這個 |
 | 4 | [精魂 45 的符鍛光滑外衣](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Runeforged%20Sleek%20Jacket%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A40%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 61–146 崇高 | 把維里西姆顯化開回來。打王 0%，清圖更順 |
 
 **先不要買：**
 
-- **特卡蒂靈魂核心 (Soul Core of Tacati) 兩顆：** <!--p:特卡蒂靈魂核心*2-->178 崇高<!--/p-->，只快 4%。
+- **特卡蒂靈魂核心 (Soul Core of Tacati) 兩顆：** <!--p:特卡蒂靈魂核心*2-->186 崇高<!--/p-->，只快 4%。
 - **排斥 (Repulsion)：** 12 崇高，打王 0%。
 - **特盧達納魔偶 (Idol of Thruldana)：** 先照上面的方法測層數。遠超過 60 層就不用買。
 
@@ -546,7 +546,7 @@ Lv 66、做完第 9 步，拿掉其中一樣，打王會慢多少：
 
 **他們多了什麼：**
 
-- **灌注劇毒的塗油**，12 人都有。約 <!--p:濃縮液態恐懼+液態絕望+濃縮液態苦難-->3.44 神聖<!--/p-->。
+- **灌注劇毒的塗油**，12 人都有。約 <!--p:濃縮液態恐懼+液態絕望+濃縮液態苦難-->2.74 神聖<!--/p-->。
 - **水井之心 (Heart of the Well)** 12 人，**蒼白君主的號令 (Pale Sovereign's Demand)** 11 人。
 - **140–167 點天賦**，我們是 114 點。
 - **絕望**，12 人都用。

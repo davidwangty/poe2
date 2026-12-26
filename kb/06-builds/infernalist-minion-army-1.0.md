@@ -54,7 +54,7 @@
 - **寶石升級，骷髏就變便宜。** 狙擊手 1 級要 90 精魂，7 級只要 35。
 
 > [!TIP] 身上有崇高石，照這個順序買
-> 1. **巨熊魔偶 (Bear Idol)** <!--p:巨熊魔偶-->6.2 崇高<!--/p-->，沒有等級需求。插進權杖的符文孔。Lv 12 傷害變 2.8 倍，Lv 20 是 2.1 倍，Lv 45 是 1.4 倍。權杖沒有孔，就先用一顆巧匠石 (Artificer's Orb) <!--p:巧匠石-->0.91 崇高<!--/p-->。
+> 1. **巨熊魔偶 (Bear Idol)** <!--p:巨熊魔偶-->6.2 崇高<!--/p-->，沒有等級需求。插進權杖的符文孔。Lv 12 傷害變 2.8 倍，Lv 20 是 2.1 倍，Lv 45 是 1.4 倍。權杖沒有孔，就先用一顆巧匠石 (Artificer's Orb) <!--p:巧匠石-->1.1 崇高<!--/p-->。
 > 2. **[晨曦之擁 (Enfolding Dawn)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Enfolding%20Dawn%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)**，1–2 崇高，Lv 1 就能穿。+100 精魂。Lv 12 傷害 +24%，Lv 45 是 +48%。
 > 3. **[烏勒爾之骨 (Bones of Ullr)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Bones%20of%20Ullr%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2308632835%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)**，4–12 崇高，Lv 16。買保留效用 25% 以上的。Lv 43 以前幾乎沒差，抓守衛時再買。
 >
@@ -132,7 +132,7 @@
 
 <!-- steps -->
 1. **豢養狂熱全部換成 II (Feeding Frenzy II)。** 召喚物傷害多 35%。
-2. **守衛加第 4 顆輔助火焰同調。** 用高階工匠石開孔 <!--p:高階工匠石-->1.7 崇高<!--/p-->。
+2. **守衛加第 4 顆輔助火焰同調。** 用高階工匠石開孔 <!--p:高階工匠石-->1.8 崇高<!--/p-->。
 3. **Lv 52 切骷髏牧師，1 隻。** 他補血，也會復活倒下的骷髏。要 92 智慧。他佔 21 精魂，放不下就先等凋落者的精魂。
 4. **裝備開始補力量。** 照下面插要 40 點，天賦只給到 27。戒指、腰帶或項鍊有力量就用。
 
@@ -203,12 +203,12 @@ Lv 90、這篇最後的裝備，把主力換成別的召喚物，精魂一樣放
 | **6.** 權杖插巨熊魔偶 | <!--p:巨熊魔偶-->6.2 崇高<!--/p--> | 38.4 萬 | +8% | 51.3 萬 | 6 | 不變 |
 | **7.** 兩顆[藍寶石](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Sapphire%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2482852589%22%2C%22value%22%3A%7B%22min%22%3A14%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：召喚物傷害 10、最大能量護盾 14 | 每顆 12 崇高 | 39.7 萬 | +3% | 53.0 萬 | 6 | +5% |
 | **8.** [元素的庇護 (Prism Guardian)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Prism%20Guardian%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 61–73 崇高 | 46.0 萬 | +16% | 62.1 萬 | 7＋1 | +1% |
-| **9.** 頭盔插埃格林魔偶 (Idol of Egrin) | <!--p:埃格林魔偶-->32 崇高<!--/p--> | 48.3 萬 | +5% | 65.2 萬 | 7＋1 | 不變 |
-| **10.** 項鍊塗油武裝力量 (Armed Force) | <!--p:液態忌妒+液態偏執+稀釋的液態罪惡-->17 崇高<!--/p--> | 49.4 萬 | +2% | 66.6 萬 | 7＋1 | 不變 |
+| **9.** 頭盔插埃格林魔偶 (Idol of Egrin) | <!--p:埃格林魔偶-->25 崇高<!--/p--> | 48.3 萬 | +5% | 65.2 萬 | 7＋1 | 不變 |
+| **10.** 項鍊塗油武裝力量 (Armed Force) | <!--p:液態忌妒+液態偏執+稀釋的液態罪惡-->16 崇高<!--/p--> | 49.4 萬 | +2% | 66.6 萬 | 7＋1 | 不變 |
 | **11.** [腰帶](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%2C%7B%22type%22%3A%22count%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22desecrated.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22crafted.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22fractured.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.belt%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：召喚物技能的保留效用 7% 以上、生命 60、三抗合計 30 | 50–61 崇高 | 52.4 萬 | +6% | 68.6 萬 | 8 | 不變 |
-| **12.** [胸甲](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A58%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22armour.chest%22%7D%2C%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22es%22%3A%7B%22min%22%3A250%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)換成精魂 58 以上，插 2 顆高階肉體符文 (Greater Body Rune) | 12–24 崇高＋<!--p:高階肉體符文*2-->7.2 崇高<!--/p--> | 54.1 萬 | +3% | 72.8 萬 | 8＋1 | +3% |
+| **12.** [胸甲](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A58%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22armour.chest%22%7D%2C%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22es%22%3A%7B%22min%22%3A250%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)換成精魂 58 以上，插 2 顆高階肉體符文 (Greater Body Rune) | 12–24 崇高＋<!--p:高階肉體符文*2-->6.5 崇高<!--/p--> | 54.1 萬 | +3% | 72.8 萬 | 8＋1 | +3% |
 | **13.** 兩枚[戒指](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A20%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：召喚物傷害 20、生命 60、三抗合計 30 | 每枚 38–60 崇高 | 57.5 萬 | +6% | 77.3 萬 | 8＋1 | 不變 |
-| **14.** 守衛開第 5 孔，插元素武裝 II | <!--p:完美工匠石+未切割的輔助寶石（等級 2）-->143 崇高<!--/p--> | 62.6 萬 | +9% | 83.8 萬 | 8＋1 | 14,709 |
+| **14.** 守衛開第 5 孔，插元素武裝 II | <!--p:完美工匠石+未切割的輔助寶石（等級 2）-->135 崇高<!--/p--> | 62.6 萬 | +9% | 83.8 萬 | 8＋1 | 14,709 |
 | Lv 90，寶石全部 20 級 | — | — | — | 105.2 萬 | 8＋1 | 22,791 |
 
 - **前 6 步合計約 70 崇高**，傷害從 9.6 萬變 38.4 萬。全部約 500 崇高。
@@ -216,7 +216,7 @@ Lv 90、這篇最後的裝備，把主力換成別的召喚物，精魂一樣放
 - **項鍊不要限定底材。** 只搜日耀項鍊，同樣的詞綴要 122 崇高以上。
 - **第 2 步有效生命會掉**，因為舊項鍊的混沌抗性沒了。[同時有混沌抗性 15% 以上的](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2923486259%22%2C%22value%22%3A%7B%22min%22%3A15%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.amulet%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)要 49 崇高起，可以補回來。
 - **腰帶可以先買便宜的。** [只有保留效用的](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%2C%7B%22type%22%3A%22count%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22desecrated.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22crafted.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22fractured.stat_1805633363%22%2C%22value%22%3A%7B%22min%22%3A7%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.belt%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)約 12 崇高，但沒有生命和抗性。生命少，貝達特之志給的精魂也會少一點。
-- **最便宜的傷害是升寶石。** 18 級的未切割技能寶石只要 <!--p:未切割的技能寶石（等級 18）-->0.23 崇高<!--/p-->，精魂寶石 <!--p:未切割的精魂寶石（等級 18）-->9.3 崇高<!--/p-->。等級到了就升，瓦爾守衛先升。
+- **最便宜的傷害是升寶石。** 18 級的未切割技能寶石只要 <!--p:未切割的技能寶石（等級 18）-->0.16 崇高<!--/p-->，精魂寶石 <!--p:未切割的精魂寶石（等級 18）-->7.1 崇高<!--/p-->。等級到了就升，瓦爾守衛先升。
 - **抗性用符文補。** 高階暴風符文 (Greater Storm Rune)、高階冰川符文 (Greater Glacial Rune)、高階沙漠符文 (Greater Desert Rune) 每顆 +18%，約 1 崇高。表裡已經把缺的抗性補滿，插在手套、鞋子和盾的空孔。
 
 > [!IMPORTANT] 這張表算「三顆擲彈中兩顆」
@@ -285,12 +285,12 @@ Lv 80、寶石 18 級，魔力約 656，每秒回復約 26：
 
 ## 技能與輔助
 
-9 個技能寶石欄位剛好用完。輔助照順序插，第 3 孔用低階工匠石 <!--p:低階工匠石-->0.07 崇高<!--/p-->，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.7 崇高<!--/p-->。
+9 個技能寶石欄位剛好用完。輔助照順序插，第 3 孔用低階工匠石 <!--p:低階工匠石-->0.07 崇高<!--/p-->，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.8 崇高<!--/p-->。
 
 | 技能 | 精魂 | 輔助 | 說明 |
 | --- | --- | --- | --- |
 | **瓦爾守衛 (Vaal Guard)** 5–8 隻 | 每隻 50，保留效用拉高後 34–36 | 召集 (Muster)、豢養狂熱 II (Feeding Frenzy II)、多重射擊 II (Multishot II)、火焰同調 (Fire Attunement)、元素武裝 II (Elemental Armament II) | 主要傷害。多重射擊 II 多丟 2 顆，每顆傷害少 25% |
-| **貪婪蟲群 (Ravenous Swarm)** | 30 | 厄羅克的鍛鍊 (Uruk's Smelting)、豢養狂熱 II、野性殘暴 II (Brutality II)、沉重揮擊 (Heavy Swing) | 厄羅克的鍛鍊 <!--p:厄羅克的鍛鍊-->13 崇高<!--/p-->：每次打光敵人的護甲，牠受到的物理傷害永久 +5%，最多 20% |
+| **貪婪蟲群 (Ravenous Swarm)** | 30 | 厄羅克的鍛鍊 (Uruk's Smelting)、豢養狂熱 II、野性殘暴 II (Brutality II)、沉重揮擊 (Heavy Swing) | 厄羅克的鍛鍊 <!--p:厄羅克的鍛鍊-->11 崇高<!--/p-->：每次打光敵人的護甲，牠受到的物理傷害永久 +5%，最多 20% |
 | **憤怒狂靈 (Raging Spirits)** | 30 | 豢養狂熱 II、召集、火焰同調、元素武裝 II | 你或惡魔瑪格思放火焰法術才會出現 |
 | **骷髏風暴法師 (Skeletal Storm Mage)** 1 隻 | 40 | 召集、感電 (Shock)、豢養狂熱 II、閃電同調 (Lightning Attunement) | 為了感電 |
 | **骷髏牧師 (Skeletal Cleric)** 1 隻 | 20 | 肉盾 II (Meat Shield II)、疾速施法 II (Rapid Casting II)、召喚物專精 (Minion Mastery) | 補血、復活骷髏 |
@@ -298,7 +298,7 @@ Lv 80、寶石 18 級，魔力約 656，每秒回復約 26：
 | **骷髏掠奪者 (Skeletal Reaver)** 1 隻 | 30 | 召集、豢養狂熱 II、野性殘暴 II、疾速攻擊 II (Rapid Attacks II) | 精魂有剩才放。疾速攻擊 II 要 20 敏捷，買到元素的庇護再插 |
 | **劇痛獻祭 (Pain Offering)** | — | 骷髏之舞 (Danse Macabre)、延長持續時間 II (Prolonged Duration II)、效率 II (Efficiency II)、增幅光環 II (Magnified Area II) | 骷髏之舞要旁邊有第二隻骷髏才有效 |
 | **元素要害 (Elemental Weakness)** | — | 效率 II、增強詛咒 (Heightened Curse) | 要 18 級。16 級只對 76 級以下的敵人有效，T15 的怪是 79 級。增強詛咒多 3% 傷害，魔力變 140%，有餘裕再插 |
-| **惡魔瑪格思 (Demon Magus)** | — | 裡面放烈焰之牆 (Flame Wall)、活體炸彈 (Living Bomb)、羅米拉的報復 (Romira's Requital)、屍體爆破 (Detonate Dead) | 昇華給的，不佔欄位。羅米拉的報復 <!--p:羅米拉的報復-->4.6 崇高<!--/p-->：你受到的擊中傷害有 10% 先由他扣 |
+| **惡魔瑪格思 (Demon Magus)** | — | 裡面放烈焰之牆 (Flame Wall)、活體炸彈 (Living Bomb)、羅米拉的報復 (Romira's Requital)、屍體爆破 (Detonate Dead) | 昇華給的，不佔欄位。羅米拉的報復 <!--p:羅米拉的報復-->4.9 崇高<!--/p-->：你受到的擊中傷害有 10% 先由他扣 |
 | **骷髏戰士 (Skeletal Warrior)** 2 隻 | — | 臨終恐息 (Last Gasp) | 權杖給的，不佔欄位。給劇痛獻祭當祭品 |
 
 - **常被打破護盾，就用恢復期 (Convalescence) 換掉掠奪者。** 30 精魂，按下去護盾馬上開始回，每 30 秒一次。傷害 −6%。
@@ -444,8 +444,8 @@ Lv 80、寶石 18 級，魔力約 656，每秒回復約 26：
 
 ### 護符和藥劑
 
-- **嗜血英雄 (Sanguis Heroum)** <!--p:嗜血英雄-->4 崇高<!--/p-->：流血時觸發。用守衛的 544 人裡 47% 有帶。
-- **萌芽希望 (Nascent Hope)** <!--p:萌芽希望-->36 崇高<!--/p-->：被冰凍時觸發，馬上開始回護盾。39% 有帶。
+- **嗜血英雄 (Sanguis Heroum)** <!--p:嗜血英雄-->4.3 崇高<!--/p-->：流血時觸發。用守衛的 544 人裡 47% 有帶。
+- **萌芽希望 (Nascent Hope)** <!--p:萌芽希望-->43 崇高<!--/p-->：被冰凍時觸發，馬上開始回護盾。39% 有帶。
 - 藥劑：一瓶生命、一瓶魔力。
 
 ### 商人和倉庫搜尋字
@@ -505,8 +505,8 @@ Lv 90、寶石 20 級的角色，再加一件：
 | 買什麼 | 價格 | 效果 |
 | --- | --- | --- |
 | [權杖](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Rattling%20Sceptre%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_849987426%22%2C%22value%22%3A%7B%22min%22%3A28%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2854751904%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：+3，火焰和閃電兩種額外攻擊傷害 | 122–183 崇高 | 傷害 +7% |
-| 西里的牽引 (Hyrri's Draw) 換掉多重射擊 II | <!--p:西里的牽引-->1.43 神聖<!--/p--> | 傷害 +24%。一樣多 2 顆，但不扣傷害。官方文字寫「弓攻擊技能」，不過用守衛的 544 人裡 15% 有插 |
-| 塗油換總督軍領袖 (Warlord Leader) | <!--p:濃縮液態恐懼*2+液態偏執-->1.66 神聖<!--/p--> | 傷害 +4%。18 名玩家裡 13 人塗這個 |
+| 西里的牽引 (Hyrri's Draw) 換掉多重射擊 II | <!--p:西里的牽引-->7.32 神聖<!--/p--> | 傷害 +24%。一樣多 2 顆，但不扣傷害。官方文字寫「弓攻擊技能」，不過用守衛的 544 人裡 15% 有插 |
+| 塗油換總督軍領袖 (Warlord Leader) | <!--p:濃縮液態恐懼*2+液態偏執-->1.31 神聖<!--/p--> | 傷害 +4%。18 名玩家裡 13 人塗這個 |
 | [權杖](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Rattling%20Sceptre%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A4%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_849987426%22%2C%22value%22%3A%7B%22min%22%3A28%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：+4，額外攻擊火焰傷害平均 28 | 555–615 崇高 | 傷害 +11% |
 | [項鍊](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%5D%7D%2C%7B%22type%22%3A%22count%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22desecrated.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22crafted.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22fractured.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.amulet%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：+3、召喚物的冷卻時間恢復率 12% 以上、生命 60 | 615 崇高起 | 傷害 +8% |
 | [戒指](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%2C%7B%22type%22%3A%22count%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22desecrated.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22crafted.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22fractured.stat_1691403182%22%2C%22value%22%3A%7B%22min%22%3A21%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：召喚物的冷卻時間恢復率 21% 以上、生命 60、三抗合計 30 | 922 崇高以上 | 傷害 +10% |
@@ -515,8 +515,8 @@ Lv 90、寶石 20 級的角色，再加一件：
 **先不要買：**
 
 - **永恆之握戒指 (Evergrasping Ring)**：1 崇高，但換掉一枚召喚傷害的戒指，傷害 −3%，有效生命 −18%。
-- **芮勒蓋許魔偶 (Idol of Ralakesh)** <!--p:芮勒蓋許魔偶-->183 崇高<!--/p-->：每隻守衛省 1 精魂，湊不到第 9 隻。比埃格林魔偶少 5% 傷害。
-- **達拉的渴望 (Dialla's Desire)** <!--p:達拉的渴望-->104 神聖<!--/p-->：插第 5 孔只多 2% 傷害，價錢差太多。
+- **芮勒蓋許魔偶 (Idol of Ralakesh)** <!--p:芮勒蓋許魔偶-->4.62 神聖<!--/p-->：每隻守衛省 1 精魂，湊不到第 9 隻。比埃格林魔偶少 5% 傷害。
+- **達拉的渴望 (Dialla's Desire)** <!--p:達拉的渴望-->103 神聖<!--/p-->：插第 5 孔只多 2% 傷害，價錢差太多。
 
 ## 和同流派的玩家比
 
@@ -535,7 +535,7 @@ Lv 90、寶石 20 級的角色，再加一件：
 | 憤怒狂靈 | 9 人 | 有 | 值 21% 傷害 |
 | 塗油總督軍領袖 | 13 人 | 先用武裝力量 | 便宜約 30 倍，傷害差 4% |
 | 頭盔插芮勒蓋許魔偶 | 16 人 | 埃格林魔偶 | 在這套裝備上湊不到多一隻守衛 |
-| 蒼白君主的號令 (Pale Sovereign's Demand) | 13 人 | 沒有 | <!--p:蒼白君主的號令-->24 神聖<!--/p-->，要配合其他裝備的詞綴 |
+| 蒼白君主的號令 (Pale Sovereign's Demand) | 13 人 | 沒有 | <!--p:蒼白君主的號令-->27 神聖<!--/p-->，要配合其他裝備的詞綴 |
 | 心靈昇華 (Mind Over Matter) | 8 人 | 沒有（路線外） | 有效生命 +13%，但魔力恢復減半，被打也會扣魔力。詛咒和獻祭會放不出來 |
 
 **天賦比較：** 把 34 名召喚獄火師的天賦樹，放到這篇的裝備上算。7 棵傷害比較高，多 0–9%，但有效生命都少 11–50%。沒有一棵兩項都贏，而且他們用了 116 點以上，我們是 114 點。

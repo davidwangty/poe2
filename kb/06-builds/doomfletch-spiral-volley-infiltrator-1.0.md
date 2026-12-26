@@ -16,22 +16,22 @@
 
 ## 今天先做：八個小改動
 
-合計約 <!--p:未切割的技能寶石（等級 6）+未切割的技能寶石（等級 9）+未切割的技能寶石（等級 18）+未切割的精魂寶石（等級 18）+低階工匠石+高階工匠石*2+未切割的輔助寶石（等級 5）*2+未切割的輔助寶石（等級 4）+未切割的輔助寶石（等級 3）*2+未切割的輔助寶石（等級 2）+未切割的輔助寶石（等級 1）*2-->44 崇高<!--/p-->，15 分鐘做完。前三個解決「血和藥劑補不回來」。
+合計約 <!--p:未切割的技能寶石（等級 6）+未切割的技能寶石（等級 9）+未切割的技能寶石（等級 18）+未切割的精魂寶石（等級 18）+低階工匠石+高階工匠石*2+未切割的輔助寶石（等級 5）*2+未切割的輔助寶石（等級 4）+未切割的輔助寶石（等級 3）*2+未切割的輔助寶石（等級 2）+未切割的輔助寶石（等級 1）*2-->39 崇高<!--/p-->，15 分鐘做完。前三個解決「血和藥劑補不回來」。
 
-- [ ] **重配精魂。** 關掉灰燼之捷 (Herald of Ash) 和戰鬥狂怒 (Combat Frenzy)，改開充能調節 (Charge Regulation) <!--p:未切割的精魂寶石（等級 18）-->9.3 崇高<!--/p-->。卡爾葛之痕 (Remnants of Kalguur) 只留 40 精魂的輔助，選法在下面的表。
-- [ ] **風切突刺 (Rending Dash) 開到 4 孔**，插 **生命吸取 (Life Drain)** 和 **懸賞 (Bounty)** <!--p:低階工匠石+高階工匠石+未切割的輔助寶石（等級 1）+未切割的輔助寶石（等級 2）-->3.1 崇高<!--/p-->。用它撲殺一隻，4 秒內回 12% 生命，藥劑加 15 充能。
+- [ ] **重配精魂。** 關掉灰燼之捷 (Herald of Ash) 和戰鬥狂怒 (Combat Frenzy)，改開充能調節 (Charge Regulation) <!--p:未切割的精魂寶石（等級 18）-->7.1 崇高<!--/p-->。卡爾葛之痕 (Remnants of Kalguur) 只留 40 精魂的輔助，選法在下面的表。
+- [ ] **風切突刺 (Rending Dash) 開到 4 孔**，插 **生命吸取 (Life Drain)** 和 **懸賞 (Bounty)** <!--p:低階工匠石+高階工匠石+未切割的輔助寶石（等級 1）+未切割的輔助寶石（等級 2）-->2.7 崇高<!--/p-->。用它撲殺一隻，4 秒內回 12% 生命，藥劑加 15 充能。
 - [ ] **補血那瓶換成終極生命藥劑 (Ultimate Life Flask)** [約 1 崇高](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Ultimate%20Life%20Flask%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_700317374%22%2C%22value%22%3A%7B%22min%22%3A55%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3196823591%22%2C%22value%22%3A%7B%22min%22%3A39%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22magic%22%7D%2C%22category%22%3A%7B%22option%22%3A%22flask.life%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。恢復量 55% 以上、充能獲取 39% 以上。回血速度多 39%。
-- [ ] **新切一顆 6 級的無畏突刺 (Engage)** <!--p:未切割的技能寶石（等級 6）-->0.71 崇高<!--/p-->，用一顆高階工匠石 <!--p:高階工匠石-->1.7 崇高<!--/p-->直接開到 4 孔。把原本的三顆輔助移過去，第四孔插 **先祖怒嚎 II (Ancestral Call II)** <!--p:未切割的輔助寶石（等級 5）-->6.2 崇高<!--/p-->。戳一下從 50 魔力變 27，而且每 3 秒有一次「一下就拿滿狂怒球」。
-- [ ] **新切一顆 9 級的冰凍印記 (Freezing Mark)** <!--p:未切割的技能寶石（等級 9）-->1.4 崇高<!--/p-->，輔助也移過去。放一次從 112 魔力變 65。這兩顆的等級幾乎不影響傷害，但能連續打的時間從 11 秒變成 22 秒。
-- [ ] **螺旋之弦升到 18 級。** 買「未切割的技能寶石（等級 18）」<!--p:未切割的技能寶石（等級 18）-->0.23 崇高<!--/p-->。需要 Lv 78 和 137 敏捷，你現在有 148。
-- [ ] **近身戰 II 換成沉重投射物 II (Heavy Projectiles II)。** 買「未切割的輔助寶石（等級 3）」<!--p:未切割的輔助寶石（等級 3）-->4.9 崇高<!--/p-->。站多遠都多 15% 傷害，每發少約 16 魔力，代價是箭飛得慢 30%。你習慣貼到 2 公尺內射，就留著近身戰 II。
-- [ ] **替死鬼 (Scapegoat) 插滿 4 顆：** 冷卻時間恢復 II、頑強幽影 II、延長持續時間 II、幽影爆炸，四顆合計約 <!--p:未切割的輔助寶石（等級 4）+未切割的輔助寶石（等級 5）+未切割的輔助寶石（等級 3）+未切割的輔助寶石（等級 1）-->17 崇高<!--/p-->。它的孔會隨等級自動開，Lv 64 以後有 4 個。你現在插的過剩 II (Overabundance II) 讓幽影多 1 個但少 40% 時間；前 16 名有 13 人選延長持續時間 II。
+- [ ] **新切一顆 6 級的無畏突刺 (Engage)** <!--p:未切割的技能寶石（等級 6）-->0.70 崇高<!--/p-->，用一顆高階工匠石 <!--p:高階工匠石-->1.8 崇高<!--/p-->直接開到 4 孔。把原本的三顆輔助移過去，第四孔插 **先祖怒嚎 II (Ancestral Call II)** <!--p:未切割的輔助寶石（等級 5）-->6.1 崇高<!--/p-->。戳一下從 50 魔力變 27，而且每 3 秒有一次「一下就拿滿狂怒球」。
+- [ ] **新切一顆 9 級的冰凍印記 (Freezing Mark)** <!--p:未切割的技能寶石（等級 9）-->1.3 崇高<!--/p-->，輔助也移過去。放一次從 112 魔力變 65。這兩顆的等級幾乎不影響傷害，但能連續打的時間從 11 秒變成 22 秒。
+- [ ] **螺旋之弦升到 18 級。** 買「未切割的技能寶石（等級 18）」<!--p:未切割的技能寶石（等級 18）-->0.16 崇高<!--/p-->。需要 Lv 78 和 137 敏捷，你現在有 148。
+- [ ] **近身戰 II 換成沉重投射物 II (Heavy Projectiles II)。** 買「未切割的輔助寶石（等級 3）」<!--p:未切割的輔助寶石（等級 3）-->4 崇高<!--/p-->。站多遠都多 15% 傷害，每發少約 16 魔力，代價是箭飛得慢 30%。你習慣貼到 2 公尺內射，就留著近身戰 II。
+- [ ] **替死鬼 (Scapegoat) 插滿 4 顆：** 冷卻時間恢復 II、頑強幽影 II、延長持續時間 II、幽影爆炸，四顆合計約 <!--p:未切割的輔助寶石（等級 4）+未切割的輔助寶石（等級 5）+未切割的輔助寶石（等級 3）+未切割的輔助寶石（等級 1）-->15 崇高<!--/p-->。它的孔會隨等級自動開，Lv 64 以後有 4 個。你現在插的過剩 II (Overabundance II) 讓幽影多 1 個但少 40% 時間；前 16 名有 13 人選延長持續時間 II。
 
 **改完的精魂，剛好 100：**
 
 | 技能或輔助 | 精魂 | 作用 |
 | --- | --- | --- |
-| 充能調節 (Charge Regulation) | 30 | 有狂怒球時技能速度 +19%，有耐力球時閃避 19% 更多。買<!--p:未切割的精魂寶石（等級 18）-->9.3 崇高<!--/p-->的 18 級精魂寶石，需要 75 敏捷和 75 智慧 |
+| 充能調節 (Charge Regulation) | 30 | 有狂怒球時技能速度 +19%，有耐力球時閃避 19% 更多。買<!--p:未切割的精魂寶石（等級 18）-->7.1 崇高<!--/p-->的 18 級精魂寶石，需要 75 敏捷和 75 智慧 |
 | 風魔舞者 (Wind Dancer) | 30 | 閃避最多 30% 更多。拿掉它，有效生命少 13% |
 | 卡爾葛之痕 (Remnants of Kalguur) | 0 | 昇華讓本體免費，提供符文保護 |
 | └ 它的輔助，**清地圖** | 40 | 食人 II (Cannibalism II)，30 精魂：每殺一隻回 3% 生命。清晰 I (Clarity I)，10 精魂：魔力回復 +30% |
@@ -51,15 +51,15 @@
 | 步驟 | 價格 | 傷害 | 變化 | 有效生命 |
 | --- | --- | --- | --- | --- |
 | 現在，Lv 82 的角色 | — | 124 萬 | — | 10,317 |
-| **1.** 精魂改成充能調節 | <!--p:未切割的精魂寶石（等級 18）-->9.3 崇高<!--/p--> | 141 萬 | +13% | 11,628（+13%） |
-| **2.** 沉重投射物 II 換掉近身戰 II | <!--p:未切割的輔助寶石（等級 3）-->4.9 崇高<!--/p--> | 144 萬 | +3%，每發少 16 魔力 | 不變 |
+| **1.** 精魂改成充能調節 | <!--p:未切割的精魂寶石（等級 18）-->7.1 崇高<!--/p--> | 141 萬 | +13% | 11,628（+13%） |
+| **2.** 沉重投射物 II 換掉近身戰 II | <!--p:未切割的輔助寶石（等級 3）-->4 崇高<!--/p--> | 144 萬 | +3%，每發少 16 魔力 | 不變 |
 | **3.** 螺旋之弦 18 級、無畏突刺 6 級（加先祖怒嚎 II）、冰凍印記 9 級 | <!--p:未切割的技能寶石（等級 18）+未切割的技能寶石（等級 6）+未切割的技能寶石（等級 9）+高階工匠石+未切割的輔助寶石（等級 5）-->10 崇高<!--/p--> | 152 萬 | +5% | 不變 |
 | **4.** 手套＋第二戒指＋胸甲換一顆符文 | 約 16 崇高 | 152 萬 | — | 12,337（+6%），混沌抗性 0 → 16% |
 | **5.** 磨難之軛 17% 以上 | 35–59 崇高 | 222 萬 | **+46%** | 11,510（−7%） |
-| **6.** 項鍊塗油精準果斷 | <!--p:稀釋的液態憤怒+稀釋的液態貪婪+液態忌妒-->11 崇高<!--/p--> | 238 萬 | +7% | 不變 |
+| **6.** 項鍊塗油精準果斷 | <!--p:稀釋的液態憤怒+稀釋的液態貪婪+液態忌妒-->9.9 崇高<!--/p--> | 238 萬 | +7% | 不變 |
 | **7.** 三色珠寶＋洗點 A（15 點） | 約 69 崇高＋4.9 萬金幣 | 247 萬 | +4% | 30,755（**+167%**） |
 | **8.** 洗點 B（29 點） | 9.5 萬金幣 | 248 萬 | +1% | 52,764（**+72%**） |
-| **9.** 符鍛滅世，兩個孔插同樣的符文 | 24 崇高＋<!--p:塔普塔特靈魂核心+費爾羅的狩獵符文-->34 崇高<!--/p--> | 286 萬 | +15% | 不變 |
+| **9.** 符鍛滅世，兩個孔插同樣的符文 | 24 崇高＋<!--p:塔普塔特靈魂核心+費爾羅的狩獵符文-->33 崇高<!--/p--> | 286 萬 | +15% | 不變 |
 
 - **第 4 步要在第 5 步前面。** 磨難之軛沒有生命和抗性，要靠新手套和戒指補回來。
 - **常常死的話，先做第 7、8 步，再做第 5、6 步。** 洗點幾乎不加傷害，它讓你變耐打，而且每發從 86 魔力降到 66。
@@ -106,7 +106,7 @@
 
 - **契機 (Opportunity) 永遠不會被你喝掉。** 它是致命抽取 (The Lethal Draw) 的彈藥：每射一發吃掉最大充能的 10%，滿瓶大約 10 發。擊殺怪物會補。
 - **打王前先清小怪，把充能補滿。** 神聖仲裁者有 714 萬生命，現在大約要 7 發。
-- **打很久的王會用到沒充能，傷害剩三分之一。** 前 18 名有 6 人在風切突刺加插 烏特雷的儀式 (Uhtred's Rite) <!--p:烏特雷的儀式-->36 崇高<!--/p-->：用過之後，藥劑每秒多回 2 點充能，直到冷卻結束。照算，一瓶可以從 10 發變成約 16 發。
+- **打很久的王會用到沒充能，傷害剩三分之一。** 前 18 名有 6 人在風切突刺加插 烏特雷的儀式 (Uhtred's Rite) <!--p:烏特雷的儀式-->115 崇高<!--/p-->：用過之後，藥劑每秒多回 2 點充能，直到冷卻結束。照算，一瓶可以從 10 發變成約 16 發。
 - 腰閥 (Waistgate) 讓兩格都能放生命藥劑，所以另一瓶用普通生命藥劑，那瓶才是救命用的。
 - 魔力還是不夠時，找一枚有「以 6% 物理攻擊傷害偷取魔力」的[戒指](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A14%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A50%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3372524247%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_707457662%22%2C%22value%22%3A%7B%22min%22%3A4%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)，每發大約回 24 魔力。
 
@@ -117,11 +117,11 @@
 <!-- wide -->
 | 做法 | 價格 | 回多少 |
 | --- | --- | --- |
-| **1.** 風切突刺 (Rending Dash) 開第 3 孔，插 **生命吸取 (Life Drain)** | <!--p:低階工匠石+未切割的輔助寶石（等級 1）-->0.33 崇高<!--/p--> | 用它撲殺一隻怪，4 秒內回 12% 生命（約 240 點） |
-| **2.** 風切突刺開第 4 孔，插 **懸賞 (Bounty)** | <!--p:高階工匠石+未切割的輔助寶石（等級 2）-->2.8 崇高<!--/p--> | 用它殺一隻，藥劑和護符各加 5 充能，4 秒後再加 10。你喝一次生命藥劑只要 7.6 |
+| **1.** 風切突刺 (Rending Dash) 開第 3 孔，插 **生命吸取 (Life Drain)** | <!--p:低階工匠石+未切割的輔助寶石（等級 1）-->0.25 崇高<!--/p--> | 用它撲殺一隻怪，4 秒內回 12% 生命（約 240 點） |
+| **2.** 風切突刺開第 4 孔，插 **懸賞 (Bounty)** | <!--p:高階工匠石+未切割的輔助寶石（等級 2）-->2.5 崇高<!--/p--> | 用它殺一隻，藥劑和護符各加 5 充能，4 秒後再加 10。你喝一次生命藥劑只要 7.6 |
 | **3.** 補血那瓶換成 **終極生命藥劑**：恢復量 55% 以上、充能獲取 39% 以上 | [約 1 崇高](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Ultimate%20Life%20Flask%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_700317374%22%2C%22value%22%3A%7B%22min%22%3A55%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3196823591%22%2C%22value%22%3A%7B%22min%22%3A39%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22magic%22%7D%2C%22category%22%3A%7B%22option%22%3A%22flask.life%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 一次 1,426 點，每秒 475 點。你現在那瓶是 1,369 點，每秒 342 點 |
 | **4.** 換手套和戒指時，挑有「每個被擊殺的敵人，獲得 # 生命」的 | 手套和沒有的同價，戒指多 1–9 崇高 | 手套 40 以上加戒指 30 以上，每殺一隻回 70 點以上。[手套](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A14%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_4220027924%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2923486259%22%2C%22value%22%3A%7B%22min%22%3A12%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3695891184%22%2C%22value%22%3A%7B%22min%22%3A40%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22armour.gloves%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A80%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)、[戒指](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A14%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A50%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3372524247%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3695891184%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A80%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
-| **5.** 清地圖時，卡爾葛之痕插 **食人 II** 和清晰 I，不插清晰 II 和活力 I | <!--p:未切割的輔助寶石（等級 4）-->5.5 崇高<!--/p--> | 每殺一隻回 3% 生命。一樣是 40 精魂，魔力回復從 +50% 變 +30% |
+| **5.** 清地圖時，卡爾葛之痕插 **食人 II** 和清晰 I，不插清晰 II 和活力 I | <!--p:未切割的輔助寶石（等級 4）-->4.9 崇高<!--/p--> | 每殺一隻回 3% 生命。一樣是 40 精魂，魔力回復從 +50% 變 +30% |
 | **6.** 三色藍寶石挑有「擊殺時恢復 #% 生命」的 | [12 崇高起](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2951965588%22%2C%22value%22%3A%7B%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2023107756%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22jewel%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 每殺一隻回 1–2% 生命 |
 
 **致命抽取吃的是契機，不是補血那瓶**（2026-12-25 遊戲內測過）。兩瓶照現在的位置放就好，補血那瓶的充能都留給你喝。
@@ -131,14 +131,14 @@
 **打王沒有小怪可以殺，靠這些：**
 
 - 活力 I 每秒回 1%。
-- 背包放一個 **復興之兆 (Omen of Resurgence)** <!--p:復興之兆-->5.1 崇高<!--/p-->。血低於 35% 時，生命和魔力馬上恢復到最大值，用掉一個。
-- 背包放一個 **刷新之兆 (Omen of Refreshment)** <!--p:刷新之兆-->0.65 崇高<!--/p-->。血低於 35% 時，補滿所有藥劑和護符的充能。契機也是藥劑，所以彈藥也滿了。
+- 背包放一個 **復興之兆 (Omen of Resurgence)** <!--p:復興之兆-->4.3 崇高<!--/p-->。血低於 35% 時，生命和魔力馬上恢復到最大值，用掉一個。
+- 背包放一個 **刷新之兆 (Omen of Refreshment)** <!--p:刷新之兆-->0.42 崇高<!--/p-->。血低於 35% 時，補滿所有藥劑和護符的充能。契機也是藥劑，所以彈藥也滿了。
 
 **不建議插生命偷取 III (Life Leech III)。** 它要占螺旋之弦的一個孔，傷害少 11–26%，一發只偷約 64 點。怪物等級越高，偷到的越少。更多方法看[回血和回魔](../04-mechanics/recovery-1.0.md)。
 
 ## 技能與輔助
 
-輔助照順序插。寶石本身有 2 個孔，第 3 孔用低階工匠石，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.7 崇高<!--/p-->。
+輔助照順序插。寶石本身有 2 個孔，第 3 孔用低階工匠石，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.8 崇高<!--/p-->。
 
 | 技能 | 武器組 | 輔助 | 說明 |
 | --- | --- | --- | --- |
@@ -177,7 +177,7 @@
 | 近身戰 II (Close Combat II) | 貼到 1 公尺內多 13%，2.5 公尺時少 3% | 3.5 公尺外完全沒效果，每發多 17 魔力，貼王容易死 |
 | 盛怒鍛造 II (Rageforged II) | 紙面多 17%，實戰打超過 6 秒就比較少 | 每發要吃 10 層盛怒，但盛怒 III 每 0.5 秒最多補 5 層。打久了只有六成的箭吃得到加成 |
 | 處刑 III (Execute III) | 王低血時和近身戰 II 一樣多 | 前半段沒效果。你想加快收尾時可以換上 |
-| 第 5 個孔，放近身戰 II | 2.5 公尺時 +12% | 要完美工匠石 <!--p:完美工匠石-->142 崇高<!--/p--> |
+| 第 5 個孔，放近身戰 II | 2.5 公尺時 +12% | 要完美工匠石 <!--p:完美工匠石-->135 崇高<!--/p--> |
 | 打帶跑 (Hit and Run) | 紙面很高 | 要先移動 10 公尺才能再用一次，打王用不到 |
 | 元素專注 (Elemental Focus) | 紙面 +5% | 插了就無法施加元素異常狀態，駕馭元素和磨難之軛會全部失效 |
 | 效率 II (Efficiency II) 插無畏突刺 | 實戰 −3% | 換掉疾速攻擊 II 時，能連續打的時間多 7 成。魔力不夠再換 |
@@ -312,13 +312,13 @@
 | --- | --- | --- | --- |
 | 手套 | 攻擊附加物理 14 以上、生命 80 以上、冰冷抗性 30% 以上、混沌抗性 15% 以上 | 約 12 崇高 | [市集](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A14%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_4220027924%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2923486259%22%2C%22value%22%3A%7B%22min%22%3A15%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22armour.gloves%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
 | 第二戒指 | 攻擊附加物理 14 以上、生命 60 以上、火焰抗性 25% 以上、敏捷 15 以上 | 約 3 崇高 | [市集](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A14%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3372524247%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3261801346%22%2C%22value%22%3A%7B%22min%22%3A15%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
-| 胸甲的孔 | 一顆高階鍛鐵符文換成高階暴風符文 (Greater Storm Rune) | <!--p:高階暴風符文-->1.1 崇高<!--/p--> | 通貨交易所 |
+| 胸甲的孔 | 一顆高階鍛鐵符文換成高階暴風符文 (Greater Storm Rune) | <!--p:高階暴風符文-->1.2 崇高<!--/p--> | 通貨交易所 |
 | 項鍊 | **磨難之軛 (Yoke of Suffering)**，每種異常 17% 以上，**一定要未汙染** | 35–59 崇高 | [市集](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Yoke%20of%20Suffering%22%2C%22type%22%3A%22Bloodstone%20Amulet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1509533589%22%2C%22value%22%3A%7B%22min%22%3A17%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
 | 三色紅寶石 | 「擊中時虛弱敵人」 | 24 崇高 | [市集](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Ruby%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_541021467%22%2C%22value%22%3A%7B%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
 | 三色綠寶石 | 「擊中時致盲敵人」 | 35 崇高 | [市集](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Emerald%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3587953142%22%2C%22value%22%3A%7B%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
 | 三色藍寶石 | 「擊中時施加元素曝曬」 | 10 崇高 | [市集](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Sapphire%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2951965588%22%2C%22value%22%3A%7B%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
 | 弓（最後才換） | 符鍛 **滅世 (Doomfletch)**，「獲得等同於物理傷害 #% 的每一元素額外傷害」**要 100 以上、品質 20% 以上**。最便宜的 12 崇高只有 84–86%，不要買。24 崇高的都汙染過，不能再加品質，但孔還是可以插符文 | 24 崇高 | [市集](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Doomfletch%22%2C%22type%22%3A%22Runeforged%20Composite%20Bow%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3620731914%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22quality%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
-| 弓的 2 個孔 | 塔普塔特靈魂核心 (Soul Core of Topotante) 穿透 25%，費爾羅的狩獵符文 (Farrul's Rune of the Hunt) 對稀有和傳奇 +50% | <!--p:塔普塔特靈魂核心-->17 崇高<!--/p-->＋<!--p:費爾羅的狩獵符文-->18 崇高<!--/p--> | 通貨交易所 |
+| 弓的 2 個孔 | 塔普塔特靈魂核心 (Soul Core of Topotante) 穿透 25%，費爾羅的狩獵符文 (Farrul's Rune of the Hunt) 對稀有和傳奇 +50% | <!--p:塔普塔特靈魂核心-->23 崇高<!--/p-->＋<!--p:費爾羅的狩獵符文-->9.5 崇高<!--/p--> | 通貨交易所 |
 
 **不用換：** 致命抽取 (The Lethal Draw) 10%、契機 (Opportunity) 147%、腰閥 (Waistgate)、兩把綠獠牙、第一枚戒指、頭盔、鞋子。
 
@@ -328,7 +328,7 @@
 > - 還差一點，就把頭盔或鞋子的符文換成缺的那一種。每顆 18%，不到 1 崇高。
 > - 力量會剩 55，但風切突刺 14 級要 57。把起點出來的第一個屬性小點從敏捷改成力量，約 1,640 金幣。
 
-**自己符鍛也可以。** 把你現在的滅世拿到維里西姆鐵砧，花 20 個卓越維里西姆加 1 個烏特雷的聖杯之徽，約 <!--p:卓越維里西姆*20+烏特雷的聖杯之徽-->68 崇高<!--/p-->。弓不會汙染，品質也留著。**先看鐵砧畫面上的成品還有沒有那兩顆符文**（⚠️待遊戲內驗證）：有的話，自己做只比買的多約 10 崇高，選自己做。
+**自己符鍛也可以。** 把你現在的滅世拿到維里西姆鐵砧，花 20 個卓越維里西姆加 1 個烏特雷的聖杯之徽，約 <!--p:卓越維里西姆*20+烏特雷的聖杯之徽-->31 崇高<!--/p-->。弓不會汙染，品質也留著。**先看鐵砧畫面上的成品還有沒有那兩顆符文**（⚠️待遊戲內驗證）：有的話，自己做只比買的多約 10 崇高，選自己做。
 
 **未汙染的符鍛滅世也能賣。** 2026-12-24 中午，市集上最低開價 516 崇高（33 件），同時普通的未汙染滅世只要 82–94 崇高。這是開價，不是成交價。掛幾天沒人買，就慢慢降。
 
@@ -348,7 +348,7 @@
 ### 項鍊塗油
 
 - **精準果斷 (Combat Prowess)**：8 秒內消耗過狂怒球，技能速度 +12%。你一直在消耗，所以等於常駐。
-- 材料：稀釋的液態憤怒＋稀釋的液態貪婪＋液態忌妒，合計 <!--p:稀釋的液態憤怒+稀釋的液態貪婪+液態忌妒-->11 崇高<!--/p-->。
+- 材料：稀釋的液態憤怒＋稀釋的液態貪婪＋液態忌妒，合計 <!--p:稀釋的液態憤怒+稀釋的液態貪婪+液態忌妒-->9.9 崇高<!--/p-->。
 - 想要更耐打，改塗小心翼翼 (Careful Consideration)：近期沒被擊中時，有效生命 +22%。這是替代方案，約 15 崇高。
 
 ### 商人和倉庫搜尋字
@@ -386,8 +386,8 @@
 | --- | --- | --- | --- |
 | [鞋子](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2250533757%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_1671376347%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_2923486259%22%2C%22value%22%3A%7B%22min%22%3A15%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22armour.boots%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：移動速度 30%、生命、閃電和混沌抗性 | 移動速度 +5%，混沌抗性 +15% | 約 24 崇高 | 值得 |
 | [傷害綠寶石](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Emerald%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_681332047%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_1839076647%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)，插珠寶插槽 ④ | Lv 88 之後，傷害約 +2–4% | 1 崇高起 | 值得 |
-| 胸甲另一顆符文換巨狼意志符文 (The Greatwolf's Rune of Willpower) | 單次能承受的傷害 +7%，但會多扣魔力 | <!--p:巨狼意志符文-->14 崇高<!--/p--> | 魔力夠用再換 |
-| 螺旋之弦 19 級、20 級 | 傷害 +5%、+10%，每發魔力變 73、80 | 19 級 <!--p:未切割的技能寶石（等級 19）-->20 崇高<!--/p-->，20 級 <!--p:未切割的技能寶石（等級 20）-->3.43 神聖<!--/p--> | 19 級值得 |
+| 胸甲另一顆符文換巨狼意志符文 (The Greatwolf's Rune of Willpower) | 單次能承受的傷害 +7%，但會多扣魔力 | <!--p:巨狼意志符文-->11 崇高<!--/p--> | 魔力夠用再換 |
+| 螺旋之弦 19 級、20 級 | 傷害 +5%、+10%，每發魔力變 73、80 | 19 級 <!--p:未切割的技能寶石（等級 19）-->20 崇高<!--/p-->，20 級 <!--p:未切割的技能寶石（等級 20）-->3.18 神聖<!--/p--> | 19 級值得 |
 | [拉維安加之泉 (Lavianga's Spirits)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Lavianga%27s%20Spirits%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 不用按，效果一直生效，每秒多回約 23 魔力。做完第 9 步後每秒缺 26，幾乎可以一直打 | 約 305 崇高 | 要拿掉救命的那瓶藥劑，看習慣 |
 | 魔血 (Mageblood) | 傷害 +21%，有效生命 +78% | 約 339 神聖 | 最終目標 |
 
@@ -421,7 +421,7 @@
 **我們和他們不一樣的地方：**
 
 - **天賦不點催化、癱瘓打擊 (Maiming Strike)、羽毛箭羽 (Feathered Fletching)。** 前 18 名幾乎都點，但在你的裝備上，最佳化器找到的組合分數更高。這些是路線外的點。
-- **弓放武器組 I。** 他們有 11 人放武器組 II，因為用了瑞佛的狂暴 (Rigwald's Ferocity)，一顆 <!--p:瑞佛的狂暴-->41.5 神聖<!--/p-->。
+- **弓放武器組 I。** 他們有 11 人放武器組 II，因為用了瑞佛的狂暴 (Rigwald's Ferocity)，一顆 <!--p:瑞佛的狂暴-->68.3 神聖<!--/p-->。
 - **第 4 顆輔助選沉重投射物 II，他們只有 5 人用。** 8 人用近身戰 II，要貼著王射。7 人用盛怒鍛造 II，但照官方規則，盛怒補得沒有吃得快。沉重投射物 II 沒有條件。
 
 ## 缺點

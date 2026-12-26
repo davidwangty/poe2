@@ -170,16 +170,16 @@
 | --- | --- | --- | --- | --- | --- |
 | 剛進輿圖：物理稀有弓，其他只有生命和抗性 | — | 3.9 萬 | — | 5.1 萬 | 4,424 |
 | **1.** 天賦插槽放[綠寶石](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2487305362%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_1839076647%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22jewel%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：中毒幅度 10、投射物傷害 10 | 每顆 1 崇高 | 4.7 萬 | +19% | 6.3 萬 | 不變 |
-| **2.** 毒素植栽開第 4 孔。拿掉遞增之毒，插艾爾卡莉之慾 (Arakaali's Lust) 和長引線 II (Long Fuse II) | <!--p:高階工匠石+艾爾卡莉之慾+未切割的輔助寶石（等級 5）-->12 崇高<!--/p--> | 6.7 萬 | +43% | 9.2 萬 | 不變 |
+| **2.** 毒素植栽開第 4 孔。拿掉遞增之毒，插艾爾卡莉之慾 (Arakaali's Lust) 和長引線 II (Long Fuse II) | <!--p:高階工匠石+艾爾卡莉之慾+未切割的輔助寶石（等級 5）-->9.8 崇高<!--/p--> | 6.7 萬 | +43% | 9.2 萬 | 不變 |
 | **3.** [符鍛滅世](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Doomfletch%22%2C%22type%22%3A%22Runeforged%20Composite%20Bow%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3620731914%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)＋[瘟疫之指](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Plaguefinger%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 24＋8–9 崇高 | 17.3 萬 | **+159%** | 23.5 萬 | 3,687（−17%） |
 | **4.** 閃避防具：[胸甲](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A40%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22armour.chest%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22ev%22%3A%7B%22min%22%3A1000%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)（精魂 40）、[頭盔](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A50%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22armour.helmet%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22ev%22%3A%7B%22min%22%3A700%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)、[鞋子](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2250533757%22%2C%22value%22%3A%7B%22min%22%3A30%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A40%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22armour.boots%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22ev%22%3A%7B%22min%22%3A300%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)（移速 30%）、[腰帶](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A120%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22accessory.belt%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 10–12、1、5–10、12 崇高 | 17.3 萬 | 0% | 23.5 萬 | 7,199（+95%） |
 | **5.** [致命抽取 (The Lethal Draw)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22The%20Lethal%20Draw%22%2C%22type%22%3A%22Sacral%20Quiver%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3893788785%22%2C%22value%22%3A%7B%22min%22%3A9%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) 8% 以上＋[契機 (Opportunity)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Opportunity%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_700317374%22%2C%22value%22%3A%7B%22min%22%3A125%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) 125% 以上 | 12＋10–12 崇高 | 27.7 萬 | +60% | 38.2 萬 | 6,936（−4%） |
-| **6.** 弓插特盧達納魔偶 (Idol of Thruldana) | <!--p:特盧達納魔偶-->14 崇高<!--/p--> | 32.9 萬 | +19% | 45.2 萬 | 不變 |
-| **7.** [項鍊](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A45%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22accessory.amulet%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：精魂 45、生命 80、抗性。塗油重磅彈藥 (Heavy Ammunition) | 5–8 崇高＋<!--p:稀釋的液態罪惡+稀釋的液態貪婪*2-->6.4 崇高<!--/p--> | 36.8 萬 | +12% | 49.5 萬 | 7,659（+10%） |
+| **6.** 弓插特盧達納魔偶 (Idol of Thruldana) | <!--p:特盧達納魔偶-->15 崇高<!--/p--> | 32.9 萬 | +19% | 45.2 萬 | 不變 |
+| **7.** [項鍊](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A45%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A80%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A25%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22accessory.amulet%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：精魂 45、生命 80、抗性。塗油重磅彈藥 (Heavy Ammunition) | 5–8 崇高＋<!--p:稀釋的液態罪惡+稀釋的液態貪婪*2-->6 崇高<!--/p--> | 36.8 萬 | +12% | 49.5 萬 | 7,659（+10%） |
 | **8.** 兩枚[戒指](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A16%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A50%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22accessory.ring%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：攻擊附加物理傷害平均 16、生命 60、三抗合計 50 | 每枚 12–25 崇高 | 40.4 萬 | +10% | 54.2 萬 | 9,111（+19%） |
-| **9.** 頭盔和胸甲插高階肉體符文 (Greater Body Rune) 共 3 顆，鞋子插高階鍛鐵符文 (Greater Iron Rune)，手套插花魁蔓南的殘酷符文 (Courtesan Mannan's Rune of Cruelty) | <!--p:高階肉體符文*3+高階鍛鐵符文+花魁蔓南的殘酷符文-->26 崇高<!--/p--> | 43.0 萬 | +6% | 57.5 萬 | 10,347（+14%） |
-| **10.** 弓的第 2 孔插費爾羅的狩獵符文 (Farrul's Rune of the Hunt) | <!--p:費爾羅的狩獵符文-->18 崇高<!--/p--> | 47.3 萬 | +10% | 62.4 萬 | 不變 |
-| **11.** 無盡怒火 (Eternal Rage)，毒爆箭矢的遞增之毒換特卡蒂的憤怒 (Tacati's Ire)。Lv 72 起，看下面 | <!--p:未切割的精魂寶石（等級 17）+特卡蒂的憤怒-->13 崇高<!--/p--> | — | +30% | 81.2 萬 | 10,772（+4%） |
+| **9.** 頭盔和胸甲插高階肉體符文 (Greater Body Rune) 共 3 顆，鞋子插高階鍛鐵符文 (Greater Iron Rune)，手套插花魁蔓南的殘酷符文 (Courtesan Mannan's Rune of Cruelty) | <!--p:高階肉體符文*3+高階鍛鐵符文+花魁蔓南的殘酷符文-->23 崇高<!--/p--> | 43.0 萬 | +6% | 57.5 萬 | 10,347（+14%） |
+| **10.** 弓的第 2 孔插費爾羅的狩獵符文 (Farrul's Rune of the Hunt) | <!--p:費爾羅的狩獵符文-->9.5 崇高<!--/p--> | 47.3 萬 | +10% | 62.4 萬 | 不變 |
+| **11.** 無盡怒火 (Eternal Rage)，毒爆箭矢的遞增之毒換特卡蒂的憤怒 (Tacati's Ire)。Lv 72 起，看下面 | <!--p:未切割的精魂寶石（等級 17）+特卡蒂的憤怒-->11 崇高<!--/p--> | — | +30% | 81.2 萬 | 10,772（+4%） |
 
 - **前 5 步合計約 100 崇高**，傷害從 3.9 萬變 27.7 萬。全部做完約 220 崇高。
 - **做完以後練到 Lv 90、寶石 19 級**：傷害 102.5 萬，有效生命 12,685。
@@ -187,9 +187,9 @@
 - **只買滅世、不買瘟疫之指，傷害反而少 1–9%。** 滅世的傷害大多是火、冰、電，沒有瘟疫之指就不算中毒。
 - **第 4 步的防具 Lv 65 就能穿。** Lv 73 起可以找飾裝大衣 (Adorned Coat) 當胸甲底，它免疫流血。
 - **三種抗性**在第 4 步後還差合計 45%，第 7、8 步補滿。
-- **最便宜的傷害是升寶石。** 18 級的未切割技能寶石只要 <!--p:未切割的技能寶石（等級 18）-->0.23 崇高<!--/p-->。
+- **最便宜的傷害是升寶石。** 18 級的未切割技能寶石只要 <!--p:未切割的技能寶石（等級 18）-->0.16 崇高<!--/p-->。
 - 艾爾卡莉之慾和特卡蒂的憤怒要在遊戲內的通貨交易所買，市集上買不到。
-- 防具沒有插槽，就用巧匠石 (Artificer's Orb) <!--p:巧匠石-->0.91 崇高<!--/p--> 打孔。
+- 防具沒有插槽，就用巧匠石 (Artificer's Orb) <!--p:巧匠石-->1.1 崇高<!--/p--> 打孔。
 
 > [!WARNING] 第 5 步之後，你就沒有補血藥劑了
 > 契機不能自己喝，只拿來當致命抽取的彈藥。每射一箭用掉 10% 充能，所以**一管大約射 10 箭**。
@@ -256,7 +256,7 @@
 
 ## 技能與輔助
 
-輔助照順序插。第 3 孔用低階工匠石 <!--p:低階工匠石-->0.07 崇高<!--/p-->，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.7 崇高<!--/p-->。
+輔助照順序插。第 3 孔用低階工匠石 <!--p:低階工匠石-->0.07 崇高<!--/p-->，第 4 孔用高階工匠石 <!--p:高階工匠石-->1.8 崇高<!--/p-->。
 
 | 技能 | 精魂 | 輔助 | 說明 |
 | --- | --- | --- | --- |
@@ -421,7 +421,7 @@
 
 ### 護符和藥劑
 
-- **嗜血英雄 (Sanguis Heroum)** <!--p:嗜血英雄-->4 崇高<!--/p-->：流血時觸發，腳下出現奉獻地面 4 秒，每秒回 5% 生命。你沒有補血藥劑，這是打王時少數的回血。
+- **嗜血英雄 (Sanguis Heroum)** <!--p:嗜血英雄-->4.3 崇高<!--/p-->：流血時觸發，腳下出現奉獻地面 4 秒，每秒回 5% 生命。你沒有補血藥劑，這是打王時少數的回血。
 - **解凍護符 (Thawing Charm)**：被冰凍時自動使用，3 秒內免疫冰凍。魔法的就夠。
 - 藥劑欄：第 1 格契機，第 2 格魔力藥劑。
 
@@ -476,14 +476,14 @@ Lv 90 的角色，再加一件：
 | 買什麼 | 價格 | 效果（打王 20 秒平均） |
 | --- | --- | --- |
 | [致命抽取](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22The%20Lethal%20Draw%22%2C%22type%22%3A%22Sacral%20Quiver%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3893788785%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：滿值 10% | 37–61 崇高 | 傷害 +10% |
-| 毒素植栽開第 5 孔，插集中範圍 (Concentrated Area) | <!--p:完美工匠石-->142 崇高<!--/p--> | 範圍傷害 +30%，範圍少一半 |
-| 寶石升到 20 級 | <!--p:未切割的技能寶石（等級 20）-->3.43 神聖<!--/p--> | 傷害 +3% |
+| 毒素植栽開第 5 孔，插集中範圍 (Concentrated Area) | <!--p:完美工匠石-->135 崇高<!--/p--> | 範圍傷害 +30%，範圍少一半 |
+| 寶石升到 20 級 | <!--p:未切割的技能寶石（等級 20）-->3.18 神聖<!--/p--> | 傷害 +3% |
 | [項鍊](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1202301673%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A40%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%2C%22category%22%3A%7B%22option%22%3A%22accessory.amulet%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：全部投射物技能等級 +2、精魂 40 | 615–922 崇高 | 傷害 +4%。技能更痛，但也更耗魔 |
 | [契機](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Opportunity%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_700317374%22%2C%22value%22%3A%7B%22min%22%3A145%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)：恢復量 145% 以上 | 307 崇高 | 傷害 +4% |
 
 **先不要買：**
 
-- **持久創傷 (Lasting Trauma) 塗油**：前 14 名有 12 人用。材料要 <!--p:濃縮液態苦難+液態偏執+液態忌妒-->2.43 神聖<!--/p-->，只比重磅彈藥多 2–3% 傷害。
+- **持久創傷 (Lasting Trauma) 塗油**：前 14 名有 12 人用。材料要 <!--p:濃縮液態苦難+液態偏執+液態忌妒-->1.93 神聖<!--/p-->，只比重磅彈藥多 2–3% 傷害。
 - **冰風軌跡 (Icefang Orbit)**：1 崇高，傷害 +5%，但有效生命 −16%。
 - **沒有契機就先買致命抽取**：它會抽乾你的補血藥劑，傷害卻加不多。等 Lv 60 兩件一起裝。
 
@@ -502,7 +502,7 @@ Lv 90 的角色，再加一件：
 | 絕望 | 8 人 | 沒有 | 要 137 智慧 |
 | 塗油持久創傷 | 12 人 | 重磅彈藥 | 便宜 100 倍以上，傷害只差 2–3% |
 | 能量護盾混閃避的防具 | 10 人 | 純閃避 | 有 45 精魂的混合胸甲要 307 崇高以上，純閃避的 1 崇高 |
-| 魔血 (Mageblood) | 7 人 | 沒有 | <!--p:魔血-->394 神聖<!--/p--> |
+| 魔血 (Mageblood) | 7 人 | 沒有 | <!--p:魔血-->440 神聖<!--/p--> |
 | 有效生命 | 1.3–5.7 萬 | 1.2 萬 | 差距來自能量護盾、魔血和高等級裝備 |
 
 ## 缺點
