@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-24; version=1.0.1; time=6 分鐘; for=剛進輿圖，不知道什麼該撿、怎麼換成錢的人 -->
+<!-- meta: updated=2026-12-27; version=1.0.1; time=6 分鐘; for=剛進輿圖，不知道什麼該撿、怎麼換成錢的人 -->
 
 # 撿什麼、怎麼賣
 
@@ -16,6 +16,7 @@
 | 劇情 | Semi-Strict | `…-Campaign.filter` |
 | T1–T10 | Strict | `…-EarlyMaps.filter` |
 | T11 以上 | Very Strict | `…-Endgame.filter` |
+| T15，背包常常滿 | Uber Strict | [滅世螺旋弓嚴格版](../../filters/README.md)，其他流派直接用 NeverSink 原版 |
 
 - 下載與安裝看 [過濾器頁](../../filters/README.md)。流派版會把你這個流派要的基底加上醒目外框。
 - 畫面上出現 **粉紅配青色** 的標籤，代表過濾器不認得這個物品，該更新了。

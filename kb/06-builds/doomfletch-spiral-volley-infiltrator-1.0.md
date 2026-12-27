@@ -367,6 +367,7 @@
 
 - [輿圖前期 T1–T10](../../filters/13-Infiltrator-Doomfletch-EarlyMaps.filter)
 - [輿圖後期 T11 以上](../../filters/14-Infiltrator-Doomfletch-Endgame.filter)
+- [T15 嚴格版](../../filters/24-Infiltrator-Doomfletch-T15-Strict.filter)：背包常常滿就換這個，稀有防具只留詞綴階級高的
 
 放進 `文件\My Games\Path of Exile 2`，再到遊戲的選項裡選它。詳細步驟看 [過濾器說明](../../filters/README.md)。
 

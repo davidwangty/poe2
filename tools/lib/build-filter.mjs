@@ -26,6 +26,57 @@ Hide
     Class == "Bows" "Quivers" "Body Armours" "Boots" "Gloves" "Helmets" "Wands" "Foci" "Tower Shields" "Targes" "Crest Shields" "Sceptres" "Staves" "Crossbows" "Spears" "Bucklers" "One Hand Maces" "Two Hand Maces" "Talismans" "Quarterstaves" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "Amulets" "Rings" "Belts"
 `;
 
+/** 滅世螺旋弓 T15 嚴格版：防具只在未鑑定階級夠高時才放回來，其餘交給 NeverSink。jewelTier = 戒指與項鍊、armourTier = 手套與鞋子、bodyTier = 胸甲與頭盔（null = 不放回） */
+const dfStrictRules = ({ level, jewelTier, armourTier, bodyTier }) => {
+  const style = (size) => `    SetFontSize ${size}
+    SetTextColor 255 255 255 255
+    SetBorderColor 56 189 248 255
+    SetBackgroundColor 12 74 110 255
+    PlayAlertSound 2 220
+    PlayEffect Cyan Temp
+    MinimapIcon 1 Cyan Diamond`;
+  const rare = (cls, ilvl, tier, evasion) => `Show
+    Class == ${cls}
+    Rarity Rare
+    ItemLevel >= ${ilvl}
+    UnidentifiedItemTier >= ${tier}${evasion ? '\n    BaseEvasion > 0\n    BaseArmour == 0\n    BaseEnergyShield == 0' : ''}
+${style(42)}`;
+  return `# ==============================================================================
+# [CUSTOM OVERLAY] PoE2 1.0 滅世螺旋弓潛伏者 (Doomfletch Spiral Volley Infiltrator)
+# T15 嚴格版 — 本區塊置頂於 NeverSink 1.0 ${level} 之上
+# 冰藍框 = 本流派會用到，或拿去賣給同流派玩家的東西
+# ==============================================================================
+
+# [DS-1] 流派傳奇基底（與 14 號相同）
+Show
+    Rarity Unique
+    BaseType "Composite Bow" "Sacral Quiver" "Sanctuary Sword" "Ultimate Life Flask" "Heavy Belt" "Bloodstone Amulet" "Grand Regalia" "Explorer Armour" "Embroidered Gloves" "Mail Belt" "Utility Belt" "Silver Charm" "Thawing Charm" "Gargantuan Mana Flask" "Transcendent Mana Flask"
+${style(45)}
+
+# [DS-2] 稀有珠寶：1 格，全部撿起來鑑定
+Show
+    Class == "Jewels"
+    Rarity Rare
+    BaseType == "Emerald" "Ruby" "Sapphire"
+${style(45)}
+
+# [DS-3] 稀有戒指與項鍊：1 格，未鑑定階級 ${jewelTier} 以上加框，其餘照 NeverSink
+${rare('"Rings" "Amulets"', 75, jewelTier, false)}
+
+# [DS-4] 稀有純閃避手套與鞋子：未鑑定階級 ${armourTier} 以上
+${rare('"Gloves"', 75, armourTier, true)}
+
+${rare('"Boots"', 80, armourTier, true)}
+${bodyTier ? `
+# [DS-5] 稀有純閃避胸甲與頭盔：未鑑定階級 ${bodyTier} 以上
+${rare('"Body Armours" "Helmets"', 80, bodyTier, true)}
+` : ''}
+# ==============================================================================
+# [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
+# ==============================================================================
+`;
+};
+
 const OVERLAYS = {
   campaign: {
     match: /2-semi-strict/i,
@@ -1526,6 +1577,20 @@ Show
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================
 `,
+  },
+
+  doomfletchT15Strict: {
+    match: /5-uber-strict/i,
+    out: 'filters/24-Infiltrator-Doomfletch-T15-Strict.filter',
+    stageTitle: 'T15 嚴格 (NeverSink 1.0 Uber-Strict + 滅世螺旋弓置頂客製層)',
+    rules: dfStrictRules({ level: 'Uber-Strict', jewelTier: 3, armourTier: 4, bodyTier: 5 }),
+  },
+
+  doomfletchT15Strictest: {
+    match: /6-uber-plus-strict/i,
+    out: 'filters/25-Infiltrator-Doomfletch-T15-Strictest.filter',
+    stageTitle: 'T15 最嚴格 (NeverSink 1.0 Uber-Plus-Strict + 滅世螺旋弓置頂客製層)',
+    rules: dfStrictRules({ level: 'Uber-Plus-Strict', jewelTier: 4, armourTier: 5, bodyTier: null }),
   },
 
   gasArrowCampaign: {
