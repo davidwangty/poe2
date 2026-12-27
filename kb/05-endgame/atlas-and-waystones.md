@@ -124,14 +124,15 @@
 | **人群演變 (Evolving Throngs)** | 魔法怪物群大小 30% | 同左 |
 | **領主界域 (Overlord's Domain)** | 多一個精髓 | 盜賊流亡者或召喚法陣，看你刷什麼 |
 | **領主影響 (Overlord's Influence)** | 多一座神殿 | 多一個保險箱 |
-| **所選之道 (The Chosen Path)** | 神殿 | 你主刷的機制 |
+| **所選之道 (The Chosen Path)** | 神殿 | 召喚法陣，或你主刷的機制 |
+| **淨化的恩賜 (Gift of the Cleansed)** | 神殿 | 召喚法陣，見 [怎麼點](league-mechanics-1.0.md) |
 | **沼澤精通 (Swamp Mastery)** | 15% 崇高石改掉混沌石 | 同左。混沌石一顆 <!--p:混沌石-->14 崇高<!--/p--> |
-| **草原精通 (Grass Mastery)** | 6% 高階通貨升級成完美通貨 | 同左 |
+| **草原精通 (Grass Mastery)** | 6% 高階通貨升級成完美通貨 | 同左，或怪物效用 20% |
 | **水域精通 (Water Mastery)** | 寶箱通貨 20% | 同左 |
 | **山地精通 (Mountain Mastery)** | 碑牌 60%（國外攻略寫 50%，⚠️待遊戲內驗證） | 同左 |
 | **森林精通 (Forest Mastery)** | 未切割寶石 60% | 血脈輔助機率 60% |
 | **沙漠精通 (Desert Mastery)** | 富豪石 20% 改掉點金石 | 怪物效用 10% |
-| **先行者的歷史 (History of the Precursors)** | 多放一枚碑牌，**只有城市地圖有效** | 同左。碑牌效果會少 25%，不刷城市就先不管它 |
+| **先行者的歷史 (History of the Precursors)** | 多放一枚碑牌，**只有城市地圖有效** | 改選「擊敗 5 名強大地圖頭目，城塞頭目達到巔峰之力」，目標是多拿危機碎片。多放碑牌會讓碑牌效果少 25% |
 | **精髓探測 (Essence Dowsing)、晶化模塊 (Crystalline Patterns)** | 選當天最貴的精髓 | [價格表](../07-economy/prices-conquerors-of-wraeclast.md) 查得到 |
 | **法里登的歷史 (History of the Faridun)** | 山地 | 同左，會吃到山地嫻熟和山地精通 |
 
