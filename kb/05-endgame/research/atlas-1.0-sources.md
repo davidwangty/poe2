@@ -92,6 +92,18 @@ PoE2DB 的節點頁有寫，天賦樹的下載檔沒有。75 個核心節點的�
 - **我們補的**：往上改走億萬年的汙染和水域嫻熟，早一點拿到換界石；億萬年的惡化也提前。影片說精髓和魂靈沒差，所以排到最後。
 - **不同意見**：法里登的歷史他選沙漠拿怪物效用，我們選山地拿碑牌；兩種都沒有實測收入。
 
+## 2026-12-28：探險的輿圖天賦與刷法
+
+- **開寶箱版**：[Fubgun](https://www.youtube.com/watch?v=HwzXFKAIh_g) 點金石換界石、不放碑牌、水域加寶箱通貨，說適合開季前幾天。[MostlyHuman](https://www.youtube.com/watch?v=qgsggWI3MQo) 用弱角色實測 5 小時、2 本日誌，每小時約 10 神聖石；ExileScope 記的 4.54 看起來是同一場、扣掉一顆完美熔劑（26 ÷ 5 = 5.2，相加正好約 10），這是我們的推算。
+- **加碼版**：[Fubgun](https://www.youtube.com/watch?v=dhq32DLp5wM) 三個輻照碑牌、8 條詞綴、演化壓力，開季以來 400 多神聖石。efrything 的紀錄（[一](https://www.youtube.com/watch?v=YAWs-WKpjFY)、[二](https://www.youtube.com/watch?v=nV6qwdwyiIw)，沒有字幕可查）：66 張 7 小時每小時 25.5，成本 13.5；67 張 7.25 小時每小時 45，成本 86。ExileScope 是 42.3，每張 1.4。
+- **中間的地圖**：[BawLoch](https://www.youtube.com/watch?v=dZs5KQBRPo4) 說這片區域的普通地圖本來就有一個探險，兩個探險碑牌就有第二個。他自己跑的「冰封頭目」玩法這版被削弱，本人不推薦。
+- **地形的分歧**：寶箱版 Fubgun、MostlyHuman、[RankedBoost](https://rankedboost.com/path-of-exile-2/farming/expedition/) 都選水域。打怪版 Fubgun 選沙漠或森林，[Moxsy](https://www.youtube.com/watch?v=rhr1NCbrztQ) 和 [DEADRABB1T](https://www.youtube.com/watch?v=XgC_zWCdiWc) 選草原，沒有人做過對照。
+- **順序的分歧**：Moxsy 先點下方；RankedBoost 先點穩定開發、戰略優勢、播種，並註明順序是自己排的；DEADRABB1T 說無所謂。我們先點下方，因為海洋栽培加水域精通直接加在寶箱上。
+- **遺物門檻**：BawLoch 是 5 混沌石以上。
+- **地形精通的數值**：PoE2DB 同一頁有兩個版本。1.0 的輿圖資料用 `YellowBiomeMultichoice`，所以寶箱通貨是 20%、山地碑牌是 60%；15% 和 50% 是舊節點。
+- **烏特雷的掉落**：Fubgun 說的任務物品，照字幕猜是符文探求者之喚；PoE2DB 沒有寫掉落來源，頁面標了 ⚠️。
+- **不同意見**：[Nway](https://www.youtube.com/watch?v=TcyiwYAXg9E) 用 3–4 個探險碑牌加 200% 譫妄刷普通地圖，10 張淨賺 38 神聖石，樣本太小沒有採用。
+
 ## 還沒確定
 
 - 5 個特殊節點的取得方式。
