@@ -93,6 +93,19 @@ Show
     PlayEffect Cyan Temp
     MinimapIcon 1 Cyan Diamond
 
+# [DS-6] 稀有單手錘，物品等級 81 以上：鑑定看有沒有「全部近戰技能等級 +4」。金框 = 只拿去賣
+Show
+    Class == "One Hand Maces"
+    Rarity Rare
+    ItemLevel >= 81
+    SetFontSize 42
+    SetTextColor 255 255 255 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 113 63 18 255
+    PlayAlertSound 2 220
+    PlayEffect Yellow Temp
+    MinimapIcon 1 Yellow Cross
+
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================

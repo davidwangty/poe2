@@ -26,8 +26,23 @@ Hide
     Class == "Bows" "Quivers" "Body Armours" "Boots" "Gloves" "Helmets" "Wands" "Foci" "Tower Shields" "Targes" "Crest Shields" "Sceptres" "Staves" "Crossbows" "Spears" "Bucklers" "One Hand Maces" "Two Hand Maces" "Talismans" "Quarterstaves" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "Amulets" "Rings" "Belts"
 `;
 
+/** 賣給雷霆大跳 (Thunderous Leap) 玩家的單手錘。+4 近戰技能等級只在物品等級 81 以上出現，權重 100，約 221 把稀有出 1 把 (PoE2DB One_Hand_Maces，2026-12-28)。tier = 未鑑定階級下限。 */
+const maceSaleRule = (id, tier = 0) => `# [${id}] 稀有單手錘，物品等級 81 以上${tier ? `、未鑑定階級 ${tier} 以上` : ''}：鑑定看有沒有「全部近戰技能等級 +4」。金框 = 只拿去賣
+Show
+    Class == "One Hand Maces"
+    Rarity Rare
+    ItemLevel >= 81${tier ? `\n    UnidentifiedItemTier >= ${tier}` : ''}
+    SetFontSize 42
+    SetTextColor 255 255 255 255
+    SetBorderColor 250 204 21 255
+    SetBackgroundColor 113 63 18 255
+    PlayAlertSound 2 220
+    PlayEffect Yellow Temp
+    MinimapIcon 1 Yellow Cross
+`;
+
 /** 滅世螺旋弓 T15 嚴格版：防具只在未鑑定階級夠高時才放回來，其餘交給 NeverSink。jewelTier = 戒指與項鍊、armourTier = 手套與鞋子、bodyTier = 胸甲與頭盔（null = 不放回） */
-const dfStrictRules = ({ level, jewelTier, armourTier, bodyTier }) => {
+const dfStrictRules = ({ level, jewelTier, armourTier, bodyTier, maceTier }) => {
   const style = (size) => `    SetFontSize ${size}
     SetTextColor 255 255 255 255
     SetBorderColor 56 189 248 255
@@ -71,6 +86,7 @@ ${bodyTier ? `
 # [DS-5] 稀有純閃避胸甲與頭盔：未鑑定階級 ${bodyTier} 以上
 ${rare('"Body Armours" "Helmets"', 80, bodyTier, true)}
 ` : ''}
+${maceSaleRule('DS-6', maceTier)}
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================
@@ -1573,6 +1589,7 @@ Show
     SetBackgroundColor 38 32 16 240
     MinimapIcon 2 Yellow Circle
 
+${maceSaleRule('DF-7')}
 # ==============================================================================
 # [BASE FILTER] 以下為官方 NeverSink PoE2 1.0 完整底座
 # ==============================================================================
@@ -1590,7 +1607,7 @@ Show
     match: /6-uber-plus-strict/i,
     out: 'filters/25-Infiltrator-Doomfletch-T15-Strictest.filter',
     stageTitle: 'T15 最嚴格 (NeverSink 1.0 Uber-Plus-Strict + 滅世螺旋弓置頂客製層)',
-    rules: dfStrictRules({ level: 'Uber-Plus-Strict', jewelTier: 4, armourTier: 5, bodyTier: null }),
+    rules: dfStrictRules({ level: 'Uber-Plus-Strict', jewelTier: 4, armourTier: 5, bodyTier: null, maceTier: 3 }),
   },
 
   gasArrowCampaign: {
