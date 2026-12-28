@@ -17,7 +17,7 @@
     "search": "node tools/cli.mjs search",
     "pob": "node tools/cli.mjs pob-import",
     "wiki": "node tools/cli.mjs web-fetch",
-    "test": "node tests/validate-guides.mjs && node tests/validate-filters.mjs && node tests/validate-site.mjs"
+    "test": "node tests/validate-guides.mjs && node tests/validate-filters.mjs && node tests/validate-weapon-sets.mjs && node tests/validate-site.mjs"
   },
   "engines": {
     "node": ">=22.0.0"

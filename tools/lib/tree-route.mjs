@@ -96,5 +96,7 @@ export function routeTargets(graph, startId, targets, synergyRe, ovMap) {
       }
     }
   }
-  return { order, edges, scope, points, wsPoints: { main: main.size - 1, ws1: wsSet[1].size, ws2: wsSet[2].size } };
+  // where each node really hangs: 0 = main tree (also when a weapon set took it first), 1 | 2 = that set only, 3 = in both sets separately
+  const modes = new Map([...scope.keys()].map((id) => [id, main.has(id) ? 0 : wsSet[1].has(id) && wsSet[2].has(id) ? 3 : wsSet[1].has(id) ? 1 : 2]));
+  return { order, edges, scope, modes, points, wsPoints: { main: main.size - 1, ws1: wsSet[1].size, ws2: wsSet[2].size } };
 }

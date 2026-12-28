@@ -456,7 +456,7 @@ export const BUILDS = [
       { nodeId: '52257', name: 'Conductive Embrace', zhName: '擁抱導電', label: '擁抱導電 (閃電抗性+10%)', zhStats: ['+10% 閃電抗性', '若你插槽中有至少 5 顆綠色輔助寶石，+2% 最大閃電抗性'], stage: 3, act: 6, nodes: [20649, 65290, 57069, 52257] },
       { nodeId: '6230', name: '[Jewel] Socket', zhName: '珠寶插槽 ④', label: '珠寶插槽 ④ (傷害綠寶石)', zhStats: ['插傷害綠寶石：攻擊速度、投射物傷害、弓傷害、攻擊傷害'], stage: 3, act: 6, nodes: [6230] },
       { nodeId: '2745', name: 'The Noble Wolf', zhName: '高貴之狼', label: '高貴之狼 (對印記異常+25%)', zhStats: ['增加 25% 你對帶有印記敵人施加的異常狀態的幅度', '技能增加 5% 精魂保留效用', '+10 敏捷'], stage: 3, act: 6, nodes: [2745] },
-      { nodeId: '30695', name: 'Vile Wounds', zhName: '惡性創傷', label: '惡性創傷 (對異常+33%傷)', zhStats: ['對受異常狀態影響的敵人增加 33% 擊中傷害'], stage: 3, act: 6, nodes: [60505, 19808, 30695] },
+      { nodeId: '30695', name: 'Vile Wounds', zhName: '惡性創傷', label: '惡性創傷 (對異常+33%傷)', zhStats: ['對受異常狀態影響的敵人增加 33% 擊中傷害'], stage: 3, act: 6, relines: ['60505'], nodes: [60505, 19808, 30695] },
       { nodeId: '17955', name: 'Careful Consideration', zhName: '小心翼翼', label: '小心翼翼 (武器組 II，閃避+100%)', zhStats: ['武器組 II（雙綠獠牙）專用點數', '若你近期被擊中，減少 30% 閃避值', '若你近期沒有被擊中，增加 100% 閃避值'], stage: 3, act: 6, ws: 2, nodes: [46402, 37220, 17955] },
     ],
   },

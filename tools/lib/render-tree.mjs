@@ -28,7 +28,7 @@ const WS_STYLE = {
 };
 const CLASS_ZH = { shadow: '暗影刺客', witch: '女巫', ranger: '遊俠', druid: '德魯伊' };
 
-function findStartId(graph, className) {
+export function findStartId(graph, className) {
   const want = CLASS_START_ALIAS[(className || 'ranger').toLowerCase()] || className.toUpperCase();
   for (const [id, n] of Object.entries(graph)) {
     if (n.n.toUpperCase() === want) return id;

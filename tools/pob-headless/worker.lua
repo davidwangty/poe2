@@ -104,6 +104,7 @@ function ops.nodes(req)
 			local o = calc({ addNodes = set }, req.full)
 			local r = nodeInfo(n); r.output = pick(o); out.add[#out.add + 1] = r
 			r.path = { }; for _, p in ipairs(n.path) do r.path[#r.path + 1] = p.id end
+			local root = n.pathRoot; r.from = root and root.id; r.line = root and root.allocMode or 0 -- line 1 or 2: only points of that weapon set can take this way
 		elseif n.alloc and (n.type == "Notable" or n.type == "Keystone" or (req.small and n.type == "Normal")) then
 			local set, c = { }, 0
 			for _, p in pairs(n.depends or { n }) do set[p] = true; c = c + 1 end
@@ -219,11 +220,30 @@ function ops.setgems(req)
 	build.skillsTab:ProcessSocketGroup(g); refresh(); return ops.info(req)
 end
 
+-- mode: 0 shared, 1 weapon set I, 2 weapon set II. Stops when the game would refuse the point: a node on the line of the other weapon set, or a shared point behind a
+-- weapon set line (PoB silently turns that line into shared points). Nodes on the way that are not in `add` are an error too, unless connect = true. docs/passive-point-rules.md
 function ops.alloc(req)
-	for _, id in ipairs(req.remove or { }) do local n = build.spec.nodes[id]; if n and n.alloc then build.spec:DeallocNode(n) end end
-	for _, id in ipairs(req.add or { }) do local n = build.spec.nodes[id]; if n and not n.alloc then build.spec.allocMode = req.mode or 0; build.spec:AllocNode(n) end end
-	build.spec.allocMode = 0
-	build.spec:BuildAllDependsAndPaths(); refresh(); return ops.info(req)
+	local spec, mode, was, named = build.spec, req.mode or 0, { }, { }
+	for _, id in ipairs(req.remove or { }) do local n = spec.nodes[id]; if n and n.alloc then spec:DeallocNode(n) end end
+	for id, n in pairs(spec.allocNodes) do was[id] = n.allocMode or 0 end
+	for _, id in ipairs(req.add or { }) do named[id] = true end
+	for _, id in ipairs(req.add or { }) do local n = spec.nodes[id]; if n and not n.alloc then spec.allocMode = mode; spec:AllocNode(n) end end
+	spec.allocMode = 0
+	local bad = { }
+	local function say(n, text) bad[#bad + 1] = n.id .. " " .. tostring(n.dn or n.name) .. " " .. text end
+	for id, n in pairs(spec.allocNodes) do
+		local m = n.allocMode or 0
+		if was[id] and was[id] ~= m then say(n, "was a point of weapon set " .. was[id] .. " and would become " .. m)
+		elseif not was[id] and not named[id] and not req.connect then say(n, "is on the way but not in the list") end
+	end
+	for id in pairs(named) do
+		local n = spec.nodes[id]
+		if not n then bad[#bad + 1] = id .. " is not in the tree"
+		elseif not n.alloc then say(n, "cannot be reached with points of kind " .. mode)
+		elseif not was[id] and mode > 0 and not n.ascendancyName and (n.allocMode or 0) ~= mode then say(n, "cannot be a weapon set point") end
+	end
+	if #bad > 0 then error("alloc: " .. table.concat(bad, "; "), 0) end
+	spec:BuildAllDependsAndPaths(); refresh(); return ops.info(req)
 end
 
 -- an empty text takes the item off
