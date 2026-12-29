@@ -7,7 +7,7 @@
 
 > [!KEY] 三個重點
 > 1. **傷害約三倍，生存約 1.8 倍。** 跟你現在的弓打同一個頂級頭目：60 秒平均每秒 108 萬變 302 萬，有效生命 30,200 變 55,000。
-> 2. **換完約 17 神聖，不用 100。** 再花約 6 神聖買兩枚普洛斯彼羅之幣、水井之心和 20 級剔骨，每秒平均到 514 萬。
+> 2. **換完約 17 神聖，不用 100。** 再花約 3 神聖買兩枚普洛斯彼羅之幣、水井之心和 20 級剔骨，每秒平均到 514 萬。
 > 3. **代價是要貼著王打。** 沒有偷取，清圖也比弓慢。少一把仁，傷害少 34%。
 
 <!-- legend -->
@@ -15,7 +15,7 @@
 ## 該不該換
 
 <!-- wide -->
-| 比什麼 | 你的弓 | 當天 | 加 6 神聖 |
+| 比什麼 | 你的弓 | 當天 | 加 3 神聖 |
 | --- | --- | --- | --- |
 | 用一次（萬） | 約 190 | 489–827 | 833–1,409 |
 | 每秒平均（萬） | 108 | 302 | 514 |
@@ -26,12 +26,12 @@
 | 一次能吃的混沌 | 3,000 | 16,700 | 16,700 |
 | 移動速度 | +42% | +42% | +42% |
 
-「加 6 神聖」是再加兩枚普洛斯彼羅之幣、水井之心和剔骨 20 級。「489–827 萬」的左邊是剛開打，右邊是盛怒 20 層、凋零 5 層、先祖強化都有的時候。兩邊的有效生命都算王被致盲、沒有耐力球。
+「加 3 神聖」是再加兩枚普洛斯彼羅之幣、水井之心和剔骨 20 級。「489–827 萬」的左邊是剛開打，右邊是盛怒 20 層、凋零 5 層、先祖強化都有的時候。兩邊的有效生命都算王被致盲、沒有耐力球。
 
 **撐不撐得住？** 用同樣的王模擬：3,000 萬血、每 0.7 秒打你一下。
 
 <!-- compact -->
-| 你躲掉多少 | 你的弓 | 當天 | 加 6 神聖 |
+| 你躲掉多少 | 你的弓 | 當天 | 加 3 神聖 |
 | --- | --- | --- | --- |
 | 完全不躲 | 贏 8% | 贏 63% | 贏 85% |
 | 躲掉一半 | 贏 48% | 贏 80% | 贏 92% |
@@ -57,7 +57,8 @@
 - [ ] **群魔殿 (The Pandemonius)，** 約 5 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPvWoEMQyEX-WY2oRlORLiLn2KFOmO43BsLRH4D0sOdyz77sEXAlskqiQ-zTCzQtRpF9gVpSqXDAsh35v7iITNILtEsHj_pMOby4FSydwFBnqrA7y6ynJ4ST2SwtztBPa0_nKXAwwWjkrtB3CABV1rZM_6MASX4zxP0_z0PB9h8OVipxEocYZ9nDaDwDLyBNjFRaHtvJ13nuNT_GV371ZfWutVh3ZX8W4z6iVurbT_qLjslRf-m4_5Br5Yx99BAQAA)。必要：冰冷抗性 60% 以上，**未汙染**，不然不能塗油。項鍊沒有孔。再塗油 **反抗 (Defiance)**，約 5.7 崇高。
 - [ ] **兩顆珠寶：** 藍寶石約 9–12 混沌石（[搜尋藍寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WQTQqDMBCF75K1FIyNRq_RZRFJNdKBNKb5KRXJ3TupFCx116wmb-a9j5mFOC98cKRZyGQ8TJo0xMk-WHFRksSM-NlI1E7CmCtYSbK3Aw3n5dMTekB5BOWlXRswoCyfRkEP_pAMXcFYyemxzmucfQgVZGLeAIE5Rc4ALiHROArlZMx2U-iRU84o43-lVEVZlxVl7CeE72S0sd1st27dbf6b0goLfv46pp500HBHRkzvBSmAfyZxAQAA)）：暴擊傷害加成 12% 以上、最大能量護盾 12% 以上、混沌傷害 8% 以上。紅寶石約 60 崇高起（[搜尋紅寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QywqDMBBF_yVrKb6ixs_otohEjTCQRptHqUj-vZNKwaKLZjW5uXNPZlZiLLfOkHol02xhUqQmRvRO804K4iNil1mgdnXdQqKPG8239atzNaA8grRCbw8woCxes4Qe7CU0tBmlRZXmLGHofXLpRODdAWFJiowBTMBh48ilET46TUnLmGVFWdL8mPJ3SJXFNGbs-JHqJKLxzW62beZ2d9-Vmmuwy88a1aScggcyfDhvfj_dz2sBAAA)）：暴擊傷害加成 12% 以上、劍的傷害 8% 以上、近戰擊中時獲得 1 層盛怒。加分：攻擊傷害。
 - [ ] **符文：** 菲恩絲的苦痛符文 <!--p:菲恩絲的苦痛符文-->12 崇高<!--/p-->、費爾羅的狩獵符文 <!--p:費爾羅的狩獵符文-->13 崇高<!--/p-->、特卡蒂靈魂核心四顆 <!--p:特卡蒂靈魂核心*4-->1.2 神聖<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->63 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3 崇高<!--/p-->。
-- [ ] **寶石：** 未切割的技能寶石 18 級一顆（詛亡低語）、19 級一顆（剔骨） <!--p:未切割的技能寶石（等級 19）-->9.8 崇高<!--/p-->，精魂寶石 18 級三顆 <!--p:未切割的精魂寶石（等級 18）*3-->27 崇高<!--/p-->，精魂寶石 16 級 <!--p:未切割的精魂寶石（等級 16）-->91 崇高<!--/p-->，德瑞索的熱情 <!--p:德瑞索的熱情-->5.7 崇高<!--/p-->。
+- [ ] **七顆技能寶石買現成的，** 等級、品質、孔都做好的，合計約 1 神聖。見 [技能寶石買現成的](#技能寶石買現成的)。
+- [ ] **德瑞索的熱情，** <!--p:德瑞索的熱情-->5.7 崇高<!--/p-->。
 - [ ] **未切割的輔助寶石：** 5 級三顆（處刑 III、盛怒鍛造 II、混沌專精）、4 級兩顆（噬亡者、極惡打擊 II）、3 級五顆（迷惑幽影、混沌同調、折射 II、機動性、先祖優勢）、2 級一顆（憤怒戰吼）、1 級兩顆（隱藏、孜孜不倦），再多一顆增幅光環 II。其他輔助你都有。
 - [ ] **藥劑和護符：** 一瓶終極魔力藥劑換掉契機 (Opportunity)，生命藥劑留著。護符第一個用岩石護符 (Stone Charm)，第二個用萌芽希望 (Nascent Hope) <!--p:萌芽希望-->46 崇高<!--/p-->，被冰凍時會讓能量護盾開始充能。第三格先放你的止血護符。
 - [ ] **完美工匠石** <!--p:完美工匠石-->109 崇高<!--/p-->，給剔骨開第五個輔助孔。其他技能開到四孔用高階工匠石，每顆約 1.6 崇高。
@@ -79,6 +80,7 @@
 | 能量護盾頭盔 | **不要** | 市集用滿品質算能量護盾，已汙染又沒滿品質的，實際比頁面低 |
 | 精華收割器 | 可以，但要有 1 孔 | 未汙染的一樣便宜，直接買未汙染的 |
 | 戒指、珠寶、懦夫的遺產 | 可以 | 買來不用改，照條件看數值就好 |
+| 技能寶石 | 可以，但等級、品質 20%、孔數要一次到位 | 剔骨品質 19% 以下，傷害少 32% |
 
 付錢前看四個地方：
 
@@ -88,6 +90,25 @@
 4. **孔裡已經插的符文** 會被你的符文蓋掉，它給的數值不要算進去。
 
 上面不敗亡者、仁、群魔殿、頭盔、精華收割器的連結已經鎖好這些狀態。
+
+### 技能寶石買現成的
+
+別人做失敗的已汙染寶石很便宜，輔助一樣能插能換。自己做一顆剔骨 20 級五孔要 <!--p:未切割的技能寶石（等級 20）-->3.47 神聖<!--/p--> 加 <!--p:完美工匠石-->109 崇高<!--/p-->。下面是 12-30 的即時最低價。
+
+<!-- wide -->
+| 寶石 | 等級、孔 | 價格 | 品質為什麼要 20% | 連結 |
+| --- | --- | --- | --- | --- |
+| **剔骨 (Eviscerate)** | 20 級，5 孔 | 10 混沌石 | 每顆狂怒球多打一次。19% 以下完全沒有，傷害少 32% | [搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOzQrCMBCE32XOOYjgJXefQkqJcZVgmtTsplhC3l1Sf8jFPc3wzQ5TwGIkM3RBnMXFAA0mm5M5e0JVkHUmaBwXx5aSEYLafhj6VL7UhAsUrs4LpQaGOnS2YHJsx8538kbT6Gkh_84F6P1OYTLPJqraOEd7J-Ff4lDrZ9mf0kc23snaVdZ2L-4rVFLuAAAA) |
+| **無畏突刺 (Engage)** | 17 級，5 孔 | 1 混沌石 | 只多暈眩。你原本那顆 6 級四孔也能用 | [搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOywrCMBBF_-Wus6gFEbL3K6SUWMcSzKN2psUS8u_SqiUbZzWXc2a4CSxGJoZOiIPYGKDB1E2juTpCVpBlIGicQ296gtp8hr6kHzHhBoW7dULjCprcFDHBW-7aIhdrT751NJP7eAH6cFLw5gVdV1ltnGP3IOHdOOb8bfXn6XMyzsqyH9RVXucN7Q8oC-oAAAA) |
+| **詛亡低語 (Whispers of the Damned)** | 18 級，4 孔 | 3 混沌石 | 強化的攻擊多 10% 混沌傷害 | [搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOvQ6CQBCEX4VMTYHEwlztO1gYQk5c5OL9ILsYyeXe3YBKaNxqZ-ebyUawaBkZKiL0YoKHAlMzDvpiCSmHTD1B4dQZ7mngLLSZdJQdtfN0Rb7kGeocf6T287k1VmiYjSpVGxnhDDf1Rm_WG7na0pPsh_NQu0MOp19QZZHyxefQ3El4JfYpfb_8U_oYtTUyrYGySPO8AZQ0GlX6AAAA) |
+| **戰爭之旗 (War Banner)** | 18 級，4 孔 | 1 混沌石 | 保留效用 +10%，少吃精魂 | [搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOwQrCMBBEf0XmnEMtHiRHf8KDlLLWVYJpWrNbsYT8u7Rq6cU57fBmhk0QJR0ENqHr1XUBFsLNEOnsGdlAx55hcaS4OVAIHGHmjsCe0o9SuMDg6rxynECVq5VNaJ009cqvzhu3tecn-08uwG73Bi29YMsim5lL19xZZUnscv5-9mf0MZB3Oi6FssiT3jSxvULuAAAA) |
+| **鬼魂之舞 (Ghost Dance)** | 18 級，1 孔 | 5 崇高 | 保留效用 +20%，少吃精魂 | [搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOzQrCMBCEX0XmnEPtSXIWfAgpJcZVg2lSuxuxhLy7tP714px2-GaGzWAxkhg6I_biYoAGk02DOXhCUZCxJ2jsLpFltTXBEtRcYuh9_mATjlA4OS80TKApzcJmdI5tu_CL80xd6-lO_pUL0OuNQmce0HVV1Mw52isJ_xKlvF_7M3pLxjsZv4W6KpOeVclD0O8AAAA) |
+| **充能調節 (Charge Regulation)** | 18 級，1 孔 | 1 混沌石 | 每顆能量球多 2% 傷害 | [搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOOw7CMBBEr4KmdhFSIbfcgBZF0RKWYOF8yK4jIst3Rwm_NEy1o3kz2ghR0iCwEV2vrmthIVyFgU6ekQx06hkW-ysNNW8OXAdPC2eWqsAe4wei9gyDi_PKwxwUqVjZiMZJVa786qy5KT2P7F9cC7vdGTT0gM2zZJZcuurGKj8ipfeDf0bvgbzT6VvIszTrCRk6xQ71AAAA) |
+| **凋零光環 (Withering Presence)** | **剛好 16 級，** 2 孔 | 1 混沌石 | 凋零疊得比較快 | [搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWOvQ7CMBCDXwV5zgAMDHkKNgZUVSEcJSJNS-5SUUV5d9Ty14WbbPnzyRksRhJDZ3S9uC5Ag8mmaE6eUBRk7AkaBydXii40q30kpmAJau4y9DF_KBPOULg4LxSnoCrVwma0jm298AvZUFt7Gsi_uAC92Sm05jGJouacO3sj4S-xLeW98M_TezLeyfgrrMt0TybVXr_2AAAA) |
+
+**凋零光環不要買 17 級以上，** 智慧會不夠。**步入陰影不用買，** 它是刺客昇華給的，90 級自動有 5 孔。
+
+剔骨 21 級、品質 20% 約 115 混沌石（5 神聖），傷害只再多 8%，之後有錢再換。
 
 ### 不敗亡者第三條選哪種
 
@@ -172,7 +193,7 @@
 | **0.** 換完當天，剔骨 19 級 | 約 17 神聖 | 489–827 | 302 |
 | **1.** 兩枚普洛斯彼羅之幣，都要「機率加倍」 | 約 2 神聖 | 736–1,246 | 455，+51% |
 | **2.** 水井之心 (Heart of the Well)，暴擊傷害加攻擊傷害 | 0.6 神聖起 | 770–1,301 | 475，+4% |
-| **3.** 剔骨 20 級，Lv 90、力量敏捷 86 | <!--p:未切割的技能寶石（等級 20）-->3.47 神聖<!--/p--> | 833–1,409 | 514，+8% |
+| **3.** 剔骨 20 級，Lv 90、力量敏捷 86 | 約 10 混沌石，[買現成的](#技能寶石買現成的) | 833–1,409 | 514，+8% |
 | **4.** 升到 Lv 96，點枯萎 | 練等 | 846–1,516 | 555，+8% |
 | **5.** 精華收割器，汙染 +1 最大狂怒球 | 約 18 神聖 | 1,155–2,069 | 605，+9% |
 
