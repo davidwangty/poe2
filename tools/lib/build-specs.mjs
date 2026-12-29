@@ -558,7 +558,7 @@ export const BUILDS = [
         { en: 'Withering Presence', from: 1, text: '30 精魂。16 級就好。', supports: ['Prolonged Duration II', 'Chaos Mastery'] },
       ],
       slots: {
-        'Weapon 1': { unique: 'Benevolence', text: '混沌傷害越高越好，插菲恩絲的苦痛符文' }, 'Weapon 2': { unique: 'Benevolence', text: '第二把，同樣選法' },
+        'Weapon 1': { unique: 'Benevolence', text: '混沌傷害越高越好，插菲恩絲的苦痛符文' }, 'Weapon 2': { unique: 'Benevolence', text: '第二把，同樣選法，插費爾羅的狩獵符文' },
         'Weapon 1 Swap': { unique: 'Greentusk', text: '補狂怒球，你已經有' }, 'Weapon 2 Swap': { unique: 'Greentusk', text: '補狂怒球，你已經有' },
         'Body Armour': { unique: 'Morior Invictus', text: '每孔精魂 12 以上、每孔全元素抗性 8% 以上' }, Belt: { unique: "Coward's Legacy", text: '一直算貧血' },
         Amulet: { unique: 'The Pandemonius', text: '塗油反抗；冰緩的敵人會被致盲' }, Gloves: { unique: 'Essentia Sanguis', text: '之後換有狂怒球上限 +1 的' },

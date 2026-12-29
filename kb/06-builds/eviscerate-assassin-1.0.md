@@ -6,8 +6,8 @@
 先用無畏突刺戳一下拿狂怒球，再用 **剔骨 (Eviscerate)** 傳送到敵人身邊連砍。兩把 **仁 (Benevolence)** 給傷害，能量護盾、偏斜和 **鬼魂之舞 (Ghost Dance)** 讓你活下來。這頁寫的是同一隻 Lv 93 角色怎麼換，每一步先後都排好。
 
 > [!KEY] 三個重點
-> 1. **傷害約三倍，生存約 1.8 倍。** 跟你現在的弓打同一個頂級頭目：60 秒平均每秒 108 萬變 309 萬，有效生命 30,200 變 55,300。
-> 2. **換完約 17 神聖，不用 100。** 再花約 4 神聖買水井之心和 20 級剔骨，加上打王掉的兩枚金幣，每秒平均到 444 萬。
+> 1. **傷害約三倍，生存約 1.9 倍。** 跟你現在的弓打同一個頂級頭目：60 秒平均每秒 108 萬變 302 萬，有效生命 30,200 變 56,800。
+> 2. **換完約 17 神聖，不用 100。** 再花約 4 神聖買水井之心和 20 級剔骨，加上打王掉的兩枚金幣，每秒平均到 434 萬。
 > 3. **代價是要貼著王打。** 沒有偷取，清圖也比弓慢。少一把仁，傷害少 34%。
 
 <!-- legend -->
@@ -17,16 +17,16 @@
 <!-- wide -->
 | 比什麼 | 你的弓 | 當天 | 加 4 神聖 |
 | --- | --- | --- | --- |
-| 用一次（萬） | 約 190 | 500–845 | 699–1,182 |
-| 每秒平均（萬） | 108 | 309 | 444 |
+| 用一次（萬） | 約 190 | 489–827 | 683–1,155 |
+| 每秒平均（萬） | 108 | 302 | 434 |
 | 440 萬血的 T15 王 | 3.5 秒 | 1.9 秒 | 1.7 秒 |
-| 有效生命 | 30,200 | 55,300 | 55,300 |
+| 有效生命 | 30,200 | 56,800 | 56,800 |
 | 一次能吃的物理 | 2,600 | 6,800 | 6,800 |
 | 一次能吃的元素 | 9,300 | 23,300 | 23,300 |
-| 一次能吃的混沌 | 3,000 | 13,500 | 13,500 |
+| 一次能吃的混沌 | 3,000 | 16,700 | 16,700 |
 | 移動速度 | +42% | +42% | +42% |
 
-「加 4 神聖」是再加兩枚金幣、水井之心和剔骨 20 級。「500–845 萬」的左邊是剛開打，右邊是盛怒 20 層、凋零 5 層、先祖強化都有的時候。兩邊的有效生命都算王被致盲、沒有耐力球。
+「加 4 神聖」是再加兩枚金幣、水井之心和剔骨 20 級。「489–827 萬」的左邊是剛開打，右邊是盛怒 20 層、凋零 5 層、先祖強化都有的時候。兩邊的有效生命都算王被致盲、沒有耐力球。
 
 **撐不撐得住？** 用同樣的王模擬：3,000 萬血、每 0.7 秒打你一下。
 
@@ -51,17 +51,17 @@
 - [ ] **不敗亡者 (Morior Invictus)，** 約 8–9 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2Ry2rDMBBFfyXMWhS_5Nj6gdJFN92WYFR5XIbKkqNHaDD696KUBkMS6KzE3JkzV9wVfJAhehAr2CWQNSDAo4pOfmiExMDIGUHAq3Vk3e7FnEjleQbhvGTh2Ukz7t7wU2qSwC48D-J9_RuQZgQGE-mA7legEQTg96JJUXjKC0NTtnVT8r6sgMFJ6ojZ0UwGRFklBiP5bGgEMUntMbG7lIr3dctLvi9vKN2_ITWv6q7d9x2_gdRFcQdzSIfN_1bAY6RlRhOGTXPzdNHg4K36wuCv6CalxGAmrx5szeScdfnqJqmLgZySl0YFmui-ntE5jQfoY5SawvnqpSpSrh9xzyn4HAIAAA)。必要：**4 孔**，每孔精魂 12 以上，每孔全元素抗性 8% 以上，增加防禦 300% 以上，**品質 20% 以上**。已汙染可以買，未汙染的要 16 神聖起。四孔合計是精魂 48、全抗 32%。每孔精魂 11 就差 3 點，開不齊技能。加分：增加防禦 350% 以上，有效生命 +10%。[搜尋好的](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2RTWrDMBCFrxJmLUpkW06sC5Quuum2BKPK4zJUlhz9hAajuxelNBiSQGcl5s1888RbIEQVUwC5gJsjOQsSAurk1YdByAysmhAkvDpPzm9e7Il0mWcQz3MRnr2yw-YNP5UhBezCCyDfl78BZQdgMJKJ6H8FGkACfs-GNMWnstA3vK0bLjpeAYOTMgmLo4ksSF5lBgOFYmgAOSoTMLO7lEp0dSu42PEbSvdvSC2qet_uur24gdRiewdzyIfV_xbAY6J5Qhv7VXP19MliH5z-whiu6CbnzGCioB9sTeS98-XqKqmLgZJSUFZHGum-XtAljQfoY1KG4vnqpdrmUj-LYp7hHAIAAA)，約 9–10 神聖。
 - [ ] **精華收割器 (Essentia Sanguis)，** 約 10–15 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPwUoEQQxEf2Wp81y89l1_wIMHWZbYm5HgdLpN0oIM_e_SC8IIbk6peklB7fCg6I60o7aQqkhwzt3obWOMBUqFkfDozhpCp2fS9y6OBfHdJnnqFvLFpxejNu0Z6Eiv--8B6RULVtmCbYLzOB_kDv7s0gprXA7mYbWufPGaPzhuuogiPYwxFhTxfOcrV7Pegq9_qq20-a1WEbNq96iT5pBV_udzfgAHHSB3OQEAAA)。必要：隱秘裹手底材、**1 孔**。數值不挑。不要買符文大師底材，那個約 0.84 神聖。
 - [ ] **紫晶戒指 A，** 約 1–2 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACpWRwWrDMAyGX2X8Z1MS2Vlq3_YKu45SvMbdBK6TxXZZCH73kZVBRnrYdJKQ9P3o14yYbMoRZkY_JO4DDKI75dG-eocikKbBweDp4tL7FNPDM4c3iO-1CPMy_wzY0EHgzD658dbgDgbuc_B84rRbFo6StJaqrZSEwNX67BbhCweYuqqKQMdxEe5gztZHV8R9jGypIUWq3WDkPyi0b1Stq3oDoebPENIk1f6RGr296B7lUA4rl27uHVf1Kh3tyGn69ZnQhxz4IzuUJb4AcxXdib4BAAA)。必要：生命 100 以上、火焰抗性 30% 以上、智慧 25 以上、混沌抗性 15% 以上。戒指沒有孔。加分：附加冰冷傷害 12–20，傷害 +5%；魔力。
-- [ ] **戒指 B 不用買，** 用你那顆附加 18–30 物理傷害、閃電抗性約 33% 的 **紅玉戒指 (Ruby Ring)**。比紫晶戒指多 5% 傷害，有效生命只少 1%，混沌抗性 69 變 59。沒有它才買紫晶戒指，約 35 崇高，[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QwQ6CMAyGX8XsTAxswISbr-DVEDJhaJMxkBUjIby7RWKCkYM7tX_7f3-6kTlU2DuWjqxpERrLUuZ00XfqYjSbPIZDq0k71hpvg8PdCeyVeW8buc7jZ0HZkuQKDOpuGUBJsn62BgrA_WzIBU8SEUo_FLT7UKbXc3ANlBr4PqWV4OZgclbKOD152xghecRDHsofDD_8TQliGQgZiy1KtEHJpmx14HJ4vupXZac6wOHrU21jewt3Cpnm9wJ6L22FeQEAAA)：生命、火焰抗性、閃電抗性。
+- [ ] **戒指 B 不用買，** 用你那顆附加 18–30 物理傷害、閃電抗性約 33% 的 **紅玉戒指 (Ruby Ring)**。比紫晶戒指多 5% 傷害，有效生命差不多，混沌抗性 75% 變 72%。沒有它才買紫晶戒指，約 35 崇高，[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QwQ6CMAyGX8XsTAxswISbr-DVEDJhaJMxkBUjIby7RWKCkYM7tX_7f3-6kTlU2DuWjqxpERrLUuZ00XfqYjSbPIZDq0k71hpvg8PdCeyVeW8buc7jZ0HZkuQKDOpuGUBJsn62BgrA_WzIBU8SEUo_FLT7UKbXc3ANlBr4PqWV4OZgclbKOD152xghecRDHsofDD_8TQliGQgZiy1KtEHJpmx14HJ4vupXZac6wOHrU21jewt3Cpnm9wJ6L22FeQEAAA)：生命、火焰抗性、閃電抗性。
 - [ ] **能量護盾頭盔，** 7 混沌石起。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWR227CMAyG38XXFaItUJZXmRDKUnez1iat4yBQlXefEiQoGs2V7d_-fMgMXrQED2oGNwo5Cwo8msD6q0eIRdY9qM8Z5DYiKNC2hQI66gX5LlALCvA69mRINqngvD82u7o8NHso4KL7gKnBQBZUdYwFtOQTvwXV6d5jLN5C6rqp9tWu2jX_KPX2DeUUT4vB7gOfF_7CZM0kt5etrbPB0hTy1kYLfjt-zdA8uMCbH-wHFIgxFoBToHFAK2t9gsWzd-YXxT-GL1Ph062P28xinFYoZCVn6yuosqryr_AzUqZIi9dH5OOQgQN5s0I0jjmMkm63WDCfEXIls-M11WtrhDp6r6f3BwTJycJXAgAA)。必要：**1 孔**、**未汙染**，能量護盾 380 以上、暴擊率 28% 以上、火焰抗性 30% 以上，需求不超過智慧 122、力量 112、敏捷 96。底材不限。市集的能量護盾是用滿品質算的，品質不到 20% 要自己用護甲片補。加分：能量護盾 450 以上，有效生命 +9%。
 - [ ] **懦夫的遺產 (Coward's Legacy)，** 約 15 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACjXOwQrCMBCE4Vcpc_EShAYRmqNe9QmkyNpsZWGbliZVSsm7SxTPHzP8G2KitES4DeOUZAxwiNwtMz2UkQ0CDQyH8_im2e9ideEndSsM0joVuJJodWJNMN-vCHfb_kjBw6AXTTz_QDwcZJhUOkn7MrjXh_poG9s0FgYv0oVLzSABzmYDL7G0eLieNHJuc5s_-hEhoLcAAAA)。必要：**2 個護符欄位**。其他數值不挑。最便宜的常常只有 1 個欄位。它讓你一直算貧血，處刑 III 和殺手本能都靠它。
 - [ ] **群魔殿 (The Pandemonius)，** 約 5 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPvWoEMQyEX-WY2oRlORLiLn2KFOmO43BsLRH4D0sOdyz77sEXAlskqiQ-zTCzQtRpF9gVpSqXDAsh35v7iITNILtEsHj_pMOby4FSydwFBnqrA7y6ynJ4ST2SwtztBPa0_nKXAwwWjkrtB3CABV1rZM_6MASX4zxP0_z0PB9h8OVipxEocYZ9nDaDwDLyBNjFRaHtvJ13nuNT_GV371ZfWutVh3ZX8W4z6iVurbT_qLjslRf-m4_5Br5Yx99BAQAA)。必要：冰冷抗性 60% 以上，**未汙染**，不然不能塗油。項鍊沒有孔。再塗油 **反抗 (Defiance)**，約 5.7 崇高。
 - [ ] **兩顆珠寶：** 藍寶石約 9–12 混沌石（[搜尋藍寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WQTQqDMBCF75K1FIyNRq_RZRFJNdKBNKb5KRXJ3TupFCx116wmb-a9j5mFOC98cKRZyGQ8TJo0xMk-WHFRksSM-NlI1E7CmCtYSbK3Aw3n5dMTekB5BOWlXRswoCyfRkEP_pAMXcFYyemxzmucfQgVZGLeAIE5Rc4ALiHROArlZMx2U-iRU84o43-lVEVZlxVl7CeE72S0sd1st27dbf6b0goLfv46pp500HBHRkzvBSmAfyZxAQAA)）：暴擊傷害加成 12% 以上、最大能量護盾 12% 以上、混沌傷害 8% 以上。紅寶石約 60 崇高起（[搜尋紅寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QywqDMBBF_yVrKb6ixs_otohEjTCQRptHqUj-vZNKwaKLZjW5uXNPZlZiLLfOkHol02xhUqQmRvRO804K4iNil1mgdnXdQqKPG8239atzNaA8grRCbw8woCxes4Qe7CU0tBmlRZXmLGHofXLpRODdAWFJiowBTMBh48ilET46TUnLmGVFWdL8mPJ3SJXFNGbs-JHqJKLxzW62beZ2d9-Vmmuwy88a1aScggcyfDhvfj_dz2sBAAA)）：暴擊傷害加成 12% 以上、劍的傷害 8% 以上、近戰擊中時獲得 1 層盛怒。加分：攻擊傷害。
-- [ ] **符文：** 菲恩絲的苦痛符文兩顆 <!--p:菲恩絲的苦痛符文*2-->23 崇高<!--/p-->、特卡蒂靈魂核心三顆 <!--p:特卡蒂靈魂核心*3-->0.9 神聖<!--/p-->、狡兔魔偶 <!--p:狡兔魔偶-->81 崇高<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->63 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3 崇高<!--/p-->。
+- [ ] **符文：** 菲恩絲的苦痛符文 <!--p:菲恩絲的苦痛符文-->12 崇高<!--/p-->、費爾羅的狩獵符文 <!--p:費爾羅的狩獵符文-->13 崇高<!--/p-->、特卡蒂靈魂核心四顆 <!--p:特卡蒂靈魂核心*4-->1.2 神聖<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->63 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3 崇高<!--/p-->。
 - [ ] **寶石：** 未切割的技能寶石 18 級一顆（詛亡低語）、19 級一顆（剔骨） <!--p:未切割的技能寶石（等級 19）-->9.8 崇高<!--/p-->，精魂寶石 18 級三顆 <!--p:未切割的精魂寶石（等級 18）*3-->27 崇高<!--/p-->，精魂寶石 16 級 <!--p:未切割的精魂寶石（等級 16）-->91 崇高<!--/p-->，德瑞索的熱情 <!--p:德瑞索的熱情-->5.7 崇高<!--/p-->。
 - [ ] **未切割的輔助寶石：** 5 級三顆（處刑 III、盛怒鍛造 II、混沌專精）、4 級兩顆（噬亡者、極惡打擊 II）、3 級五顆（迷惑幽影、混沌同調、折射 II、機動性、先祖優勢）、2 級一顆（憤怒戰吼）、1 級兩顆（隱藏、孜孜不倦），再多一顆增幅光環 II。其他輔助你都有。
 - [ ] **藥劑和護符：** 一瓶終極魔力藥劑換掉契機 (Opportunity)，生命藥劑留著。護符第一個用岩石護符 (Stone Charm)，第二個用萌芽希望 (Nascent Hope) <!--p:萌芽希望-->46 崇高<!--/p-->，被冰凍時會讓能量護盾開始充能。第三格先放你的止血護符。
 - [ ] **完美工匠石** <!--p:完美工匠石-->109 崇高<!--/p-->，給剔骨開第五個輔助孔。其他技能開到四孔用高階工匠石，每顆約 1.6 崇高。
-- [ ] **約 100 萬金幣。** 一般天賦 135 點約 74 萬，昇華 8 點約 22 萬。這是估計，⚠️待遊戲內驗證。
+- [ ] **約 100 萬金幣。** 一般天賦 137 點（Lv 94）約 75 萬，昇華 8 點約 22 萬。這是估計，⚠️待遊戲內驗證。
 - [ ] **一把能給 8 點昇華的試煉鑰匙。** 沒有它，不要開始退點。
 
 **你已經有的：** 兩把綠獠牙 (Greentusk)、現在的鞋子、上面那顆紅玉戒指、擊中致盲的翡翠珠寶、無畏突刺和它的輔助。
@@ -74,7 +74,7 @@
 | 裝備 | 已汙染 | 買錯會怎樣 |
 | --- | --- | --- |
 | 不敗亡者 | **可以，** 但品質要 20% 以上、4 孔 | 品質 0% 又補不了，有效生命少 13% |
-| 兩把仁 | 可以，但要有 1 孔 | 沒有孔就插不了符文，兩把都沒有，傷害少 17%。品質 0% 只少 3% |
+| 兩把仁 | 可以，但要有 1 孔 | 沒有孔就插不了符文，兩把都沒有，傷害少 15%。品質 0% 只少 3% |
 | 群魔殿 | **不行** | 不能塗油，有效生命少 15% |
 | 能量護盾頭盔 | **不要** | 市集用滿品質算能量護盾，已汙染又沒滿品質的，實際比頁面低 |
 | 精華收割器 | 可以，但要有 1 孔 | 未汙染的一樣便宜，直接買未汙染的 |
@@ -96,7 +96,7 @@
 | 第三條（每孔） | 四孔合計的效果 | 起價 |
 | --- | --- | --- |
 | 全域護甲、閃避和能量護盾 9–12% | 有效生命 +16–18% | 70 神聖 |
-| 混沌抗性 10–13% | 有效生命 +7%，混沌抗性從 59% 補滿到 75%，單次混沌傷害能多承受 64% | 28 神聖 |
+| 混沌抗性 10–13% | 有效生命 +1%。省下的三孔改插高階鍛鐵符文，合計 +15% | 28 神聖 |
 | 最大生命 45–60 | 有效生命 +4% | 29 神聖 |
 | 最大魔力 50–60 | 魔力多約 210，生存不變 | 9 神聖 |
 | 暈眩門檻 70–90 | 暈眩門檻 +15% | 9 神聖 |
@@ -104,7 +104,7 @@
 | 每秒生命回復、物品稀有度 | 傷害和有效生命都不變 | 沒查 |
 
 - **推薦：** 9 神聖那一檔，優先挑魔力。
-- **有多的預算：** 混沌抗性那種多 19 神聖，再把一顆特卡蒂靈魂核心換成高階鍛鐵符文，有效生命合計 +13%。
+- **有多的預算：** 混沌抗性那種多 19 神聖，胸甲再改插三顆高階鍛鐵符文和一顆崇敬基準符文，有效生命合計 +15%。
 - **注意負數：** 市集上也有「減少」能力值、防禦、生命、魔力，或「增加」受到的暴擊傷害。便宜得奇怪就先看是不是這種。
 
 ### 裝備附帶的技能等級
@@ -119,8 +119,8 @@
 <!-- wide -->
 | 裝備 | 孔數 | 插什麼 |
 | --- | --- | --- |
-| 不敗亡者 | 4 | 特卡蒂靈魂核心兩顆、狡兔魔偶、崇敬基準符文 |
-| 兩把仁 | 各 1 | 菲恩絲的苦痛符文 |
+| 不敗亡者 | 4 | 特卡蒂靈魂核心三顆、崇敬基準符文 |
+| 兩把仁 | 各 1 | 一把菲恩絲的苦痛符文，另一把費爾羅的狩獵符文 |
 | 頭盔 | 1 | 特卡蒂靈魂核心 |
 | 手套 | 1 | 高階肉體符文 |
 
@@ -139,7 +139,7 @@
 <!-- wide -->
 | 你的裝備 | 傷害 | 有效生命 | 怎麼做 |
 | --- | --- | --- | --- |
-| 紅玉戒指（附加 18–30 物理傷害），放戒指 B | 已算在內 | 已算在內 | **留著用。** 比紫晶戒指多 5% 傷害，有效生命少 1% |
+| 紅玉戒指（附加 18–30 物理傷害），放戒指 B | 已算在內 | 已算在內 | **留著用。** 比紫晶戒指多 5% 傷害，有效生命差不多 |
 | 手套，瓦爾裹手 (Vaal Wraps) | +3% | 0% | 可以先頂著，但閃電抗性剩 59%，智慧 114 不夠凋零光環的 116。精華收割器很便宜，直接買 |
 | 兩顆舊珠寶（紅寶石、藍寶石） | −8% | −2% | 先頂著，有錢再換 |
 | 磨難之軛 (Yoke of Suffering) | +15% | −25% | 不用。冰冷抗性剩 45% |
@@ -160,7 +160,7 @@
 5. **穿裝備。** 先穿手套、項鍊、戒指 A 補智慧，再戴頭盔。武器組 I 放兩把仁，武器組 II 放兩把綠獠牙。
 6. **插技能，開四個精魂技能。** 剩餘精魂要是 0 以上。
 7. **設武器組。** 剔骨只勾 I，無畏突刺只勾 II。勾錯會讓傷害少很多。
-8. **對數字：** 火焰、冰冷、閃電抗性 75%，混沌抗性約 69%（戒指 B 用你的紅玉戒指是 59%），生命約 1,880，能量護盾約 4,600，力量和敏捷都 80 以上。
+8. **對數字：** 火焰、冰冷、閃電抗性 75%，混沌抗性約 75%（戒指 B 用你的紅玉戒指是 72%），生命約 1,880，能量護盾約 4,600，力量和敏捷都 80 以上。
 9. **先打低階輿圖 5 張，** 把「戳、砍」的節奏練熟，再回 T15。
 
 ## 之後的升級順序
@@ -169,15 +169,16 @@
 
 | 步驟 | 花費 | 用一次 | 每秒平均 |
 | --- | --- | --- | --- |
-| **0.** 換完當天，剔骨 19 級 | 約 17 神聖 | 500–845 | 309 |
-| **1.** 兩枚普洛斯彼羅之幣 | 打傳奇頭目掉 | 619–1,048 | 393，+27% |
-| **2.** 水井之心 (Heart of the Well)，暴擊傷害加攻擊傷害 | 0.6 神聖起 | 648–1,095 | 411，+5% |
-| **3.** 剔骨 20 級，Lv 90、力量敏捷 86 | <!--p:未切割的技能寶石（等級 20）-->3.47 神聖<!--/p--> | 699–1,182 | 444，+8% |
-| **4.** 升到 Lv 96，點枯萎 | 練等 | 712–1,276 | 480，+8% |
-| **5.** 精華收割器，汙染 +1 最大狂怒球 | 約 18 神聖 | 962–1,725 | 549，+14% |
+| **0.** 換完當天，剔骨 19 級 | 約 17 神聖 | 489–827 | 302 |
+| **1.** 兩枚普洛斯彼羅之幣 | 打傳奇頭目掉 | 605–1,025 | 384，+27% |
+| **2.** 水井之心 (Heart of the Well)，暴擊傷害加攻擊傷害 | 0.6 神聖起 | 633–1,070 | 402，+5% |
+| **3.** 剔骨 20 級，Lv 90、力量敏捷 86 | <!--p:未切割的技能寶石（等級 20）-->3.47 神聖<!--/p--> | 683–1,155 | 434，+8% |
+| **4.** 升到 Lv 96，點枯萎 | 練等 | 696–1,247 | 469，+8% |
+| **5.** 精華收割器，汙染 +1 最大狂怒球 | 約 18 神聖 | 940–1,686 | 537，+14% |
 
 - **第 1 步：** 要的是「消耗狂怒球使你的技能獲得的增益有 20–25% 機率加倍」那一枚。另一枚隨意，擴散傷害對清圖有用。
 - **第 2 步：** [搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzXMQQqAIBBG4avIv-4Erlt0gxbRYqqJBFPRcRHi3dOg7fvgFSQhyQm6wAcx3kEj8Z4jbZZRBzi6ubWJKYryp5KL1czWYoA8odNo6PbuaKG_2mopP9GXT2OFY4e1rvUFUnQ6QXMAAAA)。換掉翡翠珠寶。致盲還有群魔殿負責。
+- **第 4 步，怕死就先點別的：** Lv 94 和 95 先點 #41017 下面的兩個致盲效果小點（#1801、#60），有效生命各多約 3.5%。枯萎延到 Lv 98。
 - **第 5 步，可以不買：** [搜尋手套](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWOywrCQAxFf6VkXUTBZ_f6A124EJHYphqYpmWSKUjpv5tBJLtzby5nBjW0pFDNMIzGg0AFSk2K-AwESwmCPTk7q5IYY1GjvBIrlGCfMSeXFI0nKq4Rx4zzoO_d5n8BpXXccTCKv4BbxyTNG8VWuf_Yrg_H_WnnvQlDoqzTs7ts3KBlzTL-02FQWu5-XyADMTW4AAAA)。存滿 5 顆球再砍才多 35%。實戰有 3 顆就該砍，平均只多 14%。
 
 做到第 4 步約 21 神聖，加手套約 39 神聖。剩下的錢先留著。
@@ -365,7 +366,7 @@ Lv 93 是共用 101 點，再加武器組 I 和 II 各 15 點。Lv 96 共用 104
 
 ### 要退的點
 
-除了最開頭的兩個攻擊傷害小點，其他 135 點全部退掉。
+除了最開頭的兩個攻擊傷害小點，其他 137 點（Lv 94）全部退掉。
 
 新舊天賦有 39 點在同一個位置，但其中 10 點要換線（共用、I、II 互換）。想省點數慢慢換，很容易卡在接不上的地方，所以直接全退比較安全。省下來的金幣最多約 20 萬。
 
@@ -394,10 +395,10 @@ Lv 93 是共用 101 點，再加武器組 I 和 II 各 15 點。Lv 96 共用 104
 <!-- wide -->
 | 部位 | 裝什麼 | 符文、塗油 |
 | --- | --- | --- |
-| 武器組 I | 兩把仁 (Benevolence)，附加混沌傷害越高越好 | 各一顆菲恩絲的苦痛符文 |
+| 武器組 I | 兩把仁 (Benevolence)，附加混沌傷害越高越好 | 一把菲恩絲的苦痛符文，另一把費爾羅的狩獵符文 |
 | 武器組 II | 兩把綠獠牙 (Greentusk)，你已經有 | 不用改 |
 | 頭盔 | 能量護盾頭盔：能量護盾 380–450、暴擊率、火焰抗性 | 特卡蒂靈魂核心 |
-| 胸甲 | 不敗亡者 (Morior Invictus)：每孔精魂 12、全抗 8% 以上 | 特卡蒂靈魂核心兩顆、狡兔魔偶、崇敬基準符文 |
+| 胸甲 | 不敗亡者 (Morior Invictus)：每孔精魂 12、全抗 8% 以上 | 特卡蒂靈魂核心三顆、崇敬基準符文 |
 | 手套 | 精華收割器 (Essentia Sanguis) | 高階肉體符文 |
 | 鞋子 | 你現在的 | 不用改 |
 | 項鍊 | 群魔殿 (The Pandemonius)：冰冷抗性越高越好，數字用 93% | 塗油反抗 (Defiance) |
@@ -407,7 +408,8 @@ Lv 93 是共用 101 點，再加武器組 I 和 II 各 15 點。Lv 96 共用 104
 
 - **群魔殿會自動冰緩身邊的敵人，** 你打中冰緩的敵人就會致盲他。戒指上有「攻擊附加冰冷傷害」更保險。
 - **胸甲四孔都要插滿。** 不敗亡者是照「每個插了東西的孔」給精魂和抗性。
-- **想省錢：** 胸甲改插四顆高階鍛鐵符文，有效生命少 15%，混沌抗性剩 43%。
+- **同一種符文插不了兩把：** 菲恩絲的苦痛符文和費爾羅的狩獵符文都標「限 1」，全身只能各一顆。特卡蒂靈魂核心沒有這個限制。
+- **想省錢：** 胸甲改插四顆高階鍛鐵符文，有效生命少 16%，混沌抗性剩 43%。
 - **不要用你的磨難之軛 (Yoke of Suffering)：** 傷害多 15%，但有效生命少 25%，冰冷抗性掉到 45%。
 
 ### 商人和倉庫搜尋字
