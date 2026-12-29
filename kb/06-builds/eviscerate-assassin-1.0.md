@@ -1,112 +1,155 @@
-<!-- meta: updated=2026-12-26; version=1.0.1; time=12 分鐘; for=玩滅世螺旋弓、Lv 82 以上，想改玩剔骨的潛伏者 -->
+<!-- meta: updated=2026-12-29; version=1.0.1; time=13 分鐘; for=玩滅世螺旋弓、Lv 90 以上、已經拿滿 8 點昇華，想換成雙仁剔骨的潛伏者 -->
 <!-- companion: companion-data-eviscerate-assassin.js | EVISCERATE_TREE_DATA | COMPANION_EVISCERATE | eviscerate-assassin-tree-data.js -->
 
-# 剔骨刺客：從滅世螺旋弓潛伏者轉過去
+# 剔骨刺客（雙仁）：從滅世螺旋弓潛伏者轉過去
 
-拿兩把劍，先用無畏突刺拿狂怒球，再用 **剔骨 (Eviscerate)** 傳送到敵人身邊連砍。不用箭，靠閃避、偏斜和能量護盾活下來。這頁寫的是同一隻 Lv 82 角色怎麼換：天賦、技能、裝備，每一步先後都排好。
+先用無畏突刺戳一下拿狂怒球，再用 **剔骨 (Eviscerate)** 傳送到敵人身邊連砍。兩把 **仁 (Benevolence)** 給傷害，能量護盾、偏斜和 **鬼魂之舞 (Ghost Dance)** 讓你活下來。這頁寫的是同一隻 Lv 93 角色怎麼換，每一步先後都排好。
 
 > [!KEY] 三個重點
-> 1. **剛換完不會比做滿的弓強。** 換完約 165 萬每秒傷害、有效生命 3.3 萬。[滅世螺旋弓](doomfletch-spiral-volley-infiltrator-1.0.md) 做完是 309–321 萬、5.3 萬，而且不到 1 神聖。
-> 2. **剔骨贏在上限。** Lv 96 加上兩件近戰等級裝備是 354 萬，插著戰旗 503 萬。poe.ninja 上 14 位玩家的中位數約 1,265 萬、7.1 萬，但他們的裝備貴很多。
-> 3. **先買齊、再退點。** 約 8–9 神聖加 23 萬金幣。少一把仁或少了懦夫的遺產，傷害直接掉一半左右。
+> 1. **傷害約三倍，生存約 1.8 倍。** 跟你現在的弓打同一個頂級頭目：60 秒平均每秒 108 萬變 351 萬，有效生命 30,200 變 55,300。
+> 2. **換完約 17 神聖，不用 100。** 之後最值得買的是 +1 最大狂怒球的手套，約 18 神聖，傷害再多 35%。
+> 3. **代價是要貼著王打。** 沒有偷取，清圖也比弓慢。少一把仁，傷害少 34%。
 
 <!-- legend -->
 
 ## 該不該換
 
-<!-- compact -->
-| 狀態 | 每秒傷害 | 有效生命 | 花費 |
+<!-- wide -->
+| 比什麼 | 你的弓 | 當天 | 金幣手套 |
 | --- | --- | --- | --- |
-| 你現在的弓 | 124 萬 | 13,600 | — |
-| 弓做完，Lv 82 | 309–321 萬 | 52,700 | 約 215–240 崇高 |
-| 剔骨，剛換完 | 165 萬 | 32,700 | 約 8 神聖 |
-| 剔骨，Lv 87 | 212 萬 | 49,300 | 再約 0.4 神聖 |
-| 剔骨，Lv 96，近戰等級裝 | 354 萬 | 53,900 | 項鍊和手套另計 |
+| 用一次（萬） | 約 190 | 500–845 | 837–1,416 |
+| 每秒平均（萬） | 108 | 351 | 538 |
+| 440 萬血的 T15 王 | 3.5 秒 | 1.8 秒 | 1.6 秒 |
+| 有效生命 | 30,200 | 55,300 | 55,400 |
+| 一次能吃的物理 | 2,600 | 6,800 | 6,800 |
+| 一次能吃的元素 | 9,300 | 23,300 | 23,300 |
+| 一次能吃的混沌 | 3,000 | 13,500 | 13,500 |
+| 移動速度 | +42% | +42% | +42% |
 
-- **想馬上變強、花最少：** 先把弓做完。
-- **想要更高上限、喜歡近身：** 換剔骨。最好等第四次昇華再換，見 [換昇華](#換昇華)。
-- 兩邊的有效生命差不多。剔骨要貼著王打，弓可以隔著距離打，所以實際上剔骨更容易被打中。
+「金幣手套」是再加兩枚金幣和 +1 最大狂怒球的手套。「500–845 萬」的左邊是剛開打，右邊是盛怒 20 層、凋零 5 層、先祖強化都有的時候。兩邊的有效生命都算王被致盲、沒有耐力球。
+
+**撐不撐得住？** 用同樣的王模擬：3,000 萬血、每 0.7 秒打你一下。
+
+<!-- compact -->
+| 你躲掉多少 | 你的弓 | 當天 | 金幣手套 |
+| --- | --- | --- | --- |
+| 完全不躲 | 贏 8% | 贏 70% | 贏 84% |
+| 躲掉一半 | 贏 47% | 贏 85% | 贏 92% |
+| 躲掉八成 | 贏 84% | 贏 92% | 贏 95% |
+
+- **適合換：** 你本來就會先戳一下再放大招，而且願意貼著王打。
+- **先不要換：** 你最在意清圖速度，或不想再打一次高級試煉。
+- 模擬不是實戰。它沒有算地上的持續傷害，也沒有算剔骨期間可能的無敵 ⚠️待遊戲內驗證。
 
 ## 換之前先買齊
 
-全部放進倉庫，東西齊了才去退點。
+全部放進倉庫，東西齊了才去退點。價格是 12-28 和 12-29 查的，1 神聖約 354 崇高。
 
-- [ ] **兩把 仁 (Benevolence)** <!--p:仁*2-->3.04 神聖<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Benevolence%22%2C%22type%22%3A%22Commander%20Sword%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。暴擊率選高的。12-26 即時最低約 33–38 混沌石一把，七天跌了 58%。只有一把，傷害少 67%。
-- [ ] **不敗亡者 (Morior Invictus)**，每孔全元素抗性 8% 以上、每孔全能力值 5 以上，約 4 神聖。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2593651571%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3474271079%22%2C%22value%22%3A%7B%22min%22%3A5%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22name%22%3A%22Morior%20Invictus%22%2C%22type%22%3A%22Grand%20Regalia%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。四個孔都要插東西才有效，插高階鍛鐵符文 (Greater Iron Rune)就好。
-- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->14 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Coward's%20Legacy%22%2C%22type%22%3A%22Mail%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。讓你一直算貧血。沒有它，傷害少 44%。
-- [ ] **日耀項鍊 (Solar Amulet)，精魂合計 50 以上**，再挑生命、力量、冰冷抗性。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A36%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Solar%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。價格 ⚠️待遊戲內驗證。少了它，精魂技能開不滿，見 [精魂](#精魂剛好用完)。
-- [ ] **頭盔、手套、鞋子、兩枚戒指：** 便宜的稀有裝。加起來要把火焰和冰冷抗性補到 75%，生命每件 60 以上。
-- [ ] **兩把 綠獠牙 (Greentusk)：** 你已經有了，留著放武器組 II。
-- [ ] **技能寶石：** 剔骨 18 級 <!--p:未切割的技能寶石（等級 18）-->0.16 崇高<!--/p-->、詛亡低語 18 級，還有戰爭之旗和鬼魂之舞的精魂寶石。
-- [ ] **23 萬金幣。** 一般退點約 14 萬，昇華約 8.7 萬。這是用 Lv 82 每點約 1,640 估的，多帶一點。
+- [ ] **兩把 仁 (Benevolence)** <!--p:仁*2-->2.56 神聖<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWMMQ6DMBAEvxJtzQsokyekRBQOLBKSfYfsI1Fk-e-cC9qZ0VQUC3YWjBV62K6CEYXLmcMnEm2AhERnTwq_GikLMcD-R4cvTSnIyvx4_zSvLvrNZ1O9E9eOtz0acxdzm9sFJCY2NHUAAAA)。看附加混沌傷害，越接近 137–367 越好。買到最低的 88–275，傷害少 19%。
+- [ ] **不敗亡者 (Morior Invictus)**，約 9 神聖。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA22OywrCMBBFf6XMugjpS9sfEBdu3IrI2E5lIE1Kkhal9N-dIK4ss7v3zuEs4AOGyUOzgB0DWwMNeGonhw9NsKZgcCDJztaxdcnJzNzGfQrhPcbi6NB0yYWeqBkljjzBXZffQGqJe9aB3LfgTmJ6jZpbDrv4cC9UlReqrFUm2xn1RNFoYNFRmVh07KOQPPaoPa3pJiUr67wqVblXf5TDBuQm9wGWP0DdAQEAAA)。每孔精魂 12 以上、每孔全元素抗性 8% 以上，兩條都要有。
+- [ ] **精華收割器 (Essentia Sanguis)**，隱秘裹手底材約 15 崇高。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWMMQ6DMAxFr4L-zAnYywUYGCoGtxhkiZoodpBQlLs3GVjfe3oZ5uTJMGScweVUDDD-pkifg1F6KP24spcZqwt1E-mexNDD79DMmKLLxd0cKTTchvX3zk9Aula8yeEcm1jKUv7QNZJdeAAAAA)。不要買符文大師底材，那個約 0.84 神聖。
+- [ ] **紫晶戒指 A**，約 2 神聖。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42RwQ6CMAyGX8XsTAx0Q5g3X8GrIWbK1CZzICtGQnh3i8YEgwd36v71__6s7UUgQ20Q615UNWHlxVoEe2wbc3BWDJGgrrasba6WLl2gxRb9WUQvG7t2_afB-JLlEzqyzfsBS5bto3Z4RFqOhr0EraXKYiW5925ca8fgK3JqEsecVmIYg9l5Mi7YIfqNkRmkoEBlMwzk_1MgT1Wi42QOSf-GgAap8hWkev6jX5RiKCZTek9vP7lPysY0SN3XZnzlW483DhnG8wRqtw1GvgEAAA)。生命、魔力、火焰抗性、混沌抗性、智慧 25 以上。
+- [ ] **紫晶戒指 B**，約 35 崇高。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QwQ6CMAyGX8XsTAxswISbr-DVEDJhaJMxkBUjIby7RWKCkYM7tX_7f3-6kTlU2DuWjqxpERrLUuZ00XfqYjSbPIZDq0k71hpvg8PdCeyVeW8buc7jZ0HZkuQKDOpuGUBJsn62BgrA_WzIBU8SEUo_FLT7UKbXc3ANlBr4PqWV4OZgclbKOD152xghecRDHsofDD_8TQliGQgZiy1KtEHJpmx14HJ4vupXZac6wOHrU21jewt3Cpnm9wJ6L22FeQEAAA)。生命、火焰抗性、閃電抗性。
+- [ ] **先祖頭冠 (Ancestral Tiara)**，約 10–12 混沌石。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQzQrCMBCEX0VyLqL9saU338GblLK2KyykaZtsRCl5d7eKUlFzSmZ3vhkyKcfA3qlyUv3A1BtVKoeNt3DSqEKk-DagaHvToGMLenUgsKCih1F8x-m1AqYV-Uya0T4H1IqM10FTQ7yeDXVW5Gmy3eWZrF5Ae5yTO5LYuJC0ltwcLL4zaIch-glJkjzO4jRO829K9oNShWpR7Fm4XrwXVwuW-PbxHaY33tAoISEIHEdPQ4eG_xDQvcskxSbM5w4hR-fNZgEAAA)。能量護盾 450 左右、暴擊率 30% 左右、火焰抗性。
+- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->11 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzXMQQqAIBBG4avEv2nTCVrWtk4QLaaaQjAVHYkQ754u2r4PXkIQkhjQJ1gnyhr0CLxHT5tm5A6Gbi5ttA_5ow3NxBftLzrI6yrMpHQzsJaS6quslvQjmaPkU2lhX2HNa_4AymEgEnMAAAA)。讓你一直算貧血，處刑 III 和殺手本能都靠它。
+- [ ] **群魔殿 (The Pandemonius)** <!--p:群魔殿-->5.6 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWMOw6AIBAFr0K29gR09hYWdoZi1TWS8AsshSHc3aWwnXlvGhRGrgV0g5jYxgAaCp014-EI-gQBPQnbHlIrhot8DFb2E_Cbhlgw2aJmXx2x0JGT2t5-Lx_Bt3VMeQjTTf8ACdjMwHYAAAA)。再塗油 **反抗 (Defiance)**，約 5.7 崇高。
+- [ ] **兩顆珠寶：** 藍寶石約 10–12 混沌石（[搜尋藍寶石](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WQTQqDMBCF75K1FIyNRq_RZRFJNdKBNKb5KRXJ3TupFCx116wmb-a9j5mFOC98cKRZyGQ8TJo0xMk-WHFRksSM-NlI1E7CmCtYSbK3Aw3n5dMTekB5BOWlXRswoCyfRkEP_pAMXcFYyemxzmucfQgVZGLeAIE5Rc4ALiHROArlZMx2U-iRU84o43-lVEVZlxVl7CeE72S0sd1st27dbf6b0goLfv46pp500HBHRkzvBSmAfyZxAQAA)），紅寶石約 5–7 混沌石（[搜尋紅寶石](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QywqDMBBF_yVrKb6ixs_otohEjTCQRptHqUj-vZNKwaKLZjW5uXNPZlZiLLfOkHol02xhUqQmRvRO804K4iNil1mgdnXdQqKPG8239atzNaA8grRCbw8woCxes4Qe7CU0tBmlRZXmLGHofXLpRODdAWFJiowBTMBh48ilET46TUnLmGVFWdL8mPJ3SJXFNGbs-JHqJKLxzW62beZ2d9-Vmmuwy88a1aScggcyfDhvfj_dz2sBAAA)）。
+- [ ] **符文：** 菲恩絲的苦痛符文兩顆 <!--p:菲恩絲的苦痛符文*2-->23 崇高<!--/p-->、特卡蒂靈魂核心三顆 <!--p:特卡蒂靈魂核心*3-->0.9 神聖<!--/p-->、狡兔魔偶 <!--p:狡兔魔偶-->81 崇高<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->63 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3 崇高<!--/p-->。
+- [ ] **寶石：** 未切割的技能寶石 19 級 <!--p:未切割的技能寶石（等級 19）-->9.8 崇高<!--/p-->，精魂寶石 18 級三顆 <!--p:未切割的精魂寶石（等級 18）*3-->27 崇高<!--/p-->，精魂寶石 16 級 <!--p:未切割的精魂寶石（等級 16）-->91 崇高<!--/p-->，德瑞索的熱情 <!--p:德瑞索的熱情-->5.7 崇高<!--/p-->。
+- [ ] **完美工匠石** <!--p:完美工匠石-->109 崇高<!--/p-->，給剔骨開第五個輔助孔。其他技能開到四孔用高階工匠石，每顆約 1.6 崇高。
+- [ ] **約 100 萬金幣。** 一般天賦 135 點約 74 萬，昇華 8 點約 22 萬。這是估計，⚠️待遊戲內驗證。
+- [ ] **一把能給 8 點昇華的試煉鑰匙。** 沒有它，不要開始退點。
 
-> [!WARNING] 這兩件不要用便宜貨代替
-> 普通稀有胸甲換掉不敗亡者，傷害不變，但有效生命少 59%，剩 1.3 萬。兩把仁都換成 艾格納 (Agnar)，傷害少 71%。
+**你已經有的：** 兩把綠獠牙 (Greentusk)、現在的鞋子、擊中致盲的翡翠珠寶、無畏突刺和它的輔助。
+
+> [!WARNING] 弓的裝備先不要賣
+> 換回去要再付一次金幣，也要再打一次試煉。玩過一週再決定。
 
 ## 換流派當天：照這個順序
 
 <!-- steps -->
-1. **換昇華。** 退光潛伏者的點，打一場試煉，在祭壇選刺客。細節看 [換昇華](#換昇華)。
-2. **退一般天賦 85 點。** 名單在 [要退的大點](#要退的大點)。共保留 37 點。
-3. **點新天賦 65 點。** 照下面的路線 #4 到 #21。先點到激情 (Fervour)，它最值錢。
-4. **穿裝備。** 武器組 I 放兩把仁，武器組 II 放兩把綠獠牙。先穿有能力值的胸甲和項鍊，再裝寶石。
-5. **插技能，開精魂。** 戰爭之旗、鬼魂之舞、風魔舞者、充能調節全開，剩餘精魂要是 0 以上。
-6. **設武器組。** 剔骨只勾 I，無畏突刺只勾 II。
-7. **看三個數字：** 火焰和冰冷抗性 75%、力量 75 以上、智慧 115 以上。再去打低階輿圖試手感。
+1. **先插好符文、塗好油、升好寶石。** 全部在倉庫做完，見 [裝備](#裝備)。
+2. **換昇華。** 一般天賦和弓都還在的時候打試煉，比較好打。見 [換昇華](#換昇華)。
+3. **退一般天賦。** 只留最開頭的兩個攻擊傷害小點，其他全部退掉。見 [要退的點](#要退的點)。
+4. **點共用點 #1 到 #22，** 再點武器組 I 的 #23 到 #27，最後點武器組 II 的 #28 到 #31。
+5. **穿裝備。** 先穿手套、項鍊、戒指 A 補智慧，再戴先祖頭冠。武器組 I 放兩把仁，武器組 II 放兩把綠獠牙。
+6. **插技能，開四個精魂技能。** 剩餘精魂要是 0 以上。
+7. **設武器組。** 剔骨只勾 I，無畏突刺只勾 II。勾錯會讓傷害少很多。
+8. **對數字：** 火焰、冰冷、閃電抗性 75%，混沌抗性約 69%，生命約 1,880，能量護盾約 4,600，力量和敏捷都 80 以上。
+9. **先打低階輿圖 5 張，** 把「戳、砍」的節奏練熟，再回 T15。
 
 ## 之後的升級順序
 
-每一列都包含上面全部。數字是打頂級頭目、20 層盛怒、沒有插戰旗。
+每一列都包含上面全部。有效生命每一步都約 55,000，所以這張表只比傷害。
 
-| 步驟 | 花費 | 每秒傷害 | 有效生命 |
+| 步驟 | 花費 | 用一次 | 多多少 |
 | --- | --- | --- | --- |
-| **0.** 剛換完（Lv 82） | 約 8 神聖 | 165 萬 | 32,700 |
-| **1.** 兩枚普洛斯彼羅之幣（Lv 85） | 打傳奇頭目掉 | 200 萬（+22%） | 32,900 |
-| **2.** 項鍊塗油 反抗 (Defiance)（Lv 85） | <!--p:液態忌妒+稀釋的液態罪惡+稀釋的液態憤怒-->7.9 崇高<!--/p--> | 不變 | 38,700（+17%） |
-| **3.** 第三個珠寶插槽，三色珠寶（Lv 87） | 約 69 崇高 | 212 萬（+6%） | 49,300（+27%） |
-| **4.** 剔骨 19 級（Lv 91） | 寶石 | 254 萬（+20%） | 49,900 |
-| **5.** 剔骨 20 級，天賦點完（Lv 96） | 寶石 | 295 萬（+16%） | 52,600 |
-| **6.** 項鍊近戰 +3、手套近戰 +2（Lv 96） | ⚠️待遊戲內驗證 | 354 萬（+20%） | 53,900 |
-| **7.** 胸甲換成每孔精魂 10 以上（Lv 96） | 約 10 神聖 | 423 萬（+19%） | 53,900 |
+| **0.** 換完當天，剔骨 19 級 | 約 17 神聖 | 500–845 萬 | — |
+| **1.** 兩枚普洛斯彼羅之幣 | 打傳奇頭目掉 | 619–1,048 萬 | +24% |
+| **2.** 精華收割器，汙染 +1 最大狂怒球 | 約 18 神聖 | 837–1,416 萬 | +35% |
+| **3.** 剔骨 20 級，Lv 90、力量敏捷 86 | <!--p:未切割的技能寶石（等級 20）-->3.47 神聖<!--/p--> | 903–1,528 萬 | +8% |
+| **4.** 升到 Lv 96，點枯萎 | 練等 | 921–1,650 萬 | +2–8% |
+| **5.** 水井之心 (Heart of the Well)，暴擊傷害加攻擊傷害 | 0.6 神聖起 | 962–1,725 萬 | +5% |
 
-**插著戰旗時，傷害再多約 43%。** 剛換完是 235 萬，第 6 步是 503 萬，第 7 步是 600 萬。
+- **第 1 步：** 要的是「消耗狂怒球使你的技能獲得的增益有 20–25% 機率加倍」那一枚。另一枚隨意，擴散傷害對清圖有用。
+- **第 2 步：** [搜尋手套](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWOywrCQAxFf6VkXUTBZ_f6A124EJHYphqYpmWSKUjpv5tBJLtzby5nBjW0pFDNMIzGg0AFSk2K-AwESwmCPTk7q5IYY1GjvBIrlGCfMSeXFI0nKq4Rx4zzoO_d5n8BpXXccTCKv4BbxyTNG8VWuf_Yrg_H_WnnvQlDoqzTs7ts3KBlzTL-02FQWu5-XyADMTW4AAAA)。最多 5 顆狂怒球，一次多砍很多下。
+- **第 5 步：** [搜尋水井之心](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzXMQQqAIBBG4avIv-4Erlt0gxbRYqqJBFPRcRHi3dOg7fvgFSQhyQm6wAcx3kEj8Z4jbZZRBzi6ubWJKYryp5KL1czWYoA8odNo6PbuaKG_2mopP9GXT2OFY4e1rvUFUnQ6QXMAAAA)。換掉翡翠珠寶。致盲還有群魔殿負責。
 
-- **第 6 步會少掉 50 精魂。** 所以要拔掉兩顆極惡打擊，上面的 354 萬已經算進去。第 7 步把精魂補回來，才能插回去。
-- **第 7 步的胸甲：** [搜尋全抗加精魂](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2593651571%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_4163415912%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22name%22%3A%22Morior%20Invictus%22%2C%22type%22%3A%22Grand%20Regalia%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。它沒有全能力值，力量和智慧要從戒指或手套補。
-- **第 3 步要三種顏色各一顆：** [紅，附衰弱](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Ruby%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_541021467%22%2C%22value%22%3A%7B%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)、[綠，附致盲](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Emerald%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3587953142%22%2C%22value%22%3A%7B%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)、[藍](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Sapphire%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2951965588%22%2C%22value%22%3A%7B%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)，合計約 69 崇高。
-- **想要傷害、不要命：** 第 3 步改放 [水井之心 (Heart of the Well)](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Heart%20of%20the%20Well%22%2C%22type%22%3A%22Diamond%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) <!--p:水井之心-->277 崇高<!--/p-->，傷害 240 萬，有效生命 38,900。建議先放三色珠寶。
+全部做完約 39 神聖。剩下的錢先留著。
+
+**不值得買：**
+
+- 吉卡尼的斷切靈魂核心，約 11.6 神聖，傷害只多 0.6%。
+- 每孔有全域防禦的不敗亡者，約 80 神聖，有效生命只多 19%。
+- 烏拉曼的邪眼，約 5.8 神聖，傷害只多 0.1%。
 
 ## 怎麼打
 
 ### 打王
 
 <!-- steps -->
-1. **詛亡低語 (Whispers of the Damned)。** 給後續攻擊額外混沌傷害，也累積盛怒。
-2. **切到綠獠牙，用無畏突刺 (Engage) 戳 1–2 下。** 拿狂怒球，也讓王進入受招架狀態。沒有受招架，傷害少 33%。
-3. **馬上用剔骨 (Eviscerate)。** 每顆狂怒球多砍幾下，最後一擊落在王身上。
-4. **回到第 2 步。** 球用完就戳，不要空放剔骨。
-5. **戰旗有滿就插。** 傷害多 43%。但戰爭之旗從傳奇怪物得到的榮耀少 50%，所以王戰插不了幾次。
+1. **詛亡低語 (Whispers of the Damned)。** 走過去的路上先喊。它給混沌傷害和盛怒，冷卻 6 秒。
+2. **無畏突刺 (Engage) 戳 1–3 下，** 到 3 顆狂怒球以上。它也讓王進入受招架狀態。
+3. **馬上剔骨 (Eviscerate)。** 一次約 1.5 秒，球會用光。
+4. **看地板，走開或再戳。** 王要出大招就先走，不要硬接下一輪。
+5. **戰旗滿了就插。** 折射給你和旗子範圍內的防護，有效生命多 9% 左右。
 
-王要出大招就先走開。剔骨會把你傳到王旁邊，放之前先看地上。
+**球越多越划算。** 4 顆當作 100%：
+
+<!-- compact -->
+| 狂怒球 | 傷害 |
+| --- | --- |
+| 1 顆 | 18% |
+| 2 顆 | 41% |
+| 3 顆 | 68% |
+| 4 顆 | 100% |
+
+> [!TIP] 剔骨會把你傳到王旁邊
+> 放之前先看王腳下。剔骨中間能不能翻滾取消、是不是無敵，官方文字都沒寫，⚠️待遊戲內驗證。
 
 ### 清地圖
 
 <!-- steps -->
-1. 用無畏突刺衝進怪群，拿狂怒球。
-2. 剔骨。擊殺會肢解敵人並延長這次技能，傳送範圍也會變大，最多大 100%。
-3. 戰旗滿了就插。榮耀屠戮讓擊殺也給榮耀，清圖時累積得比較快。
+1. 無畏突刺衝進怪群，拿狂怒球。
+2. 剔骨。擊殺會延長這次技能，也會傳送得更遠。
+3. 金怪很硬時照打王的順序，不要空放。
+4. 被一群怪圍住時走開 3 秒，讓能量護盾開始充能。
 
-**範圍和傷害怎麼選：** 剔骨的基本半徑已經有 6 公尺，會自己追怪，所以不用再插範圍輔助。
+**靠什麼回血：** 鬼魂之舞被打中時補能量護盾，走開之後自動充能，再來是藥劑和步入陰影的噬亡者。沒有偷取。鬼魂之舞的層數被連續打中會用完，所以不要站在怪堆裡不動。
+
+### 少了什麼會掉多少
 
 <!-- compact -->
 | 狀況 | 影響 |
 | --- | --- |
-| 沒有狂怒球 | 剔骨不能用，傷害少 88% 以上 |
-| 王沒有受招架 | 傷害 −33% |
-| 盛怒 0 層／30 層 | 傷害 −38%／+9% |
-| 貼近目標 | 傷害 +16% |
-| 沒有耐力球 | 有效生命 −23% |
-| 風魔舞者的疊層被打掉 | 有效生命 −19% |
+| 王沒有受招架 | 傷害 −43% |
+| 只有一把仁 | 傷害 −34% |
+| 剔骨 18 級，不是 19 級 | 傷害 −7% |
+| 充能調節沒插極惡打擊 II | 傷害 −10% |
+| 頭盔沒有暴擊率 | 傷害 −8% |
+| 王沒有冰緩、致盲 | 有效生命 −16% |
+| 沒開戰爭之旗 | 有效生命 −9% |
+| 有耐力球 | 有效生命 +34% |
 
 ## 技能與輔助
 
@@ -115,173 +158,181 @@
 <!-- wide -->
 | 技能 | 武器組 | 輔助 | 說明 |
 | --- | --- | --- | --- |
-| **剔骨 (Eviscerate)** 18 級 | I | 盛怒鍛造 II (Rageforged II)、處刑 III (Execute III)、混沌同調 (Chaos Attunement)、近身戰 II (Close Combat II)、能量球增強 (Heightened Charges) | 少了它們，傷害依序少 26%、23%、15%、11%、12%。盛怒鍛造 II 每次使用消耗 10 層盛怒。處刑 III 在自己貧血時有效，懦夫的遺產讓你一直貧血。近身戰 II 在 1 公尺內才有全部加成，剔骨會傳到旁邊，所以吃得到。第 5 孔要完美工匠石 <!--p:完美工匠石-->150 崇高<!--/p-->，可以晚點開 |
-| **無畏突刺 (Engage)** 6 級以上 | II | 充能滿盈 II (Charge Profusion II)、疾速攻擊 II (Rapid Attacks II)、盛怒 III (Rage III)、先祖優勢 (Ancestral Advantage)、增幅光環 II (Magnified Area II) | 只負責拿球、盛怒和受招架。只有 4 孔就不插增幅光環 II |
-| **詛亡低語 (Whispers of the Damned)** 18 級 | 都勾 | 延長持續時間 II (Prolonged Duration II)、增幅光環 II (Magnified Area II)、憤怒戰吼 (Raging Cry) | 冷卻 6 秒。等級越高，給的混沌傷害越多 |
-| **戰爭之旗 (War Banner)** 18 級 | 精魂 | 延長持續時間 II (Prolonged Duration II)、增幅光環 II (Magnified Area II)、榮耀屠戮 (Glorious Carnage)、極惡打擊 I (Direstrike I) | 極惡打擊看貧血，懦夫的遺產讓你一直符合 |
-| **鬼魂之舞 (Ghost Dance)** 15 級 | 精魂 | 極惡打擊 II (Direstrike II)、冷卻時間恢復 II (Cooldown Recovery II) | 被打中時用閃避值補能量護盾 |
-| **風魔舞者 (Wind Dancer)** 16 級 | 精魂 | 奇襲 (Surprise Attack)、癱瘓 (Maim)、凋零之觸 (Withering Touch)、冷卻時間恢復 II (Cooldown Recovery II) | 你已經有。16 級要 116 敏捷 |
-| **充能調節 (Charge Regulation)** 18 級 | 精魂 | — | 狂怒球給技能速度，耐力球給閃避 |
-| **步入陰影 (Into the Shadows)** | 昇華 | 冷卻時間恢復 II (Cooldown Recovery II)、頑強幽影 II (Resilient Shades II)、幽影爆炸 (Volatile Shades)、迷惑幽影 (Beguiling Shades) | 被打中自動觸發，不用按 |
+| **剔骨 (Eviscerate)** 19 級 | I | 盛怒鍛造 II (Rageforged II)、能量球增強 (Heightened Charges)、處刑 III (Execute III)、近身戰 II (Close Combat II)、混沌同調 (Chaos Attunement) | 少了它們，傷害依序少 26%、25%、23%、19%、13%。盛怒鍛造 II 每次消耗 10 層盛怒。處刑 III 靠自己貧血生效。近身戰 II 在 1 公尺內才有全部加成，3.5 公尺外沒有 |
+| **無畏突刺 (Engage)** 6 級以上 | II | 充能滿盈 II (Charge Profusion II)、盛怒 III (Rage III)、先祖怒嚎 II (Ancestral Call II)、先祖優勢 (Ancestral Advantage)、疾速攻擊 II (Rapid Attacks II) | 只負責拿球、盛怒和受招架。只有四孔就不插疾速攻擊 II |
+| **詛亡低語 (Whispers of the Damned)** 18 級 | 都勾 | 憤怒戰吼 (Raging Cry)、增幅光環 II (Magnified Area II)、機動性 (Mobility)、孜孜不倦 (Tireless) | 邊走邊喊，補盛怒 |
+| **步入陰影 (Into the Shadows)** | 昇華 | 冷卻時間恢復 II (Cooldown Recovery II)、迷惑幽影 (Beguiling Shades)、噬亡者 (Deatheater)、隱藏 (Conceal)、頑強幽影 II (Resilient Shades II) | 被打中自動觸發，不用按 |
 
-### 精魂：剛好用完
+### 精魂：152 用掉 147
 
-四個精魂技能加兩顆極惡打擊要 150 精魂，已經算進靈魂經脈 (The Soul Meridian) 的保留效用 10%。任務給 100，日耀項鍊給 50。
+任務給 100，不敗亡者四孔給 48 以上。所以每孔精魂至少要 12。
 
-<!-- compact -->
-| 你的精魂 | 怎麼開 | 每秒傷害 |
-| --- | --- | --- |
-| 150 | 全開，兩顆極惡打擊都插 | 165 萬 |
-| 約 133 | 拔掉極惡打擊 I | 152 萬 |
-| 約 119 | 拔掉極惡打擊 II | 147 萬 |
-| 102 | 兩顆都拔掉 | 134 萬 |
+<!-- wide -->
+| 精魂技能 | 等級 | 輔助 | 做什麼 |
+| --- | --- | --- | --- |
+| **戰爭之旗 (War Banner)** | 18 | 德瑞索的熱情 (Daresso's Passion)、折射 II (Refraction II)、增幅光環 II (Magnified Area II)、延長持續時間 II (Prolonged Duration II) | 榮耀滿了再按一次插旗 |
+| **鬼魂之舞 (Ghost Dance)** | 18 | 冷卻時間恢復 II (Cooldown Recovery II) | 被打中時補能量護盾 |
+| **充能調節 (Charge Regulation)** | 18 | 極惡打擊 II (Direstrike II) | 有狂怒球就加速 |
+| **凋零光環 (Withering Presence)** | 16 | 延長持續時間 II (Prolonged Duration II)、混沌專精 (Chaos Mastery) | 附近的敵人自動凋零 |
 
-<!-- details: 每顆寶石的等級、能力值需求和取得方式 -->
+**精魂不夠：** 先拔極惡打擊 II，傷害少 10%。不要先關鬼魂之舞。
 
-用未切割的技能寶石（精魂技能用精魂寶石）按右鍵，在切割畫面選技能。**戰爭之旗、鬼魂之舞和充能調節在不同分頁，** 找不到就換分頁看。
+<!-- details: 每顆寶石的等級和能力值需求 -->
 
-| 寶石 | 切割分頁 | 最低等級 | 你要用的等級和需求 | 怎麼啟動 |
-| --- | --- | --- | --- | --- |
-| 剔骨 (Eviscerate) | 劍 | 11（Lv 41） | 18：Lv 78、75 力量、75 敏捷。19：Lv 84、80、80。20：Lv 90、86、86 | 放快捷鍵，只勾武器組 I |
-| 無畏突刺 (Engage) | 劍 | 1 | 6：Lv 18、20 力量、20 敏捷 | 放快捷鍵，只勾武器組 II |
-| 詛亡低語 (Whispers of the Damned) | 匕首及陷阱 | 5（Lv 14） | 18：Lv 78、75 敏捷、75 智慧 | 放快捷鍵 |
-| 戰爭之旗 (War Banner) | 劍、十字弓 | 4（Lv 10） | 18：Lv 78、75 力量、75 敏捷 | 在精魂畫面開啟；榮耀滿了再按一次插旗 |
-| 鬼魂之舞 (Ghost Dance) | 匕首及陷阱、長杖 | 4（Lv 10） | 15：Lv 64、62 敏捷、62 智慧 | 在精魂畫面開啟 |
-| 風魔舞者 (Wind Dancer) | 弓、矛 | 4（Lv 10） | 16：Lv 66、116 敏捷 | 在精魂畫面開啟 |
-| 充能調節 (Charge Regulation) | 十字弓、細杖 | 14（Lv 58） | 18：Lv 78、75 敏捷、75 智慧 | 在精魂畫面開啟 |
-| 步入陰影 (Into the Shadows) | — | — | 昇華天賦直接給 | 自動 |
+| 寶石 | 你要用的等級 | 需求 | 怎麼啟動 |
+| --- | --- | --- | --- |
+| 剔骨 | 19，之後 20 | 19：Lv 84、80 力量、80 敏捷。20：Lv 90、86、86 | 放快捷鍵，只勾 I |
+| 無畏突刺 | 6 以上 | Lv 18、20 力量、20 敏捷 | 放快捷鍵，只勾 II |
+| 詛亡低語 | 18 | Lv 78、75 敏捷、75 智慧 | 放快捷鍵 |
+| 戰爭之旗 | 18 | Lv 78、75 力量、75 敏捷 | 精魂畫面開啟 |
+| 鬼魂之舞 | 18 | Lv 78、75 敏捷、75 智慧 | 精魂畫面開啟 |
+| 充能調節 | 18 | Lv 78、75 敏捷、75 智慧 | 精魂畫面開啟 |
+| 凋零光環 | 16 | Lv 66、116 智慧 | 精魂畫面開啟 |
 
-<!-- /details -->
-
-<!-- details: 為什麼不用其他輔助 -->
-
-- **托沃的寧靜 (Tul's Stillness)：** 14 位玩家有 9 位用，但約 34 神聖。預算夠再說。
-- **無情暴擊 (Inexorable Critical)：** 在 PoB 裡看起來很好，但實戰的行為沒有確認，先不建議。
-- **盛怒鍛造 II 會消耗盛怒。** 所以無畏突刺要插盛怒 III，詛亡低語要插憤怒戰吼，把盛怒補回來。
+這個角色有 88 力量、99 敏捷、123 智慧，夠用到剔骨 20 級。
 
 <!-- /details -->
 
 ## 天賦
 
-圖上共 116 點，剛好是 Lv 96 的一般點數。換流派當天是 102 點。
+Lv 93 是共用 101 點，再加武器組 I 和 II 各 15 點。Lv 96 共用 104 點。
 
 ![剔骨刺客天賦路線](assets/eviscerate-assassin-1.0-tree.svg)
 
-**怎麼看：** 藍色是保留的點，綠色是換流派當天要點的，橘色是 Lv 87 之後。你原本的 24 點武器組點數全部改回一般用途。想看每一點的效果，按右邊的「速查」。
+**武器組專用點** 只在拿那一組武器時有效。點之前先在天賦畫面下方切到 I 或 II。共用點不能從武器組的線接出去，這條路線已經用程式檢查過。
 
 > [!TIP] 在遊戲裡直接看到要點哪裡
-> 1. 下載 [eviscerate-assassin-lv82-96.build](planner/eviscerate-assassin-lv82-96.build)。
+> 1. 下載 [eviscerate-assassin-lv93-96.build](planner/eviscerate-assassin-lv93-96.build)。
 > 2. 放進 `文件\My Games\Path of Exile 2\BuildPlanner` 資料夾。
 > 3. 進遊戲打開天賦畫面，流派規劃會標出每一點。
 >
 > 檔案照官方格式產生，還沒在遊戲內實測。讀不到的話，就對照上面的圖。
 
 <!-- tabs: eviscerate-tree -->
-<!-- tab: 1. 保留 -->
+<!-- tab: 1. 共用點 -->
 
-這三個大點不要退。
+照順序點，共 101 點。
 
 <!-- compact -->
 | # | 累計 | 大點 | 效果 |
 | --- | --- | --- | --- |
 | 1 | 5 | 靈巧雙手 (Nimble Hands) | 增加8%技能速度、+5點敏捷與智慧 |
 | 2 | 7 | 正念覺察 (Mindful Awareness) | 增加24%閃避值、增加24%最大能量護盾 |
-| 3 | 9 | 審慎計畫 (Careful Planning) | 增加5%技能速度、增加15%冷卻時間恢復率 |
+| 3 | 10 | 暗殺 (Assassinate) | 增加10%對貧血目標的暴擊率、增加20%暴擊傷害加成、當你以暴擊擊殺一名敵人時，恢復10魔力 |
+| 4 | 17 | 謹慎施法 (Conservative Casting) | 增加20%魔力回復率、增加15%魔力消耗效用 |
+| 5 | 21 | 珠寶插槽 ① ([Jewel] Socket) | 放一顆珠寶 |
+| 6 | 25 | 連續攻擊 (Concussive Attack) | 增加15%暈眩累積、增加25%攻擊傷害 |
+| 7 | 33 | 光譜守護 (Spectral Ward) | 已裝備的身體護甲每擁有12物品閃避值，+1最大能量護盾 |
+| 8 | 40 | 虛空的第一準則 (First Principle of the Hollow) | 增加20%閃避值、增加20%最大能量護盾、+5%冰冷抗性、+5%閃電抗性 |
+| 9 | 44 | 守護者的初次教誨 (First Teachings of the Keeper) | +5%火焰抗性、+5%混沌抗性、獲得等同8%閃避值的偏斜值、能量護盾開始充能速度加快10% |
+| 10 | 45 | 守虛者 (The Hollowkeeper) | 減少50%你身上的詛咒效果、減少35%你身上的非傷害型異常狀態效果 |
+| 11 | 51 | 靈魂經脈 (The Soul Meridian) | 獲得等同8%閃避值的偏斜值、能量護盾開始充能速度加快8%、增加10%魔力消耗效用、增加10%非召喚物技能的保留效用 |
+| 12 | 52 | 珠寶插槽 ② ([Jewel] Socket) | 放一顆珠寶 |
+| 13 | 54 | 深度恍惚 (Deep Trance) | 增加8%攻擊速度、增加15%消耗效用 |
+| 14 | 60 | 全然混沌 (Pure Chaos) | 獲得等同於傷害11%的額外混沌傷害 |
+| 15 | 61 | 珠寶插槽 ③ ([Jewel] Socket) | 放一顆珠寶 |
+| 16 | 67 | 凋零衰解 (Withering Disintegration) | 你所施加的凋零同時會增加承受的擊中混沌傷害、你無法造成持續傷害 |
+| 17 | 70 | 堅忍屏障 (Patient Barrier) | 增加50%最大能量護盾、能量護盾開始充能速度減緩20% |
+| 18 | 77 | 內在信仰 (Inner Faith) | 增加20%閃避值、增加20%最大能量護盾、減少25%你身上的詛咒效果 |
+| 19 | 86 | 激情 (Fervour) | +1最大狂怒球數量 |
+| 20 | 90 | 強化反應 (Enhanced Reflexes) | 增加20%閃避值、獲得等同5%閃避值的偏斜值、增加8%敏捷 |
+| 21 | 93 | 野獸皮膚 (Beastial Skin) | 來自已裝備身體護甲的閃避值增加100% |
+| 22 | 101 | 欺詐面具 (Subterfuge Mask) | 已裝備的頭盔每擁有1物品能量護盾，閃避值+1 |
 
-<!-- tab: 2. 換流派當天 -->
+<!-- tab: 2. 武器組 -->
 
-照順序點，累計到 102。有 ✓ 的，整段路你都已經點過。
-
-| # | 累計 | 大點 | 效果 |
-| --- | --- | --- | --- |
-| 4 | 17 | 殺手本能 (Killer Instinct) | 滿血時增加40%攻擊傷害、貧血時增加60%攻擊傷害 |
-| 5 | 24 | 光譜守護 (Spectral Ward) | 已裝備的身體護甲每擁有12物品閃避值，+1最大能量護盾 |
-| 6 | 33 | 全然混沌 (Pure Chaos) | 獲得等同於傷害11%的額外混沌傷害 |
-| 7 | 38 | 虛空的第一準則 (First Principle of the Hollow) | 增加20%閃避值、增加20%最大能量護盾、+5%冰冷抗性、+5%閃電抗性 |
-| 8 | 46 | 激情 (Fervour) | +1最大狂怒球數量 |
-| 9 | 51 | 砥礪之刃 (Honed Blade) ✓ | 增加15%命中值、擊中對稀有和傳奇增加50%傷害 |
-| 10 | 57 | 狂熱 (Frenetic) ✓ | 若你在過去8秒內消耗了一顆狂怒球，增加35%傷害 |
-| 11 | 60 | 欺詐面具 (Subterfuge Mask) | 已裝備的頭盔每擁有1物品能量護盾，閃避值+1 |
-| 12 | 64 | 敏捷演替 (Agile Succession) | 增加6%攻擊速度、若你近期擊中過一名敵人，增加30%閃避 |
-| 13 | 68 | 強化反應 (Enhanced Reflexes) ✓ | 增加20%閃避值、獲得等同5%閃避值的偏斜值、增加8%敏捷 |
-| 14 | 71 | 野獸皮膚 (Beastial Skin) | 來自已裝備身體護甲的閃避值增加100% |
-| 15 | 75 | 靈魂經脈 (The Soul Meridian) | 獲得等同8%閃避值的偏斜值、能量護盾開始充能速度加快8%、增加10%魔力消耗效用、增加10%非召喚物技能的保留效用 |
-| 16 | 76 | 珠寶插槽 ① ([Jewel] Socket) | 放一顆珠寶 |
-| 17 | 78 | 深度恍惚 (Deep Trance) | 增加8%攻擊速度、增加15%消耗效用 |
-| 18 | 86 | 事件視界 (Event Horizon) | 增加53%混沌傷害、當你使用混沌技能時，失去3%的最大生命和能量護盾 |
-| 19 | 91 | 思維脈輪 (Chakra of Thought) | 生命值所受的8%傷害由魔力扣除、未處於貧魔狀態時，增加15%攻擊速度 |
-| 20 | 95 | 內在信仰 (Inner Faith) | 增加20%閃避值、增加20%最大能量護盾、減少25%你身上的詛咒效果 |
-| 21 | 102 | 珠寶插槽 ② ([Jewel] Socket) | 放一顆珠寶 |
-
-<!-- tab: 3. Lv 87–96 -->
-
-每升一級點一點。
+**先切到武器組 I（兩把仁），點 15 點：**
 
 <!-- compact -->
 | # | 累計 | 大點 | 效果 |
 | --- | --- | --- | --- |
-| 22 | 106 | 衝擊脈輪 (Chakra of Impact) | 增加20%攻擊傷害、每消耗1個連擊，增加8%技能造成的傷害，最高40% |
-| 23 | 107 | 珠寶插槽 ③ ([Jewel] Socket) | 放一顆珠寶 |
-| 24 | 111 | 韻律脈輪 (Chakra of Rhythm) | 增加6%攻擊速度、擊中時有20%機率額外累積一個連擊 |
-| 25 | 116 | 遙遠幻夢者 (Distant Dreamer) | 獲得等同於傷害5%的額外混沌傷害、+10%混沌抗性、減少50%你身上的凋零效果 |
+| 23 | 2 | 殺手本能 (Killer Instinct) | 滿血時增加40%攻擊傷害、貧血時增加60%攻擊傷害 |
+| 24 | 5 | 砥礪之刃 (Honed Blade) | 增加15%命中值、擊中對稀有和傳奇增加50%傷害 |
+| 25 | 8 | 狂熱 (Frenetic) | 若你在過去8秒內消耗了一顆狂怒球，增加35%傷害 |
+| 26 | 12 | 事件視界 (Event Horizon) | 增加53%混沌傷害、當你使用混沌技能時，失去3%的最大生命和能量護盾 |
+| 27 | 15 | 麵條化 (Spaghettification) | 增加3%移動速度、增加29%混沌傷害、+13點全部能力值、-7%混沌抗性 |
+
+**再切到武器組 II（兩把綠獠牙），點 15 點：**
+
+<!-- compact -->
+| # | 累計 | 大點 | 效果 |
+| --- | --- | --- | --- |
+| 28 | 1 | 無形 (Immaterial) | 若能量護盾充能在過去2秒內開始，增加50%閃避值、擁有能量護盾時，增加30%閃避值 |
+| 29 | 3 | 十重打擊 (Tenfold Attacks) | 增加4%攻擊速度、若你近期被擊中，增加6%攻擊速度、+10力量 |
+| 30 | 11 | 側身擊中 (Off-Balancing Retort) | 增加30%受招架減益效果持續時間 |
+| 31 | 15 | 反擊 (Reprisal) | 增加25%受招架減益效果的幅度、先點路上的小點：偏斜和能量護盾充能 |
+
+<!-- tab: 3. Lv 94–96 -->
+
+每升一級點一點。這三點是共用點，累計從 102 到 104。
+
+<!-- compact -->
+| # | 累計 | 大點 | 效果 |
+| --- | --- | --- | --- |
+| 32 | 104 | 枯萎 (Wither Away) | 未受凋零影響的敵人進入你的存在範圍時，會受到凋零影響，持續8秒、增加20%凋零幅度 |
 
 <!-- /tabs -->
 
-**最值錢的大點：** 拿掉激情，傷害少 15%；殺手本能少 9%；全然混沌少 8%。防禦看強化反應，拿掉它，有效生命少 17%；光譜守護少 11%；野獸皮膚少 10%。
+**三個珠寶插槽放什麼：** ① 藍寶石、② 你現在的翡翠、③ 紅寶石。翡翠的致盲要另外兩色都裝了才有。
 
-### 要退的大點
+- **藍寶石：** 混沌傷害、暴擊傷害加成、最大能量護盾。
+- **紅寶石：** 攻擊傷害、劍類傷害、暴擊傷害加成、近戰擊中獲得盛怒。
 
-狂暴熊、迴盪雷電、弱點針對、迴盪餘焰、攔路搶劫、自然之力、迴盪寒霜、自然之噬、野貓、連續攻擊、華麗招架、持續承受、反擊、催化、惡性創傷、回響招架、側身擊中、駕馭元素，和一個珠寶插槽。連小點一共 85 點。
+### 要退的點
+
+除了最開頭的兩個攻擊傷害小點，其他 135 點全部退掉。
+
+新舊天賦有 39 點在同一個位置，但其中 10 點要換線（共用、I、II 互換）。想省點數慢慢換，很容易卡在接不上的地方，所以直接全退比較安全。省下來的金幣最多約 20 萬。
 
 ## 換昇華
 
 潛伏者和刺客都是暗影刺客，所以可以換。等級、裝備和一般天賦不受影響。
 
 <!-- steps -->
-1. **先準備鑰匙。** 退點之後，要打一場能給你同樣點數的試煉。先確認手上有鑰匙。
-2. **找芭芭拉、試煉大師或黑衣幽魂，退光昇華點。** 6 點約 8.7 萬金幣。
-3. **打完試煉，在祭壇選刺客。**
-
-**建議在第四次昇華時換：** 用潛伏者打第四次試煉，在最後的房間、碰祭壇之前退光點數，再選刺客。不要先用潛伏者領到 8 點，不然退點更貴，也要再打一次最難的試煉。
-
-⚠️待遊戲內驗證：最後的房間能不能退光再直接選刺客，還有原本 6 點的角色打完第四次會拿回 6 點還是 8 點。所以倉庫先放一把備用鑰匙。
+1. **先看鑰匙的說明。** 要寫著能給你 8 點昇華，見 [昇華試煉](../05-endgame/ascendancy-trials-1.0.md)。
+2. **找芭芭拉、試煉大師或黑衣幽魂，退光 8 點。** 約 22 萬金幣，是估計。
+3. **打完試煉，在祭壇選刺客。** 這時你沒有昇華點，用弓慢慢打，不要趕。
+4. **照下面的順序點滿 8 點。**
 
 <!-- compact -->
 | 順序 | 昇華大點 | 作用 |
 | --- | --- | --- |
-| 1 | 死神之觸 (Reaper's Touch) | 對稀有和傳奇敵人多 15% 更多傷害。少了它，傷害 −13% |
-| 2 | 普洛斯彼羅之刃 (Prospero's Blade) | 裝 2 枚普洛斯彼羅之幣，傷害 +22% |
+| 1 | 死神之觸 (Reaper's Touch) | 對稀有和傳奇敵人 15% 更多傷害 |
+| 2 | 普洛斯彼羅之刃 (Prospero's Blade) | 可以裝 2 枚普洛斯彼羅之幣，傷害 +24% |
 | 3 | 魂魄蒐集者 (Soul Collector) | 用擊殺敵人的強度累積連殺 |
-| 4 | 步入陰影 (Into the Shadows) | 被打中時進入潛行，留下幽影。14 位玩家有 10 位點 |
+| 4 | 步入陰影 (Into the Shadows) | 被打中時進入潛行，留下幽影 |
 
-只有 6 點時，先不點步入陰影。PoB 的數字不會變。**金幣要點了普洛斯彼羅之刃之後，打傳奇頭目才會掉，** 所以不能先買。
+**金幣不能先買。** 點了普洛斯彼羅之刃之後，打傳奇頭目才會掉。
 
 ## 裝備
 
 <!-- wide -->
-| 部位 | 裝什麼 | 少了會怎樣 |
+| 部位 | 裝什麼 | 符文、塗油 |
 | --- | --- | --- |
-| 武器組 I | 兩把仁 (Benevolence)。Lv 54、44 力量、62 敏捷 | 只有一把：傷害 −67% |
-| 武器組 II | 兩把綠獠牙 (Greentusk) | 沒有狂怒球 |
-| 胸甲 | 不敗亡者 (Morior Invictus)。Lv 65、三種能力值各 41 | 有效生命 −59% |
-| 腰帶 | 懦夫的遺產 (Coward's Legacy) | 傷害 −44%，有效生命 +19%（少了絕望詛咒） |
-| 項鍊 | 日耀項鍊：精魂 50、生命、力量、冰冷抗性，塗油反抗 (Defiance) | 不塗油：有效生命 −15% |
-| 頭盔 | 能量護盾、生命、火焰抗性。先祖頭冠要 115 智慧 | — |
-| 手套、鞋子 | 閃避加能量護盾、生命、抗性。手套補閃電抗性，鞋子要移動速度 | — |
-| 戒指 | 兩枚紫晶戒指：生命、火焰、冰冷、閃電抗性 | — |
-| 珠寶 | 攻擊或混沌傷害、暴擊傷害，之後換三色珠寶 | 兩顆都沒有：傷害 −7% |
+| 武器組 I | 兩把仁 (Benevolence)，附加混沌傷害越高越好 | 各一顆菲恩絲的苦痛符文 |
+| 武器組 II | 兩把綠獠牙 (Greentusk)，你已經有 | 不用改 |
+| 頭盔 | 先祖頭冠：能量護盾約 450、暴擊率、火焰抗性 | 特卡蒂靈魂核心 |
+| 胸甲 | 不敗亡者 (Morior Invictus)：每孔精魂 12、全抗 8% 以上 | 特卡蒂靈魂核心兩顆、狡兔魔偶、崇敬基準符文 |
+| 手套 | 精華收割器 (Essentia Sanguis) | 高階肉體符文 |
+| 鞋子 | 你現在的 | 不用改 |
+| 項鍊 | 群魔殿 (The Pandemonius)：冰冷抗性越高越好，數字用 93% | 塗油反抗 (Defiance) |
+| 戒指 A | 紫晶戒指：生命、魔力、火焰、混沌抗性、智慧 | — |
+| 戒指 B | 紫晶戒指：生命、火焰抗性、閃電抗性 | — |
+| 腰帶 | 懦夫的遺產 (Coward's Legacy) | — |
 
-**抗性：** 上面的數字用火焰 75%、冰冷 75%、閃電 55%、混沌 −3%。閃電沒滿，看到便宜的閃電抗性就先補。混沌抗性每多 20%，有效生命多 6%。
+- **群魔殿會自動冰緩身邊的敵人，** 你打中冰緩的敵人就會致盲他。戒指上有「攻擊附加冰冷傷害」更保險。
+- **胸甲四孔都要插滿。** 不敗亡者是照「每個插了東西的孔」給精魂和抗性。
+- **想省錢：** 胸甲改插四顆高階鍛鐵符文，有效生命少 15%，混沌抗性剩 43%。
+- **你的磨難之軛 (Yoke of Suffering) 可以留著試：** 傷害多 14%，但有效生命少 11–25%。預設不用。
 
 ### 商人和倉庫搜尋字
 
-- 找精魂項鍊：`精魂`
-- 找近戰等級：`近戰技能`
+- 找傳奇：`仁|不敗亡者|懦夫的遺產|群魔殿|精華收割器`
 - 找抗性：`(火焰|冰冷|閃電|混沌)抗性`
 
 ### 掉落過濾器
 
-本流派會用到的東西是紫色框：四種傳奇底材、稀有項鍊、戒指和有能量護盾的防具。
+本流派會用到的東西是紫色框：傳奇底材、稀有戒指、珠寶和有能量護盾的頭盔。
 
 - [輿圖初期 T1–T10](../../filters/22-Assassin-Eviscerate-EarlyMaps.filter)
 - [輿圖後期 T11 以上](../../filters/23-Assassin-Eviscerate-Endgame.filter)
@@ -290,29 +341,29 @@
 
 ## 缺點
 
-- **剛換完比做滿的弓弱，** 傷害只有它的一半左右。
 - **要貼著王打。** 剔骨會把你傳過去，大招要自己先看好。
-- **物理大招很危險。** 一次能承受約 5,900 物理傷害，Lv 96 也只有 6,700。
-- **一直有絕望詛咒，** 混沌抗性又低，怕混沌和持續傷害。
-- **兩個動作缺一不可。** 忘了補球，剔骨按不出來。
-- **換回弓要再付一次退點和試煉。** 弓、箭袋和珠寶先不要賣。
+- **沒有偷取，也不會冰凍敵人。** 能量護盾被打光又走不開，就會死。
+- **物理大招很危險。** 一次超過 6,800 的物理傷害會直接打死你。
+- **沒有狂怒球，剔骨按不出來。** 忘了戳就是空一拍。
+- **清圖比弓慢。** 弓隔著螢幕就能清，剔骨要靠近。
+- **換回弓很貴。** 再退一次點，再打一次試煉。
 
 ## 這些數字怎麼來的
 
 <!-- details: PoB 的設定，和它算不到的東西 -->
 
-- 工具是 Path of Building PoE2，角色從你的 Lv 82 存檔改過來。每一階段都確認過能力值和精魂夠用。
-- 設定：頂級頭目、敵人抗性 0%、受招架、有狂怒球和耐力球、20 層盛怒。沒算感電、冰緩。致盲和衰弱只有裝了三色珠寶才算。
-- 剔骨一次會換目標，王身上只有一個目標時打幾下，是照 PoB 的算法，⚠️待遊戲內驗證。
-- 盛怒固定算 20 層。實際上盛怒鍛造 II 每次消耗 10 層，盛怒不夠時傷害會低於上面的數字。
-- 插戰旗的數字是旗子在場時，不是平均。
-- 完整的來源和差異：[研究紀錄](research/eviscerate-assassin-sources.md)。PoB 匯入碼：[剔骨刺客](pob-codes-1.0.md#剔骨-刺客)。
+- 工具是 Path of Building PoE2，角色從你的 Lv 93 存檔改過來。能力值、精魂和武器組連線都檢查過。
+- 設定：頂級頭目、受招架、近期暴擊過、王被冰緩、4 顆狂怒球、沒有耐力球。剛開打是盛怒 10 層、凋零 1 層；疊滿是盛怒 20 層、凋零 5 層、先祖強化 30%。
+- 「用一次」是整套剔骨打在同一個王身上的總傷害。打幾下照 PoB 的算法，⚠️待遊戲內驗證。
+- 懦夫的遺產本來就讓你算貧血，所以 PoB 的貧血和滿血開關都不勾。勾了會把生命池砍掉，有效生命會低估。
+- 60 秒平均和勝率來自自己寫的模擬，包含戳球、魔力、藥劑和鬼魂之舞。頭目固定每 0.7 秒打一下。
+- 鬼魂之舞、步入陰影和噬亡者的回復，PoB 的有效生命沒有算進去。
+- 完整的來源、差異和算過但不用的選項：[研究紀錄](research/eviscerate-assassin-sources.md)。PoB 匯入碼：[剔骨刺客](pob-codes-1.0.md#剔骨-刺客)。
 
 <!-- /details -->
 
 ## 資料來源
 
-- 影片：[Lazy Exile](https://www.youtube.com/watch?v=qjxL_h0ah8o)（10:59 開始刷圖）、[Definitiv](https://www.youtube.com/watch?v=4CgLynVjLSQ)（2:59 講綠獠牙）
-- 繁中：[games.gg 刺客隱藏技能](https://games.gg/zh-Hant/path-of-exile-2/guides/流亡黯道-2-刺客隱藏技能攻略解鎖步驟/)
-- 巴哈姆特，想多看一點自己讀（我們的工具讀不到內文）：[遠距離拿滿狂怒球](https://forum.gamer.com.tw/C.php?bsn=82273&snA=4577)、[萬兵之主剔骨](https://forum.gamer.com.tw/C.php?bsn=82273&snA=4640)
-- 官方文字：[剔骨](https://poe2db.tw/tw/Eviscerate)、[戰爭之旗](https://poe2db.tw/tw/War_Banner)、[混沌同調](https://poe2db.tw/tw/Chaos_Attunement)
+- 影片：[Lazy Exile](https://www.youtube.com/watch?v=qjxL_h0ah8o)（10:59 開始刷圖）、[Definitiv](https://www.youtube.com/watch?v=4CgLynVjLSQ)（2:59 講綠獠牙）、[嗶哩嗶哩 BV1BaULzjEN8](https://www.bilibili.com/zh-Hans/video/BV1BaULzjEN8/)
+- 攻略和 PoB：[Lazy Exile 的 Mobalytics 頁](https://mobalytics.gg/poe-2/profile/lazy-exile/builds/lazy-exile-agnar-assassin-eviscerate)。他用艾格納，這頁改成兩把仁。
+- 官方文字：[剔骨](https://poe2db.tw/tw/Eviscerate)、[無畏突刺](https://poe2db.tw/tw/Engage)、[綠獠牙](https://poe2db.tw/tw/Greentusk)、[鬼魂之舞](https://poe2db.tw/tw/Ghost_Dance)、[戰爭之旗](https://poe2db.tw/tw/War_Banner)

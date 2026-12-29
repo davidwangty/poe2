@@ -34,7 +34,7 @@
 - [流派總覽](06-builds/README.md)：還沒選流派，或想換流派的人
 - [滅世螺旋弓 潛伏者（你的角色）](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)：已經有滅世和兩把綠獠牙、Lv 80 上下的潛伏者
 - [燃油點燃 古靈軍團](06-builds/oil-grenade-ignite-gemling-1.0.md)：用燃油擲彈加烈焰射擊、Lv 84 以上的古靈軍團
-- [剔骨 刺客](06-builds/eviscerate-assassin-1.0.md)：玩滅世螺旋弓、Lv 82 以上，想改玩剔骨的潛伏者
+- [剔骨 刺客](06-builds/eviscerate-assassin-1.0.md)：玩滅世螺旋弓、Lv 90 以上、已經拿滿 8 點昇華，想換成雙仁剔骨的潛伏者
 - [毒螺旋弓 刺客](06-builds/poison-spiral-assassin-1.0.md)：想用弓、想要比剔骨刺客更高傷害的暗影刺客
 - [剔骨 夏烏拉侍僧](06-builds/eviscerate-acolyte-1.0.md)：想從 1 級重練，要比剔骨刺客更高傷害和生存的人
 - [毒氣箭漩渦 潛伏者](06-builds/gas-arrow-vortex-infiltrator-1.0.md)：想用兩個鍵清圖的暗影刺客，或手上有希望之火的人
@@ -104,4 +104,4 @@
 
 ## 原始資料
 
-- [PoE2DB 參考頁](90-reference/poe2db/)：558 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+- [PoE2DB 參考頁](90-reference/poe2db/)：559 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據

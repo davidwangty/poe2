@@ -3,10 +3,10 @@
 # 紫框 = 這個流派會用到的裝備。其他物品照下面的 NeverSink 1.0 原版規則顯示
 # ==============================================================================
 
-# [EA-1] 會用到的傳奇基底：仁（指揮官劍）、不敗亡者（宏偉華服）、懦夫的遺產（鎖甲腰帶）
+# [EA-1] 會用到的傳奇基底：仁（指揮官劍）、不敗亡者（宏偉華服）、懦夫的遺產（鎖甲腰帶）、群魔殿（海玉護身符）、精華收割器（隱秘裹手）
 Show
     Rarity Unique
-    BaseType "Commander Sword" "Grand Regalia" "Mail Belt"
+    BaseType "Commander Sword" "Grand Regalia" "Mail Belt" "Lapis Amulet" "Furtive Wraps"
     SetFontSize 45
     SetTextColor 245 235 255 255
     SetBorderColor 192 80 255 250
@@ -15,18 +15,18 @@ Show
     PlayEffect Purple
     MinimapIcon 0 Purple Star
 
-# [EA-2] 稀有項鍊：日耀項鍊看精魂，其他看近戰技能等級
+# [EA-2] 稀有珠寶：藍寶石看混沌傷害、暴擊傷害、能量護盾；紅寶石看攻擊傷害、暴擊傷害、盛怒
 Show
-    Class == "Amulets"
+    Class == "Jewels"
+    BaseType == "Sapphire" "Ruby"
     Rarity Rare
-    ItemLevel >= 70
     SetFontSize 42
     SetTextColor 245 235 255 255
     SetBorderColor 192 80 255 250
     SetBackgroundColor 48 8 76 240
     MinimapIcon 1 Purple Circle
 
-# [EA-3] 稀有戒指：生命和抗性
+# [EA-3] 稀有戒指：生命、火焰、閃電、混沌抗性
 Show
     Class == "Rings"
     Rarity Rare
@@ -37,9 +37,9 @@ Show
     SetBackgroundColor 38 8 60 235
     MinimapIcon 2 Purple Circle
 
-# [EA-4] 稀有頭盔、手套、鞋子：有能量護盾的，看生命和抗性；手套看近戰技能等級
+# [EA-4] 稀有頭盔：有能量護盾的，看能量護盾、暴擊率、火焰抗性
 Show
-    Class == "Helmets" "Gloves" "Boots"
+    Class == "Helmets"
     Rarity Rare
     ItemLevel >= 70
     BaseEnergyShield > 0

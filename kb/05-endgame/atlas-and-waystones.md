@@ -145,7 +145,7 @@
 | **領主影響 (Overlord's Influence)** | 多一座神殿 | 多一個保險箱 |
 | **所選之道 (The Chosen Path)** | 神殿 | 召喚法陣，或你主刷的機制 |
 | **淨化的恩賜 (Gift of the Cleansed)** | 神殿 | 召喚法陣，見 [怎麼點](league-mechanics-1.0.md) |
-| **沼澤精通 (Swamp Mastery)** | 15% 崇高石改掉混沌石 | 同左。混沌石一顆 <!--p:混沌石-->14 崇高<!--/p--> |
+| **沼澤精通 (Swamp Mastery)** | 15% 崇高石改掉混沌石 | 同左。混沌石一顆 <!--p:混沌石-->16 崇高<!--/p--> |
 | **草原精通 (Grass Mastery)** | 6% 高階通貨升級成完美通貨 | 同左，或怪物效用 20% |
 | **水域精通 (Water Mastery)** | 寶箱通貨 20% | 同左 |
 | **山地精通 (Mountain Mastery)** | 碑牌 60% | 同左 |

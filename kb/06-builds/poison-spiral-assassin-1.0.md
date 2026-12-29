@@ -6,7 +6,7 @@
 一樣是 **滅世 (Doomfletch)** 加 **螺旋之弦 (Spiral Volley)**，但傷害改成中毒。**瘟疫之指 (Plaguefinger)** 讓擊中的所有傷害都算進中毒，再用刺客的金幣讓狂怒球加倍。Lv 65 前用毒爆箭矢，Lv 65 換過來。
 
 > [!KEY] 三個重點
-> 1. **傷害比剔骨刺客高約七成，而且站得遠。** Lv 96 約 505 萬每秒，剔骨刺客同等級裝備是 295 萬。
+> 1. **傷害比剔骨刺客高約七成，而且站得遠。** Lv 96 約 505 萬每秒，剔骨刺客 12-26 版同等級裝備是 295 萬。
 > 2. **生存沒有贏。** 有效生命 62,300，剔骨刺客是 66,300–81,600。要更耐打，看 [偏生存的天賦](#偏生存的天賦)。
 > 3. **沒有狂怒球就沒有傷害。** 0 顆只剩 40 萬。每一輪都要先貼近戳一下，再退開射。
 
@@ -19,8 +19,8 @@
 | --- | --- | --- | --- |
 | **毒螺旋弓刺客，Lv 96** | **505 萬** | **62,300** | 戳一下，退開射 |
 | 毒螺旋弓刺客，偏生存 | 約 422 萬 | 73,100 | 同上 |
-| 剔骨刺客，偏傷害 | 295 萬 | 66,300 | 貼著王 |
-| 剔骨刺客，偏生存 | 268 萬 | 81,600 | 貼著王 |
+| 剔骨刺客 12-26 版，偏傷害 | 295 萬 | 66,300 | 貼著王 |
+| 剔骨刺客 12-26 版，偏生存 | 268 萬 | 81,600 | 貼著王 |
 | 剔骨侍僧，6 層紫炎 | 481 萬 | 88,900 | 貼著王、撿火焰 |
 
 都是 Lv 96、116 點、同一個頂級頭目，沒插戰旗。這頁的傷害已經扣掉戳刺和走位的時間（1.3 秒射一輪），剔骨的沒有扣，所以實際差距會再大一點。
@@ -77,12 +77,12 @@
 - [ ] **符煉 瘟疫之指 (Plaguefinger)，** 約 3 混沌石。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Plaguefinger%22%2C%22type%22%3A%22Runemastered%20Gauze%20Wraps%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。之前那雙也能先用。
 - [ ] **符鍛 滅世 (Doomfletch)，每一元素額外傷害 100% 以上。** 最低開價 1 混沌石，數值好的會貴一點。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Doomfletch%22%2C%22type%22%3A%22Runeforged%20Composite%20Bow%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3620731914%22%2C%22value%22%3A%7B%22min%22%3A100%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 - [ ] **兩枚普洛斯彼羅之幣，「消耗狂怒球使你的技能獲得的增益有 #% 機率加倍」20% 以上，** 一枚約 1 神聖。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Prospero's%20Coin%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_4193188499%22%2C%22value%22%3A%7B%22min%22%3A20%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
-- [ ] **致命抽取 (The Lethal Draw)** <!--p:致命抽取-->8.1 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22The%20Lethal%20Draw%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
-- [ ] **契機 (Opportunity)** <!--p:契機-->9.2 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Opportunity%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
+- [ ] **致命抽取 (The Lethal Draw)** <!--p:致命抽取-->15 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22The%20Lethal%20Draw%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
+- [ ] **契機 (Opportunity)** <!--p:契機-->9.5 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Opportunity%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 - [ ] **兩把 綠獠牙 (Greentusk)，** 5 崇高起，放武器組 II。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Greentusk%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 - [ ] **項鍊：全部投射物技能等級 +2、精魂 40 以上，** 約 2–3 神聖。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1202301673%22%2C%22value%22%3A%7B%22min%22%3A2%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A40%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22accessory.amulet%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 - [ ] **不敗亡者 (Morior Invictus)，** 約 2 神聖，先撐住抗性和能力值。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Morior%20Invictus%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
-- [ ] **腰閥 (Waistgate)** <!--p:腰閥-->0.99 崇高<!--/p-->，生命藥劑和契機可以一起帶。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Waistgate%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
+- [ ] **腰閥 (Waistgate)** <!--p:腰閥-->0.87 崇高<!--/p-->，生命藥劑和契機可以一起帶。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22name%22%3A%22Waistgate%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 
 換裝當天：
 
@@ -157,7 +157,7 @@
 <!-- wide -->
 | 技能 | 武器組 | 輔助 | 說明 |
 | --- | --- | --- | --- |
-| **螺旋之弦 (Spiral Volley)** | I | 致命毒藥 II (Deadly Poison II)、中毒 III (Poison III)、盛怒鍛造 II (Rageforged II)、撤退 III (Retreat III)、極速苦痛 II (Swift Affliction II) | 前四個在 Lv 65 插。盛怒鍛造 II 每次吃 10 層盛怒，來源是無畏突刺的盛怒 III，打超過 6 秒會補不滿。第 5 孔要完美工匠石 <!--p:完美工匠石-->150 崇高<!--/p--> |
+| **螺旋之弦 (Spiral Volley)** | I | 致命毒藥 II (Deadly Poison II)、中毒 III (Poison III)、盛怒鍛造 II (Rageforged II)、撤退 III (Retreat III)、極速苦痛 II (Swift Affliction II) | 前四個在 Lv 65 插。盛怒鍛造 II 每次吃 10 層盛怒，來源是無畏突刺的盛怒 III，打超過 6 秒會補不滿。第 5 孔要完美工匠石 <!--p:完美工匠石-->109 崇高<!--/p--> |
 | **無畏突刺 (Engage)** | II | 充能滿盈 II (Charge Profusion II)、盛怒 III (Rage III)、疾速攻擊 II (Rapid Attacks II)、先祖怒嚎 II (Ancestral Call II)、增幅光環 II (Magnified Area II) | 拿球、拿盛怒。11 級就夠 |
 | **絕望 (Despair)** | 都勾 | 增強詛咒 (Heightened Curse)、混沌專精 (Chaos Mastery)、詛咒地面 (Cursed Ground)、增幅光環 II (Magnified Area II) | 降低混沌抗性。清圖不用放 |
 | **步入陰影 (Into the Shadows)** | 昇華 | 冷卻時間恢復 II (Cooldown Recovery II)、頑強幽影 II (Resilient Shades II)、迷惑幽影 (Beguiling Shades) | 被打中時自動進入潛行 |
@@ -266,8 +266,8 @@
 <!-- wide -->
 | 部位 | 裝什麼 | 價格 | 少了會怎樣 |
 | --- | --- | --- | --- |
-| 弓 | 符鍛滅世，符文用 特盧達納魔偶 (Idol of Thruldana) 和 費爾羅的狩獵符文 (Farrul's Rune of the Hunt) | 弓 1 混沌石起，符文 <!--p:特盧達納魔偶-->14 崇高<!--/p-->＋<!--p:費爾羅的狩獵符文-->8.8 崇高<!--/p--> | 沒有它就沒有這個流派 |
-| 箭袋 | 致命抽取 | <!--p:致命抽取-->8.1 崇高<!--/p--> | 傷害 −63% |
+| 弓 | 符鍛滅世，符文用 特盧達納魔偶 (Idol of Thruldana) 和 費爾羅的狩獵符文 (Farrul's Rune of the Hunt) | 弓 1 混沌石起，符文 <!--p:特盧達納魔偶-->6.4 崇高<!--/p-->＋<!--p:費爾羅的狩獵符文-->13 崇高<!--/p--> | 沒有它就沒有這個流派 |
+| 箭袋 | 致命抽取 | <!--p:致命抽取-->15 崇高<!--/p--> | 傷害 −63% |
 | 手套 | 符煉瘟疫之指，符文用 花魁蔓南的殘酷符文 (Courtesan Mannan's Rune of Cruelty) | 約 3 混沌石，符文 <!--p:花魁蔓南的殘酷符文-->11 崇高<!--/p--> | 沒有符文 −5% |
 | 金幣 ×2 | 消耗狂怒球的增益 20% 以上機率加倍 | 各約 1 神聖 [搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Prospero's%20Coin%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_4193188499%22%2C%22value%22%3A%7B%22min%22%3A20%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 傷害 −35%。少一枚約 −18% |
 | 頭盔 | 能量護盾 480 以上、元素抗性合計 60% | 2–4 神聖 [搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22pseudo.pseudo_total_elemental_resistance%22%2C%22value%22%3A%7B%22min%22%3A60%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22armour.helmet%22%7D%7D%7D%2C%22equipment_filters%22%3A%7B%22filters%22%3A%7B%22es%22%3A%7B%22min%22%3A480%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 欺詐面具靠它換閃避 |
