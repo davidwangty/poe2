@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-25; version=1.0.1; time=5 分鐘; for=還沒拿滿 8 點昇華的人 -->
+<!-- meta: updated=2026-12-30; version=1.0.1; time=5 分鐘; for=還沒拿滿 8 點昇華的人 -->
 
 # 昇華試煉：拿滿 8 點
 
@@ -97,13 +97,16 @@
 只能換成 **同一個職業** 的昇華。例如潛伏者可以換成刺客，不能換成獄火師。等級、裝備和一般天賦都不受影響。
 
 <!-- steps -->
-1. 找芭芭拉、試煉大師或黑衣幽魂，把昇華點 **全部退掉**。一點都不能留。每點的金幣是一般退點的 5 倍。
-2. 打一場試煉，要 **能給你原本那麼多點** 的那一種。原本有 4 點，就要打能拿到第 3–4 點的試煉。
-3. 打完在昇華祭壇選新的昇華，點數會一起回來。
+1. 打一場試煉，要 **能給你原本那麼多點** 的那一種。原本有 4 點，就要打能拿到第 3–4 點的試煉。舊的昇華點先留著，打起來比較輕鬆。
+2. 打完頭目，走進有昇華祭壇的房間。跟芭芭拉或試煉大師說話，把昇華點 **全部退掉**，一點都不能留。每點的金幣是一般退點的 5 倍。
+3. 在同一個房間選更換昇華的選項，挑新的昇華，點數會一起回來。
+
+> [!WARNING] 退完、換完再離開
+> 祭壇在試煉最後的房間。還沒換就離開，可能要重打一場 ⚠️待遊戲內驗證。金幣也要先帶夠。
 
 > [!TIP] 先確認鑰匙
-> 鑰匙的說明會寫這場試煉能不能給你昇華點。退點之前先看，免得退完沒有夠高級的鑰匙可以打。
+> 鑰匙的說明會寫這場試煉能不能給你昇華點。進場之前先看，免得打完才發現等級不夠，不能換。
 
 ## 資料來源
 
-點數來源與入場等級參考 [Maxroll 昇華試煉指南](https://maxroll.gg/poe2/getting-started/trials-of-ascendancy) 與 [pathofexile2guide](https://pathofexile2guide.com/ascendancy-points/)（1.0 版）；房間、聖物與第一層頭目參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-trial-of-the-sekhemas-first-ascendancy-1-0/)；換昇華的規則參考 [TK Gaming](https://tkgaming.gg/blog/poe2-ascendancy-trials-guide)、[The Click](https://www.theclick.gg/path-of-exile-2-change-ascendancy/) 和 [Gamepressure](https://www.gamepressure.com/newsroom/poe-2-receives-more-changes-and-will-let-you-change-ascendancy-cl/z07cf0)；第四次的時機參考 [Domistae](https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html)。物品與頭目名稱取自 PoE2DB，退點金幣取自 Path of Building 2。
+點數來源與入場等級參考 [Maxroll 昇華試煉指南](https://maxroll.gg/poe2/getting-started/trials-of-ascendancy) 與 [pathofexile2guide](https://pathofexile2guide.com/ascendancy-points/)（1.0 版）；房間、聖物與第一層頭目參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-trial-of-the-sekhemas-first-ascendancy-1-0/)；換昇華的規則參考 [All Things How](https://allthings.how/path-of-exile-2-change-ascendancy/)（1.0.1 版，寫明點數可以留到打完再退）、[Mobalytics](https://mobalytics.gg/poe-2/guides/respec-ascendancy)、[TK Gaming](https://tkgaming.gg/blog/poe2-ascendancy-trials-guide)、[The Click](https://www.theclick.gg/path-of-exile-2-change-ascendancy/) 和 [Gamepressure](https://www.gamepressure.com/newsroom/poe-2-receives-more-changes-and-will-let-you-change-ascendancy-cl/z07cf0)；第四次的時機參考 [Domistae](https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html)。物品與頭目名稱取自 PoE2DB，退點金幣取自 Path of Building 2。
