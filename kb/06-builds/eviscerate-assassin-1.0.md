@@ -219,11 +219,13 @@
 ### 打王
 
 <!-- steps -->
-1. **詛亡低語 (Whispers of the Damned)。** 走過去的路上先喊。它給混沌傷害和盛怒，冷卻 6 秒。
-2. **無畏突刺 (Engage) 戳 1–3 下，** 到 3 顆狂怒球以上。它也讓王進入受招架狀態。
-3. **馬上剔骨 (Eviscerate)。** 一次約 1.5 秒，裝兩枚普洛斯彼羅之幣後約 2 秒，球會用光。
-4. **看地板，走開或再戳。** 王要出大招就先走，不要硬接下一輪。
-5. **戰旗滿了就插。** 折射給你和旗子範圍內的防護，有效生命多 9% 左右。
+1. **無畏突刺 (Engage) 戳到 4 顆狂怒球，** 最少 3 顆。它也讓王進入受招架狀態。
+2. **戰旗滿了就插。** 要在剔骨前插，旗子加攻擊傷害和攻擊速度。折射給你和旗子範圍內的防護，有效生命多 9% 左右。
+3. **詛亡低語 (Whispers of the Damned)。** 冷卻好了才喊，約 0.8 秒，可以邊走邊喊。對王只強化接下來 2 次攻擊，所以要放在剔骨前面。剔骨吃到強化，傷害 +33%。
+4. **馬上剔骨 (Eviscerate)。** 一次約 1.5 秒，裝兩枚普洛斯彼羅之幣後約 2 秒，球會用光。
+5. **看地板，走開或再戳。** 王要出大招就先走，不要硬接下一輪。
+
+**不要先喊再戳。** 每次突刺也算一次攻擊，會把強化用掉。上面的傷害表都沒算這 33%。
 
 **球越多越划算。** 4 顆當作 100%：
 
@@ -271,7 +273,7 @@
 | --- | --- | --- | --- |
 | **剔骨 (Eviscerate)** 19 級 | I | 盛怒鍛造 II (Rageforged II)、能量球增強 (Heightened Charges)、處刑 III (Execute III)、近身戰 II (Close Combat II)、混沌同調 (Chaos Attunement) | 少了它們，傷害依序少 26%、25%、23%、19%、13%。盛怒鍛造 II 每次消耗 10 層盛怒。處刑 III 靠自己貧血生效。近身戰 II 在 1 公尺內才有全部加成，3.5 公尺外沒有 |
 | **無畏突刺 (Engage)** 6 級以上 | II | 充能滿盈 II (Charge Profusion II)、盛怒 III (Rage III)、先祖怒嚎 II (Ancestral Call II)、先祖優勢 (Ancestral Advantage)、疾速攻擊 II (Rapid Attacks II) | 只負責拿球、盛怒和受招架。只有四孔就不插疾速攻擊 II |
-| **詛亡低語 (Whispers of the Damned)** 18 級 | 都勾 | 憤怒戰吼 (Raging Cry)、增幅光環 II (Magnified Area II)、機動性 (Mobility)、孜孜不倦 (Tireless) | 邊走邊喊，補盛怒 |
+| **詛亡低語 (Whispers of the Damned)** 18 級 | 都勾 | 憤怒戰吼 (Raging Cry)、增幅光環 II (Magnified Area II)、機動性 (Mobility)、孜孜不倦 (Tireless) | 剔骨前喊，強化剔骨、補盛怒 |
 | **步入陰影 (Into the Shadows)** | 昇華 | 冷卻時間恢復 II (Cooldown Recovery II)、迷惑幽影 (Beguiling Shades)、噬亡者 (Deatheater)、隱藏 (Conceal)、頑強幽影 II (Resilient Shades II) | 被打中自動觸發，不用按 |
 
 ### 精魂：152 用掉 147
