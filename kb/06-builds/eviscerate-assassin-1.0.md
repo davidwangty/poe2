@@ -50,8 +50,8 @@
 - [ ] **精華收割器 (Essentia Sanguis)**，隱秘裹手底材約 15 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWMMQ6DMAxFr4L-zAnYywUYGCoGtxhkiZoodpBQlLs3GVjfe3oZ5uTJMGScweVUDDD-pkifg1F6KP24spcZqwt1E-mexNDD79DMmKLLxd0cKTTchvX3zk9Aula8yeEcm1jKUv7QNZJdeAAAAA)。不要買符文大師底材，那個約 0.84 神聖。
 - [ ] **紫晶戒指 A**，約 1–2 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42RwQ6CMAyGX8XsTAx0Q5g3X8GrIWbK1CZzICtGQnh3i8YEgwd36v71__6s7UUgQ20Q615UNWHlxVoEe2wbc3BWDJGgrrasba6WLl2gxRb9WUQvG7t2_afB-JLlEzqyzfsBS5bto3Z4RFqOhr0EraXKYiW5925ca8fgK3JqEsecVmIYg9l5Mi7YIfqNkRmkoEBlMwzk_1MgT1Wi42QOSf-GgAap8hWkev6jX5RiKCZTek9vP7lPysY0SN3XZnzlW483DhnG8wRqtw1GvgEAAA)。生命、魔力、火焰抗性、混沌抗性、智慧 25 以上。
 - [ ] **戒指 B 不用買，** 用你那顆附加 18–30 物理傷害、閃電抗性約 33% 的 **紅玉戒指 (Ruby Ring)**。比紫晶戒指多 5% 傷害，有效生命只少 1%，混沌抗性 69 變 59。沒有它才買紫晶戒指，約 35 崇高，[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QwQ6CMAyGX8XsTAxswISbr-DVEDJhaJMxkBUjIby7RWKCkYM7tX_7f3-6kTlU2DuWjqxpERrLUuZ00XfqYjSbPIZDq0k71hpvg8PdCeyVeW8buc7jZ0HZkuQKDOpuGUBJsn62BgrA_WzIBU8SEUo_FLT7UKbXc3ANlBr4PqWV4OZgclbKOD152xghecRDHsofDD_8TQliGQgZiy1KtEHJpmx14HJ4vupXZac6wOHrU21jewt3Cpnm9wJ6L22FeQEAAA)：生命、火焰抗性、閃電抗性。
-- [ ] **先祖頭冠 (Ancestral Tiara)**，約 10–12 混沌石。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQzQrCMBCEX0VyLqL9saU338GblLK2KyykaZtsRCl5d7eKUlFzSmZ3vhkyKcfA3qlyUv3A1BtVKoeNt3DSqEKk-DagaHvToGMLenUgsKCih1F8x-m1AqYV-Uya0T4H1IqM10FTQ7yeDXVW5Gmy3eWZrF5Ae5yTO5LYuJC0ltwcLL4zaIch-glJkjzO4jRO829K9oNShWpR7Fm4XrwXVwuW-PbxHaY33tAoISEIHEdPQ4eG_xDQvcskxSbM5w4hR-fNZgEAAA)。能量護盾 450 左右、暴擊率 30% 左右、火焰抗性。
-- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->11 崇高<!--/p-->。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzXMQQqAIBBG4avEv2nTCVrWtk4QLaaaQjAVHYkQ754u2r4PXkIQkhjQJ1gnyhr0CLxHT5tm5A6Gbi5ttA_5ow3NxBftLzrI6yrMpHQzsJaS6quslvQjmaPkU2lhX2HNa_4AymEgEnMAAAA)。讓你一直算貧血，處刑 III 和殺手本能都靠它。
+- [ ] **能量護盾頭盔，** 約 7 混沌石。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPXYrDMAyE7zLPprT5aYKvspTiTZSuwLFTWy5bgu9e0kBJ2a6eJEb6ZjQjipEUoWf4Sdg7aETqUjDflpDVU4_QXzPkPhE0jOuhMLAVCqvAPTTod7LcseyWg3PdNlV5ODY1FG7GJloMRnbQRZsVeo4Lv4cejI2U1UdIWTZFXVRF1fyl1B8op3zaBFsDnzfzpg0msNzfvnbeJcfX9Py6M0IXH943TBh9CrsfsiMJcs4KdE08jeTkHx-Kr8hlu89LPQA_c010cwEAAA)。能量護盾 380 以上、暴擊率 28% 以上、火焰抗性 25% 以上，底材不限。指定先祖頭冠 (Ancestral Tiara) 要 2 神聖，只多 2% 有效生命。
+- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->11 崇高<!--/p-->。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACjXOwQrCMBCE4Vcpc_EShAYRmqNe9QmkyNpsZWGbliZVSsm7SxTPHzP8G2KitES4DeOUZAxwiNwtMz2UkQ0CDQyH8_im2e9ideEndSsM0joVuJJodWJNMN-vCHfb_kjBw6AXTTz_QDwcZJhUOkn7MrjXh_poG9s0FgYv0oVLzSABzmYDL7G0eLieNHJuc5s_-hEhoLcAAAA)。要買 **2 個護符欄位** 的，約 15 崇高；最便宜的常常只有 1 個。讓你一直算貧血，處刑 III 和殺手本能都靠它。
 - [ ] **群魔殿 (The Pandemonius)** <!--p:群魔殿-->5.6 崇高<!--/p-->。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWMOw6AIBAFr0K29gR09hYWdoZi1TWS8AsshSHc3aWwnXlvGhRGrgV0g5jYxgAaCp014-EI-gQBPQnbHlIrhot8DFb2E_Cbhlgw2aJmXx2x0JGT2t5-Lx_Bt3VMeQjTTf8ACdjMwHYAAAA)。再塗油 **反抗 (Defiance)**，約 5.7 崇高。
 - [ ] **兩顆珠寶：** 藍寶石約 10–12 混沌石（[搜尋藍寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WQTQqDMBCF75K1FIyNRq_RZRFJNdKBNKb5KRXJ3TupFCx116wmb-a9j5mFOC98cKRZyGQ8TJo0xMk-WHFRksSM-NlI1E7CmCtYSbK3Aw3n5dMTekB5BOWlXRswoCyfRkEP_pAMXcFYyemxzmucfQgVZGLeAIE5Rc4ALiHROArlZMx2U-iRU84o43-lVEVZlxVl7CeE72S0sd1st27dbf6b0goLfv46pp500HBHRkzvBSmAfyZxAQAA)），紅寶石約 5–7 混沌石（[搜尋紅寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QywqDMBBF_yVrKb6ixs_otohEjTCQRptHqUj-vZNKwaKLZjW5uXNPZlZiLLfOkHol02xhUqQmRvRO804K4iNil1mgdnXdQqKPG8239atzNaA8grRCbw8woCxes4Qe7CU0tBmlRZXmLGHofXLpRODdAWFJiowBTMBh48ilET46TUnLmGVFWdL8mPJ3SJXFNGbs-JHqJKLxzW62beZ2d9-Vmmuwy88a1aScggcyfDhvfj_dz2sBAAA)）。
 - [ ] **符文：** 菲恩絲的苦痛符文兩顆 <!--p:菲恩絲的苦痛符文*2-->23 崇高<!--/p-->、特卡蒂靈魂核心三顆 <!--p:特卡蒂靈魂核心*3-->0.9 神聖<!--/p-->、狡兔魔偶 <!--p:狡兔魔偶-->81 崇高<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->63 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3 崇高<!--/p-->。
@@ -89,7 +89,7 @@
 2. **換昇華。** 一般天賦和弓都還在的時候打試煉，比較好打。見 [換昇華](#換昇華)。
 3. **退一般天賦。** 只留最開頭的兩個攻擊傷害小點，其他全部退掉。見 [要退的點](#要退的點)。
 4. **點共用點 #1 到 #22，** 再點武器組 I 的 #23 到 #27，最後點武器組 II 的 #28 到 #31。
-5. **穿裝備。** 先穿手套、項鍊、戒指 A 補智慧，再戴先祖頭冠。武器組 I 放兩把仁，武器組 II 放兩把綠獠牙。
+5. **穿裝備。** 先穿手套、項鍊、戒指 A 補智慧，再戴頭盔。武器組 I 放兩把仁，武器組 II 放兩把綠獠牙。
 6. **插技能，開四個精魂技能。** 剩餘精魂要是 0 以上。
 7. **設武器組。** 剔骨只勾 I，無畏突刺只勾 II。勾錯會讓傷害少很多。
 8. **對數字：** 火焰、冰冷、閃電抗性 75%，混沌抗性約 69%（戒指 B 用你的紅玉戒指是 59%），生命約 1,880，能量護盾約 4,600，力量和敏捷都 80 以上。
@@ -328,14 +328,14 @@ Lv 93 是共用 101 點，再加武器組 I 和 II 各 15 點。Lv 96 共用 104
 | --- | --- | --- |
 | 武器組 I | 兩把仁 (Benevolence)，附加混沌傷害越高越好 | 各一顆菲恩絲的苦痛符文 |
 | 武器組 II | 兩把綠獠牙 (Greentusk)，你已經有 | 不用改 |
-| 頭盔 | 先祖頭冠：能量護盾約 450、暴擊率、火焰抗性 | 特卡蒂靈魂核心 |
+| 頭盔 | 能量護盾頭盔：能量護盾 380–450、暴擊率、火焰抗性 | 特卡蒂靈魂核心 |
 | 胸甲 | 不敗亡者 (Morior Invictus)：每孔精魂 12、全抗 8% 以上 | 特卡蒂靈魂核心兩顆、狡兔魔偶、崇敬基準符文 |
 | 手套 | 精華收割器 (Essentia Sanguis) | 高階肉體符文 |
 | 鞋子 | 你現在的 | 不用改 |
 | 項鍊 | 群魔殿 (The Pandemonius)：冰冷抗性越高越好，數字用 93% | 塗油反抗 (Defiance) |
 | 戒指 A | 紫晶戒指：生命、魔力、火焰、混沌抗性、智慧 | — |
 | 戒指 B | 你的紅玉戒指（附加 18–30 物理傷害）；沒有就用紫晶戒指：生命、火焰抗性、閃電抗性 | — |
-| 腰帶 | 懦夫的遺產 (Coward's Legacy) | — |
+| 腰帶 | 懦夫的遺產 (Coward's Legacy)，2 個護符欄位 | — |
 
 - **群魔殿會自動冰緩身邊的敵人，** 你打中冰緩的敵人就會致盲他。戒指上有「攻擊附加冰冷傷害」更保險。
 - **胸甲四孔都要插滿。** 不敗亡者是照「每個插了東西的孔」給精魂和抗性。
