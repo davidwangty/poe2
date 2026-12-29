@@ -32,6 +32,8 @@ New guide: also register it in `tools/lib/site.mjs` `NAV`, `tests/validate-guide
 - Switch on a node's condition before you call it worthless (enemy ignited, low life, recently used …).
 - `withQuestRewards`, class `overridePairs` and attribute picks change the result: use the helpers in `tools/pob-headless/`.
 - `whatif` item swaps are wrong; use the `gear` op.
+- **Gem level in the XML is `level` + `corruptLevel`.** A gem with `level="19" corruptLevel="1"` is a level 20 gem. Label it, price it and check its requirements as level 20.
+- **PoB 0.28.0 does not import Prospero's Coins** (issue #3100, fix #3139 not merged on 2026-12-30). An imported Assassin shows two empty coin slots: ask for the coins' text and add them by hand.
 - **Default enemy: a pinnacle boss** (the user's choice). `*MaximumHitTaken` leaves out critical hits: without protection divide by 1.3 (boss pages: 5% chance, +30%). `TotalEHP` is an average, so show both.
 - **A published code must be the state of the guide.** Our scripts set supports and attribute picks after the load, so save the state through `ops.xml`. Then check three things: supports against the skill table, attribute requirements, and the numbers against the guide (`mk-codes3.mjs` and `cmp-gems.mjs` in `data/.cache/calc-2026-12/`).
 - **Quest rewards with a choice** are `VariantOverride` entries. If effective life looks low, check that they are in the file.

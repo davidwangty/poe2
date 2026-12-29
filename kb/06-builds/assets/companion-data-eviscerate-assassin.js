@@ -12,7 +12,7 @@ window.COMPANION_EVISCERATE = {
     5: {
       spirit: '精魂 152 用掉 147：<code>戰爭之旗 (War Banner)</code>、<code>鬼魂之舞 (Ghost Dance)</code>、<code>充能調節 (Charge Regulation)</code>、<code>凋零光環 (Withering Presence)</code>。不夠就先拔極惡打擊 II。',
       items: [
-        { name: '剔骨 (Eviscerate)', type: 'skill', tag: '只勾武器組 I · 19 級 · 3 顆以上狂怒球', sups: ['盛怒鍛造 II [T5]', '能量球增強 [T2]', '處刑 III [T5]', '近身戰 II [T5]', '混沌同調 [T3]'], note: '沒球按不出來。盛怒鍛造每次消耗 10 層盛怒。處刑 III 靠自己貧血生效。近身戰 1 公尺內才有全部加成。4 顆球 100%，3 顆只有 68%。19 級要 Lv 84、80 力量和敏捷。' },
+        { name: '剔骨 (Eviscerate)', type: 'skill', tag: '只勾武器組 I · 20 級 · 3 顆以上狂怒球', sups: ['盛怒鍛造 II [T5]', '能量球增強 [T2]', '處刑 III [T5]', '近身戰 II [T5]', '混沌同調 [T3]'], note: '沒球按不出來。盛怒鍛造每次消耗 10 層盛怒。處刑 III 靠自己貧血生效。近身戰 1 公尺內才有全部加成。4 顆球 100%，3 顆只有 68%。20 級要 Lv 90、86 力量和敏捷。' },
         { name: '無畏突刺 (Engage)', type: 'skill', tag: '只勾武器組 II · 綠獠牙 · 戳 1–3 下', sups: ['充能滿盈 II [T5]', '盛怒 III [T5]', '先祖怒嚎 II [T5]', '先祖優勢 [T3]', '疾速攻擊 II [T4]'], note: '拿狂怒球，也讓王受招架。沒有受招架，傷害少 43%。四孔就不插疾速攻擊 II。' },
         { name: '詛亡低語 (Whispers of the Damned)', type: 'skill', tag: '18 級 · 冷卻 6 秒', sups: ['憤怒戰吼 [T2]', '增幅光環 II [T3]', '機動性 [T3]', '孜孜不倦 [T1]'], note: '走過去的路上先喊。給混沌傷害和盛怒。' },
         { name: '戰爭之旗 (War Banner)', type: 'spirit', tag: '18 級 · 榮耀滿了就插', sups: ['德瑞索的熱情', '折射 II [T3]', '增幅光環 II [T3]', '延長持續時間 II [T3]'], note: '沒開，有效生命少 9%。' },
@@ -25,7 +25,7 @@ window.COMPANION_EVISCERATE = {
     6: {
       spirit: '精魂設定不變。',
       items: [
-        { name: '剔骨 (Eviscerate)', type: 'skill', tag: 'Lv 90 用 20 級 · 傷害 +8%', sups: ['盛怒鍛造 II [T5]', '能量球增強 [T2]', '處刑 III [T5]', '近身戰 II [T5]', '混沌同調 [T3]'], note: '20 級要 86 力量和敏捷。盛怒鍛造每次消耗 10 層盛怒。處刑 III 靠自己貧血生效。近身戰 1 公尺內才有全部加成。其他技能跟換完當天一樣。' },
+        { name: '剔骨 (Eviscerate)', type: 'skill', tag: '21 級傷害 +8%，約 5 神聖，可以不買', sups: ['盛怒鍛造 II [T5]', '能量球增強 [T2]', '處刑 III [T5]', '近身戰 II [T5]', '混沌同調 [T3]'], note: '盛怒鍛造每次消耗 10 層盛怒。處刑 III 靠自己貧血生效。近身戰 1 公尺內才有全部加成。其他技能跟換完當天一樣。' },
       ],
     },
   },
@@ -45,7 +45,7 @@ window.COMPANION_EVISCERATE = {
       ],
     },
     6: {
-      summary: '普洛斯彼羅之幣 → 水井之心 → 剔骨 20 級 → 有錢再買 +1 狂怒球手套。',
+      summary: '普洛斯彼羅之幣 → 水井之心 → 有錢再買 21 級剔骨 → 有錢再買 +1 狂怒球手套。',
       regex: '最大狂怒球',
       slots: [
         { slot: '昇華', mods: ['兩枚普洛斯彼羅之幣，都要「機率加倍」22% 以上，另一條致盲效果：約 2 神聖，傷害 +50%'] },
