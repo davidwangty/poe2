@@ -47,14 +47,14 @@
 
 「必要」的條件連結都已經鎖好，搜出來的都能用。每件都只買到下限（珠寶照數字表），火焰、冰冷、閃電抗性還是 75%，精魂剛好夠；跟數字表的裝備比，傷害少 21%，有效生命少 23%。「加分」是單獨把這件買好能補回多少。
 
-- [ ] **兩把 仁 (Benevolence)，** 一把 15 混沌石到 1 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2OywrCMBBFf0XuOgitUDVL_QSXIiU2IwSTSc3DByX_LlGUzmo4d-ZwJ8SkUo6QE_yYjGdIRBpyUGdLKAKsHEFiR0x3b4kHgkB6jRXuvXOKNYXF4eGDhvjYIuRx-p0orvhibKLwDYyGBD1HawaTlvWhb9t21a03266BwF3ZTLWPMwzZNusioE2sfTTkRdlI5VROM-kEumUzOuLUz-BsDZmpj364Uop_dVPqvAHt7sFsAgEAAA)。必要：**1 孔**，附加混沌傷害兩個數字相加 434 以上（例如 126–308）。加分：相加到 504（137–367），傷害 +11%；暴擊率 13% 以上，傷害 +6%。[搜尋好的](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACm2O3WoCMRCFX6Wc6yDdVFfNpX2EXooscTNCaDLZ5sdWlry7pKV0oc7V8J2ZjzMjZZ1LgpoRpmwDQyHRWKI-O0IVYO0JCgdiugZHPBIE8m1q8DV4r9lQfHr7DNFAfNsS1HH-PdHc8MW6TPEnsAYK9DU5O9q8ag-DlPKl3-72fQeBq3aFWh9vGUqun6uAsan1MVAX7RJV8VCz6XZyL7f9-p-lkw8kp3paNJtBH8VOnjgPC7hYY2EaUhjfKac_c21zB5aesvpHAQAA)（相加 480、暴擊率 12% 以上），約 1–2 神聖。
-- [ ] **不敗亡者 (Morior Invictus)，** 約 8–9 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2PwWrDMBBEfyXMWYTIshxbP1B66CXXEoxqb8pSWXYlObQY_3tRS4shOXRPy87sY2ZBTDbNEWbBOCUePQwidXOwL46wCng7EAyexsBj2D36K3fZL5A-pyw8BOv73YlerWML8c2LMM_Lr8H6HgIXdonCj8A9DOhjctxx2ueHtpSVKqVuZAGBq3Uz5UQDexhZrAI9xxyoh7lYF2kVdymFblSlpT7KG0r9b4jShaqrY1PrG4g6HO5gzut5028Bvc88DeRTuzlu1jB7auPYvVGKf-hyzfMFFbl8jo8BAAA)。必要：**4 孔**，每孔精魂 12 以上，每孔全元素抗性 8% 以上，增加防禦 300% 以上。四孔合計是精魂 48、全抗 32%。每孔精魂 11 就差 3 點，開不齊技能。加分：增加防禦 350% 以上，有效生命 +10%。[搜尋好的](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2PzWrDMBCEXyXMWZTKtpxYLxB66KXXEoxqbcpSWXb1E1qM372opcWQHLqnZWf2Y2ZBTCblCL1gmhNPHhqRhhzMiyOsAt6MBI3HKfAUdg_-wkPxC6TPuQjHYLzdPdGrcWwgvnkR-nn5NRhvIXBmlyj8CGyhQR-z44HTXXnoG9nWjVSdrCBwMS5TSTSyh5bVKmA5lkAW-mxcpFXcpFSqq1sl1V5eUbp_Q2pV1Yd23x3UFaRW9zcwp_W06beA3jPPI_nUb46bNWRPfZyGN0rxD92sZb4ARGv8tI8BAAA)，約 9–10 神聖。
-- [ ] **精華收割器 (Essentia Sanguis)，** 約 10–15 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2MsQrCQBBEfyVMncb2ev0BCwsJYY2rLCab83YvIMf9u5wgZKqZN8MUmJNnQyhYo8uqCDCecqLbzKg9lBZGwNGM1YW6M-kzi6GHf2JrTjm5bNxdEsWG26EhXMt_QHpHj4fMzqkVQx12sYDfWeLC6uMO7mzKyqOt04v9lxdRhENt-gLnhymzvwAAAA)。必要：隱秘裹手底材、**1 孔**。數值不挑。不要買符文大師底材，那個約 0.84 神聖。
+- [ ] **兩把 仁 (Benevolence)，** 一把 18 混沌石到 1 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnVQy0oEMRD8FalzWJgRdjVH_QSPsgwx6YHGPMaks7oM-XfJiDIHt09NVdeDXlHESC3QK9IinCI0CtmazZsnNIVoAkHjiSJdkqdoCQpyXTr4nEIw0VG-e_lM2UFtbgX6df09MbHDM3uh_EOwgwZ9LZ4ty6ELpnEc74-nh8fjAIWL8ZV6n8ARehxOTcFx6X0c9Gx8oXZu553pCvqovASKMu3A3ZprpKkk-05S_qyH1ppC4GJvqGzKuS7SY3ff2RpgU-ac8i22mGiFZ_6f7_MNUzxc0XwBAAA)。必要：**1 孔**，附加混沌傷害兩個數字相加 434 以上（例如 126–308）。加分：相加到 504（137–367），傷害 +11%；暴擊率 13% 以上，傷害 +6%。[搜尋好的](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ3UrEMBCFX0XOdRAb1-5uLtdH8FKWEtMpDOan5mdVSt5dsiIWrHM1nDPzzWEWpKxzSVALwpw5eCgkMiXqF0uoAl47gsKJPF2CJW8IAvlzbuJjcE77keLN03uII8SVlqCel58R7Zs8sc0Uvw0eoUAfs2XD-bYtDFLK-35_OPYdBC7aFmp5HHsouburAiOnlmeEmrRNVMUm5qE7yKPc97s_lE5uQM71vEq2gN4Kz458Hlbiqo3F05CCeaWcfsm1VgHHyfyz5TjGENvV1YevAdp3k_Ym88TbfqsvxL7XRqIBAAA)（相加 480、暴擊率 12% 以上），約 1–2 神聖。
+- [ ] **不敗亡者 (Morior Invictus)，** 約 8–9 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2Ry2rDMBBFfyXMWhS_5Nj6gdJFN92WYFR5XIbKkqNHaDD696KUBkMS6KzE3JkzV9wVfJAhehAr2CWQNSDAo4pOfmiExMDIGUHAq3Vk3e7FnEjleQbhvGTh2Ukz7t7wU2qSwC48D-J9_RuQZgQGE-mA7legEQTg96JJUXjKC0NTtnVT8r6sgMFJ6ojZ0UwGRFklBiP5bGgEMUntMbG7lIr3dctLvi9vKN2_ITWv6q7d9x2_gdRFcQdzSIfN_1bAY6RlRhOGTXPzdNHg4K36wuCv6CalxGAmrx5szeScdfnqJqmLgZySl0YFmui-ntE5jQfoY5SawvnqpSpSrh9xzyn4HAIAAA)。必要：**4 孔**，每孔精魂 12 以上，每孔全元素抗性 8% 以上，增加防禦 300% 以上，**品質 20% 以上**。已汙染可以買，未汙染的要 16 神聖起。四孔合計是精魂 48、全抗 32%。每孔精魂 11 就差 3 點，開不齊技能。加分：增加防禦 350% 以上，有效生命 +10%。[搜尋好的](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2RTWrDMBCFrxJmLUpkW06sC5Quuum2BKPK4zJUlhz9hAajuxelNBiSQGcl5s1888RbIEQVUwC5gJsjOQsSAurk1YdByAysmhAkvDpPzm9e7Il0mWcQz3MRnr2yw-YNP5UhBezCCyDfl78BZQdgMJKJ6H8FGkACfs-GNMWnstA3vK0bLjpeAYOTMgmLo4ksSF5lBgOFYmgAOSoTMLO7lEp0dSu42PEbSvdvSC2qet_uur24gdRiewdzyIfV_xbAY6J5Qhv7VXP19MliH5z-whiu6CbnzGCioB9sTeS98-XqKqmLgZJSUFZHGum-XtAljQfoY1KG4vnqpdrmUj-LYp7hHAIAAA)，約 9–10 神聖。
+- [ ] **精華收割器 (Essentia Sanguis)，** 約 10–15 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPwUoEQQxEf2Wp81y89l1_wIMHWZbYm5HgdLpN0oIM_e_SC8IIbk6peklB7fCg6I60o7aQqkhwzt3obWOMBUqFkfDozhpCp2fS9y6OBfHdJnnqFvLFpxejNu0Z6Eiv--8B6RULVtmCbYLzOB_kDv7s0gprXA7mYbWufPGaPzhuuogiPYwxFhTxfOcrV7Pegq9_qq20-a1WEbNq96iT5pBV_udzfgAHHSB3OQEAAA)。必要：隱秘裹手底材、**1 孔**。數值不挑。不要買符文大師底材，那個約 0.84 神聖。
 - [ ] **紫晶戒指 A，** 約 1–2 神聖。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACpWRwWrDMAyGX2X8Z1MS2Vlq3_YKu45SvMbdBK6TxXZZCH73kZVBRnrYdJKQ9P3o14yYbMoRZkY_JO4DDKI75dG-eocikKbBweDp4tL7FNPDM4c3iO-1CPMy_wzY0EHgzD658dbgDgbuc_B84rRbFo6StJaqrZSEwNX67BbhCweYuqqKQMdxEe5gztZHV8R9jGypIUWq3WDkPyi0b1Stq3oDoebPENIk1f6RGr296B7lUA4rl27uHVf1Kh3tyGn69ZnQhxz4IzuUJb4AcxXdib4BAAA)。必要：生命 100 以上、火焰抗性 30% 以上、智慧 25 以上、混沌抗性 15% 以上。戒指沒有孔。加分：附加冰冷傷害 12–20，傷害 +5%；魔力。
 - [ ] **戒指 B 不用買，** 用你那顆附加 18–30 物理傷害、閃電抗性約 33% 的 **紅玉戒指 (Ruby Ring)**。比紫晶戒指多 5% 傷害，有效生命只少 1%，混沌抗性 69 變 59。沒有它才買紫晶戒指，約 35 崇高，[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QwQ6CMAyGX8XsTAxswISbr-DVEDJhaJMxkBUjIby7RWKCkYM7tX_7f3-6kTlU2DuWjqxpERrLUuZ00XfqYjSbPIZDq0k71hpvg8PdCeyVeW8buc7jZ0HZkuQKDOpuGUBJsn62BgrA_WzIBU8SEUo_FLT7UKbXc3ANlBr4PqWV4OZgclbKOD152xghecRDHsofDD_8TQliGQgZiy1KtEHJpmx14HJ4vupXZac6wOHrU21jewt3Cpnm9wJ6L22FeQEAAA)：生命、火焰抗性、閃電抗性。
-- [ ] **能量護盾頭盔，** 7 混沌石起。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWR3W6DMAyF38XXUVUCFJZXmSqUgbtZCwkkTkWF8u5TqNQfrc2VfWx_PlZWCKw5BlAruInJWVAQsI9efxmEJLZ6APW5Al8mBAXaDiDgRIbRXws0gAJcJkM98S4PdHXbVGVxaGoQcNYmYl4wkgUl2yRgoJD5A6iTNgGTeAkpy0bWspJV849S7l9Qjun4YOxquHvIH0KvPfHl6WrrbLQ0x-3qXjN-O__cof3oot_9oBmRIaUkAOdI04iW3-2JFrvg-l_kcDNf5MF7Wrb7jeVxfkMhy1u3XkAVUm6_4u9KkZUBl5vycUj5_QFDGRgM3QEAAA)。必要：**1 孔**，能量護盾 380 以上、暴擊率 28% 以上、火焰抗性 30% 以上，需求不超過智慧 122、力量 112、敏捷 96。底材不限。加分：能量護盾 450 以上，有效生命 +9%。
+- [ ] **能量護盾頭盔，** 7 混沌石起。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWR227CMAyG38XXFaItUJZXmRDKUnez1iat4yBQlXefEiQoGs2V7d_-fMgMXrQED2oGNwo5Cwo8msD6q0eIRdY9qM8Z5DYiKNC2hQI66gX5LlALCvA69mRINqngvD82u7o8NHso4KL7gKnBQBZUdYwFtOQTvwXV6d5jLN5C6rqp9tWu2jX_KPX2DeUUT4vB7gOfF_7CZM0kt5etrbPB0hTy1kYLfjt-zdA8uMCbH-wHFIgxFoBToHFAK2t9gsWzd-YXxT-GL1Ph062P28xinFYoZCVn6yuosqryr_AzUqZIi9dH5OOQgQN5s0I0jjmMkm63WDCfEXIls-M11WtrhDp6r6f3BwTJycJXAgAA)。必要：**1 孔**、**未汙染**，能量護盾 380 以上、暴擊率 28% 以上、火焰抗性 30% 以上，需求不超過智慧 122、力量 112、敏捷 96。底材不限。市集的能量護盾是用滿品質算的，品質不到 20% 要自己用護甲片補。加分：能量護盾 450 以上，有效生命 +9%。
 - [ ] **懦夫的遺產 (Coward's Legacy)，** 約 15 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACjXOwQrCMBCE4Vcpc_EShAYRmqNe9QmkyNpsZWGbliZVSsm7SxTPHzP8G2KitES4DeOUZAxwiNwtMz2UkQ0CDQyH8_im2e9ideEndSsM0joVuJJodWJNMN-vCHfb_kjBw6AXTTz_QDwcZJhUOkn7MrjXh_poG9s0FgYv0oVLzSABzmYDL7G0eLieNHJuc5s_-hEhoLcAAAA)。必要：**2 個護符欄位**。其他數值不挑。最便宜的常常只有 1 個欄位。它讓你一直算貧血，處刑 III 和殺手本能都靠它。
-- [ ] **群魔殿 (The Pandemonius)，** 約 5 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACjXOsQrCMBSF4VeRMwcpoShmc3dwcJMi1-YWLyRpaBJRSt5dojh_nMO_ImXKJcGsmGOWOcAg8VgWujtGVQjkGQaXB2_OFCz7OUhJUMjv2OBEUdLm6IvjDPW9SzDX9e8ULBQmcZmXH4iFAb-ik1Hytg1uvdZdp_cH3UPhSa5wC_ISYHZdVbCSWo-FmcglrkMd6geKViZwuwAAAA)。必要：冰冷抗性 60% 以上。項鍊沒有孔。再塗油 **反抗 (Defiance)**，約 5.7 崇高。
+- [ ] **群魔殿 (The Pandemonius)，** 約 5 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPvWoEMQyEX-WY2oRlORLiLn2KFOmO43BsLRH4D0sOdyz77sEXAlskqiQ-zTCzQtRpF9gVpSqXDAsh35v7iITNILtEsHj_pMOby4FSydwFBnqrA7y6ynJ4ST2SwtztBPa0_nKXAwwWjkrtB3CABV1rZM_6MASX4zxP0_z0PB9h8OVipxEocYZ9nDaDwDLyBNjFRaHtvJ13nuNT_GV371ZfWutVh3ZX8W4z6iVurbT_qLjslRf-m4_5Br5Yx99BAQAA)。必要：冰冷抗性 60% 以上，**未汙染**，不然不能塗油。項鍊沒有孔。再塗油 **反抗 (Defiance)**，約 5.7 崇高。
 - [ ] **兩顆珠寶：** 藍寶石約 9–12 混沌石（[搜尋藍寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WQTQqDMBCF75K1FIyNRq_RZRFJNdKBNKb5KRXJ3TupFCx116wmb-a9j5mFOC98cKRZyGQ8TJo0xMk-WHFRksSM-NlI1E7CmCtYSbK3Aw3n5dMTekB5BOWlXRswoCyfRkEP_pAMXcFYyemxzmucfQgVZGLeAIE5Rc4ALiHROArlZMx2U-iRU84o43-lVEVZlxVl7CeE72S0sd1st27dbf6b0goLfv46pp500HBHRkzvBSmAfyZxAQAA)）：暴擊傷害加成 12% 以上、最大能量護盾 12% 以上、混沌傷害 8% 以上。紅寶石約 60 崇高起（[搜尋紅寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QywqDMBBF_yVrKb6ixs_otohEjTCQRptHqUj-vZNKwaKLZjW5uXNPZlZiLLfOkHol02xhUqQmRvRO804K4iNil1mgdnXdQqKPG8239atzNaA8grRCbw8woCxes4Qe7CU0tBmlRZXmLGHofXLpRODdAWFJiowBTMBh48ilET46TUnLmGVFWdL8mPJ3SJXFNGbs-JHqJKLxzW62beZ2d9-Vmmuwy88a1aScggcyfDhvfj_dz2sBAAA)）：暴擊傷害加成 12% 以上、劍的傷害 8% 以上、近戰擊中時獲得 1 層盛怒。加分：攻擊傷害。
 - [ ] **符文：** 菲恩絲的苦痛符文兩顆 <!--p:菲恩絲的苦痛符文*2-->23 崇高<!--/p-->、特卡蒂靈魂核心三顆 <!--p:特卡蒂靈魂核心*3-->0.9 神聖<!--/p-->、狡兔魔偶 <!--p:狡兔魔偶-->81 崇高<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->63 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3 崇高<!--/p-->。
 - [ ] **寶石：** 未切割的技能寶石 18 級一顆（詛亡低語）、19 級一顆（剔骨） <!--p:未切割的技能寶石（等級 19）-->9.8 崇高<!--/p-->，精魂寶石 18 級三顆 <!--p:未切割的精魂寶石（等級 18）*3-->27 崇高<!--/p-->，精魂寶石 16 級 <!--p:未切割的精魂寶石（等級 16）-->91 崇高<!--/p-->，德瑞索的熱情 <!--p:德瑞索的熱情-->5.7 崇高<!--/p-->。
@@ -65,6 +65,29 @@
 - [ ] **一把能給 8 點昇華的試煉鑰匙。** 沒有它，不要開始退點。
 
 **你已經有的：** 兩把綠獠牙 (Greentusk)、現在的鞋子、上面那顆紅玉戒指、擊中致盲的翡翠珠寶、無畏突刺和它的輔助。
+
+### 已汙染的能不能買
+
+已汙染 (Corrupted) 的裝備不能再加品質、加孔、塗油，但原本的孔還是能插符文、換符文。所以重點是買來以後還要不要改它。
+
+<!-- wide -->
+| 裝備 | 已汙染 | 買錯會怎樣 |
+| --- | --- | --- |
+| 不敗亡者 | **可以，** 但品質要 20% 以上、4 孔 | 品質 0% 又補不了，有效生命少 13% |
+| 兩把仁 | 可以，但要有 1 孔 | 沒有孔就插不了符文，兩把都沒有，傷害少 17%。品質 0% 只少 3% |
+| 群魔殿 | **不行** | 不能塗油，有效生命少 15% |
+| 能量護盾頭盔 | **不要** | 市集用滿品質算能量護盾，已汙染又沒滿品質的，實際比頁面低 |
+| 精華收割器 | 可以，但要有 1 孔 | 未汙染的一樣便宜，直接買未汙染的 |
+| 戒指、珠寶、懦夫的遺產 | 可以 | 買來不用改，照條件看數值就好 |
+
+付錢前看四個地方：
+
+1. **物品底部** 有沒有紅字「已汙染」，再對上面的表。
+2. **複製物品和聖化物品不要買，** 一樣幾乎都不能改。
+3. **品質和孔數** 寫在物品上方，自己再數一次。
+4. **孔裡已經插的符文** 會被你的符文蓋掉，它給的數值不要算進去。
+
+上面不敗亡者、仁、群魔殿、頭盔、精華收割器的連結已經鎖好這些狀態。
 
 ### 孔數和抗性怎麼對
 
@@ -401,6 +424,7 @@ Lv 93 是共用 101 點，再加武器組 I 和 II 各 15 點。Lv 96 共用 104
 
 ## 資料來源
 
+- 已汙染的規則：[Timesaver 塗油](https://timesaver.gg/blog/poe2-how-to-anoint-amulet)（已汙染的項鍊不能塗油）、[Conquest Capped 汙染](https://conquestcapped.com/guides/path-of-exile-2/corruption/)（已汙染的孔還能插符文）。
 - 影片：[Lazy Exile](https://www.youtube.com/watch?v=qjxL_h0ah8o)（10:59 開始刷圖）、[Definitiv](https://www.youtube.com/watch?v=4CgLynVjLSQ)（2:59 講綠獠牙）、[嗶哩嗶哩 BV1BaULzjEN8](https://www.bilibili.com/zh-Hans/video/BV1BaULzjEN8/)
 - 攻略和 PoB：[Lazy Exile 的 Mobalytics 頁](https://mobalytics.gg/poe-2/profile/lazy-exile/builds/lazy-exile-agnar-assassin-eviscerate)。他用艾格納，這頁改成兩把仁。
 - 官方文字：[剔骨](https://poe2db.tw/tw/Eviscerate)、[無畏突刺](https://poe2db.tw/tw/Engage)、[綠獠牙](https://poe2db.tw/tw/Greentusk)、[鬼魂之舞](https://poe2db.tw/tw/Ghost_Dance)、[戰爭之旗](https://poe2db.tw/tw/War_Banner)
