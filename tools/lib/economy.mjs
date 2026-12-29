@@ -27,8 +27,9 @@ export function unitRates(s) {
   return { ex, div, chaos };
 }
 
-export async function syncEconomy(league = loadConfig().league) {
-  const slug = slugLeague(league);
+/** Prices of every type from poe.ninja; nothing is written. A type that fails is missing from `types` and listed in `failed`. */
+export async function fetchEconomy(league = loadConfig().league) {
+  const failed = [];
   const all = {};
   let core;
   for (const type of ECON_TYPES) {
@@ -44,7 +45,7 @@ export async function syncEconomy(league = loadConfig().league) {
       all[type] = rows;
       console.log(rows.length);
     } catch (e) {
-      console.log('FAILED ' + e.message);
+      failed.push(type); console.log('FAILED ' + e.message);
     }
   }
   for (const type of STASH_TYPES) {
@@ -54,10 +55,16 @@ export async function syncEconomy(league = loadConfig().league) {
       all[type] = (d.lines ?? []).map((l) => ({ id: l.detailsId, en: l.name, zh: toZh(l.name), base: l.baseType, baseZh: toZh(l.baseType), value: l.primaryValue, listings: l.listingCount, change7d: l.sparkLine?.totalChange ?? null, ...(l.variant ? { variant: l.variant } : {}), ...(l.corrupted ? { corrupted: true } : {}) })).sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
       console.log(all[type].length);
     } catch (e) {
-      console.log('FAILED ' + e.message);
+      failed.push(type); console.log('FAILED ' + e.message);
     }
   }
   const snapshot = { league, fetchedAt: new Date().toISOString(), primary: core?.primary, rates: core?.rates, types: uniqueNames(all) };
+  return { snapshot, failed };
+}
+
+export async function syncEconomy(league = loadConfig().league) {
+  const slug = slugLeague(league);
+  const { snapshot } = await fetchEconomy(league);
   writeJson(path.join(DATA, 'economy', slug, 'latest.json'), snapshot);
   writeJson(path.join(DATA, 'economy', slug, 'history', `${today()}.json`), snapshot, false);
   writeEconomyMd(snapshot);

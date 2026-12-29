@@ -21,12 +21,15 @@ function hit(c, it) {
   if (c.key === 'Class' || c.key === 'BaseType') { const v = it[c.key] || ''; const ok = c.vals.some((x) => c.op === '==' ? v === x : v.toLowerCase().includes(x.toLowerCase())); return /!/.test(c.op) ? !ok : ok; }
   if (c.key === 'Rarity') { const r = RAR.indexOf(it.Rarity); return /[<>]/.test(c.op) ? cmp(r, c.op, RAR.indexOf(c.vals[0])) : c.vals.includes(it.Rarity); }
   if (/^(True|False)$/i.test(c.vals[0] || '')) return !!it[c.key] === /true/i.test(c.vals[0]);
-  if (c.key === 'HasExplicitMod') return false;
+  if (c.key === 'HasExplicitMod') { const n = /^\d+$/.test(c.vals[0]) ? +c.vals[0] : 1; const v = /^\d+$/.test(c.vals[0]) ? c.vals.slice(1) : c.vals; return (it.mods ?? []).filter((m) => v.some((x) => m.includes(x))).length >= n; }
   if (!Number.isNaN(+c.vals[0])) { if (it[c.key] === undefined) return false; return c.op && c.op !== '==' && c.op !== '=' ? cmp(it[c.key], c.op, +c.vals[0]) : c.vals.map(Number).includes(it[c.key]); }
   unknown.add(c.key); return false;
 }
 /** First matching block without Continue decides; an item no block matches is shown by the game. */
 export const shown = (blocks, it) => { let last = true; for (const b of blocks) if (b.conds.every((c) => hit(c, it))) { last = b.show; if (!b.cont) return b.show; } return last; };
+
+/** The first matching block itself; null = no block matches. */
+export const firstMatch = (blocks, it) => blocks.find((b) => !b.cont && b.conds.every((c) => hit(c, it))) ?? null;
 
 /** Every gear base of PoB with its class, size and defences. */
 export function bases() {

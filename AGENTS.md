@@ -25,6 +25,7 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 | `node tools/dev/shot.mjs <page> <out.png> [--phone] [--at "#anchor"]` | small screenshot; `--scan [text]` checks all pages for overflow |
 | `node tools/dev/route.mjs <build> [plan]` | checks weapon set lines of a PoB code and of every step; prints where each point connects |
 | `node tools/dev/ship.mjs <message file>` | check, commit, push, wait for the live page |
+| `tools/value-filter/update-filter.cmd` | daily value filter (≥1 exalted, T15): prices from poe.ninja and Trade2, build, check, install in the game folder. Settings `data/value-filter/config.json`, state `data/.cache/value-filter/`, test `tests/value-filter.test.mjs` |
 | `node tools/dev/token-report.mjs [--sources]` | tokens per commit of this session |
 | `node tools/cli.mjs help` | all data commands: `search`, `price`, `stat`, `passive`, `trade --live`, `regen-trees <slug>`, `build-filter`, `web-fetch <Page>`, `economy`, `sync-*`, `gen-*` |
 | `tools/pob-headless/` | PoB without a window: `pob.mjs`, `optimize.mjs` (tree), `usage.mjs <folder>` (what top players use) |

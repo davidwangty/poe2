@@ -1,0 +1,57 @@
+{
+  "name": "26-Value-1ex-T15",
+  "minExalted": 1,
+  "tiers": {
+    "SS": "100 divine",
+    "S": "10 divine",
+    "AA": "5 divine",
+    "A": "1 divine",
+    "B": "20 exalted",
+    "C": "5 exalted",
+    "D": "1 exalted"
+  },
+  "sounds": {
+    "why": "只有 5 神聖以上才有聲音，NeverSink 那段的聲音也拿掉（使用者 2026-12-28 決定）。音檔出自「只想吃爌肉 V1.0.1」（非商業性授權），不放進 git；更新時複製到遊戲資料夾。找不到音檔時播 reserve（遊戲內建音）",
+    "SS": { "name": "大聲的喇叭", "file": "26-value-horn.mp3", "source": "data/.cache/sounds/kongrou/8_Mirror.mp3", "volume": 200, "reserve": "6 300" },
+    "S": { "name": "驚人的財寶", "file": "26-value-amazing-treasure.mp3", "source": "data/.cache/sounds/kongrou/7_Amazing_treasure.mp3", "volume": 270, "reserve": "1 300" },
+    "AA": { "name": "有財寶", "file": "26-value-treasure.mp3", "source": "data/.cache/sounds/kongrou/6_Have_treasure.mp3", "volume": 200, "reserve": "2 300" }
+  },
+  "bases": {
+    "minItemLevel": 79,
+    "minExalted": 3,
+    "why": "估價 = 最便宜掛單的喊價，不是成交價。1 和 2 崇高是大家隨手填的價，實際賣不到（使用者 2026-12-28 查過：平衡長劍、神聖長劍、帝國巨盔、海妖鱗手套、咆哮長杖，物等 79-80；咆哮長杖 10 件裡 9 件喊 2 崇高）。所以白裝要 3 崇高以上才顯示：最便宜的 10 件去掉最低 2 件後，第 3 便宜的也要到 3 崇高"
+  },
+  "unidentified": {
+    "why": "未鑑定藍裝、金裝 = 白裝價 x shareOfWhite x 階級倍率（階級 1 到 5，= 最高階詞綴的機率變成幾倍，照 PoE2DB 權重算）；低於 minExalted 就隱藏（使用者 2026-12-28 決定，比例之後可調）",
+    "shareOfWhite": 0.1,
+    "tierFactor": { "Magic": [1, 2, 3, 4, 8], "Rare": [1, 1.2, 1.5, 2, 3] },
+    "minExalted": { "jewellery": 2, "large": 5 }
+  },
+  "lowVolumeDivine": 2,
+  "goldMinStack": 2000,
+  "keep": {
+    "Regal Orb": "日常：把魔法物品升成稀有",
+    "Artificer's Orb": "日常：加插槽",
+    "Greater Orb of Transmutation": "日常：洗白裝（單手錘 +4）",
+    "Greater Orb of Augmentation": "日常：洗白裝（單手錘 +4）",
+    "Thaumaturgic Flux (Level 16)": "探險",
+    "Thaumaturgic Flux (Level 17)": "探險",
+    "Thaumaturgic Flux (Level 18)": "探險",
+    "Thaumaturgic Flux (Level 19)": "探險",
+    "Medved's Crest of the Circle": "探險",
+    "Vorana's Crest of the Scythe": "探險"
+  },
+  "verisiumMinStack": 30,
+  "notRandomDrops": {
+    "Temporalis": "NeverSink 歸類為王專屬",
+    "The Gnashing Sash": "NeverSink 歸類為王專屬",
+    "Hateforge": "NeverSink 歸類為王專屬",
+    "The Taming": "NeverSink 歸為低價底，實際來源待遊戲內驗證"
+  },
+  "craft": {
+    "whiteMace81": false,
+    "mace81FromTier": { "Magic": 2, "Rare": 4 },
+    "plus4Identified": true
+  },
+  "gameFolder": null
+}

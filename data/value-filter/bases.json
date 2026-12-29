@@ -1,0 +1,2762 @@
+{
+ "madeAt": "2026-12-28",
+ "bases": [
+  {
+   "name": "Amethyst Ring",
+   "zh": "紫晶戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-a"
+  },
+  {
+   "name": "Breach Ring",
+   "zh": "裂痕戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-a"
+  },
+  {
+   "name": "Gold Amulet",
+   "zh": "帝金護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-a"
+  },
+  {
+   "name": "Prismatic Ring",
+   "zh": "三相戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-a"
+  },
+  {
+   "name": "Solar Amulet",
+   "zh": "日耀項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-a"
+  },
+  {
+   "name": "Amber Amulet",
+   "zh": "琥珀護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Azure Amulet",
+   "zh": "蒼藍項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Bloodstone Amulet",
+   "zh": "血石項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Gold Ring",
+   "zh": "金光戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Jade Amulet",
+   "zh": "翠玉護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Lapis Amulet",
+   "zh": "海玉護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Lunar Amulet",
+   "zh": "月神項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Pearl Ring",
+   "zh": "珍珠戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Plate Belt",
+   "zh": "板甲腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Ruby Ring",
+   "zh": "紅玉戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Sapphire Ring",
+   "zh": "藍玉戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Stellar Amulet",
+   "zh": "恆星項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Topaz Ring",
+   "zh": "黃玉戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Unset Ring",
+   "zh": "潛能之戒",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Utility Belt",
+   "zh": "實用腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "jewel-b"
+  },
+  {
+   "name": "Crimson Amulet",
+   "zh": "赤紅項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Double Belt",
+   "zh": "雙層腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Emerald Ring",
+   "zh": "綠寶石戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Fine Belt",
+   "zh": "精良腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Heavy Belt",
+   "zh": "重革腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Iron Ring",
+   "zh": "鍛鐵戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Lazuli Ring",
+   "zh": "青金石戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Long Belt",
+   "zh": "長腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Rawhide Belt",
+   "zh": "生皮腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "jewel-c"
+  },
+  {
+   "name": "Abyssal Cuirass",
+   "zh": "深淵胸甲",
+   "class": "Body Armour",
+   "sub": "Armour",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Adherent Cuffs",
+   "zh": "追隨者腕帶",
+   "class": "Gloves",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Akoyan Spear",
+   "zh": "艾古亞長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Alpha Talisman",
+   "zh": "統領魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Amphora Trap",
+   "zh": "陶罐陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Ancestral Tiara",
+   "zh": "先祖頭冠",
+   "class": "Helmet",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Assassin Garb",
+   "zh": "刺客裝束",
+   "class": "Body Armour",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Balanced Longsword",
+   "zh": "平衡長劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Blacksteel Crest Shield",
+   "zh": "烏鋼紋章盾",
+   "class": "Crest Shield",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Blacksteel Gauntlets",
+   "zh": "烏鐵護手",
+   "class": "Gloves",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Blacksteel Sabatons",
+   "zh": "烏鋼鎧靴",
+   "class": "Boots",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Chiming Staff",
+   "zh": "鳴響長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "a"
+  },
+  {
+   "name": "Chronal Sceptre",
+   "zh": "時序權杖",
+   "class": "Sceptre",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Cinquedea",
+   "zh": "五指短劍",
+   "class": "Dagger",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Conjurer Mantle",
+   "zh": "巫術師披肩",
+   "class": "Body Armour",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Corsair Coat",
+   "zh": "海盜外套",
+   "class": "Body Armour",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Cryptic Crown",
+   "zh": "隱祕之冠",
+   "class": "Helmet",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Cryptic Leggings",
+   "zh": "隱祕護腿",
+   "class": "Boots",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Daggerfoot Shoes",
+   "zh": "捷足輕鞋",
+   "class": "Boots",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Dark Blade",
+   "zh": "黑暗劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Dastard Armour",
+   "zh": "惡徒護甲",
+   "class": "Body Armour",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Death Mail",
+   "zh": "死亡鎖甲",
+   "class": "Body Armour",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Desert Buckler",
+   "zh": "沙漠輕盾",
+   "class": "Buckler",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Desolate Crossbow",
+   "zh": "蒼涼十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Drakeskin Boots",
+   "zh": "龍膚長靴",
+   "class": "Boots",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Dreaming Quarterstaff",
+   "zh": "夢境細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Dueling Wand",
+   "zh": "單挑法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "a"
+  },
+  {
+   "name": "Extravagant Crossbow",
+   "zh": "奢華十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Falconer's Jacket",
+   "zh": "訓鷹者外衣",
+   "class": "Body Armour",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Flanged Mace",
+   "zh": "輪緣之錘",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Flying Spear",
+   "zh": "翱翔長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Freebooter Cap",
+   "zh": "劫掠者便帽",
+   "class": "Helmet",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Galvanic Wand",
+   "zh": "電能法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "a"
+  },
+  {
+   "name": "Giant Maul",
+   "zh": "巨型重錘",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Gladiatorial Helm",
+   "zh": "衛士之盔",
+   "class": "Helmet",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Golden Targe",
+   "zh": "耀金圓盾",
+   "class": "Targe",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Greatsword",
+   "zh": "宏偉巨劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Grinning Mask",
+   "zh": "獰笑之面",
+   "class": "Helmet",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Holy Longsword",
+   "zh": "神聖長劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Honed Dagger",
+   "zh": "砥鋒匕首",
+   "class": "Dagger",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Imperial Greathelm",
+   "zh": "帝國巨盔",
+   "class": "Helmet",
+   "sub": "Armour",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Jade Talisman",
+   "zh": "翠玉魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Kalguuran Shortsword",
+   "zh": "卡爾葛短劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Maji Talisman",
+   "zh": "聖賢魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Marauding Mace",
+   "zh": "劫掠之錘",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Massive Greathammer",
+   "zh": "巨型巨錘",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Massive Mitts",
+   "zh": "巨型長手套",
+   "class": "Gloves",
+   "sub": "Armour",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Masterwork Trap",
+   "zh": "傑作陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Mechanised Trap",
+   "zh": "機械陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Messer",
+   "zh": "梅瑟劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Molten Shortsword",
+   "zh": "熔火短劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Obliterator Bow",
+   "zh": "毀滅者之弓",
+   "class": "Bow",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Omen Sceptre",
+   "zh": "徵兆權杖",
+   "class": "Sceptre",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Plate Piercer",
+   "zh": "穿甲匕首",
+   "class": "Dagger",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Polished Bracers",
+   "zh": "亮澤護腕",
+   "class": "Gloves",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Primed Quiver",
+   "zh": "灌注箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Rattling Sceptre",
+   "zh": "雜響權杖",
+   "class": "Sceptre",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Razor Quarterstaff",
+   "zh": "剃刃細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Roaring Staff",
+   "zh": "咆哮長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "a"
+  },
+  {
+   "name": "Sanctified Staff",
+   "zh": "神化長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "a"
+  },
+  {
+   "name": "Secured Wraps",
+   "zh": "牢固裹手",
+   "class": "Gloves",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Sekhema Sandals",
+   "zh": "絲克瑪便鞋",
+   "class": "Boots",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Siege Crossbow",
+   "zh": "攻城十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Sinister Quarterstaff",
+   "zh": "邪惡細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Sirenscale Gloves",
+   "zh": "海妖鱗手套",
+   "class": "Gloves",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Skullcrusher Quarterstaff",
+   "zh": "碎顱細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Slipstrike Vest",
+   "zh": "快速打擊背心",
+   "class": "Body Armour",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Storm Dagger",
+   "zh": "風暴匕首",
+   "class": "Dagger",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Tasalian Focus",
+   "zh": "塔薩里奧法器",
+   "class": "Focus",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Tasalian Greaves",
+   "zh": "塔薩里奧脛甲",
+   "class": "Boots",
+   "sub": "Armour",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Tawhoan Tower Shield",
+   "zh": "塔赫亞塔盾",
+   "class": "Tower Shield",
+   "sub": "Armour",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Tyrant Blade",
+   "zh": "暴君重劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Vile Robe",
+   "zh": "惡毒長袍",
+   "class": "Body Armour",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Visceral Quiver",
+   "zh": "內臟箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Warlord Cuirass",
+   "zh": "總督胸甲",
+   "class": "Body Armour",
+   "sub": "Armour",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Warmonger Bow",
+   "zh": "狂戰者之弓",
+   "class": "Bow",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Withered Wand",
+   "zh": "凋零法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "a"
+  },
+  {
+   "name": "Wolfskin Mantle",
+   "zh": "狼皮披肩",
+   "class": "Body Armour",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "a"
+  },
+  {
+   "name": "Acrid Wand",
+   "zh": "刺鼻法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Aegis Quarterstaff",
+   "zh": "神禦細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Akoyan Club",
+   "zh": "艾古亞棍棒",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ancestral Sword",
+   "zh": "先祖之劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ancient Buckler",
+   "zh": "遠古輕盾",
+   "class": "Buckler",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ancient Cuffs",
+   "zh": "遠古腕帶",
+   "class": "Gloves",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Apostle Leggings",
+   "zh": "使徒護腿",
+   "class": "Boots",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ashbark Talisman",
+   "zh": "燼木魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Attuned Wand",
+   "zh": "調和法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Austere Garb",
+   "zh": "樸素裝束",
+   "class": "Body Armour",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Barbed Bracers",
+   "zh": "鉤刺護腕",
+   "class": "Gloves",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Baroque Targe",
+   "zh": "巴洛克圓盾",
+   "class": "Targe",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Bolting Quarterstaff",
+   "zh": "雷霆細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Cavalry Boots",
+   "zh": "騎兵長靴",
+   "class": "Boots",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Champion Helm",
+   "zh": "勇士之盔",
+   "class": "Helmet",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Charged Dirk",
+   "zh": "充能短劍",
+   "class": "Dagger",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Charmed Shoes",
+   "zh": "護符輕鞋",
+   "class": "Boots",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Cinched Boots",
+   "zh": "繫帶長靴",
+   "class": "Boots",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Commander Gauntlets",
+   "zh": "指揮官護手",
+   "class": "Gloves",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Cryptic Helm",
+   "zh": "隱秘之盔",
+   "class": "Helmet",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Cultist Gauntlets",
+   "zh": "教徒護手",
+   "class": "Gloves",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Death Mantle",
+   "zh": "死亡披肩",
+   "class": "Body Armour",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Desert Cap",
+   "zh": "沙漠便帽",
+   "class": "Helmet",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Divine Crown",
+   "zh": "神聖之冠",
+   "class": "Helmet",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Dragonscale Boots",
+   "zh": "龍鱗長靴",
+   "class": "Boots",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Elegant Crossbow",
+   "zh": "優雅十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Elegant Wraps",
+   "zh": "優雅裹手",
+   "class": "Gloves",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Fang Talisman",
+   "zh": "銳爪魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Faridun Mask",
+   "zh": "法里登之面",
+   "class": "Helmet",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Feathered Raiment",
+   "zh": "羽絨之衣",
+   "class": "Body Armour",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Flexed Crossbow",
+   "zh": "屈曲十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Flowing Raiment",
+   "zh": "奔流之衣",
+   "class": "Body Armour",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Fortified Hammer",
+   "zh": "強化之錘",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Fortress Sabatons",
+   "zh": "要塞鎧靴",
+   "class": "Boots",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Fortress Tower Shield",
+   "zh": "要塞塔盾",
+   "class": "Tower Shield",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Frigid Wand",
+   "zh": "冰冷法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Fungal Talisman",
+   "zh": "真菌魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Gelid Staff",
+   "zh": "極寒長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Gemini Bow",
+   "zh": "雙子之弓",
+   "class": "Bow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Gemini Crossbow",
+   "zh": "雙子十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Gleaming Cuffs",
+   "zh": "輝光腕帶",
+   "class": "Gloves",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Grand Bracers",
+   "zh": "宏偉護腕",
+   "class": "Gloves",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Grand Spear",
+   "zh": "宏偉長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Guardian Bow",
+   "zh": "防衛者之弓",
+   "class": "Bow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Heavy Trap",
+   "zh": "重型陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Hexed Blade",
+   "zh": "詛咒之刃",
+   "class": "Dagger",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Imperial Sword",
+   "zh": "帝國之劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Infernal Crossbow",
+   "zh": "煉獄十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Kamasan Tiara",
+   "zh": "卡瑪薩頭冠",
+   "class": "Helmet",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Khanda",
+   "zh": "坎達劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Lethal Trap",
+   "zh": "致命陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Leyline Focus",
+   "zh": "地脈法器",
+   "class": "Focus",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Luxurious Slippers",
+   "zh": "奢華便鞋",
+   "class": "Boots",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Masked Greathelm",
+   "zh": "假面巨盔",
+   "class": "Helmet",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Mortuary Sword",
+   "zh": "哀悼長劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Noble Sabatons",
+   "zh": "高貴鎧靴",
+   "class": "Boots",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Opulent Gloves",
+   "zh": "奢靡手套",
+   "class": "Gloves",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ornate Greaves",
+   "zh": "華麗脛甲",
+   "class": "Boots",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ornate Knife",
+   "zh": "華麗獵刀",
+   "class": "Dagger",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ornate Mitts",
+   "zh": "華麗長手套",
+   "class": "Gloves",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Ornate Plate",
+   "zh": "華麗鎧甲",
+   "class": "Body Armour",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Overclad Armour",
+   "zh": "超載護甲",
+   "class": "Body Armour",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Paragon Greathelm",
+   "zh": "楷模巨盔",
+   "class": "Helmet",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Paralysing Staff",
+   "zh": "麻木長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Penetrating Quiver",
+   "zh": "穿透箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Quickslip Shoes",
+   "zh": "速行輕鞋",
+   "class": "Boots",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Rambler Jacket",
+   "zh": "漫步者外衣",
+   "class": "Body Armour",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Reaping Staff",
+   "zh": "死神長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Regalia Longsword",
+   "zh": "王權長劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Rending Staff",
+   "zh": "撕裂長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Ritual Dagger",
+   "zh": "儀式匕首",
+   "class": "Dagger",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Sabre",
+   "zh": "軍刀",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Sacramental Robe",
+   "zh": "聖禮長袍",
+   "class": "Body Armour",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Sacred Focus",
+   "zh": "神聖法器",
+   "class": "Focus",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Sacred Maul",
+   "zh": "神聖重錘",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Saintly Crown",
+   "zh": "聖徒之冠",
+   "class": "Helmet",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Sandsworn Sandals",
+   "zh": "沙誓便鞋",
+   "class": "Boots",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Searing Wand",
+   "zh": "熾炎法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Seastorm Mantle",
+   "zh": "海洋風暴披肩",
+   "class": "Body Armour",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Shrine Sceptre",
+   "zh": "神殿權杖",
+   "class": "Sceptre",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Siphoning Wand",
+   "zh": "虹吸法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "b"
+  },
+  {
+   "name": "Soaring Mask",
+   "zh": "翱翔之面",
+   "class": "Helmet",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Soaring Spear",
+   "zh": "展翼長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Soaring Targe",
+   "zh": "翱翔圓盾",
+   "class": "Targe",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Sorcerous Tiara",
+   "zh": "巫術頭冠",
+   "class": "Helmet",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Spectral Kris",
+   "zh": "靈體曲刃",
+   "class": "Dagger",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Spiked Spear",
+   "zh": "尖刺長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Stalking Bracers",
+   "zh": "潛獵護腕",
+   "class": "Gloves",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Stalking Spear",
+   "zh": "潛獵長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Stoic Sceptre",
+   "zh": "魔道權杖",
+   "class": "Sceptre",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Striking Quarterstaff",
+   "zh": "打擊細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Swiftstalker Coat",
+   "zh": "迅疾潛獵者外套",
+   "class": "Body Armour",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Tawhoan Greatclub",
+   "zh": "塔赫亞巨棍棒",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Temple Spear",
+   "zh": "神廟長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Thane Mail",
+   "zh": "領主鎖甲",
+   "class": "Body Armour",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Thunder Talisman",
+   "zh": "天雷魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Torment Club",
+   "zh": "磨難棍棒",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Totemic Greatclub",
+   "zh": "圖騰巨棍棒",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Toxic Quiver",
+   "zh": "劇毒箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Trapper Hood",
+   "zh": "捕獵者之兜",
+   "class": "Helmet",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Trarthan Cannon",
+   "zh": "特拉特斯巨砲",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Umbral Garb",
+   "zh": "虔誠裝束",
+   "class": "Body Armour",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Utzaal Cuirass",
+   "zh": "奧札爾胸甲",
+   "class": "Body Armour",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Vaal Crest Shield",
+   "zh": "瓦爾紋章盾",
+   "class": "Crest Shield",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Vaal Gloves",
+   "zh": "瓦爾手套",
+   "class": "Gloves",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Vaal Greaves",
+   "zh": "瓦爾脛甲",
+   "class": "Boots",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Vaal Mitts",
+   "zh": "瓦爾長手套",
+   "class": "Gloves",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Vaal Tower Shield",
+   "zh": "瓦爾塔盾",
+   "class": "Tower Shield",
+   "sub": "Armour",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Vaal Wraps",
+   "zh": "瓦爾裹手",
+   "class": "Gloves",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Volant Quiver",
+   "zh": "速射箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Voltaic Trap",
+   "zh": "電流陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Warbow",
+   "zh": "戰弓",
+   "class": "Bow",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Warlock Leggings",
+   "zh": "術士護腿",
+   "class": "Boots",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Woven Cap",
+   "zh": "編織便帽",
+   "class": "Helmet",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Wyrmscale Coat",
+   "zh": "龍鱗外套",
+   "class": "Body Armour",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "b"
+  },
+  {
+   "name": "Adorned Coat",
+   "zh": "飾裝大衣",
+   "class": "Body Armour",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Adorned Gloves",
+   "zh": "奢華手套",
+   "class": "Gloves",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Aegis Buckler",
+   "zh": "神禦輕盾",
+   "class": "Buckler",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Aeonic Quarterstaff",
+   "zh": "亙古細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Anvil Maul",
+   "zh": "鐵砧重錘",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Arcane Raiment",
+   "zh": "奧術之衣",
+   "class": "Body Armour",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Archon Crown",
+   "zh": "統治者之冠",
+   "class": "Helmet",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Arsonist's Trap",
+   "zh": "縱火陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Ashen Staff",
+   "zh": "灰燼長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "c"
+  },
+  {
+   "name": "Belted Coat",
+   "zh": "束帶外套",
+   "class": "Body Armour",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Blacksteel Tower Shield",
+   "zh": "黑鋼塔盾",
+   "class": "Tower Shield",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Bladed Shoes",
+   "zh": "片狀輕鞋",
+   "class": "Boots",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Bold Sabatons",
+   "zh": "醒目鎧靴",
+   "class": "Boots",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Bone Wand",
+   "zh": "骸骨法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "c"
+  },
+  {
+   "name": "Bound Cuffs",
+   "zh": "綑綁腕帶",
+   "class": "Gloves",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Bound Sandals",
+   "zh": "綑綁便鞋",
+   "class": "Boots",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Brigand Mask",
+   "zh": "強盜之面",
+   "class": "Helmet",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Bulwark Greaves",
+   "zh": "壁壘脛甲",
+   "class": "Boots",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Chieftain Bow",
+   "zh": "酋長長弓",
+   "class": "Bow",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Clasped Sceptre",
+   "zh": "握扣權杖",
+   "class": "Sceptre",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Clockwork Trap",
+   "zh": "發條陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Commander Sword",
+   "zh": "指揮官劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Condemned Talisman",
+   "zh": "譴責魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Conqueror Plate",
+   "zh": "征服者鎧甲",
+   "class": "Body Armour",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Corvus Mantle",
+   "zh": "烏鴉披肩",
+   "class": "Body Armour",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Covert Hood",
+   "zh": "隱蔽兜帽",
+   "class": "Helmet",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Crescent Dagger",
+   "zh": "新月匕首",
+   "class": "Dagger",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Crown Mace",
+   "zh": "皇冠之錘",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Death Mask",
+   "zh": "死亡之面",
+   "class": "Helmet",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Destroyer Mitts",
+   "zh": "殘毀手套",
+   "class": "Gloves",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Dread Longsword",
+   "zh": "恐懼長劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Druidic Crown",
+   "zh": "德魯伊之冠",
+   "class": "Helmet",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Druidic Focus",
+   "zh": "德魯伊法器",
+   "class": "Focus",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Druidic Staff",
+   "zh": "德魯伊長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "c"
+  },
+  {
+   "name": "Elaborate Sandals",
+   "zh": "精美便鞋",
+   "class": "Boots",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Embroidered Boots",
+   "zh": "刺繡長靴",
+   "class": "Boots",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Engraved Bracers",
+   "zh": "紋刻護腕",
+   "class": "Gloves",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Engraved Crossbow",
+   "zh": "紋刻十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Enlightened Robe",
+   "zh": "啟蒙長袍",
+   "class": "Body Armour",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Faithful Leggings",
+   "zh": "信仰護腿",
+   "class": "Boots",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Fanatic Bow",
+   "zh": "盲信之弓",
+   "class": "Bow",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Fanatic Greathammer",
+   "zh": "盲信巨錘",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Gallant Helm",
+   "zh": "無畏之盔",
+   "class": "Helmet",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Goliath Greathelm",
+   "zh": "巨靈巨盔",
+   "class": "Helmet",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Grand Targe",
+   "zh": "宏偉圓盾",
+   "class": "Targe",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Grim Gloves",
+   "zh": "冷酷手套",
+   "class": "Gloves",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Guardian Greathelm",
+   "zh": "守護者巨盔",
+   "class": "Helmet",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Guardian Spear",
+   "zh": "衛者長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Gutspike Buckler",
+   "zh": "挑腸輕盾",
+   "class": "Buckler",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Hardened Bracers",
+   "zh": "硬化護腕",
+   "class": "Gloves",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Heroic Armour",
+   "zh": "英雄護甲",
+   "class": "Body Armour",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Hook Trap",
+   "zh": "鉤索陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Intricate Crest Shield",
+   "zh": "錯綜紋章盾",
+   "class": "Crest Shield",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Intricate Crossbow",
+   "zh": "錯綜十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Ironwood Greathammer",
+   "zh": "鐵木巨錘",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Jaw Trap",
+   "zh": "捕獸陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Knightly Mitts",
+   "zh": "騎士長手套",
+   "class": "Gloves",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Leatherplate Boots",
+   "zh": "皮甲長靴",
+   "class": "Boots",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Lithe Blade",
+   "zh": "輕盈之刃",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Lunar Quarterstaff",
+   "zh": "月神細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Machete",
+   "zh": "彎刀",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Magus Tiara",
+   "zh": "瑪格思頭冠",
+   "class": "Helmet",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Maji Platemail",
+   "zh": "聖賢重鎧",
+   "class": "Body Armour",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Mammoth Targe",
+   "zh": "猛獁圓盾",
+   "class": "Targe",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Midnight Dirk",
+   "zh": "午夜短劍",
+   "class": "Dagger",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Molten Hammer",
+   "zh": "熔火之錘",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Oracular Focus",
+   "zh": "神諭法器",
+   "class": "Focus",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Orichalcum Spear",
+   "zh": "山銅長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Ornate Buckler",
+   "zh": "華麗輕盾",
+   "class": "Buckler",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Ornate Gauntlets",
+   "zh": "華麗護手",
+   "class": "Gloves",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Ornate Longsword",
+   "zh": "華貴長劍",
+   "class": "Two Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Parrying Dagger",
+   "zh": "格擋匕首",
+   "class": "Dagger",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Pearl Buckler",
+   "zh": "珍珠輕盾",
+   "class": "Buckler",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Pious Leggings",
+   "zh": "虔誠護腿",
+   "class": "Boots",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Pious Quarterstaff",
+   "zh": "虔誠細杖",
+   "class": "Quarterstaff",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Plumed Cap",
+   "zh": "羽毛便帽",
+   "class": "Helmet",
+   "sub": "Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Pronged Spear",
+   "zh": "尖叉長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Pyrophyte Staff",
+   "zh": "炎植長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "c"
+  },
+  {
+   "name": "Reckoner Jacket",
+   "zh": "制裁者外衣",
+   "class": "Body Armour",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Refined Trap",
+   "zh": "精製陷阱",
+   "class": "Trap",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Righteous Cuffs",
+   "zh": "正義腕帶",
+   "class": "Gloves",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Royal Tower Shield",
+   "zh": "皇族塔盾",
+   "class": "Tower Shield",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Ruination Maul",
+   "zh": "毀滅重錘",
+   "class": "Two Hand Mace",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Runic Shortsword",
+   "zh": "符文短劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Seaglass Spear",
+   "zh": "海玻璃長矛",
+   "class": "Spear",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Sekheman Crest Shield",
+   "zh": "絲克瑪紋章盾",
+   "class": "Crest Shield",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Signet Cuffs",
+   "zh": "徽印腕帶",
+   "class": "Gloves",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Simple Dagger",
+   "zh": "簡易匕首",
+   "class": "Dagger",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Skycrown Tiara",
+   "zh": "天冠頭冠",
+   "class": "Helmet",
+   "sub": "Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Sleek Jacket",
+   "zh": "光滑外衣",
+   "class": "Body Armour",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Soldier Cuirass",
+   "zh": "士兵胸甲",
+   "class": "Body Armour",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Spiny Talisman",
+   "zh": "尖錐魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Steelmail Gauntlets",
+   "zh": "鋼鎖護手",
+   "class": "Gloves",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Stout Crossbow",
+   "zh": "牢固十字弓",
+   "class": "Crossbow",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Strife Pick",
+   "zh": "鬥爭鎬",
+   "class": "One Hand Mace",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Temporal Blade",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Totemic Greaves",
+   "zh": "圖騰脛甲",
+   "class": "Boots",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Tournament Mail",
+   "zh": "競技鎖甲",
+   "class": "Body Armour",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Two-Point Quiver",
+   "zh": "雙尖箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Utility Wraps",
+   "zh": "實用裹手",
+   "class": "Gloves",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Vampiric Sword",
+   "zh": "血族長劍",
+   "class": "One Hand Sword",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Venerated Mantle",
+   "zh": "崇敬披肩",
+   "class": "Body Armour",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Veteran Sabatons",
+   "zh": "老兵鎧靴",
+   "class": "Boots",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Volatile Wand",
+   "zh": "失衡法杖",
+   "class": "Wand",
+   "max": 80,
+   "src": "c"
+  },
+  {
+   "name": "Voltaic Staff",
+   "zh": "電流長杖",
+   "class": "Staff",
+   "max": 80,
+   "src": "c"
+  },
+  {
+   "name": "Wanderer Shoes",
+   "zh": "漫遊者輕鞋",
+   "class": "Boots",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "War Wraps",
+   "zh": "戰爭裹手",
+   "class": "Gloves",
+   "sub": "Evasion/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Warded Helm",
+   "zh": "保衛之盔",
+   "class": "Helmet",
+   "sub": "Armour/Evasion",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Warmonger Greathelm",
+   "zh": "狂戰者巨盔",
+   "class": "Helmet",
+   "sub": "Armour",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Wildwood Talisman",
+   "zh": "荒林魔符",
+   "class": "Talisman",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Wrath Sceptre",
+   "zh": "暴怒權杖",
+   "class": "Sceptre",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Zenith Vestments",
+   "zh": "極盛法衣",
+   "class": "Body Armour",
+   "sub": "Armour/Energy Shield",
+   "max": 82,
+   "src": "c"
+  },
+  {
+   "name": "Pearlescent Amulet",
+   "zh": "珠光項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Lament Amulet",
+   "zh": "悼亡護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Portent Amulet",
+   "zh": "惡兆護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Absent Amulet",
+   "zh": "虛無護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Corona Amulet",
+   "zh": "日冕護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Dusk Amulet",
+   "zh": "幽暗項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Gloam Amulet",
+   "zh": "黃昏項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Penumbra Amulet",
+   "zh": "半影項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Tenebrous Amulet",
+   "zh": "黑暗項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Twisted Amulet",
+   "zh": "扭曲項鍊",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Distorted Amulet",
+   "zh": "歪曲護身符",
+   "class": "Amulet",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Linen Belt",
+   "zh": "麻布腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Wide Belt",
+   "zh": "寬大腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Ornate Belt",
+   "zh": "華麗腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Mail Belt",
+   "zh": "鎖甲腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Stalking Belt",
+   "zh": "獵跡腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Invoking Belt",
+   "zh": "祈喚腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Sinew Belt",
+   "zh": "韌筋腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Forking Belt",
+   "zh": "歧路腰帶",
+   "class": "Belt",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Broadhead Quiver",
+   "zh": "寬頭箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Fire Quiver",
+   "zh": "火焰箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Sacral Quiver",
+   "zh": "聖禮箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Blunt Quiver",
+   "zh": "鈍箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Serrated Quiver",
+   "zh": "鋸齒箭袋",
+   "class": "Quiver",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Abyssal Signet",
+   "zh": "深淵之記",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Two-Stone Ring",
+   "zh": "雙玉戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Biostatic Ring",
+   "zh": "恆生之戒",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Vitalic Ring",
+   "zh": "維生之戒",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Mnemonic Ring",
+   "zh": "憶念之戒",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Kinetic Ring",
+   "zh": "動力之戒",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Oneiric Ring",
+   "zh": "夢境之戒",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Grasping Ring",
+   "zh": "抓取之戒",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Ring",
+   "zh": "戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Dusk Ring",
+   "zh": "幽暗戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Gloam Ring",
+   "zh": "黃昏戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Penumbra Ring",
+   "zh": "半影戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Tenebrous Ring",
+   "zh": "黑暗戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  },
+  {
+   "name": "Refined Breach Ring",
+   "zh": "精製裂痕戒指",
+   "class": "Ring",
+   "max": 82,
+   "src": "other-jewel"
+  }
+ ]
+}
