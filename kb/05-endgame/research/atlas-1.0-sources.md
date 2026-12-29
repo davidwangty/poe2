@@ -105,6 +105,18 @@ PoE2DB 的節點頁有寫，天賦樹的下載檔沒有。75 個核心節點的�
 - **烏特雷的掉落**：Fubgun 說的任務物品，照字幕猜是符文探求者之喚；PoE2DB 沒有寫掉落來源，頁面標了 ⚠️。
 - **不同意見**：[Nway](https://www.youtube.com/watch?v=TcyiwYAXg9E) 用 3–4 個探險碑牌加 200% 譫妄刷普通地圖，10 張淨賺 38 神聖石，樣本太小沒有採用。
 
+## 2026-12-29：出海的階段、碑牌和指定頭目
+
+- **階段表**：便宜碑牌那欄的收入是 efrything 66 張那次，[vtomes](https://vtomes.com/poe2/guides/1-0-farming-tier-list/) 整理。他沒有公布每個碑牌的詞綴，6 條詞綴的換界石是我們的推論。每張成本約 0.1 是我們用現價算的：10 張用 3 本日誌、三個碑牌、10 顆液態維里西姆，約 0.7–0.85 神聖石；0.2 是 efrything 的實際花費。
+- **和核平區比**：沒有來源把兩邊放在一起實測。vtomes 的已淨化地圖每小時 34 神聖石，查核時還沒有核平區打法。[惡魔貓](https://www.youtube.com/watch?v=pnhxo6SDjzo) 建議趁大家去核平區時出海。
+- **打法**：[RaidRelay](https://raidrelay.com/poe-2-grand-expedition-farming)（12-27 更新）給了傳言、島嶼詞綴、寶箱圖示、天賦選項和 Protective 的說明。它寫 A good fellow 這個傳言可以免費選一件傳奇，中文名 ⚠️待遊戲內驗證，所以沒有放進表格。[太刀遊戲社](https://www.youtube.com/watch?v=TYPoqn9RqyY) 說寶箱島約 10 分鐘，遺物島超過 40 分鐘。
+- **天賦選項的分歧**：開寶箱欄改照 RaidRelay（炸藥、只等 50%、探險遭遇機率）。舊版寫的是遺物、少 20% 生命、多一個遺物。沒有人做過對照。
+- **碑牌開價**：交易站 2026-12-29，只看最低開價，不是成交價。
+- **掉落來源**：沃拉娜的圍攻由梅德偉掉，[ExileScope](https://exilescope.com/bosses/medved-the-fallen-seer/) 和 [電気丸](https://note.com/poe2_sat/n/nbec6a6fa8d5c?hl=en)（0.5）一致。烏特雷的出走由奧爾羅斯掉，ExileScope 和 [Dads of Exile](https://dadsofexile.com/boss-drops) 一致。
+- **完耗魔力符文**：[ExileScope](https://exilescope.com/bosses/uhtred-the-stardrinker/) 引用玩家估計，1.0 之前每次約 1–2%，現在不明。這也補上了 12-28 那條「照字幕猜」的來源。
+- **回本次數**（我們用當天價格除的，只算最貴一項）：梅德偉約 110 次一顆，奧爾羅斯約 390 次（已扣破碎三曲），烏特雷約 530 次。
+- **阿德爾的傳奇**：這個聯盟在交易站搜到 0 件，[RankedBoost](https://rankedboost.com/path-of-exile-2/currency-prices/aldurs-saga/) 也寫還沒有成交，所以沒有寫進攻略。
+
 ## 還沒確定
 
 - 5 個特殊節點的取得方式。
