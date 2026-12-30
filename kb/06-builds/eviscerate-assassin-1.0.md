@@ -132,7 +132,7 @@
 **不用為等級加錢。** 兩種我都改過等級重算，傷害和有效生命沒有變。
 
 - **仁的撕裂現實：** 等級只加它自己的傷害。這套循環不按它，13 級和 18 級一樣。
-- **群魔殿的冰雪之心：** 等級只影響冰緩用的冰冷傷害和敵人的凍結門檻。18 級和 19 級的凍結門檻都是 −19%。你要的是它讓敵人冰緩，好讓群魔殿致盲。
+- **群魔殿的冰雪之心：** 等級只影響冰緩用的冰冷傷害和敵人的凍結門檻。18 級和 19 級的凍結門檻都是 −19%。你要的是它讓敵人冰緩，好讓群魔殿致盲。對頭目有沒有效 ⚠️待遊戲內驗證，見下面的水井之心。
 
 ### 孔數和抗性怎麼對
 
@@ -202,7 +202,7 @@
   - 缺點：沒有「打擊造成擴散傷害」那一枚，清圖少一點範圍。
   - 不用買「技能等級 +1」那種。頂尖玩家很多人裝，但在他們自己的角色上算，兩枚只多 16%，兩枚加倍多 48–62%。
 - **第 2 步：** 額外混沌傷害 10% 以上、暴擊傷害 9% 以上：[搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACm2OQQrCMBQFr1LeOoi11jZZu_AGLqTIt_nFQNqUJhWl5O6SiivdvuENs8AHCrOHWuDGYNwABc_tPNHNMqLAQD1D4cQ0hcx1WbhzdmZrIRBeY0JHQ70bNMTq8lCX5YtonTtjA08fYDQU-Dla05qwSYdrUci6qitZSgg8yM6canozQOXbKKCNTzEaqiPrOYr_lrI81Lu9zH8t8o-kiU18AwWKD_j9AAAA)。全身只能裝一顆。
-  - 換掉翡翠珠寶。翡翠的擊中致盲會不見，但冰雪之心會冰緩你身邊的敵人，群魔殿就會致盲他們。
+  - 換掉翡翠珠寶。翡翠的擊中致盲會不見，只剩群魔殿的「擊中受冰緩敵人時致盲」。**先測試再換，** 做法在[這裡](#你的角色現在接著買)。
   - 額外混沌一條就多約 7%，其他詞綴都差很多。再多一條額外火焰要 3 神聖以上，傷害只再多約 2%，不值得。
 - **第 4 步，怕死就先點別的：** Lv 94 和 95 先點 #41017 下面的兩個致盲效果小點（#1801、#60），有效生命各多約 3.5%。枯萎延到 Lv 98。
 - **第 5 步，可以不買，附加傷害的稀有手套更便宜也更強：** [搜尋手套](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWOywrCQAxFf6VkXUTBZ_f6A124EJHYphqYpmWSKUjpv5tBJLtzby5nBjW0pFDNMIzGg0AFSk2K-AwESwmCPTk7q5IYY1GjvBIrlGCfMSeXFI0nKq4Rx4zzoO_d5n8BpXXccTCKv4BbxyTNG8VWuf_Yrg_H_WnnvQlDoqzTs7ts3KBlzTL-02FQWu5-XyADMTW4AAAA)。存滿 5 顆球再砍才多 36%。實戰有 3 顆就該砍，平均只多 9%。
@@ -228,6 +228,10 @@
   - 缺點：智慧從 120 變 102，16 級的凋零光環要 116，會裝不起來。先買 [12–13 級、2 孔以上的凋零光環](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2LywrCMBREf0VmnU3rLl_hzoWUEuO1BvMoubdFCfl3aUXJrGY4ZwpYjCwMXZBmcSlCg8ku2Vw9oSrIeyZonJ08KLs4HU6ZmKIlqP3L0Jfys0y8QeHuvFDewFCHZhYEx3ZsdlMnCqOnlfzXi9BdrxDMC7o7VrVzTvZJwn-jr1s-tJKjb8QAAAA)，13 級只要 92 智慧。13 級、4 孔、品質 20% 的約 19 崇高石。13 級每 1.56 秒疊一層，16 級是 1.5 秒。
   - 缺點：能量護盾少約 150，魔力少約 40。跑速不變。
 - **第 2 步：** [搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACm2OQQrCMBQFr1LeOoi11jZZu_AGLqTIt_nFQNqUJhWl5O6SiivdvuENs8AHCrOHWuDGYNwABc_tPNHNMqLAQD1D4cQ0hcx1WbhzdmZrIRBeY0JHQ70bNMTq8lCX5YtonTtjA08fYDQU-Dla05qwSYdrUci6qitZSgg8yM6canozQOXbKKCNTzEaqiPrOYr_lrI81Lu9zH8t8o-kiU18AwWKD_j9AAAA)。額外混沌傷害 10% 以上，暴擊傷害 9% 以上。
+  - 換掉插槽 ② 的翡翠。翡翠其他詞綴是投射物和感電，剔骨用不到。紅寶石和藍寶石都有暴擊傷害，留著。
+  - **先測試再買。** 翡翠現在是每次擊中必定致盲。換掉之後只剩群魔殿，王要先被冰雪之心冰緩才會致盲，這點對頭目 ⚠️待遊戲內驗證。
+  - 測法：拔掉翡翠，貼著 T15 的王砍，看王的血條下面有沒有致盲圖示。有就換；沒有就把翡翠插回去，跳過這一步。
+  - 沒有致盲的話，有效生命少 20%（53,100 變 42,400），傷害只多 9%，不值得。
 - **第 3 步，戒指：** [搜尋紅玉戒指](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2PSwqDMABEr1JmHYoxiZ8cw22REjWWQKpiklKR3L3Y0pUuXA_z5s0K55UPDnLFOHkzDpBwug2zaqxGJPDLpCFRhWa5VGZ4gHwrDvK2_kM1dCDojfV6_gWmg4R-T9a0xl-3wp0lLBVlkhUFCF7KBr2NPs0ASYtI0Bm3bXaQvbJOR3JIobngnAshsh0lFacpKeWclmkixN6FJedlspyyPGM838scXapjHT9b8RFMcgEAAA)。附加物理平均 18 以上、附加閃電平均 25 以上、閃避 130 以上、閃電抗性 28% 以上。算的是 4 混沌石那顆：物理 12–25、閃電 2–56、閃避 +181、閃電抗性 +33%。
   - 你的戒指 B 現在是全身最弱的一件，物理 18–30 以外沒有別的傷害。
   - 缺點：智慧從 102 變 92，剛好夠 13 級凋零光環，之後不能再少任何智慧。
@@ -577,7 +581,7 @@ Lv 93 是共用 101 點，再加武器組 I 和 II 各 15 點。Lv 96 共用 104
 | 戒指 B | 你的紅玉戒指（附加 18–30 物理傷害）；沒有就用紫晶戒指：生命、火焰抗性、閃電抗性 | — |
 | 腰帶 | 懦夫的遺產 (Coward's Legacy)，2 個護符欄位 | — |
 
-- **群魔殿會自動冰緩身邊的敵人，** 你打中冰緩的敵人就會致盲他。戒指上有「攻擊附加冰冷傷害」更保險。
+- **群魔殿的冰雪之心會冰緩 4 公尺內的敵人，** 你打中冰緩的敵人就會致盲他。對頭目夠不夠 ⚠️待遊戲內驗證，所以翡翠珠寶先留著。攻擊附加冰冷傷害幫不上忙：混沌化身把它全部變成混沌了。
 - **胸甲四孔都要插滿。** 不敗亡者是照「每個插了東西的孔」給精魂和抗性。
 - **同一種符文插不了兩把：** 菲恩絲的苦痛符文和費爾羅的狩獵符文都標「限 1」，全身只能各一顆。特卡蒂靈魂核心沒有這個限制。
 - **想省錢：** 胸甲改插四顆高階鍛鐵符文，有效生命少 16%，混沌抗性剩 43%。
