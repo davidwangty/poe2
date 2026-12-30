@@ -1,0 +1,313 @@
+{
+ "total": 1064,
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42RQQ6DIBBF7zJr0yBYUa_SmIbi1JBQtYCNxnD3ju3GxjYpK5jPvP8ZFvBBhdFDtUA_BNN3UIFHPTp1sQgxeekknxYI84Ckqq6BBK7GBnRvwTRUxmmwRptwWBvO6VGKVDCZZ3T3oeyIq8PNEJ4zojbGrwbUeFXWY0y-UgQvS5FJlokdRf5PyThnjMuS77OI_ylpLlMhc4qzf1HxhVLHejOl9_TOm_Nmq1XAtnfzxycordF7qh6c6VqIkTwc3n8g7MO-4qgJqiKP63oCot5Y9dsBAAA",
+ "out": [
+  {
+   "price": "3 chaos",
+   "name": "Loath Loop",
+   "base": "Pearl Ring",
+   "baseType": "Pearl Ring",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 48"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "10% increased Cast Speed"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 13 to 29 Fire damage to Attacks",
+    "+195 to Accuracy Rating",
+    "+90 to maximum Life",
+    "+23 to Strength",
+    "+31% to Cold Resistance",
+    "+30% to Lightning Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Gloom Finger",
+   "base": "Pearl Ring",
+   "baseType": "Pearl Ring",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "7% increased Cast Speed"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 26 to 37 Fire damage to Attacks",
+    "+83 to maximum Life",
+    "+32% to Cold Resistance",
+    "+32% to Lightning Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Wrath Knuckle",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 83,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 59"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+9% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 22 to 34 Fire damage to Attacks",
+    "Adds 1 to 23 Lightning damage to Attacks",
+    "+71 to maximum Life",
+    "+31 to Dexterity",
+    "+32% to Cold Resistance",
+    "+29% to Lightning Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Soul Spiral",
+   "base": "Emerald Ring",
+   "baseType": "Emerald Ring",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+155 to Accuracy Rating"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 28 to 45 Fire damage to Attacks",
+    "+84 to maximum Life",
+    "15% increased Rarity of Items found",
+    "+32% to Cold Resistance",
+    "+35% to Lightning Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Apocalypse Turn",
+   "base": "Iron Ring",
+   "baseType": "Iron Ring",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 56"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Adds 1 to 4 Physical Damage to Attacks"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 20 to 34 Fire damage to Attacks",
+    "+18 to Accuracy Rating",
+    "+105 to maximum Life",
+    "+38% to Cold Resistance",
+    "+37% to Lightning Resistance",
+    "Gain 19 Mana per enemy killed"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Brimstone Eye",
+   "base": "Prismatic Ring",
+   "baseType": "Prismatic Ring",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 65"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+7% to all Elemental Resistances"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 15 to 29 Fire damage to Attacks",
+    "+179 to Accuracy Rating",
+    "+81 to maximum Life",
+    "+44% to Cold Resistance",
+    "+39% to Lightning Resistance",
+    "10.1 Life Regeneration per second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Cataclysm Spiral",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 63"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+13% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 26 to 43 Fire damage to Attacks",
+    "+94 to maximum Life",
+    "16% increased Rarity of Items found",
+    "+38% to Cold Resistance",
+    "+28% to Lightning Resistance",
+    "66% increased Mana Regeneration Rate"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Beast Hold",
+   "base": "Sapphire Ring",
+   "baseType": "Sapphire Ring",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 56"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+28% to Cold Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 18 to 27 Fire damage to Attacks",
+    "Adds 9 to 17 Cold damage to Attacks",
+    "+80 to maximum Life",
+    "+36% to Cold Resistance",
+    "+29% to Lightning Resistance",
+    "55% increased Mana Regeneration Rate"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Phoenix Eye",
+   "base": "Gold Ring",
+   "baseType": "Gold Ring",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 56"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "11% increased Rarity of Items found"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 18 to 30 Fire damage to Attacks",
+    "14% increased Lightning Damage",
+    "+72 to maximum Life",
+    "+40% to Cold Resistance",
+    "+34% to Lightning Resistance",
+    "44% increased Mana Regeneration Rate"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "5 chaos",
+   "name": "Spirit Band",
+   "base": "Gold Ring",
+   "baseType": "Gold Ring",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 56"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "15% increased Rarity of Items found"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 13 to 27 Fire damage to Attacks",
+    "Adds 11 to 18 Cold damage to Attacks",
+    "+72 to maximum Life",
+    "+22 to Intelligence",
+    "+30% to Cold Resistance",
+    "+37% to Lightning Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+import fs from 'node:fs';import {xmlToCode,startPob} from '../../tools/pob-headless/pob.mjs';import * as M from './chm.mjs';
+const C='./',L=M.L;const eng=fs.readFileSync(C+'ch-engage.xml','utf8');const nm=s=>[...s.matchAll(/nameSpec="([^"]+)"/g)].map(q=>q[1]);
+const cl=x=>x.replace(/<Skill [^>]*>[\s\S]*?<\/Skill>|<Skill [^>]*\/>/g,s=>{const n=nm(s)[0];if(['Archon of Chayula','Convalescence','Parry','Sword Slash','Execute III'].includes(n))return'';if(n==='Earthrend')return eng;if(n==='Charge Regulation')return s.replace(/<Gem [^>]*nameSpec="Uhtred&apos;s Exodus"[^>]*?(\/>|>[\s\S]*?<\/Gem>)/,'');return s});
+const res={};await Promise.all(['65','82','96'].map(async l=>{const p=await startPob();await p.ask({op:'load',xml:cl(fs.readFileSync(C+`ch-code-${l}.xml`,'utf8')),skill:'Eviscerate'});
+for(const s of['Weapon 1 Swap','Weapon 2 Swap'])await p.ask({op:'equip',slot:s,item:M.GT,skill:'Eviscerate'});
+const c=async o=>(await p.ask({op:'config',config:{purpleFlameStacks:6,bannerPlanted:false,conditionEnemyShocked:true,...o}})).output;const r={};
+for(const[k,o]of Object.entries({f3:{purpleFlameStacks:3},f0:{purpleFlameStacks:0},f10:{purpleFlameStacks:10},ns:{conditionEnemyShocked:false},ban:{bannerPlanted:true}}))r[k]=(await c(o)).TotalDPS/1e4;const o=await c({});
+Object.assign(r,{dps:o.TotalDPS/1e4,ehp:o.TotalEHP,life:o.Life,es:o.EnergyShield,ev:o.Evasion,phys:o.PhysicalMaximumHitTaken,fire:o.FireMaximumHitTaken,chaos:o.ChaosMaximumHitTaken,res:[o.FireResist,o.ColdResist,o.LightningResist,o.ChaosResist].join('/'),attr:[o.Str,o.ReqStr,o.Dex,o.ReqDex,o.Int,o.ReqInt].join()});
+r.code=xmlToCode((await p.ask({op:'xml'})).xml);res[l]=r;const{code,...z}=r;for(const k in z)if(typeof z[k]==='number')z[k]=Math.round(z[k]);console.log(l,JSON.stringify(z),code.length);p.close()}));fs.writeFileSync(C+'ch-pub.json',JSON.stringify(res))

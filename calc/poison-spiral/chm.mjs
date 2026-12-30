@@ -1,0 +1,26 @@
+// Eviscerate Assassin model: evis's skills and ascendancy, own gear steps, own config. load({level,gear,skillcap}) -> stripped worker
+import fs from 'node:fs';import {startPob,codeToXml} from '../../tools/pob-headless/pob.mjs';
+export const RT='../../',D='./base/',C='./';
+export const codes=JSON.parse(fs.readFileSync(C+'codes.json'));const me=codeToXml(codes[1].code);
+export const CFG={};for(const m of me.match(/<ConfigSet[\s\S]*?<\/ConfigSet>/)[0].matchAll(/<Input ([^>]*)\/>/g)){const n=m[1].match(/name="([^"]+)"/)[1];if(/customMods|conditionFullLife/.test(n))continue;const b=m[1].match(/boolean="(\w+)"/),u=m[1].match(/number="([^"]+)"/),s=m[1].match(/string="([^"]*)"/);CFG[n]=b?b[1]==='true':u?+u[1]:s?.[1]}CFG.enemyIsBoss='Pinnacle';CFG.conditionEnemyShocked=false;CFG.conditionEnemyBlinded=false;CFG.conditionEnemyDebilitated=false;CFG.conditionEnemyChilled=false;CFG.conditionShockedEnemyRecently=false;
+export const R=(n,b,...m)=>`Rarity: RARE\n${n}\n${b}\n--------\nItem Level: 80\n--------\n${m.join('\n')}`,U=(n,b,...m)=>`Rarity: UNIQUE\n${n}\n${b}\n--------\nItem Level: 80\n--------\n${m.join('\n')}`;
+export const xmlOf=f=>codeToXml(fs.readFileSync(D+f+'.txt','utf8').trim());
+export const itemsOf=x=>Object.fromEntries([...x.matchAll(/<Item id="(\d+)"[^>]*>([\s\S]*?)<\/Item>/g)].map(m=>[m[1],m[2].replace(/<ModRange[^>]*>/g,'').trim().replace(/&apos;/g,"'")]));
+const find=(f,n)=>Object.values(itemsOf(xmlOf(f))).find(t=>t.includes('\n'+n)&&t.split('\n')[1].trim()===n);
+export const BEN=U('Benevolence','Commander Sword','+12% to Critical Hit Chance','Adds 137 to 312 Chaos damage','Chaos Incarnate');
+export const AGNAR=U('Agnar','Vampiric Longsword','Leeches 10% of Physical Damage as Life','Hits with this Weapon have 3 to 6 Added Cold Damage per Player Level','+6.5% to Critical Hit Chance','+15% to Critical Damage Bonus','Hits with this Weapon against Frozen targets Penetrate 50% Cold Resistance','Life Leech recovers based on your Cold damage as well as Physical damage');
+export const MOR=find('evis','Morior Invictus');export const GT=find('evis','Greentusk');
+export const RARE_BODY=R('B','Reckoner Jacket','+85 to maximum Life','70% increased Evasion and Energy Shield','+30% to Cold Resistance','+30% to Lightning Resistance');
+export const CHEAP={'Weapon 1':BEN,'Weapon 2':BEN,'Weapon 1 Swap':GT,'Weapon 2 Swap':GT,'Body Armour':MOR,Helmet:R('H','Ancestral Tiara','+75 to maximum Life','+30% to Fire Resistance','60% increased Energy Shield'),
+Gloves:R('G','Engraved Bracers','+60 to maximum Life','60% increased Evasion and Energy Shield','Adds 1 to 40 Lightning damage to Attacks','+20 to Intelligence','+30% to Lightning Resistance','Life Leech is Converted to Energy Shield Leech'),
+Boots:R('F','Daggerfoot Shoes','25% increased Movement Speed','+60 to maximum Life','+25% to Fire Resistance','+25% to Cold Resistance'),
+Amulet:R('A','Lapis Amulet','+12 to Intelligence','+60 to maximum Life','25% increased maximum Energy Shield','+20 to Strength','+30% to Cold Resistance'),
+Belt:U("Coward's Legacy",'Mail Belt','5% increased Movement Speed','-15 to Strength','+25 to Dexterity','35% increased Life and Mana Recovery from Flasks','You are Cursed with Despair','You count as on Low Life'),
+'Ring 1':R('R','Amethyst Ring','+10% to Chaos Resistance','+75 to maximum Life','+25% to Fire Resistance','+25% to Lightning Resistance','Adds 12 to 20 Cold damage to Attacks')};CHEAP['Ring 2']=R('R2','Amethyst Ring','+10% to Chaos Resistance','+75 to maximum Life','+25% to Fire Resistance','+25% to Cold Resistance','Adds 12 to 20 Cold damage to Attacks');
+export const JW=R('J','Sapphire','10% increased Chaos Damage','14% increased Critical Damage Bonus','14% increased maximum Energy Shield');
+export const SUP=['Rageforged II','Close Combat II','Execute III','Chaos Attunement','Heightened Charges'];
+export const L=o=>o?`${Math.round((o.TotalDPS||0)/1e4)}萬 ehp${(o.TotalEHP/1e3).toFixed(1)}k phys${Math.round(o.PhysicalMaximumHitTaken)} fire${Math.round(o.FireMaximumHitTaken)} life${o.Life} es${o.EnergyShield} res${[o.FireResist,o.ColdResist,o.LightningResist,o.ChaosResist]} ev${Math.round(o.EvadeChance)}/${Math.round(o.DeflectChance||0)} attr${[o.Str,o.Dex,o.Int]} need${[o.ReqStr,o.ReqDex,o.ReqInt]} spi${o.SpiritUnreserved} mana${o.Mana}`:'-';
+export async function load({level=85,gear={},cap=18,sup=SUP,from='../../new-1226/chay/r45',strip=true,off=[]}={}){const p=await startPob();let x=xmlOf(from);x=x.replace(/(<Build [^>]*level=")\d+/,(_,a)=>a+level).replace(/(<Socket [^>]*itemId=")\d+/g,(_,a)=>a+0).replace(/(<Gem [^>]*\blevel=")(\d+)/g,(m,a,l)=>a+Math.min(+l,cap));
+x=x.replace(/<Skill [^>]*>[\s\S]*?<\/Skill>/g,s=>off.some(o=>s.includes('nameSpec="'+o+'"'))?s.replace(/enabled="true"/g,'enabled="false"'):s);const names=[...(x.match(/<ConfigSet[\s\S]*?<\/ConfigSet>/)?.[0]||'').matchAll(/<Input [^>]*name="([^"]+)"/g)].map(m=>m[1]);
+await p.ask({op:'load',xml:x,skill:'Eviscerate',config:{...Object.fromEntries(names.map(n=>[n,null])),...CFG}});for(const[s,i]of Object.entries({...CHEAP,...gear}))await p.ask({op:'equip',slot:s,item:i||'',skill:'Eviscerate'});
+let r=await p.ask({op:'setgems',skill:'Eviscerate',supports:sup});if(strip)r=await p.ask({op:'strip'});return{p,r}}

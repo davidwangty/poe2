@@ -1,0 +1,6 @@
+65 nodes 25 free 25 str 185/41 need dex 0 int 12
+82 nodes 27 free 2 str 92/41 need dex 0 int 0
+96 nodes 29 free 2 str 92/41 need dex 0 int 2
+82 {"line":"PoB442萬 real27(hit27) stNaN/undefined T1.62 durundefined chNaN | ehp47.7k life1327 es4694 ev68/45 res75,75,68,68 attr82,190,151/41,137,137 spi5 mana693","pob":442,"real":27,"ehp":47687,"life":1327,"es":4694,"ev":68,"defl":45,"phys":6129,"fire":21889,"cold":21889,"chaos":11819,"mana":693,"spirit":150,"spiritLeft":5}
+96 {"line":"PoB597萬 real30(hit30) stNaN/undefined T1.62 durundefined chNaN | ehp62.3k life1504 es4733 ev72/61 res75,75,68,73 attr82,190,161/41,157,157 spi5 mana773","pob":597,"real":30,"ehp":62338,"life":1504,"es":4733,"ev":72,"defl":61,"phys":6345,"fire":22661,"cold":22661,"chaos":14735,"mana":773,"spirit":150,"spiritLeft":5}
+65 {"line":"PoB170萬 real20(hit20) stNaN/undefined T1.64 durundefined chNaN | ehp16.9k life1435 es2224 ev53/11 res68,75,75,34 attr60,177,149/41,103,115 spi5 mana691","pob":170,"real":20,"ehp":16866,"life":1435,"es":2224,"ev":53,"defl":11,"phys":3971,"fire":10763,"cold":13454,"chaos":4023,"mana":691,"spirit":150,"spiritLeft":5}

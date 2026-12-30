@@ -1,0 +1,159 @@
+{
+ "out": [
+  {
+   "price": "60 exalted",
+   "name": "Kraken Core",
+   "base": "Infernal Crossbow",
+   "baseType": "Infernal Crossbow",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Physical Damage 30-179",
+    "Elemental Damage 95-181-6-250",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.50",
+    "Reload Time 0.85"
+   ],
+   "req": [
+    "Level 77",
+    "Str 89",
+    "Dex 89"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "20% more Ignite duration"
+   ],
+   "fractured": [],
+   "explicit": [
+    "69% increased Physical Damage",
+    "Adds 85 to 124 Fire Damage",
+    "Adds 6 to 250 Lightning Damage",
+    "+4 to Level of all Projectile Skills",
+    "+33 to Dexterity"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "3 exalted",
+   "name": "Vengeance Core",
+   "base": "Esoteric Crossbow",
+   "baseType": "Esoteric Crossbow",
+   "ilvl": 65,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Physical Damage 29-87",
+    "Elemental Damage 72-134-65-95-1-109",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.45",
+    "Reload Time 0.95"
+   ],
+   "req": [
+    "Level 61",
+    "Str 60",
+    "Dex 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "15% chance to double Projectiles of Merging Skills"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 72 to 134 Fire Damage",
+    "Adds 65 to 95 Cold Damage",
+    "Adds 1 to 109 Lightning Damage",
+    "+4 to Level of all Projectile Skills"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 exalted",
+   "name": "Wrath Core",
+   "base": "Infernal Crossbow",
+   "baseType": "Infernal Crossbow",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Physical Damage 18-106",
+    "Elemental Damage 10-57-53-79-9-266",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.50",
+    "Reload Time 0.85"
+   ],
+   "req": [
+    "Level 77",
+    "Str 62",
+    "Dex 62"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "20% more Ignite duration"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 53 to 79 Cold Damage",
+    "Adds 9 to 266 Lightning Damage",
+    "+46 to Accuracy Rating",
+    "30% reduced Attribute Requirements",
+    "+4 to Level of all Projectile Skills",
+    "15% increased Light Radius"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 divine",
+   "name": "Apocalypse Core",
+   "base": "Esoteric Crossbow",
+   "baseType": "Esoteric Crossbow",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Quality +20%",
+    "Physical Damage 35-104",
+    "Elemental Damage 111-180-45-78-7-173",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.45",
+    "Reload Time 0.95"
+   ],
+   "req": [
+    "Level 61",
+    "Str 39",
+    "Dex 39"
+   ],
+   "sockets": 2,
+   "enchant": [],
+   "rune": [
+    "Gain 5% of Damage as Extra Damage of all Elements",
+    "On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32",
+    "Bonded: 30% increased Freeze Buildup",
+    "Bonded: 8% chance to gain an additional random Charge when you gain a Charge"
+   ],
+   "implicit": [
+    "17% chance to double Projectiles of Merging Skills"
+   ],
+   "fractured": [],
+   "explicit": [
+    "35% reduced Attribute Requirements",
+    "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
+    "Adds 111 to 180 Fire Damage",
+    "Adds 45 to 78 Cold Damage",
+    "Adds 7 to 173 Lightning Damage",
+    "+4 to Level of all Projectile Skills"
+   ],
+   "desecrated": [],
+   "crafted": []
+  }
+ ]
+}

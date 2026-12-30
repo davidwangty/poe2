@@ -33,6 +33,7 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 | `tools/value-filter/update-filter.cmd` | daily value filter (≥1 exalted, T15): prices from poe.ninja and Trade2, build, check, install in the game folder. Settings `data/value-filter/config.json`, state `data/.cache/value-filter/`, test `tests/value-filter.test.mjs` |
 | `node tools/dev/token-report.mjs [--sources]` | tokens per commit of this session |
 | `node tools/cli.mjs help` | all data commands: `search`, `price`, `stat`, `passive`, `trade --live`, `regen-trees <slug>`, `build-filter`, `web-fetch <Page>`, `economy`, `sync-*`, `gen-*` |
+| `node calc/verify-codes.mjs` · `node calc/run.mjs [guide …] [--save]` | public calculation data (`calc/README.md`): published PoB codes against the codes page · upgrade tables against `calc/<guide>/out/`. When a ladder or a published code changes, update `calc/` in the same commit. No names, hashes or Notes in there |
 | `tools/pob-headless/` | PoB without a window: `pob.mjs`, `optimize.mjs` (tree), `usage.mjs <folder>` (what top players use) |
 
 ## Token rules

@@ -1,0 +1,319 @@
+{
+ "total": 10000,
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q0Q6CMAxF_6XPxMxuivArhpA5qlkyBdkgELJ_t-gLBkzcU3fvem67CXzQofOQT1A3wdYPyMGT6Vp9cQQxeftsnycIY0Ps6kcFCVytC9R-DFuxTEPjrLFhNzeUErNMqlQoyW977TqaE-6W8XshGFtZPydw51U7TzHZxChEITDNUK0w8n-KlCkeUKFKVxQ8bVCKWCwW_CxeLu6L0uhAt7odv_5PG0Pes7q7kAsQI2e09PyBcL17j6MHyE_HOJ8XqEkdzJYBAAA",
+ "out": [
+  {
+   "price": "8 exalted",
+   "name": "Hate Trap",
+   "base": "Utility Belt",
+   "baseType": "Utility Belt",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 55"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "20% of Flask Recovery applied Instantly"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+119 to maximum Life",
+    "+70 to maximum Mana",
+    "37% increased Flask Mana Recovery rate",
+    "+28% to Fire Resistance",
+    "14.3 Life Regeneration per second",
+    "+32% to Cold Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "10 exalted",
+   "name": "Skull Lock",
+   "base": "Double Belt",
+   "baseType": "Double Belt",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 48"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "21% increased Charm Charges gained"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+100 to maximum Life",
+    "+29% to Fire Resistance",
+    "+31% to Cold Resistance",
+    "13.4 Life Regeneration per second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Soul Tether",
+   "base": "Fine Belt",
+   "baseType": "Fine Belt",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 62"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "Flasks gain 0.32 charges per Second"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+214 to Armour",
+    "+153 to maximum Life",
+    "+28% to Fire Resistance",
+    "+34% to Cold Resistance",
+    "31% increased Charm Charges gained",
+    "2 to 3 Physical Thorns damage"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Eagle Shackle",
+   "base": "Linen Belt",
+   "baseType": "Linen Belt",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 56"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "36% increased Mana Recovery from Flasks"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+163 to Armour",
+    "+110 to maximum Life",
+    "33% increased Flask Mana Recovery rate",
+    "+29% to Fire Resistance",
+    "+36% to Cold Resistance",
+    "16.1 Life Regeneration per second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Tempest Shackle",
+   "base": "Heavy Belt",
+   "baseType": "Heavy Belt",
+   "ilvl": 83,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 56"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "26% increased Stun Threshold"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+126 to maximum Life",
+    "+28% to Fire Resistance",
+    "+36% to Cold Resistance",
+    "16% reduced Flask Charges used"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Empyrean Strap",
+   "base": "Long Belt",
+   "baseType": "Long Belt",
+   "ilvl": 77,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 48"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "17% increased Charm Effect Duration",
+    "Has 1 Charm Slot"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+167 to Armour",
+    "+122 to maximum Life",
+    "+28% to Fire Resistance",
+    "+35% to Cold Resistance",
+    "18% reduced Flask Charges used",
+    "Flasks gain 0.47 charges per Second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Onslaught Lock",
+   "base": "Heavy Belt",
+   "baseType": "Heavy Belt",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 56"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "26% increased Stun Threshold"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+137 to maximum Life",
+    "24% increased Charm Effect Duration",
+    "+28% to Fire Resistance",
+    "+36% to Cold Resistance",
+    "+180 to Stun Threshold"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Apocalypse Shackle",
+   "base": "Plate Belt",
+   "baseType": "Plate Belt",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 48"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+173 to Armour",
+    "Has 1 Charm Slot"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+202 to Armour",
+    "+103 to maximum Life",
+    "30% increased Flask Life Recovery rate",
+    "+28% to Fire Resistance",
+    "+30% to Cold Resistance",
+    "+118 to Stun Threshold"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Blood Strap",
+   "base": "Double Belt",
+   "baseType": "Double Belt",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 48"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "24% increased Charm Charges gained"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+139 to maximum Life",
+    "+66 to maximum Mana",
+    "+28% to Fire Resistance",
+    "+31% to Cold Resistance",
+    "10 Life Regeneration per second",
+    "Flasks gain 0.43 charges per Second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 chaos",
+   "name": "Viper Snare",
+   "base": "Double Belt",
+   "baseType": "Double Belt",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Belt "
+   ],
+   "req": [
+    "Level 57"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "Has 1 Charm Slot",
+    "29% increased Charm Charges gained"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+116 to maximum Life",
+    "+29% to Fire Resistance",
+    "+33% to Cold Resistance",
+    "+290 to Stun Threshold"
+   ],
+   "desecrated": [],
+   "crafted": []
+  }
+ ]
+}

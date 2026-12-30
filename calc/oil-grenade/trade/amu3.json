@@ -1,0 +1,314 @@
+{
+ "total": 8672,
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3QqDMAyF3yXXImpFp68yhmQ1jkL9mW1Fkb77ot445nKV5CRfTlYwFq0zUK7QD1b1HZRgSLoRn5rAB7vO8n0FuwzEKnY1BNAobWk8BFVzm-ZBK6lsuC1UcRIlIoqzXPDshNrRdqFVjBcMrZXZ-LzXoDbkg0uISIpCpHmU_kKy6ILy8I-TscNwdapPqURLr35cvv5GKckY7obYOk0WvOcrI73_QPSkd0M4Q3nL_BYfllmHalABAAA",
+ "out": [
+  {
+   "price": "10 chaos",
+   "name": "Woe Beads",
+   "base": "Jade Amulet",
+   "baseType": "Jade Amulet",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+12 to Dexterity"
+   ],
+   "fractured": [],
+   "explicit": [
+    "16% increased Evasion Rating",
+    "+144 to maximum Life",
+    "+56 to maximum Mana",
+    "+3 to Level of all Projectile Skills",
+    "17% increased Cast Speed",
+    "22.9 Life Regeneration per second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "15 chaos",
+   "name": "Tempest Clasp",
+   "base": "Stellar Amulet",
+   "baseType": "Stellar Amulet",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+7 to all Attributes"
+   ],
+   "fractured": [],
+   "explicit": [
+    "48% increased Spell Damage",
+    "+63 to maximum Energy Shield",
+    "+3 to Level of all Projectile Skills",
+    "+25 to Strength",
+    "+27 to Dexterity",
+    "+152 to maximum Life"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "15 chaos",
+   "name": "Dread Rosary",
+   "base": "Lapis Amulet",
+   "baseType": "Lapis Amulet",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+12 to Intelligence"
+   ],
+   "fractured": [],
+   "explicit": [
+    "42% increased Spell Damage",
+    "35% increased Armour",
+    "+60 to maximum Life",
+    "+3 to Level of all Projectile Skills",
+    "+32 to Dexterity",
+    "+24% to Lightning Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "15 chaos",
+   "name": "Rift Charm",
+   "base": "Stellar Amulet",
+   "baseType": "Stellar Amulet",
+   "ilvl": 78,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+6 to all Attributes"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+19% to Lightning Resistance",
+    "40% increased Armour",
+    "+20 to maximum Energy Shield",
+    "+97 to maximum Life",
+    "+3 to Level of all Projectile Skills",
+    "4.3 Life Regeneration per second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "15 chaos",
+   "name": "Blight Noose",
+   "base": "Jade Amulet",
+   "baseType": "Jade Amulet",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+15 to Dexterity"
+   ],
+   "fractured": [],
+   "explicit": [
+    "44% increased Spell Damage",
+    "+26 to maximum Energy Shield",
+    "+130 to maximum Life",
+    "+3 to Level of all Projectile Skills",
+    "21% increased Cast Speed",
+    "+25 to Strength"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "15 chaos",
+   "name": "Blood Choker",
+   "base": "Solar Amulet",
+   "baseType": "Solar Amulet",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 63"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+10 to Spirit"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+80 to maximum Life",
+    "+3 to Level of all Projectile Skills",
+    "18% of Damage taken Recouped as Life",
+    "64% increased Mana Regeneration Rate"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "16 chaos",
+   "name": "Entropy Heart",
+   "base": "Jade Amulet",
+   "baseType": "Jade Amulet",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+11 to Dexterity"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Warcries inflict Blind",
+    "34% increased Evasion Rating",
+    "+67 to maximum Life",
+    "+126 to maximum Mana",
+    "+3 to Level of all Projectile Skills",
+    "+22% to Lightning Resistance"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "17 chaos",
+   "name": "Brimstone Scarab",
+   "base": "Crimson Amulet",
+   "baseType": "Crimson Amulet",
+   "ilvl": 77,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "3.8 Life Regeneration per second"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+25 to maximum Energy Shield",
+    "+122 to maximum Life",
+    "+115 to maximum Mana",
+    "+3 to Level of all Projectile Skills",
+    "+20 to Strength",
+    "5 Life Regeneration per second"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "20 chaos",
+   "name": "Rift Rosary",
+   "base": "Lunar Amulet",
+   "baseType": "Lunar Amulet",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 65"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+27 to maximum Energy Shield"
+   ],
+   "fractured": [],
+   "explicit": [
+    "29.3 Life Regeneration per second",
+    "40% increased maximum Energy Shield",
+    "+123 to maximum Life",
+    "+187 to maximum Mana",
+    "+3 to Level of all Projectile Skills",
+    "15% increased Cast Speed"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "20 chaos",
+   "name": "Doom Scarab",
+   "base": "Crimson Amulet",
+   "baseType": "Crimson Amulet",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Amulet "
+   ],
+   "req": [
+    "Level 60"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "3.1 Life Regeneration per second"
+   ],
+   "fractured": [],
+   "explicit": [
+    "+67 to maximum Energy Shield",
+    "+164 to maximum Mana",
+    "+3 to Level of all Projectile Skills",
+    "+22 to Dexterity",
+    "22.6 Life Regeneration per second",
+    "+96 to maximum Life"
+   ],
+   "desecrated": [],
+   "crafted": []
+  }
+ ]
+}

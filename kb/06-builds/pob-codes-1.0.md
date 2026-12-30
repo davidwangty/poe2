@@ -12,6 +12,7 @@
 > [!IMPORTANT] PoB 畫面上的傷害會比攻略低
 > 這些流派都有 PoB 沒算的東西，每一段有寫。**比較裝備時看「換上去多幾 %」，** 不要拿畫面上的數字和攻略比。
 
+- **想自己驗算，** 計算程式和結果都在 [GitHub 的 calc 資料夾](https://github.com/davidwangty/poe2/tree/main/calc)。找到錯誤或更好的配法，歡迎開 Issue。
 - **裝備是市集上買得到的詞綴，** 不是某一件真的裝備。照著搜就好。
 - **戒指上多出來的智慧、力量或敏捷，** 是攻略說要用裝備補的屬性。放在項鍊或腰帶也可以。
 - **有效生命和攻略差 5% 以內是正常的。**
@@ -123,7 +124,7 @@ eNrtXVtz27iSfo5-Bcpbsy9hbALgNevMliz5lmPHjuTEmXlJwSQkMSYJhQQtK6fOf98CQEqkREqUnVPr
 
 ## 飛刃風暴 追獵者
 
-攻略：[飛刃風暴 追獵者](acidic-concoction-pathfinder-1.0.md)。時間是打 714 萬血的王。PoB 不會算飛刃抽出的穿刺和噬咬的毒。
+攻略：[飛刃風暴 追獵者](acidic-concoction-pathfinder-1.0.md)。時間是打 714 萬血的王。PoB 不會算飛刃抽出的穿刺和噬咬的毒。 **有效生命的差別：** 攻略寫 11,883，是把符文保護 1,202 也算進去；PoB 畫面預設顯示 7,382。
 
 <!-- compact -->
 | 階段 | 攻略的傷害 | 生命／護盾 | 有效生命 | 精魂 |

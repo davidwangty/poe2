@@ -63,9 +63,19 @@ poe2/
 │   ├── 07-economy/       # 國際服交易指南與即時物價表
 │   ├── 08-glossary/      # 自動產生的繁中↔英文對照表（傳奇／寶石／基底／通貨）
 │   └── 90-reference/     # 從 PoE2DB 抓取的原始雙語參考頁
+├── calc/                 # 攻略數字的計算程式、輸入和結果：任何人都能重算（calc/README.md）
 ├── data/                 # 結構化 JSON 資料庫（詞典、天賦樹、物價快照）
 ├── tools/                # Node.js 網路抓取與查詢 CLI 工具（dev/ 是維護用的查詢、檢查、截圖、發佈和 token 報表）
 └── tests/                # 離線自我測試
+```
+
+## 驗證攻略的數字 Verify the numbers
+
+攻略的傷害和有效生命都能自己重算。做法、限制和回報方式：[calc/README.md](calc/README.md)。
+
+```powershell
+node calc/verify-codes.mjs   # 公開的 PoB 代碼，和頁面上的數字比
+node calc/run.mjs            # 每篇攻略的升級表，和存下來的結果比
 ```
 
 ## 資料來源 Data Sources

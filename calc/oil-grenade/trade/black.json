@@ -1,0 +1,309 @@
+{
+ "total": 9730,
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzXMuw2AMAwE0FWQayZIByPQohQGDEQ4HxFToCi74xSU9-50BbKgPBlMgZjExQAGMq3PjQsT1B4CelIbGddr5xZ6kDc1GzzJ-WbpJhcO5XalT3P5Bxg25d2x0N0KW239AADmUTZyAAAA",
+ "out": [
+  {
+   "price": "4 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+7% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "28% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "93% increased Ignite Magnitude",
+    "72% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 79,
+   "corrupted": true,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+8% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "15% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "90% increased Ignite Magnitude",
+    "69% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+10% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "17% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "89% increased Ignite Magnitude",
+    "64% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 80,
+   "corrupted": true,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [
+    "+13 to Dexterity"
+   ],
+   "rune": [],
+   "implicit": [
+    "+7% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "17% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "89% increased Ignite Magnitude",
+    "69% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+10% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "29% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "84% increased Ignite Magnitude",
+    "69% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+9% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "15% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "84% increased Ignite Magnitude",
+    "67% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+9% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 44,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+12% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "15% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "81% increased Ignite Magnitude",
+    "67% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 81,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+11% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "24% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "86% increased Ignite Magnitude",
+    "69% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "6 chaos",
+   "name": "Blackflame",
+   "base": "Amethyst Ring",
+   "baseType": "Amethyst Ring",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Ring "
+   ],
+   "req": [
+    "Level 20"
+   ],
+   "sockets": 0,
+   "enchant": [],
+   "rune": [],
+   "implicit": [
+    "+11% to Chaos Resistance"
+   ],
+   "fractured": [],
+   "explicit": [
+    "21% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "85% increased Ignite Magnitude",
+    "75% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
+   ],
+   "desecrated": [],
+   "crafted": []
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+66 剛進輿圖                5.9  EHP 2884 life 1472 es 551 pre 1843 crit 10 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 25 64 137 have 37 91 86
+66 1 武器                7.7   31% EHP 2884 life 1472 es 551 pre 2407 crit 10 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 25 64 137 have 37 91 86
+66 2 項鍊               10.0   30% EHP 2761 life 1399 es 551 pre 3141 crit 12 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 25 64 137 have 37 91 86
+66 3 手套               11.1   10% EHP 2778 life 1409 es 551 pre 3454 crit 14 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 25 64 137 have 37 91 86
+66 4 珠寶               11.5    4% EHP 2778 life 1409 es 551 pre 3497 crit 14 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 25 64 137 have 37 91 86
+66 5 武器符文             13.5   17% EHP 2778 life 1409 es 551 pre 4094 crit 14 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 25 64 137 have 37 91 86
+66 6 防具               13.5    0% EHP 5087 life 1493 es 978 pre 4094 crit 14 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 25 64 137 have 37 91 86
+66 7 分量               15.9   18% EHP 5087 life 1493 es 978 pre 4871 crit 14 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 35 64 137 have 37 91 86
+66 8 戒指               17.8   12% EHP 5935 life 1514 es 978 pre 5426 crit 14 ext/s 9.2 mana 489 23 {"Cluster":0.24,"Null":0.41,"Shrapnel":0.88} need 35 64 137 have 37 91 86
+66 9 重新佈署 II          18.7    5% EHP 5935 life 1514 es 978 pre 5426 crit 14 ext/s 9.6 mana 489 23 {"Cluster":0.23,"Null":0.41,"Shrapnel":0.9} need 35 64 137 have 37 91 86
+66 10 防具符文            18.7    0% EHP 6610 life 1750 es 978 pre 5426 crit 14 ext/s 9.6 mana 489 23 {"Cluster":0.23,"Null":0.41,"Shrapnel":0.9} need 35 64 137 have 37 91 86
+80 剛進輿圖               10.5  EHP 3603 life 1649 es 639 pre 2364 crit 10 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 25 75 137 have 37 89 141
+80 1 武器               13.8   31% EHP 3603 life 1649 es 639 pre 3088 crit 10 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 25 75 137 have 37 89 141
+80 2 項鍊               17.8   29% EHP 3465 life 1575 es 639 pre 4016 crit 12 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 25 75 137 have 37 89 141
+80 3 手套               19.6   10% EHP 3485 life 1586 es 639 pre 4415 crit 14 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 25 75 137 have 37 89 141
+80 4 珠寶               20.4    4% EHP 3485 life 1586 es 639 pre 4470 crit 14 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 25 75 137 have 37 89 141
+80 5 武器符文             24.0   17% EHP 3485 life 1586 es 639 pre 5233 crit 14 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 25 75 137 have 37 89 141
+80 6 防具               24.0    0% EHP 6766 life 1670 es 1133 pre 5233 crit 14 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 25 75 137 have 37 89 141
+80 7 分量               28.3   18% EHP 6766 life 1670 es 1133 pre 6226 crit 14 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 35 75 137 have 37 89 141
+80 8 戒指               31.5   12% EHP 7932 life 1691 es 1133 pre 6936 crit 14 ext/s 10.9 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.79} need 35 75 137 have 37 89 141
+80 9 重新佈署 II          33.3    6% EHP 7932 life 1691 es 1133 pre 6936 crit 14 ext/s 11.4 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.82} need 35 75 137 have 37 89 141
+80 10 防具符文            33.3    0% EHP 8719 life 1927 es 1133 pre 6936 crit 14 ext/s 11.4 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.82} need 35 75 137 have 37 89 141
+80 11 致命陷阱            42.3   27% EHP 8719 life 1927 es 1133 pre 8996 crit 20 ext/s 11.2 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.82} need 35 83 137 have 37 89 141
+80 12 第 4 次昇華         48.7   15% EHP 9821 life 1927 es 1133 pre 10325 crit 28 ext/s 11.2 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.82} need 35 83 137 have 37 89 141
+80 13 防具基底            48.7    0% EHP 11352 life 2011 es 1348 pre 10325 crit 28 ext/s 11.2 mana 664 31 {"Cluster":0.43,"Null":0.44,"Shrapnel":0.82} need 35 83 137 have 37 89 141
+90 Lv 90 全套           61.2  EHP 15625 life 2137 es 1709 pre 12953 crit 28 ext/s 11.7 mana 706 33 {"Cluster":0.49,"Null":0.43,"Shrapnel":0.77} need 35 83 137 have 37 97 141
+90 Lv 90 寶石 20        62.9    3% EHP 15625 life 2137 es 1709 pre 12953 crit 28 ext/s 11.7 mana 706 33 {"Cluster":0.49,"Null":0.43,"Shrapnel":0.77} need 35 86 137 have 37 97 141
+90 Lv 90 沒有致盲         47.7  -24% EHP 11188 life 2137 es 1709 pre 10142 crit 20 ext/s 11.7 mana 706 33 {"Cluster":0.49,"Null":0.43,"Shrapnel":0.77} need 35 83 137 have 37 97 141
+90 Lv 90 無絕望          51.8    8% EHP 15625 life 2137 es 1709 pre 12953 crit 28 ext/s 11.7 mana 706 33 {"Cluster":0.49,"Null":0.43,"Shrapnel":0.77} need 35 83 137 have 37 97 141
+90 龍鱗外套 121 敏         61.2   18% EHP 16320 life 2137 es 1234 pre 12953 crit 28 ext/s 11.7 mana 706 33 {"Cluster":0.49,"Null":0.43,"Shrapnel":0.77} need 35 121 137 have 37 97 141
+90 前 10 秒＋應急計畫       105.1   72% EHP 15625 life 2137 es 1709 pre 12953 crit 28 ext/s 15.2 mana 706 33 {"Cluster":1.01,"Null":0.69,"Shrapnel":0.4} need 35 83 137 have 37 97 141
+90 前 10 秒             62.2  -41% EHP 15625 life 2137 es 1709 pre 12953 crit 28 ext/s 10.4 mana 706 33 {"Cluster":0.74,"Null":0.6,"Shrapnel":0.76} need 35 83 137 have 37 97 141

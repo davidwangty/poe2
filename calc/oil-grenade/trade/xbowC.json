@@ -1,0 +1,256 @@
+{
+ "total": 6,
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPWw7CIBBF9zLfjaE-qnYrpjFTGM0kWBBotWnYu7QmWqP-AXfmnMsAPmBoPZQDGBvYNFCCJ9k6rDVBzKY8xYcBQm8ppdgoyODEOpB7BqzSM92tZslhMS4ct2K_Ebu1KNJoh7qlUXDhRM_3IlEV-1GQFk-oPcXsJyVfiuVK5MV29YVZ_4BUsZoVexY-zu6zo8RAZ-P6j3_fCK1pFtIZ72tzgxiTxNH1D0N3eqqDdyh3xTQcHKp_SutY0mshz95exR03NOpifAAUOVDFkQEAAA",
+ "out": [
+  {
+   "price": "1 divine",
+   "name": "Armageddon Core",
+   "base": "Extravagant Crossbow",
+   "baseType": "Extravagant Crossbow",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Physical Damage 37-111",
+    "Fire Damage 151-234",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.40",
+    "Reload Time 0.95"
+   ],
+   "req": [
+    "Level 79",
+    "Str 79",
+    "Dex 89",
+    "Int 41"
+   ],
+   "sockets": 1,
+   "enchant": [],
+   "rune": [
+    "Forged by the Passion of Aldur",
+    "Bonded: 25% increased Fire Damage"
+   ],
+   "implicit": [
+    "20% chance to double Projectiles of Merging Skills"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 151 to 234 Fire Damage",
+    "+10% to Critical Damage Bonus",
+    "+4 to Level of all Projectile Skills"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 divine",
+   "name": "Horror Core",
+   "base": "Gemini Crossbow",
+   "baseType": "Gemini Crossbow",
+   "ilvl": 82,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Quality +20%",
+    "Physical Damage 61-249",
+    "Fire Damage 170-291",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.55",
+    "Reload Time 0.80"
+   ],
+   "req": [
+    "Level 78",
+    "Str 89",
+    "Dex 89"
+   ],
+   "sockets": 2,
+   "enchant": [],
+   "rune": [
+    "Forged by the Passion of Aldur",
+    "40% increased Ignite Magnitude",
+    "Bonded: 25% increased Fire Damage"
+   ],
+   "implicit": [
+    "Rain Skills fire an additional Projectile"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Grants 5 Life per Enemy Hit",
+    "Adds 170 to 291 Fire Damage",
+    "+4 to Level of all Projectile Skills",
+    "76% increased Physical Damage",
+    "25% increased Magnitude of Ailments you inflict"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 divine",
+   "name": "Blood Core",
+   "base": "Elegant Crossbow",
+   "baseType": "Elegant Crossbow",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Quality +20%",
+    "Physical Damage 60-190",
+    "Fire Damage 147-251",
+    "Critical Hit Chance 8.50%",
+    "Attacks per Second 1.55",
+    "Reload Time 0.85"
+   ],
+   "req": [
+    "Level 78",
+    "Str 89",
+    "Dex 89"
+   ],
+   "sockets": 2,
+   "enchant": [],
+   "rune": [
+    "Forged by the Passion of Aldur",
+    "40% increased Ignite Magnitude",
+    "Bonded: 25% increased Fire Damage"
+   ],
+   "implicit": [
+    "Bolts Pierce 1 additional target"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 147 to 251 Fire Damage",
+    "+4 to Level of all Projectile Skills",
+    "Grants 4 Life per Enemy Hit",
+    "Attacks Chain an additional time",
+    "Adds 26 to 47 Physical Damage"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 divine",
+   "name": "Mind Core",
+   "base": "Desolate Crossbow",
+   "baseType": "Desolate Crossbow",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Quality +20%",
+    "Physical Damage 59-186",
+    "Fire Damage 171-215",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.55",
+    "Reload Time 1.00"
+   ],
+   "req": [
+    "Level 75",
+    "Str 89",
+    "Dex 89"
+   ],
+   "sockets": 2,
+   "enchant": [],
+   "rune": [
+    "Forged by the Passion of Aldur",
+    "40% increased Ignite Magnitude",
+    "Bonded: 25% increased Fire Damage"
+   ],
+   "implicit": [
+    "24% increased Cooldown Recovery Rate"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 86 to 106 Fire Damage",
+    "+4 to Level of all Projectile Skills",
+    "+22 to Strength",
+    "Leeches 6.46% of Physical Damage as Mana",
+    "Adds 85 to 109 Fire Damage",
+    "Adds 21 to 42 Physical Damage"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 divine",
+   "name": "Entropy Core",
+   "base": "Siege Crossbow",
+   "baseType": "Siege Crossbow",
+   "ilvl": 80,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Quality +20%",
+    "Physical Damage 60-196",
+    "Fire Damage 147-243",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.55",
+    "Reload Time 0.75"
+   ],
+   "req": [
+    "Level 79",
+    "Str 62",
+    "Dex 62"
+   ],
+   "sockets": 2,
+   "enchant": [],
+   "rune": [
+    "Forged by the Passion of Aldur",
+    "40% increased Ignite Magnitude",
+    "Bonded: 25% increased Fire Damage"
+   ],
+   "implicit": [
+    "Grenade Skills Fire an additional Projectile"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 26 to 49 Physical Damage",
+    "Adds 147 to 243 Fire Damage",
+    "+4 to Level of all Projectile Skills",
+    "Gain 53 Life per enemy killed",
+    "30% reduced Attribute Requirements"
+   ],
+   "desecrated": [],
+   "crafted": []
+  },
+  {
+   "price": "1 divine",
+   "name": "Havoc Core",
+   "base": "Esoteric Crossbow",
+   "baseType": "Esoteric Crossbow",
+   "ilvl": 79,
+   "corrupted": false,
+   "props": [
+    "Crossbow ",
+    "Quality +20%",
+    "Physical Damage 35-104",
+    "Fire Damage 180-241",
+    "Critical Hit Chance 5.00%",
+    "Attacks per Second 1.45",
+    "Reload Time 0.95"
+   ],
+   "req": [
+    "Level 61",
+    "Str 60",
+    "Dex 60"
+   ],
+   "sockets": 2,
+   "enchant": [],
+   "rune": [
+    "Forged by the Passion of Aldur",
+    "Adds 13 to 16 Fire Damage",
+    "Bonded: 25% increased Fire Damage",
+    "Bonded: 30% increased Ignite Magnitude"
+   ],
+   "implicit": [
+    "15% chance to double Projectiles of Merging Skills"
+   ],
+   "fractured": [],
+   "explicit": [
+    "Adds 167 to 225 Fire Damage",
+    "+11% to Critical Damage Bonus",
+    "+22 to Dexterity",
+    "+4 to Level of all Projectile Skills"
+   ],
+   "desecrated": [],
+   "crafted": []
+  }
+ ]
+}
