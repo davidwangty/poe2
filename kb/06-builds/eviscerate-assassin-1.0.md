@@ -7,7 +7,7 @@
 
 > [!KEY] 三個重點
 > 1. **傷害約三倍，生存約 1.8 倍。** 跟你現在的弓打同一個頂級頭目：60 秒平均每秒 108 萬變 302 萬，有效生命 30,200 變 55,000。
-> 2. **換完約 17 神聖，不用 100。** 再花約 3 神聖買兩枚普洛斯彼羅之幣和水井之心，每秒平均到 475 萬。
+> 2. **換完約 17 神聖，不用 100。** 再花約 2 神聖買兩枚普洛斯彼羅之幣和水井之心，每秒平均到 495 萬。
 > 3. **代價是要貼著王打。** 沒有偷取，清圖也比弓慢。少一把仁，傷害少 34%。
 
 <!-- legend -->
@@ -15,10 +15,10 @@
 ## 該不該換
 
 <!-- wide -->
-| 比什麼 | 你的弓 | 當天 | 加 8 神聖 |
+| 比什麼 | 你的弓 | 當天 | 加 7 神聖 |
 | --- | --- | --- | --- |
-| 用一次（萬） | 約 190 | 489–827 | 833–1,409 |
-| 每秒平均（萬） | 108 | 302 | 514 |
+| 用一次（萬） | 約 190 | 489–827 | 865–1,463 |
+| 每秒平均（萬） | 108 | 302 | 534 |
 | 440 萬血的 T15 王 | 3.5 秒 | 1.9 秒 | 1.6 秒 |
 | 有效生命 | 30,200 | 55,000 | 61,000 |
 | 一次能吃的物理 | 2,600 | 6,800 | 6,800 |
@@ -26,12 +26,12 @@
 | 一次能吃的混沌 | 3,000 | 16,700 | 16,700 |
 | 移動速度 | +42% | +42% | +42% |
 
-「加 8 神聖」是再加兩枚普洛斯彼羅之幣、水井之心和 21 級剔骨。21 級剔骨要 5 神聖，不買的話只花約 3 神聖，傷害少 8%。「489–827 萬」的左邊是剛開打，右邊是盛怒 20 層、凋零 5 層、先祖強化都有的時候。兩邊的有效生命都算王被致盲、沒有耐力球。
+「加 7 神聖」是再加兩枚普洛斯彼羅之幣、水井之心和 21 級剔骨。21 級剔骨要 5 神聖，不買的話只花約 2 神聖，傷害少 7%。「489–827 萬」的左邊是剛開打，右邊是盛怒 20 層、凋零 5 層、先祖強化都有的時候。兩邊的有效生命都算王被致盲、沒有耐力球。
 
 **撐不撐得住？** 用同樣的王模擬：3,000 萬血、每 0.7 秒打你一下。
 
 <!-- compact -->
-| 你躲掉多少 | 你的弓 | 當天 | 加 8 神聖 |
+| 你躲掉多少 | 你的弓 | 當天 | 加 7 神聖 |
 | --- | --- | --- | --- |
 | 完全不躲 | 贏 8% | 贏 63% | 贏 85% |
 | 躲掉一半 | 贏 48% | 贏 80% | 贏 92% |
@@ -191,17 +191,19 @@
 | --- | --- | --- | --- |
 | **0.** 換完當天，剔骨 20 級 | 約 17 神聖 | 489–827 | 302 |
 | **1.** 兩枚普洛斯彼羅之幣，都要「機率加倍」 | 約 2 神聖 | 736–1,246 | 455，+51% |
-| **2.** 水井之心 (Heart of the Well)，暴擊傷害加攻擊傷害 | 0.6 神聖起 | 770–1,301 | 475，+4% |
-| **3.** 剔骨 21 級，品質 20%，可以不買 | 約 5 神聖 | 833–1,409 | 514，+8% |
-| **4.** 升到 Lv 96，點枯萎 | 練等 | 846–1,516 | 555，+8% |
-| **5.** 精華收割器，汙染 +1 最大狂怒球 | 約 18 神聖 | 1,155–2,069 | 605，+9% |
+| **2.** 水井之心 (Heart of the Well)，額外混沌傷害加暴擊傷害 | 約 13 混沌石 | 802–1,356 | 495，+9% |
+| **3.** 剔骨 21 級，品質 20%，可以不買 | 約 5 神聖 | 865–1,463 | 534，+8% |
+| **4.** 升到 Lv 96，點枯萎 | 練等 | 882–1,580 | 578，+8% |
+| **5.** 精華收割器，汙染 +1 最大狂怒球 | 約 18 神聖 | 1,199–2,149 | 628，+9% |
 
 - **第 1 步，兩枚買一樣的：** 「消耗狂怒球使你的技能獲得的增益有 #% 機率加倍」22% 以上，另一條挑致盲效果。一枚約 1 神聖：[搜尋加倍＋致盲](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACoWQywrCMBBFf0Xuxk0Qa9_Z-gPupZTYRgjEpGRSUUr-XVJRKgrObrhz7oGZQF74kcAn2MEra8BBshudOGmJwODvgwTHwVkapLNrWu2tMmAzSODH6XUiTA-Gs9JeumegenDI26BVp_wmAm2W1GlSVVldg-Eq9Cij-qIM-G4bGHpF0dyDn4UmGZrA3oLOjsZ_YUn4K03yKi-LuizSBf1T1iy6Yj917WL_iJyzLqKLx80tCHEeQeieGlkBAAA)。想更省，[只看加倍](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClWPwQrCMBBEf0Xm4iUIrT20ufoD3qWU2G5hISYhm4pS8u-SilD3tsy8GWaFJJMWgV7hQ2LvoCE0LtHcLSErpHcgaFyjl0DRH-Vw8eygNlCgb-vPYtwEhZltovgVeIIGvYLlkdOpAENTdeeqbZuug8LT2IVK9YMddF1nhYmlNE_Qs7FCuc_9LrM4ZRx2_58Uo48F3W3ZUpDLfQCc-QLY7AAAAA)，12 混沌石起。
   - 第一枚傷害 +24%，第二枚再 +22%。兩枚致盲讓有效生命多約 12%，前提是王被致盲。
   - 先點普洛斯彼羅之刃再買。官方說明寫，沒點就不能取得也不能裝備。
   - 缺點：沒有「打擊造成擴散傷害」那一枚，清圖少一點範圍。
   - 不用買「技能等級 +1」那種。頂尖玩家很多人裝，但在他們自己的角色上算，兩枚只多 16%，兩枚加倍多 48–62%。
-- **第 2 步：** [搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzXMQQqAIBBG4avIv-4Erlt0gxbRYqqJBFPRcRHi3dOg7fvgFSQhyQm6wAcx3kEj8Z4jbZZRBzi6ubWJKYryp5KL1czWYoA8odNo6PbuaKG_2mopP9GXT2OFY4e1rvUFUnQ6QXMAAAA)。換掉翡翠珠寶。致盲還有群魔殿負責。
+- **第 2 步：** 額外混沌傷害 10% 以上、暴擊傷害 9% 以上：[搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACm2OQQrCMBQFr1LeOoi11jZZu_AGLqTIt_nFQNqUJhWl5O6SiivdvuENs8AHCrOHWuDGYNwABc_tPNHNMqLAQD1D4cQ0hcx1WbhzdmZrIRBeY0JHQ70bNMTq8lCX5YtonTtjA08fYDQU-Dla05qwSYdrUci6qitZSgg8yM6canozQOXbKKCNTzEaqiPrOYr_lrI81Lu9zH8t8o-kiU18AwWKD_j9AAAA)。全身只能裝一顆。
+  - 換掉翡翠珠寶。翡翠的擊中致盲會不見，但冰雪之心會冰緩你身邊的敵人，群魔殿就會致盲他們。
+  - 額外混沌一條就多約 7%，其他詞綴都差很多。再多一條額外火焰要 3 神聖以上，傷害只再多約 2%，不值得。
 - **第 4 步，怕死就先點別的：** Lv 94 和 95 先點 #41017 下面的兩個致盲效果小點（#1801、#60），有效生命各多約 3.5%。枯萎延到 Lv 98。
 - **第 5 步，可以不買：** [搜尋手套](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWOywrCQAxFf6VkXUTBZ_f6A124EJHYphqYpmWSKUjpv5tBJLtzby5nBjW0pFDNMIzGg0AFSk2K-AwESwmCPTk7q5IYY1GjvBIrlGCfMSeXFI0nKq4Rx4zzoO_d5n8BpXXccTCKv4BbxyTNG8VWuf_Yrg_H_WnnvQlDoqzTs7ts3KBlzTL-02FQWu5-XyADMTW4AAAA)。存滿 5 顆球再砍才多 36%。實戰有 3 顆就該砍，平均只多 9%。
 
