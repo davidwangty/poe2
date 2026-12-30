@@ -13,9 +13,8 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 5. **No passive point without `route.mjs`.** Shared points never continue from a weapon set node, and set I never from set II. Before you name a point to the player, `node tools/dev/route.mjs <build> <plan>` must end with `✓`; give the connecting node it prints. Rules: [docs/passive-point-rules.md](docs/passive-point-rules.md).
 6. **No hype without a number,** and write the downside of every choice.
 7. **Before you write or change a build guide, read [docs/build-guide-rules.md](docs/build-guide-rules.md)** (format, research record, PoB traps, page syntax). For page looks: [DESIGN.md](DESIGN.md).
-8. **Build questions:** first [docs/fast-work.md](docs/fast-work.md) (order of work, which PoB way, known traps); damage is reasoned as a chain, see `kb/04-mechanics/damage-method-1.0.md`.
-9. Generated files (`*.html`, `kb/README.md`, tree SVG, `filters/*.filter`) are never edited by hand.
-10. Do not scrape `poe2wiki.net`. Caches go to `data/.cache/` (not in git).
+8. Generated files (`*.html`, `kb/README.md`, tree SVG, `filters/*.filter`) are never edited by hand.
+9. Do not scrape `poe2wiki.net`. Caches go to `data/.cache/` (not in git).
 
 ## Commands (Node ≥ 22, no dependencies)
 
@@ -35,19 +34,6 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 | `node tools/cli.mjs help` | all data commands: `search`, `price`, `stat`, `passive`, `trade --live`, `regen-trees <slug>`, `build-filter`, `web-fetch <Page>`, `economy`, `sync-*`, `gen-*` |
 | `node calc/verify-codes.mjs` · `node calc/run.mjs [guide …] [--save]` | public calculation data (`calc/README.md`): published PoB codes against the codes page · upgrade tables against `calc/<guide>/out/`. When a ladder or a published code changes, update `calc/` in the same commit. No names, hashes or Notes in there |
 | `tools/pob-headless/` | PoB without a window: `pob.mjs`, `optimize.mjs` (tree), `usage.mjs <folder>` (what top players use) |
-
-## Token rules
-
-The cost is the context that is re-read on every call (half), what is added to it (a third) and thinking. So:
-
-- **One call per question set.** Put independent lookups, edits and checks into one command or one parallel block. Do not verify by hand what `check.mjs` covers.
-- **Print 40 lines or 5,000 bytes at most** (a Chinese character is 3 bytes, so about 1,600 of them; more is cut and costs a second call). Long results go to a file; print the table that decides something. Never `cat` data files, generated html, filters or whole guides: use `look.mjs`, `grep -n` with `cut -c1-160`, or a line range.
-- **Do not re-read** what you just wrote or what is already in the context.
-- **Reuse scripts.** Look in `tools/dev/`, `tools/pob-headless/` and `data/.cache/calc-2026-12/` before you write a new one.
-- **Numbers belong in the research record,** not in the chat or the summary. Generate tables from JSON instead of typing them.
-- **Screenshots:** one desktop (0.6 scale) and one phone per changed page.
-- **Think in proportion:** short for lookups, edits and wiring; long only for a calculation model, a contradiction or a page's structure.
-- **One topic per session.** When a guide or topic is live, update the task note in memory and suggest `/clear`.
 
 ## Compact instructions
 
