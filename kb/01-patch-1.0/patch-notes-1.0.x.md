@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-25; version=1.0.1; time=4 分鐘; for=上次玩是幾天前，想知道什麼變了的人 -->
+<!-- meta: updated=2026-12-30; version=1.0.1; time=4 分鐘; for=上次玩是幾天前，想知道什麼變了的人 -->
 
 # 1.0 之後的更新
 
@@ -11,7 +11,14 @@
 
 ## 1.0.1 之後的小修正
 
-2026-12-25 查過，只有一條：
+2026-12-30 查過，最新是 1.0.1 Hotfix 8。只列會影響玩法的：
+
+- **12 月 30 日，頭目：** 支離破碎．歐莉雅娜 (Oriana, the Fractured) 和拉斯米爾軍閥．埃爾德拉 (Eldra, Warlord of Rathmire) 兩場的傷害調整過，官方沒寫變高或變低。塞拉斯之主．瑟薇拉 (Sevira, Sovereign of Silas) 第一次擊殺後會正確升 1 級。
+- **12 月 30 日，介面：** 技能在所有武器組都關掉以後，現在可以重新打開。
+- **12 月 29 日：** 帶著已汙染札爾特之怒 (Zalatl's Ire) 的角色，登入不會再閃退。
+- **12 月 25 日，神廟：** 打倒建築師多一間限制房間的新效果暫時關閉，官方說之後會再開。
+- **12 月 24 日，弓：** 龍捲射擊 (Tornado Shot)、燃焰漩渦 (Blazing Vortex) 和雪峰狂嵐 (Tempest of the Snowy Peaks) 又能複製連鎖投射物。
+- **12 月 24 日，城堡：** 兵力夠卻不能攻打其他玩家城堡的問題修好了。
 
 - **蒼白君主的號令 (Pale Sovereign's Demand)：** 以前換武器組時，有的組吃不到它的屬性。現在每一組都有。用兩組武器的人才有差，看[親和一覽](../05-endgame/affinity-jewel-1.0.md)。
 
@@ -108,6 +115,7 @@
 ## 怎麼確認有沒有新更新
 
 - 官方公告：[更新說明](https://pathofexile2.com/community/patch-notes)
+- 逐條列表：[PoE Patch Notes](https://poepatchnotes.com/poe2)，12-30 的小修正照這裡寫，官方原文沒讀到
 - 整理版：[修正追蹤](https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker)
 
 > [!TIP] 更新後覺得角色變弱

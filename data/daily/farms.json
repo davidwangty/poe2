@@ -1,0 +1,212 @@
+{
+ "names": {
+  "Ritual Omen Farming with Head of the King Chains": "祭祀：用國王首級連續刷徵兆",
+  "Juiced Grand Expedition Farm": "大型探險：加碼",
+  "Ritual Farming in Cities": "祭祀：在城市刷",
+  "Breach Hive Farm": "裂痕巢穴",
+  "Amanamu Abyss Farming for Omens and Invitations": "深淵：阿姆那姆，刷徵兆和邀請",
+  "The Aberration Farm": "打頭目：異變體",
+  "Trial of Chaos 30-Round Farm": "混沌試煉：打滿 30 輪",
+  "Vessel of Kulemak (Empowered)": "打頭目：完全體骷髏馬克",
+  "Abyss City Farm with Ulaman": "深淵：在城市刷，選烏拉曼",
+  "The Bodach": "打頭目：博德克",
+  "Essence Farming While Progressing the Atlas": "精髓：邊開輿圖邊刷",
+  "The Raven Trickster": "打頭目：渡鴉欺詐者",
+  "The Arbiter of Ash": "打頭目：灰燼仲裁者",
+  "Arbiter of Divinity Farm": "打頭目：神聖仲裁者"
+ },
+ "days": {
+  "2026-12-30": [
+   {
+    "title": "Ritual Omen Farming with Head of the King Chains",
+    "perHour": 53.8,
+    "trend": "+56%",
+    "by": "Warlug",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     1.4,
+     "divines"
+    ],
+    "main": [
+     "Omen of Whittling",
+     28
+    ]
+   },
+   {
+    "title": "Juiced Grand Expedition Farm",
+    "perHour": 53,
+    "trend": "+22%",
+    "by": "efrything",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     1.2,
+     "divines"
+    ],
+    "main": [
+     "Divine Orb",
+     35
+    ]
+   },
+   {
+    "title": "Ritual Farming in Cities",
+    "perHour": 40,
+    "trend": "+23%",
+    "by": "FGKorbyn21",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     2.6,
+     "divines"
+    ],
+    "main": [
+     "Omen of Whittling",
+     28
+    ]
+   },
+   {
+    "title": "Breach Hive Farm",
+    "perHour": 31,
+    "trend": "+15%",
+    "by": "ImSidVicious",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     2.36,
+     "chaos"
+    ],
+    "main": [
+     "Breachlord Sac",
+     38
+    ]
+   },
+   {
+    "title": "Amanamu Abyss Farming for Omens and Invitations",
+    "perHour": 26.2,
+    "trend": "+22%",
+    "by": "MisoxShiru",
+    "difficulty": 3,
+    "complexity": 1,
+    "cost": [
+     "map",
+     0.61,
+     "chaos"
+    ],
+    "main": [
+     "Kulemak's Invitation",
+     39
+    ]
+   },
+   {
+    "title": "The Aberration Farm",
+    "perHour": 22.2,
+    "trend": "+70%",
+    "by": "",
+    "difficulty": 5,
+    "complexity": 1,
+    "cost": [
+     "kill",
+     2.77,
+     "chaos"
+    ],
+    "main": [
+     "Emergent Protection",
+     45
+    ]
+   },
+   {
+    "title": "Trial of Chaos 30-Round Farm",
+    "perHour": 19.9,
+    "trend": "+9%",
+    "by": "Gooseferatu003",
+    "difficulty": 5,
+    "complexity": 3,
+    "cost": [
+     "kill",
+     0.2,
+     "chaos"
+    ],
+    "main": [
+     "Chaos Orb",
+     16
+    ]
+   },
+   {
+    "title": "Vessel of Kulemak (Empowered)",
+    "perHour": 18.7,
+    "trend": "+85%",
+    "by": "",
+    "difficulty": 4,
+    "complexity": 2,
+    "cost": [
+     "kill",
+     3.7,
+     "divines"
+    ],
+    "main": [
+     "Ancient Jawbone",
+     60
+    ]
+   },
+   {
+    "title": "Abyss City Farm with Ulaman",
+    "perHour": 18.3,
+    "trend": "-2%",
+    "by": "Redviles",
+    "difficulty": 4,
+    "complexity": 4,
+    "cost": [
+     "map",
+     2.3,
+     "divines"
+    ],
+    "main": [
+     "Divine Orb",
+     37
+    ]
+   },
+   {
+    "title": "The Bodach",
+    "perHour": 14.1,
+    "trend": "+111%",
+    "by": "",
+    "difficulty": 3,
+    "complexity": 1,
+    "cost": [
+     "kill",
+     2.21,
+     "chaos"
+    ],
+    "main": [
+     "Carved Majesty",
+     57
+    ]
+   },
+   {
+    "title": "Essence Farming While Progressing the Atlas",
+    "perHour": 9.6,
+    "trend": "+6%",
+    "by": "ImSidVicious",
+    "difficulty": 2,
+    "complexity": 4,
+    "cost": [
+     "map",
+     0.52,
+     "chaos"
+    ],
+    "main": [
+     "Divine Orb",
+     64
+    ]
+   }
+  ]
+ },
+ "items": {
+  "Kulemak's Invitation": "骷髏馬克的邀請"
+ }
+}

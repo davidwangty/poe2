@@ -63,6 +63,7 @@
 ## 交易與工具
 
 - [國際服交易](07-economy/trade-guide-1.0.md)：第一次在國際服買裝，或想知道英文介面怎麼搜的人
+- [每日快報：漲跌和刷法](07-economy/daily-1.0.md)：想知道今天什麼漲了、刷什麼划算的人
 - [通貨與傳奇價格](07-economy/prices-conquerors-of-wraeclast.md)
 - [工具與擴充套件](07-economy/plugins-and-tools-1.0.md)：想讓查價、買裝、看攻略更順手的人
 - [物品過濾器](../filters/README.md)：想讓地上只亮出該撿的東西的人
@@ -104,4 +105,4 @@
 
 ## 原始資料
 
-- [PoE2DB 參考頁](90-reference/poe2db/)：561 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據
+- [PoE2DB 參考頁](90-reference/poe2db/)：562 頁技能、任務、頭目與製作的中英原文，寫攻略時的數值依據

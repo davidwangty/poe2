@@ -66,6 +66,7 @@ export const NAV = [
   ] },
   { id: 'trade', title: '交易與工具', pages: [
     [E + 'trade-guide-1.0.md', '國際服交易'],
+    [E + 'daily-1.0.md', '每日快報：漲跌和刷法'],
     [E + 'prices-conquerors-of-wraeclast.md', '通貨與傳奇價格'],
     [E + 'plugins-and-tools-1.0.md', '工具與擴充套件'],
     ['filters/README.md', '物品過濾器'],

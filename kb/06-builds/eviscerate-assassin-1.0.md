@@ -56,12 +56,12 @@
 - [ ] **懦夫的遺產 (Coward's Legacy)，** 約 15 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACjXOwQrCMBCE4Vcpc_EShAYRmqNe9QmkyNpsZWGbliZVSsm7SxTPHzP8G2KitES4DeOUZAxwiNwtMz2UkQ0CDQyH8_im2e9ideEndSsM0joVuJJodWJNMN-vCHfb_kjBw6AXTTz_QDwcZJhUOkn7MrjXh_poG9s0FgYv0oVLzSABzmYDL7G0eLieNHJuc5s_-hEhoLcAAAA)。必要：**2 個護符欄位**。其他數值不挑。最便宜的常常只有 1 個欄位。它讓你一直算貧血，處刑 III 和殺手本能都靠它。
 - [ ] **群魔殿 (The Pandemonius)，** 約 5 崇高。[搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPvWoEMQyEX-WY2oRlORLiLn2KFOmO43BsLRH4D0sOdyz77sEXAlskqiQ-zTCzQtRpF9gVpSqXDAsh35v7iITNILtEsHj_pMOby4FSydwFBnqrA7y6ynJ4ST2SwtztBPa0_nKXAwwWjkrtB3CABV1rZM_6MASX4zxP0_z0PB9h8OVipxEocYZ9nDaDwDLyBNjFRaHtvJ13nuNT_GV371ZfWutVh3ZX8W4z6iVurbT_qLjslRf-m4_5Br5Yx99BAQAA)。必要：冰冷抗性 60% 以上，**未汙染**，不然不能塗油。項鍊沒有孔。再塗油 **反抗 (Defiance)**，約 5.7 崇高。
 - [ ] **兩顆珠寶：** 藍寶石約 9–12 混沌石（[搜尋藍寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WQTQqDMBCF75K1FIyNRq_RZRFJNdKBNKb5KRXJ3TupFCx116wmb-a9j5mFOC98cKRZyGQ8TJo0xMk-WHFRksSM-NlI1E7CmCtYSbK3Aw3n5dMTekB5BOWlXRswoCyfRkEP_pAMXcFYyemxzmucfQgVZGLeAIE5Rc4ALiHROArlZMx2U-iRU84o43-lVEVZlxVl7CeE72S0sd1st27dbf6b0goLfv46pp500HBHRkzvBSmAfyZxAQAA)）：暴擊傷害加成 12% 以上、最大能量護盾 12% 以上、混沌傷害 8% 以上。紅寶石約 60 崇高起（[搜尋紅寶石](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42QywqDMBBF_yVrKb6ixs_otohEjTCQRptHqUj-vZNKwaKLZjW5uXNPZlZiLLfOkHol02xhUqQmRvRO804K4iNil1mgdnXdQqKPG8239atzNaA8grRCbw8woCxes4Qe7CU0tBmlRZXmLGHofXLpRODdAWFJiowBTMBh48ilET46TUnLmGVFWdL8mPJ3SJXFNGbs-JHqJKLxzW62beZ2d9-Vmmuwy88a1aScggcyfDhvfj_dz2sBAAA)）：暴擊傷害加成 12% 以上、劍的傷害 8% 以上、近戰擊中時獲得 1 層盛怒。加分：攻擊傷害。
-- [ ] **符文：** 菲恩絲的苦痛符文 <!--p:菲恩絲的苦痛符文-->12 崇高<!--/p-->、費爾羅的狩獵符文 <!--p:費爾羅的狩獵符文-->13 崇高<!--/p-->、特卡蒂靈魂核心四顆 <!--p:特卡蒂靈魂核心*4-->1.2 神聖<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->63 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3 崇高<!--/p-->。
+- [ ] **符文：** 菲恩絲的苦痛符文 <!--p:菲恩絲的苦痛符文-->11 崇高<!--/p-->、費爾羅的狩獵符文 <!--p:費爾羅的狩獵符文-->12 崇高<!--/p-->、特卡蒂靈魂核心四顆 <!--p:特卡蒂靈魂核心*4-->1.3 神聖<!--/p-->、崇敬基準符文 <!--p:崇敬基準符文-->93 崇高<!--/p-->、高階肉體符文 <!--p:高階肉體符文-->3.9 崇高<!--/p-->。
 - [ ] **七顆技能寶石買現成的，** 等級、品質、孔都做好的，合計約 1 神聖。見 [技能寶石買現成的](#技能寶石買現成的)。
-- [ ] **德瑞索的熱情，** <!--p:德瑞索的熱情-->5.7 崇高<!--/p-->。
+- [ ] **德瑞索的熱情，** <!--p:德瑞索的熱情-->6 崇高<!--/p-->。
 - [ ] **未切割的輔助寶石：** 5 級三顆（處刑 III、盛怒鍛造 II、混沌專精）、4 級兩顆（噬亡者、極惡打擊 II）、3 級五顆（迷惑幽影、混沌同調、折射 II、機動性、先祖優勢）、2 級一顆（憤怒戰吼）、1 級兩顆（隱藏、孜孜不倦），再多一顆增幅光環 II。其他輔助你都有。
-- [ ] **藥劑和護符：** 一瓶終極魔力藥劑換掉契機 (Opportunity)，生命藥劑留著。護符第一個用岩石護符 (Stone Charm)，第二個用萌芽希望 (Nascent Hope) <!--p:萌芽希望-->46 崇高<!--/p-->，被冰凍時會讓能量護盾開始充能。第三格先放你的止血護符。
-- [ ] **完美工匠石** <!--p:完美工匠石-->109 崇高<!--/p-->，給剔骨開第五個輔助孔。其他技能開到四孔用高階工匠石，每顆約 1.6 崇高。
+- [ ] **藥劑和護符：** 一瓶終極魔力藥劑換掉契機 (Opportunity)，生命藥劑留著。護符第一個用岩石護符 (Stone Charm)，第二個用萌芽希望 (Nascent Hope) <!--p:萌芽希望-->45 崇高<!--/p-->，被冰凍時會讓能量護盾開始充能。第三格先放你的止血護符。
+- [ ] **完美工匠石** <!--p:完美工匠石-->117 崇高<!--/p-->，給剔骨開第五個輔助孔。其他技能開到四孔用高階工匠石，每顆約 1.6 崇高。
 - [ ] **約 80 萬金幣。** 一般天賦 103 點約 56 萬，昇華 8 點約 22 萬。這是估計，⚠️待遊戲內驗證。
 - [ ] **一把能給 8 點昇華的試煉鑰匙。** 沒有它，不要開始退點。
 
@@ -93,7 +93,7 @@
 
 ### 技能寶石買現成的
 
-別人做失敗的已汙染寶石很便宜，輔助一樣能插能換。自己做一顆剔骨 20 級五孔要 <!--p:未切割的技能寶石（等級 20）-->3.47 神聖<!--/p--> 加 <!--p:完美工匠石-->109 崇高<!--/p-->。下面是 12-30 的即時最低價。
+別人做失敗的已汙染寶石很便宜，輔助一樣能插能換。自己做一顆剔骨 20 級五孔要 <!--p:未切割的技能寶石（等級 20）-->4.05 神聖<!--/p--> 加 <!--p:完美工匠石-->117 崇高<!--/p-->。下面是 12-30 的即時最低價。
 
 | 寶石 | 等級、孔 | 價格和搜尋 | 品質為什麼要 20% |
 | --- | --- | --- | --- |
