@@ -139,3 +139,9 @@
 ## 12-30 PoB 匯入不到普洛斯彼羅之幣
 
 - PoB 0.28.0 的錯誤：遊戲送來的欄位叫 AssassinCoins，PoB 只認得 AssassinCoin1 和 AssassinCoin2，所以兩枚都被跳過。[問題 #3100](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/issues/3100)，[修正 #3139](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/3139)，12-30 都還沒合併。
+
+## 12-30 剔骨打完卡住：收刀
+
+- 巴哈 [剔骨不收刀的方法](https://forum.gamer.com.tw/C.php?bsn=82273&snA=4887)和同作者的 [28 秒示範](https://www.youtube.com/watch?v=_MxrI8ef4zc)：左鍵設定純粹移動，放剔骨後馬上壓住，落地不收刀。作者說理論上不限左鍵。留言補充：馬上接突刺也能跳過收刀。
+- [決鬥者剔骨攻略](https://forum.gamer.com.tw/C.php?bsn=82273&snA=4640)的作者也寫「後搖可以取消」。同一串有玩家回報：混沌試場站在下降的台子上放，會飛不出去。
+- 都是玩家的說法，官方文字沒有寫，沒有在遊戲裡實測。
