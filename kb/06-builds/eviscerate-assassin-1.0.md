@@ -205,7 +205,7 @@
   - 換掉翡翠珠寶。翡翠的擊中致盲會不見，但冰雪之心會冰緩你身邊的敵人，群魔殿就會致盲他們。
   - 額外混沌一條就多約 7%，其他詞綴都差很多。再多一條額外火焰要 3 神聖以上，傷害只再多約 2%，不值得。
 - **第 4 步，怕死就先點別的：** Lv 94 和 95 先點 #41017 下面的兩個致盲效果小點（#1801、#60），有效生命各多約 3.5%。枯萎延到 Lv 98。
-- **第 5 步，可以不買：** [搜尋手套](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWOywrCQAxFf6VkXUTBZ_f6A124EJHYphqYpmWSKUjpv5tBJLtzby5nBjW0pFDNMIzGg0AFSk2K-AwESwmCPTk7q5IYY1GjvBIrlGCfMSeXFI0nKq4Rx4zzoO_d5n8BpXXccTCKv4BbxyTNG8VWuf_Yrg_H_WnnvQlDoqzTs7ts3KBlzTL-02FQWu5-XyADMTW4AAAA)。存滿 5 顆球再砍才多 36%。實戰有 3 顆就該砍，平均只多 9%。
+- **第 5 步，可以不買，附加傷害的稀有手套更便宜也更強：** [搜尋手套](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAAzWOywrCQAxFf6VkXUTBZ_f6A124EJHYphqYpmWSKUjpv5tBJLtzby5nBjW0pFDNMIzGg0AFSk2K-AwESwmCPTk7q5IYY1GjvBIrlGCfMSeXFI0nKq4Rx4zzoO_d5n8BpXXccTCKv4BbxyTNG8VWuf_Yrg_H_WnnvQlDoqzTs7ts3KBlzTL-02FQWu5-XyADMTW4AAAA)。存滿 5 顆球再砍才多 36%。實戰有 3 顆就該砍，平均只多 9%。
 
 做到第 4 步約 25 神聖，加手套約 43 神聖。剩下的錢先留著。
 
@@ -216,19 +216,25 @@
 | 順序 | 買什麼 | 花費 | 用一次（萬） | 有效生命 |
 | --- | --- | --- | --- | --- |
 | 現在 | — | — | 711–1,203 | 53,100 |
-| **1** | 水井之心 (Heart of the Well)，換掉翡翠 | 約 13 混沌石 | 772–1,306，+9% | 不變 |
-| **2** | 戒指 B 換新，凋零光環改 14 級 | 約 7 混沌石 | 826–1,396，+7% | 54,100，+2% |
-| **3** | 剔骨 21 級，品質 20% | 約 5 神聖 | 891–1,507，+8% | 不變 |
+| **1** | 稀有手套換掉精華收割器，凋零光環改 13 級 | 約 14 混沌石＋19 崇高石，特卡蒂靈魂核心 122 崇高石 | 867–1,466，+22% | 57,800，+9% |
+| **2** | 水井之心 (Heart of the Well)，換掉翡翠 | 約 13 混沌石 | 942–1,593，+9% | 不變 |
+| **3** | 戒指 B 換新 | 約 4 混沌石 | 1,001–1,692，+6% | 59,200，+3% |
+| **4** | 剔骨 21 級，品質 20% | 約 5 神聖 | 1,080–1,827，+8% | 不變 |
 
-- **第 1 步：** [搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACm2OQQrCMBQFr1LeOoi11jZZu_AGLqTIt_nFQNqUJhWl5O6SiivdvuENs8AHCrOHWuDGYNwABc_tPNHNMqLAQD1D4cQ0hcx1WbhzdmZrIRBeY0JHQ70bNMTq8lCX5YtonTtjA08fYDQU-Dla05qwSYdrUci6qitZSgg8yM6canozQOXbKKCNTzEaqiPrOYr_lrI81Lu9zH8t8o-kiU18AwWKD_j9AAAA)。額外混沌傷害 10% 以上，暴擊傷害 9% 以上。
-- **第 2 步，戒指：** [搜尋紅玉戒指](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2PSwqDMABEr1JmHYoxiZ8cw22REjWWQKpiklKR3L3Y0pUuXA_z5s0K55UPDnLFOHkzDpBwug2zaqxGJPDLpCFRhWa5VGZ4gHwrDvK2_kM1dCDojfV6_gWmg4R-T9a0xl-3wp0lLBVlkhUFCF7KBr2NPs0ASYtI0Bm3bXaQvbJOR3JIobngnAshsh0lFacpKeWclmkixN6FJedlspyyPGM838scXapjHT9b8RFMcgEAAA)。附加物理平均 18 以上、附加閃電平均 25 以上、閃避 130 以上、閃電抗性 28% 以上。算的是 4 混沌石那顆：物理 12–25、閃電 2–56、閃避 +181、閃電抗性 +33%。
+- **第 1 步，手套：** [鎖定亮澤護腕 (Polished Bracers)](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2OSwrCMABEryKzDkKaX5ulJ3AvRWKTYiC2pUlFKbm7RHDVLlzPmzezIiaTlgi9YpySHwdoRNcts7kFh0yQ3pODxnkMPt6dPZxm07k5gnybEfqy_hgzWBD0PqQClMBbaLjXFHzn07EUrlQJzrkQQoLgacLiyvbDD9CsygTWxzJtoXsTostk18KEkHXFG9psLFX9t4VKRZmSjKvtF7ljaXObPwFKFOwyAQAA)，被買走就用[同條件的搜尋](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo3OQQqDMBAF0Lv8dShVE21zlSIl1WkJpEaSWCoydy_ajUUX3c3An_dnQkwmDRF6gu-T9R00IjVDMDdHYIG7dYnCEkhjT9fVvhobk-jhw_jjmPD0Qzg8nH9RBDOzWOoi9OWrzaGuxarlMsG20KB372xj02E-uGaVklIqpUoIvIwbaC562g66OLJAa-P8bwt9Ny4Si12lUKo85fKcnTdKnv-tZGWVFVVZyGqryB2l5po_uMmFt2cBAAA)。必要：附加閃電平均 30 以上、暴擊傷害 22% 以上、閃電抗性 24% 以上。算的是這雙：冰冷 15–24、閃電 1–64、暴擊率 20%、暴擊傷害 28%、閃電抗性 +36%、閃避 +169。
+  - 精華收割器的「生命偷取轉為能量護盾偷取」在這裡沒有作用。混沌化身把攻擊傷害全部變成混沌，偷取只算物理，所以剔骨偷到 0。加偷取輔助、換偷取戒指也一樣是 0。
+  - 買來要做兩件事：把孔裡的符文換成特卡蒂靈魂核心 (Soul Core of Tacati)，再用護甲片 (Armourer's Scrap) 敲到品質 20%。這雙已經有 1 孔，裡面是 +12 智慧的符文。買到沒有孔的，先用巧匠石 (Artificer's Orb) 開。
+  - 靈魂核心不能省：精華收割器的混沌抗性一起拿掉了，不插的話混沌抗性從 82% 掉到 69%，混沌最大承受少 20%。
+  - 缺點：智慧從 120 變 102，16 級的凋零光環要 116，會裝不起來。先買 [12–13 級、2 孔以上的凋零光環](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2LywrCMBREf0VmnU3rLl_hzoWUEuO1BvMoubdFCfl3aUXJrGY4ZwpYjCwMXZBmcSlCg8ku2Vw9oSrIeyZonJ08KLs4HU6ZmKIlqP3L0Jfys0y8QeHuvFDewFCHZhYEx3ZsdlMnCqOnlfzXi9BdrxDMC7o7VrVzTvZJwn-jr1s-tJKjb8QAAAA)，13 級只要 92 智慧。13 級、4 孔、品質 20% 的約 19 崇高石。13 級每 1.56 秒疊一層，16 級是 1.5 秒。
+  - 缺點：能量護盾少約 150，魔力少約 40。跑速不變。
+- **第 2 步：** [搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACm2OQQrCMBQFr1LeOoi11jZZu_AGLqTIt_nFQNqUJhWl5O6SiivdvuENs8AHCrOHWuDGYNwABc_tPNHNMqLAQD1D4cQ0hcx1WbhzdmZrIRBeY0JHQ70bNMTq8lCX5YtonTtjA08fYDQU-Dla05qwSYdrUci6qitZSgg8yM6canozQOXbKKCNTzEaqiPrOYr_lrI81Lu9zH8t8o-kiU18AwWKD_j9AAAA)。額外混沌傷害 10% 以上，暴擊傷害 9% 以上。
+- **第 3 步，戒指：** [搜尋紅玉戒指](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2PSwqDMABEr1JmHYoxiZ8cw22REjWWQKpiklKR3L3Y0pUuXA_z5s0K55UPDnLFOHkzDpBwug2zaqxGJPDLpCFRhWa5VGZ4gHwrDvK2_kM1dCDojfV6_gWmg4R-T9a0xl-3wp0lLBVlkhUFCF7KBr2NPs0ASYtI0Bm3bXaQvbJOR3JIobngnAshsh0lFacpKeWclmkixN6FJedlspyyPGM838scXapjHT9b8RFMcgEAAA)。附加物理平均 18 以上、附加閃電平均 25 以上、閃避 130 以上、閃電抗性 28% 以上。算的是 4 混沌石那顆：物理 12–25、閃電 2–56、閃避 +181、閃電抗性 +33%。
   - 你的戒指 B 現在是全身最弱的一件，物理 18–30 以外沒有別的傷害。
-  - 缺點：智慧從 120 變 110，16 級的凋零光環要 116，會裝不起來。先買 [14 級、2 孔以上的凋零光環](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2LQQ7CIBREr2JmzUajG07hzoVpGsRvJQKt_N_GhnB30xqVWc3kvclgMTIydEY_iOsjNJjsmMzFE4qCzANB4-TkTsnFbnNMxBQtQa1fhj7nr2XiFQo354XSAprSVDMjOLZttavaUWg9TeQ_XoTe7hWCeS2lqJVzbx8k_DN2ReE5Gu9k_r8OZckbOHR-gNkAAAA)，約 3 混沌石，只要 103 智慧。
-  - 14 級每 1.54 秒疊一層凋零，16 級是 1.5 秒，差很小。
+  - 缺點：智慧從 102 變 92，剛好夠 13 級凋零光環，之後不能再少任何智慧。
   - 屬性點不能改：你的共用屬性點都是連接路徑，單獨退掉會斷線。
   - 戒指自己帶智慧、其他條件又全中的，只有 3 顆在賣，10 神聖起，不值得。
-- **第 3 步：** [搜尋剔骨 21 級](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2LQQrCMBRE7zLrLFRwk72nkFJi_JZgmtT8n0IJuXtpi5pZzcybKWAxkhm6IE7iYoAGk83JPDyhKsgyETRus2NLyQhB7R-GvpcvNeEJhZfzQmkDXe2aWDA6tn2TGzvQ2HuayR-7AH05V7XXHO2bhH_gWhU-2Xgny398qptWAZPLL8gAAAA)。連結已經鎖 5 孔、品質 20%。
-- **不用錢：** 精華收割器的品質是 0%，用護甲片 (Armourer's Scrap) 敲到 20%，有效生命多 1–3%。汙染之後就不能敲。
+- **第 4 步：** [搜尋剔骨 21 級](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2LQQrCMBRE7zLrLFRwk72nkFJi_JZgmtT8n0IJuXtpi5pZzcybKWAxkhm6IE7iYoAGk83JPDyhKsgyETRus2NLyQhB7R-GvpcvNeEJhZfzQmkDXe2aWDA6tn2TGzvQ2HuayR-7AH05V7XXHO2bhH_gWhU-2Xgny398qptWAZPLL8gAAAA)。連結已經鎖 5 孔、品質 20%。
+- **還沒買手套之前：** 精華收割器的品質是 0%，先用護甲片敲到 20%，有效生命多 1–3%。
 
 **不值得買：**
 
