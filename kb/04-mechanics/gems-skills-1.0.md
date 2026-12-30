@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-gems 產生，請勿手改 -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=拿到未切割寶石，不知道去哪個分頁找技能的人 -->
+<!-- meta: updated=2026-12-30; version=1.0.1; time=查詢用; for=拿到未切割寶石，不知道去哪個分頁找技能的人 -->
 <!-- terms: off -->
 
 # 技能寶石：在哪切、幾級能用

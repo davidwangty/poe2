@@ -15,7 +15,7 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 7. **Before you write or change a build guide, read [docs/build-guide-rules.md](docs/build-guide-rules.md)** (format, research record, PoB traps, page syntax). For page looks: [DESIGN.md](DESIGN.md).
 8. **Build questions:** first [docs/fast-work.md](docs/fast-work.md) (order of work, which PoB way, known traps); damage is reasoned as a chain, see `kb/04-mechanics/damage-method-1.0.md`.
 9. Generated files (`*.html`, `kb/README.md`, tree SVG, `filters/*.filter`) are never edited by hand.
-10. Do not scrape `poe2wiki.net`. Caches go to `data/.cache/` (not in git). `share/` stays out of commits.
+10. Do not scrape `poe2wiki.net`. Caches go to `data/.cache/` (not in git).
 
 ## Commands (Node ≥ 22, no dependencies)
 

@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { BUILDS as SPECS } from '../tools/lib/build-specs.mjs';
+import { NAV } from '../tools/lib/site.mjs';
+import { GUIDES as CLASS_PAGE_GUIDES } from '../tools/lib/gen-classes.mjs';
 
 const ROOT = process.cwd();
 const graph = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tree/graph.json'), 'utf8'));
@@ -389,5 +391,22 @@ for (const b of BUILDS) {
   totalErrs += errs.length;
   totalWarns += warns.length;
 }
+
+const BUILDS_FOLDER_PAGES_THAT_ARE_NOT_GUIDES = new Set(['README.md', 'meta-conquerors-of-wraeclast.md', 'pob-codes-1.0.md']);
+const validatedGuides = BUILDS.map((b) => `${path.basename(b.html, '.html')}.md`);
+const classPageGuides = Object.values(CLASS_PAGE_GUIDES).flat().map(([file]) => file);
+const navPages = NAV.flatMap((group) => group.pages.map(([page]) => page));
+const registryErrs = [];
+for (const file of fs.readdirSync(path.join(ROOT, 'kb/06-builds')).filter((f) => f.endsWith('.md') && !BUILDS_FOLDER_PAGES_THAT_ARE_NOT_GUIDES.has(f))) {
+  const missingFrom = [
+    !validatedGuides.includes(file) && 'tests/validate-guides.mjs BUILDS',
+    !classPageGuides.includes(file) && 'tools/lib/gen-classes.mjs GUIDES',
+    !navPages.includes(`kb/06-builds/${file}`) && 'tools/lib/site.mjs NAV',
+  ].filter(Boolean);
+  if (missingFrom.length) registryErrs.push(`[註冊] kb/06-builds/${file} 沒有登記在 ${missingFrom.join('、')}（不是流派攻略的頁面請加進 BUILDS_FOLDER_PAGES_THAT_ARE_NOT_GUIDES）`);
+}
+console.log(`[registry] ${registryErrs.length === 0 ? 'PASS (0 errors)' : `${registryErrs.length} ERRORS:`}`);
+for (const e of registryErrs) console.log(`  ✗ ${e}`);
+totalErrs += registryErrs.length;
 
 process.exit(totalErrs ? 1 : 0);

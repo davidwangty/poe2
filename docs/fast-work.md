@@ -55,6 +55,5 @@ Measured on 2026-12-30. Read this before a build calculation, a video or a compa
 
 ## Output
 
-- The terminal tool cuts a result at about 5.5 KB. That is **bytes**: a Chinese character is 3, so about 1,600 Chinese characters. A cut result means a second call.
 - Own scripts print with `printFit` (`tools/lib/out.mjs`); other commands go through `| node tools/dev/fit.mjs`. The whole text is then in `data/.cache/out/`.
 - No Python on this computer: scripts are Node.
