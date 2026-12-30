@@ -21,6 +21,10 @@ for (const [f, html] of files) if (!HAND_MADE.has(f)) {
   else if (read(f) !== html.replace(/\r\n/g, '\n')) errors.push(`${f}: 和 .md 不同步，執行 node tools/cli.mjs build-site`);
 }
 
+// every section heading can be found with the site search
+const search = files.get('assets/search-index.js');
+for (const p of pages) for (const m of (files.get(p.out) ?? '').matchAll(/<h[23] id="([^"]+)"/g)) if (!search.includes(JSON.stringify(`${p.out}#${m[1]}`))) errors.push(`${p.out}: 標題 #${m[1]} 不在搜尋索引裡（tools/lib/site.mjs）`);
+
 // 2. official names, outdated terms, unsupported claims
 const allow = new Set(JSON.parse(read('tests/guide-terms-allowlist.json')).terms.map((t) => norm(typeof t === 'string' ? t : t.en)));
 const old = JSON.parse(read('tests/outdated-terms.json')).terms.map((t) => ({ ...t, re: new RegExp(t.re) }));

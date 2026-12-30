@@ -3,13 +3,12 @@
 //   kb/04-mechanics/gems-supports-1.0.md  effect, tier, cost and category of every support gem
 import fs from 'node:fs';
 import path from 'node:path';
-import { gemText } from './cards.mjs';
+import { gemText } from './cards.mjs'; import { pageDate, writePage } from './core.mjs';
 
 const TABS = ['秘巫', '弓', '劍', '匕首及陷阱', '錘', '元素', '長矛', '十字弓', '細杖', '原始'];
 /** First sentence of a description; the card shows all of it. */
 const first = (s) => { const t = gemText(s).replace(/\s*\n\s*/g, ' '); const i = t.indexOf('。'); return i < 0 ? t : t.slice(0, i + 1); };
 const cell = (s) => String(s).replace(/\s*\n\s*/g, ' ').replace(/\|/g, '\\|').replace(/([*_`[\]<>])/g, '\\$1');
-const date = (root) => fs.statSync(path.join(root, 'data/dict/gems.json')).mtime.toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
 
 /** zh gem name -> { tabs: [...], level } from the downloaded cutting lists. */
 export function cuttingTabs(root, known) {
@@ -37,7 +36,7 @@ export function skillPage(root, gems) {
   const sort = (l) => l.sort((a, b) => TABS.indexOf(cut.get(a.zh).tabs[0]) - TABS.indexOf(cut.get(b.zh).tabs[0]) || cut.get(a.zh).level - cut.get(b.zh).level);
   const table = (l) => `<!-- filter: ${TABS.join('|')} -->\n| 寶石 | 做什麼 | 角色等級 | 需求 | 分頁 |\n| --- | --- | --- | --- | --- |\n${sort(l).map(row).join('\n')}`;
   return { missing, md: `<!-- 由 node tools/cli.mjs gen-gems 產生，請勿手改 -->
-<!-- meta: updated=${date(root)}; version=1.0.1; time=查詢用; for=拿到未切割寶石，不知道去哪個分頁找技能的人 -->
+<!-- meta: updated=${pageDate()}; version=1.0.1; time=查詢用; for=拿到未切割寶石，不知道去哪個分頁找技能的人 -->
 <!-- terms: off -->
 
 # 技能寶石：在哪切、幾級能用
@@ -80,7 +79,7 @@ export function supportPage(root, gems) {
   };
   const order = ['str', 'dex', 'int', '']; const at = (g) => (g.kind === 'lineage' ? 9 : order.indexOf(g.attr)); list.sort((a, b) => at(a) - at(b) || a.en.localeCompare(b.en, 'en', { numeric: true }));
   return `<!-- 由 node tools/cli.mjs gen-gems 產生，請勿手改 -->
-<!-- meta: updated=${date(root)}; version=1.0.1; time=查詢用; for=想找一顆輔助寶石，或想知道它的代價 -->
+<!-- meta: updated=${pageDate()}; version=1.0.1; time=查詢用; for=想找一顆輔助寶石，或想知道它的代價 -->
 <!-- terms: off -->
 
 # 輔助寶石一覽
@@ -108,6 +107,6 @@ PoE2DB 的 [輔助寶石](https://poe2db.tw/tw/Support_Gems) 和 [族裔輔助](
 export function genGems(root) {
   const f = path.join(root, 'data/dict/gems.json'); if (!fs.existsSync(f)) return { gems: 0, changed: 0, missing: [] };
   const gems = JSON.parse(fs.readFileSync(f, 'utf8')); const s = skillPage(root, gems); let changed = 0;
-  for (const [p, md] of [['kb/04-mechanics/gems-skills-1.0.md', s.md], ['kb/04-mechanics/gems-supports-1.0.md', supportPage(root, gems)]]) { const abs = path.join(root, p); if (fs.existsSync(abs) && fs.readFileSync(abs, 'utf8') === md) continue; fs.writeFileSync(abs, md); changed++; }
+  for (const [p, md] of [['kb/04-mechanics/gems-skills-1.0.md', s.md], ['kb/04-mechanics/gems-supports-1.0.md', supportPage(root, gems)]]) if (writePage(path.join(root, p), md)) changed++;
   return { gems: gems.length, changed, missing: s.missing };
 }

@@ -43,6 +43,15 @@ export function writeText(file, text) {
   fs.writeFileSync(file, text, 'utf8');
 }
 
+/** Today in Taipei, for the `updated=` of a generated page. Not the time of a data file: a fresh clone gives every file the time of the clone. */
+export const pageDate = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
+/** Writes a generated page only when more than its `updated=` date is new, so the date says when the content changed. Returns true when it wrote. */
+export function writePage(file, text) {
+  const content = (s) => s.replace(/\r\n/g, '\n').replace(/^(<!-- meta: updated=)[\d-]+/m, '$1');
+  if (fs.existsSync(file) && content(fs.readFileSync(file, 'utf8')) === content(text)) return false;
+  writeText(file, text); return true;
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const lastHit = new Map();
 // Minimum ms between requests per host (be nice to community sites).

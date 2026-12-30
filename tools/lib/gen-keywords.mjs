@@ -1,7 +1,7 @@
 // Mechanics dictionary: kb/04-mechanics/keywords-1.0.md (one table with a search box) and assets/keywords.js (the
 // explanations that open when a reader taps a term). The texts are official (data/dict/keywords.json, sync-keywords).
 import fs from 'node:fs';
-import path from 'node:path';
+import path from 'node:path'; import { pageDate, writePage } from './core.mjs';
 
 // Topic -> official English names. Terms that are in no list go to 「其他」; SKIP drops terms that explain nothing.
 const TOPICS = {
@@ -55,9 +55,8 @@ export function keywordList(root) {
 
 export function keywordPage(root) {
   const list = keywordList(root); const cell = (s) => s.replace(/\|/g, '\\|').replace(/([*_`[\]<>])/g, '\\$1').replace(/\n/g, '<br>');
-  const date = fs.statSync(path.join(root, 'data/dict/keywords.json')).mtime.toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
   return `<!-- 由 node tools/cli.mjs gen-keywords 產生，請勿手改 -->
-<!-- meta: updated=${date}; version=1.0.1; time=查詢用; for=看到不懂的名詞，想知道官方怎麼定義的人 -->
+<!-- meta: updated=${pageDate()}; version=1.0.1; time=查詢用; for=看到不懂的名詞，想知道官方怎麼定義的人 -->
 <!-- terms: off -->
 
 # 機制字典
@@ -83,6 +82,6 @@ export const keywordScript = (root) => `window.POE_TERMS=${JSON.stringify(Object
 
 export function genKeywords(root) {
   const files = [['kb/04-mechanics/keywords-1.0.md', keywordPage(root)], ['assets/terms.js', keywordScript(root)]]; let changed = 0;
-  for (const [f, s] of files) { const abs = path.join(root, f); if (fs.existsSync(abs) && fs.readFileSync(abs, 'utf8') === s) continue; fs.writeFileSync(abs, s); changed++; }
+  for (const [f, s] of files) if (writePage(path.join(root, f), s)) changed++;
   return { terms: keywordList(root).length, changed };
 }

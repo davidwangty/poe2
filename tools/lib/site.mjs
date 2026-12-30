@@ -131,7 +131,7 @@ export function buildSite(root, { write = true } = {}) {
   const menuOf = new Set(NAV.flatMap((g) => g.pages.map((p) => p[0])));
 
   for (const p of pages) {
-    const md = fs.readFileSync(path.join(root, p.src), 'utf8'); const here = path.posix.dirname(p.src); const up = path.posix.relative(path.posix.dirname(p.out), '.') || '.'; const rootRel = up === '.' ? '' : up + '/'; const rel = (to) => path.posix.relative(path.posix.dirname(p.out), to) || path.posix.basename(to);
+    const md = fs.readFileSync(path.join(root, p.src), 'utf8').replace(/\r\n/g, '\n'); const here = path.posix.dirname(p.src); const up = path.posix.relative(path.posix.dirname(p.out), '.') || '.'; const rootRel = up === '.' ? '' : up + '/'; const rel = (to) => path.posix.relative(path.posix.dirname(p.out), to) || path.posix.basename(to);
     const head = []; const tail = []; let meta = {}; let bodyClass = [];
     const link = (u) => {
       if (/^(https?:|mailto:)/.test(u)) return { href: u, ext: true }; if (u.startsWith('#')) return { href: u };

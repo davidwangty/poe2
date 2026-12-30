@@ -3,7 +3,7 @@
 //       data/dict/gems.json (names of the granted skills), data/meta/*-builds.json (poe.ninja popularity).
 import fs from 'node:fs';
 import path from 'node:path';
-import { DATA, KB, readJson, writeText, loadConfig, slugLeague } from './core.mjs';
+import { DATA, KB, pageDate, readJson, writePage, loadConfig, slugLeague } from './core.mjs';
 
 const CLASS = { Marauder: '野蠻人', Witch: '女巫', Ranger: '遊俠', Duelist: '決鬥者', Shadow: '暗影刺客', Templar: '聖騎士', Warrior: '戰士', Sorceress: '女術者', Huntress: '女獵人', Mercenary: '傭兵', Monk: '僧侶', Druid: '德魯伊' };
 export const ASC = { Infernalist: '獄火師', 'Blood Mage': '血法師', Lich: '巫妖', 'Abyssal Lich': '深淵妖巫', Deadeye: '銳眼', Pathfinder: '追獵者', 'Master at Arms': '萬兵之主', Knight: '斷罪驍騎', Assassin: '刺客', Infiltrator: '潛伏者', Titan: '泰坦', Warbringer: '戰爭使者', 'Smith of Kitava': '奇塔弗工匠', Stormweaver: '風暴編織者', Chronomancer: '時空幻術師', 'Disciple of Varashta': '瓦拉什塔門徒', Amazon: '亞馬遜', 'Spirit Walker': '魂靈行者', Ritualist: '儀式行者', Tactician: '智勇軍師', Witchhunter: '女巫獵人', 'Gemling Legionnaire': '古靈軍團', 'Martial Artist': '武聖', Invoker: '祈靈者', 'Acolyte of Chayula': '夏烏拉侍僧', Oracle: '天啟先知', Shaman: '狂徒薩滿' };
@@ -25,7 +25,7 @@ const cell = (s) => String(s).replace(/\s*\n\s*/g, '').replace(/\|/g, '\\|').rep
 export function genClasses() {
   const j = (f) => readJson(path.join(DATA, 'tree', f)); const classes = j('classes.json'); const graph = j('ascendancy-graph.json'); const variants = j('ascendancy-variants.json'); const Z = j('nodes-zh.json'); const over = j('class-overrides.json');
   const gems = readJson(path.join(DATA, 'dict', 'gems.json')); const meta = readJson(path.join(DATA, 'meta', `${slugLeague(loadConfig().league)}-builds.json`), { statistics: [] });
-  const date = new Date(fs.statSync(path.join(DATA, 'tree', 'nodes-zh.json')).mtimeMs).toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
+  const date = pageDate();
   const share = (a) => { const i = meta.statistics.findIndex((s) => s.class === a); return i < 0 ? null : { p: meta.statistics[i].percentage, i: i + 1 }; };
   // 「賦予技能: 卡迪根的巨作」 gets the English name, so that the page can link the skill card
   const line = (l) => { const m = l.match(/^(賦予技能|賦予物品): (.+)$/); if (!m) return cell(l); const g = gems.filter((x) => x.zh === m[2] && (x.kind === 'skill' || x.kind === 'spirit')); return `${m[1]}：${m[2]}${g.length === 1 ? ` (${g[0].en})` : ''}`; };
@@ -69,13 +69,13 @@ export function genClasses() {
     for (const a of c.ascendancies) md += `## ${ASC[a.name]} (${a.name})\n\n${EXTRA[a.name] ? EXTRA[a.name] + '\n\n' : ''}| 大點 | 要先點 | 效果 |\n| --- | --- | --- |\n${rows(a.name).join('\n')}\n\n${opens(a.name)}`;
     if (start.length) md += `## ${zh}起點附近的大點\n\n天賦樹起點那一圈，每個職業的內容不同。這些是${zh}的版本。\n\n| 大點 | 效果 |\n| --- | --- |\n${start.map((n) => `| **${n.zh} (${n.name})** | ${text(n.zhStats)} |`).join('\n')}\n\n`;
     md += `## 資料來源\n\n節點和文字：[官方天賦樹匯出](https://github.com/grindinggear/poe2-skilltree-export)，中文取自 [PoE2DB](https://poe2db.tw/tw/${c.name})。人氣：[poe.ninja](https://poe.ninja/poe2/builds/${meta.leagueUrl ?? ''})。\n`;
-    writeText(path.join(KB, '02-classes', `${c.name.toLowerCase()}.md`), md); out.push(c.name);
+    writePage(path.join(KB, '02-classes', `${c.name.toLowerCase()}.md`), md); out.push(c.name);
   }
   const names = (a) => { const v = variants[a]; const g = graph[v?.base ?? a]; return Object.keys(g.nodes).filter((id) => g.nodes[id].k === 'notable' && !g.nodes[id].free && !(g.nodes[id].needs && !g.nodes[id].needs.every((x) => g.nodes[x]))).map((id) => (v?.nodes[id] ?? Z[id])?.zh).filter(Boolean); };
   let index = `<!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->\n<!-- meta: updated=${date}; version=1.0.1; time=3 分鐘; for=還沒決定職業，或想查昇華節點的人 -->\n\n# 職業與昇華\n\n1.0 有 ${out.length} 個職業可以玩。野蠻人 (Marauder) 和聖騎士 (Templar) 還沒開放。每個職業頁列出全部昇華大點的官方中文、要先點什麼、總共花幾點。\n\n`;
   index += `> [!KEY] 選之前先知道\n> - 昇華要通過試煉才能點，最多 8 點。怎麼打看[昇華試煉](../05-endgame/ascendancy-trials-1.0.md)。\n> - 選了還能換成同職業的另一個昇華，等級和裝備不受影響。做法看[想換成別的昇華](../05-endgame/ascendancy-trials-1.0.md#想換成別的昇華)。\n> - 不想自己研究的話，直接挑一篇[流派攻略](../06-builds/README.md)。\n\n`;
   for (const c of classes.filter((x) => x.ascendancies.length)) index += `## ${CLASS[c.name]} (${c.name})\n\n起始屬性：力量 ${c.str}、敏捷 ${c.dex}、智慧 ${c.int}。[看每個大點的效果](${c.name.toLowerCase()}.md)\n\n| 昇華 | 人氣 | 昇華大點 | 我們的攻略 |\n| --- | --- | --- | --- |\n${c.ascendancies.map((a) => `| **${ASC[a.name]} (${a.name})** | ${pop(a.name) || '—'} | ${names(a.name).join('、')} | ${guide(a.name, '../06-builds/') || '—'} |`).join('\n')}\n\n`;
   index += `人氣是 poe.ninja 上這個聯盟的角色比例，只公布前 10 名。\n`;
-  writeText(path.join(KB, '02-classes', 'README.md'), index);
+  writePage(path.join(KB, '02-classes', 'README.md'), index);
   return out;
 }

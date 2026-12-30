@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-gems 產生，請勿手改 -->
-<!-- meta: updated=2026-12-30; version=1.0.1; time=查詢用; for=想找一顆輔助寶石，或想知道它的代價 -->
+<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想找一顆輔助寶石，或想知道它的代價 -->
 <!-- terms: off -->
 
 # 輔助寶石一覽
