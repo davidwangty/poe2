@@ -28,6 +28,7 @@ for (const p of pages) {
   const md = read(p.src);
   for (const n of checkNames(md, names, allow)) errors.push(`${p.src}: ${n.zh} (${n.en}) ${n.why === 'en' ? '找不到這個英文名' : `官方中文是「${n.official}」`}`);
   if (/\/research\/|\/prices-/.test(p.src)) continue; // research notes may quote old names; the price list shows everything on the exchange
+  md.split('\n').forEach((l, i, lines) => { if (/^<!--p:/.test(l) && !lines[i - 1]?.trim()) errors.push(`${p.src}:${i + 1}: 段落不能用價格標記 <!--p:…--> 開頭，前面先放文字`); });
   md.split('\n').forEach((l, i) => { for (const t of old) if (t.re.test(l) && !(t.unless && new RegExp(t.unless).test(l))) errors.push(`${p.src}:${i + 1}: 「${l.match(t.re)[0]}」→ ${t.use}`); });
 }
 
@@ -50,6 +51,12 @@ for (const f of HAND_MADE) {
     if (!fs.existsSync(path.join(ROOT, to))) errors.push(`${f}: 連結目標不存在 ${m[1]}`); else if (/\.md$/.test(to)) errors.push(`${f}: 網頁連到 .md 檔 ${m[1]}`);
   }
 }
+
+// 6. DESIGN.md: hard corners
+const MAX_RADIUS_PX = 3;
+for (const css of ['assets/site.css', 'kb/06-builds/assets/build-companion.css', 'kb/06-builds/assets/poe2-theme.css']) read(css).split('\n').forEach((l, i) => {
+  for (const m of l.matchAll(/border(?:-(?:top|bottom)-(?:left|right))?-radius:\s*([^;}]+)/g)) if (m[1].replace('!important', '').trim().split(/[\s/]+/).some((v) => !(v === '0' || (/^[\d.]+px$/.test(v) && parseFloat(v) <= MAX_RADIUS_PX)))) errors.push(`${css}:${i + 1}: 圓角 ${m[1].trim()} 太大，改用 0–${MAX_RADIUS_PX}px（DESIGN.md）`);
+});
 
 for (const w of warns) console.log('⚠ ' + w);
 for (const e of errors) console.log('✗ ' + e);

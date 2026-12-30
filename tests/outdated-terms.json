@@ -82,6 +82,11 @@
       "re": "混沌(?:稀有度|怪物|效用|數量)之兆|混沌系預兆|Omen of Chaotic",
       "unless": "停止掉落|不再掉落|拿不到",
       "use": "1.0 起不再掉落（官方更新說明），不要當成農法"
+    },
+    {
+      "re": "Strip Away",
+      "unless": "Potent Exposure",
+      "use": "強力曝曬 (Potent Exposure)；Strip Away 不存在"
     }
   ]
 }

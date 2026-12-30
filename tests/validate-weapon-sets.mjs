@@ -16,6 +16,9 @@ ok('a jewel socket behind a weapon set line is not reachable', step(0, 'j').leng
 ok('the way never uses the other line', wayTo(g, 'S', base, 'z', 0) === null && wayTo(g, 'S', base, 'z', 2)?.path.join() === 'y2,z' && wayTo(g, 'S', base, 'z', 1)?.path.join() === 'x2,y2,z');
 ok('a refund must not cut off a line', applySteps(g, 'S', base, [{ remove: ['b'] }]).errs.length === 1 && e0(applySteps(g, 'S', base, [{ remove: ['x'] }]).errs));
 ok('a tree with a set I node behind a set II node fails', checkTree(g, 'S', new Map([...base, ['y2', 1]])).length === 1);
+const locked = { ...g, b: N(['a', 'c', 'x', 'y', 'k', 'o', 't']), o: { ...N(['b']), l: ['oracle'] }, t: { ...N(['b']), l: ['c'] } }, take = (add, owned) => applySteps(locked, 'S', base, [{ mode: 0, add }], { owned }).errs;
+ok('a locked node is refused', take(['o']).length === 1 && take(['t']).length === 1 && /locked in the game until/.test(take(['o'])[0]) && wayTo(locked, 'S', base, 'o', 0) === null);
+ok('a node is open when its key is taken: an ascendancy node, or a point earlier in the plan', e0(take(['o'], new Set(['oracle']))) && wayTo(locked, 'S', base, 'o', 0, new Set(['oracle']))?.path.join() === 'o' && e0(take(['c', 't'])));
 const c = count(g, 'S', base); ok('the larger weapon set counts', c.total === 3 && levelFor(116) === 93, JSON.stringify(c));
 const big = { S: N(['p0'], 3) }; for (let i = 0; i < 28; i++) big['p' + i] = N([i ? 'p' + (i - 1) : 'S']); const m = (k) => new Map([['S', 0], ...Array.from({ length: k }, (_, i) => ['p' + i, 1])]);
 ok('27 points in one weapon set are possible, 28 are not', e0(checkTree(big, 'S', m(27))) && checkTree(big, 'S', m(28)).some((e) => /the most/.test(e)));

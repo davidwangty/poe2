@@ -22,25 +22,13 @@ Measured on 2026-12-30. Read this before a build calculation, a video or a compa
 | other fight settings | `config` (`customMods` replaces, `addMods` adds) | 70 ms |
 | another build | `load` | 0.4 s (a new worker: 1.4 s) |
 
-- Many cases go into **one request**; many requests go into `startPool(8)`. The computer has 16 cores: not more than 14 workers.
+- Many cases go into **one request**; many requests go into `startPool(8)`.
 - Fight settings live in `data/build-logic/fights.json`, not in scripts. Without them Rageforged II looks worthless, because the saved character has no rage.
-- `tests/pob-fast.test.mjs` compares the fast ways with the full window frame on every guide's build, and checks that the character is unchanged after each swap (30 s). Run it after any change in `tools/pob-headless/` (`check.mjs` does it by itself then).
 
-### Traps that cost time
-
-- **Custom mods were ignored** when the loaded build already had some: PoB reads its own text blocks first. `config` now writes the blocks.
-- **A two-handed weapon pushed the off-hand out** and the old `gear` did not put it back, so every later case in that batch had no shield. It now restores every slot and the weapon set boxes of the skills.
-- **An item that grants a skill moved the main skill.** PoB removes that skill, later skills move up one place, and the main skill is only a number: from then on another skill was measured, sometimes only 14% off. `gear` now remembers the skill itself and puts the whole skill list back. Results of a batch made before 2026-12-30 with a weapon swap in it: calculate again before you quote them.
-- **The preview is wrong** for weapons (PoB moves the main skill to the set that fits) and for a slot whose own skill has supports. `uniques` reports the second kind (`wrong`), and `pob.mjs` swaps both for real.
-- **Compare two versions of the worker** with `POB_WORKER=<other file in tools/pob-headless>`: same script, same input, `diff` the output.
-- **Do not cut the frame down to `BuildOutput`.** It was faster, passed once, and was wrong in the next run. A test that passes once is not a proof: run it three times, and compare the slow way with itself.
-
-## Why PoB is not rewritten in Rust
-
-- The calculation of one case takes 3–4 ms in PoB's LuaJIT. The slow part was our wrapper: it calculated the whole build twice for every change. That is fixed: 768 unique swaps take 1.2 s on 6 workers.
-- A rewrite means porting about 42,000 lines (calculation, mod parser, items, tree), and again after each PoB update. Every mistake is a silent wrong number.
-- Even an engine that takes no time would save less than 20 seconds per `pob.mjs` call. Thinking is 72% of the output in a session, and tools take a third of the time.
-- Reconsider only for a search over millions of cases (whole tree and gear at once), and then only for the inner loop, checked against PoB.
+- **The preview (`uniques`) is wrong** for weapons and for a slot whose own skill has supports. `pob.mjs` swaps both for real.
+- **Results from before 2026-12-30** of a batch with a weapon swap in it: calculate again before you quote them.
+- **Compare two versions of the worker** with `POB_WORKER=<other file in tools/pob-headless>`: same script, same input, `diff` the output. A test that passes once is not a proof: run it three times, and compare the slow way with itself.
+- **PoB stays in Lua** (decided 2026-12-30). A Rust version means porting about 42,000 lines again after each PoB update, and saves less than 20 seconds per `pob.mjs` call. Reconsider only for a search over millions of cases.
 
 ## Shapes of the data (do not look them up again)
 

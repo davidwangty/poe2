@@ -42,14 +42,17 @@ export function checkTree(graph, startId, modes, { level, name = (id) => `${id} 
   return errs;
 }
 
+// the nodes that must be taken before the game opens this one. owned = allocated nodes that are not in the graph (ascendancy)
+const missingKeys = (node, modes, owned) => (node.l ?? []).map(String).filter((x) => !modes.has(x) && !owned?.has(x));
+
 // shortest way to a node for one kind of point: { from, path } or null. from = the allocated node where it starts
-export function wayTo(graph, startId, modes, target, mode) {
+export function wayTo(graph, startId, modes, target, mode, owned) {
   target = String(target); if (mode && isGlobal(graph[target])) return null;
   const L = links(graph), from = line(graph, startId, modes, mode), prev = new Map([...from].map((i) => [i, null])); let q = [...from];
   while (q.length) {
     const next = [];
     for (const a of q) for (const b of L[a] ?? []) {
-      if (prev.has(b) || modes.has(b) || closed(graph[b]) || (mode && isGlobal(graph[b])) || (graph[b].l ?? []).some((x) => !modes.has(String(x)))) continue;
+      if (prev.has(b) || modes.has(b) || closed(graph[b]) || (mode && isGlobal(graph[b])) || missingKeys(graph[b], modes, owned).length) continue;
       prev.set(b, a); next.push(b);
       if (b === target) { const path = [b]; let c = a; while (!from.has(c)) { path.unshift(c); c = prev.get(c); } return { from: c, path }; }
     }
@@ -73,6 +76,7 @@ export function applySteps(graph, startId, modes, steps, opt = {}) {
       const m = isGlobal(graph[id]) ? 0 : s.mode;
       if (now.has(id)) { errs.push(`${name(id)} is already allocated [${LINE[now.get(id)]}]`); continue; }
       if (closed(graph[id])) { errs.push(`${name(id)} cannot be allocated`); continue; }
+      const keys = missingKeys(graph[id], now, opt.owned); if (keys.length) { errs.push(`${name(id)} is locked in the game until ${keys.map(name).join(' and ')} is taken`); continue; }
       if (s.mode && isGlobal(graph[id])) errs.push(`${name(id)}: a keystone or jewel socket cannot be a point of weapon set ${s.mode}`);
       const own = line(graph, startId, now, m), near = [...L[id] ?? []].filter((b) => now.has(b)), from = near.find((b) => own.has(b)), blocked = near.filter((b) => !own.has(b));
       if (!from) errs.push(`${name(id)} with a ${LINE[m]} point: ${blocked.length ? `it only touches ${blocked.map((b) => `${name(b)} [${LINE[now.get(b)]}]`).join(', ')}` : 'it touches no allocated node'}`);

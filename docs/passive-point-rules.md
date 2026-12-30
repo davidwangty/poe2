@@ -23,8 +23,4 @@ Read this before you name a single passive point to a player or put `ws` in `too
 - **Name the node it connects from**, its line and the direction, as the tool prints them. A notable that is only close by is not a landmark if it is on another line.
 - **PoB does not protect you.** Its normal allocation silently turns a weapon set line into shared points. Use `ops.alloc` in `tools/pob-headless/worker.lua`, which refuses that, and give it the whole path.
 - **A list of reachable nodes must carry the line** of the node each path starts from (`ops.nodes` returns `from` and `line`).
-- **In a guide**, a target that takes a weapon set node over into the main tree lists it in `relines`, and the text says how many points to refund.
-
-## What checks it
-
-`tests/validate-weapon-sets.mjs` runs in `tools/dev/check.mjs` and `npm test`: the rules on small test trees, every guide tree with `ws` targets, and undeclared line changes.
+- **In a guide**, when a target takes a weapon set node over into the main tree, say how many points to refund.

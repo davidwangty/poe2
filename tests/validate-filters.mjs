@@ -36,4 +36,6 @@ for (const f of fs.readdirSync('filters').filter((x) => x.endsWith('.filter'))) 
   console.log(`${f}: overlay ${errs === 0 ? 'OK' : errs + ' ERRS'} | NeverSink 1.0 base: ${hasBase ? 'YES' : 'NO'} | base cross-check missing: ${missingInBase.length ? missingInBase.join(', ') : 'none'}`);
   totalErrs += errs + (hasBase ? 0 : 1);
 }
+const readme = fs.readFileSync('filters/README.md', 'utf8');
+for (const f of fs.readdirSync('filters').filter((x) => x.endsWith('.filter') && !readme.includes(x))) { totalErrs += 1; console.log(`✗ filters/README.md 沒有列出 ${f}，請加一列`); }
 process.exit(totalErrs ? 1 : 0);

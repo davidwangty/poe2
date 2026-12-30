@@ -148,6 +148,7 @@ function ops.whatif(req)
 	local calc, base = build.calcsTab:GetMiscCalculator()
 	local res = { base = pick(base), list = { } }
 	for i, c in ipairs(req.cases) do
+		for k in pairs(c) do if k ~= "key" and k ~= "add" and k ~= "remove" then error("whatif: a case has only key, add and remove (node ids), not '" .. tostring(k) .. "'. For items use ops.gear", 0) end end
 		local ov = { }
 		if c.add then ov.addNodes = { }; for _, id in ipairs(c.add) do ov.addNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end
 		if c.remove then ov.removeNodes = { }; for _, id in ipairs(c.remove) do ov.removeNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end

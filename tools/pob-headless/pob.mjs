@@ -40,7 +40,9 @@ export async function startPob({ src = SRC } = {}) {
 }
 
 // N workers; run(jobs, fn) hands each job to a free worker as fn(pob, job)
+const MAX_WORKERS = 14; // the computer has 16 cores
 export async function startPool(n = 8) {
+  if (n > MAX_WORKERS) throw new Error(`startPool(${n}): use ${MAX_WORKERS} workers or fewer`);
   const workers = await Promise.all(Array.from({ length: n }, () => startPob()));
   return {
     workers,

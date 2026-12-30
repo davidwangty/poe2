@@ -347,6 +347,12 @@ for (const b of BUILDS) {
         if (!text.includes(en)) errs.push(`[同步] ${lab} 缺少路線大點英文名「${en}」`);
       }
     }
+    // the numbered tables of the passive section use the numbers of the tree picture
+    const passiveSection = md.match(/^## 天賦[^\n]*\n[\s\S]*?(?=^## |$(?![\s\S]))/m)?.[0] ?? '';
+    const numberedRows = [...passiveSection.matchAll(/^\|\s*\**(\d+)\**\s*\|(.*)$/gm)].map((m) => ({ number: Number(m[1]), text: m[2] }));
+    spec.targets.forEach((t, i) => {
+      if (!numberedRows.some((row) => row.number === i + 1 && row.text.includes(t.zhName))) errs.push(`[同步]「## 天賦」的表格第 ${i + 1} 列應該是「${t.zhName}」：編號和順序要跟 build-specs.mjs 的路線、天賦圖一樣`);
+    });
     // notables named in md that are NOT on the route must be explicitly marked as optional / anoint
     const targetEn = new Set(spec.targets.map((t) => displayEn(spec, t).toLowerCase()).concat(spec.targets.map((t) => t.name.toLowerCase())));
     const notableNames = [...OFFICIAL_STATS.keys()].filter((k) => k.length > 4);
@@ -396,6 +402,7 @@ const BUILDS_FOLDER_PAGES_THAT_ARE_NOT_GUIDES = new Set(['README.md', 'meta-conq
 const validatedGuides = BUILDS.map((b) => `${path.basename(b.html, '.html')}.md`);
 const classPageGuides = Object.values(CLASS_PAGE_GUIDES).flat().map(([file]) => file);
 const navPages = NAV.flatMap((group) => group.pages.map(([page]) => page));
+const indexPages = ['kb/06-builds/README.md', 'kb/home.md'].map((page) => [page, fs.readFileSync(path.join(ROOT, page), 'utf8')]);
 const registryErrs = [];
 for (const file of fs.readdirSync(path.join(ROOT, 'kb/06-builds')).filter((f) => f.endsWith('.md') && !BUILDS_FOLDER_PAGES_THAT_ARE_NOT_GUIDES.has(f))) {
   const missingFrom = [
@@ -403,6 +410,9 @@ for (const file of fs.readdirSync(path.join(ROOT, 'kb/06-builds')).filter((f) =>
     !classPageGuides.includes(file) && 'tools/lib/gen-classes.mjs GUIDES',
     !navPages.includes(`kb/06-builds/${file}`) && 'tools/lib/site.mjs NAV',
   ].filter(Boolean);
+  for (const [page, text] of indexPages) if (!text.includes(file)) registryErrs.push(`[註冊] ${page} 沒有連到 kb/06-builds/${file}，請加一列`);
+  const firstLine = fs.readFileSync(path.join(ROOT, 'kb/06-builds', file), 'utf8').split(/\r?\n/)[0];
+  if (!/^<!-- meta: updated=[^;]+; version=[^;]+; time=[^;]+; for=.+ -->$/.test(firstLine)) registryErrs.push(`[註冊] kb/06-builds/${file} 第一行要是 <!-- meta: updated=…; version=…; time=…; for=… -->`);
   if (missingFrom.length) registryErrs.push(`[註冊] kb/06-builds/${file} 沒有登記在 ${missingFrom.join('、')}（不是流派攻略的頁面請加進 BUILDS_FOLDER_PAGES_THAT_ARE_NOT_GUIDES）`);
 }
 console.log(`[registry] ${registryErrs.length === 0 ? 'PASS (0 errors)' : `${registryErrs.length} ERRORS:`}`);

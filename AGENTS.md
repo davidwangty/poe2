@@ -9,7 +9,7 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 1. **No facts from memory.** Every number, gem level, cost and effect comes from `data/`, PoB or a PoE2DB page. Not found → write `⚠️待遊戲內驗證`.
 2. **Official names only,** supports with their numeral. Look them up first: `node tools/dev/look.mjs <name> …`.
 3. **The validators decide.** Fix the guide, never the validator, `tests/guide-terms-allowlist.json` or `tests/support-constraints.json` just to pass. A new support condition goes into `kb/04-mechanics/support-constraints-1.0.md` and `tests/support-constraints.json`.
-4. **Passive routes live only in `tools/lib/build-specs.mjs`.** Offence first in Acts 1–2, no notable before its enabler, no locked passives.
+4. **Passive routes live only in `tools/lib/build-specs.mjs`.**
 5. **No passive point without `route.mjs`.** Shared points never continue from a weapon set node, and set I never from set II. Before you name a point to the player, `node tools/dev/route.mjs <build> <plan>` must end with `✓`; give the connecting node it prints. Rules: [docs/passive-point-rules.md](docs/passive-point-rules.md).
 6. **No hype without a number,** and write the downside of every choice.
 7. **Before you write or change a build guide, read [docs/build-guide-rules.md](docs/build-guide-rules.md)** (format, research record, PoB traps, page syntax). For page looks: [DESIGN.md](DESIGN.md).
@@ -29,8 +29,8 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 | `node tools/dev/shot.mjs <page> <out.png> [--phone] [--at "#anchor"]` | small screenshot; `--scan [text]` checks all pages for overflow |
 | `node tools/dev/route.mjs <build> [plan]` | checks weapon set lines of a PoB code and of every step; prints where each point connects |
 | `node tools/dev/ship.mjs <message file>` | check, commit, push, wait for the live page |
-| `node tools/dev/daily.mjs [--no-sync]` | daily update: prices, movers, new patch notes, farm ranking → `kb/07-economy/daily-1.0.md`. Advice on the page: `data/daily/notes.md` (rewrite it every day); tracked items: `data/daily/watch.json` |
-| `tools/value-filter/update-filter.cmd` | daily value filter (≥1 exalted, T15): prices from poe.ninja and Trade2, build, check, install in the game folder. Settings `data/value-filter/config.json`, state `data/.cache/value-filter/`, test `tests/value-filter.test.mjs` |
+| `node tools/dev/daily.mjs [--no-sync]` | daily update: prices, movers, new patch notes, farm ranking → `kb/07-economy/daily-1.0.md`. Rewrite `data/daily/notes.md` every day; tracked items: `data/daily/watch.json` |
+| `tools/value-filter/update-filter.cmd` | daily value filter (≥1 exalted, T15): prices, build, check, install in the game folder. Settings `data/value-filter/config.json` |
 | `node tools/dev/token-report.mjs [--sources]` | tokens per commit of this session |
 | `node tools/cli.mjs help` | all data commands: `search`, `price`, `stat`, `passive`, `trade --live`, `regen-trees <slug>`, `build-filter`, `web-fetch <Page>`, `economy`, `sync-*`, `gen-*` |
 | `node calc/verify-codes.mjs` · `node calc/run.mjs [guide …] [--save]` | public calculation data (`calc/README.md`): published PoB codes against the codes page · upgrade tables against `calc/<guide>/out/`. When a ladder or a published code changes, update `calc/` in the same commit. No names, hashes or Notes in there |
