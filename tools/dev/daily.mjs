@@ -59,7 +59,7 @@ try {
 // --- page ----------------------------------------------------------------------------------------
 const farmDay = Object.keys(farms.days).sort().at(-1), unit = { map: '張', kill: '次', run: '次' }, coin = { chaos: '混沌石', divines: '神聖石', divine: '神聖石', exalted: '崇高石' };
 const farmRows = (farms.days[farmDay] || []).filter((x) => x.perHour >= 5).sort((a, b) => b.perHour - a.perHour)
-  .map((x) => `| **${farms.names[x.title] || x.title}** | ${x.perHour} | ${x.cost ? `每${unit[x.cost[0]] || '次'} ${x.cost[1]} ${coin[x.cost[2]] || x.cost[2]}` : '－'} | ${x.difficulty}／${x.complexity} | ${x.main ? `${farms.items?.[x.main[0]] || zhOf.get(x.main[0]) || x.main[0]} ${x.main[1]}%` : '－'} |`);
+  .map((x) => `| **${farms.names[x.title] || x.title}** | ${x.perHour} | ${farms.repeat?.[x.title] || (problems.push('no "repeat" entry (data/daily/farms.json): ' + x.title), '－')} | ${x.cost ? `每${unit[x.cost[0]] || '次'} ${x.cost[1]} ${coin[x.cost[2]] || x.cost[2]}` : '－'} | ${x.difficulty}／${x.complexity} | ${x.main ? `${farms.items?.[x.main[0]] || zhOf.get(x.main[0]) || x.main[0]} ${x.main[1]}%` : '－'} |`);
 const T = (h, r) => ['<!-- compact -->', h, h.replace(/[^|]+/g, ' --- '), ...r, ''].join('\n');
 const notes = fs.existsSync(path.join(OUT, 'notes.md')) ? fs.readFileSync(path.join(OUT, 'notes.md'), 'utf8').trim() : '';
 const chaos = now.rates.chaos, chaos0 = prev.rates.chaos, chaosW = week.rates.chaos;
@@ -73,8 +73,8 @@ ${notes}
 
 ## 今天刷什麼
 
-${T('| 刷法 | 神聖／時 | 成本 | 難／繁 | 主要收入 |', farmRows)}
-數字來自 [Farm of Exile](https://farmofexile.com/poe2)（${farmDay}）：拿一位作者的一段實測，換成今天的價格重算。**不是保證收入**，樣本通常很小。「難／繁」是該站給的難度和準備麻煩程度，滿分 5。
+${T('| 刷法 | 神聖／時 | 能一直刷 | 成本 | 難／繁 | 主要收入 |', farmRows)}
+數字來自 [Farm of Exile](https://farmofexile.com/poe2)（${farmDay}）：拿一位作者的一段實測，換成今天的價格重算。**不是保證收入**，樣本通常很小。「難／繁」是該站給的難度和準備麻煩程度，滿分 5。「能一直刷」是我們照各篇的做法判斷的：✓ 補得到入場券或換界石就能一直打，✗ 要先在輿圖上找到特定地點。
 
 ## 出海和常賣的東西
 

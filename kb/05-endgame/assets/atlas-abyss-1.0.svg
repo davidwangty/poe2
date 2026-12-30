@@ -4,8 +4,8 @@
 <path d="M342.8 778.2L244.9 777.2" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M342.8 778.2L244.9 777.2" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
 <path d="M822 289.4L728.3 195.7" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
-<path d="M440.3 332.3A151.5 151.5 0 0 0 333.2 376.7" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
-<path d="M440.3 332.3A151.5 151.5 0 0 0 333.2 376.7" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M440.3 332.3A151.5 151.5 0 0 0 333.2 376.7" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M440.3 332.3A151.5 151.5 0 0 0 333.2 376.7" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M440.3 332.3L440.3 235.4" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M440.3 332.3L440.3 235.4" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M634.6 778.2L728.3 684.5" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
@@ -13,8 +13,8 @@
 <path d="M591.9 483.8A151.5 151.5 0 0 0 547.5 376.7" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M591.9 483.8A151.5 151.5 0 0 0 547.5 376.7" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M747.6 310.6L653.9 216.8" fill="none" stroke="#463c31" stroke-width="2" stroke-linecap="round"/>
-<path d="M288.8 483.8A151.5 151.5 0 0 0 333.2 590.9" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
-<path d="M288.8 483.8A151.5 151.5 0 0 0 333.2 590.9" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M288.8 483.8A151.5 151.5 0 0 0 333.2 590.9" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M288.8 483.8A151.5 151.5 0 0 0 333.2 590.9" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M58 458.1L58 325.6" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M58 458.1L58 325.6" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
 <path d="M547.5 590.9A151.5 151.5 0 0 0 591.9 483.8" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
@@ -59,8 +59,8 @@
 <path d="M440.1 778.2L537.4 778.2" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <path d="M440.1 778.2L342.8 778.2" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
 <path d="M440.1 778.2L342.8 778.2" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
-<path d="M333.2 376.7A151.5 151.5 0 0 0 288.8 483.8" fill="none" stroke="#93cc7c" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
-<path d="M333.2 376.7A151.5 151.5 0 0 0 288.8 483.8" fill="none" stroke="#93cc7c" stroke-width="3" stroke-linecap="round"/>
+<path d="M333.2 376.7A151.5 151.5 0 0 0 288.8 483.8" fill="none" stroke="#6fb7d6" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+<path d="M333.2 376.7A151.5 151.5 0 0 0 288.8 483.8" fill="none" stroke="#6fb7d6" stroke-width="3" stroke-linecap="round"/>
 <circle cx="440.1" cy="778.2" r="16" fill="#2a2112" stroke="#d4b679" stroke-width="2.5"/>
 <text x="440.1" y="783.2" text-anchor="middle" font-size="14" font-weight="700" fill="#d4b679">起</text>
 <circle cx="440.3" cy="635.3" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
@@ -71,7 +71,7 @@
 <circle cx="634.6" cy="778.2" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
 <text x="634.6" y="783.4000000000001" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
 <circle cx="244.9" cy="777.2" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
-<text x="244.9" y="782.4000000000001" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">7</text>
+<text x="244.9" y="782.4000000000001" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">9</text>
 <circle cx="591.9" cy="483.8" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="728.3" cy="684.5" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="151.7" cy="684.3" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
@@ -80,14 +80,14 @@
 <circle cx="822" cy="590.8" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
 <text x="822" y="596" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
 <path d="M58 572.6L76 590.6L58 608.6L40 590.6Z" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
-<text x="58" y="595.8000000000001" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">8</text>
+<text x="58" y="595.8000000000001" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">10</text>
 <circle cx="440.3" cy="332.3" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="492.2" cy="432" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="822" cy="458.3" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="747.6" cy="516.4" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="58" cy="458.1" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
-<circle cx="333.2" cy="376.7" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
-<text x="333.2" y="381.9" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">10</text>
+<circle cx="333.2" cy="376.7" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
+<text x="333.2" y="381.9" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">7</text>
 <path d="M440.3 217.4L458.3 235.4L440.3 253.4L422.3 235.4Z" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
 <text x="440.3" y="240.6" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
 <path d="M440.3 465.8L458.3 483.8L440.3 501.8L422.3 483.8Z" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
@@ -95,14 +95,14 @@
 <circle cx="822" cy="289.4" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="747.6" cy="402" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="58" cy="325.6" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
-<text x="58" y="330.8" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">9</text>
-<circle cx="288.8" cy="483.8" r="5.5" fill="#1b2617" stroke="#93cc7c" stroke-width="2.2"/>
+<text x="58" y="330.8" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">11</text>
+<circle cx="288.8" cy="483.8" r="5.5" fill="#14242b" stroke="#6fb7d6" stroke-width="2.2"/>
 <circle cx="728.3" cy="195.7" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="747.6" cy="310.6" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="153" cy="325.6" r="5.5" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="151.7" cy="231.9" r="5.5" fill="#2c2013" stroke="#e39a4c" stroke-width="2.2"/>
-<circle cx="333.2" cy="590.9" r="16" fill="#1b2617" stroke="#93cc7c" stroke-width="2.6"/>
-<text x="333.2" y="596.1" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">11</text>
+<circle cx="333.2" cy="590.9" r="16" fill="#14242b" stroke="#6fb7d6" stroke-width="2.6"/>
+<text x="333.2" y="596.1" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">8</text>
 <circle cx="634.6" cy="102" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="653.9" cy="216.8" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
 <circle cx="261.2" cy="216.8" r="11" fill="#211d19" stroke="#6a5b49" stroke-width="1.5"/>
@@ -115,16 +115,16 @@
 <text x="494.2" y="138.1" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">邪惡軍備</text>
 <rect x="247.6" y="123.0" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="281.6" y="138.1" text-anchor="middle" font-size="15" font-weight="700" fill="#e39a4c">邪穢影響</text>
-<rect x="299.2" y="611.9" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
-<text x="333.2" y="627.0" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">接近地表</text>
-<rect x="299.2" y="397.7" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
-<text x="333.2" y="412.8" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">深淵之怒</text>
 <rect x="24.0" y="346.6" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="58.0" y="361.7" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">蔓延裂縫</text>
 <rect x="24.0" y="611.6" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="58.0" y="626.7" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">坑洞之主</text>
 <rect x="210.9" y="798.2" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="244.9" y="813.3" text-anchor="middle" font-size="15" font-weight="700" fill="#93cc7c">慘白遺物</text>
+<rect x="299.2" y="611.9" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="333.2" y="627.0" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">接近地表</text>
+<rect x="299.2" y="397.7" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
+<text x="333.2" y="412.8" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">深淵之怒</text>
 <rect x="406.3" y="504.8" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
 <text x="440.3" y="519.9" text-anchor="middle" font-size="15" font-weight="700" fill="#6fb7d6">卑劣珍寶</text>
 <rect x="406.3" y="256.4" width="68.0" height="21.0" fill="#161412" fill-opacity=".86"/>
