@@ -209,11 +209,34 @@
 
 做到第 4 步約 25 神聖，加手套約 43 神聖。剩下的錢先留著。
 
+### 你的角色現在接著買
+
+用你 12-30 的角色算 (Lv 94)，兩枚硬幣已經裝上，假設「機率加倍」都是 22%。所以數字和上面的規劃表不同。每一列都包含上面全部。
+
+| 順序 | 買什麼 | 花費 | 用一次（萬） | 有效生命 |
+| --- | --- | --- | --- | --- |
+| 現在 | — | — | 711–1,203 | 53,100 |
+| **1** | 水井之心 (Heart of the Well)，換掉翡翠 | 約 13 混沌石 | 772–1,306，+9% | 不變 |
+| **2** | 戒指 B 換新，凋零光環改 14 級 | 約 7 混沌石 | 826–1,396，+7% | 54,100，+2% |
+| **3** | 剔骨 21 級，品質 20% | 約 5 神聖 | 891–1,507，+8% | 不變 |
+
+- **第 1 步：** [搜尋水井之心](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACm2OQQrCMBQFr1LeOoi11jZZu_AGLqTIt_nFQNqUJhWl5O6SiivdvuENs8AHCrOHWuDGYNwABc_tPNHNMqLAQD1D4cQ0hcx1WbhzdmZrIRBeY0JHQ70bNMTq8lCX5YtonTtjA08fYDQU-Dla05qwSYdrUci6qitZSgg8yM6canozQOXbKKCNTzEaqiPrOYr_lrI81Lu9zH8t8o-kiU18AwWKD_j9AAAA)。額外混沌傷害 10% 以上，暴擊傷害 9% 以上。
+- **第 2 步，戒指：** [搜尋紅玉戒指](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2PSwqDMABEr1JmHYoxiZ8cw22REjWWQKpiklKR3L3Y0pUuXA_z5s0K55UPDnLFOHkzDpBwug2zaqxGJPDLpCFRhWa5VGZ4gHwrDvK2_kM1dCDojfV6_gWmg4R-T9a0xl-3wp0lLBVlkhUFCF7KBr2NPs0ASYtI0Bm3bXaQvbJOR3JIobngnAshsh0lFacpKeWclmkixN6FJedlspyyPGM838scXapjHT9b8RFMcgEAAA)。附加物理平均 18 以上、附加閃電平均 25 以上、閃避 130 以上、閃電抗性 28% 以上。算的是 4 混沌石那顆：物理 12–25、閃電 2–56、閃避 +181、閃電抗性 +33%。
+  - 你的戒指 B 現在是全身最弱的一件，物理 18–30 以外沒有別的傷害。
+  - 缺點：智慧從 120 變 110，16 級的凋零光環要 116，會裝不起來。先買 [14 級、2 孔以上的凋零光環](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2LQQ7CIBREr2JmzUajG07hzoVpGsRvJQKt_N_GhnB30xqVWc3kvclgMTIydEY_iOsjNJjsmMzFE4qCzANB4-TkTsnFbnNMxBQtQa1fhj7nr2XiFQo354XSAprSVDMjOLZttavaUWg9TeQ_XoTe7hWCeS2lqJVzbx8k_DN2ReE5Gu9k_r8OZckbOHR-gNkAAAA)，約 3 混沌石，只要 103 智慧。
+  - 14 級每 1.54 秒疊一層凋零，16 級是 1.5 秒，差很小。
+  - 屬性點不能改：你的共用屬性點都是連接路徑，單獨退掉會斷線。
+  - 戒指自己帶智慧、其他條件又全中的，只有 3 顆在賣，10 神聖起，不值得。
+- **第 3 步：** [搜尋剔骨 21 級](https://pathofexile2.com/trade/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACk2LQQrCMBRE7zLrLFRwk72nkFJi_JZgmtT8n0IJuXtpi5pZzcybKWAxkhm6IE7iYoAGk83JPDyhKsgyETRus2NLyQhB7R-GvpcvNeEJhZfzQmkDXe2aWDA6tn2TGzvQ2HuayR-7AH05V7XXHO2bhH_gWhU-2Xgny398qptWAZPLL8gAAAA)。連結已經鎖 5 孔、品質 20%。
+- **不用錢：** 精華收割器的品質是 0%，用護甲片 (Armourer's Scrap) 敲到 20%，有效生命多 1–3%。汙染之後就不能敲。
+
 **不值得買：**
 
 - 吉卡尼的斷切靈魂核心，約 11.6 神聖，傷害只多 0.6%。
 - 每孔有全域防禦的不敗亡者，70 神聖起，有效生命只多 16–18%。
 - 烏拉曼的邪眼，約 5.8 神聖，傷害只多 0.1%。
+- 換戒指 A：查了 30 顆，沒有一顆保得住抗性和智慧。換附加傷害的，傷害多約 13%，有效生命少 17–20%。
+- 詞綴接近滿的仁 (Benevolence)，一把 10–15 神聖，只多幾 %。
 
 ## 怎麼打
 
