@@ -54,6 +54,7 @@ export const NAV = [
   { id: 'rules', title: '機制與規則', pages: [
     [K + 'core-mechanics-and-crafting.md', '核心規則'],
     [K + 'how-builds-work-1.0.md', '流派運作細節'],
+    [K + 'damage-method-1.0.md', '傷害怎麼算：一條倍率鏈'],
     [K + 'recovery-1.0.md', '回血和回魔'],
     [K + 'in-game-tests-1.0.md', '還不確定的事：自己測'],
     [K + 'keywords-1.0.md', '機制字典（官方提示字）'],

@@ -17,7 +17,7 @@ AGENTS.md has the short version. This file has every rule, the page format, the 
 ## Order of work (one guide)
 
 1. **Research:** `usage.mjs` on decoded top players, poe.ninja list with the main skill's *Linked Gems*, two or more international guides, one Traditional Chinese source. Write `kb/06-builds/research/<slug>-sources.md` as you go: it is the place for numbers, not the chat.
-2. **Calculate** with `tools/pob-headless/` (`pob.mjs`, `optimize.mjs`). One script per question set, results to JSON in `data/.cache/`, print one table of at most 20 rows.
+2. **Calculate:** first `node tools/dev/pob.mjs <build> uniques supports nodes` ([fast-work.md](fast-work.md)), then `tools/pob-headless/` (`pob.mjs`, `optimize.mjs`) for what it cannot answer. Explain the damage as a chain (`kb/04-mechanics/damage-method-1.0.md`). One script per question set, results to JSON in `data/.cache/`, print one table of at most 20 rows.
 3. **Route:** edit `tools/lib/build-specs.mjs`, then `node tools/cli.mjs regen-trees <slug>`.
 4. **Write** the `.md` (tables generated from the JSON), the companion data, the filter overlays, the rows in `kb/06-builds/README.md`, `kb/home.md`, `filters/README.md`.
 5. **Finish:** `node tools/dev/check.mjs`, two small screenshots (`shot.mjs`), `node tools/dev/ship.mjs <message file>`.

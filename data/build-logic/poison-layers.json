@@ -1,0 +1,53 @@
+{
+  "zh": "中毒疊滿的例子",
+  "source": "kb/04-mechanics/how-builds-work-1.0.md#中毒",
+  "tags": [
+    "攻擊",
+    "投射物",
+    "物理"
+  ],
+  "perSecond": true,
+  "stages": [
+    {
+      "id": "hit",
+      "zh": "一箭",
+      "types": {
+        "physical": 1000
+      },
+      "deals": true
+    },
+    {
+      "id": "poison",
+      "zh": "中毒（最多 8 層）",
+      "from": "hit",
+      "takes": [
+        "physical",
+        "chaos"
+      ],
+      "rate": 20,
+      "inc": 100,
+      "seconds": 4,
+      "cap": {
+        "perSecond": 4,
+        "limit": 8
+      },
+      "as": "chaos",
+      "mech": "中毒",
+      "deals": true
+    }
+  ],
+  "variants": [
+    {
+      "zh": "每秒只射 2 箭，剛好疊滿",
+      "set": {
+        "poison.cap.perSecond": 2
+      }
+    },
+    {
+      "zh": "上限變 16 層",
+      "set": {
+        "poison.cap.limit": 16
+      }
+    }
+  ]
+}

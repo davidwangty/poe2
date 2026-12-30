@@ -30,11 +30,23 @@ local function pick(o)
 	return r
 end
 
+-- One change makes PoB calculate every skill of the build, twice: for the main page and again for the Calcs page, which nobody sees here.
+-- So the Calcs page is skipped, the frame is drawn on the empty notes page, and nothing is calculated a second time: 119 -> 70 ms per change.
+-- Do not cut the frame down to BuildOutput: item swaps are then wrong, and only sometimes. tests/pob-fast.test.mjs compares with POB_FRAME=1,
+-- which does everything as in the window.
+local FRAME = os.getenv("POB_FRAME") == "1"
 local function refresh()
 	build.modFlag = true
 	build.buildFlag = true
-	runCallback("OnFrame")
-	build.calcsTab:BuildOutput()
+	local calcs = build.calcsTab.calcs
+	local full = calcs.buildOutput
+	if not FRAME then
+		build.viewMode = "NOTES"
+		calcs.buildOutput = function(b, mode, ...) if mode == "CALCS" then return build.calcsTab.mainEnv end return full(b, mode, ...) end
+	end
+	local ok, err = pcall(function() runCallback("OnFrame"); if FRAME then build.calcsTab:BuildOutput() end end)
+	calcs.buildOutput = full
+	if not ok then error(err, 0) end
 end
 
 local function groupOf(skill)
@@ -53,11 +65,23 @@ local function selectSkill(req)
 	end
 end
 
+-- PoB keeps custom mods in blocks and ignores input.customMods, without a word, as soon as one block has text (every build saved with custom mods).
+-- So customMods always goes into the blocks: it REPLACES the whole text. To add lines to what the build has: config = { addMods = "line\nline" }.
+local function customBlocks() local tab = build.configTab; return tab, tab.configSets[tab.activeConfigSetId] end
+local function ownMods()
+	local tab, set = customBlocks(); local out = { }
+	for _, b in ipairs(set.customModsList or { }) do if b.enabled ~= false and b.text and #b.text > 0 then out[#out + 1] = b.text end end
+	return #out > 0 and table.concat(out, "\n") or tab.input.customMods or ""
+end
 local function setConfig(cfg)
+	local tab, set = customBlocks()
 	for k, v in pairs(cfg or { }) do
-		if v == json.null then build.configTab.input[k] = nil else build.configTab.input[k] = v end
+		if k ~= "customMods" and k ~= "addMods" then if v == json.null then tab.input[k] = nil else tab.input[k] = v end end
 	end
-	build.configTab:BuildModList()
+	local text = cfg and cfg.customMods; if text == json.null then text = "" end
+	if cfg and cfg.addMods then text = (text or ownMods()) .. "\n" .. cfg.addMods end
+	if text then tab.input.customMods = text; set.customModsList = { { title = "Default", enabled = true, text = text } } end
+	tab:BuildModList()
 end
 
 local function nodeInfo(n)
@@ -89,6 +113,7 @@ function ops.info(req)
 	return { output = pick(o), groups = req.brief and nil or groups, points = { total = main + math.max(ws1, ws2), main = main, ws1 = ws1, ws2 = ws2, sockets = sockets, asc = asc }, class = build.spec.curClassName, ascendancy = build.spec.curAscendClassName, level = build.characterLevel }
 end
 
+function ops.custom() return { mods = ownMods() } end
 function ops.config(req) setConfig(req.config); refresh(); return ops.info(req) end
 function ops.skill(req) selectSkill(req); refresh(); return ops.info(req) end
 
@@ -127,6 +152,24 @@ function ops.whatif(req)
 		if c.add then ov.addNodes = { }; for _, id in ipairs(c.add) do ov.addNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end
 		if c.remove then ov.removeNodes = { }; for _, id in ipairs(c.remove) do ov.removeNodes[assert(build.spec.nodes[id], "no node " .. id)] = true end end
 		res.list[i] = { key = c.key, output = pick(calc(ov, req.full)) }
+	end
+	return res
+end
+
+-- What do these lines give? Every case is a list of English mod lines, tried as one extra passive point on PoB's own fast calculator: about 3 ms a case
+-- instead of 120 ms for ops.config. cases = { { key, lines = { "10% increased Damage", … } } }; unread = lines that PoB does not know.
+-- Not for the base stats of a weapon or armour ("local" lines): use ops.gear for those.
+function ops.mods(req)
+	local calc, base = build.calcsTab:GetMiscCalculator()
+	local res = { base = pick(base), list = { } }
+	for i, c in ipairs(req.cases) do
+		local list, unread, known = new("ModList"):ModList(), { }, 0
+		for _, line in ipairs(c.lines) do
+			local mods, extra = modLib.parseMod(line)
+			if mods and not extra then known = known + 1; for _, m in ipairs(mods) do list:AddMod(modLib.setSource(m, "Custom")) end else unread[#unread + 1] = line end
+		end
+		local node = { id = -1, type = "WhatIf", dn = "what if", name = "what if", sd = { }, modList = list, allocMode = 0 }
+		res.list[i] = { key = c.key, known = known, unread = #unread > 0 and unread or nil, output = known > 0 and pick(calc({ addNodes = { [node] = true } }, req.full)) or nil }
 	end
 	return res
 end
@@ -253,31 +296,99 @@ function ops.equip(req)
 	build.itemsTab:AddItem(it, true); build.itemsTab.slots[req.slot]:SetSelItemId(it.id); build.itemsTab:PopulateSlots(); refresh(); return ops.info(req)
 end
 
--- really equips every case, measures it, then restores the old gear. case = { key, swaps = { { slot, item } }, supports = { names }, skillLevel }
+-- really equips every case, measures it, then restores the old gear: ALL slots, because PoB itself takes the off-hand off when a two-handed weapon comes in,
+-- and the weapon set boxes of every skill, because PoB changes them for good when a skill cannot use the weapon.
+-- The list of skills too: when an item that grants a skill goes, PoB removes that skill and every later one moves up, but the main skill is only a number.
+-- So the main skill is remembered as the group itself. mainLost = true when the main skill came from the item that was taken off. case = { key, swaps = { { slot, item } }, supports = { names }, skillLevel }
 function ops.gear(req)
 	local tab, res = build.itemsTab, { list = { } }
 	refresh(); res.base = pick(build.calcsTab.mainOutput)
+	local worn = { }
+	for name, slot in pairs(tab.slots) do worn[name] = slot.selItemId end
+	local skills, sets, order = build.skillsTab, { }, { }
+	local group, main = build.mainSocketGroup, build.skillsTab.socketGroupList[build.mainSocketGroup]
+	for i, g in ipairs(skills.socketGroupList) do
+		order[i] = g; sets[g] = { g.set1, g.set2, g.set3, g.enabled, g.mainActiveSkill, { } }
+		for j, gem in ipairs(g.gemList) do sets[g][6][j] = gem end
+	end
+	local function findMain()
+		for i, g in ipairs(skills.socketGroupList) do if g == main then return i end end
+	end
 	for i, c in ipairs(req.cases) do
-		local old = { }
+		local lost
 		local ok, err = pcall(function()
 			for _, s in ipairs(c.swaps or { }) do
 				local slot = assert(tab.slots[s.slot], "no slot " .. s.slot)
-				old[#old + 1] = { slot, slot.selItemId }
 				if s.item then
 					local it = new("Item"):Item(s.item); it:NormaliseQuality(); it:BuildAndParseRaw()
 					tab:AddItem(it, true); slot:SetSelItemId(it.id)
 				else slot:SetSelItemId(0) end
 			end
 			tab:PopulateSlots(); refresh()
+			local now = findMain()
+			lost = not now
+			if now and now ~= build.mainSocketGroup then build.mainSocketGroup = now; refresh() end
 		end)
-		res.list[i] = { key = c.key, output = ok and pick(build.calcsTab.mainOutput) or nil, err = not ok and tostring(err) or nil }
+		res.list[i] = { key = c.key, output = ok and pick(build.calcsTab.mainOutput) or nil, err = not ok and tostring(err) or nil, mainLost = lost or nil }
 		if not (req.keep and i == #req.cases) then
-			for j = #old, 1, -1 do old[j][1]:SetSelItemId(old[j][2]) end
-			tab:PopulateSlots()
+			for _ = 1, 2 do -- twice: a slot can refuse an item while another slot is still wrong
+				for name, id in pairs(worn) do local slot = tab.slots[name]; if slot and slot.selItemId ~= id then slot:SetSelItemId(id) end end
+				tab:PopulateSlots()
+			end
+			local list = skills.socketGroupList
+			for j = #list, 1, -1 do list[j] = nil end
+			for j, g in ipairs(order) do
+				local v = sets[g]
+				list[j] = g; g.set1, g.set2, g.set3, g.enabled, g.mainActiveSkill = v[1], v[2], v[3], v[4], v[5]
+				for x = math.max(#g.gemList, #v[6]), 1, -1 do g.gemList[x] = v[6][x] end
+				skills:ProcessSocketGroup(g)
+			end
+			skills.weaponSetValidityCache = nil
+			build.mainSocketGroup = group
 		end
 	end
 	refresh()
 	return res
+end
+
+-- Every unique PoB knows (middle rolls), in every slot it fits, with PoB's own quick comparison: about 4 ms each. The item it replaces is taken off,
+-- its anoint and runes move to the new one. raw = item text for ops.gear, which confirms the best ones with a real swap.
+-- part / parts: share the list between workers. level: highest item requirement, default the character's level.
+function ops.uniques(req)
+	local tab, res, names = build.itemsTab, { }, { }
+	for name in pairs(main.uniqueDB.list) do names[#names + 1] = name end
+	table.sort(names)
+	local calc, base = build.calcsTab:GetMiscCalculator()
+	for i, name in ipairs(names) do
+		local db = main.uniqueDB.list[name]
+		if i % (req.parts or 1) == (req.part or 0) and not db.base.flask and not db.base.charm and ((db.requirements or { }).level or 0) <= (req.level or build.characterLevel) then
+			for _, slot in ipairs(tab.orderedSlots) do
+				local now = tab.items[slot.selItemId]
+				local open = not slot.nodeId or build.spec.allocNodes[slot.nodeId]
+				if open and not slot.inactive and (now or req.empty) and tab:IsItemValidForSlot(db, slot.slotName) and not (now and now.title == db.title) then
+					local ok, o, raw = pcall(function()
+						local it = new("Item"):Item(db:BuildRaw(), "UNIQUE"); it:NormaliseQuality(); it:BuildAndParseRaw()
+						if not slot.nodeId then tab:CopyAnointsAndAugments(it, true, true, slot.slotName) end
+						return calc({ repSlotName = slot.slotName, repItem = it }), it:BuildRaw()
+					end)
+					res[#res + 1] = { name = db.title or name, base = db.baseName, slot = slot.slotName, old = now and now.name, raw = ok and raw or nil, output = ok and pick(o) or nil, err = not ok and tostring(o) or nil }
+				end
+			end
+		end
+	end
+	-- the preview loses skills that other items grant: put every worn item back in its own slot, and where the result is not the base, do not trust the preview
+	local wrong = { }
+	if (req.part or 0) == 0 then
+		for _, slot in ipairs(tab.orderedSlots) do
+			local now = tab.items[slot.selItemId]
+			if now and not now.base.flask and not now.base.charm and not slot.inactive and (not slot.nodeId or build.spec.allocNodes[slot.nodeId]) then
+				local ok, o = pcall(calc, { repSlotName = slot.slotName, repItem = now })
+				local function far(k) local a, b = ok and o[k] or 0, base[k] or 0; return type(a) == "number" and type(b) == "number" and math.abs(a - b) > 0.001 * math.max(1, math.abs(b)) end
+				if far("CombinedDPS") or far("TotalEHP") or far("Life") or far("SpiritUnreserved") then wrong[#wrong + 1] = slot.slotName end
+			end
+		end
+	end
+	return { base = pick(base), list = res, wrong = wrong }
 end
 
 function ops.items()

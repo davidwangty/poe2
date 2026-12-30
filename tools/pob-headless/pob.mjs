@@ -15,7 +15,7 @@ const SRC = path.join(POB_DIR, 'repo', 'src');
 // src: another PoB source tree (e.g. an older version) to compare against; default is the installed one
 export async function startPob({ src = SRC } = {}) {
   if (!fs.existsSync(EXE) || !fs.existsSync(src)) throw new Error('Headless PoB is not installed. Run: node tools/pob-headless/setup.mjs');
-  const cp = spawn(EXE, [path.join(HERE, 'worker.lua')], { cwd: src, stdio: ['pipe', 'pipe', 'pipe'] });
+  const cp = spawn(EXE, [path.join(HERE, process.env.POB_WORKER || 'worker.lua')], { cwd: src, stdio: ['pipe', 'pipe', 'pipe'] });
   let buf = '', err = '', id = 0;
   const waiting = new Map();
   let ready; const readyP = new Promise((r, j) => { ready = r; cp.on('exit', (c) => { j(new Error(`PoB worker exited (${c})\n${err.slice(-2000)}`)); for (const w of waiting.values()) w.reject(new Error(`PoB worker exited (${c})\n${err.slice(-2000)}`)); }); });
@@ -47,6 +47,11 @@ export async function startPool(n = 8) {
     async run(jobs, fn) { const out = new Array(jobs.length); let next = 0; await Promise.all(workers.map(async (w) => { while (next < jobs.length) { const i = next++; try { out[i] = await fn(w, jobs[i], i); } catch (e) { out[i] = { error: e.message }; } } })); return out; },
     close() { workers.forEach((w) => w.close()); },
   };
+}
+
+// the builds of the guides in kb/06-builds/pob-codes-1.0.md: { title, code }, the last code of each guide (the finished character)
+export function guideBuilds() {
+  return fs.readFileSync(path.resolve(HERE, '../../kb/06-builds/pob-codes-1.0.md'), 'utf8').split(/^## /m).slice(1).map((x) => ({ title: x.split('\n')[0].trim(), code: x.match(/^[A-Za-z0-9_-]{800,}=*$/gm)?.at(-1) })).filter((x) => x.code);
 }
 
 // Some exported items carry "24(16-24)% increased Effect of Small Passive Skills in Radius" (rolled value plus its range). PoB reads that as 2416% and the

@@ -1,0 +1,18 @@
+{
+  "zh": "迴旋之刃：惡魔貓的算法",
+  "source": "https://www.youtube.com/watch?v=czJdp2-n8ig 3:04–7:43",
+  "tags": ["攻擊", "投射物", "物理", "冰冷", "匕首"],
+  "stages": [
+    { "id": "hit", "zh": "迴旋之刃一下", "types": { "physical": 50, "cold": 50 }, "deals": true },
+    { "id": "store", "zh": "存進穿刺", "from": "hit", "takes": ["physical", "cold"], "rate": 30, "inc": 57, "more": [200], "mech": "穿刺" },
+    { "id": "extract", "zh": "抽出來", "from": "store", "count": 3, "uses": "抽取", "deals": true,
+      "parts": [{ "zh": "本體", "as": "physical", "rate": 100 }, { "zh": "中毒的敵人", "as": "physical", "rate": 20 }, { "zh": "觸電穿刺", "as": "lightning", "rate": 40 }, { "zh": "靈體穿刺", "as": "chaos", "rate": 60 }] },
+    { "id": "poison", "zh": "變成中毒", "from": "extract", "takes": ["physical", "chaos"], "rate": 20, "seconds": 4, "inc": 250, "as": "chaos", "mech": "中毒", "deals": true }
+  ],
+  "variants": [
+    { "zh": "157% 是「增加」，不是總倍率", "set": { "store.inc": 157 } },
+    { "zh": "爆炸那幾段不算進中毒", "set": { "extract.parts.1.feeds": false, "extract.parts.3.feeds": false } },
+    { "zh": "只抽 1 層", "set": { "extract.count": 1 } },
+    { "zh": "沒有寒冬嚙蝕：只有物理算穿刺", "set": { "store.takes": ["physical"] } }
+  ]
+}

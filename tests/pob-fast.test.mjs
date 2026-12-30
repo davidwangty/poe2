@@ -1,0 +1,28 @@
+// The fast ways of the PoB worker (no Calcs page, ops.mods, the unique preview) must give exactly what PoB gives when it draws a full frame.
+// The preview is compared on the finished character, not for weapons: PoB moves the main skill to the weapon set that
+// fits, the preview does not. So tools/dev/pob.mjs really swaps every weapon.
+// Builds: the finished character of every guide in pob-codes-1.0.md, or one xml. Without the PoB copy (node tools/pob-headless/setup.mjs) the test is skipped.
+//   node tests/pob-fast.test.mjs [build.xml] [skill]
+import fs from 'node:fs'; import path from 'node:path'; import { startPob, POB_DIR, codeToXml, guideBuilds } from '../tools/pob-headless/pob.mjs';
+if (!fs.existsSync(path.join(POB_DIR, 'runtime'))) { console.log('pob-fast: skipped (no PoB)'); process.exit(0); }
+const arg = process.argv.slice(2); const builds = arg[0] ? [{ title: arg[0], xml: fs.readFileSync(arg[0], 'utf8'), skill: arg[1] }] : guideBuilds().map((g) => ({ title: g.title, xml: codeToXml(g.code) }));
+const LINES = ['10% increased Damage', '10% more Damage', '10% increased Critical Hit Chance', '30% increased Critical Damage Bonus', '10% increased Attack Speed', 'Gain 10% of Damage as Extra Chaos Damage', 'Gain 10% of Damage as Extra Fire Damage', 'You have no Critical Damage Bonus', '+100 to maximum Life', '20% increased Evasion Rating', '+20% to Chaos Resistance', 'Damage Penetrates 20% Fire Resistance', '+30 to Dexterity', '8% increased Movement Speed'];
+const flat = (o) => Object.entries(o || {}).flatMap(([k, v]) => (typeof v === 'object' ? Object.entries(v).map(([a, b]) => [`${k}.${a}`, b]) : [[k, v]])); let n = 0; const bad = []; const unsure = [];
+const same = (what, a, b) => { const x = Object.fromEntries(flat(a)); for (const [k, v] of flat(b)) { n++; const d = Math.abs((x[k] ?? 0) - v) / Math.max(1, Math.abs(v)); if (d > 1e-6) bad.push(`${what}: ${k} ${x[k]} instead of ${v}`); } };
+const one = async ({ title: name, xml, skill }) => {
+  process.env.POB_FRAME = '1'; const slowP = startPob(); delete process.env.POB_FRAME; const [slow, fast] = await Promise.all([slowP, startPob()]); const both = async (what, req) => { const [a, b] = await Promise.all([fast.ask(req), slow.ask(req)]); if (a.output) same(`${name} ${what}`, a.output, b.output); return [a, b]; };
+  await both('load', { op: 'load', xml, skill, config: { enemyIsBoss: 'Pinnacle' } }); const m0 = (await fast.ask({ op: 'custom' })).mods;
+  const q = await fast.ask({ op: 'mods', cases: LINES.map((l) => ({ key: l, lines: [l] })) });
+  for (let i = 0; i < LINES.length; i++) { const [, b] = await both(LINES[i], { op: 'config', config: { customMods: `${m0}\n${LINES[i]}` } }); same(`${name} mods op ${LINES[i]}`, q.list[i].output, b.output); }
+  await both('config back', { op: 'config', config: { customMods: m0 } });
+  const items = (await fast.ask({ op: 'items' })).items.filter((x) => !/Flask|Charm/.test(x.slot)); const gear = { op: 'gear', cases: items.map((x) => ({ key: x.slot, swaps: [{ slot: x.slot }] })) }; const [g1, g2] = await both('gear', gear); g2.list.forEach((x, i) => same(`${name} without ${x.key}`, g1.list[i].output, x.output)); same(`${name} gear base`, g1.base, g2.base);
+  const pre = await fast.ask({ op: 'uniques', part: 0, parts: 20 }); if (pre.wrong.length) unsure.push(`${name}: ${pre.wrong.join('+')}`); { const l = pre.list.filter((x) => x.output?.CombinedDPS > 0 && !x.slot.startsWith('Weapon') && !pre.wrong.includes(x.slot)); const real = await slow.ask({ op: 'gear', cases: l.map((x) => ({ key: x.name, swaps: [{ slot: x.slot, item: x.raw }] })) }); l.forEach((x, k) => real.list[k].output && same(`${name} preview ${x.name} in ${x.slot}`, x.output, real.list[k].output)); }
+  // a two-handed weapon pushes the off-hand out: afterwards the character must be the same as before
+  const before = (await slow.ask({ op: 'info' })).output; const two = ['Rarity: NORMAL', 'Crude Bow'].join('\n'); await Promise.all([fast, slow].map(async (w) => { await w.ask({ op: 'gear', cases: [{ key: 'bow', swaps: [{ slot: 'Weapon 1', item: two }] }, { key: 'staff', swaps: [{ slot: 'Weapon 1', item: 'Rarity: NORMAL\nWrapped Quarterstaff' }] }] }); same(`${name} after a two-handed weapon`, (await w.ask({ op: 'info' })).output, before); }));
+  // the same with a weapon that grants a skill: PoB removes the skill of the old weapon, later skills move up, and the main skill is only a number
+  { const w = pre.list.filter((x) => x.slot === 'Weapon 1').slice(0, 2).map((x) => ({ key: x.name, swaps: [{ slot: x.slot, item: x.raw }] })); const empty = items.map((x) => ({ key: `no ${x.slot}`, swaps: [{ slot: x.slot }] })); const cases = [...w, ...empty].flatMap((c) => [c, { key: `after ${c.key}`, swaps: [] }]);
+    const r = await fast.ask({ op: 'gear', cases }); r.list.forEach((x, k) => k % 2 && same(`${name} ${x.key}`, x.output, before)); }
+  const nodes = (await fast.ask({ op: 'tree' })).nodes.filter((x) => x.type === 'Notable').slice(0, 5); for (const x of nodes) await both(`tree ${x.name}`, { op: 'alloc', remove: [x.id] }); await both('last', { op: 'info' }); fast.close(); slow.close();
+};
+const heavy = (b) => (/召喚/.test(b.title) ? 1e9 : 0) + b.xml.length; const queue = [...builds].sort((a, b) => heavy(b) - heavy(a)); await Promise.all(Array.from({ length: 7 }, async () => { while (queue.length) await one(queue.shift()); })); // the slowest first, 7 builds at a time = 14 PoB processes
+if (bad.length) { console.log(`pob-fast: ${bad.length} differences\n${bad.slice(0, +process.env.SHOW || 15).join('\n')}`); process.exit(1); } console.log(`pob-fast: PASS (${n} values, ${builds.length} builds${unsure.length ? `; preview not trusted for ${unsure.join(", ")}` : ""})`);
