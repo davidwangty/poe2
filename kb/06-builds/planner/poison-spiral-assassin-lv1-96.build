@@ -1,7 +1,7 @@
 {
- "name": "毒螺旋弓刺客 Lv 1-96",
+ "name": "毒螺旋弓刺客 Lv 1-100",
  "link": "https://davidwangty.github.io/poe2/kb/06-builds/poison-spiral-assassin-1.0.html",
- "description": "Lv 1-64 用毒爆箭矢，Lv 65 換成螺旋之弦。武器組 I = 滅世，武器組 II = 兩把綠獠牙。Lv 96 有 116 點，剛好點完。",
+ "description": "Lv 1-64 用毒爆箭矢，Lv 65 換成螺旋之弦。武器組 I = 滅世，武器組 II = 兩把綠獠牙。主路線 116 點，Lv 93 點完。Lv 94-100 再加 7 點，共 123 點。",
  "ascendancy": "Shadow1",
  "passives": [
   {
@@ -727,7 +727,7 @@
   {
    "id": "dexterity19",
    "level_interval": [
-    67,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -736,7 +736,7 @@
   {
    "id": "dexterity20",
    "level_interval": [
-    67,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -745,7 +745,7 @@
   {
    "id": "attributes29",
    "level_interval": [
-    67,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -754,7 +754,7 @@
   {
    "id": "dexterity34",
    "level_interval": [
-    67,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -763,7 +763,7 @@
   {
    "id": "poison3",
    "level_interval": [
-    67,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -772,7 +772,7 @@
   {
    "id": "poison19",
    "level_interval": [
-    67,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -781,7 +781,7 @@
   {
    "id": "poison28",
    "level_interval": [
-    67,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -790,7 +790,7 @@
   {
    "id": "poison37",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -799,7 +799,7 @@
   {
    "id": "poison30",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -808,7 +808,7 @@
   {
    "id": "jewel_slot1958",
    "level_interval": [
-    70,
+    67,
     100
    ],
    "weapon_set": 0,
@@ -817,7 +817,7 @@
   {
    "id": "ailments42",
    "level_interval": [
-    73,
+    68,
     100
    ],
    "weapon_set": 0,
@@ -826,7 +826,7 @@
   {
    "id": "ailments41_",
    "level_interval": [
-    73,
+    68,
     100
    ],
    "weapon_set": 0,
@@ -835,7 +835,7 @@
   {
    "id": "ailments43",
    "level_interval": [
-    73,
+    68,
     100
    ],
    "weapon_set": 0,
@@ -844,7 +844,7 @@
   {
    "id": "intelligence25",
    "level_interval": [
-    79,
+    71,
     100
    ],
    "weapon_set": 0,
@@ -853,7 +853,7 @@
   {
    "id": "dexterity9",
    "level_interval": [
-    79,
+    71,
     100
    ],
    "weapon_set": 0,
@@ -862,7 +862,7 @@
   {
    "id": "evasion_and_energy_shield5",
    "level_interval": [
-    79,
+    71,
     100
    ],
    "weapon_set": 0,
@@ -871,7 +871,7 @@
   {
    "id": "evasion_and_energy_shield8",
    "level_interval": [
-    79,
+    71,
     100
    ],
    "weapon_set": 0,
@@ -880,7 +880,7 @@
   {
    "id": "evasion_and_energy_shield22",
    "level_interval": [
-    79,
+    71,
     100
    ],
    "weapon_set": 0,
@@ -889,7 +889,7 @@
   {
    "id": "evasion_and_energy_shield11",
    "level_interval": [
-    79,
+    71,
     100
    ],
    "weapon_set": 0,
@@ -898,7 +898,7 @@
   {
    "id": "ailments44",
    "level_interval": [
-    81,
+    77,
     100
    ],
    "weapon_set": 0,
@@ -907,7 +907,7 @@
   {
    "id": "jewel_slot1960",
    "level_interval": [
-    81,
+    77,
     100
    ],
    "weapon_set": 0,
@@ -916,7 +916,7 @@
   {
    "id": "evasion_and_energy_shield34",
    "level_interval": [
-    83,
+    79,
     100
    ],
    "weapon_set": 0,
@@ -925,7 +925,7 @@
   {
    "id": "evasion_and_energy_shield28",
    "level_interval": [
-    83,
+    79,
     100
    ],
    "weapon_set": 0,
@@ -934,7 +934,7 @@
   {
    "id": "ailments45",
    "level_interval": [
-    85,
+    81,
     100
    ],
    "weapon_set": 0,
@@ -943,7 +943,7 @@
   {
    "id": "ailments39_",
    "level_interval": [
-    85,
+    81,
     100
    ],
    "weapon_set": 0,
@@ -952,7 +952,7 @@
   {
    "id": "ailments36",
    "level_interval": [
-    91,
+    83,
     100
    ],
    "weapon_set": 0,
@@ -961,7 +961,7 @@
   {
    "id": "ailments35",
    "level_interval": [
-    91,
+    83,
     100
    ],
    "weapon_set": 0,
@@ -970,7 +970,7 @@
   {
    "id": "ailments23",
    "level_interval": [
-    91,
+    83,
     100
    ],
    "weapon_set": 0,
@@ -979,7 +979,7 @@
   {
    "id": "ailments25",
    "level_interval": [
-    91,
+    83,
     100
    ],
    "weapon_set": 0,
@@ -988,7 +988,7 @@
   {
    "id": "ailments22",
    "level_interval": [
-    91,
+    83,
     100
    ],
    "weapon_set": 0,
@@ -997,7 +997,7 @@
   {
    "id": "ailments38",
    "level_interval": [
-    91,
+    83,
     100
    ],
    "weapon_set": 0,
@@ -1006,7 +1006,7 @@
   {
    "id": "attributes43",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1015,7 +1015,7 @@
   {
    "id": "dexterity64",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1024,7 +1024,7 @@
   {
    "id": "evasion8",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1033,7 +1033,7 @@
   {
    "id": "evasion10",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1042,11 +1042,74 @@
   {
    "id": "evasion7_",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
    "additional_text": "<b>{#27 小心翼翼} 主樹\n若你近期被擊中，減少30%閃避值\n若你近期沒有被擊中，增加100%閃避值"
+  },
+  {
+   "id": "azmerianimals28",
+   "level_interval": [
+    94,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 狂暴熊} 主樹"
+  },
+  {
+   "id": "azmerianimals29",
+   "level_interval": [
+    94,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 狂暴熊} 主樹"
+  },
+  {
+   "id": "azmerianimals30",
+   "level_interval": [
+    94,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 狂暴熊} 主樹\n若你在過去8秒內消耗了一顆狂怒球，增加25%傷害\n若你在過去8秒內消耗了一顆狂怒球，增加5%技能速度\n+10力量"
+  },
+  {
+   "id": "frenzy_charges3",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 消耗狂怒球的傷害} 主樹\n若你在過去8秒內消耗了一顆狂怒球，增加傷害"
+  },
+  {
+   "id": "ranged17",
+   "level_interval": [
+    98,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 近戰擊中時為投射物傷害} 主樹"
+  },
+  {
+   "id": "ranged18",
+   "level_interval": [
+    98,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 近戰擊中時為投射物傷害} 主樹\n兩個小點，增加投射物傷害\n要在過去8秒內以近戰擊中"
+  },
+  {
+   "id": "poison10",
+   "level_interval": [
+    100,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 中毒持續時間} 主樹\n你造成的中毒傷害加速"
   },
   {
    "id": "AscendancyShadow1Notable1",

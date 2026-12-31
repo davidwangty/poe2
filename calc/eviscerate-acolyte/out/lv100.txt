@@ -1,0 +1,22 @@
+Lv 96, 116 points | 481 | 0.0% | ehp 88861 | life 1918 es 3999 | phys 8330 fire 24142
+route Lv 94 +59390 | 491 | 2.1% | ehp 88446 | life 1893 es 3999 | phys 8295 fire 24034
+route Lv 95 +11871 | 501 | 4.1% | ehp 88662 | life 1906 es 3999 | phys 8315 fire 24090
+route Lv 96 +53471 | 511 | 6.2% | ehp 88861 | life 1918 es 3999 | phys 8330 fire 24142
+route Lv 97 +39569 | 520 | 8.2% | ehp 89076 | life 1931 es 3999 | phys 8349 fire 24198
+route Lv 98 +3458 | 530 | 10.2% | ehp 89292 | life 1944 es 3999 | phys 8368 fire 24254
+route Lv 99 +45609 | 540 | 12.1% | ehp 89491 | life 1956 es 3999 | phys 8385 fire 24306
+route Lv 100 +29959 | 549 | 14.1% | ehp 89706 | life 1969 es 3999 | phys 8402 fire 24362
+Cooked last Lv 94 +59390 | 491 | 2.1% | ehp 88446 | life 1893 es 3999 | phys 8295 fire 24034
+Cooked last Lv 95 +11871 | 501 | 4.1% | ehp 88662 | life 1906 es 3999 | phys 8315 fire 24090
+Cooked last Lv 96 +53471 | 511 | 6.2% | ehp 88861 | life 1918 es 3999 | phys 8330 fire 24142
+Cooked last Lv 97 +39569 | 520 | 8.2% | ehp 89076 | life 1931 es 3999 | phys 8349 fire 24198
+Cooked last Lv 98 +3458 | 530 | 10.2% | ehp 89292 | life 1944 es 3999 | phys 8368 fire 24254
+Cooked last Lv 99 +45609 | 540 | 12.1% | ehp 89491 | life 1956 es 3999 | phys 8385 fire 24306
+Cooked last Lv 100 +56776 | 571 | 18.8% | ehp 83931 | life 1969 es 3769 | phys 8055 fire 23449
+survival Lv 94 +44776 | 481 | 0.0% | ehp 92333 | life 1893 es 3999 | phys 8295 fire 24034
+survival Lv 95 +14539 | 481 | 0.0% | ehp 94986 | life 1906 es 3999 | phys 8315 fire 24090
+survival Lv 96 +38728 | 481 | 0.0% | ehp 97235 | life 1918 es 3999 | phys 8330 fire 24142
+survival Lv 97 +51707 | 481 | 0.0% | ehp 105318 | life 1931 es 3999 | phys 8349 fire 24198
+banner Lv 96, 116 points | 677 | 40.6% | ehp 88861 | life 1918 es 3999 | phys 8330 fire 24142
+banner Lv 96, 119 points | 718 | 49.3% | ehp 88861 | life 1918 es 3999 | phys 8330 fire 24142
+banner Lv 100, 123 points | 772 | 60.5% | ehp 89706 | life 1969 es 3999 | phys 8402 fire 24362

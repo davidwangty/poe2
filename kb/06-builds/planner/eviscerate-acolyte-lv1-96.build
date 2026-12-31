@@ -1,7 +1,7 @@
 {
- "name": "剔骨侍僧 Lv 1-96",
+ "name": "剔骨侍僧 Lv 1-100",
  "link": "https://davidwangty.github.io/poe2/kb/06-builds/eviscerate-acolyte-1.0.html",
- "description": "Lv 1-64 用細杖，Lv 65 換成雙持仁的剔骨。武器組 I = 兩把仁，武器組 II = 兩把綠獠牙。Lv 96 有 116 點，剛好點完。",
+ "description": "Lv 1-64 用細杖，Lv 65 換成雙持仁的剔骨。武器組 I = 兩把仁，武器組 II = 兩把綠獠牙。主路線 116 點，Lv 93 點完。Lv 94-100 再加 7 點，共 123 點。",
  "ascendancy": "Monk3",
  "passives": [
   {
@@ -754,7 +754,7 @@
   {
    "id": "dexterity41",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -763,7 +763,7 @@
   {
    "id": "dexterity42",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -772,7 +772,7 @@
   {
    "id": "dexterity40",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -781,7 +781,7 @@
   {
    "id": "evasion_and_energy_shield24",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -790,7 +790,7 @@
   {
    "id": "evasion_and_energy_shield23",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -799,7 +799,7 @@
   {
    "id": "evasion_and_energy_shield25",
    "level_interval": [
-    69,
+    66,
     100
    ],
    "weapon_set": 0,
@@ -808,7 +808,7 @@
   {
    "id": "frenzy_charges2",
    "level_interval": [
-    72,
+    67,
     100
    ],
    "weapon_set": 0,
@@ -817,7 +817,7 @@
   {
    "id": "frenzy_charges1",
    "level_interval": [
-    72,
+    67,
     100
    ],
    "weapon_set": 0,
@@ -826,7 +826,7 @@
   {
    "id": "frenzy_charges7_",
    "level_interval": [
-    72,
+    67,
     100
    ],
    "weapon_set": 0,
@@ -835,7 +835,7 @@
   {
    "id": "dexterity39",
    "level_interval": [
-    76,
+    70,
     100
    ],
    "weapon_set": 0,
@@ -844,7 +844,7 @@
   {
    "id": "attack_speed57",
    "level_interval": [
-    76,
+    70,
     100
    ],
    "weapon_set": 0,
@@ -853,7 +853,7 @@
   {
    "id": "attack_speed58",
    "level_interval": [
-    76,
+    70,
     100
    ],
    "weapon_set": 0,
@@ -862,7 +862,7 @@
   {
    "id": "attack_speed60_",
    "level_interval": [
-    76,
+    70,
     100
    ],
    "weapon_set": 0,
@@ -871,7 +871,7 @@
   {
    "id": "evasion_and_energy_shield27",
    "level_interval": [
-    80,
+    74,
     100
    ],
    "weapon_set": 0,
@@ -880,7 +880,7 @@
   {
    "id": "shadow_monk_notable2",
    "level_interval": [
-    80,
+    74,
     100
    ],
    "weapon_set": 0,
@@ -889,7 +889,7 @@
   {
    "id": "evasion_and_energy_shield4",
    "level_interval": [
-    80,
+    74,
     100
    ],
    "weapon_set": 0,
@@ -898,7 +898,7 @@
   {
    "id": "evasion_and_energy_shield2",
    "level_interval": [
-    80,
+    74,
     100
    ],
    "weapon_set": 0,
@@ -907,7 +907,7 @@
   {
    "id": "attack_speed11",
    "level_interval": [
-    82,
+    78,
     100
    ],
    "weapon_set": 0,
@@ -916,7 +916,7 @@
   {
    "id": "jewel_slot1996",
    "level_interval": [
-    82,
+    78,
     100
    ],
    "weapon_set": 0,
@@ -925,7 +925,7 @@
   {
    "id": "energy_shield_recovery13",
    "level_interval": [
-    83,
+    80,
     100
    ],
    "weapon_set": 0,
@@ -934,7 +934,7 @@
   {
    "id": "elemental27",
    "level_interval": [
-    87,
+    81,
     100
    ],
    "weapon_set": 0,
@@ -943,7 +943,7 @@
   {
    "id": "elemental26",
    "level_interval": [
-    87,
+    81,
     100
    ],
    "weapon_set": 0,
@@ -952,7 +952,7 @@
   {
    "id": "elemental16",
    "level_interval": [
-    87,
+    81,
     100
    ],
    "weapon_set": 0,
@@ -961,7 +961,7 @@
   {
    "id": "elemental32",
    "level_interval": [
-    87,
+    81,
     100
    ],
    "weapon_set": 0,
@@ -970,7 +970,7 @@
   {
    "id": "jewel_slot1963",
    "level_interval": [
-    88,
+    85,
     100
    ],
    "weapon_set": 0,
@@ -979,7 +979,7 @@
   {
    "id": "blind1",
    "level_interval": [
-    91,
+    86,
     100
    ],
    "weapon_set": 0,
@@ -988,7 +988,7 @@
   {
    "id": "blind2",
    "level_interval": [
-    91,
+    86,
     100
    ],
    "weapon_set": 0,
@@ -997,7 +997,7 @@
   {
    "id": "blind9",
    "level_interval": [
-    91,
+    86,
     100
    ],
    "weapon_set": 0,
@@ -1006,7 +1006,7 @@
   {
    "id": "dexterity38",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1015,7 +1015,7 @@
   {
    "id": "dexterity36",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1024,7 +1024,7 @@
   {
    "id": "blind5",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1033,7 +1033,7 @@
   {
    "id": "blind7",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
@@ -1042,11 +1042,74 @@
   {
    "id": "blind10",
    "level_interval": [
-    96,
+    89,
     100
    ],
    "weapon_set": 0,
    "additional_text": "<b>{#28 混亂攻擊} 主樹\n增加25%致盲效果\n增加25%對被致盲敵人的擊中傷害"
+  },
+  {
+   "id": "frenzy_charges3",
+   "level_interval": [
+    94,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 消耗狂怒球的傷害} 主樹\n若你在過去8秒內消耗了一顆狂怒球，增加傷害"
+  },
+  {
+   "id": "blind18",
+   "level_interval": [
+    95,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 對受致盲者的暴擊} 主樹"
+  },
+  {
+   "id": "blind16",
+   "level_interval": [
+    95,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 對受致盲者的暴擊} 主樹\n兩個小點，增加對被致盲敵人的擊中傷害"
+  },
+  {
+   "id": "criticals46",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 暴擊傷害} 主樹"
+  },
+  {
+   "id": "criticals91",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 暴擊傷害} 主樹"
+  },
+  {
+   "id": "criticals48",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 暴擊傷害} 主樹\n三個小點，各增加15%暴擊傷害加成"
+  },
+  {
+   "id": "criticals87",
+   "level_interval": [
+    100,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 暴擊傷害} 主樹\n增加15%暴擊傷害加成"
   },
   {
    "id": "AscendancyMonk3Notable5",

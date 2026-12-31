@@ -1,7 +1,7 @@
 {
- "name": "燃油點燃 Lv 86-96",
+ "name": "燃油點燃 Lv 86-100",
  "link": "https://davidwangty.github.io/poe2/kb/06-builds/oil-grenade-ignite-gemling-1.0.html",
- "description": "烈焰射擊加燃油擲彈的古靈軍團。#1-24 保留，#25-28 是退 4 補 8 後新增（Lv 86 用 109 點），#29-35 是 Lv 86-96。武器組 I = 烈焰射擊和疾射，武器組 II = 燃油擲彈，兩組鎖定同一把十字弓。",
+ "description": "烈焰射擊加燃油擲彈的古靈軍團。#1-24 保留，#25-28 是退 4 補 8 後新增（Lv 86 用 109 點），#29-35 是 Lv 86-96，#36-38 是 Lv 97-100。武器組 I = 烈焰射擊和疾射，武器組 II = 燃油擲彈，兩組鎖定同一把十字弓。",
  "ascendancy": "Mercenary3",
  "passives": [
   {
@@ -1301,6 +1301,42 @@
    "additional_text": "<b>{#35 十字弓：傷害} 主樹\n增加十字弓傷害"
   },
   {
+   "id": "jewel_slot1982",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#36 珠寶插槽} 主樹\n插稀有珠寶：點燃幅度和攻擊傷害\n沒有珠寶就沒有效果"
+  },
+  {
+   "id": "elemental_attacks5",
+   "level_interval": [
+    98,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#37 元素攻擊傷害} 主樹\n增加攻擊元素傷害"
+  },
+  {
+   "id": "crossbow2",
+   "level_interval": [
+    99,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#38 十字弓：傷害} 主樹"
+  },
+  {
+   "id": "crossbow3",
+   "level_interval": [
+    99,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#38 十字弓：傷害} 主樹\n兩個小點，增加十字弓傷害"
+  },
+  {
    "id": "AscendancyMercenary3Small1",
    "level_interval": [
     1,
@@ -1337,22 +1373,22 @@
    "additional_text": "進階奇術：技能品質"
   },
   {
-   "id": "AscendancyMercenary3Small7_",
+   "id": "AscendancyMercenary3Small2",
    "level_interval": [
     1,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "路上的小點"
+   "additional_text": "全部技能的品質 +2%"
   },
   {
-   "id": "AscendancyMercenary3Notable3",
+   "id": "AscendancyMercenary3Notable2",
    "level_interval": [
     1,
     100
    ],
    "weapon_set": 0,
-   "additional_text": "鑲嵌的寶石：看三色輔助的數量"
+   "additional_text": "植入寶石：選「+2全部具有力量需求的技能等級」"
   },
   {
    "id": "AscendancyMercenary3Small6",
@@ -1446,13 +1482,16 @@
     22,
     100
    ],
-   "additional_text": "18 級以上才沒有目標等級上限。",
+   "additional_text": "18 級以上才沒有目標等級上限。第 3 孔的增強詛咒是 Lv 96 之後才加。",
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemCursedGround"
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse"
     }
    ]
   },
@@ -1462,13 +1501,16 @@
     10,
     100
    ],
-   "additional_text": "30 精魂。",
+   "additional_text": "30 精魂，清晰 I 另外 10。",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
     },
     {
      "id": "Metadata/Items/Gems/SupportGemChaosMastery"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarity"
     }
    ]
   },

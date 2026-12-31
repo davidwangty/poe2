@@ -1,0 +1,15 @@
+Lv 96, 116 points | 503 | 0.0% | ehp 62338 | life 1504 es 4733 | phys 6345 fire 22661
+route Lv 94 +2200 | 514 | 2.3% | ehp 62071 | life 1478 es 4733 | phys 6319 fire 22568
+route Lv 95 +35689 | 525 | 4.5% | ehp 62204 | life 1491 es 4733 | phys 6332 fire 22614
+route Lv 96 +34543 | 558 | 10.9% | ehp 62553 | life 1525 es 4733 | phys 6366 fire 22736
+route Lv 97 +59390 | 575 | 14.3% | ehp 62676 | life 1537 es 4733 | phys 6378 fire 22779
+route Lv 98 +53539 | 592 | 17.8% | ehp 62809 | life 1550 es 4733 | phys 6391 fire 22825
+route Lv 99 +46705 | 609 | 21.2% | ehp 62933 | life 1562 es 4733 | phys 6403 fire 22868
+route Lv 100 +23374 | 627 | 24.7% | ehp 63066 | life 1575 es 4733 | phys 6416 fire 22914
+survival Lv 94 +62841 | 503 | 0.0% | ehp 65456 | life 1478 es 4883 | phys 6469 fire 23104
+survival Lv 95 +17367 | 503 | 0.0% | ehp 67554 | life 1491 es 5032 | phys 6631 fire 23682
+survival Lv 96 +12761 | 503 | 0.0% | ehp 69686 | life 1504 es 5182 | phys 6794 fire 24264
+survival Lv 97 +12249 | 503 | 0.0% | ehp 74176 | life 1516 es 5331 | phys 6955 fire 24839
+banner Lv 96, 116 points | 650 | 29.4% | ehp 62338 | life 1504 es 4733 | phys 6345 fire 22661
+banner Lv 96, 119 points | 721 | 43.4% | ehp 62553 | life 1525 es 4733 | phys 6366 fire 22736
+banner Lv 100, 123 points | 810 | 61.2% | ehp 63066 | life 1575 es 4733 | phys 6416 fire 22914

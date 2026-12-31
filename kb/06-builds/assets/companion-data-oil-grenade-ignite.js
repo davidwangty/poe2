@@ -1,12 +1,12 @@
-// Side panel data for the Oil Grenade + Incendiary Shot ignite Gemling Legionnaire guide, Lv 86 → 96, patch 1.0.1.
-// act 5 = Lv 86 (steps 1–5), act 6 = steps 6–9 and Lv 86–96. Numbers: kb/06-builds/research/oil-grenade-ignite-sources.md
+// Side panel data for the Oil Grenade + Incendiary Shot ignite Gemling Legionnaire guide, Lv 86 → 100, patch 1.0.1.
+// act 5 = Lv 86 (steps 1–5), act 6 = steps 6–9 and Lv 86–100. Numbers: kb/06-builds/research/oil-grenade-ignite-sources.md
 window.COMPANION_OIL_GRENADE = {
   buildId: 'oil-grenade-ignite',
   title: '速查',
   stages: [
     { label: '保留（Lv 86 已經有的）', short: '保留', act: 5, pts: 125 },
     { label: '退 4 補 8', short: '退 4 補 8', act: 5, pts: 133 },
-    { label: 'Lv 86–96', short: 'Lv 86–96', act: 6, pts: 144 },
+    { label: 'Lv 86–100', short: 'Lv 86–100', act: 6, pts: 148 },
   ],
   actSkills: {
     5: {
@@ -28,7 +28,7 @@ window.COMPANION_OIL_GRENADE = {
       items: [
         { name: '燃油擲彈 (Oil Grenade)', type: 'skill', tag: '19 級：Lv 84、80 力量、80 敏捷 · 只勾武器組 II', sups: ['增幅光環 II [T3]', '元素專注 [T3]', '進逼地面 [T2]', '短引線 I [T2]', '火焰同調 [T1]'], note: '元素專注讓它無法施加元素異常狀態。做完後 177 魔力，冷卻 1.72 秒。' },
         { name: '烈焰射擊 (Incendiary Shot)', type: 'skill', tag: '19 級：Lv 84、80 力量、80 敏捷 · 只勾武器組 I', sups: ['燐火 [T2]', '極速苦痛 II [T3]', '燒灼烈焰 III [T4]', '點燃 III [T5]', '火焰同調 [T1]'], note: '先開這顆的第 5 孔。做完後 97 魔力。打頂級頭目前，把燐火換成元素武裝 II，傷害 +8%／+23%。' },
-        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '品質 20%，用 4 顆寶石匠的稜鏡', sups: ['詛咒地面 [T3]', '效率 II [T4]'], note: '詛咒幅度多 10%，生效更快。力量不要低於 137，不然 18 級會變灰。' },
+        { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '品質 20%，用 4 顆寶石匠的稜鏡', sups: ['詛咒地面 [T3]', '效率 II [T4]'], note: '詛咒幅度多 10%，生效更快。力量不要低於 137，不然 18 級會變灰。Lv 96 之後開第 3 孔加增強詛咒，傷害 +5%，魔力 96 → 135。' },
       ],
     },
   },

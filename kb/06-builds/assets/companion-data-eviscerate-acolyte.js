@@ -1,4 +1,4 @@
-// Side panel data for the Eviscerate Acolyte guide, Lv 1 → 96, patch 1.0.1.
+// Side panel data for the Eviscerate Acolyte guide, Lv 1 → 100, patch 1.0.1.
 // Numbers: kb/06-builds/research/eviscerate-acolyte-sources.md
 window.COMPANION_EVISCERATE_ACOLYTE = {
   "buildId": "eviscerate-acolyte",
@@ -35,10 +35,10 @@ window.COMPANION_EVISCERATE_ACOLYTE = {
       "pts": 83
     },
     {
-      "label": "Lv 66–96",
-      "short": "Lv 66–96",
+      "label": "Lv 66–100",
+      "short": "Lv 66–100",
       "act": 6,
-      "pts": 116
+      "pts": 123
     }
   ],
   "actSkills": {

@@ -43,10 +43,10 @@ node calc/run.mjs trap shaman       # 只算這兩篇
 | `blade-vortex` | [飛刃風暴 追獵者](../kb/06-builds/acidic-concoction-pathfinder-1.0.md) | `bv-ladder3` | 打王時間，Lv 66／80／90 |
 | `infernalist` | [召喚軍團 獄火師](../kb/06-builds/infernalist-minion-army-1.0.md) | `inf6`、`inf-lv2` | 升級順序；練等的每一段 |
 | `shaman` | [召喚軍團 薩滿](../kb/06-builds/shaman-spirit-minion-army-1.0.md) | `sh-lad3`、`sh-lv2` | 升級順序；練等的每一段 |
-| `oil-grenade` | [燃油點燃 古靈軍團](../kb/06-builds/oil-grenade-ignite-gemling-1.0.md) | `guide3` | 升級順序和單件比較 |
+| `oil-grenade` | [燃油點燃 古靈軍團](../kb/06-builds/oil-grenade-ignite-gemling-1.0.md) | `guide3`、`lv100` | 升級順序和單件比較；Lv 97–100 的 4 點和輔助 |
 | `eviscerate-assassin` | [剔骨 刺客](../kb/06-builds/eviscerate-assassin-1.0.md) | `codes-check` | 三組公開代碼：用一次的傷害、疊滿的傷害、有效生命 |
-| `eviscerate-acolyte` | [剔骨 夏烏拉侍僧](../kb/06-builds/eviscerate-acolyte-1.0.md) | `ch-pub` | 三個階段的傷害和有效生命 |
-| `poison-spiral` | [毒螺旋弓 刺客](../kb/06-builds/poison-spiral-assassin-1.0.md) | `sv-pub` | 三個階段的傷害和有效生命 |
+| `eviscerate-acolyte` | [剔骨 夏烏拉侍僧](../kb/06-builds/eviscerate-acolyte-1.0.md) | `ch-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |
+| `poison-spiral` | [毒螺旋弓 刺客](../kb/06-builds/poison-spiral-assassin-1.0.md) | `sv-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |
 
 每次執行的參數寫在 [`runs.json`](runs.json)。
 

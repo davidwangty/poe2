@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-25; version=1.0.1; time=12 分鐘; for=用燃油擲彈加烈焰射擊、Lv 84 以上的古靈軍團 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=12 分鐘; for=用燃油擲彈加烈焰射擊、Lv 84 以上的古靈軍團 -->
 <!-- companion: companion-data-oil-grenade-ignite.js | OIL_GRENADE_TREE_DATA | COMPANION_OIL_GRENADE | oil-grenade-ignite-tree-data.js -->
 
 # 燃油點燃 古靈軍團：Lv 86 之後怎麼變強
@@ -172,6 +172,11 @@
 
 精魂 100 剛好用完：凋零光環 30、碎屑回收 30、藥草學 II 30、清晰 I 10。
 
+> [!TIP] Lv 96 之後：不用換，元素要害多插一顆
+> - **兩顆主技能的 10 顆輔助都不用換。** 每一孔都把全部輔助試過一次，沒有值得換的。[打頂級頭目](#打頂級頭目前)時一樣把燐火換成元素武裝 II。
+> - **元素要害開第 3 孔，加增強詛咒 (Heightened Curse)，** 約 <!--p:未切割的輔助寶石（等級 5）+低階工匠石-->7 崇高<!--/p-->。詛咒有效的那 9 秒，傷害再 +5%。原本兩顆留著。
+> - **代價是魔力：** 元素要害 96 → 135。碎片全中時還是回得比用得快。每次都只中一半的話，滿魔力從約 30 秒縮到 23 秒，之後每 14 秒要按一次魔力藥劑。常常缺魔力就先不加。
+
 <!-- details: 每顆寶石的等級、能力值需求和取得方式 -->
 
 用未切割的技能寶石（精魂技能用精魂寶石）按右鍵，在切割畫面選技能。**煉獄戰吼和裂地戰吼在「錘」分頁，凋零光環在「秘巫」分頁，碎屑回收在「匕首及陷阱」分頁**，都不在十字弓分頁。
@@ -209,11 +214,16 @@
 | 多重射擊 II (Multishot II) | −17%／−2% | — | 一次多用幾次冷卻，每顆傷害變少 |
 | 野性殘暴 II (Brutality II) | −34%／−4% | — | 元素傷害減半 |
 
+打王時換掉燐火的那一孔，也看過這兩顆：
+
+- **沙漏 (Hourglass)：** +10%／+28%，只比元素武裝 II（+8%／+23%）多一點，但烈焰射擊會多 10 秒冷卻。一發沒中，就要等 10 秒才能重射。
+- **火焰穿透 II (Fire Penetration II)：** 穿透只影響擊中，對點燃沒有用。
+
 <!-- /details -->
 
 ## 天賦
 
-圖上共 144 點：主樹 96、武器組 I 24、武器組 II 24。兩組武器點數只算多的那一組，所以 Lv 96 剛好用完 120 點。
+圖上共 148 點：主樹 100、武器組 I 24、武器組 II 24。兩組武器點數只算多的那一組，所以 Lv 96 用 120 點，Lv 100 用 124 點。這包含 1 點終局獎勵，例如[天選之所](../05-endgame/mapping-roadmap-1.0.md)那一點；還沒拿到的話，最後一點先不點。
 
 ![燃油點燃古靈軍團天賦路線](assets/oil-grenade-ignite-gemling-1.0-tree.svg)
 
@@ -300,6 +310,24 @@
 - 到 Lv 96，同樣的裝備是 629 萬／215 萬，有效生命不變。
 - **你有 5 點以上可以用，#29 現在就能點。**
 - **常常死的話，先點 緩和防禦 (Tempered Defences)**，路線外的替代選擇，4 點。有效生命 +6%，傷害晚 4 級才補上。
+
+<!-- tab: 4. Lv 97–100 -->
+
+每升一級點一點，照這個順序。四點都用主樹的點數，不用退點。右邊是累計多的傷害，從 Lv 96 點完 #35 開始算。
+
+<!-- compact -->
+| # | 等級 | 點哪個 | 從哪裡接 | 傷害累計 |
+| --- | --- | --- | --- | --- |
+| 36 | 97 | 珠寶插槽<br><small>[Jewel] Socket</small> | 容錯裝置 (Tolerant Equipment) 正下方，隔壁就是 | +4% |
+| 37 | 98 | 元素攻擊傷害<br><small>Elemental Attack Damage</small> | #34 最後一個小點的下面，+12% | +6% |
+| 38 | 99 | 十字弓：傷害<br><small>Crossbow Damage</small> | #35 那個小點的右邊，+12% | +7% |
+| 38 | 100 | 十字弓：傷害<br><small>Crossbow Damage</small> | 同一排再往右一個，+12% | +9% |
+
+- **先買珠寶再點 #36，空的插槽沒有效果。** 要有點燃幅度 9% 以上、攻擊傷害 8% 以上，[1 崇高起](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3791899485%22%2C%22value%22%3A%7B%22min%22%3A9%7D%2C%22disabled%22%3Afalse%7D%5D%7D%2C%7B%22type%22%3A%22count%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2843214518%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_1839076647%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3141070085%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_387439868%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3962278098%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_427684353%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22jewel%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。
+- 到 Lv 100，同樣的裝備是 686 萬／234 萬。有效生命 11,333 → 11,496，全部來自升級加的生命，這 4 點不加生存。
+- **不想買珠寶，** 就把 #36 換成投射物傷害 (Projectile Damage) 小點，路線外的替代選擇。從水晶靈藥 (Crystal Elixir) 4 點外的力量屬性點往右接。4 點合計變成 +6%。
+- **怕死掉經驗，** 4 點改拿 緩和防禦 (Tempered Defences)，路線外的替代選擇。從狂怒之血 (Blood of Rage) 3 點外的力量屬性點往下接。有效生命 +6%，一次能承受的物理傷害 +2%，但傷害 0%。
+- 輔助寶石要不要跟著改，看[技能與輔助](#技能與輔助)。
 
 <!-- /tabs -->
 

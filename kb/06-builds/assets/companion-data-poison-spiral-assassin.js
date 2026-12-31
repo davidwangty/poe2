@@ -1,4 +1,4 @@
-// Side panel data for the Poison Spiral Volley Assassin guide, Lv 1 → 96, patch 1.0.1.
+// Side panel data for the Poison Spiral Volley Assassin guide, Lv 1 → 100, patch 1.0.1.
 // Numbers: kb/06-builds/research/poison-spiral-assassin-sources.md
 window.COMPANION_POISON_SPIRAL_ASSASSIN = {
   "buildId": "poison-spiral-assassin",
@@ -35,10 +35,10 @@ window.COMPANION_POISON_SPIRAL_ASSASSIN = {
       "pts": 80
     },
     {
-      "label": "Lv 66–96",
-      "short": "Lv 66–96",
+      "label": "Lv 66–100",
+      "short": "Lv 66–100",
       "act": 6,
-      "pts": 116
+      "pts": 123
     }
   ],
   "actSkills": {

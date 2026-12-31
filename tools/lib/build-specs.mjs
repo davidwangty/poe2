@@ -461,7 +461,7 @@ export const BUILDS = [
     ],
   },
   {
-    // 以一隻 Lv 86 實際角色的天賦為起點：保留 81 點裡的 78 點，退 4 補 8，再加 Lv 86–96 的 11 點。用 tools/pob-headless 逐點試算，
+    // 以一隻 Lv 86 實際角色的天賦為起點：保留 81 點裡的 78 點，退 4 補 8，再加 Lv 86–96 的 11 點和 Lv 97–100 的 4 點（calc/oil-grenade/lv100.mjs）。用 tools/pob-headless 逐點試算，
     // 分數 = 點燃模型的傷害（樂觀和保守兩種算法的平均）加有效生命。模型和每一步的數字：kb/06-builds/research/oil-grenade-ignite-sources.md
     // ws: 1 = 武器組 I（烈焰射擊、疾射）、2 = 武器組 II（燃油擲彈）。兩組用同一把十字弓。
     slug: 'oil-grenade-ignite',
@@ -473,16 +473,16 @@ export const BUILDS = [
     md: 'kb/06-builds/oil-grenade-ignite-gemling-1.0.md',
     html: 'kb/06-builds/oil-grenade-ignite-gemling-1.0.html',
     planner: {
-      file: 'oil-grenade-ignite-lv86-96.build', name: '燃油點燃 Lv 86-96', ascendancy: 'Mercenary3', link: 'https://davidwangty.github.io/poe2/kb/06-builds/oil-grenade-ignite-gemling-1.0.html',
-      description: '烈焰射擊加燃油擲彈的古靈軍團。#1-24 保留，#25-28 是退 4 補 8 後新增（Lv 86 用 109 點），#29-35 是 Lv 86-96。武器組 I = 烈焰射擊和疾射，武器組 II = 燃油擲彈，兩組鎖定同一把十字弓。',
-      levels: { s1: 1, s2: 86, 29: 86, 30: 87, 31: 90, 32: 92, 33: 93, 34: 94, 35: 96 },
-      ascendancyNodes: [{ id: 34882, from: 1, text: '路上的小點' }, { id: 11641, from: 1, text: '結晶美德：高尚禦盾' }, { id: 45248, from: 1, text: '路上的小點' }, { id: 14429, from: 1, text: '進階奇術：技能品質' }, { id: 3084, from: 1, text: '路上的小點' }, { id: 30996, from: 1, text: '鑲嵌的寶石：看三色輔助的數量' }, { id: 1442, from: 1, text: '路上的小點' }, { id: 53108, from: 1, text: '應變能力：技能寶石只看最高的能力值' }],
+      file: 'oil-grenade-ignite-lv86-96.build', name: '燃油點燃 Lv 86-100', ascendancy: 'Mercenary3', link: 'https://davidwangty.github.io/poe2/kb/06-builds/oil-grenade-ignite-gemling-1.0.html',
+      description: '烈焰射擊加燃油擲彈的古靈軍團。#1-24 保留，#25-28 是退 4 補 8 後新增（Lv 86 用 109 點），#29-35 是 Lv 86-96，#36-38 是 Lv 97-100。武器組 I = 烈焰射擊和疾射，武器組 II = 燃油擲彈，兩組鎖定同一把十字弓。',
+      levels: { s1: 1, s2: 86, 29: 86, 30: 87, 31: 90, 32: 92, 33: 93, 34: 94, 35: 96, 36: 97, 37: 98, 38: 99 },
+      ascendancyNodes: [{ id: 34882, from: 1, text: '路上的小點' }, { id: 11641, from: 1, text: '結晶美德：高尚禦盾' }, { id: 45248, from: 1, text: '路上的小點' }, { id: 14429, from: 1, text: '進階奇術：技能品質' }, { id: 55582, from: 1, text: '全部技能的品質 +2%' }, { id: 60287, from: 1, text: '植入寶石：選「+2全部具有力量需求的技能等級」' }, { id: 1442, from: 1, text: '路上的小點' }, { id: 53108, from: 1, text: '應變能力：技能寶石只看最高的能力值' }],
       skills: [
         { en: 'Oil Grenade', from: 31, text: '只勾武器組 II。18 級要 Lv 78，19 級要 Lv 84。', supports: ['Magnified Area II', 'Elemental Focus', 'Encroaching Ground', 'Short Fuse I', 'Fire Attunement'] },
         { en: 'Incendiary Shot', from: 6, text: '只勾武器組 I。5 層熱能、站 4 公尺內才射。', supports: ['Wildfire', 'Swift Affliction II', 'Searing Flame III', 'Ignite III', 'Fire Attunement'] },
         { en: 'Rapid Shot', from: 14, text: '只勾武器組 I。只拿來累積熱能，5 級就好。', supports: ['Rapid Attacks I', 'Immolate'] },
-        { en: 'Elemental Weakness', from: 22, text: '18 級以上才沒有目標等級上限。', supports: ['Cursed Ground', 'Magnified Area II'] },
-        { en: 'Withering Presence', from: 10, text: '30 精魂。', supports: ['Prolonged Duration II', 'Chaos Mastery'] },
+        { en: 'Elemental Weakness', from: 22, text: '18 級以上才沒有目標等級上限。第 3 孔的增強詛咒是 Lv 96 之後才加。', supports: ['Cursed Ground', 'Efficiency II', 'Heightened Curse'] },
+        { en: 'Withering Presence', from: 10, text: '30 精魂，清晰 I 另外 10。', supports: ['Prolonged Duration II', 'Chaos Mastery', 'Clarity I'] },
         { en: 'Scrap Collector', from: 10, text: '30 精魂。', supports: ['Harmonic Remnants II', 'Abundant Remnants I'] },
         { en: 'Infernal Cry', from: 41, text: '不用按。裝著就多 2 個力量碎片上限。' },
         { en: 'Seismic Cry', from: 41, text: '不用按。裝著就多 2 個力量碎片上限。' },
@@ -493,7 +493,7 @@ export const BUILDS = [
         'Flask 1': { text: '恢復量增加 71% 以上，不要「扣除魔力」的詞綴' }, 'Charm 1': { text: '解凍護符' },
       },
     },
-    svg: { out: 'kb/06-builds/assets/oil-grenade-ignite-gemling-1.0-tree.svg', title: 'PoE2 1.0 燃油點燃古靈軍團 (Oil Grenade Ignite Gemling) — Lv 86 → 96 路線', stageNames: { 1: '保留：已經有的點', 2: '退 4 補 8：現在就做', 3: 'Lv 86 → 96 再加' } },
+    svg: { out: 'kb/06-builds/assets/oil-grenade-ignite-gemling-1.0-tree.svg', title: 'PoE2 1.0 燃油點燃古靈軍團 (Oil Grenade Ignite Gemling) — Lv 86 → 100 路線', stageNames: { 1: '保留：已經有的點', 2: '退 4 補 8：現在就做', 3: 'Lv 86 → 100 再加' } },
     targets: [
       { nodeId: '44605', name: 'Remorseless', zhName: '殘酷無情', label: '殘酷無情 (投射物傷害+15%)', zhStats: ['增加 15% 投射物傷害', '增加 30% 對 2 公尺內敵人的暈眩累積', '+5 力量與敏捷'], stage: 1, act: 5, nodes: [59915, 2455, 48588, 13081, 44605] },
       { nodeId: '41210', name: 'Ricochet', zhName: '彈射', label: '彈射 (投射物傷害+15%)', zhStats: ['增加 15% 投射物傷害', '投射物有 10% 機率從地形額外連鎖一次'], stage: 1, act: 5, nodes: [8092, 59028, 41210] },
@@ -530,6 +530,9 @@ export const BUILDS = [
       { nodeId: '42794', name: 'Elemental Attack Damage', zhName: '元素攻擊傷害', label: '元素攻擊傷害小點', zhStats: ['增加攻擊元素傷害'], stage: 3, act: 6, nodes: [42794] },
       { nodeId: '56818', name: 'Elemental Attack Damage', zhName: '元素攻擊傷害', label: '元素攻擊傷害小點 2 個', zhStats: ['兩個小點，增加攻擊元素傷害'], stage: 3, act: 6, nodes: [62510, 56818] },
       { nodeId: '3717', name: 'Crossbow Damage', zhName: '十字弓：傷害', label: '十字弓傷害小點', zhStats: ['增加十字弓傷害'], stage: 3, act: 6, nodes: [3717] },
+      { nodeId: '36044', name: '[Jewel] Socket', zhName: '珠寶插槽', label: '珠寶插槽 (點燃幅度珠寶)', zhStats: ['插稀有珠寶：點燃幅度和攻擊傷害', '沒有珠寶就沒有效果'], stage: 3, act: 6, nodes: [36044] },
+      { nodeId: '51336', name: 'Elemental Attack Damage', zhName: '元素攻擊傷害', label: '元素攻擊傷害小點 (Lv 98)', zhStats: ['增加攻擊元素傷害'], stage: 3, act: 6, nodes: [51336] },
+      { nodeId: '44430', name: 'Crossbow Damage', zhName: '十字弓：傷害', label: '十字弓傷害小點 2 個 (Lv 99-100)', zhStats: ['兩個小點，增加十字弓傷害'], stage: 3, act: 6, nodes: [19998, 44430] },
     ],
   },
   {
@@ -612,9 +615,9 @@ export const BUILDS = [
     md: 'kb/06-builds/poison-spiral-assassin-1.0.md',
     html: 'kb/06-builds/poison-spiral-assassin-1.0.html',
     planner: {
-      file: 'poison-spiral-assassin-lv1-96.build', name: '毒螺旋弓刺客 Lv 1-96', ascendancy: 'Shadow1', link: 'https://davidwangty.github.io/poe2/kb/06-builds/poison-spiral-assassin-1.0.html',
-      description: 'Lv 1-64 用毒爆箭矢，Lv 65 換成螺旋之弦。武器組 I = 滅世，武器組 II = 兩把綠獠牙。Lv 96 有 116 點，剛好點完。',
-      levels: {"1":1,"2":6,"3":10,"4":18,"5":22,"6":27,"7":28,"8":30,"9":30,"10":34,"11":36,"12":38,"13":48,"14":48,"15":53,"16":56,"17":58,"18":67,"19":69,"20":70,"21":73,"22":79,"23":81,"24":83,"25":85,"26":91,"27":96},
+      file: 'poison-spiral-assassin-lv1-96.build', name: '毒螺旋弓刺客 Lv 1-100', ascendancy: 'Shadow1', link: 'https://davidwangty.github.io/poe2/kb/06-builds/poison-spiral-assassin-1.0.html',
+      description: 'Lv 1-64 用毒爆箭矢，Lv 65 換成螺旋之弦。武器組 I = 滅世，武器組 II = 兩把綠獠牙。主路線 116 點，Lv 93 點完。Lv 94-100 再加 7 點，共 123 點。',
+      levels: {"1":1,"2":6,"3":10,"4":18,"5":22,"6":27,"7":28,"8":30,"9":30,"10":34,"11":36,"12":38,"13":48,"14":48,"15":53,"16":56,"17":58,"18":66,"19":66,"20":67,"21":68,"22":71,"23":77,"24":79,"25":81,"26":83,"27":89,"28":94,"29":97,"30":98,"31":100},
       ascendancyNodes: [{ id: 12799, from: 22, text: '死神之觸：對稀有和傳奇敵人 15% 更多傷害' }, { id: 1053, from: 38, text: '普洛斯彼羅之刃：裝 2 枚金幣' }, { id: 29307, from: 60, text: '魂魄蒐集者' }, { id: 11312, from: 65, text: '步入陰影：最後才點' }],
       skills: [
         { en: 'Poisonburst Arrow', from: 1, text: 'Lv 1-64 清小怪的主力。', supports: ['Escalating Poison'] },
@@ -637,7 +640,7 @@ export const BUILDS = [
         Amulet: { text: '投射物技能等級、精魂 40 以上，塗油澤洛克之贈' }, Helmet: { text: '能量護盾 480 以上、抗性' }, Boots: { text: '能量護盾、移動速度、抗性' },
       },
     },
-    svg: { out: 'kb/06-builds/assets/poison-spiral-assassin-1.0-tree.svg', title: 'PoE2 1.0 毒螺旋弓刺客 (Poison Spiral Volley Assassin) — Lv 1 → 96 路線', stageNames: { 1: '毒爆箭前期', 2: '到 Lv 65 換裝', 3: 'Lv 66 → 96' } },
+    svg: { out: 'kb/06-builds/assets/poison-spiral-assassin-1.0-tree.svg', title: 'PoE2 1.0 毒螺旋弓刺客 (Poison Spiral Volley Assassin) — Lv 1 → 100 路線', stageNames: { 1: '毒爆箭前期', 2: '到 Lv 65 換裝', 3: 'Lv 66 → 100' } },
     targets: [
       { nodeId: '49220', name: "Nimble Hands", zhName: '靈巧雙手', label: "靈巧雙手 (增加8%技能速度)", zhStats: ["增加8%技能速度","+5點敏捷與智慧"], stage: 1, act: 1, nodes: [10364,42857,7576,33866,49220] },
       { nodeId: '34233', name: "Careful Planning", zhName: '審慎計畫', label: "審慎計畫 (增加5%技能速度)", zhStats: ["增加5%技能速度","增加15%冷卻時間恢復率"], stage: 1, act: 1, nodes: [14725,34233] },
@@ -666,6 +669,10 @@ export const BUILDS = [
       { nodeId: '51213', name: "Wasting", zhName: '虛耗', label: "虛耗 (增加15%敵人身上的傷害型異)", zhStats: ["增加15%敵人身上的傷害型異常狀態持續時間","增加30%對受異常狀態影響的敵人的擊中傷害"], stage: 3, act: 6, nodes: [64747,51213] },
       { nodeId: '55', name: "Fast Acting Toxins", zhName: '速效毒素', label: "速效毒素 (傷害型異常狀態造成傷害加速1)", zhStats: ["傷害型異常狀態造成傷害加速12%"], stage: 3, act: 6, nodes: [1773,40918,36298,8510,13030,55] },
       { nodeId: '17955', name: "Careful Consideration", zhName: '小心翼翼', label: "小心翼翼 (若你近期被擊中，減少30%閃)", zhStats: ["若你近期被擊中，減少30%閃避值","若你近期沒有被擊中，增加100%閃避值"], stage: 3, act: 6, nodes: [61976,18923,46402,37220,17955] },
+      { nodeId: '34543', name: "The Frenzied Bear", zhName: '狂暴熊', label: "狂暴熊 (狂怒球後增加25%傷害)", zhStats: ["若你在過去8秒內消耗了一顆狂怒球，增加25%傷害","若你在過去8秒內消耗了一顆狂怒球，增加5%技能速度","+10力量"], stage: 3, act: 6, nodes: [2200,35689,34543] },
+      { nodeId: '59390', name: "Damage if Consumed Frenzy Charge", zhName: '消耗狂怒球的傷害', label: "消耗狂怒球的傷害小點 (Lv 97)", zhStats: ["若你在過去8秒內消耗了一顆狂怒球，增加傷害"], stage: 3, act: 6, nodes: [59390] },
+      { nodeId: '46705', name: "Projectile Damage if Melee Hit", zhName: '近戰擊中時為投射物傷害', label: "近戰後投射物傷害小點 2 個 (Lv 98-99)", zhStats: ["兩個小點，增加投射物傷害","要在過去8秒內以近戰擊中"], stage: 3, act: 6, nodes: [53539,46705] },
+      { nodeId: '23374', name: "Faster Poison", zhName: '中毒持續時間', label: "中毒加速小點 (Lv 100)", zhStats: ["你造成的中毒傷害加速"], stage: 3, act: 6, nodes: [23374] },
     ],
   },
   {
@@ -679,9 +686,9 @@ export const BUILDS = [
     md: 'kb/06-builds/eviscerate-acolyte-1.0.md',
     html: 'kb/06-builds/eviscerate-acolyte-1.0.html',
     planner: {
-      file: 'eviscerate-acolyte-lv1-96.build', name: '剔骨侍僧 Lv 1-96', ascendancy: 'Monk3', link: 'https://davidwangty.github.io/poe2/kb/06-builds/eviscerate-acolyte-1.0.html',
-      description: 'Lv 1-64 用細杖，Lv 65 換成雙持仁的剔骨。武器組 I = 兩把仁，武器組 II = 兩把綠獠牙。Lv 96 有 116 點，剛好點完。',
-      levels: {"1":1,"2":6,"3":13,"4":18,"5":25,"6":35,"7":35,"8":36,"9":36,"10":42,"11":44,"12":48,"13":50,"14":50,"15":51,"16":55,"17":57,"18":63,"19":69,"20":72,"21":76,"22":80,"23":82,"24":83,"25":87,"26":88,"27":91,"28":96},
+      file: 'eviscerate-acolyte-lv1-96.build', name: '剔骨侍僧 Lv 1-100', ascendancy: 'Monk3', link: 'https://davidwangty.github.io/poe2/kb/06-builds/eviscerate-acolyte-1.0.html',
+      description: 'Lv 1-64 用細杖，Lv 65 換成雙持仁的剔骨。武器組 I = 兩把仁，武器組 II = 兩把綠獠牙。主路線 116 點，Lv 93 點完。Lv 94-100 再加 7 點，共 123 點。',
+      levels: {"1":1,"2":6,"3":13,"4":18,"5":25,"6":35,"7":35,"8":36,"9":36,"10":42,"11":44,"12":48,"13":50,"14":50,"15":51,"16":55,"17":57,"18":63,"19":66,"20":67,"21":70,"22":74,"23":78,"24":80,"25":81,"26":85,"27":86,"28":89,"29":94,"30":95,"31":97,"32":100},
       ascendancyNodes: [{ id: 50098, from: 22, text: '第 1 次昇華，夢醒：給遁入裂痕' }, { id: 11771, from: 38, text: '第 2 次昇華' }, { id: 52395, from: 38, text: '清晰夢境：選紫炎' }, { id: 47344, from: 60, text: '第 3 次昇華' }, { id: 3781, from: 60, text: '混沌絲線：選感電機率' }, { id: 24475, from: 65, text: '第 4 次昇華' }, { id: 59759, from: 65, text: '夏烏拉之禮：混沌抗性加倍' }],
       skills: [
         { en: 'Falling Thunder', from: 1, text: 'Lv 14 前的主力。', supports: ['Rapid Attacks I'] },
@@ -703,7 +710,7 @@ export const BUILDS = [
         Amulet: { text: '日耀項鍊，精魂合計 51 以上，塗油反抗' }, Helmet: { text: '能量護盾、生命、混沌抗性 17%' }, Gloves: { text: '生命、抗性' }, Boots: { text: '生命、移動速度、混沌抗性 17%' },
       },
     },
-    svg: { out: 'kb/06-builds/assets/eviscerate-acolyte-1.0-tree.svg', title: 'PoE2 1.0 剔骨侍僧 (Eviscerate Acolyte) — Lv 1 → 96 路線', stageNames: { 1: '細杖前期', 2: '到 Lv 65 換裝', 3: 'Lv 66 → 96' } },
+    svg: { out: 'kb/06-builds/assets/eviscerate-acolyte-1.0-tree.svg', title: 'PoE2 1.0 剔骨侍僧 (Eviscerate Acolyte) — Lv 1 → 100 路線', stageNames: { 1: '細杖前期', 2: '到 Lv 65 換裝', 3: 'Lv 66 → 100' } },
     targets: [
       { nodeId: '49220', name: "Flow Like Water", zhName: '行雲流水', label: "行雲流水 (增加8%技能速度)", zhStats: ["增加8%技能速度","+5點敏捷與智慧"], stage: 1, act: 1, nodes: [10364,42857,7576,33866,49220] },
       { nodeId: '34233', name: "Flow State", zhName: '戰鬥節奏', label: "戰鬥節奏 (增加5%技能速度)", zhStats: ["增加5%技能速度","增加15%魔力回復率"], stage: 1, act: 1, nodes: [14725,34233] },
@@ -733,6 +740,10 @@ export const BUILDS = [
       { nodeId: '31683', name: "[Jewel] Socket", zhName: '珠寶插槽 ③', label: "珠寶插槽 ③ (放一顆珠寶)", zhStats: ["放一顆珠寶"], stage: 3, act: 6, nodes: [31683] },
       { nodeId: '58426', name: "Pocket Sand", zhName: '口袋藏沙', label: "口袋藏沙 (增加50%致盲效果)", zhStats: ["增加50%致盲效果"], stage: 3, act: 6, nodes: [1801,60,58426] },
       { nodeId: '38459', name: "Disorientation", zhName: '混亂攻擊', label: "混亂攻擊 (增加25%致盲效果)", zhStats: ["增加25%致盲效果","增加25%對被致盲敵人的擊中傷害"], stage: 3, act: 6, nodes: [29517,65009,61373,5988,38459] },
+      { nodeId: '59390', name: "Damage if Consumed Frenzy Charge", zhName: '消耗狂怒球的傷害', label: "消耗狂怒球的傷害小點 (Lv 94)", zhStats: ["若你在過去8秒內消耗了一顆狂怒球，增加傷害"], stage: 3, act: 6, nodes: [59390] },
+      { nodeId: '53471', name: "Critical vs Blinded", zhName: '對受致盲者的暴擊', label: "對被致盲敵人的傷害小點 2 個 (Lv 95-96)", zhStats: ["兩個小點，增加對被致盲敵人的擊中傷害"], stage: 3, act: 6, nodes: [11871,53471] },
+      { nodeId: '45609', name: "Critical Damage", zhName: '暴擊傷害', label: "暴擊傷害小點 3 個 (Lv 97-99)", zhStats: ["三個小點，各增加15%暴擊傷害加成"], stage: 3, act: 6, nodes: [39569,3458,45609] },
+      { nodeId: '29959', name: "Critical Damage", zhName: '暴擊傷害', label: "暴擊傷害小點 (Lv 100)", zhStats: ["增加15%暴擊傷害加成"], stage: 3, act: 6, nodes: [29959] },
     ],
   },
 ];
