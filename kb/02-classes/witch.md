@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看女巫每個昇華節點原文的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=查詢用; for=想選昇華，或想看女巫每個昇華節點原文的人 -->
 
 # 女巫 (Witch)
 
@@ -7,7 +7,7 @@
 
 | 昇華 | 人氣 | 我們的攻略 |
 | --- | --- | --- |
-| [獄火師](#獄火師-infernalist) | poe.ninja 5.4%，第 7 名 | [召喚軍團](../06-builds/infernalist-minion-army-1.0.md) |
+| [獄火師](#獄火師-infernalist) | poe.ninja 5.3%，第 7 名 | [召喚軍團](../06-builds/infernalist-minion-army-1.0.md) |
 | [血法師](#血法師-blood-mage) | 不在前 10 名 | — |
 | [巫妖](#巫妖-lich) | 不在前 10 名 | — |
 | [深淵妖巫](#深淵妖巫-abyssal-lich) | 和巫妖一起算 | — |

@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看決鬥者每個昇華節點原文的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=查詢用; for=想選昇華，或想看決鬥者每個昇華節點原文的人 -->
 
 # 決鬥者 (Duelist)
 
@@ -7,8 +7,8 @@
 
 | 昇華 | 人氣 | 我們的攻略 |
 | --- | --- | --- |
-| [萬兵之主](#萬兵之主-master-at-arms) | poe.ninja 23.1%，第 1 名 | — |
-| [斷罪驍騎](#斷罪驍騎-knight) | poe.ninja 5.5%，第 5 名 | — |
+| [萬兵之主](#萬兵之主-master-at-arms) | poe.ninja 23.0%，第 1 名 | — |
+| [斷罪驍騎](#斷罪驍騎-knight) | poe.ninja 6.1%，第 4 名 | — |
 
 > [!TIP] 怎麼看下面的表
 > - 昇華點最多 8 點。「總共」是從起點走到這個大點要花的點數，包含路上的小點。

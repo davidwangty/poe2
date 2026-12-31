@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看遊俠每個昇華節點原文的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=查詢用; for=想選昇華，或想看遊俠每個昇華節點原文的人 -->
 
 # 遊俠 (Ranger)
 
@@ -7,7 +7,7 @@
 
 | 昇華 | 人氣 | 我們的攻略 |
 | --- | --- | --- |
-| [銳眼](#銳眼-deadeye) | poe.ninja 5.5%，第 6 名 | — |
+| [銳眼](#銳眼-deadeye) | poe.ninja 5.4%，第 6 名 | — |
 | [追獵者](#追獵者-pathfinder) | 不在前 10 名 | [毒爆箭](../06-builds/poisonburst-arrow-pathfinder-1.0.md)、[飛刃風暴](../06-builds/acidic-concoction-pathfinder-1.0.md) |
 
 > [!TIP] 怎麼看下面的表

@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看戰士每個昇華節點原文的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=查詢用; for=想選昇華，或想看戰士每個昇華節點原文的人 -->
 
 # 戰士 (Warrior)
 
@@ -7,7 +7,7 @@
 
 | 昇華 | 人氣 | 我們的攻略 |
 | --- | --- | --- |
-| [泰坦](#泰坦-titan) | poe.ninja 4.5%，第 8 名 | — |
+| [泰坦](#泰坦-titan) | poe.ninja 4.6%，第 8 名 | — |
 | [戰爭使者](#戰爭使者-warbringer) | 不在前 10 名 | — |
 | [奇塔弗工匠](#奇塔弗工匠-smith-of-kitava) | 不在前 10 名 | — |
 

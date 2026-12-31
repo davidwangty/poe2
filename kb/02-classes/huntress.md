@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看女獵人每個昇華節點原文的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=查詢用; for=想選昇華，或想看女獵人每個昇華節點原文的人 -->
 
 # 女獵人 (Huntress)
 
@@ -9,7 +9,7 @@
 | --- | --- | --- |
 | [亞馬遜](#亞馬遜-amazon) | 不在前 10 名 | — |
 | [魂靈行者](#魂靈行者-spirit-walker) | 不在前 10 名 | — |
-| [儀式行者](#儀式行者-ritualist) | poe.ninja 3.5%，第 10 名 | — |
+| [儀式行者](#儀式行者-ritualist) | poe.ninja 3.8%，第 10 名 | — |
 
 > [!TIP] 怎麼看下面的表
 > - 昇華點最多 8 點。「總共」是從起點走到這個大點要花的點數，包含路上的小點。

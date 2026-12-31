@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看暗影刺客每個昇華節點原文的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=查詢用; for=想選昇華，或想看暗影刺客每個昇華節點原文的人 -->
 
 # 暗影刺客 (Shadow)
 
@@ -7,8 +7,8 @@
 
 | 昇華 | 人氣 | 我們的攻略 |
 | --- | --- | --- |
-| [刺客](#刺客-assassin) | poe.ninja 4.5%，第 9 名 | — |
-| [潛伏者](#潛伏者-infiltrator) | poe.ninja 8.5%，第 3 名 | [滅世螺旋弓](../06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)、[毒氣箭漩渦](../06-builds/gas-arrow-vortex-infiltrator-1.0.md)、[陷阱](../06-builds/infiltrator-trap-1.0.md) |
+| [刺客](#刺客-assassin) | poe.ninja 4.5%，第 9 名 | [剔骨](../06-builds/eviscerate-assassin-1.0.md)、[毒螺旋弓](../06-builds/poison-spiral-assassin-1.0.md) |
+| [潛伏者](#潛伏者-infiltrator) | poe.ninja 8.4%，第 3 名 | [滅世螺旋弓](../06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)、[毒氣箭漩渦](../06-builds/gas-arrow-vortex-infiltrator-1.0.md)、[陷阱](../06-builds/infiltrator-trap-1.0.md) |
 
 > [!TIP] 怎麼看下面的表
 > - 昇華點最多 8 點。「總共」是從起點走到這個大點要花的點數，包含路上的小點。

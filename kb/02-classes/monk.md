@@ -1,5 +1,5 @@
 <!-- 由 node tools/cli.mjs gen-classes 產生，請改 tools/lib/gen-classes.mjs -->
-<!-- meta: updated=2026-12-25; version=1.0.1; time=查詢用; for=想選昇華，或想看僧侶每個昇華節點原文的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=查詢用; for=想選昇華，或想看僧侶每個昇華節點原文的人 -->
 
 # 僧侶 (Monk)
 
@@ -9,7 +9,7 @@
 | --- | --- | --- |
 | [武聖](#武聖-martial-artist) | 不在前 10 名 | — |
 | [祈靈者](#祈靈者-invoker) | 不在前 10 名 | — |
-| [夏烏拉侍僧](#夏烏拉侍僧-acolyte-of-chayula) | poe.ninja 14.0%，第 2 名 | — |
+| [夏烏拉侍僧](#夏烏拉侍僧-acolyte-of-chayula) | poe.ninja 13.9%，第 2 名 | [剔骨](../06-builds/eviscerate-acolyte-1.0.md) |
 
 > [!TIP] 怎麼看下面的表
 > - 昇華點最多 8 點。「總共」是從起點走到這個大點要花的點數，包含路上的小點。
