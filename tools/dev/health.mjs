@@ -1,11 +1,11 @@
-// Health check of a character or a published build against data/rules.json: what is broken, what is missing, what to know about everything it uses.
+// Health check of a character or a published build against data/rules.json: what is broken, what is missing, directions to think in, what to know about everything it uses.
 //   node tools/dev/health.mjs <build.xml | file with a PoB code | guide name> [--full]      --full: every rule about the build with its page, and the official limits of all its parts
 //   node tools/dev/health.mjs --all [--errors]                                              only the findings (or only what does not work), for every published PoB code
 // Exit code 1 when something does not work. Change or add a rule: data/rules.json (fields: tools/lib/rules.mjs).
 import fs from 'node:fs';
 import { startPob, startPool, guideBuilds, codeToXml, readBuild } from '../pob-headless/pob.mjs';
 import { readCharacter } from '../pob-headless/character.mjs';
-import { loadRules, broken, rulesFor, titleOf } from '../lib/rules.mjs';
+import { loadRules, broken, ideasFor, rulesFor, titleOf } from '../lib/rules.mjs';
 import { records, exact } from '../lib/records.mjs';
 
 const args = process.argv.slice(2), full = args.includes('--full'), what = args.find((a) => !a.startsWith('--'));
@@ -40,6 +40,7 @@ if (args.includes('--all')) {
   try {
     const c = await readCharacter(pob, readBuild(what)), found = findings(c), ids = new Set(found.map((f) => f.id)), about = rulesFor(c, rules).filter((r) => !ids.has(r.id));
     console.log(`${both(c.ascendancy || c.class)} ${c.level} 級，${c.points} 點天賦\n\n## 有問題的地方`); print(found); bad = found.filter((f) => f.severity === 'error').length;
+    const ideas = ideasFor(c, rules); if (ideas.length) console.log(`\n## 可以想的方向（${ideas.length}），不是錯誤\n${ideas.map(({ rule: r, where }) => `- ${titleOf(r)}：${r.fact}。代價：${r.catch}${where.length ? ` ← ${where.join('；')}` : ''}${full && r.page ? ` → ${r.page}` : ''}`).join('\n')}`);
     for (const [kinds, title] of [[['needs', 'cost', 'spirit', 'only', 'skill', 'gear', 'law'], '用到的東西要記得'], [['pob'], 'PoB 算不準的地方'], [['open'], '還沒有答案']]) {
       const l = about.filter((r) => kinds.includes(r.kind)); if (l.length) console.log(`\n## ${title}（${l.length}）\n${l.map((r) => `- ${titleOf(r)}：${[r.fact, r.catch].filter(Boolean).join('。')}${full && r.page ? ` → ${r.page}` : ''}`).join('\n')}`);
     }

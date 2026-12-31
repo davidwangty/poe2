@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, writePage, pageDate } from './core.mjs';
 import { slugify } from './markdown.mjs';
-import { loadRules, titleOf } from './rules.mjs';
+import { KINDS, loadRules, titleOf } from './rules.mjs';
 
 export const SUPPORT_PAGE = 'kb/04-mechanics/support-constraints-1.0.md', RULES_PAGE = 'kb/04-mechanics/rules-1.0.md';
 const cell = (s) => String(s).replace(/\|/g, '\\|');
@@ -25,18 +25,24 @@ export function rulePages(root = ROOT) {
     return COLUMNS[r.kind].length === 2 ? [titleOf(r, root), end(sentence(r.fact, r.catch))] : [titleOf(r, root), r.fact, end(r.catch)];
   };
   const supports = read(SUPPORT_PAGE).replace(/(<!-- rules: (\w+) -->\n)[\s\S]*?(<!-- \/rules -->)/g, (_, open, kind, close) => `${open}\n${table(COLUMNS[kind], rules.filter((r) => r.kind === kind && (kind !== 'spirit' || r.spirit)).map(row))}\n\n${close}`);
-  const law = rules.filter((r) => r.topic), topics = [...new Set(law.map((r) => r.topic))];
+  const ideas = rules.filter((r) => r.kind === 'idea'), law = rules.filter((r) => r.topic), topics = [...new Set(law.map((r) => r.topic))];
   const all = `<!-- meta: updated=${pageDate()}; version=1.0.1; time=10 分鐘; for=寫攻略或檢查自己角色，想快速對一遍規則的人 -->
 <!-- 由 node tools/cli.mjs gen-rules 產生，請改 data/rules.json -->
 
 # 機制與規則總表
 
-一列一條規則。先看左邊有沒有你在用的東西，再看「不知道會怎樣」。輔助、技能和裝備自己的限制在 [輔助寶石的隱藏條件](support-constraints-1.0.md)，還沒有答案的在 [還不確定的事](in-game-tests-1.0.md)。
+一列一條規則。先看左邊有沒有你在用的東西，再看「不知道會怎樣」。想換配裝時，看最後的[配裝時可以想的方向](#配裝時可以想的方向)。輔助、技能和裝備自己的限制在 [輔助寶石的隱藏條件](support-constraints-1.0.md)，還沒有答案的在 [還不確定的事](in-game-tests-1.0.md)。
 
 > [!KEY] 有角色檔時不用自己對
-> \`node tools/dev/health.mjs <角色>\` 會把違反的規則列出來。
+> \`node tools/dev/health.mjs <角色>\` 會把違反的規則列出來，再列出適合這個角色的方向。
 
 ${topics.map((t) => `## ${t}\n\n${table(['講什麼', '規則', '不知道會怎樣', '詳細'], law.filter((r) => r.topic === t).map((r) => [titleOf(r, root) + (r.kind === 'pob' ? '〔PoB〕' : ''), r.fact, r.catch || '—', link(r, RULES_PAGE) || '—']))}`).join('\n\n')}
+
+## ${KINDS.idea}
+
+這些不是規則，沒做到也不算錯。先看「什麼時候」合不合，再看「代價」付不付得起。換之前先算一次傷害和生存。
+
+${table(['什麼時候', '可以怎麼做', '代價', '詳細'], ideas.map((r) => [titleOf(r, root), r.fact, r.catch, link(r, RULES_PAGE) || '—']))}
 
 ## 資料來源
 

@@ -3,22 +3,22 @@
 // kb/04-mechanics/support-constraints-1.0.md are written from them (tools/lib/gen-rules.mjs). Edit the JSON, nothing else.
 //   id, kind       kind: a key of KINDS
 //   about          official English names of what the rule is about; title when it is about no single thing
-//   fact, catch    what is true; what goes wrong when you do not know it
+//   fact, catch    what is true; what goes wrong when you do not know it. In an idea: the direction to think in; its price
 //   quote          a whole official line of an `about` record; without one, status says where the fact comes from
 //   status         official | pob | measured | players | open (nobody knows yet)
-//   severity       error: it does not work · warn: it works, at a price
+//   severity       error: it does not work · warn: it works, at a price · an idea has none, it is never a fault
 //   page           kb page#heading with the explanation
 //   spirit         [II, I] spirit cost of the two tiers
 //   guide          what a guide that uses the support must write: mention (one of these words somewhere), context (regex on the same line),
 //                  sameAct (skill in the same act of the companion), notOn (skills it does not work with); for a skill: sameLine, forbid (regex)
-//   check          when a character breaks the rule: { when: [atoms], unless: [atoms] }, { any: [[atoms], …] } or { fn: name of a FUNCTION }
+//   check          when a character breaks the rule, or when an idea is worth a thought (without a check: when the build uses one of `about`): { when: [atoms], unless: [atoms] }, { any: [[atoms], …] } or { fn: name of a FUNCTION }
 import path from 'node:path';
 import { ROOT, readJson } from './core.mjs';
 import { records, exact } from './records.mjs';
 import { passives } from './passives.mjs';
 import { POINTS_MAX } from './weapon-sets.mjs';
 
-export const KINDS = { needs: '要配別的東西才有用', cost: '會關掉某些效果', spirit: '會多占精魂', only: '只能插在某些技能', skill: '技能本身的限制', gear: '裝備的限制', law: '遊戲機制', pob: 'PoB 算不準的地方', open: '還沒有答案' };
+export const KINDS = { needs: '要配別的東西才有用', cost: '會關掉某些效果', spirit: '會多占精魂', only: '只能插在某些技能', skill: '技能本身的限制', gear: '裝備的限制', law: '遊戲機制', pob: 'PoB 算不準的地方', open: '還沒有答案', idea: '配裝時可以想的方向' };
 export const loadRules = (root = ROOT) => readJson(path.join(root, 'data/rules.json'));
 
 /** Name without its tier. */
@@ -33,7 +33,7 @@ export const textOf = (rule, root = ROOT) => `${titleOf(rule, root)}：${[rule.f
 export const guideName = (rule, root = ROOT) => { const [n] = namesOf(rule, root); return rule.kind === 'spirit' ? n : { en: family(n.en), zh: family(n.zh) }; };
 
 // ---- characters ----
-// A build: { level, ascendancy, points, output, config: [lines], groups: [{ name, gems: [{ name, level }] }], items: [{ slot, name, base, lines }], passives: [{ id, name, asc, lines }] }
+// A build: { level, ascendancy, points, output, gain (GAINS), config: [lines], groups: [{ name, gems: [{ name, level }] }], items: [{ slot, name, base, lines }], passives: [{ id, name, asc, lines }] }
 // Gems, items and passives that are switched off or not taken are not in it.
 const pattern = (v) => { const m = v.match(/^\/(.*)\/$/); return m && new RegExp(m[1], 'i'); };
 const sameName = (v) => { const re = pattern(v); return re ? (name) => re.test(name) : (name) => name === v || family(name) === v; };
@@ -44,6 +44,8 @@ const tagged = (group, tag) => group.gems.some((g) => !isSupport(g.name) && gemO
 const compare = (v, get) => { const [, name, op, n] = v.match(/^(.+?)([<>])(-?\d+)$/); const x = get(name); return x != null && (op === '<' ? x < +n : x > +n); };
 const lines = (b) => [...b.items, ...b.passives].flatMap((x) => x.lines);
 /** What a check can ask. `link` and `linktag` look at one skill with its supports, the others at the whole character. */
+/** What one more line would give this character: readCharacter asks PoB and writes { name: % more damage } to `gain`. */
+export const GAINS = { penetration: { zh: '再加 10% 元素穿透', line: 'Damage Penetrates 10% Elemental Resistances' } };
 export const ATOMS = {
   gem: (b, v) => b.groups.some((g) => g.gems.some((x) => sameName(v)(x.name))),
   link: (b, v, group) => group.gems.some((x) => sameName(v)(x.name)),
@@ -57,11 +59,12 @@ export const ATOMS = {
   text: (b, v) => lines(b).some((l) => pattern(v).test(l)),
   config: (b, v) => b.config.some((l) => pattern(v).test(l)),
   out: (b, v) => compare(v, (name) => b.output[name]),
+  gain: (b, v) => compare(v, (name) => b.gain?.[name]),
   short: (b, v) => b.output[v] < b.output[`Req${v}`],
 };
 export const parseAtom = (atom) => { const i = atom.indexOf(':'); return [atom.slice(0, i), atom.slice(i + 1)]; };
 const holds = (b, atom, group) => { const [kind, v] = parseAtom(atom); return ATOMS[kind](b, v, group); };
-const value = (b, atom) => { const [kind, v] = parseAtom(atom); if (kind === 'out') { const name = v.match(/^[A-Za-z]+/)[0]; return `${name} ${Math.round(b.output[name])}`; } return kind === 'short' ? `${v} ${b.output[v]}，要 ${b.output[`Req${v}`]}` : ''; };
+const value = (b, atom) => { const [kind, v] = parseAtom(atom); if (kind === 'gain') { const name = v.match(/^[A-Za-z]+/)[0]; return `${GAINS[name].zh}，對頂級頭目傷害多 ${b.gain[name].toFixed(1)}%`; } if (kind === 'out') { const name = v.match(/^[A-Za-z]+/)[0]; return `${{ LifeRegenRecovery: '每秒回復生命' }[name] ?? name} ${Math.round(b.output[name])}`; } return kind === 'short' ? `${v} ${b.output[v]}，要 ${b.output[`Req${v}`]}` : ''; };
 
 /** Checks that count or compare. Each returns one text per place where the rule is broken. */
 export const FUNCTIONS = {
@@ -79,11 +82,17 @@ export const FUNCTIONS = {
   },
   /** `caps`: highest monster level per gem level; from the next gem level on there is no limit. Monsters are taken as high as the character, at most 79 (T15). */
   monsterLevelCap: (b, rule) => b.groups.flatMap((g) => g.gems).filter((x) => rule.about.includes(x.name) && rule.check.caps[x.level - 1] < Math.min(b.level, 79)).map((x) => `${x.name}，${x.level} 級只到 ${rule.check.caps[x.level - 1]} 級的怪物`),
+  /** Fires with fewer than two of three kinds of defence. The limits are our own judgement: half of the hits, half of the life. */
+  fewDefences: (b) => {
+    const n = (k) => b.output[k] ?? 0, kinds = { 閃避或格擋: Math.max(n('EvadeChance'), n('EffectiveBlockChance')) >= 40, 偏斜或護甲: n('DeflectChance') >= 40 || n('Armour') >= 5000, 能量護盾或符文保護: n('EnergyShield') + n('Ward') >= n('Life') / 2 };
+    const have = Object.keys(kinds).filter((k) => kinds[k]), miss = Object.keys(kinds).filter((k) => !kinds[k]);
+    return have.length < 2 ? [have.length ? `有${have[0]}，沒有${miss.join('、')}` : `${miss.join('、')}都不夠`] : [];
+  },
   passivePoints: (b) => { const most = b.level - 1 + POINTS_MAX; return b.points > most ? [`點了 ${b.points} 點，${b.level} 等最多 ${most} 點`] : []; },
 };
 
-/** Rules the build breaks: [{ rule, where: [text] }]. */
-export function broken(build, rules = loadRules()) {
+/** Rules whose check matches: [{ rule, where: [text] }]. */
+function matching(build, rules) {
   const out = [];
   for (const rule of rules) {
     if (!rule.check) continue;
@@ -96,6 +105,14 @@ export function broken(build, rules = loadRules()) {
     if (where.length) out.push({ rule, where: [...new Set(where.filter(Boolean))] });
   }
   return out;
+}
+
+/** Rules the build breaks. */
+export const broken = (build, rules = loadRules()) => matching(build, rules.filter((r) => r.kind !== 'idea'));
+/** Ideas worth a thought for this build: [{ rule, where }]. */
+export function ideasFor(build, rules = loadRules()) {
+  const ideas = rules.filter((r) => r.kind === 'idea');
+  return [...matching(build, ideas), ...rulesFor(build, ideas.filter((r) => !r.check)).map((rule) => ({ rule, where: [] }))];
 }
 
 /** Rules about something the build uses, broken or not. */
