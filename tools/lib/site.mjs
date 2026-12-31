@@ -61,6 +61,7 @@ export const NAV = [
     [K + 'gems-skills-1.0.md', '技能寶石：在哪切、幾級能用'],
     [K + 'gems-supports-1.0.md', '輔助寶石一覽'],
     [K + 'support-constraints-1.0.md', '輔助寶石的隱藏條件'],
+    [K + 'rules-1.0.md', '機制與規則總表'],
     ['kb/01-patch-1.0/conquerors-of-wraeclast.md', '1.0 改版重點'],
     ['kb/01-patch-1.0/patch-notes-1.0.x.md', '1.0 之後的更新'],
     ['kb/02-classes/README.md', '職業與昇華'],

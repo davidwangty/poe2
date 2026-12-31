@@ -53,13 +53,23 @@ export async function startPool(n = 8) {
 
 // the builds of the guides in kb/06-builds/pob-codes-1.0.md: { title, code }, the last code of each guide (the finished character)
 export function guideBuilds() {
-  return fs.readFileSync(path.resolve(HERE, '../../kb/06-builds/pob-codes-1.0.md'), 'utf8').split(/^## /m).slice(1).map((x) => ({ title: x.split('\n')[0].trim(), code: x.match(/^[A-Za-z0-9_-]{800,}=*$/gm)?.at(-1) })).filter((x) => x.code);
+  return fs.readFileSync(path.resolve(HERE, '../../kb/06-builds/pob-codes-1.0.md'), 'utf8').split(/^## /m).slice(1).map((x) => {
+    const stages = [...x.replace(/\r/g, '').matchAll(/(?:<!-- details: ([^\n]*?) -->\s*)?```[^\n]*\n([A-Za-z0-9_-]{800,}=*)\n```/g)].map((m) => ({ stage: (m[1] ?? '').replace(/^代碼：/, ''), code: m[2] }));
+    return { title: x.split('\n')[0].trim(), code: stages.at(-1)?.code, stages };
+  }).filter((x) => x.code);
 }
 
 // Some exported items carry "24(16-24)% increased Effect of Small Passive Skills in Radius" (rolled value plus its range). PoB reads that as 2416% and the
 // result is far too high, so only the rolled value is kept. PoB's own ranges, "{range:0.5}(16-24)%", have no number in front and stay as they are.
 export const rolledValues = (xml) => xml.replace(/(\d+(?:\.\d+)?)\(-?\d+(?:\.\d+)?-{1,2}\d+(?:\.\d+)?\)/g, '$1');
 export const codeToXml = (code) => rolledValues(zlib.inflateSync(Buffer.from(code.trim().replace(/-/g, '+').replace(/_/g, '/'), 'base64')).toString('utf8'));
+/** A build as PoB XML: from an XML file, a file with a PoB code, or a part of the title of a guide with codes. */
+export const readBuild = (what) => {
+  if (fs.existsSync(what)) { const raw = fs.readFileSync(what, 'utf8').trim(); return raw.startsWith('<') ? rolledValues(raw) : codeToXml(raw); }
+  const all = guideBuilds(), hit = all.find((b) => b.title.includes(what));
+  if (!hit) { console.log(`no file and no guide with codes: ${what}\nguides: ${all.map((b) => b.title).join('、')}`); process.exit(1); }
+  return codeToXml(hit.code);
+};
 export const xmlToCode = (xml) => zlib.deflateSync(Buffer.from(xml, 'utf8'), { level: 9 }).toString('base64').replace(/\+/g, '-').replace(/\//g, '_');
 
 // Quest rewards are passive tree nodes since PoB 0.27. Builds saved by older versions lack them, which understates life, resistances and Spirit.

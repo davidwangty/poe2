@@ -1,17 +1,14 @@
 // Passive points of a character with weapon sets: checks the tree and every step of a plan, and prints from which node each point is taken.
-//   node tools/dev/route.mjs <build.xml | file with a PoB code>                        check the tree
+//   node tools/dev/route.mjs <build.xml | file with a PoB code | guide name>                        check the tree
 //   node tools/dev/route.mjs <build> --to <id or name> …                               which kind of point reaches it, and the way
 //   node tools/dev/route.mjs <build> -25971,50635 1:53941 0:35987 2:38966,61976        a plan: -refund, 0: shared, 1: weapon set I, 2: weapon set II
 // Ids or names; a node that is not next to the tree gets the shortest way for that kind of point. Rules: docs/passive-point-rules.md
-import fs from 'node:fs'; import path from 'node:path'; import { decodeCode } from '../lib/pob.mjs';
-import { LINE, SET_LIMIT, SET_MAX, applySteps, checkTree, count, levelFor, line, links, wayTo } from '../lib/weapon-sets.mjs'; import { passives, treeGraph, versionsOf } from '../lib/passives.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { readBuild } from '../pob-headless/pob.mjs';
+import { LINE, SET_LIMIT, SET_MAX, applySteps, checkTree, count, levelFor, line, links, readTree, wayTo } from '../lib/weapon-sets.mjs'; import { passives, treeGraph, versionsOf } from '../lib/passives.mjs';
 const [file, ...args] = process.argv.slice(2); if (!file) { console.log(fs.readFileSync(import.meta.filename, 'utf8').split('\n').slice(0, 5).join('\n')); process.exit(1); }
-const raw = fs.readFileSync(file, 'utf8').trim(), xml = raw.startsWith('<') ? raw : decodeCode(raw), graph = treeGraph(), zh = passives();
-const cls = xml.match(/<Build [^>]*className="([^"]*)"/)?.[1], ov = versionsOf(cls), level = +(xml.match(/<Build [^>]*\blevel="(\d+)"/)?.[1] ?? 0);
-const active = +(xml.match(/<Tree [^>]*activeSpec="(\d+)"/)?.[1] ?? 1), spec = [...xml.matchAll(/<Spec [\s\S]*?<\/Spec>/g)][active - 1]?.[0]; if (!spec) { console.log('no passive tree in this file'); process.exit(1); }
-const ids = (re) => (spec.match(re)?.[1] ?? '').split(',').filter(Boolean), owned = new Set(ids(/<Spec [^>]*\bnodes="([^"]*)"/)), modes = new Map([...owned].filter((i) => graph[i]).map((i) => [i, 0]));
-for (const k of [1, 2]) for (const i of ids(new RegExp(`<WeaponSet${k}[^>]*\\bnodes="([^"]*)"`))) if (graph[i]) modes.set(i, k);
-const startId = [...modes.keys()].find((i) => graph[i].k === 3); if (!startId) { console.log('no class start in this tree'); process.exit(1); }
+const xml = readBuild(file), graph = treeGraph(), zh = passives();
+const tree = readTree(xml, graph); if (!tree.spec) { console.log('no passive tree in this file'); process.exit(1); } if (!tree.startId) { console.log('no class start in this tree'); process.exit(1); }
+const { cls, level, owned, modes, startId, ids } = tree, ov = versionsOf(cls);
 const attr = {}; for (const [k, t] of [['str', '力量'], ['dex', '敏捷'], ['int', '智慧']]) for (const i of ids(new RegExp(`<AttributeOverride[^>]*\\b${k}Nodes="([^"]*)"`))) attr[i] = t;
 const en = (id) => ov[id]?.en ?? graph[id]?.n ?? zh[id]?.en ?? '?', name = (id) => (graph[id]?.n === 'Attribute' ? `${attr[id] ?? '任選'}屬性點 #${id}` : `${ov[id]?.zh ?? zh[id]?.zh ?? en(id)} (${en(id)}) #${id}`);
 const dir = (a, b) => ['右', '右下', '下', '左下', '左', '左上', '上', '右上'][Math.round((Math.atan2(graph[b].y - graph[a].y, graph[b].x - graph[a].x) / Math.PI) * 4 + 8) % 8];

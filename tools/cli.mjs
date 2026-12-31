@@ -29,6 +29,7 @@ PoE2 KB Toolkit  (league: ${loadConfig().league})
   refresh-prices           Rewrite <!--p:名稱-->…<!--/p--> price marks in kb/**/*.md from the latest snapshot
   gen-keywords             Regenerate the mechanics dictionary and the term cards (assets/terms.js)
   gen-gems                 Regenerate the skill gem and support gem pages from data/dict/gems.json
+  gen-rules                Regenerate the page of all rules and the tables of the page about supports from data/rules.json
   gen-affinities           Regenerate the affinity page (Pale Sovereign's Demand) from data/dict/affinities.json
   gen-crafting             Regenerate the rune / soul core and alloy / emotion / essence tables
 
@@ -58,6 +59,7 @@ async function buildPages() {
   (await import('./lib/gen-keywords.mjs')).genKeywords(ROOT);
   (await import('./lib/gen-gems.mjs')).genGems(ROOT);
   (await import('./lib/gen-affinities.mjs')).genAffinities(ROOT);
+  (await import('./lib/gen-rules.mjs')).genRules(ROOT);
   (await import('./lib/render-atlas-tree.mjs')).renderAtlas();
   (await import('./lib/economy.mjs')).writePricePage();
   const p = (await import('./lib/live-prices.mjs')).refreshPrices(ROOT);
@@ -188,6 +190,7 @@ async function main() {
     case 'sync-atlas': { const r = await (await import('./lib/sync-atlas.mjs')).syncAtlas(); console.log(`Saved ${r.nodes} Atlas nodes to data/tree/atlas-nodes.json${r.missing.length ? '\n  ! no page: ' + r.missing.join('、') : ''}`); break; }
     case 'sync-cards': await syncCards(rest); await buildPages(); break;
     case 'sync-keywords': { const r = await (await import('./lib/sync-keywords.mjs')).syncKeywords(); console.log(`Saved ${r.keywords} official explanations to data/dict/keywords.json (${r.skipped} unfinished ones left out)`); await buildPages(); break; }
+    case 'gen-rules': { const { ROOT } = await import('./lib/core.mjs'); console.log(`changed: ${(await import('./lib/gen-rules.mjs')).genRules(ROOT).join(', ') || 'nothing'}`); break; }
     case 'gen-gems': { const { ROOT } = await import('./lib/core.mjs'); const r = (await import('./lib/gen-gems.mjs')).genGems(ROOT); console.log(`${r.gems} gems, ${r.changed} pages changed${r.missing.length ? `; in a cutting tab but without a card: ${r.missing.join(', ')}` : ''}`); break; }
     case 'gen-affinities': { const { ROOT } = await import('./lib/core.mjs'); const r = (await import('./lib/gen-affinities.mjs')).genAffinities(ROOT); console.log(`${r.affinities} affinities, ${r.changed} pages changed`); break; }
     case 'gen-keywords': { const { ROOT } = await import('./lib/core.mjs'); const r = (await import('./lib/gen-keywords.mjs')).genKeywords(ROOT); console.log(`${r.terms} terms, ${r.changed} files changed`); break; }

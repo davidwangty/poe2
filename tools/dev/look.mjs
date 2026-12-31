@@ -9,6 +9,7 @@ import path from 'node:path';
 import { ROOT } from '../lib/core.mjs';
 import { records, exact, near, withText, fold, TYPES } from '../lib/records.mjs';
 import { loadNames } from '../lib/names.mjs';
+import { titleOf, family } from '../lib/rules.mjs';
 
 const opts = { full: false }, names = [], argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) {
@@ -30,7 +31,7 @@ const price = (v) => (v == null ? '' : v >= eco.rates.exalted * 0.8 ? ` [${(v / 
 
 let all;
 try { all = records(opts.type ? { type: opts.type.split(',') } : {}); } catch (e) { console.error(e.message); process.exit(1); }
-const title = (r) => [r.zh, r.en && `(${r.en})`].filter(Boolean).join(' ') || '(no name)';
+const title = (r) => (r.type === 'rule' ? titleOf(r.raw) : '') || [r.zh, r.en && `(${r.en})`].filter(Boolean).join(' ') || '(no name)';
 
 /** One record in one line. Augments with the same name differ by slot and are printed together. */
 function show(r, group = [r]) {
@@ -39,6 +40,7 @@ function show(r, group = [r]) {
     const n = r.raw, sum = (n.recipe ?? []).reduce((a, b) => a + (exalted(b) || 0), 0);
     return `passive ${r.id} ${title(r)} ${r.facts.join(' ')}: ${cut(r.lines.join(' / '))}${n.recipe?.length ? ` | anoint ${n.recipe.join(' + ')}${price(sum)}` : ''}`;
   }
+  if (r.type === 'rule') return `rule ${r.id} [${r.facts.join('；')}] ${title(r)}：${cut([r.raw.fact, r.raw.catch].filter(Boolean).join('。'))}${opts.full && r.raw.quote ? ` ◆ 原文：${cut(r.raw.quote)}` : ''}${r.raw.page ? ` → ${r.raw.page}` : ''}`;
   const english = opts.full && r.linesEn.length ? ` ◆ EN: ${r.linesEn.join(' / ')}` : '';
   return `${r.type} ${title(r)}${price(exalted(r.en))} ${cut([r.facts.join('；'), r.lines.join(' / ')].filter(Boolean).join(' ◆ ') + english)}`;
 }
@@ -60,6 +62,7 @@ function answer(q) {
     const crafted = new Set(hit.filter((r) => ['augment', 'emotion', 'essence', 'alloy', 'affinity'].includes(r.type)).map((r) => r.en));
     const out = lines(opts.full ? hit : hit.filter((r) => r.type !== 'currency' || !crafted.has(r.en)), opts.full ? 40 : 6);
     if (/^\d+$/.test(q)) for (const r of hit.filter((x) => x.type === 'passive')) out.push(...neighbours(r).map((x) => `  next to ${x}`));
+    const names = new Set(hit.flatMap((r) => [r.en, family(r.en)])); out.push(...lines(all.filter((r) => r.type === 'rule' && !hit.includes(r) && r.raw.about.some((en) => names.has(en) || names.has(family(en)))), 12));
     return out;
   }
   const close = near(all.filter((r) => r.type !== 'affix'), q), kinds = new Set(close.map((r) => `${r.type}|${r.en}`));

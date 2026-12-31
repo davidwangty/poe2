@@ -20,6 +20,13 @@ export function line(graph, startId, modes, mode) {
   while (q.length) for (const b of L[q.pop()] ?? []) if (!seen.has(b) && modes.has(b) && canUse(mode, modes.get(b))) { seen.add(b); q.push(b); }
   return seen;
 }
+/** The passive tree of a PoB file: class, level, taken nodes and the weapon set of each. */
+export function readTree(xml, graph) {
+  const active = +(xml.match(/<Tree [^>]*activeSpec="(\d+)"/)?.[1] ?? 1), spec = [...xml.matchAll(/<Spec [\s\S]*?<\/Spec>/g)][active - 1]?.[0] ?? '';
+  const ids = (re) => (spec.match(re)?.[1] ?? '').split(',').filter(Boolean), owned = new Set(ids(/<Spec [^>]*\bnodes="([^"]*)"/)), modes = new Map([...owned].filter((i) => graph[i]).map((i) => [i, 0]));
+  for (const k of [1, 2]) for (const i of ids(new RegExp(`<WeaponSet${k}[^>]*\\bnodes="([^"]*)"`))) if (graph[i]) modes.set(i, k);
+  return { cls: xml.match(/<Build [^>]*className="([^"]*)"/)?.[1], level: +(xml.match(/<Build [^>]*\blevel="(\d+)"/)?.[1] ?? 0), spec, ids, owned, modes, startId: [...modes.keys()].find((i) => graph[i].k === 3) };
+}
 export function count(graph, startId, modes) {
   const c = [0, 0, 0]; for (const [id, m] of modes) { if (id === String(startId) || !graph[id]) continue; if (m === 3) { c[1]++; c[2]++; } else c[m]++; }
   return { shared: c[0], set1: c[1], set2: c[2], total: c[0] + Math.max(c[1], c[2]) };

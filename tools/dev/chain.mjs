@@ -32,7 +32,7 @@ else {
     out.push(`${spec.zh}：${r.length} 個物品有用（價格 ${String(date || '').slice(0, 10)}）`, '一直有效的'); for (const p of r.filter((p) => p.gain > 0.05).sort((a, b) => b.gain - a.gain).slice(0, top)) show(p, p.gain, p.text);
     out.push('要條件的（只算最好的一條）'); for (const p of r.filter((p) => p.upTo != null).slice(0, top)) show(p, p.upTo, p.when);
     if (spec.stages[0].inc == null) out.push('注意：第一步沒有填「增加傷害」總和，所以「增加…傷害」的物品排得太前面。用 --pob 讀角色才準。');
-    out.push(opt.pob ? `這是估計，沒有扣掉換下來的裝備。精確的排名：node tools/dev/pob.mjs ${opt.pob} uniques supports nodes --skill ${opt.skill}` : '這是第一輪篩選，沒有扣掉換下來的裝備。有了 PoB 檔就改用 tools/dev/pob.mjs，並查 tests/support-constraints.json 的隱藏條件。');
+    out.push(opt.pob ? `這是估計，沒有扣掉換下來的裝備。精確的排名：node tools/dev/pob.mjs ${opt.pob} uniques supports nodes --skill ${opt.skill}` : '這是第一輪篩選，沒有扣掉換下來的裝備。有了 PoB 檔就改用 tools/dev/pob.mjs，並用 tools/dev/look.mjs <輔助> 查隱藏條件。');
   }
 }
 printFit(out.join('\n'), `chain-${names[0] || opt.skill || opt.mech || 'help'}${opt.items ? '-items' : ''}`);

@@ -28,6 +28,8 @@ const SOURCES = [
   ['atlas', 'data/tree/atlas-nodes.json', (f) => Object.entries(f.nodes).map(([id, n]) => ({ id, zh: n.zh, en: n.en, tags: [], facts: [n.needs], lines: n.stats ?? [], linesEn: n.statsEn ?? [], raw: n }))],
   ['base', 'data/dict/bases.json', (all) => all.map((b) => ({ id: b.en, zh: b.zh ?? '', en: b.en, tags: [b.class, b.sub, ...b.tags], facts: [b.class, b.sub, ...entries(b.req), ...entries(b.stats), b.sockets ? `sockets ${b.sockets}` : ''], ...pair(b.lines), raw: b }))],
   ['affix', 'data/dict/affixes.json', (all) => all.map((m) => ({ id: m.id, zh: '', en: m.en, tags: [m.from, m.kind, ...m.slots, ...m.tags], facts: [m.kind, `Lv ${m.lvl}`, m.slots.join(' ')], ...pair(m.lines), raw: m }))],
+  // what decides whether a build works, about the things in `raw.about` (tools/lib/rules.mjs)
+  ['rule', 'data/rules.json', (all) => all.map((r) => ({ id: r.id, zh: r.title ?? '', en: '', tags: [r.kind, r.topic, r.severity, ...r.about], facts: [r.kind, r.topic, r.status], lines: [r.fact, r.catch, r.quote], linesEn: [], raw: r }))],
 ];
 export const TYPES = SOURCES.map(([type, file]) => ({ type, file }));
 

@@ -57,6 +57,7 @@
 - [技能寶石：在哪切、幾級能用](04-mechanics/gems-skills-1.0.md)
 - [輔助寶石一覽](04-mechanics/gems-supports-1.0.md)
 - [輔助寶石的隱藏條件](04-mechanics/support-constraints-1.0.md)：照攻略插了輔助，卻沒效果、技能不能用，或精魂不夠的人
+- [機制與規則總表](04-mechanics/rules-1.0.md)：寫攻略或檢查自己角色，想快速對一遍規則的人
 - [1.0 改版重點](01-patch-1.0/conquerors-of-wraeclast.md)：玩過搶先體驗，想知道 1.0 變了什麼的人
 - [1.0 之後的更新](01-patch-1.0/patch-notes-1.0.x.md)：上次玩是幾天前，想知道什麼變了的人
 - [職業與昇華](02-classes/README.md)

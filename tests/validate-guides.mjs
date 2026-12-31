@@ -7,6 +7,7 @@ import { BUILDS as SPECS } from '../tools/lib/build-specs.mjs';
 import { NAV } from '../tools/lib/site.mjs';
 import { GUIDES as CLASS_PAGE_GUIDES } from '../tools/lib/gen-classes.mjs';
 import { passives, treeGraph, versionsOf } from '../tools/lib/passives.mjs';
+import { loadRules, guideName, textOf } from '../tools/lib/rules.mjs';
 
 const ROOT = process.cwd();
 const graph = treeGraph();
@@ -95,7 +96,7 @@ for (const f of fs.existsSync(DB_DIR) ? fs.readdirSync(DB_DIR) : []) {
   if (m) addName(m[2], m[1]);
 }
 const ALLOW = new Set(readJson('tests/guide-terms-allowlist.json').terms.map((t) => t.toLowerCase()));
-const CONSTRAINTS = readJson('tests/support-constraints.json');
+const RULES = loadRules(ROOT).filter((r) => r.guide).map((r) => ({ ...r, name: guideName(r, ROOT), reason: textOf(r, ROOT) }));
 const HYPE_RE = /天花板|無腦|秒王|全螢幕|回滿|神技|神點|瞬間融王|翻倍/g;
 
 const stripHtml = (t) => t.replace(/<script[\s\S]*?<\/script>/g, (m) => m.replace(/<[^>]+>/g, ' ')).replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'");
@@ -295,39 +296,39 @@ for (const b of BUILDS) {
     }
   }
 
-  // 5. Support / skill mechanic constraints (tests/support-constraints.json)
+  // 5. What a guide must write about a support or a skill: the `guide` part of data/rules.json
   // generated pages print the English name without brackets (「引爆 Detonate」), so names are compared without them
   const bare = (s) => s.replace(/[()（）\s]/g, '');
   const docs = [['md', md], ['html', htmlText]];
-  for (const r of CONSTRAINTS.rules) {
-    const supRe = new RegExp(`(?<![\\u4e00-\\u9fff])${r.support.zh}(?![\\u4e00-\\u9fff])|${r.support.en}(?! [IV])`);
-    const push = (msg) => (r.severity === 'warn' ? warns : errs).push(`[機制] ${msg} — ${r.reason}`);
+  for (const { guide: r, name, severity, reason } of RULES.filter((x) => x.kind !== 'skill')) {
+    const supRe = new RegExp(`(?<![\\u4e00-\\u9fff])${name.zh}(?![\\u4e00-\\u9fff])|${name.en}(?! [IV])`);
+    const push = (msg) => (severity === 'warn' ? warns : errs).push(`[機制] ${msg} — ${reason}`);
     for (const [lab, text] of docs) {
       const lines = text.split('\n').filter((l) => supRe.test(l) && /輔助|連線|串|\||sup|①|②/.test(l));
-      if (r.requiresGuideMention && lines.length && !r.requiresGuideMention.some((x) => bare(text).includes(bare(x)))) push(`${lab} 使用了 ${r.support.zh} 但全文沒有 ${r.requiresGuideMention.join(' / ')}`);
+      if (r.mention && lines.length && !r.mention.some((x) => bare(text).includes(bare(x)))) push(`${lab} 使用了 ${name.zh} 但全文沒有 ${r.mention.join(' / ')}`);
       for (const l of lines) {
-        if (r.requiresContext && !new RegExp(r.requiresContext).test(l)) push(`${lab} 這行用了 ${r.support.zh} 卻沒寫前提：「${l.trim().slice(0, 70)}…」`);
-        if (r.forbiddenOnSkills) for (const sk of r.forbiddenOnSkills) {
-          if (l.includes(sk) && new RegExp(`${sk}[^|\\n]{0,80}${r.support.zh}(?![\\u4e00-\\u9fff])`).test(l)) push(`${lab} 把 ${r.support.zh} 插在 ${sk} 上`);
+        if (r.context && !new RegExp(r.context).test(l)) push(`${lab} 這行用了 ${name.zh} 卻沒寫前提：「${l.trim().slice(0, 70)}…」`);
+        for (const sk of r.notOn ?? []) {
+          if (l.includes(sk) && new RegExp(`${sk}[^|\\n]{0,80}${name.zh}(?![\\u4e00-\\u9fff])`).test(l)) push(`${lab} 把 ${name.zh} 插在 ${sk} 上`);
         }
       }
     }
     if (comp) for (const [actStr, data] of Object.entries(comp.actSkills || {})) {
       const actSkills = (data.items || []).map((x) => x.name).join(' ');
       for (const item of data.items || []) {
-        const uses = (item.sups || []).some((x) => new RegExp(`^(\\S+串\\s*)?${r.support.zh}(?![\\u4e00-\\u9fff])`).test(x.trim()));
+        const uses = (item.sups || []).some((x) => new RegExp(`^(\\S+串\\s*)?${name.zh}(?![\\u4e00-\\u9fff])`).test(x.trim()));
         if (!uses) continue;
-        if (r.requiresSameActCompanionSkill && !actSkills.includes(r.requiresSameActCompanionSkill)) push(`companion Act ${actStr}「${item.name}」用 ${r.support.zh}，但同 Act 沒有「${r.requiresSameActCompanionSkill}」技能`);
-        if (r.requiresContext && !new RegExp(r.requiresContext).test(`${item.tag} ${item.note}`)) push(`companion Act ${actStr}「${item.name}」用 ${r.support.zh}，tag/note 沒寫前提`);
-        if (r.forbiddenOnSkills && r.forbiddenOnSkills.some((sk) => item.name.includes(sk))) push(`companion Act ${actStr} 把 ${r.support.zh} 插在「${item.name}」上`);
+        if (r.sameAct && !actSkills.includes(r.sameAct)) push(`companion Act ${actStr}「${item.name}」用 ${name.zh}，但同 Act 沒有「${r.sameAct}」技能`);
+        if (r.context && !new RegExp(r.context).test(`${item.tag} ${item.note}`)) push(`companion Act ${actStr}「${item.name}」用 ${name.zh}，tag/note 沒寫前提`);
+        if (r.notOn?.some((sk) => item.name.includes(sk))) push(`companion Act ${actStr} 把 ${name.zh} 插在「${item.name}」上`);
       }
     }
   }
-  for (const f of CONSTRAINTS.skillFacts) {
-    const used = md.includes(f.zh) || md.includes(f.en);
-    if (!used) continue;
-    if (f.mustMention && !new RegExp(f.mustMention).test(md.split('\n').filter((l) => l.includes(f.zh) || l.includes(f.en)).join('\n'))) errs.push(`[機制] md 提到 ${f.zh} 但沒寫：${f.reason}`);
-    if (f.forbidPattern) for (const [lab, text] of docs) if (new RegExp(f.forbidPattern).test(text)) errs.push(`[機制] ${lab}：${f.reason}`);
+  for (const { guide: r, name, reason } of RULES.filter((x) => x.kind === 'skill')) {
+    const named = (l) => l.includes(name.zh) || l.includes(name.en);
+    if (!named(md)) continue;
+    if (r.sameLine && !new RegExp(r.sameLine).test(md.split('\n').filter(named).join('\n'))) errs.push(`[機制] md 提到 ${name.zh} 但沒寫：${reason}`);
+    if (r.forbid) for (const [lab, text] of docs) if (new RegExp(r.forbid).test(text)) errs.push(`[機制] ${lab}：${reason}`);
   }
 
   // 6. Passive text ⇄ build-specs ⇄ SVG ⇄ interactive data (3-way sync)
