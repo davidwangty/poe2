@@ -328,7 +328,7 @@
 
 ## 天賦
 
-共 114 點，到 Lv 90 點完。順序照每一點的效益排：Lv 1 開始每一點都用 PoB 算過。
+共 114 點。Lv 90 有 113 點，加上[天選之所](../05-endgame/mapping-roadmap-1.0.md)送的 1 點，剛好點完。順序照每一點的效益排：Lv 1 開始每一點都用 PoB 算過。
 
 ![毒爆箭追獵者天賦路線](assets/poisonburst-arrow-pathfinder-tree.svg)
 
