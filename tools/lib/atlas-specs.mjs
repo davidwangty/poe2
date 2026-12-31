@@ -5,19 +5,23 @@
 /** One-character marks for core nodes that are not on the route, by the internal name of the node. */
 export const KIND_TAG = [[/Essence/, '精'], [/Strongbox/, '箱'], [/Shrine/, '殿'], [/RogueExile/, '流'], [/StoneCircle/, '陣'], [/AzmeriSpirit/, '魂'], [/City/, '城'], [/Biome/, '地'], [/Corrupted/, '腐'], [/Cleansed/, '淨']];
 
-// Order of the DevilCat video (2026-12-26): shrines, every monster effectiveness node, Summoning Circles, then the rest from the top.
+// Order: DevilCat (2026-12-26) for shrines, monster effectiveness, Summoning Circles. Ronarray and Rhykker take the waystone nodes first, so two
+// Eons come before the first gate; Precursor Influence and Spires hand out points, so they come right after the Burning Monolith.
 const CORE = [
-  // 1 — shrines, available from the first map
+  // 1 — shrines and the two Eons without a gate, from the first map
   [43159, 1, '神殿機率增加 300%，幾乎每張圖都有增益'],
   [56321, 1, '神殿的增益時間與效果都增加 50%，一直保持衝速'],
-  [35678, 1, '多選一：啟蒙神殿，神殿膜拜者給的經驗值增加 15%'],
   [23851, 1, '**換界石 +10%**，魔法怪物增加 110%'],
+  [26077, 1, '召喚法陣機率增加 300%'],
+  [47355, 1, '法陣 10% 機率多一隻頭目，頭目 25% 機率多一條詞綴'],
+  [1621, 1, '**換界石 +10%**，地圖頭目掉落稀有度增加 20%'],
+  [35678, 1, '多選一：啟蒙神殿，神殿膜拜者給的經驗值增加 15%'],
   [16895, 1, '水域區域的神殿機率增加 100%，也是往上的路'],
-  // 2 — monster effectiveness; the lower half needs a Gateway, the upper half the Burning Monolith
+  // 2 — monster effectiveness, then the two nodes that hand out more points; needs a Gateway, from the 10th on the Burning Monolith
   [59620, 2, '**換界石 +10%**、碑牌 +10%；稀有怪物多一條詞綴，也更危險'],
   [64838, 2, '多選一：稀有怪物效用 25%。常死就改選掉落稀有度 15%'],
   [21512, 2, '**換界石 +10%**、碑牌 +10%；稀有怪物再多一條詞綴'],
-  [16758, 2, '多選一：怪物效用 25%。常死就改選怪物群大小 10%'],
+  [16758, 2, '多選一：怪物效用 25%。常死就改選掉落稀有度 15%，寶箱也算'],
   [53605, 2, '沙漠區域的精髓機率增加 100%，稀有怪物群更常多一隻'],
   [46509, 2, '**換界石 +10%**、稀有怪物增加 75%，每張圖複製 1 隻'],
   [52474, 2, '多選一：魔法怪物群 25% 機率多一條詞綴'],
@@ -26,25 +30,22 @@ const CORE = [
   [13897, 2, '有頭目的圖 20% 機率帶腐化'],
   [58273, 2, '**換界石 +15%**，碑牌能升成稀有並多一條詞綴，開始掉卓越裝備'],
   [54111, 2, '多選一：沙漠區域的怪物效用 10%'],
+  [28472, 2, '城市區域 20% 機率被另一個勢力入侵，有機會多一個城塞頭目'],
+  [33009, 2, '完成帶圖示的地圖後，50% 機率讓旁邊一張也帶圖示，等於多拿點數'],
   [52081, 2, '淨化怪物有機率掉破裂石'],
   [717, 2, '多選一：草原區域的怪物效用 20%'],
+  [39067, 2, '城市區域怪物群大小增加 6%，稀有怪物群更常多一隻'],
+  [33910, 2, '高塔揭露範圍增加 33%；完成烽塔時讓周圍 3 張圖帶圖示'],
   // 3 — Summoning Circles
-  [26077, 3, '召喚法陣機率增加 300%'],
-  [47355, 3, '法陣 10% 機率多一隻頭目，頭目 25% 機率多一條詞綴'],
   [54341, 3, '多選一：法陣頭目變成強大頭目'],
-  [1621, 3, '**換界石 +10%**，地圖頭目掉落稀有度增加 20%'],
   [9735, 3, '沼澤區域的召喚法陣機率增加 100%'],
   [55675, 3, '多選一：召喚法陣機率再增加 300%'],
   [35272, 3, '多選一：淨化區域的召喚法陣機率增加 100%，頭目有機會掉破裂石'],
-  [28472, 3, '城市區域 20% 機率被另一個勢力入侵，有機會多一個城塞頭目'],
   [20254, 3, '城市法陣 5% 機率改成召喚城塞頭目'],
   // 4 — the rest, top of the tree first
   [39795, 4, '多選一：山地區域碑牌增加 60%'],
   [49430, 4, '多選一：沼澤的崇高石有 15% 變成混沌石'],
-  [33009, 4, '完成帶圖示的地圖後，50% 機率讓旁邊一張也帶圖示'],
-  [39067, 4, '城市區域怪物群大小增加 6%，稀有怪物群更常多一隻'],
   [45829, 4, '多選一：擊敗 5 名強大地圖頭目，城塞頭目達到巔峰之力'],
-  [33910, 4, '高塔揭露範圍增加 33%；完成烽塔時讓周圍 3 張圖帶圖示'],
   [29194, 4, '要先打完聖祖殿。每個影響這張圖的碑牌，讓換界石詞綴效果增加 3%'],
   [23554, 4, '要先擊敗先行者要塞的巔峰頭目。碑牌能升成稀有並再多一條詞綴，開圖時 8% 機率不消耗碑牌'],
 ];
@@ -54,8 +55,8 @@ const t = (list) => list.map(([id, stage, why]) => ({ id, stage, why }));
 export const ATLAS_TREES = [
   { slug: 'core', start: 25703, tags: true, skip: [1948, 15391, 22380, 52475, 55797],
     parts: [
-      { file: 'atlas-core-early-1.0.svg', title: '核心輿圖天賦：下半部', legend: { 1: '神殿', 2: '怪物效用', 3: '召喚法陣' }, minY: -3560 },
-      { file: 'atlas-core-late-1.0.svg', title: '核心輿圖天賦：上半部', legend: { 2: '怪物效用', 3: '召喚法陣', 4: '剩下的先點上方' }, maxY: -3440 },
+      { file: 'atlas-core-early-1.0.svg', title: '核心輿圖天賦：下半部', legend: { 1: '神殿和換界石', 2: '怪物效用和點數', 3: '召喚法陣' }, minY: -3560 },
+      { file: 'atlas-core-late-1.0.svg', title: '核心輿圖天賦：上半部', legend: { 2: '怪物效用和點數', 3: '召喚法陣', 4: '剩下的先點上方' }, maxY: -3440 },
     ], targets: t(CORE) },
 
   // Order: 10 of 12 authors of 1.0 videos take Ulaman and Omens, all take the whole tree (35 points). Omens drop at the end of the Abyssal
