@@ -4,7 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson, writeText } from './core.mjs';
-import { routeTargets } from './tree-route.mjs';
+import { treeGraph, versionsOf } from './passives.mjs';
+import { isUnallocatableMastery, routeTargets } from './tree-route.mjs';
 
 const CLASS_START_ALIAS = {
   warrior: 'MARAUDER', marauder: 'MARAUDER',
@@ -44,7 +45,6 @@ export function findStartId(graph, className) {
   throw new Error(`Unknown starting class: ${className}`);
 }
 
-const isUnallocatableMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -57,12 +57,10 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  * @param {RegExp} [opts.synergyRe]  build synergy regex (same as build-specs.mjs)
  */
 export function renderTreeSvg({ className, targets, outFile, title, synergyRe = null, stageNames = null }) {
-  const graph = readJson(path.join(DATA, 'tree', 'graph.json'));
+  const graph = treeGraph();
   const arcsPath = path.join(DATA, 'tree', 'arcs.json');
   const arcs = fs.existsSync(arcsPath) ? readJson(arcsPath) : {};
-  const ovPath = path.join(DATA, 'tree', 'class-overrides.json');
-  const allOv = fs.existsSync(ovPath) ? readJson(ovPath) : {};
-  const ovMap = allOv[className] || {};
+  const ovMap = versionsOf(className);
   const startId = findStartId(graph, className);
 
   const nameToIds = new Map();
@@ -73,8 +71,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
     nameToIds.get(key).push(id);
   }
   for (const [id, ov] of Object.entries(ovMap)) {
-    if (!ov?.name) continue;
-    const key = ov.name.toLowerCase();
+    const key = ov.en.toLowerCase();
     if (!nameToIds.has(key)) nameToIds.set(key, []);
     if (!nameToIds.get(key).includes(id)) nameToIds.get(key).push(id);
   }

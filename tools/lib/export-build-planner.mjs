@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson } from './core.mjs';
+import { passives as allPassives } from './passives.mjs';
 
 const SLOT = {
   'Weapon 1': ['Weapon1', 0], 'Weapon 2': ['Offhand1', 0], 'Weapon 1 Swap': ['Weapon2', 0], 'Weapon 2 Swap': ['Offhand2', 0],
@@ -17,8 +18,8 @@ const clean = (s) => String(s).replace(/[{}]/g, ''); // braces are the markup de
 /** @returns {string|null} repo-relative path of the written file */
 export function exportPlanner(b) {
   const p = b.planner; if (!p) return null;
-  const ids = readJson(path.join(DATA, 'tree/string-ids.json')), gems = readJson(path.join(DATA, 'dict/gem-ids.json'));
-  const sid = (n) => { const v = ids[String(n)]; if (!v) throw new Error(`[${b.slug}] passive ${n} has no string id (run: node tools/cli.mjs sync-all)`); return v; };
+  const nodes = allPassives(), gems = readJson(path.join(DATA, 'dict/gem-ids.json'));
+  const sid = (n) => { const v = nodes[n]?.key; if (!v) throw new Error(`[${b.slug}] passive ${n} has no string id (run: node tools/cli.mjs sync-all)`); return v; };
   const gid = (n) => { const v = gems[n]; if (!v) throw new Error(`[${b.slug}] gem "${n}" has no game id (run: node tools/pob-headless/export-gem-ids.mjs)`); return v; };
   const passives = [], seen = new Set();
   b.targets.forEach((t, i) => {

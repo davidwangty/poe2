@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { keywordList, TAP, MECHANICS } from './gen-keywords.mjs';
 import { loadCards, findCard } from './cards.mjs';
+import { passives } from './passives.mjs';
 
 export const DICT = 'kb/04-mechanics/keywords-1.0.html';
 
@@ -25,12 +26,11 @@ export function loadNames(root) {
     const type = x.ns === 'UNIQUE' ? 'unique' : x.ns === 'GEM' ? (/Support/i.test(x.category || '') ? 'support' : 'skill') : 'item';
     if (!/DNT/.test(x.en || '')) add(x.en, x.zh, type, type === 'unique' || type === 'item' ? dbSlug(x.en) : undefined);
   }
-  for (const f of ['notables', 'keystones']) for (const x of read(`data/tree/${f}.json`)) add(x.name, '', 'notable', dbSlug(x.name));
-  for (const x of read('data/tree/ascendancy-nodes.json')) add(x.name, '', 'asc', dbSlug(x.name));
-  for (const n of Object.values(read('data/tree/nodes-zh.json'))) if (n.asc && n.kind !== 'small' && n.zh) add(n.en, n.zh, 'asc', dbSlug(n.en));
-  if (fs.existsSync(path.join(root, 'data/tree/ascendancy-variants.json'))) for (const v of Object.values(read('data/tree/ascendancy-variants.json'))) for (const n of Object.values(v.nodes)) if (n.kind !== 'small' && n.zh) add(n.en, n.zh, 'asc', dbSlug(n.en));
+  const nodes = Object.values(passives(root)).filter((n) => n.kind === 'notable' || n.kind === 'keystone'), versions = Object.values(passives(root)).flatMap((n) => Object.values(n.as ?? {}));
+  for (const n of nodes) if (!n.asc) add(n.en, '', 'notable', dbSlug(n.en));
+  for (const n of [...nodes, ...versions]) if (n.asc && n.kind !== 'small') add(n.en, n.zh ?? '', 'asc', dbSlug(n.en));
   if (fs.existsSync(path.join(root, 'data/dict/gems.json'))) for (const g of read('data/dict/gems.json')) if (!/DNT/.test(g.en)) add(g.en, g.zh, g.kind, g.slug);
-  for (const c of Object.values(read('data/tree/class-overrides.json'))) for (const x of Object.values(c)) add(x.name, x.isNotable && x.zh ? x.zh : '', 'notable', dbSlug(x.name));
+  for (const n of versions) if (!n.asc) add(n.en, n.kind === 'notable' && n.zh ? n.zh : '', 'notable', dbSlug(n.en));
   for (const s of read('data/dict/trade-stats.json')) if (s.zh && /^Allocates /.test(s.en || '')) add(s.en.slice(10), s.zh.replace(/^配置/, '').trim(), 'notable', dbSlug(s.en.slice(10)));
   // Atlas tree: node names, and the [Key|word] keywords that both language files share
   const tw = read('data/tree/atlas-1.0-tw.json').nodes; const en = read('data/tree/atlas-1.0-en.json').nodes; const kw = (n) => (n.stats || []).flatMap((x) => [...x.matchAll(/\[(\w+)\|([^\]]+)\]/g)].map((m) => [m[1], m[2]]));

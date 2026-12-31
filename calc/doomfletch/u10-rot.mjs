@@ -1,7 +1,7 @@
 // rotation table for the Lv 82 character, steps in the new order (bow last because its runes are already in the old one)
 import { load, out, show, startPob, I, SUP_NEW, allocTree, PROF } from './ev.mjs'; import { TR } from './final2.mjs'; import { W1, W2, J3 } from './planA.mjs'; import { newAttr, TA } from './planB.mjs'; import { mine, G1, R1 } from './table-items.mjs'; import fs from 'node:fs';
 import { gemLv } from './final2.mjs'; import { add, off } from './persist.mjs'; import { skillOut } from './cycle.mjs';
-const zh = JSON.parse(fs.readFileSync('../../data/tree/nodes-zh.json', 'utf8')); const blind = (ids) => [...new Set([...ids, 1894])].reduce((s, i) => s + (zh[i]?.s || []).reduce((a, l) => a + +(l.match(/增加(\d+)%致盲效果/)?.[1] || 0), 0), 0); const EXP = 'Nearby Enemies have -15% to Elemental Resistances';
+import { passives } from '../../tools/lib/passives.mjs'; const zh = passives(); const blind = (ids) => [...new Set([...ids, 1894])].reduce((s, i) => s + (zh[i]?.lines || []).reduce((a, l) => a + +(l.match(/增加(\d+)%致盲效果/)?.[1] || 0), 0), 0); const EXP = 'Nearby Enemies have -15% to Elemental Resistances';
 const mods = (b) => { const k = 1 + b / 100; return `${EXP}\n${Math.round(20 * k)}% more Evasion Rating\n${Math.round(20 * k)}% more Accuracy Rating\n${Math.round(30 * k)}% increased Critical Hit Chance`; };
 import { CLR } from './clr.mjs'; const L = 82, p = await startPob();
 const CR = (x) => add(off(x, 'Herald of Ash'), 'Charge Regulation', 18); const lv = (x) => gemLv(gemLv(x, 'Engage', 6), 'Freezing Mark', 9);

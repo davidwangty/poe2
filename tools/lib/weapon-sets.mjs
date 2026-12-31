@@ -6,7 +6,7 @@ export const POINTS_MAX = 28; // the same plus the passive point of the Halls of
 export const LINE = ['共用', '第一組', '第二組', '兩組各一點'];
 export const isGlobal = (n) => n?.k === 2 || n?.k === 4; // keystones and jewel sockets are always shared
 export const canUse = (mode, m) => m === 0 || (mode > 0 && (m === mode || m === 3)); // may a point of kind `mode` continue from a node of kind `m`?
-const closed = (n) => !n || n.k === 3 || (n.k === 0 && /Mastery$/i.test(n.n || ''));
+const closed = (n) => !n || n.k === 3 || n.k === 5;
 
 const cache = new WeakMap();
 export function links(graph) {

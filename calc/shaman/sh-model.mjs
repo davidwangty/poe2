@@ -1,6 +1,6 @@
 // Shaman: loads the reference, strips the tree and scores node sets (optimizer, ordering, marginal analysis)
 import fs from 'node:fs'; import { startPob } from './lib.mjs'; import { ref, T } from './sh-ref.mjs'; import { treeModel } from '../../tools/pob-headless/optimize.mjs'; import { loadFolder } from '../../tools/pob-headless/usage.mjs';
-export const R = '../../'; export const Z = JSON.parse(fs.readFileSync(R + 'data/tree/nodes-zh.json', 'utf8')); export const OV = JSON.parse(fs.readFileSync(R + 'data/tree/class-overrides.json', 'utf8')).Druid || {}; for (const [id, o] of Object.entries(OV)) if (Z[id]) Z[id] = { ...Z[id], zh: o.zh || Z[id].zh, en: o.name || Z[id].en, s: o.zhStats || o.stats || Z[id].s, kind: o.isNotable ? 'notable' : 'small' };
+import { passivesFor } from '../../tools/lib/passives.mjs'; export const R = '../../'; export const Z = passivesFor('Druid');
 export const graph = JSON.parse(fs.readFileSync('graph-druid.json', 'utf8')).nodes; export const G = new Map(graph.map((n) => [n.id, n]));
 export const tops = JSON.parse(fs.readFileSync('player-trees-shaman.json', 'utf8')); export const sockets = graph.filter((n) => n.t === 'Socket').map((n) => n.id); export const ASC = [...T.SF, ...T.WM, ...T.RG, ...T.AE];
 export const JW = 'Rarity: RARE\nRef Jewel\nSapphire\nImplicits: 0\nMinions deal 10% increased Damage\n14% increased maximum Energy Shield';

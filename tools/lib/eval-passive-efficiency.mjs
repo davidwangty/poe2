@@ -1,45 +1,12 @@
-// Reusable PoE2 1.0 Passive Tree Efficiency Evaluator (Value-per-Point) & Class Override Extractor
+// Reusable PoE2 1.0 Passive Tree Efficiency Evaluator (Value-per-Point)
 // Run: node tools/lib/eval-passive-efficiency.mjs [infiltrator|infernalist|pathfinder|shaman]
 import fs from 'node:fs';
 import path from 'node:path';
-import { DATA, ROOT, readJson } from './core.mjs';
+import { ROOT } from './core.mjs';
+import { passivesFor, treeGraph } from './passives.mjs';
+import { isUnallocatableMastery as isMastery } from './tree-route.mjs';
 
-const graph = readJson(path.join(DATA, 'tree', 'graph.json'));
-const notables = readJson(path.join(DATA, 'tree', 'notables.json'));
-const notMap = new Map(notables.map((x) => [x.name.toLowerCase(), x.stats || []]));
-const isMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
-
-// Ensure data/tree/class-overrides.json exists (extracted from official cached GGG 1.0 tree)
-const ovOutPath = path.join(DATA, 'tree', 'class-overrides.json');
-if (!fs.existsSync(ovOutPath)) {
-  const cacheDir = path.join(DATA, '.cache');
-  for (const f of fs.readdirSync(cacheDir)) {
-    const p = path.join(cacheDir, f);
-    if (fs.statSync(p).size < 2_000_000) continue;
-    const txt = fs.readFileSync(p, 'utf8');
-    if (!txt.includes('"skillOverrides"')) continue;
-    const raw = JSON.parse(txt);
-    const out = {};
-    for (const c of raw.classes || []) {
-      const map = {};
-      for (const [origId, ovId] of Object.entries(c.overridePairs || {})) {
-        const ov = raw.skillOverrides?.[ovId];
-        if (ov) {
-          map[origId] = {
-            name: ov.name,
-            isNotable: !!ov.isNotable,
-            stats: (ov.stats || []).map((s) => s.replace(/\[([^|\]]+)\|([^\]]+)\]/g, '$2').replace(/[\[\]]/g, '')),
-          };
-        }
-      }
-      if (Object.keys(map).length) out[c.name] = map;
-    }
-    fs.writeFileSync(ovOutPath, JSON.stringify(out, null, 2));
-    console.log('Generated data/tree/class-overrides.json for:', Object.keys(out).join(', '));
-    break;
-  }
-}
-const classOverrides = fs.existsSync(ovOutPath) ? readJson(ovOutPath) : {};
+const graph = treeGraph();
 
 const SCORERS = {
   infiltrator: {
@@ -87,7 +54,7 @@ const SCORERS = {
 
 const targetSlug = process.argv[2] || 'infiltrator';
 const cfg = SCORERS[targetSlug] || SCORERS.infiltrator;
-const ovMap = classOverrides[cfg.className] || {};
+const nodes = passivesFor(cfg.className);
 const code = fs.readFileSync(path.join(ROOT, `kb/06-builds/assets/${targetSlug}-tree-data.js`), 'utf8');
 const data = JSON.parse(code.slice(code.indexOf('{'), code.lastIndexOf('}') + 1));
 const alloc = new Set(data.allocNodes.map((n) => n.id));
@@ -112,11 +79,11 @@ const cands = [];
 for (const [id, d] of dist) {
   if (d === 0) continue;
   const n = graph[id];
-  const ov = ovMap[id];
-  const isNot = ov ? ov.isNotable : n.k === 1;
+  const p = nodes[id];
+  const isNot = p.kind === 'notable';
   if (!isNot) continue;
-  const name = ov ? ov.name : n.n;
-  const stats = ov ? ov.stats : (notMap.get((n.n || '').toLowerCase()) || []);
+  const name = p.en;
+  const stats = p.linesEn;
   const sc = cfg.score(stats);
   if (sc >= 8) cands.push({ id, name, d, sc: +sc.toFixed(1), perPt: +(sc / d).toFixed(2), stats });
 }

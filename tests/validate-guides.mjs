@@ -6,9 +6,10 @@ import vm from 'node:vm';
 import { BUILDS as SPECS } from '../tools/lib/build-specs.mjs';
 import { NAV } from '../tools/lib/site.mjs';
 import { GUIDES as CLASS_PAGE_GUIDES } from '../tools/lib/gen-classes.mjs';
+import { passives, treeGraph, versionsOf } from '../tools/lib/passives.mjs';
 
 const ROOT = process.cwd();
-const graph = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tree/graph.json'), 'utf8'));
+const graph = treeGraph();
 const OFFICIAL_STARTS = new Set(['WITCH', 'RANGER', 'TEMPLAR', 'SIX', 'MARAUDER', 'DUELIST']);
 const BANNED_REGEX_NOISE = ['能量護盾', '元素抗性', '品質', '插槽'];
 const BANNED_TYPO_BASES = ['震響權杖', '太陽項鍊', '無鑲嵌戒', '藍寶石戒指'];
@@ -79,13 +80,10 @@ for (const [cat, arr] of Object.entries(DB_IDX)) for (const x of arr) {
   if (['skill', 'support', 'spirit'].includes(cat)) { GEM_EN.add(x.en.toLowerCase()); GEM_ZH.add(x.zh); }
   if (cat === 'support') SUPPORT_ZH.add(x.zh);
 }
-const NOTABLES = readJson('data/tree/notables.json');
-const KEYSTONES = readJson('data/tree/keystones.json');
-const ASC_NODES = readJson('data/tree/ascendancy-nodes.json');
-const CLASS_OV = readJson('data/tree/class-overrides.json');
+const NODES = Object.values(passives()), BIG_NODES = NODES.filter((n) => n.kind === 'notable' || n.kind === 'keystone');
 const OFFICIAL_STATS = new Map(); // EN notable name (lower) -> stats[]
-for (const x of [...NOTABLES, ...KEYSTONES, ...ASC_NODES]) { addName(x.name); OFFICIAL_STATS.set(x.name.toLowerCase(), x.stats || []); }
-for (const cls of Object.values(CLASS_OV)) for (const x of Object.values(cls)) { addName(x.name); if (x.isNotable || !OFFICIAL_STATS.has(x.name.toLowerCase())) OFFICIAL_STATS.set(x.name.toLowerCase(), x.stats || []); }
+for (const n of BIG_NODES) { addName(n.en); OFFICIAL_STATS.set(n.en.toLowerCase(), n.linesEn); }
+for (const n of NODES.flatMap((x) => Object.values(x.as ?? {}))) { addName(n.en); if (n.kind === 'notable' || !OFFICIAL_STATS.has(n.en.toLowerCase())) OFFICIAL_STATS.set(n.en.toLowerCase(), n.linesEn); }
 for (const st of readJson('data/dict/trade-stats.json')) {
   if (st.zh && /^Allocates /.test(st.en || '')) addName(st.en.slice(10), st.zh.replace(/^配置/, '').trim());
 }
@@ -128,9 +126,9 @@ function checkTerms(label, text, errs) {
 
 // resolve a build-spec target to its displayed official English name (class override aware)
 function displayEn(spec, t) {
-  const ov = CLASS_OV[spec.className] || {};
+  const ov = versionsOf(spec.className);
   for (const [id, n] of Object.entries(graph)) {
-    if (n.n && n.n.toLowerCase() === t.name.toLowerCase() && ov[id]?.name) return ov[id].name;
+    if (n.n && n.n.toLowerCase() === t.name.toLowerCase() && ov[id]) return ov[id].en;
   }
   return t.name;
 }
@@ -188,7 +186,7 @@ for (const b of BUILDS) {
     // Check no unallocatable PoE1-style Mastery center-emblem nodes in allocated path
     for (const n of tree.allocNodes) {
       const gn = graph[n.id];
-      if (gn && gn.k === 0 && /Mastery$/i.test(gn.n || '')) {
+      if (gn?.k === 5) {
         errs.push(`Allocated path routes through unallocatable Mastery center emblem: ${n.id} (${gn.n})!`);
       }
       if (gn?.l && !gn.l.every((x) => tree.allocNodes.some((m) => String(m.id) === x))) {
@@ -223,12 +221,12 @@ for (const b of BUILDS) {
         }
       }
     }
-    // Check every allocated edge is a legal edge in graph.json
+    // Check every allocated edge is a legal edge of the tree
     for (const e of tree.allocEdges || []) {
       const a = Array.isArray(e) ? e[0] : e.a;
       const bId = Array.isArray(e) ? e[1] : e.b;
       if (!(graph[a]?.e || []).includes(bId) && !(graph[bId]?.e || []).includes(a)) {
-        errs.push(`Illegal passive edge ${a} <-> ${bId} not found in graph.json!`);
+        errs.push(`Illegal passive edge ${a} <-> ${bId} not found in the passive tree!`);
       }
     }
   }
@@ -360,7 +358,7 @@ for (const b of BUILDS) {
       for (const m of line.matchAll(/[`*]{1,2}([A-Z][A-Za-z' ]{3,30}?)[`*]{1,2}/g)) {
         const k = m[1].toLowerCase();
         if (!notableNames.includes(k) || targetEn.has(k) || GEM_EN.has(k)) continue;
-        if (ASC_NODES.some((a) => a.name.toLowerCase() === k)) continue;
+        if (BIG_NODES.some((n) => n.asc && n.en.toLowerCase() === k)) continue;
         if (!/塗油|Anoint|可選|選用|不點|替代|未列入|路線外/.test(line)) errs.push(`[同步] md 提到天賦「${m[1]}」但它不在路線上；請加入 build-specs.mjs 路線，或在同一行標註「路線外／可選／塗油」`);
       }
     }

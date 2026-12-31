@@ -1,12 +1,13 @@
 // Some passives change with the class (Crashing Wave is Assassinate on a Shadow). A guide, and its pictures, must use the version of its own class.
 import fs from 'node:fs'; import path from 'node:path';
+import { passives, versionsOf } from '../tools/lib/passives.mjs';
 const R = path.resolve(import.meta.dirname, '..'), J = (f) => JSON.parse(fs.readFileSync(path.join(R, f), 'utf8'));
 const CLASS = { assassin: 'Shadow', infiltrator: 'Shadow', acolyte: 'Monk', invoker: 'Monk', infernalist: 'Witch', gemling: 'Mercenary', shaman: 'Druid', pathfinder: 'Ranger' };
-const zh = J('data/tree/nodes-zh.json'), ov = J('data/tree/class-overrides.json'), dir = path.join(R, 'kb/06-builds');
+const zh = passives(), dir = path.join(R, 'kb/06-builds');
 // two passives can share a Chinese name (震波), so the English name decides; pictures have only Chinese, there every notable counts
-const count = {}; for (const n of Object.values(zh)) count[n.en] = (count[n.en] ?? 0) + 1;
-const wrongFor = (cls) => { const own = new Set(Object.values(ov[cls] ?? {}).map((o) => o.zh));
-  return Object.entries(ov[cls] ?? {}).filter(([i, o]) => zh[i]?.zh && o.zh && o.zh !== zh[i].zh && count[zh[i].en] === 1 && zh[i].kind !== 'small' && !own.has(zh[i].zh)).map(([i, o]) => ({ i, bad: zh[i].zh, en: zh[i].en, good: `${o.zh} (${o.name})` })); };
+const count = {}; for (const n of Object.values(zh)) if (n.linesEn.length) count[n.en] = (count[n.en] ?? 0) + 1;
+const wrongFor = (cls) => { const own = new Set(Object.values(versionsOf(cls)).map((o) => o.zh));
+  return Object.entries(versionsOf(cls)).filter(([i, o]) => zh[i]?.zh && o.zh && o.zh !== zh[i].zh && count[zh[i].en] === 1 && zh[i].kind === 'notable' && !own.has(zh[i].zh)).map(([i, o]) => ({ i, bad: zh[i].zh, en: zh[i].en, good: `${o.zh} (${o.en})` })); };
 export const scan = (text, cls, svg) => wrongFor(cls).filter((w) => (svg ? new RegExp(`>${w.bad}[<（ (]`).test(text) : text.includes(`${w.bad} (${w.en})`)));
 const errors = []; let files = 0;
 // self test: the mistake that this check exists for

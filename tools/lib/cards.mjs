@@ -1,10 +1,11 @@
 // The small cards that open when a reader taps a name: official Chinese text of gems, unique items, passives and game terms.
 // Sources: data/dict/gems.json (sync-gems), uniques.json (sync-uniques), currency.json (sync-currency), keywords.json (sync-keywords),
-// data/tree/nodes-zh.json (sync-tree). The pages hold only an id (data-card="g:Detonate"); the texts are in assets/cards-<kind>.js.
+// data/tree/passives.json (sync-tree). The pages hold only an id (data-card="g:Detonate"); the texts are in assets/cards-<kind>.js.
 import fs from 'node:fs';
 import path from 'node:path';
 import { keywordList } from './gen-keywords.mjs';
 import { tradeUrl } from './trade.mjs';
+import { passives } from './passives.mjs';
 
 export const cardKey = (s) => String(s).toLowerCase().replace(/&#39;|’/g, "'").trim();
 const CJK = '\\u4e00-\\u9fff';
@@ -62,11 +63,11 @@ export function loadCards(root) {
   const SHOW = ['需求', '僅限', '最小詞綴等級', '最大物品等級'];
   for (const c of read(root, 'data/dict/currency.json') || []) add({ id: 'c:' + c.slug, kind: 'item', zh: c.zh, en: c.en, sub: c.kind, facts: tidy(SHOW.filter((k) => c.props[k]).map((k) => `${k}：${c.props[k]}`).join(' · ')), lines: c.lines.map(tidy) });
   // passives with the same name (two "Careful Planning") share one card
-  const nodes = new Map(); const put = (n, who) => { const k = n.en; const e = nodes.get(k) || nodes.set(k, { zh: n.zh, en: n.en, kind: n.kind, asc: n.asc, sets: [], recipe: n.recipe }).get(k); const s = [...n.s, ...(n.v ? ['選一種：', ...n.v.map((l) => '• ' + l.join('，').replace(/；，/g, '；'))] : [])]; const t = s.join('\n'); const old = e.sets.find((x) => x.t === t); if (!old) e.sets.push({ t, s, who }); e.recipe ||= n.recipe; };
-  const zhNodes = read(root, 'data/tree/nodes-zh.json') || {}; const lockLine = (n) => `要先點：${n.lock.map((id) => { const t = zhNodes[id]; return t ? t.zh + (t.asc ? '（昇華天賦）' : '') : id; }).join('、')}`;
-  for (const n of Object.values(zhNodes)) if (n.kind !== 'small') put(n.lock ? { ...n, s: [lockLine(n), ...n.s] } : n, '');
-  for (const [c, l] of Object.entries(read(root, 'data/tree/class-overrides.json') || {})) for (const n of Object.values(l)) if (n.isNotable && n.zh) put({ en: n.name, zh: n.zh, kind: 'notable', s: n.zhStats }, c);
-  for (const v of Object.values(read(root, 'data/tree/ascendancy-variants.json') || {})) for (const n of Object.values(v.nodes)) if (n.kind !== 'small' && n.zh) put(n, '');
+  const nodes = new Map(); const put = (n, who) => { const k = n.en; const e = nodes.get(k) || nodes.set(k, { zh: n.zh, en: n.en, kind: n.kind, asc: n.asc, sets: [], recipe: n.recipe }).get(k); const s = [...n.lines, ...(n.choices ? ['選一種：', ...n.choices.map((l) => '• ' + l.join('，').replace(/；，/g, '；'))] : [])]; const t = s.join('\n'); const old = e.sets.find((x) => x.t === t); if (!old) e.sets.push({ t, s, who }); e.recipe ||= n.recipe; };
+  const zhNodes = passives(root); const lockLine = (n) => `要先點：${n.needs.map((id) => { const t = zhNodes[id]; return t ? t.zh + (t.asc ? '（昇華天賦）' : '') : id; }).join('、')}`;
+  const big = (n) => n.zh && (n.kind === 'notable' || n.kind === 'keystone');
+  for (const n of Object.values(zhNodes)) if (big(n)) put(n.needs ? { ...n, lines: [lockLine(n), ...n.lines] } : n, '');
+  for (const n of Object.values(zhNodes)) for (const [who, v] of Object.entries(n.as ?? {})) if (big(v)) put(v, v.asc ? '' : who);
   const CLASS = { Shadow: '暗影刺客', Monk: '僧侶', Witch: '女巫', Sorceress: '女術者', Duelist: '決鬥者', Mercenary: '傭兵', Warrior: '戰士', Marauder: '野蠻人', Huntress: '女獵人', Ranger: '遊俠', Druid: '德魯伊', Templar: '聖騎士' };
   for (const n of nodes.values()) {
     const sub = n.asc ? '昇華天賦' : n.kind === 'keystone' ? '關鍵天賦' : '核心天賦'; const many = n.sets.length > 1;

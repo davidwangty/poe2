@@ -1,6 +1,6 @@
 // loads the Pathfinder reference; statset 2 (explosion / burst / cloud) is selected for the three arrows
 import fs from 'node:fs'; import { startPob, withQuestRewards } from './lib.mjs'; import { ref, JW } from './pf-ref.mjs'; import { loadFolder } from '../../tools/pob-headless/usage.mjs';
-export const RR = '../../'; export const Z = JSON.parse(fs.readFileSync(RR + 'data/tree/nodes-zh.json', 'utf8'));
+import { passives } from '../../tools/lib/passives.mjs'; export const RR = '../../'; export const Z = passives();
 export const tops = JSON.parse(fs.readFileSync('player-trees-pbarrow.json', 'utf8'));
 export const setStat = (p, set = 2) => p.ask({ op: 'eval', code: `local b=...; for _,g in ipairs(b.skillsTab.socketGroupList) do local i=g.gemList[1]; if i and (i.nameSpec=="Toxic Growth" or i.nameSpec=="Poisonburst Arrow" or i.nameSpec=="Gas Arrow") then i.statSet=i.statSet or {}; local id=(i.gemData and i.gemData.grantedEffectId) or i.skillId; i.statSet[id]=${set} end end; b.modFlag=true; b.buildFlag=true; return {ok=true}` });
 export const KEYS = ['PoisonDPS', 'PoisonStacksMax', 'Speed', 'TotalEHP', 'Life', 'EnergyShield', 'Evasion', 'EvadeChance', 'DeflectChance', 'Mana', 'ManaCost', 'ProjectileCount', 'PoisonDuration', 'Spirit', 'SpiritUnreserved', 'Str', 'Dex', 'Int', 'ReqStr', 'ReqDex', 'ReqInt', 'FireResist', 'ColdResist', 'LightningResist', 'ChaosResist', 'TotalDPS', 'MovementSpeedMod', 'CritChance'];

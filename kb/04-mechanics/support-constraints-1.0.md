@@ -145,7 +145,7 @@
 
 **數字從哪裡拿，照這個順序：**
 
-1. repo 內的官方資料：`data/dict/gems.json`（寶石）、`data/dict/uniques.json`（傳奇）、`data/tree/nodes-zh.json`（天賦）、`data/dict/keywords.json`（機制）。
+1. repo 內的官方資料：`data/dict/gems.json`（寶石）、`data/dict/uniques.json`（傳奇）、`data/tree/passives.json`（天賦）、`data/dict/keywords.json`（機制）。
 2. PoE2DB 頁面：`node tools/cli.mjs web-fetch <英文頁名>`，存到 `kb/90-reference/poe2db/`。
 3. 線上攻略和頂尖玩家：只用來決定「選什麼」，不能拿來當數值來源。
 4. 都找不到，就寫 `⚠️待遊戲內驗證`。不可以憑記憶寫。
@@ -159,7 +159,7 @@
 
 **天賦常犯的錯：**
 
-- 同名的節點不只一個。例如審慎計畫 (Careful Planning) 有兩個，效果完全不同。以 `data/tree/class-overrides.json` 為準。
+- 同名的節點不只一個。例如審慎計畫 (Careful Planning) 有兩個，效果完全不同。以 `data/tree/passives.json` 該節點的 `as` 欄位為準。
 - 沒有數字就不要寫「回滿」「翻倍」。催化觸發器 (Catalytic Trigger) 是每種異常 10% 機率回 1 次冷卻，不是回滿。
 - 陷阱和飛鏢陷阱都是「攻擊」，所以攻擊傷害的天賦有效。規劃路線前先查主力技能的標籤。
 - 攻略寫的總點數，要等於 `regen-trees` 算出來的 `totalPoints`。

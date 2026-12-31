@@ -7,7 +7,7 @@ export const add = (ids) => `TREEEDIT({ [0] = { rem = {}, add = {${ids.join(',')
 export const level = (n) => `build.characterLevel = ${n}; build.configTab:BuildModList(); REFRESH()`;
 export const FIN = cumul(ORDER)[+(process.env.STEP ?? 9)][1] + '; ' + add(S3); // STEP=2: only the first steps of the guide are done
 export const setup = async (w, lv = 96, extra = 'do end') => { await prep(w, userXml(), { ...BOSS, multiplierRage: 8, enemyFireResist: 25 }); await lua(w, '_G.build = build\n' + PLAN + NATIVE + '\nreturn {}'); return lua(w, `${FIN}; ${level(lv)}; ${extra}; REFRESH(); return { h = EVAL(nil, { heat = true }), c = COUNT(), t = TREELIST(), lv = build.characterLevel }`); };
-export const graph = JSON.parse(fs.readFileSync('../../data/tree/graph.json', 'utf8')), zh = JSON.parse(fs.readFileSync('../../data/tree/nodes-zh.json', 'utf8'));
+import { passives, treeGraph } from '../../tools/lib/passives.mjs'; export const graph = treeGraph(), zh = passives();
 export const nm = (i) => `${zh[i]?.zh ?? graph[i]?.n}#${i}`;
 export const K = ['TotalEHP', 'PhysicalMaximumHitTaken', 'ChaosMaximumHitTaken', 'Life'];
 const Q = `function TRY(l) local ov = { addNodes = {} }; for _, id in ipairs(l) do ov.addNodes[build.spec.nodes[id]] = true end; local h = EVAL(ov, { heat = true }); local d = h.def; return { A = h.A, B = h.B, e = d.TotalEHP, p = d.PhysicalMaximumHitTaken, c = d.ChaosMaximumHitTaken, L = d.Life, cd = h.O.cd, r = h.O.radius } end`;

@@ -5,6 +5,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { KB, DATA, http, writeText, writeJson } from './core.mjs';
 import { bi, toZh } from './dict.mjs';
+import { passives } from './passives.mjs';
 
 export async function resolveCode(input) {
   input = input.trim();
@@ -70,13 +71,7 @@ export function parseBuild(xml) {
 export function buildToMarkdown(b, source) {
   const zhClass = { Warrior: '戰士', Ranger: '遊俠', Huntress: '女獵人', Sorceress: '女術者', Mercenary: '傭兵', Monk: '僧侶', Druid: '德魯伊', Witch: '女巫', Shadow: '暗影刺客', Duelist: '決鬥者' };
   // Map passive node ids -> names using the synced tree.
-  let nodeNames = new Map();
-  try {
-    for (const f of ['keystones', 'notables', 'ascendancy-nodes']) {
-      const arr = JSON.parse(fs.readFileSync(path.join(DATA, 'tree', `${f}.json`), 'utf8'));
-      for (const n of arr) nodeNames.set(String(n.id), { name: n.name, kind: f });
-    }
-  } catch { /* tree not synced */ }
+  const nodes = passives(), kindOf = (n) => (n?.kind !== 'notable' && n?.kind !== 'keystone' ? null : n.asc ? 'ascendancy-nodes' : `${n.kind}s`);
   const ps = b.playerStats;
   let md = `# ${b.build.ascendancy || b.build.className} Lv${b.build.level}\n\n`;
   md += `- 職業 Class: ${toZh(b.build.className) ?? zhClass[b.build.className] ?? ''} ${b.build.className} / 昇華 Ascendancy: ${b.build.ascendancy ? bi(b.build.ascendancy) : '-'}\n`;
@@ -94,11 +89,11 @@ export function buildToMarkdown(b, source) {
     const zhName = it.rarity === 'UNIQUE' ? toZh(it.name) : null;
     md += `- **${it.slot}**: ${zhName ? zhName + ' ' : ''}${it.name}${it.base ? ` — ${bi(it.base)}` : ''} _(${it.rarity ?? ''})_\n`;
   }
-  const keyNodes = b.treeNodes.map((id) => nodeNames.get(id)).filter(Boolean);
+  const keyNodes = b.treeNodes.map((id) => nodes[id]).filter(kindOf);
   if (keyNodes.length) {
     md += `\n## 重要天賦 Key Passives\n\n`;
     for (const k of ['keystones', 'ascendancy-nodes', 'notables']) {
-      const list = keyNodes.filter((n) => n.kind === k).map((n) => n.name);
+      const list = keyNodes.filter((n) => kindOf(n) === k).map((n) => n.en);
       if (list.length) md += `- **${k}**: ${list.join(', ')}\n`;
     }
   }

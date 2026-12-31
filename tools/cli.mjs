@@ -136,12 +136,9 @@ async function main() {
       break;
     }
     case 'passive': {
-      const { readJson, DATA } = await import('./lib/core.mjs');
-      const n = q.toLowerCase();
-      const out = [];
-      for (const f of ['keystones', 'ascendancy-nodes', 'notables']) for (const x of readJson(path.join(DATA, 'tree', `${f}.json`))) {
-        if (x.name?.toLowerCase().includes(n) || x.stats.join(' ').toLowerCase().includes(n)) out.push([f, x.ascendancy ?? '', x.name, (x.needs ? `[closed until ${x.needs.join(' + ')}] ` : '') + x.stats.join(' / ')]);
-      }
+      const { passives } = await import('./lib/passives.mjs');
+      const P = passives(), n = q.toLowerCase(), kind = (x) => (x.asc ? 'ascendancy' : x.kind), out = [];
+      for (const k of ['keystone', 'ascendancy', 'notable']) for (const x of Object.values(P)) if ((x.kind === 'notable' || x.kind === 'keystone') && kind(x) === k && [x.en, x.zh, ...x.linesEn, ...x.lines].join(' ').toLowerCase().includes(n)) out.push([k, x.asc ?? '', `${x.zh} (${x.en})`, (x.needs ? `[closed until ${x.needs.map((i) => P[i]?.en ?? i).join(' + ')}] ` : '') + x.linesEn.join(' / ')]);
       console.log(mdTable(['kind', 'ascendancy', 'name', 'stats'], out.slice(0, 40)));
       break;
     }

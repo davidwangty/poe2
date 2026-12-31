@@ -7,6 +7,7 @@
 //   takes  which damage types count (the gate)      parts  separate pieces that add to each other; feeds: false = the next stage does not see it
 //   mech   word in item texts that raises this stage   uses   word for "one more time" (extraction)
 import fs from 'node:fs'; import path from 'node:path'; import { loadPrices } from './live-prices.mjs';
+import { passives } from './passives.mjs';
 export const ROOT = path.resolve(import.meta.dirname, '../..');
 export const TYPE_ZH = { physical: '物理', fire: '火焰', cold: '冰冷', lightning: '閃電', chaos: '混沌' };
 const TYPES = Object.keys(TYPE_ZH); const ELEMENTS = ['fire', 'cold', 'lightning'];
@@ -123,7 +124,7 @@ export function loadParts() {
   let p; try { p = loadPrices(ROOT); } catch { p = { ex: () => null, perDiv: 1 }; } const r = [];
   for (const g of list(read('dict/gems.json'))) r.push({ zh: g.zh, en: g.en, kind: g.kind === 'lineage' ? 'support' : g.kind, slot: g.kind === 'lineage' ? '血脈輔助' : g.kind === 'support' ? '輔助' : g.kind === 'spirit' ? '精魂技能' : '技能', desc: g.desc || '', needs: (g.needs || []).join(' '), lines: split([...(g.parts || []).flatMap((x) => x.stats || []), ...(g.kind === 'skill' || g.kind === 'spirit' ? [g.desc] : [])]), price: g.kind === 'lineage' ? p.ex(g.en) : null, tags: g.tags || [] });
   for (const u of list(read('dict/uniques.json'))) if (!/碑牌|聖物/.test(u.kind)) r.push({ zh: u.zh, en: u.en, kind: 'unique', slot: u.kind, lines: split([...(u.implicit || []), ...(u.mods || [])]), price: p.ex(u.en), needs: '' });
-  for (const [id, n] of Object.entries(read('tree/nodes-zh.json'))) if (n.kind !== 'small') r.push({ id, zh: n.zh, en: n.en, kind: 'passive', slot: n.asc ? `昇華 ${n.asc}` : n.kind === 'keystone' ? '天賦核心' : '天賦', asc: n.asc || null, lines: split(n.s || []), needs: '', price: n.recipe?.length ? n.recipe.reduce((a, b) => (a == null || p.ex(b) == null ? null : a + p.ex(b)), 0) : null });
+  for (const [id, n] of Object.entries(passives())) if (n.kind === 'notable' || n.kind === 'keystone') r.push({ id, zh: n.zh, en: n.en, kind: 'passive', slot: n.asc ? `昇華 ${n.asc}` : n.kind === 'keystone' ? '天賦核心' : '天賦', asc: n.asc || null, lines: split(n.lines), needs: '', price: n.recipe?.length ? n.recipe.reduce((a, b) => (a == null || p.ex(b) == null ? null : a + p.ex(b)), 0) : null });
   const seen = new Set(); for (const a of read('dict/crafting.json').augments) { const k = `${a.en} ${a.slot}`; if (seen.has(k)) continue; seen.add(k); r.push({ zh: a.zh, en: a.en, kind: 'rune', slot: a.slot, lines: split((a.lines || []).map((l) => l.zh)), needs: '', price: p.ex(a.en) }); }
   return { parts: r, perDiv: p.perDiv, date: p.date };
 }

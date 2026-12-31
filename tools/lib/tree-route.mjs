@@ -1,7 +1,7 @@
 // Shared build-aware weighted routing used by BOTH the static SVG (render-tree.mjs)
 // and the interactive tree data (export-interactive-tree.mjs), so the two can never disagree.
-export const isUnallocatableMastery = (n) => !n || (n.k === 0 && /Mastery$/i.test(n.n || ''));
-// nodes that open only after others are taken (graph.json: l = all the ids it needs), e.g. the 197 nodes of the Oracle's The Unseen Path
+export const isUnallocatableMastery = (n) => !n || n.k === 5;
+// nodes that open only after others are taken (l = all the ids it needs), e.g. the 197 nodes of the Oracle's The Unseen Path
 export const isLocked = (graph, id, have) => (graph[id]?.l ?? []).some((x) => !have.has(x));
 
 // Weighted Dijkstra from ANY allocated node to targetId:
@@ -20,7 +20,7 @@ export function weightedPathFromSet(graph, allocated, targetId, synergyRe, ovMap
     if (id === targetId) return 0.5;
     const n = graph[id];
     const ov = ovMap?.[id];
-    const text = `${ov?.name || n?.n || ''} ${(ov?.stats || []).join(' ')}`;
+    const text = `${ov?.en || n?.n || ''} ${(ov?.linesEn || []).join(' ')}`;
     if (/^Attribute$/i.test(n?.n || '')) return 1.0;
     if (n?.k >= 1) return 1.15;
     if (synergyRe && synergyRe.test(text)) return 0.72;

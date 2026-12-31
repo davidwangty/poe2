@@ -1,6 +1,7 @@
 // Weapon set passive points: the rules themselves, and every guide tree with weapon sets. Rules: docs/passive-point-rules.md
 import fs from 'node:fs'; import path from 'node:path';
 import { applySteps, checkTree, count, levelFor, wayTo } from '../tools/lib/weapon-sets.mjs'; import { routeTargets } from '../tools/lib/tree-route.mjs'; import { findStartId } from '../tools/lib/render-tree.mjs'; import { BUILDS } from '../tools/lib/build-specs.mjs';
+import { treeGraph } from '../tools/lib/passives.mjs';
 const R = path.resolve(import.meta.dirname, '..'); let errors = 0, n = 0; const ok = (what, pass, got) => { n++; if (!pass) { errors++; console.log(`✗ ${what}${got ? ': ' + got : ''}`); } };
 // S - a - b - c        a, b shared; x (set I) hangs on b; y (set II) hangs on b; k keystone behind b; j jewel socket behind x
 const N = (e, k = 0, n = 'Damage') => ({ x: 0, y: 0, k, n, e });
@@ -25,7 +26,7 @@ ok('27 points in one weapon set are possible, 28 are not', e0(checkTree(big, 'S'
 ok('more points than the level can give fail', e0(checkTree(g, 'S', base, { level: 1 })) && checkTree(big, 'S', new Map([...m(27)].map(([i]) => [i, 0]).concat([['p27', 0]])), { level: 1 }).length === 0 && checkTree({ ...big, q: N(['p27']) }, 'S', new Map([['S', 0], ...Object.keys(big).slice(1).map((i) => [i, 0]), ['q', 0]]), { level: 1 }).length === 1);
 
 // the real trees of the guides
-const graph = JSON.parse(fs.readFileSync(path.join(R, 'data/tree/graph.json'), 'utf8')); let trees = 0;
+const graph = treeGraph(); let trees = 0;
 for (const b of BUILDS) {
   const targets = b.targets; if (!targets.some((t) => t.ws)) continue; trees++;
   const startId = findStartId(graph, b.className), r = routeTargets(graph, startId, targets, b.synergyRe, {}), errs = checkTree(graph, startId, r.modes, { level: 100 });

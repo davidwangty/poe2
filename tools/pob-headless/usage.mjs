@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { codeToXml } from './pob.mjs';
+import { passives } from '../lib/passives.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const un = (s) => String(s ?? '').replace(/&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
@@ -30,9 +31,9 @@ export function loadFolder(dir) {
 
 /** Counts per section: { passives: Map(name -> count), … }. */
 export function usage(builds) {
-  const zh = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tree/nodes-zh.json'), 'utf8')); const out = {}; const add = (sec, key, n) => { ((out[sec] ??= new Map()).get(key) || out[sec].set(key, new Set()).get(key)).add(n); };
+  const zh = passives(); const out = {}; const add = (sec, key, n) => { ((out[sec] ??= new Map()).get(key) || out[sec].set(key, new Set()).get(key)).add(n); };
   builds.forEach((b, i) => {
-    for (const id of new Set([...b.nodes, ...b.set1, ...b.set2])) { const n = zh[id]; if (!n || n.kind === 'small') continue; const both = b.nodes.includes(id) ? '' : b.set1.includes(id) && b.set2.includes(id) ? ' [兩套]' : b.set1.includes(id) ? ' [I]' : ' [II]'; add(n.asc ? 'ascendancy' : 'passives', `${n.en} | ${n.zh}`, i); if (both) add('weapon set nodes', `${n.en}${both}`, i); }
+    for (const id of new Set([...b.nodes, ...b.set1, ...b.set2])) { const n = zh[id]; if (n?.kind !== 'notable' && n?.kind !== 'keystone') continue; const both = b.nodes.includes(id) ? '' : b.set1.includes(id) && b.set2.includes(id) ? ' [兩套]' : b.set1.includes(id) ? ' [I]' : ' [II]'; add(n.asc ? 'ascendancy' : 'passives', `${n.en} | ${n.zh}`, i); if (both) add('weapon set nodes', `${n.en}${both}`, i); }
     for (const g of b.groups) { const act = g.gems.filter((x) => !x.support); const main = act[0]?.name; if (!main) continue; for (const a of act) add('skills', a.name, i); for (const s of g.gems.filter((x) => x.support)) add(`supports: ${main}`, s.name, i); if (act.length > 1) add(`socketed in ${main}`, act.slice(1).map((x) => x.name).join(' + '), i); }
     for (const [slot, it] of Object.entries(b.slots)) {
       const s = slot.replace(/ \d( Swap)?$/, '').replace(' Swap', ''); if (/UNIQUE|RELIC/.test(it.rarity)) add('uniques', `${s}: ${it.name}`, i); else if (!/Flask|Charm/.test(slot)) add('bases', `${s}: ${it.base}`, i);

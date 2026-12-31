@@ -1,10 +1,10 @@
-// Official Chinese names and effects for every passive node -> data/tree/nodes-zh.json, and into class-overrides.json.
+// Official Chinese names and effects for every passive node and for the versions that classes get instead (sync-tree.mjs writes them).
 // Source of the ids and the English text: the official tree export (always the live patch). Source of the Chinese text:
 // PoE2DB's copy of the tree. Where PoE2DB is one patch behind, the line is taken from another node with the same wording,
 // from the Trade2 stat templates, or from the downloaded PoE2DB page of the node.
 import fs from 'node:fs';
 import path from 'node:path';
-import { DATA, ROOT, http, writeJson } from './core.mjs';
+import { ROOT, http } from './core.mjs';
 import { statZh } from './stat-zh.mjs';
 
 const BASE = 'https://poe2db.tw/data/passive-skill-tree/1.0';
@@ -13,7 +13,7 @@ const CJK = '\\u3000-\\u303f\\u4e00-\\u9fff\\uff00-\\uffef';
 // broken keyword marks in the Chinese copy: "[Totem圖騰]", "[Poison|中毒" (never closed), "[Chill|]"
 const mend = (s) => String(s).replace(/\[Chill\|\]/g, '冰緩').replace(/\[[A-Za-z]+([\u4e00-\u9fff]+)\]/g, '$1').replace(/\[[A-Za-z]+\|([^\[\]\n]*)(?=\n|\[|$)/g, '$1');
 const tidyZh = (s) => cleanStat(mend(s)).replace(/[ \t]+/g, ' ').replace(new RegExp(`(?<=[${CJK}]) (?=[${CJK}])`, 'g'), '').replace(/(?<!目)的的/g, '的').trim();
-const lines = (stats) => (stats ?? []).flatMap((s) => cleanStat(s).split('\n')).map((l) => l.trim()).filter(Boolean);
+export const statLines = (stats) => (stats ?? []).flatMap((s) => cleanStat(s).split('\n')).map((l) => l.trim()).filter(Boolean);
 const zhLines = (stats) => (stats ?? []).flatMap((s) => tidyZh(s).split('\n')).map((l) => l.trim()).filter(Boolean);
 // Lines that only exist since a patch; the Chinese is copied from the PoE2DB page of the node named behind it.
 const EXTRA = [
@@ -50,7 +50,7 @@ function dictionary(tw, us) {
   const exact = new Map(); const template = new Map(); const names = new Map();
   for (const part of ['nodes', 'skillOverrides']) for (const [id, e] of Object.entries(us[part] ?? {})) {
     const z = tw[part]?.[id]; if (!z) continue; if (e.name && z.name && /[\u4e00-\u9fff]/.test(z.name)) names.set(e.name, z.name);
-    const a = lines(e.stats); const b = zhLines(z.stats); if (a.length !== b.length) continue;
+    const a = statLines(e.stats); const b = zhLines(z.stats); if (a.length !== b.length) continue;
     a.forEach((l, i) => {
       if (!/[\u4e00-\u9fff]/.test(b[i])) return; exact.set(l, b[i]); const na = l.match(NUM) ?? []; const nb = b[i].match(NUM) ?? [];
       if (na.length !== nb.length || new Set(na).size !== na.length || [...na].sort().join() !== [...nb].sort().join()) return;
@@ -71,50 +71,38 @@ function pageLines(en, count) {
   const m = fs.readFileSync(p, 'utf8').replace(/\r/g, '').match(/\*\*說明:\*\* ([\s\S]*?)\n(?:\*\*Description|\n)/); const l = (m?.[1] ?? '').split('\n').map((x) => tidyZh(x)).filter((x) => x && !/^需要/.test(x)); return l.length === count ? l : null;
 }
 
-export async function syncTreeZh(tree) {
+/** { nodes: id → { zh, lines, choices }, versions: class or ascendancy → id → its own version of the node, missing } */
+export async function chineseNodes(tree) {
   const [tw, us] = await Promise.all(['tw', 'us'].map((l) => http(`${BASE}/data_${l}.json`, { cacheTtlMs: 12 * 3600e3 })));
   const d = dictionary(tw, us); const missing = [];
   const fill = (name, s) => { if (s.every((l) => /[\u4e00-\u9fff]/.test(l))) return s; const p = pageLines(name, s.length); return p ? s.map((l, i) => (/[\u4e00-\u9fff]/.test(l) ? l : p[i])) : s; };
   // a line break inside one sentence is only layout: the English line after it starts with a small letter
   const unwrap = (n, zst) => (zst ?? []).flatMap((t, i) => { const l = zhLines([t]); const en = cleanStat(n.stats?.[i] ?? '').split('\n').map((x) => x.trim()).filter(Boolean); return l.length > 1 && en.length && !en.slice(1).some((x) => /^[^a-z]/.test(x)) ? [l.join('')] : l; });
   const zhOf = (part, id, n) => {
-    const e = us[part]?.[id]; const z = tw[part]?.[id]; const same = e && z && e.name === n.name && lines(e.stats).join('|') === lines(n.stats).join('|');
+    const e = us[part]?.[id]; const z = tw[part]?.[id]; const same = e && z && e.name === n.name && statLines(e.stats).join('|') === statLines(n.stats).join('|');
     if (same) {
-      const a = lines(n.stats); const b = zhLines(z.stats); const s = a.length === b.length ? b.map((l, i) => (d.extra.has(a[i]) ? d.extra.get(a[i]) : liveNumber(a[i], l, a.join(' '), b.join(' ')))) : b;
+      const a = statLines(n.stats); const b = zhLines(z.stats); const s = a.length === b.length ? b.map((l, i) => (d.extra.has(a[i]) ? d.extra.get(a[i]) : liveNumber(a[i], l, a.join(' '), b.join(' ')))) : b;
       const lost = lostNumbers(a.join(' '), s.join(' ')); if (lost.length) missing.push(`${id} ${n.name}: number ${lost.join(', ')} is not in the Chinese text`);
       const u = unwrap(n, z.stats); // same text, joined
-      return { zh: tidyZh(z.name), s: s.join('|') === b.join('|') && u.length < b.length ? u : fill(n.name, s) };
+      return { zh: tidyZh(z.name), lines: s.join('|') === b.join('|') && u.length < b.length ? u : fill(n.name, s) };
     }
-    const s = lines(n.stats).map((l) => d.line(l) ?? l); const zh = d.names.get(n.name) || pageName(n.name); if (!zh) missing.push(`${id} ${n.name}`); else if (s.some((l) => !/[\u4e00-\u9fff]/.test(l))) missing.push(`${id} ${n.name}: ${s.filter((l) => !/[\u4e00-\u9fff]/.test(l)).join(' / ')}`);
-    return { zh: zh ? tidyZh(zh) : null, s };
+    const s = statLines(n.stats).map((l) => d.line(l) ?? l); const zh = d.names.get(n.name) || pageName(n.name); if (!zh) missing.push(`${id} ${n.name}`); else if (s.some((l) => !/[\u4e00-\u9fff]/.test(l))) missing.push(`${id} ${n.name}: ${s.filter((l) => !/[\u4e00-\u9fff]/.test(l)).join(' / ')}`);
+    return { zh: zh ? tidyZh(zh) : null, lines: s };
   };
   // nodes where you pick one of several effects (The Grand Heist, Infernal Covenant…): one list of lines per choice
   const choices = (id, n) => {
     const z = tw.nodes?.[id]?.variantEffects ?? []; const e = us.nodes?.[id]?.variantEffects ?? [];
-    return n.variantEffects.map((v, i) => { const l = lines(v.stats); const same = e[i] && lines(e[i].stats).join('|') === l.join('|'); const zl = same ? zhLines(z[i]?.stats) : []; return l.map((x, k) => (/[\u4e00-\u9fff]/.test(zl[k] ?? '') ? zl[k] : d.line(x) ?? x)); });
+    return n.variantEffects.map((v, i) => { const l = statLines(v.stats); const same = e[i] && statLines(e[i].stats).join('|') === l.join('|'); const zl = same ? zhLines(z[i]?.stats) : []; return l.map((x, k) => (/[\u4e00-\u9fff]/.test(zl[k] ?? '') ? zl[k] : d.line(x) ?? x)); });
   };
-  const asc = Object.fromEntries(tree.classes.flatMap((c) => (c.ascendancies ?? []).map((a) => [a.id, a.name]))); const out = {};
+  const nodes = {}; const versions = {};
   for (const [id, n] of Object.entries(tree.nodes)) {
     if (!n.name || !(n.stats?.length || n.isNotable || n.isKeystone)) continue;
-    const kind = n.isKeystone ? 'keystone' : n.isNotable ? 'notable' : 'small';
-    out[id] = { en: n.name, ...zhOf('nodes', id, n), kind, ...(n.variantEffects ? { v: choices(id, n) } : {}), ...(n.ascendancyId ? { asc: asc[n.ascendancyId] } : {}), ...(n.unlockConstraint ? { lock: n.unlockConstraint.nodes.map(String) } : {}), ...(n.recipe?.length ? { recipe: n.recipe.map((r) => r.replace(/([a-z])([A-Z])/g, '$1 $2')) } : {}) };
+    nodes[id] = { ...zhOf('nodes', id, n), ...(n.variantEffects ? { choices: choices(id, n) } : {}) };
   }
-  writeJson(path.join(DATA, 'tree', 'nodes-zh.json'), out, false);
-
-  // class-specific replacements of the inner ring
-  const classes = {};
-  for (const c of tree.classes ?? []) {
-    const map = {}; for (const [from, to] of Object.entries(c.overridePairs ?? {})) { const n = tree.skillOverrides?.[to]; if (!n) continue; const z = zhOf('skillOverrides', to, n); map[from] = { name: n.name, isNotable: !!n.isNotable, stats: (n.stats ?? []).map((s) => cleanStat(s)), zh: z.zh, zhStats: z.s }; }
-    if (Object.keys(map).length) classes[c.name] = map;
+  // a class swaps nodes of the inner ring; the second version of an ascendancy swaps some of its own (Abyssal Lich)
+  for (const c of tree.classes ?? []) for (const who of [c, ...(c.ascendancies ?? [])]) for (const [from, to] of Object.entries(who.overridePairs ?? {})) {
+    const n = tree.skillOverrides?.[to]; if (!n) continue;
+    (versions[who.name] ??= {})[from] = { en: n.name, ...zhOf('skillOverrides', to, n), kind: n.isNotable ? 'notable' : 'small', linesEn: statLines(n.stats), ...(who === c ? {} : { asc: who.name }) };
   }
-  writeJson(path.join(DATA, 'tree', 'class-overrides.json'), classes);
-  // a second version of an ascendancy that swaps some of its nodes (Abyssal Lich)
-  const second = {};
-  for (const a of (tree.classes ?? []).flatMap((c) => c.ascendancies ?? [])) {
-    const swap = Object.entries(a.overridePairs ?? {}).filter(([, to]) => tree.skillOverrides?.[to]); if (!swap.length) continue;
-    const nodes = Object.fromEntries(swap.map(([from, to]) => { const n = tree.skillOverrides[to]; const z = zhOf('skillOverrides', to, n); return [from, { en: n.name, zh: z.zh, s: z.s, kind: n.isNotable ? 'notable' : 'small', asc: a.name }]; }));
-    second[a.name] = { base: asc[tree.nodes[swap[0][0]].ascendancyId], nodes };
-  }
-  writeJson(path.join(DATA, 'tree', 'ascendancy-variants.json'), second);
-  return { nodes: Object.keys(out).length, missing: [...new Set(missing)] };
+  return { nodes, versions, missing: [...new Set(missing)] };
 }
