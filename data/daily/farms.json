@@ -14,7 +14,8 @@
   "The Raven Trickster": "打頭目：渡鴉欺詐者",
   "The Arbiter of Ash": "打頭目：灰燼仲裁者",
   "Arbiter of Divinity Farm": "打頭目：神聖仲裁者",
-  "Breach Catalyst City Farm": "裂痕：在城市刷催化劑"
+  "Breach Catalyst City Farm": "裂痕：在城市刷催化劑",
+  "200% Delirium Expedition Farm": "探險：城市地圖加 200% 譫妄"
  },
  "days": {
   "2026-12-30": [
@@ -222,6 +223,220 @@
      43
     ]
    }
+  ],
+  "2026-12-31": [
+   {
+    "title": "Ritual Omen Farming with Head of the King Chains",
+    "perHour": 62.7,
+    "trend": "+44%",
+    "by": "Warlug",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     13,
+     "chaos"
+    ],
+    "main": [
+     "Omen of Whittling",
+     28
+    ],
+    "sample": 10
+   },
+   {
+    "title": "Juiced Grand Expedition Farm",
+    "perHour": 54.8,
+    "trend": "+16%",
+    "by": "efrything",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     14,
+     "chaos"
+    ],
+    "main": [
+     "Divine Orb",
+     36
+    ],
+    "sample": 67
+   },
+   {
+    "title": "200% Delirium Expedition Farm",
+    "perHour": 51.3,
+    "trend": "0%",
+    "by": "efrything",
+    "difficulty": 4,
+    "complexity": 4,
+    "cost": [
+     "map",
+     2,
+     "divines"
+    ],
+    "main": [
+     "Divine Orb",
+     45
+    ],
+    "sample": 40
+   },
+   {
+    "title": "Ritual Farming in Cities",
+    "perHour": 51,
+    "trend": "+40%",
+    "by": "FGKorbyn21",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     1.7,
+     "divines"
+    ],
+    "main": [
+     "Omen of Whittling",
+     27
+    ],
+    "sample": 6
+   },
+   {
+    "title": "Breach Catalyst City Farm",
+    "perHour": 43,
+    "trend": "+3%",
+    "by": "Deathboi523",
+    "difficulty": 3,
+    "complexity": 5,
+    "cost": [
+     "map",
+     8.06,
+     "chaos"
+    ],
+    "main": [
+     "Divine Orb",
+     20
+    ],
+    "sample": 20
+   },
+   {
+    "title": "Breach Hive Farm",
+    "perHour": 29.9,
+    "trend": "+9%",
+    "by": "ImSidVicious",
+    "difficulty": 4,
+    "complexity": 5,
+    "cost": [
+     "map",
+     1.62,
+     "chaos"
+    ],
+    "main": [
+     "Breachlord Sac",
+     44
+    ],
+    "sample": 50
+   },
+   {
+    "title": "Amanamu Abyss Farming for Omens and Invitations",
+    "perHour": 27.4,
+    "trend": "+21%",
+    "by": "MisoxShiru",
+    "difficulty": 3,
+    "complexity": 1,
+    "cost": [
+     "map",
+     0.9,
+     "chaos"
+    ],
+    "main": [
+     "Omen of Light",
+     41
+    ],
+    "sample": 20
+   },
+   {
+    "title": "Abyss City Farm with Ulaman",
+    "perHour": 24.3,
+    "trend": "+31%",
+    "by": "Redviles",
+    "difficulty": 4,
+    "complexity": 4,
+    "cost": [
+     "map",
+     1.3,
+     "divines"
+    ],
+    "main": [
+     "Divine Orb",
+     36
+    ],
+    "sample": 30
+   },
+   {
+    "title": "Trial of Chaos 30-Round Farm",
+    "perHour": 21.1,
+    "trend": "+9%",
+    "by": "Gooseferatu003",
+    "difficulty": 5,
+    "complexity": 3,
+    "cost": [
+     "kill",
+     0.06,
+     "chaos"
+    ],
+    "main": [
+     "Jiquani's Soul Core of Severing",
+     16
+    ]
+   },
+   {
+    "title": "The Aberration Farm",
+    "perHour": 18.8,
+    "trend": "+23%",
+    "by": "",
+    "difficulty": 5,
+    "complexity": 1,
+    "cost": [
+     "kill",
+     3.31,
+     "chaos"
+    ],
+    "main": [
+     "Emergent Protection",
+     49
+    ]
+   },
+   {
+    "title": "Vessel of Kulemak (Empowered)",
+    "perHour": 16.4,
+    "trend": "+64%",
+    "by": "",
+    "difficulty": 4,
+    "complexity": 2,
+    "cost": [
+     "kill",
+     3.4,
+     "divines"
+    ],
+    "main": [
+     "Ancient Jawbone",
+     58
+    ]
+   },
+   {
+    "title": "The Raven Trickster",
+    "perHour": 15.6,
+    "trend": "",
+    "by": "",
+    "difficulty": 5,
+    "complexity": 1,
+    "cost": [
+     "kill",
+     3.5,
+     "divines"
+    ],
+    "main": [
+     "Raven-Touched Shard",
+     96
+    ]
+   }
   ]
  },
  "items": {
@@ -240,6 +455,10 @@
   "The Bodach": "✓ 買闇影呼喚",
   "Essence Farming While Progressing the Atlas": "✗ 開輿圖時才算",
   "The Raven Trickster": "✓ 買渡鴉之映",
-  "Breach Catalyst City Farm": "✗ 要找城市"
+  "Breach Catalyst City Farm": "✗ 要找城市",
+  "200% Delirium Expedition Farm": "✗ 要找城市"
+ },
+ "checked": {
+  "Amanamu Abyss Farming for Omens and Invitations": "同一位作者的 77 張是 12.2"
  }
 }

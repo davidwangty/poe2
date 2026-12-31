@@ -252,5 +252,15 @@
    "[tag:Infernalist]: Improved the behaviour of the Demon Magus summoned by the Vassal of K'Tash Ascendancy Passive Skill. It can now cast eligible spells while moving (and will follow the player while doing so), and should no longer get stuck unable to use certain skills against faraway enemies.",
    "[tag:Infiltrator]: Target: Cadigan's Forge now only removes the base reservation of the chosen skill, rather than causing all additional reservation from socketed support gems to also be ignored."
   ]
+ },
+ "1.0.1 Hotfix 9": {
+  "date": "2026-12-31",
+  "url": "https://pathofexile2.com/community/post/36526",
+  "lines": [
+   "The Execratus Poleaxe unit now has 80% chance to Revive if slain during a Battle (from 100%). This unit allows armies to scale infinitely and diminishes the integrity of the Castle War mechanic. Further changes will be coming to this unit alongside more Conquerors Endgame Balance improvements in an upcoming patch.",
+   "You can no longer place a single Bloodbound Archer to apply Siphoning Shot to all aligned Enemy Units in a Battle.",
+   "Fixed a bug where impales applied by minions could fail to be extracted by the owner if those minions died.",
+   "Fixed an instance crash."
+  ]
  }
 }
