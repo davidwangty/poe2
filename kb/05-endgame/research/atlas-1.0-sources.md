@@ -1,4 +1,4 @@
-<!-- meta: updated=2026-12-27; version=1.0.1; time=4 分鐘; for=想查證輿圖頁內容、或下次改版要重做的人 -->
+<!-- meta: updated=2026-12-31; version=1.0.1; time=4 分鐘; for=想查證輿圖頁內容、或下次改版要重做的人 -->
 
 # 輿圖天賦研究紀錄
 
@@ -117,7 +117,21 @@ PoE2DB 的節點頁有寫，天賦樹的下載檔沒有。75 個核心節點的�
 - **回本次數**（我們用當天價格除的，只算最貴一項）：梅德偉約 110 次一顆，奧爾羅斯約 390 次（已扣破碎三曲），烏特雷約 530 次。
 - **阿德爾的傳奇**：這個聯盟在交易站搜到 0 件，[RankedBoost](https://rankedboost.com/path-of-exile-2/currency-prices/aldurs-saga/) 也寫還沒有成交，所以沒有寫進攻略。
 
+## 2026-12-31：深淵，12 位作者的 1.0 影片
+
+- **看過的影片**：[Path of Evening](https://www.youtube.com/watch?v=3hZmDkiFF2A)、[Sheepishly](https://www.youtube.com/watch?v=N6JVFDjMFWQ)、[Redviles](https://www.youtube.com/watch?v=WFi_nNA63wE)、[DropGrifter](https://www.youtube.com/watch?v=I1qG0_UDn-o)、[anime princess](https://www.youtube.com/watch?v=w0Pw2ftZ3N0)、[ronarray](https://www.youtube.com/watch?v=V5aldzG2DGE)、[KOSX_01](https://www.youtube.com/watch?v=SpQqj1ppUJA)、[Fervor](https://www.youtube.com/watch?v=k_ibrsPUVAo)、[POEGuy](https://www.youtube.com/watch?v=sMqhhyvuVV4)、[Allie](https://www.youtube.com/watch?v=3Kz9FDV0OX8)、惡魔貓、MisoxShiru（[12-20](https://www.youtube.com/watch?v=3OgR3Zv0zYw)、[12-28](https://www.youtube.com/watch?v=Euogs6ywvmw)）。依據是自動字幕，數字可能聽錯。
+- **勢力**：10 位選烏拉曼，MisoxShiru 和 anime princess 選阿姆那姆。Sheepishly 的畫面拍到最後的稀有怪分成 3 隻、每隻各掉徵兆。MisoxShiru 在稀有度 0 時測出兩邊相差每小時 0.3 神聖石，等於沒差。Redviles 是帶稀有度測的，他沒有做稀有度 0 的對照。
+- **推翻舊建議**：舊頁選阿姆那姆，根據的是 20 張。後來同一位作者的 77 張平均只有每小時 12.2 神聖石。舊頁的坑洞之主選「20% 機率多一條深淵」，沒有任何一位作者這樣選。
+- **點數**：小樹共 36 個節點，扣掉起點是 35 點。17 個小節點各給 10% 前往無盡深淵的機率，合計 170%。MisoxShiru 念出同一個數字。
+- **後綴的算法**：270 → 288 → 306 → 324，所以是 +7%、+13%、+20%。每張 1.4–2.8 混沌石的推算是：每小時 12 神聖石、每小時 10 張、六成能下去，等於每次下去約 2 神聖石；20 張多 1–2 次就是每張 0.1–0.2 神聖石。
+- **大師**：8 位選多里亞尼。ronarray 說 20–25 混沌石的碑牌用多里亞尼，好幾顆神聖石的碑牌才用賈多。Redviles 在城市放三種不同的碑牌，配希爾妲的遠古銘文。
+- **坑洞之主**：9 位選怪物效用。DropGrifter、Path of Evening 建議弱的角色選散落坑洞。KOSX_01 認為怪物效用不會帶進地底，沒有人證實。
+- **開價**：交易站 2026-12-31，空白深淵碑牌 100 崇高石，帶無盡深淵後綴 7 混沌石起。這是最低開價，不是成交價。
+- **沒採用**：水井之心當主要收入。Redviles 約每兩張圖一顆，Sheepishly 和 MisoxShiru 都說價格一直掉。
+
 ## 還沒確定
 
 - 5 個特殊節點的取得方式。
-- 每個聯盟小樹最多能拿幾點。PoE2DB 只寫每張地圖和每次頭目給的點數。
+- 深淵以外的聯盟小樹最多能拿幾點。深淵是 35 點，整棵可以點滿。
+- 坑洞之主的怪物效用會不會帶進無盡深淵。
+- 物品稀有度讓徵兆多掉多少。
