@@ -43,6 +43,7 @@ node tools/dev/check.mjs
 
 # 9. 一次查好寶石、傳奇、符文、天賦或關鍵字的官方說明和價格
 node tools/dev/look.mjs "Multishot II" 武裝力量 巨熊魔偶
+node tools/dev/look.mjs --text "移動速度" --type affix --tag boots
 ```
 
 ---

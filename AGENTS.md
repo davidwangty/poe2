@@ -20,7 +20,8 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 
 | Command | What it does |
 | --- | --- |
-| `node tools/dev/look.mjs <names…> [--full]` | official text, tier, anoint cost and price of anything |
+| `node tools/dev/look.mjs <names or ids…> [--full]` | official text, needs, tier, anoint cost and price of anything: gems, uniques, item bases, affixes, runes, passives, keywords. A nearly right name is found too |
+| `node tools/dev/look.mjs --text "移動速度" [--type affix] [--tag boots]` · `<gem> --levels 1,20 [--quality 20]` · `--shape [type]` | everything whose effect holds the words · effect per gem level · fields for a script. Scripts read data with `records()` from `tools/lib/records.mjs`, not from the JSON files |
 | `node tools/dev/pob.mjs <build> uniques supports nodes mods "…"` | exact PoB answers in one call: every unique, support and notable ranked, with EHP, price and what breaks; `<build>` = xml file or guide name |
 | `node tools/dev/chain.mjs <spec>` · `--mech 中毒` | damage chain without PoB: what each step is worth, who applies, amplifies or caps a mechanic |
 | `node tools/dev/video.mjs <url>` · `… \| node tools/dev/fit.mjs` | video: chapters, build links, official names, transcript · any output cut to one tool result |
