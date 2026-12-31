@@ -358,7 +358,7 @@
 - [ ] 打完 **妄想幻象異界 (Simulacrum of Delusion)**（T14，七波），拿到 **渡鴉之映 (Raven's Reflection)**
 - [ ] 帶回凋萎敗柳，擊敗 **渡鴉欺詐者 (The Raven Trickster)**：生命約 714 萬
 
-完整說明與塗油配方在 [譫妄與塗油](delirium-guide-1.0.md)。
+完整說明與塗油配方在 [譫妄與塗油](delirium-guide-1.0.md)。想靠它賺錢看 [刷譫妄賺錢](delirium-guide-1.0.md#刷譫妄賺錢)。
 
 ## 瓦爾神廟
 
