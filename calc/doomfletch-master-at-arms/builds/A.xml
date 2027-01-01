@@ -386,7 +386,6 @@ Implicits: 3
 +100 to maximum Life
 +32% to Fire Resistance
 +30% to Lightning Resistance
-+25 to Strength
 			<ModRange id="4" range="0.5"/>
 			<ModRange id="5" range="0.5"/>
 			<ModRange id="6" range="0.5"/>
@@ -469,6 +468,7 @@ Adds 9 to 14 Physical Damage to Attacks
 +70 to maximum Life
 +80 to maximum Mana
 +28% to Fire Resistance
++25 to Strength
 			<ModRange id="1" range="0.5"/>
 			<ModRange id="2" range="0.5"/>
 			<ModRange id="3" range="0.5"/>

@@ -42,6 +42,7 @@ const BUILDS = [
   { slug: 'infernalist', html: 'kb/06-builds/infernalist-minion-army-1.0.html', treeVar: 'INFERNALIST_TREE_DATA', compVar: 'COMPANION_INFERNALIST', mustKeepInActs: ['憤怒狂靈'] },
   { slug: 'infiltrator', html: 'kb/06-builds/infiltrator-trap-1.0.html', treeVar: 'INFILTRATOR_TREE_DATA', compVar: 'COMPANION_INFILTRATOR', mustKeepInActs: [] },
   { slug: 'gas-arrow-vortex', html: 'kb/06-builds/gas-arrow-vortex-infiltrator-1.0.html', treeVar: 'GAS_ARROW_TREE_DATA', compVar: 'COMPANION_GAS_ARROW', mustKeepInActs: [] },
+  { slug: 'gas-arrow-shield', html: 'kb/06-builds/gas-arrow-shield-infiltrator-1.0.html', treeVar: 'GAS_ARROW_SHIELD_TREE_DATA', compVar: 'COMPANION_GAS_ARROW_SHIELD_INFILTRATOR', mustKeepInActs: [] },
   { slug: 'pathfinder', html: 'kb/06-builds/poisonburst-arrow-pathfinder-1.0.html', treeVar: 'PATHFINDER_TREE_DATA', compVar: 'COMPANION_PATHFINDER', mustKeepInActs: [] },
   { slug: 'acidic-concoction', html: 'kb/06-builds/acidic-concoction-pathfinder-1.0.html', treeVar: 'ACIDIC_CONCOCTION_TREE_DATA', compVar: 'COMPANION_ACIDIC', mustKeepInActs: [] },
   { slug: 'explosive-concoction-pathfinder', html: 'kb/06-builds/explosive-concoction-pathfinder-1.0.html', treeVar: 'EXPLOSIVE_CONCOCTION_PATHFINDER_TREE_DATA', compVar: 'COMPANION_EXPLOSIVE_CONCOCTION_PATHFINDER', mustKeepInActs: [] },
@@ -52,6 +53,7 @@ const BUILDS = [
   { slug: 'poison-spiral-assassin', html: 'kb/06-builds/poison-spiral-assassin-1.0.html', treeVar: 'POISON_SPIRAL_ASSASSIN_TREE_DATA', compVar: 'COMPANION_POISON_SPIRAL_ASSASSIN', mustKeepInActs: [] },
   { slug: 'eviscerate-acolyte', html: 'kb/06-builds/eviscerate-acolyte-1.0.html', treeVar: 'EVISCERATE_ACOLYTE_TREE_DATA', compVar: 'COMPANION_EVISCERATE_ACOLYTE', mustKeepInActs: [] },
   { slug: 'doomfletch-master-at-arms', html: 'kb/06-builds/doomfletch-master-at-arms-1.0.html', treeVar: 'DOOMFLETCH_MASTER_AT_ARMS_TREE_DATA', compVar: 'COMPANION_DOOMFLETCH_MASTER_AT_ARMS', mustKeepInActs: [] },
+  { slug: 'oro-flicker-shaman', html: 'kb/06-builds/oro-flicker-shaman-1.0.html', treeVar: 'ORO_FLICKER_SHAMAN_TREE_DATA', compVar: 'COMPANION_ORO_FLICKER_SHAMAN', mustKeepInActs: [] },
 ];
 
 // research file kb/06-builds/research/<slug>-sources.md is mandatory; builds below predate the rule (warning only)

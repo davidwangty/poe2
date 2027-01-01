@@ -1,0 +1,1361 @@
+{
+ "name": "歐羅火閃打薩滿 Lv 58-95",
+ "link": "https://davidwangty.github.io/poe2/kb/06-builds/oro-flicker-shaman-1.0.html",
+ "description": "Lv 1-57 照召喚薩滿玩。Lv 58 洗掉全部 81 點，照這份重點。Lv 66 點巨人之血之後才換掉樹木之指。Lv 95 共 118 點。",
+ "ascendancy": "Druid2",
+ "passives": [
+  {
+   "id": "placeholder2",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 荒野守護者} 主樹"
+  },
+  {
+   "id": "area_attacks5_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 荒野守護者} 主樹"
+  },
+  {
+   "id": "melee2",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 荒野守護者} 主樹"
+  },
+  {
+   "id": "area_attacks4",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 荒野守護者} 主樹"
+  },
+  {
+   "id": "templar_druid_notable1",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 荒野守護者} 主樹\n獲得5%傷害的額外隨機元素傷害\n增加10%傷害\n+5點力量與智慧"
+  },
+  {
+   "id": "strength6",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength12",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength89",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength16",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes65",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength11",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength2",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength45_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "elemental8_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹"
+  },
+  {
+   "id": "elemental3",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹"
+  },
+  {
+   "id": "elemental9",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹"
+  },
+  {
+   "id": "fire2",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹"
+  },
+  {
+   "id": "fire31",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 火焰符印} 主樹\n擊中對點燃敵人增加30%傷害"
+  },
+  {
+   "id": "fire1_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 燃燒之性} 主樹"
+  },
+  {
+   "id": "fire30",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 燃燒之性} 主樹\n增加25%火焰傷害\n增加15%敵人點燃持續時間"
+  },
+  {
+   "id": "strength17",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 殘忍} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "marauder_brute_notable1",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 殘忍} 主樹\n增加10%暈眩累積\n增加16%近戰傷害\n+10力量"
+  },
+  {
+   "id": "strength20",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength19",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength58",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength21",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength22",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "strength42",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength41",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "strength40_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength50",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "fire56",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹"
+  },
+  {
+   "id": "strength79",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength76",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attack_speed28",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹"
+  },
+  {
+   "id": "attack_speed13_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹"
+  },
+  {
+   "id": "attack_speed4",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹"
+  },
+  {
+   "id": "attack_speed33",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 群體癲狂} 主樹\n處於你存在範圍中的友方增加6%攻擊速度\n增加6%攻擊速度"
+  },
+  {
+   "id": "attributes18",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes17_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "rage3",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹"
+  },
+  {
+   "id": "attributes85",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "strength71",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "boosted_skills4",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹"
+  },
+  {
+   "id": "boosted_skills5",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹"
+  },
+  {
+   "id": "rage2",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹"
+  },
+  {
+   "id": "rage1",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹"
+  },
+  {
+   "id": "rage6",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 戰鬥狂熱} 主樹\n+8層最大盛怒"
+  },
+  {
+   "id": "fire55",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 炽焰武臂} 主樹"
+  },
+  {
+   "id": "fire57",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 炽焰武臂} 主樹\n增加16%火焰傷害\n增加30%易燃幅度\n增加16%攻擊傷害"
+  },
+  {
+   "id": "rage42",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 伊克羅特之獄炎} 主樹"
+  },
+  {
+   "id": "fire58",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 伊克羅特之獄炎} 主樹\n每點盛怒同時會增加1%火焰傷害"
+  },
+  {
+   "id": "attack_speed53",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 鮮血狂襲} 主樹"
+  },
+  {
+   "id": "attack_speed54",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 鮮血狂襲} 主樹"
+  },
+  {
+   "id": "attack_speed55",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 鮮血狂襲} 主樹\n增加6%技能速度\n6%技能魔力消耗轉換為生命消耗"
+  },
+  {
+   "id": "boosted_skills14",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 為了戰鬥} 主樹"
+  },
+  {
+   "id": "boosted_skills15",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 為了戰鬥} 主樹"
+  },
+  {
+   "id": "boosted_skills3",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 為了戰鬥} 主樹\n以受強化技能造成致命一擊時獲得猛攻，持續8秒"
+  },
+  {
+   "id": "strength85",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "strength84",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes7",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "sword1",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹"
+  },
+  {
+   "id": "sword7_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹"
+  },
+  {
+   "id": "sword8",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹"
+  },
+  {
+   "id": "sword11_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹"
+  },
+  {
+   "id": "sword13",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹"
+  },
+  {
+   "id": "sword14",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 撕裂之刃} 主樹\n你近期每一擊殺的敵人，會使劍技能增加2%攻擊速度，最多20%"
+  },
+  {
+   "id": "duelist105",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 宏偉巨劍} 主樹"
+  },
+  {
+   "id": "duelist93",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 宏偉巨劍} 主樹"
+  },
+  {
+   "id": "duelist74",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 宏偉巨劍} 主樹"
+  },
+  {
+   "id": "duelist77",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 宏偉巨劍} 主樹"
+  },
+  {
+   "id": "duelist76",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 宏偉巨劍} 主樹"
+  },
+  {
+   "id": "duelist52",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 宏偉巨劍} 主樹\n+30%雙手近戰武器的暴擊傷害加成\n持有雙手武器時，近戰打擊範圍+0.3公尺"
+  },
+  {
+   "id": "boosted_skills6__",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 為了正義} 主樹"
+  },
+  {
+   "id": "boosted_skills2",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 為了正義} 主樹\n受強化技能有50%機率於擊中時威嚇\n增加30%透過被強化技能所施加的威嚇效果"
+  },
+  {
+   "id": "jewel_slot1974",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 珠寶插槽 ①} 主樹\n放一顆紅寶石"
+  },
+  {
+   "id": "sword4",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "sword5",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "attributes6",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 珠寶插槽 ②} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength70",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 珠寶插槽 ②} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "jewel_slot1993_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 珠寶插槽 ②} 主樹\n放一顆紅寶石"
+  },
+  {
+   "id": "life_regeneration12",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 堅韌之魂} 主樹"
+  },
+  {
+   "id": "life_regeneration10",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 堅韌之魂} 主樹"
+  },
+  {
+   "id": "life_regeneration15_",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 堅韌之魂} 主樹\n增加20%生命回復率\n承受的6%傷害補償為生命"
+  },
+  {
+   "id": "boosted_skills9",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 珠寶插槽 ③} 主樹"
+  },
+  {
+   "id": "boosted_skills10",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 珠寶插槽 ③} 主樹"
+  },
+  {
+   "id": "jewel_slot1995",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 珠寶插槽 ③} 主樹\n放一顆紅寶石"
+  },
+  {
+   "id": "fire27",
+   "level_interval": [
+    66,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 巨人之血} 主樹"
+  },
+  {
+   "id": "passive_keystone_giants_blood",
+   "level_interval": [
+    66,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 巨人之血} 主樹\n你可以在單手欄位手持雙手斧、錘和劍\n軍用武器所需的能力值變為三倍\n力量賦予的固有生命減半"
+  },
+  {
+   "id": "strength39_",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength38",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength36",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "life_regeneration25",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed7",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed5_",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed6",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed20",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed17",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹"
+  },
+  {
+   "id": "two_handed18",
+   "level_interval": [
+    76,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 鎮壓} 主樹\n增加15%暈眩累積\n持雙手武器時增加25%傷害"
+  },
+  {
+   "id": "life_regeneration17_",
+   "level_interval": [
+    77,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 不易死亡} 主樹\n增加40%藥劑生命恢復率\n每秒回復0.75%生命"
+  },
+  {
+   "id": "attributes59_",
+   "level_interval": [
+    84,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 屹立不搖} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength75",
+   "level_interval": [
+    84,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 屹立不搖} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attributes82",
+   "level_interval": [
+    84,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 屹立不搖} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "duration_spells7",
+   "level_interval": [
+    84,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 屹立不搖} 主樹"
+  },
+  {
+   "id": "duration_spells8",
+   "level_interval": [
+    84,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 屹立不搖} 主樹"
+  },
+  {
+   "id": "duration_spells9",
+   "level_interval": [
+    84,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 屹立不搖} 主樹"
+  },
+  {
+   "id": "duration_spells11",
+   "level_interval": [
+    84,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 屹立不搖} 主樹\n若你近期被擊中，增加15%攻擊速度\n減少8%你身上的減益效果緩速程度"
+  },
+  {
+   "id": "boosted_skills1",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 為了榮譽} 主樹\n當你使用一個強化的技能時，技能會獲得1榮耀"
+  },
+  {
+   "id": "duration2",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 變革浪潮} 主樹"
+  },
+  {
+   "id": "duration4",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 變革浪潮} 主樹"
+  },
+  {
+   "id": "duration8",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 變革浪潮} 主樹\n增加25%技能效果持續時間"
+  },
+  {
+   "id": "lightning31",
+   "level_interval": [
+    89,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#24 雷電符印} 主樹\n對感電的敵人增加30%擊中傷害"
+  },
+  {
+   "id": "area_attacks20",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 毀滅} 主樹"
+  },
+  {
+   "id": "area_attacks21",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 毀滅} 主樹"
+  },
+  {
+   "id": "area_attacks22",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 毀滅} 主樹"
+  },
+  {
+   "id": "area_attacks28",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 毀滅} 主樹\n增加15%攻擊範圍傷害\n攻擊增加12%範圍效果"
+  },
+  {
+   "id": "two_handed14",
+   "level_interval": [
+    94,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 巨無霸武器} 主樹\n攻擊增加12%範圍效果\n+10力量"
+  },
+  {
+   "id": "sword6",
+   "level_interval": [
+    95,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 沉重之刃} 主樹\n你近期每一擊殺的敵人，會使劍技能增加3%範圍效果，最多30%"
+  },
+  {
+   "id": "AscendancyDruid2Small7",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 1 次試煉"
+  },
+  {
+   "id": "AscendancyDruid2Notable7",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "神聖流向：每個空的護符欄位 +40 精魂。護符全部空著"
+  },
+  {
+   "id": "AscendancyDruid2Small4_",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 2 次試煉"
+  },
+  {
+   "id": "AscendancyDruid2Notable4",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "反應性生長：受到的元素傷害更少"
+  },
+  {
+   "id": "AscendancyDruid2Small1",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 3 次試煉"
+  },
+  {
+   "id": "AscendancyDruid2Notable1",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "季節循環：給隨機元素傷害和曝曬。插萊基亞塔的流動之後改點聖賢智慧"
+  },
+  {
+   "id": "AscendancyDruid2Small5",
+   "level_interval": [
+    75,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 4 次試煉"
+  },
+  {
+   "id": "AscendancyDruid2Notable5",
+   "level_interval": [
+    75,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "演化化身：再轉 15% 物理傷害、適應效果加倍"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemInfernalStep",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "歐羅的貢品自帶。每次多 1 層獻祭之火，最多 3 層，層數越高自傷越大。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemRageforgedTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEternalRage",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "含輔助 130 精魂。一直回盛怒。兩個武器組都要勾。Lv 67 起藥草學 I 換成活力 I。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemCannibalism"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHerbalism"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemChargeInfusion",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "含活力 II 共 70 精魂。Lv 67 把活力 II 拿到狂戰上，這裡空著。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemVitalityTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "30 精魂。定時補血。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "30 精魂。溢出傷害會點燃旁邊的怪。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAncestralCry",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "點燃敵人拿榮耀，滿 100 才能喊。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemBerserk",
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "含活力 II 共 70 精魂。盛怒效果更高，但會一直掉生命。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemVitalityTwo"
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Oro's Sacrifice",
+   "additional_text": "煉獄步伐 19 級以上。單手欄位拿雙手劍"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Threaded Light",
+   "additional_text": "每 10 精魂 10% 以上法術傷害"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Crown of Eyes",
+   "additional_text": "讓法術傷害也算到攻擊"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Cloak of Flame",
+   "additional_text": "物理傷害 50% 以上改成火焰傷害。插瑪薩里歐斯魔偶"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Treefingers",
+   "additional_text": "Lv 66 前用它拿雙手劍。Lv 66 點巨人之血之後換稀有手套"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Bijouborne",
+   "additional_text": "護符欄位 +2"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "恆星項鍊：近戰技能等級、生命、全部能力值"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "移動速度、生命、冰冷和混沌抗性"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "生命、抗性、力量"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "生命、抗性"
+  }
+ ]
+}

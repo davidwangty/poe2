@@ -1,5 +1,6 @@
 {
  "gas-arrow": [["ga-ladder"]],
+ "gas-arrow-es": [["stages"], ["swaps", "0"], ["swaps", "1"]],
  "trap": [["tr-final2"]],
  "poisonburst": [["pf-ladder2","66","16"],["pf-ladder2","80","18"],["pf-ladder2","90","19"],["pf-ladshow","pf-ladder2-66.json"],["pf-ladshow","pf-ladder2-80.json"],["pf-ladshow","pf-ladder2-90.json"]],
  "blade-vortex": [["bv-ladder3","66,80,90"]],
@@ -11,5 +12,6 @@
  "eviscerate-acolyte": [["ch-pub"], ["lv100"]],
  "explosive-concoction": [["stages"], ["swaps"], ["flask"]],
  "poison-spiral": [["sv-pub"], ["lv100"]],
- "doomfletch-master-at-arms": [["stages"], ["pieces"], ["ladder"]]
+ "doomfletch-master-at-arms": [["stages"], ["pieces"], ["ladder"]],
+ "oro-flicker-shaman": [["stages"], ["pieces"], ["ladder"]]
 }

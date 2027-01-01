@@ -1,0 +1,40 @@
+Lv 65
+  without Crown of Eyes: dps 58019 (-41%) ehp 4329 (-2%)
+  without Threaded Light: dps 63923 (-35%) ehp 4651 (6%)
+  without Cloak of Flame: dps 97846 (0%) ehp 3562 (-19%)
+  granted skill at level 13: dps 85221 (-13%) ehp 4401 (0%)
+  without Charge Regulation: dps 88105 (-10%) ehp 4227 (-4%)
+  without Turning of the Seasons: dps 77159 (-21%) ehp 4401 (0%)
+Lv 92
+  without Crown of Eyes: dps 173128 (-40%) ehp 6301 (-9%)
+  without Threaded Light: dps 184751 (-36%) ehp 7172 (4%)
+  without Cloak of Flame: dps 274935 (-4%) ehp 5542 (-20%)
+  granted skill at level 13: dps 184742 (-36%) ehp 6890 (0%)
+  without Charge Regulation: dps 257409 (-10%) ehp 6645 (-4%)
+  without Berserk: dps 233088 (-19%) ehp 6890 (0%)
+  without Turning of the Seasons: dps 264593 (-8%) ehp 6890 (0%)
+  anoint none instead of Chakra of Thought: dps 263804 (-8%) ehp 6416 (-7%)
+  anoint Mystical Rage instead of Chakra of Thought: dps 305006 (6%) ehp 6416 (-7%)
+  anoint Flare instead of Chakra of Thought: dps 290923 (1%) ehp 6416 (-7%)
+  Gloves without melee levels: dps 247573 (-14%) ehp 6890 (0%)
+  Amulet without melee levels: dps 247573 (-14%) ehp 6890 (0%)
+Lv 95
+  without Crown of Eyes: dps 231460 (-41%) ehp 6888 (-9%)
+  without Threaded Light: dps 246920 (-37%) ehp 7842 (4%)
+  without Cloak of Flame: dps 377240 (-4%) ehp 6114 (-19%)
+  granted skill at level 13: dps 252317 (-36%) ehp 7533 (0%)
+  without Charge Regulation: dps 354996 (-10%) ehp 7138 (-5%)
+  without Berserk: dps 320708 (-19%) ehp 7533 (0%)
+  anoint none instead of Chakra of Thought: dps 363567 (-8%) ehp 7020 (-7%)
+  anoint Mystical Rage instead of Chakra of Thought: dps 418263 (6%) ehp 7020 (-7%)
+  anoint Flare instead of Chakra of Thought: dps 402426 (2%) ehp 7020 (-7%)
+  Gloves without melee levels: dps 339612 (-14%) ehp 7533 (0%)
+  Amulet without melee levels: dps 315698 (-20%) ehp 7533 (0%)
+A Rageforged II + Elemental Armament II + Concentrated Area + Close Combat II + Rapid Attacks II: boss 97846 map 140870
+A Rageforged II + Elemental Armament II + Magnified Area II + Close Combat II + Rapid Attacks II: boss 75279 map 108417
+B Fire Penetration II + Rageforged II + Elemental Armament II + Concentrated Area + Close Combat II: boss 286960 map 321223
+B Rapid Attacks II + Rageforged II + Elemental Armament II + Concentrated Area + Close Combat II: boss 218854 map 437707
+B Rapid Attacks II + Rageforged II + Elemental Armament II + Magnified Area II + Close Combat II: boss 168518 map 337036
+C Rakiata's Flow + Ancestral Call II + Rageforged II + Elemental Armament II + Concentrated Area: boss 394621 map 286659
+C Rapid Attacks II + Rageforged II + Elemental Armament II + Concentrated Area + Close Combat II: boss 186138 map 372276
+C Rapid Attacks II + Rageforged II + Elemental Armament II + Magnified Area II + Close Combat II: boss 143326 map 286652

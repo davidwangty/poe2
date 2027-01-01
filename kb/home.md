@@ -32,12 +32,14 @@ Lv 80 之後的裝備、天賦、技能順序都照 PoB 實算排好，並對照
 - **[剔骨 夏烏拉侍僧](06-builds/eviscerate-acolyte-1.0.md)** 從 1 級重練的武僧。和剔骨刺客共用裝備，傷害和生存都更高，但要撿火焰。
 - **[滅世螺旋弓 萬兵之主](06-builds/doomfletch-master-at-arms-1.0.md)** 決鬥者的弓，三組武器輪流。約 250 崇高開始，一輪 25 支箭、半徑 6 公尺，但很容易被一下打死。
 - **[毒氣箭漩渦 潛伏者](06-builds/gas-arrow-vortex-infiltrator-1.0.md)** 清圖兩個鍵，兩件傳奇約 15 崇高就成形。最多人玩的潛伏者。
+- **[毒氣箭護盾 潛伏者](06-builds/gas-arrow-shield-infiltrator-1.0.md)** 同一套打法換成護盾。Lv 97 物理單擊可扛 7,831，傷害比漩渦版少兩到三成。Lv 65 再換。
 - **[陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)** 丟陷阱存傷害，飛鏢自動抽出來。進輿圖先花約 20 崇高。
 - **[毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)** 清地圖只按一個鍵，約 100 崇高傷害變 7 倍，但比較脆。
 - **[飛刃風暴 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)** 雙匕首貼身打，飛刃繞著你轉，邊跑邊清。Lv 61 前用毒弓。最脆的一套。
 - **[爆裂物護盾 追獵者](06-builds/explosive-concoction-pathfinder-1.0.md)** 空手邊走邊丟，生命藥劑一直回護盾。很耐打，打王慢。
 - **[召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)** 召喚物打，你站遠放詛咒和獻祭。狂靈自動出現，按鍵最少。
 - **[召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)** 護符欄位全空，換 240 精魂。守衛最多 13 隻，但沒有護符保護。
+- **[歐羅火閃打 薩滿](06-builds/oro-flicker-shaman-1.0.md)** 按一下就瞬移過去連砍。很容易死，只適合軟派。Lv 58 才能換裝。
 - **[還沒選？看人氣統計](06-builds/meta-conquerors-of-wraeclast.md)** 各職業與昇華的使用率。
 
 ## 查表

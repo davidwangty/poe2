@@ -19,7 +19,7 @@ node tools/pob-headless/setup.mjs --tag v0.28.0 --luajit <luajit.exe 的路徑>
 ## 1. 檢查公開的 PoB 代碼（約 5 秒）
 
 ```powershell
-node calc/verify-codes.mjs          # 全部 32 組
+node calc/verify-codes.mjs          # 全部 38 組
 node calc/verify-codes.mjs 剔骨     # 只看一篇
 ```
 
@@ -38,6 +38,7 @@ node calc/run.mjs trap shaman       # 只算這兩篇
 | --- | --- | --- | --- |
 | `doomfletch` | [滅世螺旋弓 潛伏者](../kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.md) | `u10-ladder2`、`u10-rot` | 升級順序；一輪技能要多久、魔力夠不夠 |
 | `gas-arrow` | [毒氣箭漩渦 潛伏者](../kb/06-builds/gas-arrow-vortex-infiltrator-1.0.md) | `ga-ladder` | 升級順序 |
+| `gas-arrow-es` | [毒氣箭護盾 潛伏者](../kb/06-builds/gas-arrow-shield-infiltrator-1.0.md) | `stages`、`swaps`、`levels`、`pub` | 四個階段的傷害、護盾和能承受的一擊；每一件裝備和輔助換掉差多少 |
 | `trap` | [陷阱 潛伏者](../kb/06-builds/infiltrator-trap-1.0.md) | `tr-final2` | 升級順序 |
 | `poisonburst` | [毒爆箭 追獵者](../kb/06-builds/poisonburst-arrow-pathfinder-1.0.md) | `pf-ladder2`、`pf-ladshow` | 升級順序，Lv 66／80／90；第二支把結果算成平均傷害 |
 | `blade-vortex` | [飛刃風暴 追獵者](../kb/06-builds/acidic-concoction-pathfinder-1.0.md) | `bv-ladder3` | 打王時間，Lv 66／80／90 |
@@ -48,6 +49,7 @@ node calc/run.mjs trap shaman       # 只算這兩篇
 | `eviscerate-acolyte` | [剔骨 夏烏拉侍僧](../kb/06-builds/eviscerate-acolyte-1.0.md) | `ch-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |
 | `explosive-concoction` | [爆裂物護盾 追獵者](../kb/06-builds/explosive-concoction-pathfinder-1.0.md) | `stages`、`swaps`、`flask`、`pub` | 五個階段的傷害、護盾和能承受的一擊；藥劑能撐多久和打王時間；每件裝備和輔助單獨換掉差多少；升級順序；產生公開代碼 |
 | `doomfletch-master-at-arms` | [滅世螺旋弓 萬兵之主](../kb/06-builds/doomfletch-master-at-arms-1.0.md) | `stages`、`pieces`、`ladder`、`pub` | 三個階段的傷害和能承受的一擊；每件裝備和輔助單獨拿掉差多少；升級順序；產生公開代碼 |
+| `oro-flicker-shaman` | [歐羅火閃打 薩滿](../kb/06-builds/oro-flicker-shaman-1.0.md) | `stages`、`pieces`、`ladder` | 三個階段的傷害和能承受的一擊，有沒有戴護符、盛怒、獻祭之火；每件傳奇和輔助差多少；升級表 |
 | `poison-spiral` | [毒螺旋弓 刺客](../kb/06-builds/poison-spiral-assassin-1.0.md) | `sv-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |
 
 每次執行的參數寫在 [`runs.json`](runs.json)。

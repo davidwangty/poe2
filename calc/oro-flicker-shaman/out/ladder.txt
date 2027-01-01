@@ -1,0 +1,16 @@
+stage B complete: dps 286960 speed 2.45 ehp 6890 life 1833 es 590 hit 5026/10248/10248/10248/3414 res 75/75/75/33
+  map: dps 321223
+Threaded Light 12%: dps 296251 speed 2.45 ehp 6890 life 1833 es 590 hit 5026/10248/10248/10248/3414 res 75/75/75/33
+  map: dps 331676
+Rakiata's Flow, Wisdom of the Maji: dps 342282 speed 2.45 ehp 7373 life 1917 es 635 hit 5290/10788/10788/10788/3584 res 75/75/75/33
+  map: dps 249409
+amulet +3: dps 369126 speed 2.45 ehp 7373 life 1917 es 635 hit 5290/10788/10788/10788/3584 res 75/75/75/33
+  map: dps 268969
+gloves with attack speed, ring with fire resistance: dps 389188 speed 2.59 ehp 7373 life 1917 es 635 hit 5290/10788/10788/10788/3584 res 75/75/75/33
+  map: dps 282714
+Tzamoto's Soul Core of Ferocity: dps 404213 speed 2.59 ehp 6279 life 1896 es 635 hit 4471/6512/10698/10698/3550 res 57/75/75/33
+  map: dps 293631
+Heart of the Well, fire 12 and lightning 12: dps 457710 speed 2.59 ehp 6279 life 1896 es 635 hit 4471/6512/10698/10698/3550 res 57/75/75/33
+  map: dps 330910
+anoint Mystical Rage: dps 488839 speed 2.38 ehp 5854 life 1896 es 635 hit 4198/6114/10044/10044/3304 res 57/75/75/33
+  map: dps 354980

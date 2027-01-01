@@ -1,0 +1,30 @@
+Lv 65 boss: dps 97846 speed 2.32 ehp 4401 life 1344 es 580 hit 3090/7635/7635/7635/2238 res 75/75/75/27
+Lv 65 map: dps 140870 speed 2.32 ehp 5190 life 1344 es 580 hit 3158/8551/8551/8551/2238 res 75/75/75/27
+  1 flame: dps 58708 (-40%) ehp 4401 (0%)
+  2 flames: dps 78010 (-20%) ehp 4401 (0%)
+  rage 0: dps 47757 (-51%) ehp 4401 (0%)
+  rage 30: dps 86949 (-11%) ehp 4401 (0%)
+  boss shocked: dps 117415 (20%) ehp 4401 (0%)
+  boss within 1 metre: dps 107992 (10%) ehp 4401 (0%)
+  1 flame, rage 0, no charges: dps 25526 (-74%) ehp 4227 (-4%)
+Lv 65 with a Ruby Charm worn and not running: dps 93318 speed 2.32 ehp 4401 life 1344 es 580 hit 3090/7635/7635/7635/2238 res 75/75/75/27
+Lv 92 boss: dps 286960 speed 2.45 ehp 6890 life 1833 es 590 hit 5026/10248/10248/10248/3414 res 75/75/75/33
+Lv 92 map: dps 321223 speed 2.45 ehp 7510 life 1833 es 590 hit 5201/11477/11477/11477/3414 res 75/75/75/33
+  1 flame: dps 172745 (-40%) ehp 6890 (0%)
+  2 flames: dps 228927 (-20%) ehp 6890 (0%)
+  rage 0: dps 107931 (-62%) ehp 6890 (0%)
+  rage 30: dps 224361 (-22%) ehp 6890 (0%)
+  boss shocked: dps 354193 (23%) ehp 6890 (0%)
+  boss within 1 metre: dps 316613 (10%) ehp 6890 (0%)
+  1 flame, rage 0, no charges: dps 58176 (-80%) ehp 6645 (-4%)
+Lv 92 with a Ruby Charm worn and not running: dps 274935 speed 2.45 ehp 6890 life 1833 es 590 hit 5026/10248/10248/10248/3414 res 75/75/75/33
+Lv 95 boss: dps 394621 speed 2.59 ehp 7533 life 1966 es 635 hit 5395/11000/11000/11000/3663 res 75/75/75/33
+Lv 95 map: dps 286659 speed 2.59 ehp 8040 life 1966 es 635 hit 5587/12320/12320/12320/3663 res 75/75/75/33
+  1 flame: dps 235449 (-40%) ehp 7533 (0%)
+  2 flames: dps 314269 (-20%) ehp 7533 (0%)
+  rage 0: dps 149475 (-62%) ehp 7533 (0%)
+  rage 30: dps 308724 (-22%) ehp 7533 (0%)
+  boss shocked: dps 486575 (23%) ehp 7533 (0%)
+  boss within 1 metre: dps 394621 (0%) ehp 7533 (0%)
+  1 flame, rage 0, no charges: dps 80206 (-80%) ehp 7138 (-5%)
+Lv 95 with a Ruby Charm worn and not running: dps 377240 speed 2.59 ehp 7533 life 1966 es 635 hit 5395/11000/11000/11000/3663 res 75/75/75/33

@@ -39,12 +39,14 @@
 - [毒螺旋弓 刺客](06-builds/poison-spiral-assassin-1.0.md)：想用弓、想要比剔骨刺客更高傷害的暗影刺客
 - [剔骨 夏烏拉侍僧](06-builds/eviscerate-acolyte-1.0.md)：想從 1 級重練，要比剔骨刺客更高傷害和生存的人
 - [毒氣箭漩渦 潛伏者](06-builds/gas-arrow-vortex-infiltrator-1.0.md)：想用兩個鍵清圖的暗影刺客，或手上有希望之火的人
+- [毒氣箭護盾 潛伏者](06-builds/gas-arrow-shield-infiltrator-1.0.md)：想走過去整片爆炸，又想比漩渦版耐打的暗影刺客
 - [陷阱 潛伏者](06-builds/infiltrator-trap-1.0.md)：想從 Lv 1 玩陷阱，或剛帶暗影刺客進輿圖的人
 - [毒爆箭 追獵者](06-builds/poisonburst-arrow-pathfinder-1.0.md)：想從 Lv 1 玩中毒弓，或剛帶遊俠進輿圖的人
 - [飛刃風暴 追獵者](06-builds/acidic-concoction-pathfinder-1.0.md)：想玩雙匕首貼身打的人，或手上有遊俠想換玩法的人
 - [爆裂物護盾 追獵者](06-builds/explosive-concoction-pathfinder-1.0.md)：想邊走邊丟、不用停下來打，又想很耐打的人
 - [召喚軍團 獄火師](06-builds/infernalist-minion-army-1.0.md)：想從 Lv 1 玩召喚，或剛帶女巫進輿圖的人
 - [召喚軍團 薩滿](06-builds/shaman-spirit-minion-army-1.0.md)：想用德魯伊玩召喚，或想要守衛最多、不必保留生命的人
+- [歐羅火閃打 薩滿](06-builds/oro-flicker-shaman-1.0.md)：喜歡一直瞬移貼臉砍，有一隻德魯伊，只玩軟派的人
 - [PoB2 代碼](06-builds/pob-codes-1.0.md)：想在 Path of Building 裡看整套配置的人
 - [職業人氣](06-builds/meta-conquerors-of-wraeclast.md)
 
@@ -90,10 +92,12 @@
 - [研究紀錄：剔骨 夏烏拉侍僧](06-builds/research/eviscerate-acolyte-sources.md)
 - [研究紀錄：剔骨 刺客](06-builds/research/eviscerate-assassin-sources.md)
 - [研究紀錄：爆裂物護盾 追獵者](06-builds/research/explosive-concoction-pathfinder-sources.md)
+- [研究紀錄：毒氣箭矢護盾 潛伏者](06-builds/research/gas-arrow-shield-sources.md)
 - [研究紀錄：毒氣箭漩渦 潛伏者](06-builds/research/gas-arrow-vortex-sources.md)
 - [研究紀錄：召喚軍團 獄火師](06-builds/research/infernalist-sources.md)
 - [研究紀錄：陷阱 潛伏者](06-builds/research/infiltrator-sources.md)
 - [研究紀錄：燃油點燃 古靈軍團](06-builds/research/oil-grenade-ignite-sources.md)
+- [研究紀錄：歐羅火閃打薩滿](06-builds/research/oro-flicker-shaman-sources.md)
 - [研究紀錄：毒爆箭 追獵者](06-builds/research/pathfinder-sources.md)
 - [研究紀錄：毒螺旋弓 刺客](06-builds/research/poison-spiral-assassin-sources.md)
 - [研究紀錄：召喚軍團 狂徒薩滿](06-builds/research/shaman-sources.md)

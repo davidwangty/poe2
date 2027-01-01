@@ -245,7 +245,6 @@ LevelReq: 0
 Implicits: 0
 12% increased Elemental Damage
 10% increased Attack Damage
-Recover 2% of maximum Mana on Kill
 			<ModRange id="1" range="0.5"/>
 			<ModRange id="2" range="0.5"/>
 			<ModRange id="3" range="0.5"/>
@@ -257,8 +256,7 @@ Ruby
 LevelReq: 0
 Implicits: 0
 12% increased Elemental Damage
-15% increased Projectile Damage
-10% increased Evasion Rating
+10% increased Attack Damage
 			<ModRange id="1" range="0.5"/>
 			<ModRange id="2" range="0.5"/>
 			<ModRange id="3" range="0.5"/>
