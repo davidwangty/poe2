@@ -1,0 +1,9 @@
+0 cheap armour, bow without runes: 554k dps · 521k a volley · EHP 6691 · life 1935 + shield 676 · physical 2611 · elemental 8703 · chaos 2066
+1 two runes in the bow: damage 17%, EHP 0% · 651k dps · 613k a volley · EHP 6691 · life 1935 + shield 676 · physical 2611 · elemental 8703 · chaos 2066
+2 anoint Agile Succession: damage 5%, EHP 3% · 680k dps · 613k a volley · EHP 6899 · life 1935 + shield 676 · physical 2611 · elemental 8703 · chaos 2066
+3 better armour and rings: damage 5%, EHP 38% · 713k dps · 642k a volley · EHP 9497 · life 2035 + shield 760 · physical 2795 · elemental 9982 · chaos 4313
+4 runeforged bow: damage 16%, EHP 0% · 828k dps · 746k a volley · EHP 9497 · life 2035 + shield 760 · physical 2795 · elemental 9982 · chaos 4313
+5 anoint Fervour: damage 18%, EHP -2% · 976k dps · 918k a volley · EHP 9303 · life 2035 + shield 760 · physical 2795 · elemental 9982 · chaos 4313
+Lv 95: 993k dps · 894k a volley · EHP 13777 · life 2234 + shield 1032 · physical 3266 · elemental 11664 · chaos 7639
+Lv 95 with Fervour: damage 18%, EHP -3% · 1.17M dps · 1.10M a volley · EHP 13411 · life 2234 + shield 1032 · physical 3266 · elemental 11664 · chaos 7639
+Heart of the Well instead of the second jewel: damage 0%, EHP -2% · 1.17M dps · 1.09M a volley · EHP 13181 · life 2234 + shield 1032 · physical 3266 · elemental 11664 · chaos 7639

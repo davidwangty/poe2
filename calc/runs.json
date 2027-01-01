@@ -10,5 +10,6 @@
  "eviscerate-assassin": [["codes-check"]],
  "eviscerate-acolyte": [["ch-pub"], ["lv100"]],
  "explosive-concoction": [["stages"], ["swaps"], ["flask"]],
- "poison-spiral": [["sv-pub"], ["lv100"]]
+ "poison-spiral": [["sv-pub"], ["lv100"]],
+ "doomfletch-master-at-arms": [["stages"], ["pieces"], ["ladder"]]
 }

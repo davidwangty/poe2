@@ -1,0 +1,36 @@
+Lv 65: 464k dps · 497k a volley · EHP 4703 · life 1484 + shield 463 · physical 1947 · elemental 6490 · chaos 1560
+  life flask empty: damage -77%, EHP 0%
+  quiver 5%, flask 100%: damage -42%, EHP 0%
+  quiver 7%, flask 125%: damage -23%, EHP 0%
+  quiver 10%, flask 150%: damage 9%, EHP 0%
+  without Coward's Legacy: damage -39%, EHP 12%
+  without Yoke of Suffering, no ailment: damage -4%, EHP -7%
+  without Yoke of Suffering, three ailments: damage -35%, EHP -7%
+  bow without its two sockets: damage -15%, EHP 0%
+  without Retreat III: damage -26%, EHP 0%
+  without Execute III: damage -23%, EHP 0%
+  without Heightened Charges: damage -23%, EHP 0%
+  without Rage III: damage -17%, EHP 0%
+  no parry: damage -54%, EHP 0%
+  2 frenzy charges: damage -23%, EHP 0%
+  no frenzy charge: damage -88%, EHP 0%
+  no rage: damage -17%, EHP 0%
+  hit in the last 4 seconds: damage 0%, EHP -13%
+Lv 95: 993k dps · 894k a volley · EHP 13777 · life 2234 + shield 1032 · physical 3266 · elemental 11664 · chaos 7639
+  life flask empty: damage -63%, EHP 0%
+  quiver 5%, flask 100%: damage -35%, EHP 0%
+  quiver 7%, flask 125%: damage -19%, EHP 0%
+  quiver 10%, flask 150%: damage 7%, EHP 0%
+  without Coward's Legacy: damage -37%, EHP 6%
+  without Yoke of Suffering, no ailment: damage -7%, EHP -2%
+  without Yoke of Suffering, three ailments: damage -37%, EHP -2%
+  bow without its two sockets: damage -14%, EHP 0%
+  without Retreat III: damage -26%, EHP 0%
+  without Execute III: damage -23%, EHP 0%
+  without Heightened Charges: damage -23%, EHP 0%
+  without Rage III: damage -17%, EHP 0%
+  no parry: damage -54%, EHP 0%
+  2 frenzy charges: damage -23%, EHP 0%
+  no frenzy charge: damage -88%, EHP 0%
+  no rage: damage -17%, EHP 0%
+  hit in the last 4 seconds: damage 0%, EHP -14%

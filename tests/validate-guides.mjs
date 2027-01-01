@@ -51,6 +51,7 @@ const BUILDS = [
   { slug: 'eviscerate-assassin', html: 'kb/06-builds/eviscerate-assassin-1.0.html', treeVar: 'EVISCERATE_TREE_DATA', compVar: 'COMPANION_EVISCERATE', mustKeepInActs: [] },
   { slug: 'poison-spiral-assassin', html: 'kb/06-builds/poison-spiral-assassin-1.0.html', treeVar: 'POISON_SPIRAL_ASSASSIN_TREE_DATA', compVar: 'COMPANION_POISON_SPIRAL_ASSASSIN', mustKeepInActs: [] },
   { slug: 'eviscerate-acolyte', html: 'kb/06-builds/eviscerate-acolyte-1.0.html', treeVar: 'EVISCERATE_ACOLYTE_TREE_DATA', compVar: 'COMPANION_EVISCERATE_ACOLYTE', mustKeepInActs: [] },
+  { slug: 'doomfletch-master-at-arms', html: 'kb/06-builds/doomfletch-master-at-arms-1.0.html', treeVar: 'DOOMFLETCH_MASTER_AT_ARMS_TREE_DATA', compVar: 'COMPANION_DOOMFLETCH_MASTER_AT_ARMS', mustKeepInActs: [] },
 ];
 
 // research file kb/06-builds/research/<slug>-sources.md is mandatory; builds below predate the rule (warning only)

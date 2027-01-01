@@ -1,0 +1,18 @@
+Lv 65 boss: 464k dps · 497k a volley · EHP 4703 · life 1484 + shield 463 · physical 1947 · elemental 6490 · chaos 1560
+Lv 65 map: 391k dps · 420k a volley · EHP 6599 · life 1484 + shield 463 · physical 1947 · elemental 7211 · chaos 1560
+  shock: damage 44%, EHP 0%
+  chill: damage 20%, EHP 0%
+  ignite: damage 20%, EHP 0%
+  all three: damage 84%, EHP 0%
+Lv 80 boss: 713k dps · 642k a volley · EHP 9497 · life 2035 + shield 760 · physical 2795 · elemental 9982 · chaos 4313
+Lv 80 map: 607k dps · 546k a volley · EHP 10391 · life 2035 + shield 760 · physical 2795 · elemental 11180 · chaos 4313
+  shock: damage 48%, EHP 0%
+  chill: damage 24%, EHP 0%
+  ignite: damage 24%, EHP 0%
+  all three: damage 101%, EHP 0%
+Lv 95 boss: 993k dps · 894k a volley · EHP 13777 · life 2234 + shield 1032 · physical 3266 · elemental 11664 · chaos 7639
+Lv 95 map: 857k dps · 772k a volley · EHP 13699 · life 2234 + shield 1032 · physical 3266 · elemental 13064 · chaos 7639
+  shock: damage 48%, EHP 0%
+  chill: damage 23%, EHP 0%
+  ignite: damage 23%, EHP 0%
+  all three: damage 99%, EHP 0%

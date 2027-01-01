@@ -38,6 +38,7 @@ export const NAV = [
   { id: 'builds', title: '流派攻略', pages: [
     [B + 'README.md', '流派總覽'],
     [B + 'doomfletch-spiral-volley-infiltrator-1.0.md', '滅世螺旋弓 潛伏者（你的角色）'],
+    [B + 'doomfletch-master-at-arms-1.0.md', '滅世螺旋弓 萬兵之主'],
     [B + 'oil-grenade-ignite-gemling-1.0.md', '燃油點燃 古靈軍團'],
     [B + 'eviscerate-assassin-1.0.md', '剔骨 刺客'],
     [B + 'poison-spiral-assassin-1.0.md', '毒螺旋弓 刺客'],

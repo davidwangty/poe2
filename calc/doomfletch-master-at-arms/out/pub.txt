@@ -1,0 +1,3 @@
+Lv 65 published: 464k dps · 497k a volley · EHP 4703 · life 1484 + shield 463 · physical 1947 · elemental 6490 · chaos 1560
+Lv 80 published: 713k dps · 642k a volley · EHP 9497 · life 2035 + shield 760 · physical 2795 · elemental 9982 · chaos 4313
+Lv 95 published: 993k dps · 894k a volley · EHP 13777 · life 2234 + shield 1032 · physical 3266 · elemental 11664 · chaos 7639

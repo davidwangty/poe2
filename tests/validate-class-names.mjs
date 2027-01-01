@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { passives, versionsOf } from '../tools/lib/passives.mjs';
 const R = path.resolve(import.meta.dirname, '..'), J = (f) => JSON.parse(fs.readFileSync(path.join(R, f), 'utf8'));
-const CLASS = { assassin: 'Shadow', infiltrator: 'Shadow', acolyte: 'Monk', invoker: 'Monk', infernalist: 'Witch', gemling: 'Mercenary', shaman: 'Druid', pathfinder: 'Ranger' };
+const CLASS = { master: 'Duelist', assassin: 'Shadow', infiltrator: 'Shadow', acolyte: 'Monk', invoker: 'Monk', infernalist: 'Witch', gemling: 'Mercenary', shaman: 'Druid', pathfinder: 'Ranger' };
 const zh = passives(), dir = path.join(R, 'kb/06-builds');
 // two passives can share a Chinese name (震波), so the English name decides; pictures have only Chinese, there every notable counts
 const count = {}; for (const n of Object.values(zh)) if (n.linesEn.length) count[n.en] = (count[n.en] ?? 0) + 1;

@@ -11,6 +11,7 @@ export const ASC = { Infernalist: '獄火師', 'Blood Mage': '血法師', Lich: 
 // classes that begin at the same place of the passive tree
 const SHARED = { Witch: 'Sorceress', Sorceress: 'Witch', Ranger: 'Huntress', Huntress: 'Ranger', Duelist: 'Mercenary', Mercenary: 'Duelist', Shadow: 'Monk', Monk: 'Shadow', Warrior: 'Marauder', Druid: 'Templar' };
 export const GUIDES = {
+  'Master at Arms': [['doomfletch-master-at-arms-1.0.md', '滅世螺旋弓']],
   Infiltrator: [['doomfletch-spiral-volley-infiltrator-1.0.md', '滅世螺旋弓'], ['gas-arrow-vortex-infiltrator-1.0.md', '毒氣箭漩渦'], ['infiltrator-trap-1.0.md', '陷阱']],
   Pathfinder: [['poisonburst-arrow-pathfinder-1.0.md', '毒爆箭'], ['acidic-concoction-pathfinder-1.0.md', '飛刃風暴'], ['explosive-concoction-pathfinder-1.0.md', '爆裂物護盾']],
   Infernalist: [['infernalist-minion-army-1.0.md', '召喚軍團']], Shaman: [['shaman-spirit-minion-army-1.0.md', '召喚軍團']],

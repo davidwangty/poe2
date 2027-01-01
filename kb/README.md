@@ -33,6 +33,7 @@
 
 - [流派總覽](06-builds/README.md)：還沒選流派，或想換流派的人
 - [滅世螺旋弓 潛伏者（你的角色）](06-builds/doomfletch-spiral-volley-infiltrator-1.0.md)：已經有滅世和兩把綠獠牙、Lv 80 上下的潛伏者
+- [滅世螺旋弓 萬兵之主](06-builds/doomfletch-master-at-arms-1.0.md)：想用便宜傳奇打出高傷害、不怕按鍵多，也接受容易死的人
 - [燃油點燃 古靈軍團](06-builds/oil-grenade-ignite-gemling-1.0.md)：用燃油擲彈加烈焰射擊、Lv 84 以上的古靈軍團
 - [剔骨 刺客](06-builds/eviscerate-assassin-1.0.md)：玩滅世螺旋弓、Lv 90 以上、已經拿滿 8 點昇華，想換成雙仁剔骨的潛伏者
 - [毒螺旋弓 刺客](06-builds/poison-spiral-assassin-1.0.md)：想用弓、想要比剔骨刺客更高傷害的暗影刺客
@@ -84,6 +85,7 @@
 - [戰士 (Warrior)](02-classes/warrior.md)
 - [女巫 (Witch)](02-classes/witch.md)
 - [研究紀錄：飛刃風暴 追獵者](06-builds/research/acidic-concoction-sources.md)
+- [研究紀錄：滅世螺旋弓 萬兵之主](06-builds/research/doomfletch-master-at-arms-sources.md)
 - [研究紀錄：滅世螺旋弓 潛伏者](06-builds/research/doomfletch-spiral-volley-sources.md)
 - [研究紀錄：剔骨 夏烏拉侍僧](06-builds/research/eviscerate-acolyte-sources.md)
 - [研究紀錄：剔骨 刺客](06-builds/research/eviscerate-assassin-sources.md)

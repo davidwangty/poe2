@@ -1,0 +1,1641 @@
+{
+ "name": "滅世螺旋弓 萬兵之主 Lv 1-96",
+ "link": "https://davidwangty.github.io/poe2/kb/06-builds/doomfletch-master-at-arms-1.0.html",
+ "description": "Lv 52 前用閃電箭矢，Lv 52 換螺旋之弦。武器組 I = 滅世，II = 雙綠獠牙，III = 希望之火。武器組 III 的 25 點不在檔案裡，看攻略的表格。共用 93 點、武器組 I 27 點，Lv 96 點完（昇華路上的小點多給 1 點）。",
+ "ascendancy": "Duelist1",
+ "passives": [
+  {
+   "id": "projectiles18",
+   "level_interval": [
+    2,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 勇氣和榮耀} 主樹"
+  },
+  {
+   "id": "dexterity26",
+   "level_interval": [
+    2,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 勇氣和榮耀} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity27",
+   "level_interval": [
+    2,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 勇氣和榮耀} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity28",
+   "level_interval": [
+    2,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 勇氣和榮耀} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "duelist_mercenary_notable2",
+   "level_interval": [
+    2,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 勇氣和榮耀} 主樹\n增加15%攻擊傷害\n若你近期有擊殺，增加10%傷害\n+5點力量與敏捷"
+  },
+  {
+   "id": "strength43",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 重磅彈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity33",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 重磅彈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity31",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 重磅彈藥} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "ranged1",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 重磅彈藥} 主樹"
+  },
+  {
+   "id": "ranged3",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 重磅彈藥} 主樹"
+  },
+  {
+   "id": "ranged32",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 重磅彈藥} 主樹\n減少5%攻擊速度\n增加40%投射物傷害\n增加40%投射物暈眩累積"
+  },
+  {
+   "id": "attributes67",
+   "level_interval": [
+    13,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 持久攻擊} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity66",
+   "level_interval": [
+    13,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 持久攻擊} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "attack7",
+   "level_interval": [
+    13,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 持久攻擊} 主樹"
+  },
+  {
+   "id": "attack10",
+   "level_interval": [
+    13,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 持久攻擊} 主樹"
+  },
+  {
+   "id": "attack11",
+   "level_interval": [
+    13,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 持久攻擊} 主樹\n增加16%攻擊傷害\n增加16%技能效果持續時間\n你身上的增益效果減緩10%失效"
+  },
+  {
+   "id": "dexterity23_",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 模糊} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "ranger_huntress_notable1",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 模糊} 主樹\n增加4%移動速度\n增加20%閃避值\n+10敏捷"
+  },
+  {
+   "id": "dexterity65_",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 小心翼翼} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "strength87",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 小心翼翼} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity64",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 小心翼翼} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "evasion8",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 小心翼翼} 主樹"
+  },
+  {
+   "id": "evasion10",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 小心翼翼} 主樹"
+  },
+  {
+   "id": "evasion7_",
+   "level_interval": [
+    16,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 小心翼翼} 主樹\n若你近期被擊中，減少30%閃避值\n若你近期沒有被擊中，增加100%閃避值"
+  },
+  {
+   "id": "dexterity22",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity21",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity20",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes29",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity34",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes36",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity12_",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity54",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity55",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity82_",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "movement_speed5",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹"
+  },
+  {
+   "id": "movement_speed4",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹"
+  },
+  {
+   "id": "movement_speed9",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 加速} 主樹\n增加3%移動速度\n增加6%技能速度"
+  },
+  {
+   "id": "azmerianimals38",
+   "level_interval": [
+    32,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 野貓} 主樹"
+  },
+  {
+   "id": "azmerianimals40",
+   "level_interval": [
+    32,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 野貓} 主樹"
+  },
+  {
+   "id": "azmerianimals41",
+   "level_interval": [
+    32,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 野貓} 主樹"
+  },
+  {
+   "id": "azmerianimals42",
+   "level_interval": [
+    32,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 野貓} 主樹\n獲得等同12%閃避值的偏斜值\n移動時增加40%閃避值\n+10敏捷"
+  },
+  {
+   "id": "dexterity19",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity36",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity38",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity39",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity11",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity10",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity5",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "cold29",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹"
+  },
+  {
+   "id": "cold39__",
+   "level_interval": [
+    34,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 山地精華} 主樹\n獲得等同於傷害5%的額外冰冷傷害\n增加20%冰凍累積"
+  },
+  {
+   "id": "attributes19",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 屬性小點（通往武器組 I）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes20-",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 屬性小點（通往武器組 I）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity40",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 屬性小點（通往武器組 I）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity42",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 屬性小點（通往武器組 I）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity41",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 屬性小點（通往武器組 I）} 主樹\n<gold>{屬性選敏捷}\n+5 任一屬性，共 7 點"
+  },
+  {
+   "id": "attributes26",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 屬性小點（通往武器組 I）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity59",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 屬性小點（通往武器組 I）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attack18",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#10 砥礪之刃} 武器組 I"
+  },
+  {
+   "id": "mana_leech2",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#10 砥礪之刃} 武器組 I"
+  },
+  {
+   "id": "accuracy30",
+   "level_interval": [
+    46,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#10 砥礪之刃} 武器組 I\n增加15%命中值\n擊中對稀有和傳奇增加50%傷害"
+  },
+  {
+   "id": "buckler11",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#11 反擊} 武器組 II"
+  },
+  {
+   "id": "buckler9",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#11 反擊} 武器組 II"
+  },
+  {
+   "id": "buckler7",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#11 反擊} 武器組 II"
+  },
+  {
+   "id": "buckler12",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#11 反擊} 武器組 II\n增加25%受招架減益效果的幅度"
+  },
+  {
+   "id": "frenzy_charges2",
+   "level_interval": [
+    49,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#12 狂熱} 武器組 I"
+  },
+  {
+   "id": "frenzy_charges1",
+   "level_interval": [
+    49,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#12 狂熱} 武器組 I"
+  },
+  {
+   "id": "frenzy_charges7_",
+   "level_interval": [
+    49,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#12 狂熱} 武器組 I\n若你在過去8秒內消耗了一顆狂怒球，增加35%傷害"
+  },
+  {
+   "id": "cooldowns1",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#13 戰鬥者} 武器組 II"
+  },
+  {
+   "id": "cooldowns20",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#13 戰鬥者} 武器組 II\n持盾時，增加20%攻擊技能造成的傷害\n增加15%受招架減益效果的幅度\n增加15%受招架減益效果持續時間"
+  },
+  {
+   "id": "cooldowns2",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#13 戰鬥者} 武器組 II"
+  },
+  {
+   "id": "elemental_attacks3",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#14 自然之力} 武器組 I"
+  },
+  {
+   "id": "elemental_attacks4",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#14 自然之力} 武器組 I"
+  },
+  {
+   "id": "elemental_attacks10",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#14 自然之力} 武器組 I\n攻擊傷害穿透15%的敵人元素抗性"
+  },
+  {
+   "id": "deflect17",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#15 回響招架} 武器組 II"
+  },
+  {
+   "id": "deflect20",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#15 回響招架} 武器組 II"
+  },
+  {
+   "id": "deflect21",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#15 回響招架} 武器組 II"
+  },
+  {
+   "id": "deflect22",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#15 回響招架} 武器組 II\n增加15%受招架減益效果的幅度\n增加20%招架擊中的範圍效果"
+  },
+  {
+   "id": "attack6",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#16 癱瘓打擊} 武器組 I"
+  },
+  {
+   "id": "attack2",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#16 癱瘓打擊} 武器組 I"
+  },
+  {
+   "id": "attack5",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#16 癱瘓打擊} 武器組 I\n增加25%攻擊傷害\n攻擊擊中時有25%機率造成癱瘓"
+  },
+  {
+   "id": "deflect7",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#17 持續承受} 武器組 II"
+  },
+  {
+   "id": "deflect6",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#17 持續承受} 武器組 II"
+  },
+  {
+   "id": "deflect11",
+   "level_interval": [
+    53,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#17 持續承受} 武器組 II\n增加15%受招架減益效果的幅度\n格擋時無法被暴擊"
+  },
+  {
+   "id": "attributes22_",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 屬性小點（通往殺手本能）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes35",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 屬性小點（通往殺手本能）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes75",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 屬性小點（通往殺手本能）} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity43",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 屬性小點（通往殺手本能）} 主樹\n<gold>{屬性選敏捷}\n+5 任一屬性，共 4 點"
+  },
+  {
+   "id": "dexterity44",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#19 殺手本能} 武器組 I\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attack25",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#19 殺手本能} 武器組 I"
+  },
+  {
+   "id": "attack24",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#19 殺手本能} 武器組 I"
+  },
+  {
+   "id": "attack27",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#19 殺手本能} 武器組 I\n滿血時增加40%攻擊傷害\n貧血時增加60%攻擊傷害"
+  },
+  {
+   "id": "accuracy37",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#20 精準齊射} 武器組 II"
+  },
+  {
+   "id": "accuracy38",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#20 精準齊射} 武器組 II"
+  },
+  {
+   "id": "accuracy39",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#20 精準齊射} 武器組 II"
+  },
+  {
+   "id": "accuracy40",
+   "level_interval": [
+    58,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#20 精準齊射} 武器組 II\n增加8%投射物速度\n增加6%攻擊速度\n增加12%命中值"
+  },
+  {
+   "id": "attributes37",
+   "level_interval": [
+    59,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#21 月影之哀} 武器組 I\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "azmerianimals32",
+   "level_interval": [
+    59,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#21 月影之哀} 武器組 I"
+  },
+  {
+   "id": "azmerianimals37",
+   "level_interval": [
+    59,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#21 月影之哀} 武器組 I\n已消耗狂怒球的技能會獲得等同於15%傷害的額外冰冷傷害"
+  },
+  {
+   "id": "dexterity80",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#22 日耀之怒} 武器組 I\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "azmerianimals55",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#22 日耀之怒} 武器組 I"
+  },
+  {
+   "id": "azmerianimals61",
+   "level_interval": [
+    61,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#22 日耀之怒} 武器組 I\n已消耗狂怒球的技能會獲得等同於15%傷害的額外火焰傷害"
+  },
+  {
+   "id": "attack_speed19",
+   "level_interval": [
+    63,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 獵鷹技法} 武器組 II"
+  },
+  {
+   "id": "attack_speed21_",
+   "level_interval": [
+    63,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 獵鷹技法} 武器組 II"
+  },
+  {
+   "id": "attack_speed18",
+   "level_interval": [
+    63,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 獵鷹技法} 武器組 II"
+  },
+  {
+   "id": "attack_speed34",
+   "level_interval": [
+    63,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#23 獵鷹技法} 武器組 II\n每擁有20敏捷，即增加1%攻擊速度，至多12%"
+  },
+  {
+   "id": "azmerianimals33",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#24 維里迪之志} 武器組 I"
+  },
+  {
+   "id": "azmerianimals71",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#24 維里迪之志} 武器組 I"
+  },
+  {
+   "id": "azmerianimals69",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#24 維里迪之志} 武器組 I"
+  },
+  {
+   "id": "azmerianimals67",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#24 維里迪之志} 武器組 I\n已消耗狂怒球的技能會獲得等同於15%傷害的額外閃電傷害"
+  },
+  {
+   "id": "azmerianimals68",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 1,
+   "additional_text": "<b>{#25 日月祝福} 武器組 I\n增加20%曝曬效果\n增加20%你所施加之非傷害型異常狀態的幅度\n你施加在已受元素異常狀態影響敵人的曝曬不會消逝"
+  },
+  {
+   "id": "dexterity44",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#26 十重打擊} 武器組 II\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attack25",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#26 十重打擊} 武器組 II"
+  },
+  {
+   "id": "attack_speed5",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#26 十重打擊} 武器組 II"
+  },
+  {
+   "id": "attack_speed30",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 2,
+   "additional_text": "<b>{#26 十重打擊} 武器組 II\n增加4%攻擊速度\n若你近期被擊中，增加6%攻擊速度\n+10力量"
+  },
+  {
+   "id": "cold28",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 正念覺察} 主樹"
+  },
+  {
+   "id": "shadow_monk_notable2",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 正念覺察} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield27",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 正念覺察} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 正念覺察} 主樹\n增加24%閃避值\n增加24%最大能量護盾"
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "level_interval": [
+    69,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 戰鬥節奏} 主樹"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "level_interval": [
+    69,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 戰鬥節奏} 主樹"
+  },
+  {
+   "id": "attack_speed46",
+   "level_interval": [
+    69,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 戰鬥節奏} 主樹"
+  },
+  {
+   "id": "attack_speed37",
+   "level_interval": [
+    69,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 戰鬥節奏} 主樹\n增加5%技能速度\n增加15%魔力回復率"
+  },
+  {
+   "id": "elemental27",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "elemental26",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "elemental16",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "elemental32",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 珠寶插槽 ①} 主樹"
+  },
+  {
+   "id": "jewel_slot1963",
+   "level_interval": [
+    73,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 珠寶插槽 ①} 主樹\n插一般珠寶：元素傷害、攻擊傷害"
+  },
+  {
+   "id": "evasion_and_energy_shield30",
+   "level_interval": [
+    78,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 守護者的初次教誨} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield34",
+   "level_interval": [
+    78,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 守護者的初次教誨} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield28",
+   "level_interval": [
+    78,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 守護者的初次教誨} 主樹\n+5%火焰抗性\n+5%混沌抗性\n獲得等同8%閃避值的偏斜值\n能量護盾開始充能速度加快10%"
+  },
+  {
+   "id": "evasion_and_energy_shield36",
+   "level_interval": [
+    81,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 守虛者} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield32",
+   "level_interval": [
+    81,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 守虛者} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield31",
+   "level_interval": [
+    81,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 守虛者} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield37",
+   "level_interval": [
+    81,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 守虛者} 主樹\n減少50%你身上的詛咒效果\n減少35%你身上的非傷害型異常狀態效果"
+  },
+  {
+   "id": "evasion_and_energy_shield24",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 欺詐面具} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield23",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 欺詐面具} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield25",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#32 欺詐面具} 主樹\n已裝備的頭盔每擁有1物品能量護盾，閃避值+1"
+  },
+  {
+   "id": "projectiles13",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#33 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "projectiles11",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#33 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "projectiles9_",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#33 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "ranged30_",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#33 珠寶插槽 ②} 主樹"
+  },
+  {
+   "id": "jewel_slot2005",
+   "level_interval": [
+    88,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#33 珠寶插槽 ②} 主樹\n插一般珠寶：元素傷害、攻擊傷害"
+  },
+  {
+   "id": "dexterity52",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#34 羽毛箭羽} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "bow5",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#34 羽毛箭羽} 主樹"
+  },
+  {
+   "id": "bow8",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#34 羽毛箭羽} 主樹"
+  },
+  {
+   "id": "bow13",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#34 羽毛箭羽} 主樹\n投射物速度增減也會套用於弓的傷害"
+  },
+  {
+   "id": "AscendancyDuelist1ThreeWeaponSetsNode_",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 1 次昇華：多重大師。精通選轟擊、堅定、精確"
+  },
+  {
+   "id": "AscendancyDuelist1StyleSelection1",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 2 次昇華：成長歲月，選競技場之血"
+  },
+  {
+   "id": "AscendancyDuelist1Style3Choice2Notable3",
+   "level_interval": [
+    52,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 3 次昇華：防禦架勢，選溢出或偏斜，看攻略"
+  },
+  {
+   "id": "AscendancyDuelist1StyleSelection3",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 4 次昇華：戰鬥傳統"
+  },
+  {
+   "id": "AscendancyDuelist1Style3Choice3Notable1",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "卡魯神器：+200 生命，喝魔力藥劑給保護"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemLightningArrow",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Lv 52 前的主力。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemLightningInfusion"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemLightningRod",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "打王先插 2–3 支。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemLightningInfusion"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSpiralVolley",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "主力。武器組 I。滿狂怒球才放。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemRetreatThree"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemTwofold"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemRicochetTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemExecuteThree"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEngage",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "武器組 II。Lv 66 起用 16 級以上，戳一下拿 3 顆狂怒球。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemProfusionTwo"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemAncestralCallTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemRageThree"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemFreezingMark",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "武器組 III。打王時先上。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemChargedMark"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMarkOfSiphoningTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemColdMastery"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemEternalMark"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "30 精魂起。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemLifeThiefThree"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBludgeon"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBlind"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "30 精魂起。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo"
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Doomfletch",
+   "additional_text": "武器組 I。元素額外傷害固定 100%，買最便宜的"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "The Lethal Draw",
+   "additional_text": "武器組 I。恢復量 9% 以上"
+  },
+  {
+   "inventory_id": "Weapon2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Greentusk",
+   "additional_text": "武器組 II 主手"
+  },
+  {
+   "inventory_id": "Offhand2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Greentusk",
+   "additional_text": "武器組 II 副手"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Coward's Legacy",
+   "additional_text": "讓你一直算貧血。換掉它就要拿掉處刑 III"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Yoke of Suffering",
+   "additional_text": "塗油敏捷演替，有錢換激情"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "攻擊附加物理傷害、生命、抗性"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "攻擊附加物理傷害、魔力、抗性"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "攻擊附加物理傷害、魔力、抗性"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "能量護盾越高越好：欺詐面具把它變成閃避"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "閃避和能量護盾、生命、抗性"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "移動速度、生命、抗性"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Opportunity",
+   "additional_text": "致命抽取的彈藥，不能自己喝"
+  }
+ ]
+}
