@@ -1,0 +1,5 @@
+Lv 32: life 714 ES 281 EHP 1727 | hit phys 1024 fire 2369 cold 2689 light 1913 | dps 648 x1.13 n3 radius 2 | flask 0/s recharge 35/s after 4.0s | res 61/66/51 | spirit 30 (30) | str 22/15 dex 65/5 int 57/57 | mana 272
+Lv 45: life 1010 ES 1086 EHP 5153 | hit phys 2500 fire 8604 cold 8604 light 8604 | dps 2463 x1.13 n3 radius 2.4 | flask 0/s recharge 136/s after 4.0s | res 75/75/75 | spirit 60 (30) | str 32/15 dex 85/74 int 82/74 | mana 393
+Lv 65: life 1 ES 4581 EHP 16841 | hit phys 5171 fire 18446 cold 19156 light 18446 | dps 12563 x1.19 n3 radius 2.4 | flask 798/s recharge 573/s after 5.0s | res 76/77/76 | spirit 115 (0) | str 32/20 dex 155/113 int 138/121 | mana 538
+Lv 80: life 1 ES 6953 EHP 26141 | hit phys 7936 fire 28303 cold 29391 light 30567 | dps 31831 x1.42 n3 radius 2.4 | flask 798/s recharge 869/s after 5.0s | res 76/77/78 | spirit 115 (0) | str 32/20 dex 155/137 int 138/137 | mana 595
+Lv 97: life 1 ES 8775 EHP 32991 | hit phys 10014 fire 35718 cold 37092 light 38576 | dps 52202 x1.42 n3 radius 2.8 | flask 1337/s recharge 1097/s after 5.0s | res 76/77/78 | spirit 115 (0) | str 32/20 dex 175/157 int 164/157 | mana 709

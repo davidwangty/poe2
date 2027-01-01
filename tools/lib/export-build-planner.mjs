@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, ROOT, readJson } from './core.mjs';
 import { passives as allPassives } from './passives.mjs';
+import { SECOND_START } from './weapon-sets.mjs';
 
 const SLOT = {
   'Weapon 1': ['Weapon1', 0], 'Weapon 2': ['Offhand1', 0], 'Weapon 1 Swap': ['Weapon2', 0], 'Weapon 2 Swap': ['Offhand2', 0],
@@ -26,6 +27,7 @@ export function exportPlanner(b) {
     if (!t.nodes) throw new Error(`[${b.slug}] the planner needs exact nodes on every target (${t.zhName})`);
     const from = p.levels?.[i + 1] ?? p.levels?.['s' + t.stage] ?? 1;
     for (const id of t.nodes) {
+      if (Object.values(SECOND_START).includes(String(id))) continue; // costs no point and has no string id
       const ws = t.ws || 0, key = id + '|' + ws; if (seen.has(key)) continue; seen.add(key);
       const at = b.attrs?.[id]; const last = String(id) === String(t.nodeId);
       const text = `<b>{#${i + 1} ${clean(t.zhName)}} ${WS[ws]}` + (at ? `\n<gold>{屬性選${ATTR[at]}}` : '') + (last && t.zhStats?.length ? '\n' + t.zhStats.filter((x) => !/^武器組/.test(x)).map(clean).join('\n') : '');

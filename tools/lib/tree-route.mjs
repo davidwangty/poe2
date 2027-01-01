@@ -54,12 +54,15 @@ export function weightedPathFromSet(graph, allocated, targetId, synergyRe, ovMap
 // t.ws = 1 | 2 routes from (main ∪ that weapon set) and allocates new nodes into that set only;
 // t.ws unset = main tree. A node allocated in both weapon sets costs 1 point in each (scope 3).
 // t.nodes = exact node ids for this target in the order they are taken (from the headless PoB optimizer): no routing, every node must touch one that is already allocated.
+// A class start in t.nodes is the second start of the Pathfinder (Path of the Sorceress / Warrior, SECOND_START in weapon-sets.mjs): it costs no point and later nodes may hang on it.
 // Builds without ws targets produce exactly the same result as plain sequential weightedPathFromSet.
 export function routeTargets(graph, startId, targets, synergyRe, ovMap) {
   const main = new Set([startId]);
   const wsSet = { 1: new Set(), 2: new Set() };
   const scope = new Map([[startId, 0]]);
-  const order = []; // { id, t } — first allocation of each node, in routing order
+  const starts = [startId];
+  const order = []; // { id, t, step, start? } — first allocation of each node, in routing order; a second class start costs no point, so it does not raise the step
+  let step = 0;
   const edges = []; // { a, b, t, step }
   const seenEdges = new Set();
   let points = 0;
@@ -69,13 +72,14 @@ export function routeTargets(graph, startId, targets, synergyRe, ovMap) {
     if (t.nodes) {
       for (const id of t.nodes.map(String)) {
         if (from.has(id)) continue;
+        if (graph[id]?.k === 3) { main.add(id); from.add(id); scope.set(id, 0); starts.push(id); order.push({ id, t, step, start: true }); continue; }
         if (isLocked(graph, id, from)) throw new Error(`${t.name || t.id}: node ${id} (${graph[id]?.n}) is closed until ${graph[id].l.join(' and ')} is taken`);
         const a = (graph[id]?.e ?? []).find((x) => from.has(x)) ?? Object.keys(graph).find((x) => from.has(x) && graph[x].e.includes(id));
         if (!a) throw new Error(`${t.name || t.id}: node ${id} (${graph[id]?.n}) does not touch the tree yet`);
         (ws ? wsSet[ws] : main).add(id); from.add(id); points++;
-        if (!scope.has(id)) { scope.set(id, ws); order.push({ id, t }); } else scope.set(id, 3);
+        if (!scope.has(id)) { scope.set(id, ws); order.push({ id, t, step: ++step }); } else scope.set(id, 3);
         const ek = `${a < id ? `${a}|${id}` : `${id}|${a}`}|${ws}`;
-        if (!seenEdges.has(ek)) { seenEdges.add(ek); edges.push({ a, b: id, t, ws, step: order.length }); }
+        if (!seenEdges.has(ek)) { seenEdges.add(ek); edges.push({ a, b: id, t, ws, step }); }
       }
       continue;
     }
@@ -86,17 +90,17 @@ export function routeTargets(graph, startId, targets, synergyRe, ovMap) {
       if (!from.has(id)) {
         (ws ? wsSet[ws] : main).add(id);
         points++;
-        if (!scope.has(id)) { scope.set(id, ws); order.push({ id, t }); }
+        if (!scope.has(id)) { scope.set(id, ws); order.push({ id, t, step: ++step }); }
         else scope.set(id, 3);
       }
       if (i > 0) {
         const a = p[i - 1], b = p[i];
         const ek = `${a < b ? `${a}|${b}` : `${b}|${a}`}|${ws}`;
-        if (!seenEdges.has(ek)) { seenEdges.add(ek); edges.push({ a, b, t, ws, step: order.length }); }
+        if (!seenEdges.has(ek)) { seenEdges.add(ek); edges.push({ a, b, t, ws, step }); }
       }
     }
   }
   // where each node really hangs: 0 = main tree (also when a weapon set took it first), 1 | 2 = that set only, 3 = in both sets separately
   const modes = new Map([...scope.keys()].map((id) => [id, main.has(id) ? 0 : wsSet[1].has(id) && wsSet[2].has(id) ? 3 : wsSet[1].has(id) ? 1 : 2]));
-  return { order, edges, scope, modes, points, wsPoints: { main: main.size - 1, ws1: wsSet[1].size, ws2: wsSet[2].size } };
+  return { order, edges, scope, modes, points, starts, wsPoints: { main: main.size - starts.length, ws1: wsSet[1].size, ws2: wsSet[2].size } };
 }

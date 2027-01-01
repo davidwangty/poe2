@@ -1,0 +1,2 @@
+// the stage table of the guide: every stage with its own gear, gems and points
+import { build, read, row, startPob } from './ec.mjs'; const S = [32, 45, 65, 80, 97]; const out = await Promise.all(S.map(async (s) => { const p = await startPob(); const e = await build(p, s), r = await read(p); p.close(); return `Lv ${s}: ${row(r)}${e.length ? ` ERR ${e}` : ''}${process.argv[2] ? `\n   ${r.gems.join(' || ')}` : ''}`; })); console.log(out.join('\n'));

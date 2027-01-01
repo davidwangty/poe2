@@ -68,9 +68,9 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
 
   // Shared router (main tree + optional weapon-set targets via t.ws)
   const R = routeTargets(graph, startId, resolved, cfg.synergyRe, ovMap);
-  for (const { id, t } of R.order) {
+  for (const { id, t, step } of R.order) {
     allocated.add(id);
-    allocList.push({ id, step: allocList.length, stage: t.stage, act: t.act, ws: R.scope.get(id) });
+    allocList.push({ id, step, stage: t.stage, act: t.act, ws: R.scope.get(id) });
   }
   for (const e of R.edges) {
     const ek = e.a < e.b ? `${e.a}|${e.b}` : `${e.b}|${e.a}`;
@@ -119,6 +119,7 @@ for (const cfg of BUILDS.filter((b) => !onlySlug || b.slug === onlySlug)) {
     if (a.id === startId) {
       return { id: a.id, x: Math.round(n.x), y: Math.round(n.y), k: 3, n: cfg.startZh, s: [`初始屬性：力量 ${cls.str}、敏捷 ${cls.dex}、智慧 ${cls.int}`], st: 0, act: 1, step: 0, ord: 0 };
     }
+    if (n.k === 3) return { id: a.id, x: Math.round(n.x), y: Math.round(n.y), k: 3, n: '第二個起點', s: ['不花點數。昇華點開以後，可以從這裡開始點'], st: a.stage, act: a.act, step: a.step, ord: 0 };
     const ov = ovMap[a.id];
     const pick = cfg.attrs?.[a.id] && { str: '力量', dex: '敏捷', int: '智慧' }[cfg.attrs[a.id]];
     return {

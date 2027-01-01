@@ -9,5 +9,6 @@
  "doomfletch": [["ME=user10-noCF","u10-ladder2"],["ME=user10-noCF","u10-rot"]],
  "eviscerate-assassin": [["codes-check"]],
  "eviscerate-acolyte": [["ch-pub"], ["lv100"]],
+ "explosive-concoction": [["stages"], ["swaps"], ["flask"]],
  "poison-spiral": [["sv-pub"], ["lv100"]]
 }

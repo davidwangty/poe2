@@ -19,7 +19,7 @@ node tools/pob-headless/setup.mjs --tag v0.28.0 --luajit <luajit.exe 的路徑>
 ## 1. 檢查公開的 PoB 代碼（約 5 秒）
 
 ```powershell
-node calc/verify-codes.mjs          # 全部 25 組
+node calc/verify-codes.mjs          # 全部 29 組
 node calc/verify-codes.mjs 剔骨     # 只看一篇
 ```
 
@@ -46,6 +46,7 @@ node calc/run.mjs trap shaman       # 只算這兩篇
 | `oil-grenade` | [燃油點燃 古靈軍團](../kb/06-builds/oil-grenade-ignite-gemling-1.0.md) | `guide3`、`lv100` | 升級順序和單件比較；Lv 97–100 的 4 點和輔助 |
 | `eviscerate-assassin` | [剔骨 刺客](../kb/06-builds/eviscerate-assassin-1.0.md) | `codes-check` | 三組公開代碼：用一次的傷害、疊滿的傷害、有效生命 |
 | `eviscerate-acolyte` | [剔骨 夏烏拉侍僧](../kb/06-builds/eviscerate-acolyte-1.0.md) | `ch-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |
+| `explosive-concoction` | [爆裂物護盾 追獵者](../kb/06-builds/explosive-concoction-pathfinder-1.0.md) | `stages`、`swaps`、`flask`、`pub` | 五個階段的傷害、護盾和能承受的一擊；藥劑能撐多久和打王時間；每件裝備和輔助單獨換掉差多少；升級順序；產生公開代碼 |
 | `poison-spiral` | [毒螺旋弓 刺客](../kb/06-builds/poison-spiral-assassin-1.0.md) | `sv-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |
 
 每次執行的參數寫在 [`runs.json`](runs.json)。

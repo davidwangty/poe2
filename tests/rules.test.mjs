@@ -30,6 +30,8 @@ ok('an idea is never reported as a broken rule', !broken(build({}), rules).some(
 ok('an empty second weapon set gives the idea, a filled one not', !ideas(build({ items: [{ slot: 'Weapon 1 Swap', name: 'X', base: '', lines: [] }] })).includes('idea-second-set-tool'));
 ok('one kind of defence gives the idea, two do not', ideas(build({ output: { ...sturdy, EvadeChance: 10 } })).includes('idea-few-defences') && !ideas(build({ output: sturdy })).includes('idea-few-defences'));
 ok('an idea without a check comes with the thing it is about', ideas(build({ groups: [{ name: 'a', gems: [gem('Rain of Blades')] }] })).includes('idea-low-level-tool-gem') && !ideas(build({})).includes('idea-low-level-tool-gem'));
+const points = (n, ...lines) => ids(build({ level: 97, points: n, passives: [{ id: 1, name: 'x', lines }] })).includes('passive-points-total');
+ok('points that ascendancy passives give raise the limit, and only by what they give', points(125) && !points(125, 'Grants 1 Passive Skill Point', 'Grants 4 Passive Skill Points') && points(130, 'Grants 1 Passive Skill Point', 'Grants 4 Passive Skill Points'));
 const spin = (...more) => build({ groups: [{ name: 'a', gems: [gem('Whirling Blades'), gem('Embitter')] }], ...more[0] });
 ok('Embitter on an Impale skill needs a source that lets cold count', ids(spin()).includes('embitter-with-impale') && !ids(spin({ items: [{ slot: 'Weapon 1', name: 'X', base: '', lines: ['Treat Cold Damage as though it was Physical for determining Impale Magnitude'] }] })).includes('embitter-with-impale'));
 console.log(errors ? `rules: ${errors} failed` : 'rules: PASS'); process.exitCode = errors ? 1 : 0;

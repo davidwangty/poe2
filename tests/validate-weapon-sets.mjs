@@ -1,6 +1,6 @@
 // Weapon set passive points: the rules themselves, and every guide tree with weapon sets. Rules: docs/passive-point-rules.md
 import fs from 'node:fs'; import path from 'node:path';
-import { applySteps, checkTree, count, levelFor, wayTo } from '../tools/lib/weapon-sets.mjs'; import { routeTargets } from '../tools/lib/tree-route.mjs'; import { findStartId } from '../tools/lib/render-tree.mjs'; import { BUILDS } from '../tools/lib/build-specs.mjs';
+import { applySteps, checkTree, count, given, levelFor, wayTo } from '../tools/lib/weapon-sets.mjs'; import { routeTargets } from '../tools/lib/tree-route.mjs'; import { findStartId } from '../tools/lib/render-tree.mjs'; import { BUILDS } from '../tools/lib/build-specs.mjs';
 import { treeGraph } from '../tools/lib/passives.mjs';
 const R = path.resolve(import.meta.dirname, '..'); let errors = 0, n = 0; const ok = (what, pass, got) => { n++; if (!pass) { errors++; console.log(`✗ ${what}${got ? ': ' + got : ''}`); } };
 // S - a - b - c        a, b shared; x (set I) hangs on b; y (set II) hangs on b; k keystone behind b; j jewel socket behind x
@@ -20,6 +20,10 @@ ok('a tree with a set I node behind a set II node fails', checkTree(g, 'S', new 
 const locked = { ...g, b: N(['a', 'c', 'x', 'y', 'k', 'o', 't']), o: { ...N(['b']), l: ['oracle'] }, t: { ...N(['b']), l: ['c'] } }, take = (add, owned) => applySteps(locked, 'S', base, [{ mode: 0, add }], { owned }).errs;
 ok('a locked node is refused', take(['o']).length === 1 && take(['t']).length === 1 && /locked in the game until/.test(take(['o'])[0]) && wayTo(locked, 'S', base, 'o', 0) === null);
 ok('a node is open when its key is taken: an ascendancy node, or a point earlier in the plan', e0(take(['o'], new Set(['oracle']))) && wayTo(locked, 'S', base, 'o', 0, new Set(['oracle']))?.path.join() === 'o' && e0(take(['c', 't'])));
+// a second class start (Path of the Sorceress): w hangs only on the start 54447
+const two = { ...g, 54447: N(['w'], 3), w: N(['54447']) }, far = new Map([...base, ['w', 0]]);
+ok('a node behind the second class start needs that start', checkTree(two, 'S', far).length === 1 && e0(checkTree(two, ['S', '54447'], far)));
+ok('only the second class start gives extra points', given('S') === 0 && given(['S', '54447']) === 5);
 const c = count(g, 'S', base); ok('the larger weapon set counts', c.total === 3 && levelFor(116) === 93, JSON.stringify(c));
 const big = { S: N(['p0'], 3) }; for (let i = 0; i < 28; i++) big['p' + i] = N([i ? 'p' + (i - 1) : 'S']); const m = (k) => new Map([['S', 0], ...Array.from({ length: k }, (_, i) => ['p' + i, 1])]);
 ok('27 points in one weapon set are possible, 28 are not', e0(checkTree(big, 'S', m(27))) && checkTree(big, 'S', m(28)).some((e) => /the most/.test(e)));
@@ -29,7 +33,7 @@ ok('more points than the level can give fail', e0(checkTree(g, 'S', base, { leve
 const graph = treeGraph(); let trees = 0;
 for (const b of BUILDS) {
   const targets = b.targets; if (!targets.some((t) => t.ws)) continue; trees++;
-  const startId = findStartId(graph, b.className), r = routeTargets(graph, startId, targets, b.synergyRe, {}), errs = checkTree(graph, startId, r.modes, { level: 100 });
+  const startId = findStartId(graph, b.className), r = routeTargets(graph, startId, targets, b.synergyRe, {}), errs = checkTree(graph, r.starts, r.modes, { level: 100 });
   ok(`${b.slug}: weapon set lines`, !errs.length, `${errs.length} problem(s), first: ${errs[0]}`);
   // a weapon set node that a later target takes as shared (or the other set takes too) needs a refund the reader must be told about
   const said = new Set(targets.flatMap((t) => (t.relines ?? []).map(String))), turned = [...r.scope.keys()].filter((id) => r.scope.get(id) === 3 && r.modes.get(id) === 0);

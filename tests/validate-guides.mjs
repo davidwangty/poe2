@@ -44,6 +44,7 @@ const BUILDS = [
   { slug: 'gas-arrow-vortex', html: 'kb/06-builds/gas-arrow-vortex-infiltrator-1.0.html', treeVar: 'GAS_ARROW_TREE_DATA', compVar: 'COMPANION_GAS_ARROW', mustKeepInActs: [] },
   { slug: 'pathfinder', html: 'kb/06-builds/poisonburst-arrow-pathfinder-1.0.html', treeVar: 'PATHFINDER_TREE_DATA', compVar: 'COMPANION_PATHFINDER', mustKeepInActs: [] },
   { slug: 'acidic-concoction', html: 'kb/06-builds/acidic-concoction-pathfinder-1.0.html', treeVar: 'ACIDIC_CONCOCTION_TREE_DATA', compVar: 'COMPANION_ACIDIC', mustKeepInActs: [] },
+  { slug: 'explosive-concoction-pathfinder', html: 'kb/06-builds/explosive-concoction-pathfinder-1.0.html', treeVar: 'EXPLOSIVE_CONCOCTION_PATHFINDER_TREE_DATA', compVar: 'COMPANION_EXPLOSIVE_CONCOCTION_PATHFINDER', mustKeepInActs: [] },
   { slug: 'shaman', html: 'kb/06-builds/shaman-spirit-minion-army-1.0.html', treeVar: 'SHAMAN_TREE_DATA', compVar: 'COMPANION_SHAMAN', mustKeepInActs: ['憤怒狂靈'] },
   { slug: 'doomfletch-spiral-volley', html: 'kb/06-builds/doomfletch-spiral-volley-infiltrator-1.0.html', treeVar: 'DOOMFLETCH_SV_TREE_DATA', compVar: 'COMPANION_DOOMFLETCH_SV', mustKeepInActs: [] },
   { slug: 'oil-grenade-ignite', html: 'kb/06-builds/oil-grenade-ignite-gemling-1.0.html', treeVar: 'OIL_GRENADE_TREE_DATA', compVar: 'COMPANION_OIL_GRENADE', mustKeepInActs: [] },

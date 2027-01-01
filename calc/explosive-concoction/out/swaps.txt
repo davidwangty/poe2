@@ -1,0 +1,29 @@
+base: dps 52202 x1.42 n3 2.8 m | ES 8775 EHP 32991 phys 10014 fire 35718 cold 37092 light 38576 | flask 1337 recharge 1097 | res 76/77/78
+Sunsplinter +2 fire: dps 59113 x1.42 n3 2.8 m | ES 8775 EHP 32991 phys 10014 fire 35718 cold 37092 light 38576 | flask 1337 recharge 1097 | res 76/77/78
+Fireflower +3: dps 45945 x1.42 n3 2.8 m | ES 8775 EHP 32991 phys 10014 fire 35718 cold 37092 light 38576 | flask 1337 recharge 1097 | res 76/77/78
+gloves +2 projectile, 40% shield: dps 64972 x1.42 n3 2.8 m | ES 8615 EHP 32389 phys 9832 fire 35067 cold 36416 light 37873 | flask 1337 recharge 1077 | res 76/77/78
+gloves +2 projectile, 95% shield, fire: dps 66375 x1.42 n3 2.8 m | ES 8792 EHP 33055 phys 10033 fire 35788 cold 37164 light 38651 | flask 1337 recharge 1099 | res 76/77/78
+Heart of the Well: dps 56645 x1.42 n3 2.7 m | ES 8908 EHP 33687 phys 10167 fire 37654 cold 37654 light 39160 | flask 1337 recharge 1114 | res 77/77/78
+Pale Sovereign's Demand: dps 63306 x1.42 n3 2.7 m | ES 8538 EHP 32288 phys 9746 fire 36090 cold 36090 light 37534 | flask 1337 recharge 1067 | res 77/77/78
+third jewel ruby: dps 53276 x1.42 n3 2.8 m | ES 8538 EHP 32100 phys 9744 fire 34754 cold 36090 light 37534 | flask 1337 recharge 1067 | res 76/77/78
+three rubies: dps 55425 x1.42 n3 2.8 m | ES 8063 EHP 30314 phys 9201 fire 32821 cold 34083 light 35446 | flask 1337 recharge 1008 | res 76/77/78
+better body: dps 52202 x1.42 n3 2.8 m | ES 9379 EHP 35261 phys 10703 fire 38177 cold 39645 light 41231 | flask 1337 recharge 1172 | res 76/77/78
+better helmet: dps 52202 x1.42 n3 2.8 m | ES 9280 EHP 34889 phys 10591 fire 37774 cold 39227 light 40796 | flask 1337 recharge 1160 | res 76/77/78
+better boots: dps 52202 x1.42 n3 2.8 m | ES 9230 EHP 34701 phys 10534 fire 37570 cold 39015 light 40576 | flask 1337 recharge 1154 | res 76/77/78
+better rings: dps 56048 x1.42 n3 2.8 m | ES 8775 EHP 32991 phys 10014 fire 35718 cold 37092 light 38576 | flask 1337 recharge 1097 | res 76/77/78
+perfect iron runes: dps 52202 x1.42 n3 2.8 m | ES 8892 EHP 33430 phys 10148 fire 36195 cold 37587 light 39090 | flask 1337 recharge 1112 | res 76/77/78
+no Enfeeble: dps 52202 x1.42 n3 2.8 m | ES 8775 EHP 30022 phys 9113 fire 32504 cold 33754 light 35104 | flask 1337 recharge 1097 | res 76/77/78
+Enfeeble by hand: dps 52202 x1.42 n3 2.8 m | ES 8775 EHP 37527 phys 11391 fire 40630 cold 42192 light 43880 | flask 1337 recharge 1097 | res 76/77/78
+Concentrated Area for Magnified Area II: dps 68211 x1.42 n3 1.7 m | ES 8775 EHP 32991 phys 10014 fire 35718 cold 37092 light 38576 | flask 1337 recharge 1097 | res 76/77/78
+Rapid Attacks II for Multishot II: dps 98849 x2.01 n1 2.8 m | ES 8775 EHP 32991 phys 10014 fire 35718 cold 37092 light 38576 | flask 1337 recharge 1097 | res 76/77/78
+both boss supports: dps 128503 x2.01 n1 1.7 m | ES 8775 EHP 32991 phys 10014 fire 35718 cold 37092 light 38576 | flask 1337 recharge 1097 | res 76/77/78
+map monster (no boss): dps 65253 x1.42 n3 2.8 m | ES 8775 EHP 38659 phys 11268 fire 45144 cold 47107 light 49248 | flask 1337 recharge 1097 | res 76/77/78
+1. better boots: dps 52202 x1.42 n3 2.8 m | ES 9230 EHP 34701 phys 10534 fire 37570 cold 39015 light 40576 | flask 1337 recharge 1154 | res 76/77/78
+2. better helmet: dps 52202 x1.42 n3 2.8 m | ES 9734 EHP 36596 phys 11110 fire 39621 cold 41145 light 42791 | flask 1337 recharge 1217 | res 76/77/78
+3. better body: dps 52202 x1.42 n3 2.8 m | ES 10338 EHP 38866 phys 11797 fire 42080 cold 43698 light 45446 | flask 1337 recharge 1292 | res 76/77/78
+4. better rings: dps 56048 x1.42 n3 2.8 m | ES 10338 EHP 38866 phys 11797 fire 42080 cold 43698 light 45446 | flask 1337 recharge 1292 | res 76/77/78
+5. Heart of the Well: dps 60818 x1.42 n3 2.7 m | ES 10482 EHP 39639 phys 11965 fire 44307 cold 44307 light 46079 | flask 1337 recharge 1310 | res 77/77/78
+6. Sunsplinter +2 fire: dps 68806 x1.42 n3 2.7 m | ES 10482 EHP 39639 phys 11965 fire 44307 cold 44307 light 46079 | flask 1337 recharge 1310 | res 77/77/78
+7. gloves +2 projectile, 40% shield: dps 85493 x1.42 n3 2.7 m | ES 10326 EHP 39049 phys 11787 fire 43648 cold 43648 light 45393 | flask 1337 recharge 1291 | res 77/77/78
+8. gloves +2 projectile, 95% shield, fire: dps 87222 x1.42 n3 2.7 m | ES 10498 EHP 39699 phys 11983 fire 44374 cold 44374 light 46149 | flask 1337 recharge 1312 | res 77/77/78
+9. Pale Sovereign's Demand: dps 104881 x1.42 n3 2.7 m | ES 10218 EHP 38869 phys 11666 fire 44919 cold 43191 light 44919 | flask 1337 recharge 1277 | res 78/77/78

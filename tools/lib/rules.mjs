@@ -88,7 +88,8 @@ export const FUNCTIONS = {
     const have = Object.keys(kinds).filter((k) => kinds[k]), miss = Object.keys(kinds).filter((k) => !kinds[k]);
     return have.length < 2 ? [have.length ? `有${have[0]}，沒有${miss.join('、')}` : `${miss.join('、')}都不夠`] : [];
   },
-  passivePoints: (b) => { const most = b.level - 1 + POINTS_MAX; return b.points > most ? [`點了 ${b.points} 點，${b.level} 等最多 ${most} 點`] : []; },
+  /** Some ascendancy passives give points themselves ("Grants 4 Passive Skill Points": Pathfinder, Oracle). */
+  passivePoints: (b) => { const most = b.level - 1 + POINTS_MAX + b.passives.flatMap((p) => p.lines).reduce((n, l) => n + +(l.match(/^Grants (\d+) Passive Skill Points?$/)?.[1] ?? 0), 0); return b.points > most ? [`點了 ${b.points} 點，${b.level} 等最多 ${most} 點`] : []; },
 };
 
 /** Rules whose check matches: [{ rule, where: [text] }]. */

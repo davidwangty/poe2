@@ -46,6 +46,7 @@ export const NAV = [
     [B + 'infiltrator-trap-1.0.md', '陷阱 潛伏者'],
     [B + 'poisonburst-arrow-pathfinder-1.0.md', '毒爆箭 追獵者'],
     [B + 'acidic-concoction-pathfinder-1.0.md', '飛刃風暴 追獵者'],
+    [B + 'explosive-concoction-pathfinder-1.0.md', '爆裂物護盾 追獵者'],
     [B + 'infernalist-minion-army-1.0.md', '召喚軍團 獄火師'],
     [B + 'shaman-spirit-minion-army-1.0.md', '召喚軍團 薩滿'],
     [B + 'pob-codes-1.0.md', 'PoB2 代碼'],

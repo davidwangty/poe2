@@ -195,7 +195,7 @@ export function renderTreeSvg({ className, targets, outFile, title, synergyRe = 
       bgNodes.push(`<circle cx="${cx}" cy="${cy}" r="${r}" class="${n.k >= 1 ? 'bg-notable' : 'bg-small'}" />`);
       continue;
     }
-    if (id === startId) {
+    if (R.starts.includes(id)) {
       targetNodesSvg.push(
         `<circle cx="${cx}" cy="${cy}" r="10.5" fill="rgba(223,184,107,0.28)" />` +
         `<circle cx="${cx}" cy="${cy}" r="7.5" fill="#d4b679" stroke="#ffffff" stroke-width="1.8" />` +

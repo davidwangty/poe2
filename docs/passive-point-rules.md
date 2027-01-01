@@ -13,9 +13,10 @@ Read this before you name a single passive point to a player or put `ws` in `too
 1. Every node needs an unbroken line back to the class start, made only of nodes from the middle column.
 2. Keystones and jewel sockets are always shared. They need a shared line.
 3. Points used = shared + the larger of the two sets. A point in the smaller set is free until both are equal.
-4. The campaign gives 24 points per set. Endgame rewards make it 27 at most (Doryani's book 2, Olroth 1).
-5. A refund must not cut off a node behind it. Refund from the outside in.
-6. A node does not change its line by itself. To make a weapon set node shared: refund everything behind it, refund the node, take it again as shared, then take the rest back.
+4. A Pathfinder with Path of the Sorceress or Path of the Warrior has a second class start. Shared nodes may hang on either start. The passive gives 4 points and the small passive in front of it 1, so the total goes up by 5 (`SECOND_START` in the code).
+5. The campaign gives 24 points per set. Endgame rewards make it 27 at most (Doryani's book 2, Olroth 1).
+6. A refund must not cut off a node behind it. Refund from the outside in.
+7. A node does not change its line by itself. To make a weapon set node shared: refund everything behind it, refund the node, take it again as shared, then take the rest back.
 
 ## What to do
 

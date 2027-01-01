@@ -14,9 +14,13 @@ export function links(graph) {
   const m = {}; for (const i in graph) for (const e of graph[i].e ?? []) { (m[i] ??= new Set()).add(String(e)); (m[e] ??= new Set()).add(i); }
   cache.set(graph, m); return m;
 }
-// ids that hang on the class start for points of this kind
+// ascendancy passives of the Pathfinder that open a second class start ("可以從…的起點配置天賦") and give 4 passive points, 5 with the small passive in front of them: passive id → id of that start
+export const SECOND_START = { 12795: '54447', 57253: '47175' };
+export const given = (startId) => 5 * (starts(startId).length - 1); // points that the second start gives
+const starts = (startId) => [].concat(startId).map(String); // startId = one id, or the class start first and then the second one
+// ids that hang on a class start for points of this kind
 export function line(graph, startId, modes, mode) {
-  const L = links(graph), seen = new Set([String(startId)]), q = [String(startId)];
+  const L = links(graph), seen = new Set(starts(startId)), q = [...seen];
   while (q.length) for (const b of L[q.pop()] ?? []) if (!seen.has(b) && modes.has(b) && canUse(mode, modes.get(b))) { seen.add(b); q.push(b); }
   return seen;
 }
@@ -25,10 +29,11 @@ export function readTree(xml, graph) {
   const active = +(xml.match(/<Tree [^>]*activeSpec="(\d+)"/)?.[1] ?? 1), spec = [...xml.matchAll(/<Spec [\s\S]*?<\/Spec>/g)][active - 1]?.[0] ?? '';
   const ids = (re) => (spec.match(re)?.[1] ?? '').split(',').filter(Boolean), owned = new Set(ids(/<Spec [^>]*\bnodes="([^"]*)"/)), modes = new Map([...owned].filter((i) => graph[i]).map((i) => [i, 0]));
   for (const k of [1, 2]) for (const i of ids(new RegExp(`<WeaponSet${k}[^>]*\\bnodes="([^"]*)"`))) if (graph[i]) modes.set(i, k);
-  return { cls: xml.match(/<Build [^>]*className="([^"]*)"/)?.[1], level: +(xml.match(/<Build [^>]*\blevel="(\d+)"/)?.[1] ?? 0), spec, ids, owned, modes, startId: [...modes.keys()].find((i) => graph[i].k === 3) };
+  const first = [...modes.keys()].find((i) => graph[i].k === 3), second = Object.keys(SECOND_START).filter((i) => owned.has(i)).map((i) => SECOND_START[i]);
+  return { cls: xml.match(/<Build [^>]*className="([^"]*)"/)?.[1], level: +(xml.match(/<Build [^>]*\blevel="(\d+)"/)?.[1] ?? 0), spec, ids, owned, modes, startId: first && second.length ? [first, ...second] : first };
 }
 export function count(graph, startId, modes) {
-  const c = [0, 0, 0]; for (const [id, m] of modes) { if (id === String(startId) || !graph[id]) continue; if (m === 3) { c[1]++; c[2]++; } else c[m]++; }
+  const c = [0, 0, 0], from = starts(startId); for (const [id, m] of modes) { if (from.includes(id) || !graph[id]) continue; if (m === 3) { c[1]++; c[2]++; } else c[m]++; }
   return { shared: c[0], set1: c[1], set2: c[2], total: c[0] + Math.max(c[1], c[2]) };
 }
 // level at which this many points are there without any endgame reward
@@ -38,14 +43,15 @@ export const levelFor = (total) => Math.max(1, total - SET_LIMIT + 1);
 export function checkTree(graph, startId, modes, { level, name = (id) => `${id} ${graph[id]?.n ?? ''}` } = {}) {
   const errs = [], ok = [0, 1, 2].map((m) => line(graph, startId, modes, m)), all = line(graph, startId, new Map([...modes].map(([i]) => [i, 0])), 0);
   for (const [id, m] of modes) {
-    if (!graph[id] || id === String(startId)) continue;
+    if (!graph[id] || starts(startId).includes(id)) continue;
     if (m && isGlobal(graph[id])) { errs.push(`${name(id)}: a keystone or jewel socket cannot be a point of weapon set ${m}`); continue; }
     const need = m === 3 ? [1, 2] : [m];
     for (const k of need) if (!ok[k].has(id)) errs.push(`${name(id)} [${LINE[m]}]: ${all.has(id) ? `only connected through a line that ${LINE[k]} points cannot use` : 'not connected to the class start'}`);
   }
   const c = count(graph, startId, modes);
   for (const k of [1, 2]) if (c[`set${k}`] > SET_MAX) errs.push(`weapon set ${k} has ${c[`set${k}`]} points, the most there can be is ${SET_MAX}`);
-  if (level && c.total > level - 1 + POINTS_MAX) errs.push(`${c.total} points, but level ${level} gives ${level - 1 + POINTS_MAX} at most`);
+  const most = level - 1 + POINTS_MAX + given(startId);
+  if (level && c.total > most) errs.push(`${c.total} points, but level ${level} gives ${most} at most`);
   return errs;
 }
 

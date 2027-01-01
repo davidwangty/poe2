@@ -1,0 +1,1399 @@
+{
+ "name": "爆裂物護盾追獵者 Lv 1-97",
+ "link": "https://davidwangty.github.io/poe2/kb/06-builds/explosive-concoction-pathfinder-1.0.html",
+ "description": "Lv 22 前用弓，之後空手丟爆裂物。第 2 次昇華從女術者的起點點護盾，Lv 65 點異靈之體。共 125 點，Lv 97 點完。",
+ "ascendancy": "Ranger3",
+ "passives": [
+  {
+   "id": "projectiles15",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹"
+  },
+  {
+   "id": "dexterity17",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity16",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "dexterity15",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "ranger_huntress_notable2",
+   "level_interval": [
+    1,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#1 敏銳本能} 主樹\n增加10%投射物速度\n增加6%攻擊速度\n+10敏捷"
+  },
+  {
+   "id": "dexterity14",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 止血} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "life_flasks29",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 止血} 主樹"
+  },
+  {
+   "id": "life_flasks12_",
+   "level_interval": [
+    7,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#2 止血} 主樹\n生命藥劑每秒獲得0.25充能\n+10力量"
+  },
+  {
+   "id": "life_flasks1",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 駕馭元素} 主樹"
+  },
+  {
+   "id": "dexterity36",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 駕馭元素} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "elemental29",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 駕馭元素} 主樹"
+  },
+  {
+   "id": "elemental24",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 駕馭元素} 主樹"
+  },
+  {
+   "id": "elemental23",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 駕馭元素} 主樹"
+  },
+  {
+   "id": "elemental32",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#3 駕馭元素} 主樹\n每對敵人施加一種元素異常狀態，增加20%傷害"
+  },
+  {
+   "id": "jewel_slot1963",
+   "level_interval": [
+    10,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#4 珠寶插槽} 主樹\n插一顆珠寶"
+  },
+  {
+   "id": "elemental18",
+   "level_interval": [
+    14,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 吸收之力} 主樹"
+  },
+  {
+   "id": "dexterity38",
+   "level_interval": [
+    14,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 吸收之力} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attack51",
+   "level_interval": [
+    14,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 吸收之力} 主樹"
+  },
+  {
+   "id": "attack48",
+   "level_interval": [
+    14,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 吸收之力} 主樹"
+  },
+  {
+   "id": "attack46",
+   "level_interval": [
+    14,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#5 吸收之力} 主樹\n若你在過去8秒內使用過藥劑，增加6%攻擊速度\n若你在過去8秒內使用過生命藥劑，增加25%傷害"
+  },
+  {
+   "id": "dexterity87",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "elemental25",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹"
+  },
+  {
+   "id": "elemental28",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹"
+  },
+  {
+   "id": "dexterity34",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes36",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "dexterity12_",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "elemental_attacks6",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹"
+  },
+  {
+   "id": "elemental_attacks8",
+   "level_interval": [
+    19,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#6 催化} 主樹\n增加20%攻擊元素傷害\n承受的5%擊中物理傷害視為1種隨機元素傷害"
+  },
+  {
+   "id": "dexterity54",
+   "level_interval": [
+    27,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity55",
+   "level_interval": [
+    27,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 癱瘓打擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attack6",
+   "level_interval": [
+    27,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 癱瘓打擊} 主樹"
+  },
+  {
+   "id": "attack3",
+   "level_interval": [
+    27,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 癱瘓打擊} 主樹"
+  },
+  {
+   "id": "attack5",
+   "level_interval": [
+    27,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#7 癱瘓打擊} 主樹\n增加25%攻擊傷害\n攻擊擊中時有25%機率造成癱瘓"
+  },
+  {
+   "id": "dexterity8",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 騰雲踏霧} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "dexterity3",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 騰雲踏霧} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "shadow_monk_notable2",
+   "level_interval": [
+    28,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#8 騰雲踏霧} 主樹\n增加4%移動速度\n增加15%魔力回復率\n+5點敏捷與智慧"
+  },
+  {
+   "id": "evasion_and_energy_shield27",
+   "level_interval": [
+    29,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 正念覺察} 主樹"
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "level_interval": [
+    29,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#9 正念覺察} 主樹\n增加24%閃避值\n增加24%最大能量護盾"
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "level_interval": [
+    32,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 行雲流水} 主樹"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "level_interval": [
+    32,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 行雲流水} 主樹\n增加8%技能速度\n+5點敏捷與智慧"
+  },
+  {
+   "id": "dexterity82_",
+   "level_interval": [
+    32,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#10 行雲流水} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "energy_shield15",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 純淨能量} 主樹"
+  },
+  {
+   "id": "energy_shield14",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 純淨能量} 主樹"
+  },
+  {
+   "id": "energy_shield21",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 純淨能量} 主樹"
+  },
+  {
+   "id": "energy_shield27",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 純淨能量} 主樹"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#11 純淨能量} 主樹\n增加30%最大能量護盾\n+10智慧"
+  },
+  {
+   "id": "energy_shield10_",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 抑制護盾} 主樹"
+  },
+  {
+   "id": "energy_shield37",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#12 抑制護盾} 主樹\n增加28%最大能量護盾\n增加等同於你12%最大能量護盾的暈眩門檻\n增加等同於你12%最大能量護盾的異常狀態門檻"
+  },
+  {
+   "id": "energy_shield11",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹"
+  },
+  {
+   "id": "intelligence17",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence16",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "intelligence6",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes21",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes57",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選力量}"
+  },
+  {
+   "id": "intelligence57",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence56",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence45",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence54",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "fire13",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹"
+  },
+  {
+   "id": "fire18",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹"
+  },
+  {
+   "id": "fire_penetration10",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹"
+  },
+  {
+   "id": "fire_penetration11_",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹"
+  },
+  {
+   "id": "fire_penetration24",
+   "level_interval": [
+    43,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#13 熔炎送葬} 主樹\n獲得等同於6%元素傷害的額外火焰傷害\n傷害穿透18%火焰抗性"
+  },
+  {
+   "id": "ignite1",
+   "level_interval": [
+    45,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 燃盡} 主樹"
+  },
+  {
+   "id": "ignite12",
+   "level_interval": [
+    45,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 燃盡} 主樹"
+  },
+  {
+   "id": "ignite16",
+   "level_interval": [
+    45,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 燃盡} 主樹"
+  },
+  {
+   "id": "ignite17",
+   "level_interval": [
+    45,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#14 燃盡} 主樹\n所有火焰技能的等級+1\n加快15%你造成的點燃造成傷害的速度"
+  },
+  {
+   "id": "fire8",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 火山皮膚} 主樹"
+  },
+  {
+   "id": "fire11_",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 火山皮膚} 主樹"
+  },
+  {
+   "id": "fire12",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 火山皮膚} 主樹"
+  },
+  {
+   "id": "fire37",
+   "level_interval": [
+    48,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#15 火山皮膚} 主樹\n獲得等同於傷害10%的額外火焰傷害\n+20%火焰抗性"
+  },
+  {
+   "id": "jewel_slot1978",
+   "level_interval": [
+    49,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#16 珠寶插槽} 主樹\n插一顆珠寶"
+  },
+  {
+   "id": "intelligence84",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "energy_shield12",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹"
+  },
+  {
+   "id": "energy_shield16",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹"
+  },
+  {
+   "id": "energy_shield35",
+   "level_interval": [
+    51,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#17 融合} 主樹\n增加40%最大能量護盾\n減少10%最大魔力"
+  },
+  {
+   "id": "intelligence58",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 堅忍屏障} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence59",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 堅忍屏障} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "intelligence102",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 堅忍屏障} 主樹"
+  },
+  {
+   "id": "energy_shield46_",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 堅忍屏障} 主樹"
+  },
+  {
+   "id": "energy_shield33_",
+   "level_interval": [
+    56,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#18 堅忍屏障} 主樹\n增加50%最大能量護盾\n能量護盾開始充能速度減緩20%"
+  },
+  {
+   "id": "energy_shield7",
+   "level_interval": [
+    57,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 明察秋毫} 主樹"
+  },
+  {
+   "id": "energy_shield13",
+   "level_interval": [
+    57,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 明察秋毫} 主樹"
+  },
+  {
+   "id": "energy_shield34_",
+   "level_interval": [
+    57,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#19 明察秋毫} 主樹\n增加18%最大能量護盾\n增加12%魔力回復率\n增加6%智慧"
+  },
+  {
+   "id": "passive_keystone_whispers_of_doom",
+   "level_interval": [
+    57,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#20 滅世之語} 主樹\n你可以套用一個額外詛咒\n詛咒啟動延遲變為雙倍"
+  },
+  {
+   "id": "intelligence60",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 異靈之體} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "attributes1",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 異靈之體} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "attributes86",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 異靈之體} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence46",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 異靈之體} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence53_",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 異靈之體} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence69",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 異靈之體} 主樹\n<gold>{屬性選智慧}"
+  },
+  {
+   "id": "passive_keystone_chaos_inoculation",
+   "level_interval": [
+    64,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#21 異靈之體} 主樹\n最大生命為1\n免疫混沌傷害和流血"
+  },
+  {
+   "id": "energy_shield24",
+   "level_interval": [
+    67,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 強化屏障} 主樹"
+  },
+  {
+   "id": "energy_shield23",
+   "level_interval": [
+    67,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 強化屏障} 主樹"
+  },
+  {
+   "id": "energy_shield36",
+   "level_interval": [
+    67,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#22 強化屏障} 主樹\n增加25%最大能量護盾\n5%最大生命轉換為能量護盾"
+  },
+  {
+   "id": "projectiles16",
+   "level_interval": [
+    69,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 俐落射擊} 主樹"
+  },
+  {
+   "id": "projectiles23",
+   "level_interval": [
+    69,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#23 俐落射擊} 主樹\n有+15%滿溢機率穿透一個目標\n增加15%投射物傷害"
+  },
+  {
+   "id": "attack_speed46",
+   "level_interval": [
+    71,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#24 戰鬥節奏} 主樹"
+  },
+  {
+   "id": "attack_speed37",
+   "level_interval": [
+    71,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#24 戰鬥節奏} 主樹\n增加5%技能速度\n增加15%魔力回復率"
+  },
+  {
+   "id": "movement_speed5",
+   "level_interval": [
+    74,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 加速} 主樹"
+  },
+  {
+   "id": "movement_speed4",
+   "level_interval": [
+    74,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 加速} 主樹"
+  },
+  {
+   "id": "movement_speed9",
+   "level_interval": [
+    74,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#25 加速} 主樹\n增加3%移動速度\n增加6%技能速度"
+  },
+  {
+   "id": "curses15",
+   "level_interval": [
+    78,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 殘留低語} 主樹"
+  },
+  {
+   "id": "curses16",
+   "level_interval": [
+    78,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 殘留低語} 主樹"
+  },
+  {
+   "id": "curses17",
+   "level_interval": [
+    78,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 殘留低語} 主樹"
+  },
+  {
+   "id": "curses18",
+   "level_interval": [
+    78,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#26 殘留低語} 主樹\n增加40%詛咒持續時間\n增加10%詛咒幅度"
+  },
+  {
+   "id": "jewel_slot2008",
+   "level_interval": [
+    79,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#27 珠寶插槽} 主樹\n插一顆珠寶"
+  },
+  {
+   "id": "intelligence47",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 春之井} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "energy_shield44",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 春之井} 主樹"
+  },
+  {
+   "id": "elemental_attacks12",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 春之井} 主樹"
+  },
+  {
+   "id": "life_flasks30",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 春之井} 主樹"
+  },
+  {
+   "id": "life_flasks2",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 春之井} 主樹"
+  },
+  {
+   "id": "life_flasks57",
+   "level_interval": [
+    85,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#28 春之井} 主樹\n增加30%藥劑的生命恢復\n來自藥劑10%的生命恢復同時套用至魔力"
+  },
+  {
+   "id": "flasks20_",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 戰鬥煉金術} 主樹"
+  },
+  {
+   "id": "flasks21",
+   "level_interval": [
+    87,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#29 戰鬥煉金術} 主樹\n當你使用藥劑時，有10%機率不消耗充能\n增加30%藥劑的生命和魔力恢復"
+  },
+  {
+   "id": "attributes78",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 暴烈衝擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "intelligence48",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 暴烈衝擊} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "fire5",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 暴烈衝擊} 主樹"
+  },
+  {
+   "id": "fire7_",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 暴烈衝擊} 主樹"
+  },
+  {
+   "id": "fire9",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 暴烈衝擊} 主樹"
+  },
+  {
+   "id": "fire36",
+   "level_interval": [
+    93,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#30 暴烈衝擊} 主樹\n增加15%範圍效果\n你擊殺的燃燒敵人有5%機率爆炸，造成等同於其最大生命十分之一的火焰傷害"
+  },
+  {
+   "id": "dexterity81",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 猿猴之羈絆} 主樹\n<gold>{屬性選敏捷}"
+  },
+  {
+   "id": "companions60",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 猿猴之羈絆} 主樹"
+  },
+  {
+   "id": "companions61",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 猿猴之羈絆} 主樹"
+  },
+  {
+   "id": "companions66",
+   "level_interval": [
+    97,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "<b>{#31 猿猴之羈絆} 主樹\n增加12%範圍效果\n增加30%盟友的範圍效果"
+  },
+  {
+   "id": "AscendancyRanger3Small7",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 1 次昇華"
+  },
+  {
+   "id": "AscendancyRanger3Notable7_Choice",
+   "level_interval": [
+    22,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "釀造靈藥：給爆裂物"
+  },
+  {
+   "id": "AscendancyRanger3Small8",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 2 次昇華"
+  },
+  {
+   "id": "AscendancyRanger3Notable8_Choice_",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "道路探求者"
+  },
+  {
+   "id": "AscendancyRanger3Notable8_1",
+   "level_interval": [
+    38,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "女術者之道：從女術者的起點點護盾"
+  },
+  {
+   "id": "AscendancyRanger3Small6",
+   "level_interval": [
+    60,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 3 次昇華"
+  },
+  {
+   "id": "AscendancyRanger3Notable6",
+   "level_interval": [
+    60,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "耐久靈藥：生命藥劑一直回護盾"
+  },
+  {
+   "id": "AscendancyRanger3Small4",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "第 4 次昇華"
+  },
+  {
+   "id": "AscendancyRanger3Notable2",
+   "level_interval": [
+    65,
+    100
+   ],
+   "weapon_set": 0,
+   "additional_text": "無情追獵：不受緩速"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemAscendancyExplosiveConcoction",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "主力。主手要空著。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemScattershotTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireMastery"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemFlameWall",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "丟之前先放，點燃敵人。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireMastery"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "補魔力藥劑的充能。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemUhtredsRite"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "衰弱放在光環裡，走過去就中。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SkillGemEnfeeble"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemTemporalChains",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "打王時手動放。",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemFocusedCurse"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemEncumbrance"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemAlchemistsBoon",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "藥劑自己長充能。",
+   "support_skills": []
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "空著。拿了武器就不能丟爆裂物"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Sunsplinter",
+   "additional_text": "選火焰技能等級那一項"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "最大能量護盾，抗性"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Shavronne's Satchel",
+   "additional_text": "Lv 65 起。藥劑的生命回復同時回護盾。之前用船拖刑"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "unique_name": "Fireflower",
+   "additional_text": "火焰技能等級 +3 或 +4"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "最大能量護盾、抗性"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "最大能量護盾、投射物技能等級"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "移動速度 30%、最大能量護盾"
+  }
+ ]
+}

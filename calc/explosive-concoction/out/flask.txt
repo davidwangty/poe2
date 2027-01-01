@@ -1,0 +1,12 @@
+map supports: 1.42 throws/s, 36849 per bottle, radius 2.8 m
+   with the chalice, 1 bottle hit: full for 48 s = 2.52 M damage, then 21716/s (42%). Boss dead after 129 s
+   with the chalice, 3 bottles hit: full for 48 s = 7.57 M damage, then 65149/s (42%). Boss dead after 27 s
+   without, 1 bottle hit: full for 33 s = 1.70 M damage, then 6977/s (13%). Boss dead after 401 s
+   without, 3 bottles hit: full for 33 s = 5.10 M damage, then 20930/s (13%). Boss dead after 27 s
+life flask: needs 2.5 charges/s to stay up, gains 1.20, with the chalice 3.20; 75 charges alone last 58 s
+Rapid Attacks II for Multishot II: 2.01 throws/s, 49132 per bottle, radius 2.8 m
+   with the chalice, 1 bottle hit: full for 28 s = 2.78 M damage, then 28955/s (29%). Boss dead after 80 s
+   without, 1 bottle hit: full for 22 s = 2.17 M damage, then 9302/s (9%). Boss dead after 248 s
+Rapid Attacks II and Concentrated Area: 2.01 throws/s, 63872 per bottle, radius 1.7 m
+   with the chalice, 1 bottle hit: full for 28 s = 3.61 M damage, then 37642/s (29%). Boss dead after 46 s
+   without, 1 bottle hit: full for 22 s = 2.82 M damage, then 12093/s (9%). Boss dead after 142 s
