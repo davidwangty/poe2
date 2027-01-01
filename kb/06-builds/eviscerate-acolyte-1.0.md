@@ -89,9 +89,9 @@
 
 先把東西買齊，再一次換掉。
 
-- [ ] **兩把 仁 (Benevolence)** <!--p:仁*2-->3.26 神聖<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Benevolence%22%2C%22type%22%3A%22Commander%20Sword%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。只有一把，傷害少 67%。
+- [ ] **兩把 仁 (Benevolence)** <!--p:仁*2-->1.74 神聖<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Benevolence%22%2C%22type%22%3A%22Commander%20Sword%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。只有一把，傷害少 67%。
 - [ ] **不敗亡者 (Morior Invictus)**，每孔全元素抗性 8% 以上、每孔全能力值 5 以上，約 4 神聖。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2593651571%22%2C%22value%22%3A%7B%22min%22%3A8%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_3474271079%22%2C%22value%22%3A%7B%22min%22%3A5%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22name%22%3A%22Morior%20Invictus%22%2C%22type%22%3A%22Grand%20Regalia%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。四個孔都要插東西。換成普通稀有胸甲，有效生命少 71%。
-- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->48 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Coward's%20Legacy%22%2C%22type%22%3A%22Mail%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。讓你一直算貧血。沒有它，傷害少 42%。
+- [ ] **懦夫的遺產 (Coward's Legacy)** <!--p:懦夫的遺產-->36 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Coward's%20Legacy%22%2C%22type%22%3A%22Mail%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。讓你一直算貧血。沒有它，傷害少 42%。
 - [ ] **日耀項鍊 (Solar Amulet)，精魂合計 51 以上**，再挑生命、力量、冰冷抗性。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3981240776%22%2C%22value%22%3A%7B%22min%22%3A36%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22type%22%3A%22Solar%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。價格 ⚠️待遊戲內驗證。
 - [ ] **兩把 綠獠牙 (Greentusk)，** 放武器組 II，用來拿狂怒球。
 - [ ] **混沌抗性合計 42.5%。** 頭盔 17%、鞋子 17%、戒指補剩下的。夏烏拉之禮會加倍，所以剛好到 85% 上限。
@@ -304,7 +304,7 @@ Lv 83 點到 靈魂經脈 (The Soul Meridian) 之後，保留效用多 10%，才
 | 武器組 II | 兩把綠獠牙 (Greentusk) | 沒有狂怒球，剔骨按不出來 |
 | 胸甲 | 不敗亡者 (Morior Invictus)。Lv 65、三種能力值各 41 | 有效生命 −71% |
 | 腰帶 | 懦夫的遺產 (Coward's Legacy) | 傷害 −42%、有效生命 −16% |
-| 項鍊 | 日耀項鍊：精魂 51、生命、力量、冰冷抗性，塗油反抗 (Defiance) <!--p:液態忌妒+稀釋的液態罪惡+稀釋的液態憤怒-->4.3 崇高<!--/p--> | Lv 82 不塗油：有效生命 −18% |
+| 項鍊 | 日耀項鍊：精魂 51、生命、力量、冰冷抗性，塗油反抗 (Defiance) <!--p:液態忌妒+稀釋的液態罪惡+稀釋的液態憤怒-->4.7 崇高<!--/p--> | Lv 82 不塗油：有效生命 −18% |
 | 頭盔 | 先祖頭冠：能量護盾、生命、混沌抗性 17%。要 115 智慧 | 混沌抗性全沒有：有效生命 −32% |
 | 手套、鞋子 | 閃避加能量護盾、生命、抗性。鞋子要移動速度和混沌抗性 17% | — |
 | 戒指 | 兩枚紫晶戒指：生命、混沌抗性，第二枚補冰冷和閃電抗性 | — |
