@@ -45,10 +45,16 @@ export function writeText(file, text) {
 
 /** Today in Taipei, for the `updated=` of a generated page. Not the time of a data file: a fresh clone gives every file the time of the clone. */
 export const pageDate = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
-/** Writes a generated page only when more than its `updated=` date is new, so the date says when the content changed. Returns true when it wrote. */
+/** The text of a generated page. When only its `updated=` date is new it keeps the date on disk, so the date says when the content changed. */
+export function keepDate(file, text) {
+  const lf = (s) => s.replace(/\r\n/g, '\n'), content = (s) => lf(s).replace(/^(<!-- meta: updated=)[\d-]+/m, '$1');
+  const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
+  return old !== null && content(old) === content(text) ? lf(old) : text;
+}
+/** Writes a generated page only when more than its date is new. Returns true when it wrote. */
 export function writePage(file, text) {
-  const content = (s) => s.replace(/\r\n/g, '\n').replace(/^(<!-- meta: updated=)[\d-]+/m, '$1');
-  if (fs.existsSync(file) && content(fs.readFileSync(file, 'utf8')) === content(text)) return false;
+  const next = keepDate(file, text);
+  if (fs.existsSync(file) && fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n') === next.replace(/\r\n/g, '\n')) return false;
   writeText(file, text); return true;
 }
 

@@ -2,7 +2,7 @@
 // and the whole of kb/04-mechanics/rules-1.0.md. node tools/cli.mjs gen-rules; build-site runs it first.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, writePage, pageDate } from './core.mjs';
+import { ROOT, writePage, pageDate, keepDate } from './core.mjs';
 import { slugify } from './markdown.mjs';
 import { KINDS, loadRules, titleOf } from './rules.mjs';
 
@@ -48,7 +48,7 @@ ${table(['什麼時候', '可以怎麼做', '代價', '詳細'], ideas.map((r) =
 
 〔PoB〕代表 Path of Building 算不準或不會提醒的地方。其他規則的官方原文在 [機制提示字](https://poe2db.tw/tw/Keywords) 和各寶石的 PoE2DB 頁面，算式和實測寫在「詳細」的那一頁。
 `;
-  return new Map([[SUPPORT_PAGE, supports], [RULES_PAGE, all]]);
+  return new Map([[SUPPORT_PAGE, supports], [RULES_PAGE, keepDate(path.join(root, RULES_PAGE), all)]]);
 }
 
 export function genRules(root = ROOT) {
