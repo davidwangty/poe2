@@ -612,6 +612,30 @@ Fervor 不打阿茲里，只刷 **青銅工坊** 的灌注器，因為打贏她�
 > - **換界石沒有復活。** 沒點血肉縫補的話，死一次那張圖就沒了。
 > - **自己記 20 張：** 正常大約有 12 張能下去。每張賺不到 0.5 神聖石，或常常死，就換回詞綴比較少的換界石。
 
+**詞綴怎麼挑？** 比對 14 位作者在 2026-12-26 到 2027-01-02 的影片：
+
+| 詞綴 | 幾位要 | 怎麼用 |
+| --- | --- | --- |
+| 後綴：深淵生成 2–3 隻額外稀有怪物 | 6 | 每個碑牌都可以有。[加怪物稀有度 15% 以上的搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Abyss%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22pseudo.pseudo_number_of_uses_remaining%22%2C%22value%22%3A%7B%22min%22%3A10%7D%7D%2C%7B%22id%22%3A%22explicit.stat_243380454%22%2C%22value%22%3A%7B%22min%22%3A2%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4142653832%22%2C%22value%22%3A%7B%22min%22%3A15%7D%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) |
+| 後綴：增加 10–20% 機率前往無盡深淵 | 9，另外 2 位測完說不值得多付錢 | 便宜才買，理由見下一段 |
+| 後綴：每關一個坑洞，深淵怪物效用 +8–12%，最多 100% | 6 | **三個碑牌裡有一個就好**。兩位作者說它和天賦坑洞之主相加，關 5 個坑洞左右就到上限，不用關 10 個。⚠️待遊戲內驗證 |
+| 前綴：怪物效用 +10–15% | 6 | 掉落變多，怪也變硬 |
+| 前綴：怪物稀有度 +15–20% | 5 | 在已經有 +100% 怪物效用的腐化區，ImSidVicious 用它換掉怪物效用，結果更好 |
+| 後綴：坑洞有兩倍機率含有獎勵 | 3，1 位說沒感覺 | 選烏拉曼才考慮，寶箱是通貨 |
+| 後綴：褻瀆通貨機率 +20–30% | 1，1 位說沒感覺 | 不用多付錢 |
+| 1 個額外變動詞綴 | 1 | 라그나게임채널說上限最高，但一個人刷太貴。掉到先查價 |
+
+**他們的結果沒有顯示越貴越好。** 每組張數少，地點和角色也不同，只能當參考：
+
+| 作者 | 碑牌 | 結果 |
+| --- | --- | --- |
+| ImSidVicious | 始料未及的後果，加上帶無盡深淵後綴的高數值碑牌，10 張花 43 神聖石 | 倒賠 10 神聖石，只下去 3 次 |
+| ImSidVicious | 物品稀有度、怪物稀有度、額外稀有怪物，10 張約 5–7 神聖石，在腐化區和城市刷 | 每張約賺 3 神聖石 |
+| Yonjitsu | 稀有怪物數量、怪物稀有度、無盡深淵，一個約 40 混沌石 | 40 張賺 96 神聖石，每張 2.4 |
+| soul_gaming | 只要無盡深淵 18% 以上，一個約 10 混沌石 | 50 張賺約 90 神聖石，每張 1.8 |
+
+**始料未及的後果 (Unforeseen Consequences)** 一個 <!--p:始料未及的後果-->1.4 神聖<!--/p-->，只能用一次。Path of Evening 只在輿圖深淵裂縫的最後一張放它，那張必有地底。SeppyPoE 每張都放，但錄影時只刷了 2 張。
+
 **碑牌要不要買貴的？** 不用。Arkk 比過幾套，三個各不到 1 神聖石的碑牌（怪物稀有度加無盡深淵後綴），贏過花 34 和 64 神聖石的配置。碑牌詞綴進不了地底，下面的獎勵看換界石的詞綴，還有你放了幾個深淵碑牌。
 
 **無盡深淵後綴值多少？** 小天賦點滿就有 +170% 機率，再加 18% 沒有看起來那麼多：
@@ -630,7 +654,7 @@ Fervor 不打阿茲里，只刷 **青銅工坊** 的灌注器，因為打贏她�
 - 改刷 **已淨化區域**，多賺破裂石。MisoxShiru 和 Redviles 都建議深淵搭這個。
 - 只殺深淵和地圖頭目就走，不清整張圖。
 
-來源：[Farm of Exile（MisoxShiru 的 20 張）](https://farmofexile.com/poe2)、[Guides Factory（Arkk 和 Deucehammer 的測試）](https://guides-factory.com/guides/poe2-abyss-farming-guide)、[PoE2DB 深淵](https://poe2db.tw/tw/Abyss)、[MisoxShiru 的 170 張](https://www.youtube.com/watch?v=Euogs6ywvmw)、[Redviles](https://www.youtube.com/watch?v=WFi_nNA63wE)、[KOSX_01](https://www.youtube.com/watch?v=SpQqj1ppUJA)、[Sheepishly（烏拉曼分身的示範）](https://www.youtube.com/watch?v=N6JVFDjMFWQ)。12 位作者的比較見 [研究紀錄](research/atlas-1.0-sources.md)。
+來源：[Farm of Exile（MisoxShiru 的 20 張）](https://farmofexile.com/poe2)、[Guides Factory（Arkk 和 Deucehammer 的測試）](https://guides-factory.com/guides/poe2-abyss-farming-guide)、[PoE2DB 深淵](https://poe2db.tw/tw/Abyss)、[MisoxShiru 的 170 張](https://www.youtube.com/watch?v=Euogs6ywvmw)、[Redviles](https://www.youtube.com/watch?v=WFi_nNA63wE)、[KOSX_01](https://www.youtube.com/watch?v=SpQqj1ppUJA)、[Sheepishly（烏拉曼分身的示範）](https://www.youtube.com/watch?v=N6JVFDjMFWQ)、碑牌詞綴：[ImSidVicious](https://www.youtube.com/watch?v=B8Evwdcj9AY)、[라그나게임채널](https://www.youtube.com/watch?v=9fji7N4jSP4)、[Path of Evening](https://www.youtube.com/watch?v=V6DEp4Mit2I)、[Yonjitsu](https://www.youtube.com/watch?v=SFl6C4XDnxk)、[soul_gaming](https://www.youtube.com/watch?v=r8GiRu8EZrE)、[SeppyPoE](https://www.youtube.com/watch?v=trtqv876lvI)。12 位作者的比較見 [研究紀錄](research/atlas-1.0-sources.md)。
 
 ### 哪種碑牌便宜
 

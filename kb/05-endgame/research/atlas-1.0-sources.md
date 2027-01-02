@@ -218,6 +218,16 @@ PoE2DB 的節點頁有寫，天賦樹的下載檔沒有。75 個核心節點的�
 - **背包裡要有東西**：Ronarray 說裂痕石和覲見國王放在背包，輿圖才會出現能打開頭目的標記。他算的利潤是 12-15 的價格，沒有採用。
 - **大師的比較**：遠古銘文是每種碑牌 8%，三種就是 24%。殘缺譯本是 0–40% 隨機，平均 20%。這是照官方數字算的，沒有人公布實測。
 
+## 2027-01-02：深淵碑牌的詞綴，14 位作者
+
+- **範圍**：2026-12-26 到 2027-01-02 上傳的影片，讀逐字稿裡講碑牌的段落。
+- **要無盡深淵後綴的 9 位**：[ChibaTTV](https://www.youtube.com/watch?v=ss70GkCtVsE)、[라그나게임채널](https://www.youtube.com/watch?v=9fji7N4jSP4)、[Main Quest](https://www.youtube.com/watch?v=GWCHpWT7UR0)、[Path of Evening](https://www.youtube.com/watch?v=V6DEp4Mit2I)、[soul_gaming](https://www.youtube.com/watch?v=r8GiRu8EZrE)、[Yonjitsu](https://www.youtube.com/watch?v=SFl6C4XDnxk)、[ThienDi](https://www.youtube.com/watch?v=FD-kXqsij1U)、[Joker Khrono](https://www.youtube.com/watch?v=r2JPNUi6RDw)、[POEGuy](https://www.youtube.com/watch?v=sMqhhyvuVV4)。ChibaTTV 自己說兩個只多 13%，一個最多付 1 神聖石。
+- **說不值得的 2 位**：[ImSidVicious](https://www.youtube.com/watch?v=B8Evwdcj9AY) 每 10 張一組，帶這個後綴下去 1–3 次，不帶是 0–5 次。[MisoxShiru](https://www.youtube.com/watch?v=Euogs6ywvmw) 的算式和攻略頁的表相同。
+- **要額外稀有怪物的 6 位**：ImSidVicious、라그나게임채널、Path of Evening、[SeppyPoE](https://www.youtube.com/watch?v=trtqv876lvI)、[Anvil](https://www.youtube.com/watch?v=Rz_5-kVg7IA)、[Allie](https://www.youtube.com/watch?v=3Kz9FDV0OX8)。
+- **要每關一個坑洞加效用的 6 位**：ImSidVicious、라그나게임채널、Path of Evening、SeppyPoE、Allie、POEGuy。「和坑洞之主相加」是라그나게임채널和 Allie 的說法；SeppyPoE 覺得兩者的上限分開算，但他自己說沒有把握。⚠️待遊戲內驗證。
+- **改掉的舊建議**：碑牌頁原本推褻瀆通貨後綴。這次只有 Path of Evening 提到它，ImSidVicious 測過說沒感覺，所以換成怪物稀有度。
+- **沒採用**：SeppyPoE 的收入（只刷 2 張）、Anvil 的每小時 58 神聖石（只刷 1 小時，含一顆光明之兆）。
+
 ## 還沒確定
 
 - 5 個特殊節點的取得方式。
