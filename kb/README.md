@@ -102,6 +102,7 @@
 - [研究紀錄：毒螺旋弓 刺客](06-builds/research/poison-spiral-assassin-sources.md)
 - [研究紀錄：召喚軍團 狂徒薩滿](06-builds/research/shaman-sources.md)
 - [輿圖天賦研究紀錄](05-endgame/research/atlas-1.0-sources.md)：想查證輿圖頁內容、或下次改版要重做的人
+- [薩滿 Lv 81：召喚軍團升級清單](09-characters/shaman-81-minions-1.0.md)：Lv 81、已經在用瓦爾守衛的狂徒薩滿，預算約 2 神聖石
 
 ## 中英對照表
 

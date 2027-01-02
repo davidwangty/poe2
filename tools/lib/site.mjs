@@ -83,6 +83,7 @@ export const EXTRA = [
   ['kb/02-classes/', 'kb/02-classes/README.md'],
   [B + 'research/', B + 'README.md'],
   [M + 'research/', M + 'atlas-and-waystones.md'],
+  ['kb/09-characters/', 'kb/home.md'], // pages for one character: reached by their link only
 ];
 // Stage links in the top bar.
 const STAGES = [['kb/03-campaign/acts-1-to-6-checklist.html', '戰役'], [M + 'mapping-roadmap-1.0.html', '輿圖路線'], [M + 'pinnacle-bosses-1.0.html', '頂級頭目'], [B + 'doomfletch-spiral-volley-infiltrator-1.0.html', '我的流派'], [M + 'loot-and-selling-1.0.html', '撿寶與賣錢']];

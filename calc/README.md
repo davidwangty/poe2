@@ -43,7 +43,7 @@ node calc/run.mjs trap shaman       # 只算這兩篇
 | `poisonburst` | [毒爆箭 追獵者](../kb/06-builds/poisonburst-arrow-pathfinder-1.0.md) | `pf-ladder2`、`pf-ladshow` | 升級順序，Lv 66／80／90；第二支把結果算成平均傷害 |
 | `blade-vortex` | [飛刃風暴 追獵者](../kb/06-builds/acidic-concoction-pathfinder-1.0.md) | `bv-ladder3` | 打王時間，Lv 66／80／90 |
 | `infernalist` | [召喚軍團 獄火師](../kb/06-builds/infernalist-minion-army-1.0.md) | `inf6`、`inf-parts`、`inf-lv2`、`pub` | 升級順序；換掉或多買一樣差多少、換主力、感電維持多久；練等的每一段；產生兩篇召喚攻略的公開代碼 |
-| `shaman` | [召喚軍團 薩滿](../kb/06-builds/shaman-spirit-minion-army-1.0.md) | `sh-lad3`、`sh-parts`、`sh-lv2` | 升級順序；換掉或多買一樣差多少、昇華、感電維持多久；練等的每一段 |
+| `shaman` | [召喚軍團 薩滿](../kb/06-builds/shaman-spirit-minion-army-1.0.md) | `sh-lad3`、`sh-parts`、`sh-lv2`、`up81`、`up81-tree` | 升級順序；換掉或多買一樣差多少、昇華、感電維持多久；練等的每一段；[Lv 81 升級清單](../kb/09-characters/shaman-81-minions-1.0.md)的順序和天賦圖 |
 | `oil-grenade` | [燃油點燃 古靈軍團](../kb/06-builds/oil-grenade-ignite-gemling-1.0.md) | `guide3`、`lv100` | 升級順序和單件比較；Lv 97–100 的 4 點和輔助 |
 | `eviscerate-assassin` | [剔骨 刺客](../kb/06-builds/eviscerate-assassin-1.0.md) | `codes-check` | 三組公開代碼：用一次的傷害、疊滿的傷害、有效生命 |
 | `eviscerate-acolyte` | [剔骨 夏烏拉侍僧](../kb/06-builds/eviscerate-acolyte-1.0.md) | `ch-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |
