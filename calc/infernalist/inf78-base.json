@@ -189,15 +189,15 @@
    "sockets": 0,
    "corrupted": false,
    "implicit": [
-    "Offering Skills have 23% increased Buff effect"
+    "Offering Skills have 29% increased Buff effect"
    ],
    "lines": [
-    "67% increased Energy Shield",
-    "+174 to maximum Life",
-    "+58 to Spirit",
-    "+28 to Intelligence",
-    "+30% to Lightning Resistance",
-    "+211 to Stun Threshold"
+    "+23 to maximum Energy Shield",
+    "38% increased Energy Shield",
+    "+233 to maximum Life",
+    "+56 to Spirit",
+    "+29 to Intelligence",
+    "+27% to Lightning Resistance"
    ]
   },
   "belt": {
