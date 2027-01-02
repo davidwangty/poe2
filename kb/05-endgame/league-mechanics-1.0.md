@@ -73,7 +73,7 @@
 | --- | --- | --- | --- |
 | **換界石** | T15，用點金石就好 | T15，6 條詞綴 | T15，腐化成 8 條詞綴 |
 | **碑牌** | 不放 | 三個輻照碑牌，每個 16–55 崇高石 | 三個輻照碑牌，每個 1–3 神聖石 |
-| **大師** | 多里亞尼，選血肉縫補多 1 次復活 | 同左 | 多里亞尼，選演化壓力、血肉縫補、進階校準、不穩定連結 |
+| **大師** | 多里亞尼，選血肉縫補、進階校準、解除安全鎖、不穩定連結 | 多里亞尼，把解除安全鎖換成演化壓力。[為什麼](atlas-and-waystones.md#刷深淵和出海用誰) | 同左 |
 | **打什麼** | 通貨寶箱全開，遺物只挑貴的 | 寶箱全開，多打幾個遺物 | 遺物全打，把符文一路往後疊 |
 | **每張成本** | 幾乎是 0 | 約 0.1–0.2 神聖石 | 約 1.3 神聖石 |
 | **實測收入** | 每小時約 10 神聖石 | 每小時 25.5 神聖石 | 每小時 42–45 神聖石 |
@@ -546,7 +546,7 @@ Fervor 不打阿茲里，只刷 **青銅工坊** 的灌注器，因為打贏她�
 | 打順以後換這種 | 後綴「增加 10–20% 機率前往無盡深淵」加怪物稀有度 15% 以上，[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Abyss%20Tablet%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2722831300%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22explicit.stat_4142653832%22%2C%22value%22%3A%7B%22min%22%3A15%7D%2C%22disabled%22%3Afalse%7D%2C%7B%22id%22%3A%22pseudo.pseudo_number_of_uses_remaining%22%2C%22value%22%3A%7B%22min%22%3A10%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) | 7 混沌石起（12-31）。**比普通的貴 5 混沌石以內才買** |
 | 一疊 **T15 換界石** | 6 條詞綴、物品稀有度 50% 以上。[這個搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%2C%7B%22type%22%3A%22not%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3376488707%22%7D%2C%7B%22id%22%3A%22explicit.stat_4181072906%22%7D%2C%7B%22id%22%3A%22explicit.stat_1898978455%22%7D%2C%7B%22id%22%3A%22explicit.stat_2753083623%22%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22category%22%3A%7B%22option%22%3A%22map.waystone%22%7D%2C%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%2C%22map_filters%22%3A%7B%22filters%22%3A%7B%22map_tier%22%3A%7B%22min%22%3A15%2C%22max%22%3A15%7D%2C%22map_iir%22%3A%7B%22min%22%3A50%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D) 已排除降低最大抗性、穿透抗性、怪物暴擊率、減少恢復率 | 一張約 2 崇高石 |
 | 輿圖天賦 | [深淵那棵樹](atlas-and-waystones.md) 先點到第 11 點。**力量平衡 (Balance of Power)** 看下面的表選，**卑劣珍寶 (Vile Treasures)** 選徵兆 | 免費 |
-| 大師 | **多里亞尼 (Doryani)**：**演化壓力 (Evolutionary Pressure)**、**血肉縫補 (Stitch the Flesh)**、**進階校準 (Improved Calibration)**、**不穩定連結 (Volatile Connection)**。血肉縫補讓每張圖多 1 次復活。碑牌一個要好幾顆神聖石時，才換成 **賈多 (Jado)** 的 **殘缺譯本 (Partial Translations)** | 免費 |
+| 大師 | **多里亞尼 (Doryani)**：**演化壓力 (Evolutionary Pressure)**、**進階校準 (Improved Calibration)**、**解除安全鎖 (Disengaged Safeties)**、**血肉縫補 (Stitch the Flesh)**。血肉縫補讓每張圖多 1 次復活，不常死了就換成 **不穩定連結 (Volatile Connection)**。衝地面寶箱或混放碑牌時換別人，看 [比較](atlas-and-waystones.md#刷深淵和出海用誰) | 免費 |
 
 三個便宜碑牌攤到 10 張地圖，加上換界石，**每張約 1.3–1.9 混沌石**。換成有無盡深淵後綴的，每張多約 1 混沌石。
 

@@ -228,6 +228,17 @@ PoE2DB 的節點頁有寫，天賦樹的下載檔沒有。75 個核心節點的�
 - **改掉的舊建議**：碑牌頁原本推褻瀆通貨後綴。這次只有 Path of Evening 提到它，ImSidVicious 測過說沒感覺，所以換成怪物稀有度。
 - **沒採用**：SeppyPoE 的收入（只刷 2 張）、Anvil 的每小時 58 神聖石（只刷 1 小時，含一顆光明之兆）。
 
+## 2027-01-03：深淵和出海的大師
+
+- **深淵用多里亞尼的 11 位**：ronarray、MisoxShiru、POEGuy、DropGrifter、Path of Evening、Allie（以上影片在前面幾段）、[INEDEVKA](https://www.youtube.com/watch?v=C3Kh6a1_D7U)、[Exile Profit](https://www.youtube.com/watch?v=ifZ50g5asXI)、[Yayi](https://www.youtube.com/watch?v=NN8Y7Jrk9Uc)、[Fubgun](https://www.youtube.com/watch?v=uDnH7tmRPMw)，和 Redviles 衝地底的那一套。依據是自動字幕和影片說明。
+- **改掉的舊建議**：深淵原本沒選解除安全鎖。Path of Evening、Allie、POEGuy、DropGrifter、INEDEVKA、Exile Profit 和 [poe2tools](https://poe2tools.net/en/atlas/abyss/)（12-31，1.0.1）都選。官方關鍵字「照耀」是區域怪物等級 +1，和輻照碑牌相同。
+- **貴碑牌要不要換賈多**：ronarray 說要，[惡魔貓](https://devilcatpoe.com/leagues/abyss-juicy-1-0) 說三個碑牌都有四條好詞綴才要。POEGuy 說賈多對下去的機率影響很小；Fubgun 說多 1 條隨機詞綴不吃那 40%。碑牌詞綴進不了地底，所以衝地底不換是我們的判斷。
+- **地面寶箱**：[Maxroll](https://maxroll.gg/poe2/currency/abyssal-chest-farming)（12-31）用賈多，因為「多 4 條深淵」的機率會跟著變高。poe2tools 的寶箱配置用多里亞尼。兩邊都沒有對照。
+- **不同種的碑牌**：[Maxroll](https://maxroll.gg/poe2/currency/200-delirium-abyss-farming-strategy)（12-31）和 Redviles 用希爾妲。Redviles 在已淨化的地圖改用賈多。
+- **出海**：Fubgun、Palsteron、[efrything 的 67 張](https://farmofexile.com/poe2/article/juiced-grand-expedition-farm)、[poe2tools](https://poe2tools.net/en/atlas/expedition/)、[gamerch](https://gamerch.com/poe2/896944?hl=zh-TW) 都用多里亞尼，賈多是打不動時的退路。UncoveringExile 確認 1.0 拿掉了賈多的遺物重抽；Fubgun 在 [7 月](https://www.youtube.com/watch?v=7WqPIdTeYiY) 和 [9 月](https://www.youtube.com/watch?v=LOCSAtbunho) 的影片用賈多，就是為了它。
+- **開寶箱不選演化壓力**：官方文字是「怪物掉落的物品稀有度」。poe2tools 有選它，我們照官方文字不選。
+- **沒找到**：出海途中的普通地圖該用誰，沒有作者談。Reddit 擋住搜尋，沒有讀到討論串。
+
 ## 還沒確定
 
 - 5 個特殊節點的取得方式。
