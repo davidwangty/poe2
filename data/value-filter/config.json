@@ -41,6 +41,10 @@
     "Medved's Crest of the Circle": "探險",
     "Vorana's Crest of the Scythe": "探險"
   },
+  "waystones": {
+    "why": "poe.ninja 沒有換界石價格，所以 NeverSink 把 T1 到 T14 全藏起來。這裡寫階級和價格（崇高）。T1 給指揮官探地圖用：2027-01-02 在 Trade2 標崇高的有 1026 筆，最便宜的 10 筆都是 15 崇高（使用者 2027-01-02 決定顯示）",
+    "exalted": { "1": 15 }
+  },
   "verisiumMinStack": 30,
   "notRandomDrops": {
     "Temporalis": "NeverSink 歸類為王專屬",

@@ -126,6 +126,9 @@ export function buildFilter({ economy, prices, exceptional = {}, bases, config, 
   rule(true, 'verisium KEEP', 'KEEP', 'currency', [`StackSize >= ${config.verisiumMinStack}`, 'BaseType == "Verisium"']);
   rule(true, 'gold KEEP', 'KEEP', 'currency', [`StackSize >= ${config.goldMinStack}`, 'BaseType == "Gold"']);
 
+  // ---- 3b. low waystones with a price typed in by hand: poe.ninja has none, and NeverSink hides everything below tier 15
+  for (const [tier, ex] of Object.entries(config.waystones?.exalted ?? {})) { const t = tierOf(ex); if (t) { rule(true, `waystone tier ${tier} ${t}`, t, 'map', [`WaystoneTier >= ${tier}`, `WaystoneTier <= ${tier}`, 'Class == "Waystones"']); report.tiers.set(`換界石（階級 ${tier}）`, t); } }
+
   // ---- 4. white bases (Trade2 survey)
   title('白裝基底（Trade2 查價）：物品等級越高越貴，所以先比 82，再比 81、79');
   const clean = ['Corrupted False', 'Mirrored False', 'Rarity Normal'];
