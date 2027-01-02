@@ -88,11 +88,6 @@ ok('stored listings give the same estimate', recalc({ 'X|82': { est: 1, at: at(5
 // a broken connection must not end the survey (this happened on the first long run)
 const real = globalThis.fetch; let n = 0;
 globalThis.fetch = async () => { if (++n < 3) throw new TypeError('fetch failed'); return new Response('{"ok":1}', { status: 200 }); };
-const c = new TradeClient({ league: 'x' }); c.retry = 5; ok('a broken connection is tried again', (await c.call('search', 'x', {})).ok === 1 && n === 3); globalThis.fetch = real;
-// one refusal must not slow the rest of the run
-globalThis.fetch = async () => new Response('{"ok":1}', { status: 200 });
-const p = new TradeClient({ league: 'x' }); p.base = p.step.search = 2; p.slower(); p.slower(); const slow = p.step.search; const pace = [];
-for (let i = 0; i < 45; i++) { await p.call('search', 'x', {}); pace.push(p.step.search); } globalThis.fetch = real;
-ok('after a refusal the pace is slower, then normal again, never faster', slow === 4.5 && pace[18] === 4.5 && pace[19] === 3 && pace[39] === 2 && pace[44] === 2);
-ok('--pace can only make the survey slower', new TradeClient({ league: 'x', pace: 65 }).step.search === 65000 && new TradeClient({ league: 'x', pace: 10, share: 0.8 }).step.search === 45000);
+const gate = { enter: async () => {}, after: async () => {} }; // the limits themselves: tests/trade-gate.test.mjs
+const c = new TradeClient({ league: 'x', gate }); c.retry = 5; ok('a broken connection is tried again', (await c.call('search', 'x', {})).ok === 1 && n === 3); globalThis.fetch = real;
 console.log(bad ? `${bad} failed` : 'all passed'); process.exit(bad ? 1 : 0);

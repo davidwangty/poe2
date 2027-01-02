@@ -1,9 +1,9 @@
 // Is a white item with an extra socket, or with more than 20% quality, worth the minimum whatever its base is?
 // One question per item class: the cheapest offers of the class show what the worst base is worth. Asked again once a week.
-//   node tools/value-filter/exceptional.mjs [--share 0.7] [--minutes 15] [--pace 65]
+//   node tools/value-filter/exceptional.mjs [--minutes 15]
 import path from 'node:path';
 import { STATE, read, save, toExalted, estimate, economyNow } from './lib.mjs';
-import { TradeClient, RateLimited } from './trade-client.mjs';
+import { TradeClient, RateLimited } from './trade-client.mjs'; import { relayHost } from '../lib/trade-relay.mjs';
 
 export const EXCEPTIONAL = path.join(STATE, 'exceptional.json');
 /** filter class -> [Trade2 category, sockets that are one more than normal] (the numbers are NeverSink's) */
@@ -13,8 +13,8 @@ export const CLASSES = {
   Daggers: ['weapon.dagger', 2], 'One Hand Maces': ['weapon.onemace', 2], 'One Hand Swords': ['weapon.onesword', 2], Sceptres: ['weapon.sceptre', 2], Spears: ['weapon.spear', 2], Wands: ['weapon.wand', 2],
 };
 
-export async function exceptional({ share = 0.7, maxAgeH = 7 * 24, minutes = 15, pace = 0, log = console.log } = {}) {
-  const ex = toExalted(economyNow()); const out = read(EXCEPTIONAL, {}); const client = new TradeClient({ share, log, pace }); const end = Date.now() + minutes * 60e3;
+export async function exceptional({ maxAgeH = 7 * 24, minutes = 15, log = console.log } = {}) {
+  const ex = toExalted(economyNow()); const out = read(EXCEPTIONAL, {}); const client = new TradeClient({ log, batch: true, relay: relayHost() }); const end = Date.now() + minutes * 60e3;
   try {
     for (const [cls, [category, sockets]] of Object.entries(CLASSES)) for (const [kind, ask] of [['sockets', { sockets }], ['quality', { quality: 21 }]]) {
       const k = `${cls}|${kind}`; if (out[k] && Date.now() - Date.parse(out[k].at) < maxAgeH * 36e5) continue;
@@ -26,4 +26,4 @@ export async function exceptional({ share = 0.7, maxAgeH = 7 * 24, minutes = 15,
   } catch (e) { if (!(e instanceof RateLimited)) throw e; log(`Trade2 limit reached (${e.seconds}s), the rest next time`); }
   return out;
 }
-if (process.argv[1]?.endsWith('exceptional.mjs')) { const arg = (n, d) => { const i = process.argv.indexOf(n); return i < 0 ? d : +process.argv[i + 1]; }; const r = await exceptional({ share: arg('--share', 0.7), minutes: arg('--minutes', 15), pace: arg('--pace', 0) }); for (const [k, v] of Object.entries(r)) console.log(k.padEnd(28), String(v.est).padStart(8), `sellers ${v.sellers} floor ${v.floor} age ${v.ageH}h total ${v.total}`); }
+if (process.argv[1]?.endsWith('exceptional.mjs')) { const arg = (n, d) => { const i = process.argv.indexOf(n); return i < 0 ? d : +process.argv[i + 1]; }; const r = await exceptional({ minutes: arg('--minutes', 15) }); for (const [k, v] of Object.entries(r)) console.log(k.padEnd(28), String(v.est).padStart(8), `sellers ${v.sellers} floor ${v.floor} age ${v.ageH}h total ${v.total}`); }

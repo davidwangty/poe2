@@ -1,7 +1,7 @@
 // Prices of white bases from Trade2, one base and item level at a time. Resumable: every answer is saved at once.
 //   node tools/value-filter/survey.mjs [--full] [--minutes 30] [--max-age 20]
 //     --install 20: after every 20 answers build, check and install the filter (a failed check keeps the old file)
-//     --pace 65: at least 65 s per search, for when the player is in the game (a refusal also blocks price checks there)
+//     --pace 65: at least 65 s per search. Not needed for the player: tools/lib/trade-gate.mjs leaves room for price checks in the game
 //   node tools/value-filter/survey.mjs --recalc     no network: estimates again from the stored listings
 // Every listing seen is added to base-listings.jsonl (one line per question), so a new way to estimate needs no new search.
 // Daily run: only bases that were worth something, or were never priced. --full: every base again.
@@ -11,7 +11,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadConfig } from '../lib/core.mjs';
 import { DIR, STATE, read, save, toExalted, estimate, economyNow } from './lib.mjs';
-import { TradeClient, RateLimited, sleep } from './trade-client.mjs';
+import { TradeClient, RateLimited, sleep } from './trade-client.mjs'; import { relayHost } from '../lib/trade-relay.mjs';
 
 export const KEEP_LOOKING = 2; // below this at the highest item level the lower levels are not asked
 export const PRICES = path.join(STATE, 'base-prices.json');
@@ -48,12 +48,12 @@ export function queue(bases, prices, full = false) {
   return due.map((b) => [rank(b), b]).sort(([x], [y]) => x - y).map(([, b]) => b);
 }
 
-export async function survey({ full = false, minutes = 30, maxAgeH = 20, share = 0.7, log = console.log, every = 0, onBatch = () => {}, pace = 0 } = {}) {
+export async function survey({ full = false, minutes = 30, maxAgeH = 20, log = console.log, every = 0, onBatch = () => {}, pace = 0 } = {}) {
   const economy = economyNow();
   const ex = toExalted(economy);
   const bases = read(path.join(DIR, 'bases.json')).bases;
   const prices = read(PRICES, {});
-  const client = new TradeClient({ league: loadConfig().league, share, log, pace });
+  const client = new TradeClient({ league: loadConfig().league, log, pace, batch: true, relay: relayHost() });
   const end = Date.now() + minutes * 60e3;
   const fresh = (k) => prices[k] && Date.now() - Date.parse(prices[k].at) < maxAgeH * 36e5;
   let waits = 0; let asked = 0;
@@ -61,7 +61,7 @@ export async function survey({ full = false, minutes = 30, maxAgeH = 20, share =
     try { return await askOnce(b, step); } catch (e) {
       // a limit is a pause, not an end: wait it out (3 times at most), then go on
       if (!(e instanceof RateLimited) || ++waits > 3 || Date.now() + e.seconds * 1000 > end) throw e;
-      log(`limit reached, wait ${e.seconds}s`); client.slower(); await sleep((e.seconds + 10) * 1000); return askOnce(b, step);
+      log(`limit reached, wait ${e.seconds}s`); await sleep((e.seconds + 10) * 1000); return askOnce(b, step);
     }
   };
   const askOnce = async (b, [label, ilvl, ilvlMax]) => {
@@ -104,5 +104,5 @@ if (process.argv[1]?.endsWith('survey.mjs')) {
   if (process.argv.includes('--recalc')) {
     const lines = fs.existsSync(LISTINGS) ? fs.readFileSync(LISTINGS, 'utf8').split('\n').filter(Boolean) : [];
     save(PRICES, recalc(read(PRICES, {}), lines, toExalted(economyNow()))); console.log(`${lines.length} stored questions used`);
-  } else console.log(JSON.stringify(await survey({ every: arg('--install', 0), onBatch: installNow, full: process.argv.includes('--full'), minutes: arg('--minutes', 30), maxAgeH: arg('--max-age', 20), share: arg('--share', 0.7), pace: arg('--pace', 0) })));
+  } else console.log(JSON.stringify(await survey({ every: arg('--install', 0), onBatch: installNow, full: process.argv.includes('--full'), minutes: arg('--minutes', 30), maxAgeH: arg('--max-age', 20), pace: arg('--pace', 0) })));
 }

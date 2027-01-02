@@ -3,9 +3,11 @@
 //   const pob = await startPob(); const r = await pob.ask({ op: 'load', path, skill: 'Spiral Volley' }); pob.close();
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
+import { gameRuns } from '../lib/trade-gate.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const POB_DIR = path.resolve(HERE, '../../data/.cache/pob-headless');
@@ -16,6 +18,7 @@ const SRC = path.join(POB_DIR, 'repo', 'src');
 export async function startPob({ src = SRC } = {}) {
   if (!fs.existsSync(EXE) || !fs.existsSync(src)) throw new Error('Headless PoB is not installed. Run: node tools/pob-headless/setup.mjs');
   const cp = spawn(EXE, [path.join(HERE, process.env.POB_WORKER || 'worker.lua')], { cwd: src, stdio: ['pipe', 'pipe', 'pipe'] });
+  try { os.setPriority(cp.pid, os.constants.priority.PRIORITY_BELOW_NORMAL); } catch { /* it ended already: readyP says why */ } // the game and the desktop come first
   let buf = '', err = '', id = 0;
   const waiting = new Map();
   let ready; const readyP = new Promise((r, j) => { ready = r; cp.on('exit', (c) => { j(new Error(`PoB worker exited (${c})\n${err.slice(-2000)}`)); for (const w of waiting.values()) w.reject(new Error(`PoB worker exited (${c})\n${err.slice(-2000)}`)); }); });
@@ -41,9 +44,13 @@ export async function startPob({ src = SRC } = {}) {
 
 // N workers; run(jobs, fn) hands each job to a free worker as fn(pob, job)
 const MAX_WORKERS = 14; // the computer has 16 cores
+/** How many of n workers fit: each takes up to 900 MB (measured with the unique ranking), 3 GB stay free (5 GB and 4 workers at most while the game runs). */
+export const poolSize = (n, free = os.freemem(), game = gameRuns()) => Math.max(1, Math.min(n, game ? 4 : n, Math.floor((free - (game ? 5 : 3) * 2 ** 30) / (900 * 2 ** 20))));
+
+/** May start fewer than n: split work by pool.workers.length, never by n. */
 export async function startPool(n = 8) {
   if (n > MAX_WORKERS) throw new Error(`startPool(${n}): use ${MAX_WORKERS} workers or fewer`);
-  const workers = await Promise.all(Array.from({ length: n }, () => startPob()));
+  const workers = await Promise.all(Array.from({ length: poolSize(n) }, () => startPob()));
   return {
     workers,
     async run(jobs, fn) { const out = new Array(jobs.length); let next = 0; await Promise.all(workers.map(async (w) => { while (next < jobs.length) { const i = next++; try { out[i] = await fn(w, jobs[i], i); } catch (e) { out[i] = { error: e.message }; } } })); return out; },

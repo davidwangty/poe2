@@ -1,6 +1,6 @@
 // Build official Trade2 searches from 繁體中文 or English input, for the international server.
 import zlib from 'node:zlib';
-import { http, loadConfig } from './core.mjs';
+import { loadConfig } from './core.mjs'; import { TradeClient } from '../value-filter/trade-client.mjs';
 import { findItem, findStat, hasCJK, toZh } from './dict.mjs';
 
 /**
@@ -48,11 +48,11 @@ export function newTradeUrl(body, league = loadConfig().league) {
 /** Run the search live against the official API and fetch the cheapest listings. */
 export async function liveSearch(body, league = loadConfig().league, limit = 10) {
   const site = loadConfig().tradeSite;
-  const res = await http(`${site}/api/trade2/search/poe2/${encodeURIComponent(league)}`, { method: 'POST', body });
+  const client = new TradeClient({ league, log: (x) => console.error(x) }); const res = await client.call('search', `search/poe2/${client.league}`, body);
   const ids = (res.result ?? []).slice(0, limit);
   const listings = [];
   for (let i = 0; i < ids.length; i += 10) {
-    const f = await http(`${site}/api/trade2/fetch/${ids.slice(i, i + 10).join(',')}?query=${res.id}&realm=poe2`);
+    const f = await client.call('fetch', `fetch/${ids.slice(i, i + 10).join(',')}?query=${res.id}&realm=poe2`);
     for (const r of f.result ?? []) {
       listings.push({
         name: [r.item?.name, r.item?.typeLine].filter(Boolean).join(' '),

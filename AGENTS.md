@@ -31,6 +31,7 @@ Notes are in Traditional Chinese with bilingual names: `繁中 (English)`.
 | `node tools/dev/route.mjs <build> [plan]` | checks weapon set lines of a PoB code and of every step; prints where each point connects |
 | `node tools/dev/ship.mjs <message file>` | check, commit, push, wait for the live page |
 | `node tools/dev/daily.mjs [--no-sync]` | daily update: prices, movers, new patch notes, farm ranking → `kb/07-economy/daily-1.0.md`. Rewrite `data/daily/notes.md` every day; tracked items: `data/daily/watch.json` |
+| `node tools/dev/price.mjs <jobs.json>` · `--status` | many trade searches: saves every answer, goes on where it stopped, uses the relay when it answers · what is left of the budget. Every script that asks the trade site goes through `TradeClient` (`tools/lib/trade-gate.mjs`), so the player's own price checks keep their share: never call the site directly |
 | `tools/value-filter/update-filter.cmd` | daily value filter (≥1 exalted, T15): prices, build, check, install in the game folder. Settings `data/value-filter/config.json` |
 | `node tools/dev/token-report.mjs [--sources]` | tokens per commit of this session |
 | `node tools/cli.mjs help` | all data commands: `search`, `price`, `stat`, `passive`, `trade --live`, `regen-trees <slug>`, `build-filter`, `web-fetch <Page>`, `economy`, `sync-*`, `gen-*` |
