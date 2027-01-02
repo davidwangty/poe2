@@ -4,7 +4,7 @@
  "trap": [["tr-final2"]],
  "poisonburst": [["pf-ladder2","66","16"],["pf-ladder2","80","18"],["pf-ladder2","90","19"],["pf-ladshow","pf-ladder2-66.json"],["pf-ladshow","pf-ladder2-80.json"],["pf-ladshow","pf-ladder2-90.json"]],
  "blade-vortex": [["bv-ladder3","66,80,90"]],
- "infernalist": [["ATTR=inf-attrs.json","inf6","66","16","inf-seq2.json"],["ATTR=inf-attrs.json","inf6","80","18","inf-seq2.json"],["ATTR=inf-attrs.json","inf6","90","19","inf-seq2.json"],["inf-parts","drop"],["inf-parts","swap"],["inf-parts","buy"],["inf-parts","main"],["inf-parts","shock"],["ATTR=inf-attrs.json","inf-lv2"]],
+ "infernalist": [["ATTR=inf-attrs.json","inf6","66","16","inf-seq2.json"],["ATTR=inf-attrs.json","inf6","80","18","inf-seq2.json"],["ATTR=inf-attrs.json","inf6","90","19","inf-seq2.json"],["inf-parts","drop"],["inf-parts","swap"],["inf-parts","buy"],["inf-parts","main"],["inf-parts","shock"],["ATTR=inf-attrs.json","inf-lv2"],["inf78"],["inf78","alone"]],
  "shaman": [["sh-lad3","66","16","sh-order-fin.json","sh-attrs.json"],["sh-lad3","80","18","sh-order-fin.json","sh-attrs.json"],["sh-lad3","90","19","sh-order-fin.json","sh-attrs.json"],["sh-parts","drop"],["sh-parts","swap"],["sh-parts","buy"],["sh-parts","asc"],["sh-parts","shock"],["sh-lv2"],["up81"],["up81","alone"]],
  "oil-grenade": [["guide3"], ["lv100", "cases"]],
  "doomfletch": [["ME=user10-noCF","u10-ladder2"],["ME=user10-noCF","u10-rot"]],
