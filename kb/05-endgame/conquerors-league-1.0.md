@@ -119,15 +119,15 @@
 
 | 材料 | 目前市價 |
 | --- | --- |
-| 不死皮革、永恆金錠、君王鐵錠 | <!--p:不死皮革-->7.21 神聖<!--/p-->、<!--p:永恆金錠-->6.76 神聖<!--/p-->、<!--p:君王鐵錠-->7.65 神聖<!--/p--> |
-| 燦燿金錠 | <!--p:燦燿金錠-->1.92 神聖<!--/p--> |
-| 緋紅鐵錠 | <!--p:緋紅鐵錠-->0.99 神聖<!--/p--> |
-| 科馬凱的血瓶、艾爾德拉的血瓶 | <!--p:科馬凱的血瓶-->1.02 神聖<!--/p-->、<!--p:艾爾德拉的血瓶-->1.03 神聖<!--/p--> |
-| 無救皮革、瑟薇拉的血瓶 | <!--p:無救皮革-->99 崇高<!--/p-->、<!--p:瑟薇拉的血瓶-->82 崇高<!--/p--> |
-| 瑟薇拉的第二、第三圖印 | <!--p:瑟薇拉的第二圖印-->5.15 神聖<!--/p-->、<!--p:瑟薇拉的第三圖印-->4.12 神聖<!--/p--> |
+| 不死皮革、永恆金錠、君王鐵錠 | <!--p:不死皮革-->7.78 神聖<!--/p-->、<!--p:永恆金錠-->7.38 神聖<!--/p-->、<!--p:君王鐵錠-->7.6 神聖<!--/p--> |
+| 燦燿金錠 | <!--p:燦燿金錠-->2.17 神聖<!--/p--> |
+| 緋紅鐵錠 | <!--p:緋紅鐵錠-->0.97 神聖<!--/p--> |
+| 科馬凱的血瓶、艾爾德拉的血瓶 | <!--p:科馬凱的血瓶-->0.92 神聖<!--/p-->、<!--p:艾爾德拉的血瓶-->1.21 神聖<!--/p--> |
+| 無救皮革、瑟薇拉的血瓶 | <!--p:無救皮革-->99 崇高<!--/p-->、<!--p:瑟薇拉的血瓶-->67 崇高<!--/p--> |
+| 瑟薇拉的第二、第三圖印 | <!--p:瑟薇拉的第二圖印-->5.29 神聖<!--/p-->、<!--p:瑟薇拉的第三圖印-->5.05 神聖<!--/p--> |
 
 裝備還沒成形時，**賣掉換成現成裝備** 通常比較划算。
 
 ## 資料來源
 
-任務步驟、區域與物品名稱取自 PoE2DB；1.0.0c 與 1.0.1 的改動取自 [官方更新公告](https://pathofexile2.com/community/patch-notes)。建築與兵種數值參考 [PathofExile.gg](https://pathofexile.gg/conquerors-of-wraeclast-stronghold-factions-guide/)；城堡與指揮官規則參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-conquerors-of-wraeclast-league-guide-factions-castles/)；瑟薇拉打法參考 [Outputlag 頭目攻略](https://outputlag.com/guides/path-of-exile-2-sevira-sovereign-of-silas-boss-guide/)；物資消耗與換陣營參考 [Gamerch 繁中攻略](https://gamerch.com/poe2/1046548?hl=zh-TW)。價格為 <!--p:@date-->2027-01-01<!--/p--> 國際服快照。
+任務步驟、區域與物品名稱取自 PoE2DB；1.0.0c 與 1.0.1 的改動取自 [官方更新公告](https://pathofexile2.com/community/patch-notes)。建築與兵種數值參考 [PathofExile.gg](https://pathofexile.gg/conquerors-of-wraeclast-stronghold-factions-guide/)；城堡與指揮官規則參考 [Outputlag](https://outputlag.com/guides/path-of-exile-2-conquerors-of-wraeclast-league-guide-factions-castles/)；瑟薇拉打法參考 [Outputlag 頭目攻略](https://outputlag.com/guides/path-of-exile-2-sevira-sovereign-of-silas-boss-guide/)；物資消耗與換陣營參考 [Gamerch 繁中攻略](https://gamerch.com/poe2/1046548?hl=zh-TW)。價格為 <!--p:@date-->2027-01-02<!--/p--> 國際服快照。

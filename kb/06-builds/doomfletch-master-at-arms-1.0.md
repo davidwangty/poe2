@@ -186,9 +186,9 @@ Lv 52 以前是普通的弓箭手。螺旋之弦要 Lv 52，傷害從那裡開�
 - [ ] **兩把綠獠牙**，每把 5–19 崇高。數值不重要。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Greentusk%22%2C%22type%22%3A%22Sanctuary%20Sword%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 - [ ] **致命抽取**，要「消耗 10%、恢復量 9% 以上」，9–18 崇高。搜尋會混進「消耗 11%、只有 8%」的，不要買。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3893788785%22%2C%22value%22%3A%7B%22min%22%3A9.5%7D%7D%5D%7D%5D%2C%22name%22%3A%22The%20Lethal%20Draw%22%2C%22type%22%3A%22Sacral%20Quiver%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 - [ ] **契機**，<!--p:契機-->13 崇高<!--/p-->。先買恢復量 125% 左右的。140% 以上要 110–170 崇高。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_700317374%22%2C%22value%22%3A%7B%22min%22%3A125%7D%7D%5D%7D%5D%2C%22name%22%3A%22Opportunity%22%2C%22type%22%3A%22Ultimate%20Life%20Flask%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
-- [ ] **懦夫的遺產**，<!--p:懦夫的遺產-->36 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Coward%27s%20Legacy%22%2C%22type%22%3A%22Mail%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
-- [ ] **希望之火**，物品等級 78 以上，<!--p:希望之火-->36 崇高<!--/p-->。等級決定漩渦的等級。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22The%20Flame%20of%20Hope%22%2C%22type%22%3A%22Tribal%20Bow%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22ilvl%22%3A%7B%22min%22%3A78%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
-- [ ] **磨難之軛 (Yoke of Suffering)**，要沒有汙染的才能塗油，<!--p:磨難之軛-->55 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Yoke%20of%20Suffering%22%2C%22type%22%3A%22Bloodstone%20Amulet%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
+- [ ] **懦夫的遺產**，<!--p:懦夫的遺產-->37 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Coward%27s%20Legacy%22%2C%22type%22%3A%22Mail%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
+- [ ] **希望之火**，物品等級 78 以上，<!--p:希望之火-->37 崇高<!--/p-->。等級決定漩渦的等級。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22The%20Flame%20of%20Hope%22%2C%22type%22%3A%22Tribal%20Bow%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22ilvl%22%3A%7B%22min%22%3A78%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
+- [ ] **磨難之軛 (Yoke of Suffering)**，要沒有汙染的才能塗油，<!--p:磨難之軛-->56 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Yoke%20of%20Suffering%22%2C%22type%22%3A%22Bloodstone%20Amulet%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22false%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)
 - [ ] **其他稀有裝備**，約 30 崇高。生命、抗性，手套和戒指要攻擊附加物理傷害。
 
 > [!TIP] 藥劑和箭袋要一起看
@@ -199,7 +199,7 @@ Lv 52 以前是普通的弓箭手。螺旋之弦要 Lv 52，傷害從那裡開�
 <!-- compact -->
 | 順序 | 換什麼 | 傷害 | 價錢 |
 | --- | --- | --- | --- |
-| 1 | 滅世插塔普塔特靈魂核心 (Soul Core of Topotante) 和費爾羅的狩獵符文 (Farrul's Rune of the Hunt) | +17% | <!--p:塔普塔特靈魂核心+費爾羅的狩獵符文-->37 崇高<!--/p--> |
+| 1 | 滅世插塔普塔特靈魂核心 (Soul Core of Topotante) 和費爾羅的狩獵符文 (Farrul's Rune of the Hunt) | +17% | <!--p:塔普塔特靈魂核心+費爾羅的狩獵符文-->40 崇高<!--/p--> |
 | 2 | 磨難之軛塗油敏捷演替 (Agile Succession) | +5% | 約 15 崇高 |
 | 3 | 稀有裝備換好一階的 | +5%，有效生命 +38% | 看市場 |
 | 4 | 符鍛的滅世 | +16% | 約 4 神聖 |
@@ -207,7 +207,7 @@ Lv 52 以前是普通的弓箭手。螺旋之弦要 Lv 52，傷害從那裡開�
 
 - **符鍛滅世要看數字。** 元素額外傷害 84–86% 的便宜貨比普通版還低，不要買。
 - **水井之心 (Heart of the Well) 不用買。** 算出來 0%。
-- **烏特雷的儀式 (Uhtred's Rite)**，<!--p:烏特雷的儀式-->90 崇高<!--/p-->。插在燃焰漩渦上，魔力幾乎打不完。Lv 65 起能插，魔力不夠用時先買它。
+- **烏特雷的儀式 (Uhtred's Rite)**，<!--p:烏特雷的儀式-->93 崇高<!--/p-->。插在燃焰漩渦上，魔力幾乎打不完。Lv 65 起能插，魔力不夠用時先買它。
 
 ## 已經在玩決鬥者，怎麼轉
 

@@ -75,7 +75,7 @@
 
 ## Lv 65 換裝
 
-- [ ] **薛朗的背包 (Shavronne's Satchel)**，<!--p:薛朗的背包-->3 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Shavronne's%20Satchel%22%2C%22type%22%3A%22Fine%20Belt%22%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。沒有它，藥劑回不了護盾。
+- [ ] **薛朗的背包 (Shavronne's Satchel)**，<!--p:薛朗的背包-->3.1 崇高<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Shavronne's%20Satchel%22%2C%22type%22%3A%22Fine%20Belt%22%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。沒有它，藥劑回不了護盾。
 - [ ] **鮮血搖籃 (Cradle of Blood)**，<!--p:鮮血搖籃-->1 神聖<!--/p-->。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22name%22%3A%22Cradle%20of%20Blood%22%2C%22type%22%3A%22Anemic%20Flask%22%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。挑最大充能高的，範圍是 200–400%。
 - [ ] **火焰之花 (Fireflower)，火焰技能等級 +3**，約 3 混沌。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_599749213%22%2C%22value%22%3A%7B%22min%22%3A3%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22name%22%3A%22Fireflower%22%2C%22type%22%3A%22Solar%20Amulet%22%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。+4 約 8–10 混沌。
 - [ ] **烈日碎片 (Sunsplinter)，火焰技能等級 +1**，約 1–4 混沌。[搜尋](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_599749213%22%2C%22value%22%3A%7B%22min%22%3A1%7D%2C%22disabled%22%3Afalse%7D%5D%7D%5D%2C%22name%22%3A%22Sunsplinter%22%2C%22type%22%3A%22Array%20Buckler%22%2C%22filters%22%3A%7B%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D)。
@@ -125,7 +125,7 @@
 | --- | --- | --- |
 | **爆裂物 (Explosive Concoction)** | 元素武裝 II (Elemental Armament II)、多重射擊 II (Multishot II)、火焰同調 (Fire Attunement)、火焰專精 (Fire Mastery)、增幅光環 II (Magnified Area II) | 主力。主手一定要空著 |
 | **烈焰之牆 (Flame Wall)** | 延長持續時間 II (Prolonged Duration II)、火焰專精 (Fire Mastery) | 丟之前先放，點燃敵人 |
-| **恢復期 (Convalescence)** | 烏特雷的儀式 (Uhtred's Rite) | 補兩瓶藥劑的充能。約 <!--p:烏特雷的儀式-->90 崇高<!--/p--> |
+| **恢復期 (Convalescence)** | 烏特雷的儀式 (Uhtred's Rite) | 補兩瓶藥劑的充能。約 <!--p:烏特雷的儀式-->93 崇高<!--/p--> |
 | **瀆神 (Blasphemy)** | 衰弱 (Enfeeble)、增幅光環 II (Magnified Area II) | 衰弱變成光環，走過去就中 |
 | **時空鎖鏈 (Temporal Chains)** | 專注詛咒 (Focused Curse)、緩速強度 (Slow Potency)、延長持續時間 II (Prolonged Duration II) | 打王時手動放 |
 | **煉金師恩惠 (Alchemist's Boon)** | — | 藥劑自己長充能。有 30 精魂就先開 |

@@ -68,7 +68,7 @@
 | 入場 | 迷霧到 100%，或 300 個幻像斷片合成一座，放進 100% 譫妄以上的地圖 | 一個渡鴉之映，每次用掉一個 |
 | 內容 | 7 波，譫妄程度從 100% 升到 200%，波次之間可以選一種加成 | 單一頭目，生命約 714 萬，沒有元素抗性 |
 | 拿什麼 | 渡鴉之映、液態情感 | 每次擊敗給 3 點譫妄輿圖天賦，掉 觀鳥者 (The Auspex)、驚懼飛掠 (Horror's Flight) |
-| 不打的話 | 整座賣 <!--p:幻像異界-->11.6 神聖<!--/p--> | 賣 <!--p:渡鴉之映-->3.78 神聖<!--/p--> |
+| 不打的話 | 整座賣 <!--p:幻像異界-->11.5 神聖<!--/p--> | 賣 <!--p:渡鴉之映-->3.56 神聖<!--/p--> |
 
 - **每過一波怪就更強。** 帶科賽斯的波次最難，那道從肚子噴出的光束一定要躲。
 - 渡鴉之映要用滑鼠從背包 **拖到鏡面的羽毛印記上**，直接點鏡子不會啟動。
@@ -182,7 +182,7 @@
 3. **不用清全圖**。其他怪一隻最多掉 1–3 個斷片，不值得繞路。
 4. **迷霧還在的時候打死頭目**。迷霧先沒了，就沒有機會出宏偉之鏡。
 5. **撿斷片和高價情感**，稀釋的可以不撿。
-6. **湊滿 300 個先合成再賣**。整座 <!--p:幻像異界-->11.6 神聖<!--/p-->，拆開賣 300 個約 10 神聖石。
+6. **湊滿 300 個先合成再賣**。整座 <!--p:幻像異界-->11.5 神聖<!--/p-->，拆開賣 300 個約 10 神聖石。
 
 **地點**：城市最好，能放四個碑牌，稀有怪也比較多。不是城市就選森林。BawLoch 說差距不大，不用特地找城市。
 
@@ -195,15 +195,15 @@
 
 | 情感 | 價格 | 怎麼處理 |
 | --- | --- | --- |
-| **濃縮液態孤立 (Concentrated Liquid Isolation)** | <!--p:濃縮液態孤立-->3.33 神聖<!--/p--> | 賣 |
-| **增幅液態蔑視 (Potent Liquid Ferocity)** | <!--p:增幅液態蔑視-->4.07 神聖<!--/p--> | 賣 |
-| **濃縮液態苦難 (Concentrated Liquid Suffering)** | <!--p:濃縮液態苦難-->1.06 神聖<!--/p--> | 賣 |
-| **濃縮液態恐懼 (Concentrated Liquid Fear)** | <!--p:濃縮液態恐懼-->122 崇高<!--/p--> | 賣，或做暴擊傷害珠寶 |
-| **液態絕望 (Liquid Despair)** | <!--p:液態絕望-->36 崇高<!--/p--> | 賣，除非你的塗油配方要用 |
-| **增幅液態怨恨 (Potent Liquid Contempt)** | <!--p:增幅液態怨恨-->42 崇高<!--/p--> | 賣 |
+| **濃縮液態孤立 (Concentrated Liquid Isolation)** | <!--p:濃縮液態孤立-->3.22 神聖<!--/p--> | 賣 |
+| **增幅液態蔑視 (Potent Liquid Ferocity)** | <!--p:增幅液態蔑視-->3.58 神聖<!--/p--> | 賣 |
+| **濃縮液態苦難 (Concentrated Liquid Suffering)** | <!--p:濃縮液態苦難-->1.05 神聖<!--/p--> | 賣 |
+| **濃縮液態恐懼 (Concentrated Liquid Fear)** | <!--p:濃縮液態恐懼-->113 崇高<!--/p--> | 賣，或做暴擊傷害珠寶 |
+| **液態絕望 (Liquid Despair)** | <!--p:液態絕望-->35 崇高<!--/p--> | 賣，除非你的塗油配方要用 |
+| **增幅液態怨恨 (Potent Liquid Contempt)** | <!--p:增幅液態怨恨-->51 崇高<!--/p--> | 賣 |
 | 液態厭惡 (Liquid Disgust) | <!--p:液態厭惡-->12 崇高<!--/p--> | 看配方 |
-| 增幅液態憂鬱 (Potent Liquid Melancholy) | <!--p:增幅液態憂鬱-->8.1 崇高<!--/p--> | 看配方 |
-| 液態忌妒 (Liquid Envy)、液態偏執 (Liquid Paranoia) | <!--p:液態忌妒-->3.8 崇高<!--/p-->、<!--p:液態偏執-->5.8 崇高<!--/p--> | 留著塗油 |
+| 增幅液態憂鬱 (Potent Liquid Melancholy) | <!--p:增幅液態憂鬱-->8 崇高<!--/p--> | 看配方 |
+| 液態忌妒 (Liquid Envy)、液態偏執 (Liquid Paranoia) | <!--p:液態忌妒-->3.5 崇高<!--/p-->、<!--p:液態偏執-->7.9 崇高<!--/p--> | 留著塗油 |
 | 三種稀釋情感 | 3 崇高以下 | 留著塗油 |
 
 - 全部在遊戲內的 **通貨交易所** 買賣，不用上市集。
@@ -231,4 +231,4 @@
 
 ## 資料來源
 
-機制、任務步驟、頭目與物品取自 PoE2DB 的 [譫妄](https://poe2db.tw/tw/Delirium)、[宏偉之鏡](https://poe2db.tw/tw/Grand_Mirror)、[奇異反射](https://poe2db.tw/tw/Strange_Reflection) 與 [穢惡泥沼](https://poe2db.tw/tw/Loathsome_Mire)。圖示顏色、4 秒規則與穢惡泥沼走法參考 [Maxroll 譫妄指南](https://maxroll.gg/poe2/resources/delirium)（1.0 版）。迷霧範圍、譫妄程度與換界石的改動參考 [SenseOS](https://senseos.gg/guides/path-of-exile-2/poe2-delirium-and-simulacrum/) 和 [CFNBoost](https://cfnboost.com/blog/path-of-exile-2/guides/poe-2-delirium-guide)。Maxroll 寫擊敗頭目給 2 點天賦，PoE2DB 是 3 點，這裡採用 PoE2DB。通貨價格為 <!--p:@date-->2027-01-01<!--/p--> 國際服快照，碑牌、珠寶與項鍊是同一天的市集最低價。
+機制、任務步驟、頭目與物品取自 PoE2DB 的 [譫妄](https://poe2db.tw/tw/Delirium)、[宏偉之鏡](https://poe2db.tw/tw/Grand_Mirror)、[奇異反射](https://poe2db.tw/tw/Strange_Reflection) 與 [穢惡泥沼](https://poe2db.tw/tw/Loathsome_Mire)。圖示顏色、4 秒規則與穢惡泥沼走法參考 [Maxroll 譫妄指南](https://maxroll.gg/poe2/resources/delirium)（1.0 版）。迷霧範圍、譫妄程度與換界石的改動參考 [SenseOS](https://senseos.gg/guides/path-of-exile-2/poe2-delirium-and-simulacrum/) 和 [CFNBoost](https://cfnboost.com/blog/path-of-exile-2/guides/poe-2-delirium-guide)。Maxroll 寫擊敗頭目給 2 點天賦，PoE2DB 是 3 點，這裡採用 PoE2DB。通貨價格為 <!--p:@date-->2027-01-02<!--/p--> 國際服快照，碑牌、珠寶與項鍊是同一天的市集最低價。
