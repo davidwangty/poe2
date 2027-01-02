@@ -91,6 +91,7 @@
 
 | 輔助 | 能插 | 不能插 |
 | --- | --- | --- |
+| 豢養狂熱 II (Feeding Frenzy II)、豢養狂熱 I (Feeding Frenzy I)、肉盾 II (Meat Shield II) | 會受傷的召喚物，例如憤怒狂靈 (Raging Spirits)、骷髏、幽魂 | 貪婪蟲群 (Ravenous Swarm) 和阿茲莫里群落 (Azmerian Swarms)。1.0.1 起它們算不會受傷的召喚物，插了沒效果 |
 | 忠誠 (Loyalty) | 盟友技能，例如召喚惡狼 (Wolf Pack)、恐喙鳥坐騎 (Rhoa Mount) | 召喚獄炎獵犬 (Summon Infernal Hound) 和一般骷髏 |
 | 增幅光環 II (Magnified Area II) | 有「範圍效果」標籤的技能 | 瘟疫之捷 (Herald of Plague)。它沒有這個標籤，多半插混沌專精 (Chaos Mastery) |
 | 臨終恐息 (Last Gasp) | 會復活的召喚物 | 憤怒狂靈 (Raging Spirits) 這種短時間的召喚物 |

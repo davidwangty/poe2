@@ -38,7 +38,7 @@ window.COMPANION_INFERNALIST = {
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '束縛幽魂抓 · 每隻 45 精魂', sups: ['召集 [T3]', '豢養狂熱 I [T3]', '多重射擊 II [T2]'], note: '抓丟擲彈的那一種。看寶石的保留精魂：50 才對，53 是拿長矛的。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 I [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '惡魔瑪格思放烈焰之牆和活體炸彈，牠們就一直出現。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 I [T3]', '野性殘暴 II [T2]'], note: '疾速攻擊 I 要拔掉，敏捷不夠。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['野性殘暴 II [T2]', '集中範圍 [T1]'], note: '豢養狂熱對蟲群沒效果。疾速攻擊 I 要拔掉，敏捷不夠。' },
         { name: '骷髏狙擊手 (Skeletal Sniper)', type: 'skill', tag: 'Lv 43 以前用剩下的精魂', sups: ['豢養狂熱 I [T3]', '野性殘暴 II [T2]'], note: '抓到瓦爾守衛後收掉。' },
         { name: '惡魔瑪格思 (Demon Magus)', type: 'skill', tag: '昇華給的 · Lv 36 有 3 孔', sups: ['烈焰之牆', '活體炸彈', '增幅光環 II [T3]'], note: '增幅光環 II 讓活體炸彈一次叫 2 隻狂靈。' },
         { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '稀有怪和王', sups: ['延長持續時間 II [T3]', '骷髏之舞 [T2]'], note: '骷髏之舞要旁邊有第二隻骷髏才有效。' },
@@ -50,7 +50,7 @@ window.COMPANION_INFERNALIST = {
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '主要傷害', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]'], note: '離目標 3–10 公尺才會丟擲彈，1.5 秒後爆炸。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '一直開著。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '離敵人 4 公尺內才會打。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['野性殘暴 II [T2]', '沉重揮擊 [T4]', '集中範圍 [T1]'], note: '離敵人 4 公尺內才會打。' },
         { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: 'Lv 41 · 只要 1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '負責感電：敵人受到的傷害多 20%。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: 'Lv 52 · 1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]'], note: '補血，復活倒下的骷髏。要 92 智慧。' },
         { name: '惡魔瑪格思 (Demon Magus)', type: 'skill', tag: '昇華給的', sups: ['烈焰之牆', '活體炸彈', '增幅光環 II [T3]'], note: '魔力由你付。' },
@@ -63,7 +63,7 @@ window.COMPANION_INFERNALIST = {
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '主要傷害', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]'], note: '寶石先升這一顆。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '一直開著。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '一直開著。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['野性殘暴 II [T2]', '沉重揮擊 [T4]', '集中範圍 [T1]'], note: '一直開著。' },
         { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '負責感電。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: '1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]', '召喚物專精 [T5]'], note: '補血，復活倒下的骷髏。' },
         { name: '惡魔瑪格思 (Demon Magus)', type: 'skill', tag: '昇華給的 · Lv 64 有 4 孔', sups: ['烈焰之牆', '活體炸彈', '增幅光環 II [T3]', '屍體爆破'], note: '屍體爆破清地圖用。魔力由你付。' },
@@ -75,7 +75,7 @@ window.COMPANION_INFERNALIST = {
       spirit: '照升級順序買，精魂到 390：<strong>瓦爾守衛 8 隻</strong> ＋ 蟲群 ＋ 狂靈 ＋ 風暴法師、牧師、狙擊手各 1 隻。精魂剩 20 再放 1 隻掠奪者。寶石升級：16 級 Lv 66、18 級 Lv 78、19 級 Lv 84。守衛的寶石品質拉到 20%。',
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '3 → 8 隻 · 每隻 45 → 34 精魂', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '寶石品質 20%：傷害 +12%，約 20 崇高。第 5 孔要完美工匠石，傷害 +9%。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['厄羅克的鍛鍊', '豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '厄羅克的鍛鍊：每次打光護甲，敵人受到的物理傷害 +5%，最多 20%。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['厄羅克的鍛鍊', '撲殺 II [T5]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '撲殺 II 要 25 敏捷，不夠就先插集中範圍。厄羅克的鍛鍊：每次打光護甲，敵人受到的物理傷害 +5%，最多 20%。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '要有人放火焰法術才會出現。沒有牠們，傷害少 15%。' },
         { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '沒有他和感電，全隊傷害少 21%。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: '1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]', '召喚物專精 [T5]'], note: '補血，復活倒下的骷髏。' },

@@ -38,7 +38,7 @@ window.COMPANION_SHAMAN = {
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '束縛幽魂抓 · 每隻 45 精魂', sups: ['召集 [T3]', '豢養狂熱 I [T3]', '多重射擊 II [T2]'], note: '抓丟擲彈的那一種。看寶石的保留精魂：50 才對，53 是拿長矛的。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 I [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '火山一直放，牠們就一直出現。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 I [T3]', '野性殘暴 II [T2]'], note: '疾速攻擊 I 要拔掉，敏捷不夠。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['野性殘暴 II [T2]', '集中範圍 [T1]'], note: '豢養狂熱對蟲群沒效果。疾速攻擊 I 要拔掉，敏捷不夠。' },
         { name: '骷髏狙擊手 (Skeletal Sniper)', type: 'skill', tag: 'Lv 43 以前用剩下的精魂', sups: ['豢養狂熱 I [T3]', '野性殘暴 II [T2]'], note: '抓到瓦爾守衛後收掉。' },
         { name: '劇痛獻祭 (Pain Offering)', type: 'skill', tag: '稀有怪和王', sups: ['延長持續時間 II [T3]', '骷髏之舞 [T2]'], note: '骷髏之舞要旁邊有第二隻骷髏才有效。' },
         { name: '元素要害 (Elemental Weakness)', type: 'skill', tag: '打王時放', sups: [], note: '寶石跟著升級。11 級只對 56 級以下的敵人有效。' },
@@ -49,7 +49,7 @@ window.COMPANION_SHAMAN = {
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '主要傷害', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]'], note: '離目標 3–10 公尺才會丟擲彈，1.5 秒後爆炸。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '火山每 6 秒放 3 次，約 5 隻。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '離敵人 4 公尺內才會打。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['野性殘暴 II [T2]', '沉重揮擊 [T4]', '集中範圍 [T1]'], note: '離敵人 4 公尺內才會打。' },
         { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '負責感電。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: 'Lv 52 · 1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]'], note: '補血，復活倒下的骷髏。要 92 智慧。' },
         { name: '火山 (Volcano)', type: 'skill', tag: '寶石 5 級', sups: ['效率 I [T1]'], note: '叫狂靈。鼓舞領導也靠它。' },
@@ -62,7 +62,7 @@ window.COMPANION_SHAMAN = {
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '主要傷害', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]'], note: '寶石先升這一顆。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '火山一直放。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '一直開著。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['撲殺 II [T5]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '撲殺 II：王剩 5% 生命就直接死。' },
         { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '負責感電。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: '1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]', '召喚物專精 [T5]'], note: '補血，復活倒下的骷髏。' },
         { name: '火山 (Volcano)', type: 'skill', tag: '寶石 5 級', sups: ['效率 I [T1]'], note: '叫狂靈。' },
@@ -74,7 +74,7 @@ window.COMPANION_SHAMAN = {
       spirit: '第 6 章和第 5 章一樣。進輿圖照升級順序買，精魂到 570：<strong>瓦爾守衛 13 隻</strong> ＋ 蟲群 ＋ 狂靈 ＋ 風暴法師、牧師、狙擊手各 1 隻。寶石升級：16 級 Lv 66、18 級 Lv 78、20 級 Lv 90。',
       items: [
         { name: '瓦爾守衛 (Vaal Guard)', type: 'skill', tag: '4 → 13 隻 · 每隻 36 精魂', sups: ['召集 [T3]', '豢養狂熱 II [T4]', '多重射擊 II [T2]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '第 5 孔要完美工匠石，傷害 +11%。' },
-        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['厄羅克的鍛鍊', '豢養狂熱 II [T4]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '厄羅克的鍛鍊：每次打光護甲，敵人受到的物理傷害 +5%，最多 20%。' },
+        { name: '貪婪蟲群 (Ravenous Swarm)', type: 'spirit', tag: '30 精魂', sups: ['厄羅克的鍛鍊', '撲殺 II [T5]', '野性殘暴 II [T2]', '沉重揮擊 [T4]'], note: '厄羅克的鍛鍊：每次打光護甲，敵人受到的物理傷害 +5%，最多 20%。' },
         { name: '憤怒狂靈 (Raging Spirits)', type: 'spirit', tag: '30 精魂', sups: ['豢養狂熱 II [T4]', '召集 [T3]', '火焰同調 [T1]', '元素武裝 II [T2]'], note: '要一直放火山才會出現。不想按就不帶，連火山一起收，傷害 −15%。' },
         { name: '骷髏風暴法師 (Skeletal Storm Mage)', type: 'skill', tag: '1 隻', sups: ['召集 [T3]', '感電 [T1]', '豢養狂熱 II [T4]', '閃電同調 [T1]'], note: '沒有他和感電，全隊傷害少 21%。' },
         { name: '骷髏牧師 (Skeletal Cleric)', type: 'skill', tag: '1 隻', sups: ['肉盾 II [T3]', '疾速施法 II [T4]', '召喚物專精 [T5]'], note: '補血，復活倒下的骷髏。' },
