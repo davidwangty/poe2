@@ -23,9 +23,9 @@ node calc/verify-codes.mjs          # 全部 38 組
 node calc/verify-codes.mjs 剔骨     # 只看一篇
 ```
 
-它把 [PoB 代碼頁](../kb/06-builds/pob-codes-1.0.md) 的每組代碼放進 PoB，比對頁面寫的生命、護盾和有效生命。差 0.5% 以內算相同。**它不比對傷害，** 因為多數流派的傷害要用下面的腳本算。
+它把 [PoB 代碼頁](../kb/06-builds/pob-codes-1.0.md) 的每組代碼放進 PoB，比對頁面寫的生命、護盾和有效生命。差 0.5% 以內算相同。用幽魂當主力的代碼，還會檢查數量有沒有放滿：剩下的精魂放得下再一隻就不通過。**它不比對傷害，** 因為多數流派的傷害要用下面的腳本算。
 
-## 2. 重算攻略的升級表（全部約 3 分鐘）
+## 2. 重算攻略的升級表（全部約 5 分鐘）
 
 ```powershell
 node calc/run.mjs                   # 全部
@@ -42,8 +42,8 @@ node calc/run.mjs trap shaman       # 只算這兩篇
 | `trap` | [陷阱 潛伏者](../kb/06-builds/infiltrator-trap-1.0.md) | `tr-final2` | 升級順序 |
 | `poisonburst` | [毒爆箭 追獵者](../kb/06-builds/poisonburst-arrow-pathfinder-1.0.md) | `pf-ladder2`、`pf-ladshow` | 升級順序，Lv 66／80／90；第二支把結果算成平均傷害 |
 | `blade-vortex` | [飛刃風暴 追獵者](../kb/06-builds/acidic-concoction-pathfinder-1.0.md) | `bv-ladder3` | 打王時間，Lv 66／80／90 |
-| `infernalist` | [召喚軍團 獄火師](../kb/06-builds/infernalist-minion-army-1.0.md) | `inf6`、`inf-lv2` | 升級順序；練等的每一段 |
-| `shaman` | [召喚軍團 薩滿](../kb/06-builds/shaman-spirit-minion-army-1.0.md) | `sh-lad3`、`sh-lv2` | 升級順序；練等的每一段 |
+| `infernalist` | [召喚軍團 獄火師](../kb/06-builds/infernalist-minion-army-1.0.md) | `inf6`、`inf-parts`、`inf-lv2`、`pub` | 升級順序；換掉或多買一樣差多少、換主力、感電維持多久；練等的每一段；產生兩篇召喚攻略的公開代碼 |
+| `shaman` | [召喚軍團 薩滿](../kb/06-builds/shaman-spirit-minion-army-1.0.md) | `sh-lad3`、`sh-parts`、`sh-lv2` | 升級順序；換掉或多買一樣差多少、昇華、感電維持多久；練等的每一段 |
 | `oil-grenade` | [燃油點燃 古靈軍團](../kb/06-builds/oil-grenade-ignite-gemling-1.0.md) | `guide3`、`lv100` | 升級順序和單件比較；Lv 97–100 的 4 點和輔助 |
 | `eviscerate-assassin` | [剔骨 刺客](../kb/06-builds/eviscerate-assassin-1.0.md) | `codes-check` | 三組公開代碼：用一次的傷害、疊滿的傷害、有效生命 |
 | `eviscerate-acolyte` | [剔骨 夏烏拉侍僧](../kb/06-builds/eviscerate-acolyte-1.0.md) | `ch-pub`、`lv100` | 三個階段的傷害和有效生命；Lv 94–100 的 7 點 |

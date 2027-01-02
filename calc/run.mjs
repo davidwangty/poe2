@@ -1,5 +1,5 @@
 // Runs the calculation of one or more guides again and compares it with the stored result in calc/<guide>/out/.
-//   node calc/run.mjs                 all guides, two at a time (about 3 minutes)
+//   node calc/run.mjs                 all guides, two at a time (about 5 minutes)
 //   node calc/run.mjs trap shaman     only these
 //   node calc/run.mjs trap --save     keep the new result as the stored one
 import fs from 'node:fs'; import path from 'node:path'; import { spawn } from 'node:child_process'; import { fileURLToPath } from 'node:url';
