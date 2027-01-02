@@ -14,8 +14,9 @@ import { unitRates } from '../tools/lib/economy.mjs';
 if (!fs.existsSync(path.join(STATE, 'neversink.filter'))) { console.log('skipped: run tools/value-filter/update.mjs once'); process.exit(0); }
 const all = inputs(); let bad = 0; const ok = (name, pass, info = '') => { console.log(`${pass ? '✓' : '✗'} ${name}${info ? ` — ${info}` : ''}`); if (!pass) bad++; };
 // fixed base prices, so that the test does not depend on what the survey knows today
+const min = all.config.bases.minExalted; // Lunar is just under the white minimum, Lapis just on it
 const age = { ageH: 1, sellers: 9, floor: 1, at: '2026-12-28T00:00:00Z' };
-all.prices = { 'Amethyst Ring|82': { ...age, est: 400 }, 'Amethyst Ring|81': { ...age, est: 25 }, 'Amethyst Ring|79': { ...age, est: 0.5 }, 'Utility Belt|82': { ...age, est: 0.4 }, 'Heavy Belt|82': { ...age, est: 1.5, ageH: 40 }, 'Solar Amulet|82': { ...age, est: 5 }, 'Solar Amulet|81': { ...age, est: 9 }, 'Solar Amulet|79': { ...age, est: 2, low: 2 }, 'Lunar Amulet|82': { ...age, est: 3, low: 2 }, 'Lapis Amulet|82': { ...age, est: 3, low: 3 } };
+all.prices = { 'Amethyst Ring|82': { ...age, est: 400 }, 'Amethyst Ring|81': { ...age, est: 25 }, 'Amethyst Ring|79': { ...age, est: 0.5 }, 'Utility Belt|82': { ...age, est: 0.4 }, 'Heavy Belt|82': { ...age, est: 1.5, ageH: 40 }, 'Solar Amulet|82': { ...age, est: 5 }, 'Solar Amulet|81': { ...age, est: 9 }, 'Solar Amulet|79': { ...age, est: 2, low: 2 }, 'Lunar Amulet|82': { ...age, est: min, low: min - 1 }, 'Lapis Amulet|82': { ...age, est: min, low: min } };
 const good = buildFilter(all).text; const run = (text, extra = {}) => validate({ ...all, text, ...extra });
 const r0 = run(good); ok('the real filter has no errors', r0.errors.length === 0, r0.errors.slice(0, 3).join(' | '));
 const broken = (name, text, re, extra) => { if (text === good && !extra) return ok(name, false, 'the test did not change the filter'); const r = run(text, extra); const e = r.errors.find((x) => re.test(x)); ok(`notices: ${name}`, !!e, e?.slice(0, 110) ?? `${r.errors.length} errors, none fits`); };
@@ -24,7 +25,11 @@ const flip = (label) => good.replace(`Show # [V] ${label}`, `Hide # [V] ${label}
 // 1 and 2 exalted are only the lowest prices people type in: such a base stays hidden, however new the offers are
 const white = (BaseType, ItemLevel) => shown(parse(good), { BaseType, Class: 'Amulets', Rarity: 'Normal', ItemLevel, AreaLevel: 80 });
 ok('a white base that everybody offers for 2 exalted is hidden, a dearer item level is shown', !white('Solar Amulet', 79) && white('Solar Amulet', 81));
-ok('a white base with 3 offers under 3 exalted is hidden, whatever the median says', !white('Lunar Amulet', 82) && white('Lapis Amulet', 82));
+ok(`a white base with 3 offers under ${min} exalted is hidden, whatever the median says`, !white('Lunar Amulet', 82) && white('Lapis Amulet', 82));
+// unidentified gear has its own minimum for the white price: a higher one for white bases must not hide it
+{ const two = { ...all, prices: { ...all.prices, 'Lunar Amulet|82': { ...age, est: 10, low: 4 } }, config: { ...all.config, bases: { ...all.config.bases, minExalted: 5 }, unidentified: { ...all.config.unidentified, whiteMinExalted: 3 } } }; const t = buildFilter(two).text; const b = parse(t);
+  const at = (Rarity, extra) => shown(b, { BaseType: 'Lunar Amulet', Class: 'Amulets', Rarity, ItemLevel: 82, AreaLevel: 80, ...extra });
+  ok('white hidden at 4 of 5 exalted, the same base unidentified still shown', !at('Normal', {}) && at('Magic', { Identified: false, UnidentifiedItemTier: 5 }) && !validate({ ...two, text: t }).errors.length); }
 ok('notices: a white base shown for 1 exalted', run(buildFilter({ ...all, config: { ...all.config, bases: { ...all.config.bases, minExalted: 1 } } }).text).errors.some((e) => /Solar Amulet item level 79.*less than the minimum but shown/.test(e)));
 // NeverSink shows these two belts at every item level (Orb of Chance); 78 was never asked, so only a low price at 79 may call that an error
 const belt = (est) => run(buildFilter({ ...all, prices: { ...all.prices, ...Object.fromEntries([82, 81, 79].map((l) => ['Utility Belt|' + l, { ...age, est }])) } }).text.replace(/Hide # \[V\] base below minimum/g, 'Show # [V] base below minimum'), { prices: { ...all.prices, ...Object.fromEntries([82, 81, 79].map((l) => ['Utility Belt|' + l, { ...age, est }])) } }).errors.filter((e) => /Utility Belt item level 78 is worth less/.test(e)).length;

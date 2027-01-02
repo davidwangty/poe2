@@ -133,14 +133,15 @@ export function buildFilter({ economy, prices, exceptional = {}, bases, config, 
   title('白裝基底（Trade2 查價）：物品等級越高越貴，所以先比 82，再比 81、79');
   const clean = ['Corrupted False', 'Mirrored False', 'Rarity Normal'];
   const b = group(); const unid = group(); const UT = [5, 4, 3, 2, 1]; const cfg = config.bases;
-  const worth = (p) => (p?.est != null && (p.low ?? p.est) >= cfg.minExalted ? p.est : 0);
+  const worth = (p, min = cfg.minExalted) => (p?.est != null && (p.low ?? p.est) >= min ? p.est : 0);
   for (const base of bases) {
     if (!known.has(base.name)) { report.unknown.push(`${base.zh}（基底）`); continue; }
-    let value = 0; const row = {}; const asked = steps(base).map(([label]) => prices[key(base.name, label)]).filter((p) => p?.est != null);
+    let value = 0; let forUnid = 0; const row = {}; const asked = steps(base).map(([label]) => prices[key(base.name, label)]).filter((p) => p?.est != null);
     for (const [label] of [...steps(base)].reverse()) { // a higher item level can never be worth less
       value = Math.max(value, worth(prices[key(base.name, label)]));
+      forUnid = Math.max(forUnid, worth(prices[key(base.name, label)], config.unidentified.whiteMinExalted)); // its own minimum
       const t = tierOf(value); row[label] = value; if (t) b.add(`${label}|${t}`, base.name);
-      for (const R of ['Magic', 'Rare']) for (const tier of UT) { const u = tierOf(unidentifiedValue(value, base.class, tier, config.unidentified, R)); if (u) unid.add(`${label}|${R}|${tier}|${u}`, base.name); }
+      for (const R of ['Magic', 'Rare']) for (const tier of UT) { const u = tierOf(unidentifiedValue(forUnid, base.class, tier, config.unidentified, R)); if (u) unid.add(`${label}|${R}|${tier}|${u}`, base.name); }
     }
     if (asked.length && !worth(asked.at(-1)) && (asked.length === steps(base).length || !value)) b.add('hide', base.name);
     const st = steps(base); const price = (lb) => prices[key(base.name, lb)]; let low = -1; while (low + 1 < st.length && priceKnown(st, low + 1, price, KEEP_LOOKING)) low++;

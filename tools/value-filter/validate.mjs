@@ -107,7 +107,7 @@ export function validate({ text, economy, prices, bases, config, neversink, exce
   const cfg = config.bases; const white = { 82: 0, 81: 0, 80: 0, 79: 0, 78: 0 }; const extra = new Set();
   for (const b of bases) for (const lv of [78, 79, 80, 81, 82, 83]) {
     const st = steps(b).map(([label, min]) => ({ min, p: prices[key(b.name, label)] })); const good = (p) => p?.est != null && (p.low ?? p.est) >= cfg.minExalted;
-    let v = 0; for (const { min, p } of st) if (lv >= min && good(p)) v = Math.max(v, p.est);
+    let v = 0; let vUnid = 0; for (const { min, p } of st) if (lv >= min && p?.est != null) { if (good(p)) v = Math.max(v, p.est); if ((p.low ?? p.est) >= config.unidentified.whiteMinExalted) vUnid = Math.max(vUnid, p.est); }
     const r = drop({ BaseType: b.name, Class: classOf(b.class), Rarity: 'Normal', ItemLevel: lv, AreaLevel: 80 }); n.bases++;
     if (v && !r.show) fail(`white ${b.name} item level ${lv}, ${v} ex is hidden (${r.label})`);
     looks(r, `white ${b.name} item level ${lv}`, { border: WHITE, ink: INK.Normal });
@@ -120,7 +120,7 @@ export function validate({ text, economy, prices, bases, config, neversink, exce
     if (r.show && lv in white) white[lv]++;
     // the same base as an unidentified magic or rare item
     for (const Rarity of ['Magic', 'Rare']) for (const tier of [1, 2, 3, 4, 5]) {
-      const w = unidentifiedValue(v, b.class, tier, config.unidentified, Rarity); const from = classOf(b.class) === 'One Hand Maces' && lv >= 81 && config.craft.mace81FromTier?.[Rarity]; const i = steps(b).findIndex(([, min]) => lv >= min);
+      const w = unidentifiedValue(vUnid, b.class, tier, config.unidentified, Rarity); const from = classOf(b.class) === 'One Hand Maces' && lv >= 81 && config.craft.mace81FromTier?.[Rarity]; const i = steps(b).findIndex(([, min]) => lv >= min);
       const sure = steps(b).every((_, j) => (i >= 0 && j > i) || priceKnown(steps(b), j, (l) => prices[key(b.name, l)], KEEP_LOOKING)); if (!w && !sure && !from) continue;
       const q = drop({ BaseType: b.name, Class: classOf(b.class), Rarity, ItemLevel: lv, AreaLevel: 80, Identified: false, ...(tier > 1 ? { UnidentifiedItemTier: tier } : {}) }); n.unid = (n.unid ?? 0) + 1;
       looks(q, `${Rarity} ${b.name} item level ${lv} tier ${tier}`, { border: CYAN, ink: INK[Rarity] });
